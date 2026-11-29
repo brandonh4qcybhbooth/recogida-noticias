@@ -3,7 +3,9 @@ name: Recoger noticias
 on:
   schedule:
     # Hora UTC (en invierno es la misma que en Canarias; en verano, Canarias va 1 hora por delante).
-    # GitHub se salta muchas ejecuciones programadas, por eso se pide una cada hora.
+    # GitHub se salta muchas ejecuciones programadas (solo hace 3 o 4 al día).
+    # Por eso, cada ejecución no se para: recoge 5 veces, con 1 hora entre una y otra
+    # (29-nov-2026). Si GitHub lanza otra mientras tanto, espera en cola y sigue después.
     - cron: "17 * * * *"     # cada hora, en el minuto 17
     - cron: "41 5,6 * * *"   # dos fijas antes del resumen de la mañana (5:41 y 6:41)
   workflow_dispatch:          # botón para lanzarla a mano
@@ -18,7 +20,7 @@ concurrency:
 jobs:
   recoger:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 300
     steps:
       - uses: actions/checkout@v4
 
@@ -29,15 +31,25 @@ jobs:
       - name: Instalar lo necesario
         run: pip install -r requirements.txt
 
-      - name: Recoger
-        run: python recoger.py
-
-      - name: Guardar en el repositorio
+      - name: Recoger 5 veces, una cada hora
         run: |
           git config user.name "recogida-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add datos
-          git diff --cached --quiet && exit 0
-          git commit -m "Recogida $(TZ=Atlantic/Canary date '+%Y-%m-%d %H:%M')"
-          git pull --rebase
-          git push
+          for vuelta in 1 2 3 4 5; do
+            echo "===== Recogida $vuelta de 5 ====="
+            # Traer lo último del repositorio (por si se subió algo nuevo a mano).
+            git pull --rebase || echo "No se pudo actualizar; sigo con lo que hay."
+            python recoger.py || echo "La recogida $vuelta ha fallado; sigo."
+            git add datos
+            if ! git diff --cached --quiet; then
+              git commit -m "Recogida $(TZ=Atlantic/Canary date '+%Y-%m-%d %H:%M')"
+              for intento in 1 2 3; do
+                git pull --rebase && git push && break
+                echo "No se pudo guardar (intento $intento); lo vuelvo a probar."
+                sleep 20
+              done
+            fi
+            if [ "$vuelta" -lt 5 ]; then
+              sleep 3600
+            fi
+          done
