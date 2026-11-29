@@ -19,6 +19,13 @@ Cambios del 22-nov-2026 (mantenimiento semanal):
   - Marca los textos muy cortos, con muro de pago o cortados.
   - Tope de noticias por recogida en un periódico (max_por_recogida).
   - Campo nuevo «bloque_principal» (un solo nombre por bloque).
+
+Cambios del 29-nov-2026 (mantenimiento semanal):
+  - «portada_si_vacio»: si el RSS sale vacío dos veces, se lee la portada (RTP).
+  - «patron» se usa como expresión regular (los patrones de antes siguen valiendo).
+  - «video»: los enlaces o títulos que encajan se marcan «solo_video» (Al Jazeera, France 24, RTP).
+  - Texto «rss» de menos de 1500 caracteres: «rss (puede estar incompleto)».
+  - En las portadas, la lista «descartar_titulos» del periódico se aplica también al título real.
 """
 
 import json
@@ -162,7 +169,7 @@ def leer_portada(url, patron=None):
         p = urlparse(enlace)
         if not p.netloc.removeprefix("www.").endswith(dominio):
             continue
-        if patron and patron not in p.path:
+        if patron and not re.search(patron, p.path):
             continue
         if not patron and not parece_articulo(p.path):
             continue
@@ -180,16 +187,24 @@ def leer_portada(url, patron=None):
 
 
 def leer_fuente(f):
+    """Devuelve (lista de noticias, de dónde se leyó)."""
     if f["tipo"] == "portada":
-        return leer_portada(f["url"], f.get("patron"))
+        return leer_portada(f["url"], f.get("patron")), "portada"
     url = buscar_rss_en_portada(f["url"]) if f["tipo"] == "rss_auto" else f["url"]
     if f["tipo"] not in ("rss", "rss_auto"):
         raise ValueError(f"tipo desconocido: {f['tipo']}")
     try:
-        return leer_rss(url)
+        return leer_rss(url), "rss"
     except RSSVacio:
         time.sleep(5)            # segundo intento: a veces el RSS sale vacío un momento
-        return leer_rss(url)
+        try:
+            return leer_rss(url), "rss"
+        except RSSVacio:
+            plan_b = f.get("portada_si_vacio")
+            if not plan_b:
+                raise
+            lista = leer_portada(plan_b["url"], plan_b.get("patron"))   # tercer intento: la portada
+            return lista, "portada (RSS vacío)"
 
 
 # ---------- Fechas ----------
@@ -288,6 +303,8 @@ def marcar_texto(n):
     texto = n["texto"] or ""
     if not texto:
         return
+    if n["texto_estado"] == "rss" and len(texto) < TEXTO_RSS_SUFICIENTE:
+        n["texto_estado"] = "rss (puede estar incompleto)"
     if MURO_PAGO.search(texto[-600:]) or MURO_PAGO.search(texto[:600]):
         n["texto_estado"] = "cortado: muro de pago"
     elif len(texto) > MAX_TEXTO:
@@ -358,13 +375,15 @@ def main():
                                                 "motivo": f.get("nota", "")})
             continue
         try:
-            lista = leer_fuente(f)
+            lista, origen = leer_fuente(f)
         except Exception as e:  # noqa: BLE001
             recogida["fallos"].append({"fuente": f["nombre"], "error": f"{type(e).__name__}: {str(e)[:200]}"})
             recogida["por_fuente"][f["nombre"]] = 0
             continue
         det = {"leidas": len(lista), "repetidas": 0, "antiguas": 0, "descartadas": 0,
                "no_noticias": 0, "sobran": 0, "mas_reciente": None}
+        if origen != "rss":
+            det["leido_de"] = origen
         fechas = [n["fecha"] for n in lista if n["fecha"] and n["fecha"] <= futuro]
         if fechas:
             det["mas_reciente"] = max(fechas).astimezone(ZONA).isoformat(timespec="minutes")
@@ -401,7 +420,9 @@ def main():
                 "texto": n["texto_rss"] or None,
                 "texto_estado": "rss" if n["texto_rss"] else None,
                 "_articulo": f.get("articulo", True),
-                "_portada": f["tipo"] == "portada",
+                "_portada": origen != "rss",
+                "_extra": f.get("descartar_titulos"),
+                "_video": f.get("video"),
                 "_det": det,
             })
         recogida["detalle"][f["nombre"]] = det
@@ -429,12 +450,16 @@ def main():
         if n["publicada"] and n["publicada"] < limite_fecha:
             det["antiguas"] += 1
             continue
-        if n["_portada"] and no_es_noticia(n["titulo"], {}):
+        extra = n.pop("_extra")
+        video = n.pop("_video")
+        if n["_portada"] and no_es_noticia(n["titulo"], {"descartar_titulos": extra}):
             det["no_noticias"] += 1
             continue
         if not n["_articulo"] and not n["texto"]:
             n["texto_estado"] = "no_pedido (solo titulares)"
         marcar_texto(n)
+        if video and (re.search(video, n["enlace"]) or re.search(video, n["titulo"] or "")):
+            n["texto_estado"] = "solo_video"
         if n["publicada"]:
             n["publicada"] = n["publicada"].astimezone(ZONA).isoformat(timespec="minutes")
         del n["_articulo"], n["_portada"]
