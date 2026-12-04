@@ -1650,6 +1650,327 @@
     }
    },
    "noticias_nuevas": 190
+  },
+  {
+   "hora": "2026-12-04T10:24+00:00",
+   "por_fuente": {
+    "elDiario.es": 0,
+    "RTP": 0,
+    "Diario de Avisos": 0,
+    "BBC": 0,
+    "Al Jazeera": 0,
+    "DW": 0,
+    "NPR": 0,
+    "Euronews": 8,
+    "Politico Europe": 0,
+    "France 24": 0,
+    "EUobserver": 0,
+    "RTVE": 0,
+    "20minutos": 2,
+    "El Confidencial": 0,
+    "The Objective": 1,
+    "Europa Press": 1,
+    "SIC Notícias": 0,
+    "CNN Portugal": 1,
+    "Notícias ao Minuto": 40,
+    "Diário de Notícias": 3,
+    "Renascença": 0,
+    "Canarias Ahora": 1,
+    "RTVC": 0,
+    "Canarias7": 0,
+    "La Provincia": 1,
+    "El Día": 0,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "elDiario.es",
+     "error": "SSLError: HTTPSConnectionPool(host='www.eldiario.es', port=443): Max retries exceeded with url: /rss/ (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protoco"
+    },
+    {
+     "fuente": "RTP",
+     "error": "ValueError: no se encontraron noticias en la portada"
+    },
+    {
+     "fuente": "Diario de Avisos",
+     "error": "ReadTimeout: HTTPSConnectionPool(host='diariodeavisos.elespanol.com', port=443): Read timed out. (read timeout=30)"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 38,
+     "repetidas": 38,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-04T09:35+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 25,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-04T09:39+00:00"
+    },
+    "DW": {
+     "leidas": 148,
+     "repetidas": 37,
+     "antiguas": 111,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-04T09:57+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-04T10:00+00:00"
+    },
+    "Euronews": {
+     "leidas": 50,
+     "repetidas": 42,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-04T10:21+00:00"
+    },
+    "Politico Europe": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-04T09:50+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-04T09:33+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-03T19:00+00:00"
+    },
+    "RTVE": {
+     "leidas": 60,
+     "repetidas": 49,
+     "antiguas": 8,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-03T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "20minutos": {
+     "leidas": 187,
+     "repetidas": 165,
+     "antiguas": 19,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-04T10:14+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 15,
+     "repetidas": 10,
+     "antiguas": 5,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-04T10:14+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 19,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-04T10:24+00:00"
+    },
+    "Europa Press": {
+     "leidas": 10,
+     "repetidas": 9,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-04T10:21+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-04T10:16+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 49,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-04T10:15+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 490,
+     "repetidas": 428,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 22,
+     "mas_reciente": "2026-12-04T10:22+00:00"
+    },
+    "Diário de Notícias": {
+     "leidas": 16,
+     "repetidas": 13,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-04T10:00+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 25,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 89,
+     "repetidas": 56,
+     "antiguas": 32,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-04T10:16+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 38,
+     "antiguas": 12,
+     "descartadas": 0,
+     "no_noticias": 10,
+     "sobran": 0,
+     "mas_reciente": "2026-12-03T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 94,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 6,
+     "sobran": 0,
+     "mas_reciente": "2026-12-04T09:09+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 19,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-04T10:19+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-04T10:19+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 55,
+     "repetidas": 18,
+     "antiguas": 37,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 49,
+     "repetidas": 24,
+     "antiguas": 24,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 0,
+     "antiguas": 20,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-01T08:12+00:00"
+    }
+   },
+   "noticias_nuevas": 58
   }
  ],
  "noticias": [
@@ -13844,6 +14165,702 @@
    "resumen": "",
    "texto": "Fuerteventura intensifica el control de las construcciones ilegales\nEl Cabildo lanza una campaña informativa y advierte de multas de hasta 600.000 euros por infracciones muy graves en suelo rústico.\nEl Cabildo de Fuerteventura ha puesto en marcha una nueva campaña de concienciación para frenar la proliferación de construcciones e instalaciones ilegales en suelo rústico. La iniciativa pretende informar a la ciudadanía sobre las restricciones urbanísticas existentes en este tipo de terrenos y advertir de las consecuencias económicas y legales que puede suponer levantar edificaciones o colocar estructuras sin las autorizaciones correspondientes.\nLa campaña se desarrolla en colaboración con el Gobierno de Canarias y los seis ayuntamientos de la isla, dentro de una estrategia conjunta iniciada en 2024 para mejorar la protección del territorio majorero. Las administraciones buscan combinar las labores de inspección y vigilancia con acciones informativas que permitan prevenir nuevas infracciones.\nUno de los principales mensajes de la iniciativa es que la propiedad de una parcela no implica automáticamente el derecho a construir sobre ella. El Cabildo recuerda que cualquier actuación en suelo rústico debe ajustarse a la normativa urbanística y a los usos permitidos en cada terreno, independientemente de las características de la instalación.\nEn este sentido, la institución insular advierte de que adquirir una casa prefabricada, un contenedor o una estructura desmontable no significa que pueda instalarse legalmente en una finca. Incluso cuando se trata de elementos que pueden retirarse o trasladarse, es necesario comprobar previamente si su ubicación está autorizada.\nHasta 600.000 euros en sanciones por infracciones muy graves\nLa campaña presta especial atención a las consecuencias económicas de construir sin autorización. Según recuerda el Cabildo, la Ley del Suelo y de los Espacios Naturales Protegidos de Canarias contempla sanciones que pueden alcanzar los 600.000 euros cuando las actuaciones están tipificadas como infracciones muy graves.\nNo obstante, la cuantía de las multas depende de la gravedad de los hechos y de las circunstancias concretas de cada expediente administrativo.\nAdemás, la institución advierte de que el pago de una sanción no supone la legalización de la construcción. La persona responsable puede estar obligada a retirar las instalaciones y devolver el terreno a su estado anterior, aunque haya abonado la multa correspondiente.\nEn caso de incumplir los plazos establecidos para restaurar la legalidad urbanística, la Administración puede imponer multas coercitivas de carácter periódico hasta que se ejecute la retirada de las construcciones.\nTambién existe la posibilidad de que los trabajos sean realizados directamente por la Administración, que posteriormente podrá reclamar su coste a la persona responsable de la infracción.\nDe esta manera, a la sanción inicial pueden añadirse nuevas penalizaciones económicas y los gastos derivados del desmantelamiento de las instalaciones y de la recuperación del terreno afectado.\nMás de 600 expedientes analizados en Fuerteventura\nLas actuaciones de vigilancia desarrolladas en los últimos años reflejan la actividad administrativa relacionada con las construcciones e instalaciones irregulares en suelo rústico.\nSegún los datos facilitados por el Cabildo, la Agencia Canaria de Protección del Medio Natural ha analizado un total de 649 expedientes en Fuerteventura entre 2023 y 2026. De ellos, 259 corresponden al presente ejercicio.\nA estas actuaciones se suma un operativo conjunto desarrollado el pasado 15 de septiembre en los municipios de La Oliva, Puerto del Rosario, Antigua y Tuineje.\nEn aquella intervención participaron técnicos de la Agencia Canaria de Protección del Medio Natural, agentes de Medio Ambiente del Cabildo, efectivos del Servicio de Protección de la Naturaleza de la Guardia Civil (SEPRONA) y agentes de las policías locales.\nEl dispositivo permitió llevar a cabo 64 inspecciones en terrenos donde se detectaron indicios de posibles infracciones urbanísticas o medioambientales.\nEstas actuaciones forman parte de una estrategia de coordinación entre diferentes administraciones y cuerpos de seguridad para detectar instalaciones no autorizadas y tramitar, cuando corresponda, los expedientes administrativos.\nMayor coordinación entre administraciones\nLa nueva campaña responde a los compromisos adquiridos en las reuniones de seguimiento que mantienen el Cabildo, el Gobierno de Canarias y los ayuntamientos majoreros desde 2024.\nEn el último encuentro, celebrado el pasado 30 de septiembre, también participaron representantes de las policías locales y de la Guardia Civil. Durante la reunión se acordó reforzar la vigilancia sobre el territorio y acompañar las actuaciones de control con nuevas medidas de sensibilización.\nEl objetivo es actuar tanto sobre las instalaciones que ya presentan posibles irregularidades como sobre aquellas que podrían realizarse en el futuro por desconocimiento de las limitaciones legales.\nDesde el Cabildo se insiste en que la información previa resulta fundamental para evitar situaciones en las que los propietarios realicen inversiones económicas en construcciones que posteriormente deban ser retiradas.\nLa institución considera necesario que la ciudadanía conozca las consecuencias de estas actuaciones antes de adquirir determinados elementos o comenzar trabajos de acondicionamiento en sus parcelas.\nConsultar antes de construir para evitar sanciones\nEl Cabildo recomienda a los propietarios de terrenos rústicos acudir al ayuntamiento correspondiente antes de realizar cualquier inversión relacionada con edificaciones, cerramientos o instalaciones de estructuras.\nEsta consulta permite conocer la clasificación del suelo, los usos autorizados y los permisos que pueden ser necesarios para desarrollar una actuación determinada.\nLa institución recuerda que las características de cada parcela y la normativa aplicable condicionan las posibilidades de intervención, por lo que no todas las construcciones ni instalaciones resultan compatibles con el suelo rústico.\nCon esta nueva campaña, las administraciones implicadas pretenden reducir las actuaciones irregulares y avanzar en la recuperación de los espacios afectados, al tiempo que refuerzan la protección del paisaje, los valores naturales y los usos tradicionales del territorio de Fuerteventura.",
    "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Euronews",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Russian LNG ban a 'historic moment for Europe', hails political strategist",
+   "enlace": "https://www.euronews.com/video/2026/12/04/russian-lng-ban-a-historic-moment-for-europe-hails-political-strategist",
+   "publicada": "2026-12-04T10:21+00:00",
+   "vista": "2026-12-04T10:24+00:00",
+   "resumen": "Alexander Kirk, a political strategist from Urgewald, hails the success of the European commitment to prevent the purchase of Russian liquid natural gas from the 1st of January next year.",
+   "texto": "Alexander Kirk, Political Strategist at Urgewald, speaks to Euronews on the effort to entirely ban the import of Russian liquid natural gas (LNG) into the EU. Recently, the European Union has committed to entirely preventing the sale and purchase of Russian LNG by the 1st of January next year.\nKirk calls for a complete ban, citing the cost on supporting the Russian war effort against Ukraine, and hybrid warfare across Europe. He says that \"every euro we can prevent the Russian Federation from having... is one less euro they have to attack Europe,\" arguing that any economic support to Russia is damaging to Europeans.\nHe says that the figures are \"opaque\" in terms of how money gets transferred, but is \"very proud\" that \"as Europeans... we will not be buying Russian LNG\" as of the 1st of January next year. He is also hopeful that Europeans will not suffer economically as a result, claiming \"we can fill the gap\", with international non-Russian LNG until medium and long term plans for \"homegrown renewables\" take place - furthering European resilience against \"the whims of the market\" with sovereign European energy.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Euronews",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Venezuela: Crowds welcome Edmundo González home after two years in exile",
+   "enlace": "https://www.euronews.com/video/2026/12/04/venezuela-crowds-welcome-edmundo-gonzalez-home-after-two-years-in-exile",
+   "publicada": "2026-12-04T10:20+00:00",
+   "vista": "2026-12-04T10:24+00:00",
+   "resumen": "Venezuelan opposition leader Edmundo González Urrutia returned home on 3 December 2026 after 27 months in exile in Spain. He was welcomed by cheering supporters and Nobel Peace Prize laureate María Corina Machado.",
+   "texto": "Draped in a Venezuelan flag and accompanied by his wife, the 77-year-old former diplomat was greeted at Simón Bolívar International Airport, outside Caracas, by relatives and fellow opposition leader María Corina Machado, the Nobel Peace Prize laureate who returned from exile in October. Crowds surrounded the two opposition figures as they left the airport, chanting slogans, while a convoy of motorcycles escorted their vehicle towards the capital. González fled to Spain in September 2024 after Venezuelan authorities issued a warrant for his arrest following the disputed presidential election, which several countries recognised him as having won.\nHis return comes 11 months after Nicolás Maduro was captured in a US military operation and transferred to New York to face drug-related charges. Washington subsequently chose to work with Maduro's former deputy, Delcy Rodríguez, as Venezuela's interim leader. The opposition is now pushing for presidential elections in July 2027, in which Machado is expected to stand. Rodríguez has pledged to hold elections but has yet to announce a date. The release of political prisoners remains another key opposition demand, with more than 300 people still detained for political reasons, according to Venezuelan prisoners' rights organisation Foro Penal.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Euronews",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Exclusive: EU set to extend visa restrictions on Georgian officials until 2029",
+   "enlace": "https://www.euronews.com/2026/12/04/exclusive-eu-set-to-extend-visa-restrictions-on-georgian-officials-until-2029",
+   "publicada": "2026-12-04T10:07+00:00",
+   "vista": "2026-12-04T10:24+00:00",
+   "resumen": "The European Commission is preparing to prolong restrictions imposed over Tbilisi's violent crackdown on anti-government protests, Euronews has learned.",
+   "texto": "The European Commission is preparing to prolong restrictions imposed over Tbilisi's violent crackdown on anti-government protests, Euronews has learned.\nThe European Union is set to extend its suspension of visa-free travel for Georgian diplomats and government officials by two years, until 2029, Euronews has learned.\nThe European Commission is preparing a delegated act to extend the restrictions, which expire on March 6, 2027, for another 24 months.\nThe EU imposed the restrictions in March this year in response to Georgia's violent crackdown on mass protests triggered by the government's decision to freeze EU accession talks until 2028. Protesters, opposition politicians and journalists were subjected to ill-treatment.\n\"Work is underway to renew the diplomatic visa restrictions in January. It’s in the making,\" an EU official with direct knowledge of the matter told Euronews, speaking on condition of anonymity.\nIn its annual assessment of candidate countries last month, the Commission warned that Georgia remained on a collision course with the EU as democratic standards and fundamental rights continued to deteriorate.\nEU foreign policy chief Kaja Kallas said at the time that foreign ministers would hold a \"deep dive\" discussion in January on further measures against Tbilisi. She did not rule out sanctions, saying \"everything is on the table\".\n\"For us it is most important how we make the response so that we clearly indicate that we are supporting the Georgian people and their aspirations of being part of the European Union, but at the same time giving clear messages to the government that we are not supporting these kinds of policies,\" Kallas said.\nThe visa restrictions target holders of Georgian diplomatic, service and official passports. Ordinary Georgian citizens can still travel visa-free to the Schengen area for stays of up to 90 days in any 180-day period.\nAt the Euronews Enlargement Summit last month, Georgian Prime Minister Irakli Kobakhidze said his government remained committed to joining the EU, but refused to explain how he planned to restart accession talks or repeal two laws the bloc considers in breach of its core values.\nHungary and Slovakia previously blocked EU sanctions against Georgian officials responsible for the violent crackdown on peaceful protests in 2024, arguing that maintaining dialogue with Tbilisi was preferable to isolating the government.\nHungary's position may have shifted since Viktor Orbán lost power in April after 16 years in office. Slovakia, however, remains firmly opposed to sanctions and could be joined by Bulgaria.\nUnlike sanctions, which require unanimity among EU governments, decisions on visa policy require only a qualified majority.\nThe Commission can adopt the extension without prior approval from member states. The European Parliament and the Council have two months to object, but neither is expected to do so.\nEU officials could not wait for the Foreign Affairs Council meeting in late January, since the extension must be adopted two months before expiry, by 6 January 2027 at the latest.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Euronews",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Are Nvidia's AI chips still reaching China? What Jensen Huang's admission shows",
+   "enlace": "https://www.euronews.com/2026/12/04/are-nvidias-ai-chips-still-reaching-china-what-jensen-huangs-admission-shows",
+   "publicada": "2026-12-04T10:01+00:00",
+   "vista": "2026-12-04T10:24+00:00",
+   "resumen": "Nvidia CEO Jensen Huang's Senate testimony puts chip smuggling and remote access in the spotlight. Here is what to know about US export controls and China's access to the company's chips.",
+   "texto": "Nvidia CEO Jensen Huang's Senate testimony puts chip smuggling and remote access in the spotlight. Here is what to know about US export controls and China's access to the company's chips.\nNvidia's most powerful artificial intelligence (AI) chips are being smuggled abroad, chief executive Jensen Huang admitted on Thursday, as scrutiny grows over how China still gets top-end US computing hardware.\nThe United States is tightening its export controls on Nvidia's industry-leading chips. At the same time, China is developing its own alternatives to power its AI industry.\nWhy do Nvidia chips matter?\nNvidia designs graphics processing units (GPUs). These advanced chips were first made to handle 3D images in video games.\nThey can process huge amounts of digital data. This is why they are also used at scale to train and run AI tools.\nThe launch of ChatGPT in 2022 set off an investment rush, pushing Nvidia's market value to $5 trillion (€4.62 trillion). That figure has since dropped to $3.6 trillion (€3.33 trillion) after Huang's sex and security scandal.\nWashington bans the export of Nvidia's most powerful GPUs to China. It cites national security concerns, as advanced AI has military uses. The policy also helps the top US AI labs keep their global lead.\nWhat did Huang tell senators?\nBefore the scandal broke last month, Huang had lobbied US President Donald Trump to allow high-end chip sales to China. He warned that the restrictions were fuelling the rise of competitive homegrown alternatives.\nNow Washington is going in the other direction. It is tightening export controls to crack down on chip smuggling. It is also targeting a large grey market of Chinese companies that rent computing power from data centres in third countries, often in Southeast Asia.\n\"Regretfully, I do believe that computers are being smuggled with our chips in it,\" Huang told the Senate Banking Committee on Thursday.\nHe blamed a \"very complicated\" supply chain. Nvidia sells its chips to computer makers, he explained. These companies combine them with parts from other firms and then sell the machines to data centres or cloud providers.\n\"You sold out your country,\" one Democratic US Senator told the tech billionaire.\nIn his written statement to the committee, Huang addressed the diversion claims. \"It is my belief that NVIDIA has not sold restricted chips to any customer it believed was diverting or would divert chips to China,\" he wrote.\nHe also pointed to the limits of what one company can do. \"But I have come to recognise that no company alone can stop smuggling.\"\nHow do Chinese companies get the chips?\nRecent high-performing models from Chinese start-ups, including Moonshot AI, Z.ai and DeepSeek, have put more pressure on their US rivals.\nChinese vendors were \"still using cutting-edge Nvidia chips to train their models\" despite the export controls, Lian Jye Su, a chief analyst at Omdia, told AFP.\nLast year, tech outlet The Information reported that DeepSeek developed its new model using thousands of chips that were dismantled overseas and brought into China. DeepSeek did not respond to a request for comment at the time.\nSmuggling came into the spotlight after Huang's extramarital affair with Alice Huang. She is a former executive at Megaspeed, a Singapore-based client suspected of diverting restricted Nvidia chips to China.\nWashington has also moved to close a loophole that allowed Chinese companies to use Nvidia chips remotely. Before that, US export controls only restricted where a chip was shipped, not who used it.\nThis meant Nvidia GPUs could sit in Malaysia's Johor region, for example, \"in full compliance while a customer in Shenzhen logs in\", explained Stephen Wu, founder of the Carthage Capital investment fund.\nWhite House adviser Michael Kratsios said this summer that Moonshot AI had accessed high-end Nvidia chips in Thailand.\nCan Chinese chips fill the gap?\nThe new US restrictions have largely cut Chinese AI labs off from newer and more powerful chips. This casts a shadow over the country's booming AI industry.\n\"It's not very optimistic, but it's not yet depressed. Perhaps a more accurate description is worried,\" Bob Chen, a Shanghai-based venture capitalist, told AFP.\nHuawei is China's top Nvidia competitor, although it still lags behind the US giant. DeepSeek will reportedly train its next major AI model on Huawei chips.\nIn September, Huawei said its next-generation AI chip would be ready in the first quarter of 2027, three quarters earlier than planned.\n\"Nvidia chips still make top-level AI work faster and easier, but they are no longer the only path,\" said Poe Zhao, founder of analysis publication Hello China Tech.\nTo get more power from Chinese-made chips, AI companies need to use more of them, Wu said.\n\"They pay for it in power and cost — which they can afford, because Chinese electricity is cheap and the chips are state-subsidised.\"",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Euronews",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Popular wellness influencers spread nutrition misinformation on TikTok and Instagram, study finds",
+   "enlace": "https://www.euronews.com/2026/12/04/popular-wellness-influencers-spread-nutrition-misinformation-on-tiktok-and-instagram-study",
+   "publicada": "2026-12-04T10:00+00:00",
+   "vista": "2026-12-04T10:24+00:00",
+   "resumen": "Many content creators promoted supplements or other health products, often without disclosing whether these were paid advertisements.",
+   "texto": "Many content creators promoted supplements or other health products, often without disclosing whether these were paid advertisements.\nPopular wellness influencers are a “major source” of nutrition misinformation online, a new analysis has found.\nThe study, which was published in the journal JMIR Formative Research, focused on 100 influencers with over 100,000 followers on Instagram or TikTok. These content creators made more than 37,000 posts about nutrition over a yearlong period; researchers randomly chose 10 posts per influencer, analysing 1,000 posts in total.\nThe vast majority — 78.5% of the posts — contained nutrition misinformation, for example using terms like “toxic” and “poison” to suggest that certain foods were secretly dangerous or unhealthy. Another 16.8% of posts contained quality nutrition information, while 4.7% were neutral.\n“These content creators have considerable influence over how people understand nutrition and health, what they believe about food, and the dietary, and sometimes medical, choices they make as a result,” Danielle Shine, a dietitian and nutrition misinformation researcher at the University of Canberra in Australia, told Euronews.\nMisleading posts generally fell along five themes: fear-based messaging — including conspiracy theories and emotionally charged rhetoric — as well as black-and-white claims about nutrition, missing context, product promotion, and framing illness as a personal failure.\nCreators said things like “if you’re not reading ingredient labels you are choosing chronic disease,” while advocates for specific diets falsely claimed that “plants want to kill you” and “sugar is a drug”. Influencers also promoted apricot seeds as an alternative cancer treatment and suggested raw milk, which has not been pasteurised to kill harmful bacteria, could help children with autism.\nOnly 24 of the influencers were dietitians or had other verifiable nutrition qualifications. Twenty-nine identified as practitioners of “functional medicine,” an approach that prioritises addressing the “root cause” of disease over managing symptoms, but has become associated with unproven or alternative practices.\nInfluencer content often had a potential financial upside. Most creators promoted supplements, food-related products or books they had written, while others offered paid coaching, biohacking protocols or ran Amazon storefronts. They rarely disclosed promoted products as advertisements, potentially running afoul of regulators in the European Union, United Kingdom and United States.\nNotably, the analysis focused squarely on large influencers, and excluded brands or accounts that mostly shared recipes, cooking or fitness content. The data was collected from March 2024 to 2025, so some trends may have changed since then.\nDriving health decisions\nContent creators can have enormous sway over people’s health decisions. In 2022, a global survey found that 27% of Europeans are likely to consider an influencer’s endorsement when deciding whether to buy supplements or other health items.\nMore recently, in a survey of about 1,000 Austrians aged 15 to 25, more than half said they had ever bought something based on an influencer’s recommendation, including 31.2% who said they bought supplements.\nDoctors, dietitians and researchers have warned that consuming low-quality nutrition content online can translate to real-world health harms.\nFor example, a German study of supplements promoted on Instagram found that about two-thirds contained doses above national safety recommendations, without any mention of the risks. And in Italy, women who followed a nutrition influencer on Instagram were much more likely to report eating disorder symptoms than women who followed fitness or entertainment creators, another study found.\nThere's little research on what works against nutrition misinformation, but Shine is now running a study to test whether short videos that teach people about common red flags can help them learn to spot misinformation.\nPlatforms respond\nEuronews asked ByteDance, which owns TikTok, and Meta Platforms, which owns Instagram, Facebook and WhatsApp, about the findings and how they address nutrition misinformation on their platforms.\nA TikTok spokesperson noted that the study’s sample of 1,000 posts is just a small fraction of the videos posted on TikTok every day, meaning it is not representative of all nutrition content on the platform.\nTikTok’s community guidelines bar “harmful misinformation” about health. The company said it does not allow posts that discourage people from seeking medical care for life-threatening conditions or promote unproven treatments that may be fatal. Misinformation could cause moderate harm — such as false claims about how to treat colds or other non-life-threatening conditions — is allowed on the platform, but won’t appear on users’ For You Page, TikTok said.\nMeta said it removes content that promotes “harmful miracle cures for health issues,” such as treatments that have no legitimate health use and could contribute to serious injury or death. Generally, the platform said it removes misinformation or unverifiable rumours that are likely to directly contribute to or risk imminent physical harm.\nThe researchers called for stronger consumer protections and more transparency and accountability for online platforms that feature nutrition misinformation.\n“When accounts with that level of reach are sharing misinformation, the potential consequences for public health shouldn’t be dismissed,” Shine said.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Euronews",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "EU security advisor: shooting down Russian missiles is 'necessary'",
+   "enlace": "https://www.euronews.com/video/2026/12/04/eu-security-advisor-shooting-down-russian-missiles-is-necessary",
+   "publicada": "2026-12-04T09:38+00:00",
+   "vista": "2026-12-04T10:24+00:00",
+   "resumen": "Poland wants NATO to shoot down Russian missiles over Ukraine before they reach Polish airspace.",
+   "texto": "Poland wants NATO to shoot down Russian missiles over Ukraine before they reach Polish airspace. The move could deepen NATO’s involvement in the war, and risk a direct clash with Moscow. We speak to Jacek Siewiera, Poland’s former national security chief and now a security adviser to European Commission President Ursula von der Leyen, about what this could mean for Europe’s security.\nSiewiera argues that intercepting Russian missiles over Ukrainian territory at Kyiv’s request would be a \"defensive and necessary step\". US Secretary of State Marco Rubio supports the idea, but not all NATO members are in agreement. Siewiera says NATO countries need to find \"consensus\" to effectively counter \"sabotage, aggression [and] provocations\".\nHe says Poland and the Baltic states are exposed to Russian air strikes, but that currently not all NATO nations support shooting down missiles. Allies have been donating anti-air munitions and missiles to Ukraine's war effort. Siewiera says therefore that allies need to pay attention to their munitions stockpiles, and improve pilot anti-air training.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Euronews",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "These hotels are taking bathroom luxury to another level with spectacular bathtubs",
+   "enlace": "https://www.euronews.com/2026/12/04/these-hotels-are-taking-bathroom-luxury-to-another-level-with-spectacular-bathtubs",
+   "publicada": "2026-12-04T09:23+00:00",
+   "vista": "2026-12-04T10:24+00:00",
+   "resumen": "Whether you prefer a city skyline, a tropical bay or a carefully designed wellness retreat, these hotels have turned bathing into an experience in its own right.",
+   "texto": "Whether you prefer a city skyline, a tropical bay or a carefully designed wellness retreat, these hotels have turned bathing into an experience in its own right.\nForget the standard hotel bathroom – some properties are turning the humble bathtub into a centrepiece, whether through unusual materials, spectacular architecture or views that are worth lingering over.\nFrom a cork tub designed to keep water warm for longer to a hot tub overlooking one of Dubai’s most recognisable sights, these are some of the world’s most extraordinary places to take a soak.\nNobu Hotel Barcelona\nSelect northeast-facing suites at Nobu Hotel Barcelona bring a Japanese-inspired bathing ritual to the heart of the city.\nTheir cedarwood, onsen-style tubs offer a place to unwind while taking in views across Barcelona’s golden rooftops towards the soaring towers of the Sagrada Família.\nIbiza Gran Hotel\nThe 160m² Gran Suite Isla Blanca at Ibiza Gran Hotel offers an understated approach to luxury, with a spacious bathtub providing a quiet spot to switch off after a day exploring the often hectic island.\nSet within the penthouse accommodation, it comes with views across Ibiza’s historic fortified old town, where the stone walls and rooftops create a striking backdrop.\nShangri-La The Shard\nThe London Suite at Shangri-La The Shard puts the city centre stage, with a deep bathtub set within a marble-clad bathroom high above the capital.\nSoaking here comes with sweeping views across the River Thames, taking in landmarks including Tower Bridge and the Tower of London. It’ll make you feel right in the centre of the city, but a world away from the chaos below.\nME London\nAcross the River Thames, at ME London, the bathtub is part of a wider wellness experience.\nThe hotel’s Recovery Lab package transforms a suite into a private retreat from the city, starting with a long soak to unwind before guests move on to FOREO’s red-light therapy technology.\nThe idea is to create a more complete wind-down ritual, without having to leave the room.\nZEM Wellness Clinic Altea\nAt this five-star hotel and wellness clinic in Spain, even the choice of bathtub is designed with wellbeing in mind.\nThe Feng Shui Room features a freestanding tub made from cork, using the material’s natural insulating properties to keep the water warm for longer.\nIt means guests can settle in for a more leisurely soak, with the unusual design adding a natural and restorative touch to the experience.\nCOMO Point Yamu\nAt COMO Point Yamu in Thailand, the bathtub in the Phang Nga Suite is positioned to make the most of its spectacular coastal setting.\nGuests can unwind in the bath while looking out across Phuket’s Phang Nga Bay, where dramatic limestone karsts rise out of the water, creating one of the region’s most recognisable landscapes.\nJumeirah Marsa Al Arab\nThe Jumeirah Marsa Al Arab takes its design cues from the world of superyachts, and the Presidential Suite is particularly impressive, not least because of its marble bathroom, which makes a statement of its own.\nAn oversized hot tub sits beneath a striking chandelier, while floor-to-ceiling windows look out across the Gulf towards the iconic Burj Al Arab. It’s a setting that makes the most of the hotel’s waterfront location, with Dubai’s famous skyline stretching out beyond.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Euronews",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "\"You sold out your country\": Senator confronts Nvidia's Jensen Huang",
+   "enlace": "https://www.euronews.com/video/2026/12/04/you-sold-out-your-country-senator-confronts-nvidias-jensen-huang",
+   "publicada": "2026-12-04T06:31+00:00",
+   "vista": "2026-12-04T10:24+00:00",
+   "resumen": "Nvidia CEO Jensen Huang faced tough questioning from US senators over the company's links to China, allegations of espionage and the smuggling of advanced AI chips.",
+   "texto": "Nvidia CEO Jensen Huang faced a grilling from US senators on Thursday over the company's links to China, allegations of espionage and concerns that advanced AI chips are being smuggled abroad.\nDuring his testimony before the Senate Banking Committee in Washington, Huang denied sharing sensitive or confidential information with Alice Huang, who has been linked to an alleged espionage scandal.\n\"I never provided sensitive or confidential information to her. During my interactions with Alice Huang, I did not believe she was a Chinese intelligence asset or a spy. And I never received a defensive intelligence briefing about her from the US government,\" Huang said.\nHuang also acknowledged that computers containing Nvidia chips were being smuggled abroad, while stressing the complexity of the company's international supply chain.\nDemocratic Senator Ruben Gallego of Arizona challenged Huang over the company's commercial interests, accusing Nvidia of prioritising its share price over US national security. \"I think you sold out your country. You sold us out just to keep that stock market high,\" Gallego said.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Los guardias civiles no descartan acciones legales contra Marlaska por poner \"en duda\" a la UCO: \"Sus palabras son deleznables\"",
+   "enlace": "https://www.20minutos.es/nacional/los-guardias-civiles-no-descartan-acciones-legales-contra-marlaska-por-poner-duda-uco-sus-palabras-son-deleznables_7069683_0.html",
+   "publicada": "2026-12-04T10:14+00:00",
+   "vista": "2026-12-04T10:24+00:00",
+   "resumen": "\"Nuestros servicios jurídicos están estudiando esas declaraciones\", afirma la portavoz de JUCIL, Mila Cívico.",
+   "texto": "El ministro del Interior, Fernando Grande-Marlaska , ha provocado un enorme malestar e indignación en la Guardia Civil por \"sembrar dudas\" sobre la profesionalidad de la Unidad Central Operativa (UCO). Así lo traslada Mila Cívico, portavoz de la asociación de guardias civiles JUCIL, que no descarta emprender acciones legales contra el ministro. \"Nuestros servicios jurídicos están estudiando esas declaraciones y es algo que nos estamos planteando. Es deleznable que un ministro siembre dudas sobre la profesionalidad de una unidad de élite de la Guardia Civil que siempre se ha caracterizado por su rigurosidad, independencia e imparcialidad política a la hora de realizar sus investigaciones\", afirma. En líneas similares se ha expresado la asociación de guardias civiles AUGC: \"Nos parece muy grave que el ministro del Interior siembre sospechas sobre la UCO. La Ley de Enjuiciamiento Criminal obliga a la Policía Judicial a dar cuenta inmediata al juez o al fiscal, y nunca puede dejar pasar más de 24 horas sin informarles. Un ministro que es magistrado lo sabe mejor que nadie . Si insinúa que la UCO va por libre, no duda de la UCO, duda de la ley\". Marlaska cuestionó este jueves la independencia de la UCO a la hora de realizar el informe en el que sugiere que Pedro Sánchez tuvo un \"papel relevante y de responsabilidad\" en la trama del caso Leire Díez. \"Espero que esa investigación, desde el principio, haya sido dirigida bien por la Fiscalía, bien por la Autoridad Judicial y, evidentemente, no con carácter autónomo por, en este caso, la UCO\", dijo el titular de Interior, dejando así entrever que los agentes de la Guardia Civil podrían haber actuado por libre, sin la tutela de un juez. Las asociaciones profesionales de guardias civiles entienden esas palabras como un ataque directo al trabajo de la UCO y han cargado duramente contra el ministro. \"Los informes están en un juzgado y es el juez quien decide qué valor tienen . Si alguien cree que hubo irregularidades, que vaya al juzgado y lo demuestre, pero no se puede lanzar la sospecha desde un despacho sin aportar una sola prueba\", indica AUGC. \"Es lamentable que un ministro que está en funciones porque está a punto de marcharse, en lugar de irse en paz, lo haga dejando estas sombras sobre el trabajo de la UCO en lugar de defender su profesionalidad\", apunta la portavoz de JUCIL. \"Durante estos ocho años nunca ha respaldado a la Guardia Civil como ministro , sino todo lo contrario, y ya no recuerdo el número de veces que hemos pedido su dimisión como ministro. Ahora solo esperamos que se vaya cuanto antes\", añade.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "El Kremlin acusa a Europa de planear \"una guerra nuclear\" y de intentar que Rusia pierda Kaliningrado y la región de Crimea",
+   "enlace": "https://www.20minutos.es/internacional/kremlin-acusa-europa-planear-una-guerra-nuclear-querer-hacer-perder-kaliningrado-crimea-rusia_7069681_0.html",
+   "publicada": "2026-12-04T09:56+00:00",
+   "vista": "2026-12-04T10:24+00:00",
+   "resumen": "El portavoz de la Presidencia rusa, Dmitri Peskov, convoca a los embajadores de Francia y Reino Unido por la filtración de una supuesta conversación en la que \"se afirma explícitamente\" la intención de atacar.",
+   "texto": "El Kremlin ha acusado este jueves a Europa de preparar \"una guerra nuclear\" y de querer \"prolongar los combates en Ucrania \" hasta 2029 para preparar un hipotético enfrentamiento con Moscú. El portavoz de la Presidencia rusa, Dmitri Peskov , ha asegurado que estas intenciones se desprenden de una supuesta conversación entre el presidente francés, Emmanuel Macron, y el primer ministro británico, Andy Burnham , filtrada en la prensa rusa, en la que, según el portavoz, conversaban acerca de \"hacer perder Kaliningrado y Crimea\" a Rusia. \"Hemos tomado nota de este informe, que es muy controvertido, y lo hemos examinado con mucha atención. Claramente, exige una respuesta de Londres y París \", ha afirmado Peskov durante una rueda de prensa. El portavoz ha defendido que Moscú no duda de la veracidad de la transcripción porque conoce \"muy bien la mentalidad\" de ambos dirigentes y de las élites europeas. Según su interpretación, la conversación demostraría que Macron y Burnham están planeando \"en la práctica, una guerra nuclear con Rusia\" . Peskov ha acusado a ambos líderes de pretender prolongar los combates en Ucrania mientras crean la apariencia de que están interesados en las negociaciones de paz. \"No estoy ofreciendo aquí ninguna interpretación. Esto se afirma explícitamente en la propia transcripción , que hemos leído con tanta atención\", ha asegurado el portavoz, quien ha añadido que ni el presidente francés ni el primer ministro británico quieren la paz antes de 2029, sino \" aprovechar ese tiempo para prepararse y provocar una guerra\". La supuesta conversación habría tenido lugar el pasado 16 de octubre, según medios y blogueros rusos, y en ella ambos dirigentes habrían estudiado la posibilidad de arrebatar Crimea y Kaliningrado a Rusia, así como de privar al país de su acceso al mar Mediterráneo. Peskov ha afirmado que esos planes serían comparables a un ataque \"contra toda la costa rusa en el mar Negro\". Rusia responderá \"firmemente\" Ante esta situación, el Ministerio de Exteriores ruso ha convocado este jueves a los embajadores de Francia y Reino Unido para trasladarles su protesta por el contenido de la conversación. \"El motivo es el contenido de la conversación entre Macron y Burnham\", ha señalado María Zajárova , portavoz de la diplomacia rusa, a la prensa local. En la misma línea, el Ministerio de Defensa ruso ha denunciado que el servicio de inteligencia británico MI6 estaría detrás de los planes para dificultar el acceso de Rusia al mar Báltico. El departamento ha advertido de que responderá \"firmemente\" para garantizar la navegación rusa en esas aguas y preservar la integridad territorial de la Federación Rusa. El exprimer ministro ruso y antiguo oficial de los servicios secretos Serguéi Stepashin ha abogado por convocar una reunión urgente del Consejo de Seguridad de Naciones Unidas si Francia y el Reino Unido confirman que la conversación tuvo realmente lugar.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "The Objective",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "La Guardia Civil desarticula una red de estafa en la venta de cachorros por internet",
+   "enlace": "https://theobjective.com/sociedad/suceso/2026-12-04/guardia-civil-red-estafa-venta-cachorros/",
+   "publicada": "2026-12-04T10:24+00:00",
+   "vista": "2026-12-04T10:24+00:00",
+   "resumen": "La Guardia Civil ha desarticulado una organización criminal dedicada a la falsa venta de cachorros por internet tras una investigación en la que ha colaborado el […]",
+   "texto": "La Guardia Civil ha desarticulado una organización criminal dedicada a la falsa venta de cachorros por internet tras una investigación en la que ha colaborado el Equipo de Policía Judicial de Haro . Tal y como ha informado el Instituto Armado, la operación, bajo el nombre SWEETDOG , se ha realizado en colaboración con el Equipo del SEPRONA de Alicante . A través de ella, se han esclarecido varios delitos de estafa, de blanqueo de capitales y de pertenencia a organización criminal, se ha identificado a doce víctimas y se ha investigado a diez presuntos autores, que habrían causado un perjuicio económico de 16.000 euros . La investigación se inició tras la denuncia telemática de una persona que había intentado adquirir un cachorro de raza Boxer anunciado en una página web de venta . Tras efectuar un primer pago en concepto de reserva, los supuestos vendedores comenzaron a reclamar nuevas cantidades por gastos de transporte, seguros y jaulas . Como no recibía el animal, y le seguían solicitando nuevos pagos por gastos de envío y gastos veterinarios, el comprador presentó denuncia . El estafador de Tinder suma cinco años y ocho meses más de cárcel al defraudar 71.000 euros THE OBJECTIVE El análisis de la página web, de las comunicaciones con las víctimas y de los medios de pago permitió a los investigadores detectar numerosas páginas utilizadas con un modus operandi similar, así como relacionarlas con un total de 12 personas perjudicadas, residentes en Madrid, Valencia, Barcelona y Oviedo , además de Ciudad Real, Málaga, Cantabria y Albacete. Algunas víctimas ya habían denunciado los hechos ante otros cuerpos policiales o de manera presencial ante la Guardia Civil, mientras que otras fueron localizadas durante la investigación y, tras ser informadas de la falsedad en la venta, formalizaron denuncias en la Sede Electrónica . Destruidas 1.089 armas de los depósitos de la Guardia Civil en Valladolid THE OBJECTIVE Todos los hechos relacionados fueron centralizados en las diligencias instruidas por la CiberComandancia, permitiendo establecer las conexiones entre víctimas, páginas web, operaciones y personas investigadas, obteniendo múltiples indicios de la existencia de una operativa organizada para la comisión de las estafas y el posterior blanqueo de fondos . Las pesquisas sobre los movimientos bancarios y la administración de las páginas web permitieron identificar a un total de 10 presuntos autores, con domicilios en las provincias de Alicante, Córdoba, Zaragoza, Málaga, Valladolid, Madrid, Guipúzcoa y la provincia Castellón . El Seprona interviene una colección de piezas de marfil sin acreditar su procedencia legal THE OBJECTIVE Asimismo, fueron identificados tres dominios web utilizados para difundir los anuncios fraudulentos, procediéndose a su bloqueo para evitar que pudieran captar a nuevas víctimas . En el desarrollo de la investigación participaron además de la CiberComandancia y el SEPRONA de Alicante: el Puesto de Montoro (Córdoba), los Equipos de Zaragoza y Valladolid, el Puesto de Bilbao, el Puesto de San Mateo (Castellón) y Policía Judicial de Haro . Como resultado de la investigación, la CiberComandancia ha esclarecido doce delitos de estafa, blanqueo de capitales y pertenencia a organización criminal, poniendo las diligencias practicadas a disposición de la autoridad judicial competente de Villajoyosa (Alicante), desde donde se coordinaba la actividad delictiva . Para prevenir este tipo de fraudes, Guardia Civil recomienda usar plataformas certificadas y verificar su autenticidad; desconfiar de ofertas excesivamente baratas; y verificar la autenticidad de los anuncios y las fotos; evitar pagos fuera de los canales oficiales; y guardar justificantes de pago y mensajes .",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Europa Press",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Torró coordinará la gestora del PSOE presidida por Armengol, con representantes de todas las federaciones",
+   "enlace": "https://www.europapress.es/nacional/noticia-torro-coordinara-gestora-psoe-presidida-armengol-representantes-todas-federaciones-20261204112117.html",
+   "publicada": "2026-12-04T10:21+00:00",
+   "vista": "2026-12-04T10:24+00:00",
+   "resumen": "La secretaria de Organización del PSOE, Rebeca Torró, será la coordinadora de la gestora del partido presidida por la presidenta del Congreso, Francina Armegol, cuya composición estará formada por representantes de todas las federaciones, según han trasladado este viernes desde Ferraz.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: Forbidden for url: https://www.europapress.es/nacional/noticia-torro-coordinara-gestora-psoe-presidida-armengol-representantes-todas"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Espanha: PP diz que vai apressar o processo e que \"provavelmente\" já em janeiro haverá um novo Governo",
+   "enlace": "https://cnnportugal.iol.pt/espanha-2026/espana/espanha-pp-diz-que-vai-apressar-o-processo-e-que-provavelmente-ja-em-janeiro-havera-um-novo-governo/20261204/6b1292b40cf29f111c0f5b62",
+   "publicada": "2026-12-04T10:15+00:00",
+   "vista": "2026-12-04T10:24+00:00",
+   "resumen": "A garantia foi dada pela porta-voz parlamentar do PP, Ester Mu&#xf1;oz",
+   "texto": "A garantia foi dada pela porta-voz parlamentar do PP, Ester Muñoz\nA porta-voz parlamentar do PP, Ester Muñoz, garantiu esta sexta-feira que vão \"apressar o processo o mais possível\" nas negociações com o Vox e afirmou que \"provavelmente já em janeiro haverá um Governo\".\nMuñoz destacou, numa entrevista à Antena 3, o resultado \"contundente e inapelável\" das eleições gerais de domingo, que conferiram à aliança entre o PP e o Vox a maioria absoluta.\n\"Quase 14 milhões de espanhóis votaram num governo liderado pelo Partido Popular e, provavelmente, em conjunto com o Vox, e vamos concretizá-lo o mais rapidamente possível\", afirmou.\nPrecisou que \"os prazos são os que são\" e passam, em primeiro lugar, pela constituição das Cortes a 23 de dezembro, seguida das consultas do rei aos grupos parlamentares e da sessão plenária de investidura, tudo isto com as festas de Natal \"no meio\".\n\"Não sei em que data concreta, porque ainda não é possível saber, mas provavelmente em janeiro já haverá governo\", afirmou, tendo depois insistido que \"os espanhóis que votaram num governo do Partido Popular, um governo de esperança e de alternativa neste país, vão tê-lo o mais rapidamente possível\".",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "PS pede apreciação do decreto-lei do Sistema Nacional de Ciência",
+   "enlace": "https://www.noticiasaominuto.com/politica/3093887/ps-pede-apreciacao-do-decreto-lei-do-sistema-nacional-de-ciencia#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-03T11:48+00:00",
+   "vista": "2026-12-04T10:24+00:00",
+   "resumen": "",
+   "texto": "O PS pediu hoje a apreciação parlamentar do decreto-lei do regime jurídico do Sistema Nacional de Ciência, Tecnologia e Inovação que, segundo os socialistas, vai criar instabilidade no financiamento das entidades que se dedicam à investigação.\nO decreto \"retira da lei a estabilidade que as instituições precisam para planear e manter\" quem lá trabalha e \"torna mais fácil interromper o financiamento já atribuído\", lê-se no pedido feito pelo grupo parlamentar do PS.\nA apreciação parlamentar permite ao Parlamento fiscalizar um decreto-lei já publicado, podendo alterá-lo ou fazer cessar a sua vigência.\nNo texto, os socialistas sublinham que o diploma entra em vigor num ano em que o financiamento da ciência diminuiu – a dotação no \"Orçamento do Estado de 2027 da Fundação para a Ciência e a Tecnologia que transita para a AI2 [Agência para a Investigação e Inovação], E. P. E., desce 23,3 %, para 547,7 milhões de euros, e a parte financiada por receitas de impostos perde 20,4 milhões de euros\".\nEm simultâneo, alegam ainda, o Governo optou por \"não abrir\" a segunda edição do FCT-Tenure, que \"previa mais 400 lugares de carreira\", deixando ainda \"de assegurar novos financiamentos no programa Aliança Ciência\", mecanismo de apoio público à contratação de investigadores doutorados.\nEm 13 de outubro, numa reunião do grupo parlamentar do PS com representantes dos Laboratórios Colaborativos (CoLAB) e Centros de Tecnologia e Inovação (CTI), o líder do partido fez a defesa dos centros de ciência e tecnologia e recordou o tempo em que dirigiu, durante quatro anos uma cooperativa de desenvolvimento regional.\nJosé Luís Carneiro apontou que um dos principais problemas - financiamento - ainda hoje se mantém: \"A interrupção do financiamento destas estruturas deita por terra, por vezes, anos e anos de esforços. Tem de se encontrar um mecanismo de financiamento que garanta, mesmo na transição de ciclos de fundos europeus, uma base de continuidade que garanta que há uma estrutura mínima que se mantém.\"\nLeia Também: Secretário do Comércio ouvido no Congresso em 17 de dezembro sobre Nvidia",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "UE vai destinar 175 milhões de euros em ajuda humanitária à Síria em 2027",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3093884/ue-vai-destinar-175-milhoes-de-euros-em-ajuda-humanitaria-a-siria-em-2027#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-03T11:46+00:00",
+   "vista": "2026-12-04T10:24+00:00",
+   "resumen": "",
+   "texto": "A União Europeia (UE) vai destinar no próximo ano 175 milhões de euros em ajuda humanitária à Síria, respondendo às necessidades urgentes das pessoas vulneráveis que sofrem ao longo dos anos de conflito, deslocação e deterioração dos serviços essenciais.\nDe acordo com um comunicado da Comissão Europeia, o financiamento apoiará a assistência em domínios como a saúde, o apoio alimentar e nutricional, a proteção contra a violência, o acesso a água potável, o saneamento e a higiene, os abrigos de emergência, bem como a educação em situações de emergência através dos parceiros humanitários no terreno.\nO financiamento apoiará igualmente a preparação para catástrofes.\nSegundo dados de Bruxelas, em 2026, 15,6 milhões de pessoas na Síria necessitaram de ajuda humanitária.\nA Síria atravessou uma guerra civil entre 2011, na sequência dos protestos da 'Primavera Árabe', e 2024, quando caiu o regime de Bashar-al-Assad, que pôs fim a mais de 50 anos de ditadura da família do ditador.\nLeia Também: Síria reabre a sua embaixada em Ancara quinze anos depois",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Diana Gomes acredita no apuramento de Portugal: \"Está ao nosso alcance\"",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3093864/mundial-feminino-diana-gomes-sente-qualificacao-ao-alcance-de-portugal-e-promete-melhorar#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-03T11:45+00:00",
+   "vista": "2026-12-04T10:24+00:00",
+   "resumen": "",
+   "texto": "A defesa Diana Gomes assumiu hoje sentir que a qualificação para o Mundial2027 de futebol está \"ao alcance\" de Portugal, apesar da derrota perante a Islândia na primeira mão do play-off, prometendo \"melhorar\" para 'virar' a eliminatória.\nA internacional portuguesa mostrou-se determinada em ultrapassar a deceção pela derrota averbada na primeira mão (2-1, em Guimarães), e quer \"aperfeiçoar\" processos e alcançar a vitória necessária para lutar pelo apuramento para o campeonato do mundo.\n\"As sensações com que ficámos do último jogo são que está ao nosso alcance, apesar da derrota. Temos estes dias para melhorar o que não fizemos tão bem, mas é para isso que aqui estamos, o que vamos fazer é melhorar, corrigir as coisas que não fizemos tão bem para aperfeiçoarmos no próximo jogo e darmos uma resposta melhor, para conseguirmos a vitória e passarmos para o Mundial\", transmitiu, ao projetar o encontro de sábado, marcado para as 14:00, na última ronda de imprensa realizada na Cidade do Futebol, em Oeiras, antes da partida rumo a Reiquejavique, capital islandesa.\nDiana Gomes reconheceu a dificuldade da missão que implica derrotar a Islândia, que se encontra em vantagem para a segunda mão, mas, apesar da valia do opositor, mantém a confiança de que o apuramento será ainda possível.\n\"Apesar da derrota, estamos confiantes. O grupo está unido e com sensações boas do último jogo. Há que corrigir o que não fizemos tão bem para darmos uma melhor resposta no próximo jogo e conseguirmos a vitória\", afirmou, esperançosa.\nA defensora lusa, que na terça-feira, na partida referente à primeira mão do 'play-off' cumpriu a 70.ª internacionalização AA e, em simultâneo, a 120.ª no acumulado de todas as seleções nacionais incluindo escalões jovens, deixou a receita para a reviravolta e o tão desejado apuramento português.\n\"É termos as nossas oportunidades e concretizarmos, sermos mais eficazes no último terço. Acho que foi isso que nos faltou e vamos conseguir no próximo jogo\", antecipou, em jeito de promessa.\nConfiante de que o apuramento para o Mundial2027 será ainda possível, a defensora de 28 anos, que representa o Benfica, apelou, por isso, ao apoio do público nacional.\n\"Diria para não desistirem e apoiarem-nos, pois não há ninguém que queira mais isto que nós\", garantiu.\nO treino desta quinta-feira, o último em solo nacional antes de a comitiva portuguesa seguir viagem rumo à Islândia em voo marcado para as 13:45 no aeroporto Humberto Delgado, em Lisboa, contou com 24 futebolistas a trabalhar sem limitações, lote no qual voltou a incluir-se a médio Francisca Nazareth, que foi reintegrada na véspera após ter recuperado de uma lesão no reto femoral da coxa direita que contraiu no início de novembro.\nEm sentido oposto, a atacante Jéssica Silva sentiu uma dor ligeira no início da sessão e realizou trabalho específico de forma preventiva, mantendo-se previsivelmente apta para o jogo.\nA equipa das 'quinas' volta a defrontar a Islândia, em Reiquiavique, no sábado, a partir das 14:00, em jogo da segunda mão do play-off, cujos sete vencedores com melhor ranking europeu avançam diretamente para o Mundial2027, enquanto a seleção pior classificada é relegada para um play-off intercontinental.\nPortugal, que se estreou em Mundiais em 2023 e esteve presente nos últimos três Europeus, é 18.º no ranking europeu, superando apenas Escócia (19.ª), País de Gales (20.º) e Finlândia (21.ª), entre as 16 seleções presentes neste play-off.\nA 10.ª edição do Campeonato do Mundo feminino vai ser disputada no Brasil, entre 24 de junho e 25 de julho de 2027.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Cristina \"triste\" com caso de Ruth Marlene. \"Só quero que fique bem\"",
+   "enlace": "https://www.noticiasaominuto.com/fama/3093881/cristina-triste-com-caso-de-ruth-marlene-so-quero-que-fique-bem#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-03T11:43+00:00",
+   "vista": "2026-12-04T10:24+00:00",
+   "resumen": "",
+   "texto": "O caso de Ruth Marlene foi tema de conversa no \"Dois às 10\" e Cristina Ferreira - que já está de volta ao trabalho depois de ter estado de férias com o namorado, João Monteiro - fez questão de se manifestar.\n\"Isto deixa-me muito triste. Gosto muito da Ruth, gosto mesmo muito da Ruth, e ela já esteve presente em vários momentos da minha vida. Isto não é de agora. Há muitos anos que se fala muito de alguma depressão por parte da Ruth e tudo isso. E agora mete-se ao barulho a CPCJ, as filhas, e que se anda a analisar se ela tem capacidade para cuidar delas ou não. A mãe, que sempre foi a agente, que já não está [por trás da carreira dela] e que há aqui mudanças da Ruth\", começou por introduzir a apresentadora.\n\"Só quero que a Ruth fique bem e é este o meu comentário\", afirmou de seguida, mostrando-se solidária com a cantora.\nNo decorrer da conversa, depois de o agente da artista ter dito à Nova Gente que Ruth Marlene está a recuperar, Cláudio Ramos mencionou que o agente também confirmou as mesmas informações ao \"Dois às 10\".\nO agente assume que \"ela a nível psicológico não está bem\" e que \"tanto ela como as filhas estão a ser acompanhadas\", comentaram ainda no decorrer do programa.\n\"Tenho medo é das pessoas que não querem ser tratadas e que não assumem que têm algum problema e que não vão ser acompanhadas\", reagiu a comentadora Cinha Jardim, que realçou a sua \"admiração\" pela cantora por ter procurado ajuda, confessando que também já \"teve uma depressão\".\nPor sua vez, Cristina Ferreira recordou também no decorrer da conversa que Ruth Marlene já passou por outros períodos difíceis.\n\"Não se esqueçam que houve uma fase muito dramática para a Ruth quando se falava da operação dela ao nariz, quando toda a gente foi dar uma opinião e dizer o pior. Ninguém tem noção do impacto que um comentário às vezes tem na vida das pessoas. Por isso é que quando não se tem nada de bom para acrescentar mais vale calar-se\", disse a apresentadora.\n\"Isso é que é ser boa pessoa. Quando temos alguma coisa [a dizer], ou manda-se uma mensagem privada - quando se tem algum nível de afetividade e intimidade - ou até se pode falar no café com os amigos, mas não se vai lá escrever nem se vai lá publicar coisas que possam magoar as pessoas. Coisas que possam magoar as pessoas não é de gente com bom coração\", refletiu ainda.\nCláudio Ramos frisou que a mãe da cantora deixou de acompanhá-la nos concertos, mas não saiu da vida da cantora. E notou também que quando é apresentada uma queixa na CPCJ as autoridades competentes têm de atuar, mas o fim não é sempre o mesmo.\nVeja aqui tudo o que foi dito sobre o caso de Ruth Marlene.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Requisito de fundos adicionais do Montepio mantém-se em 2,85%",
+   "enlace": "https://www.noticiasaominuto.com/economia/3093879/requisito-de-fundos-adicionais-do-montepio-mantem-se-em-2-85#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-03T11:42+00:00",
+   "vista": "2026-12-04T10:24+00:00",
+   "resumen": "",
+   "texto": "O requisito de fundos próprios adicionais de Pilar 2 aplicável (P2R) ao Banco Montepio, em base consolidada, manter-se-á em 2,85% a partir de 01 de janeiro de 2027, informou hoje a instituição bancária.\nNum comunicado enviado à Comissão do Mercado de Valores Mobiliários (CMVM), o Montepio informa ter sido esta a decisão do Banco de Portugal (BdP), enquanto autoridade competente responsável pela sua supervisão em base consolidada, relativamente ao processo anual de análise e avaliação pelo supervisor (Supervisory Review and Evaluation Process, \"SREP\").\nNos termos do n.º 10 do artigo 116.º-D do Regime Geral das Instituições de Crédito e Sociedades Financeiras, o P2R deverá ser cumprido com pelo menos 56,25% de fundos próprios principais de nível 1 e 75% de fundos próprios de nível 1.\nConsiderando o requisito mínimo de fundos próprios de Pilar 1, o P2R e o requisito combinado de reservas de fundos próprios (CBR) calculado por referência a 30 de setembro de 2026, o Banco Montepio detalha que os requisitos prudenciais de fundos próprios e os rácios do banco, em base consolidada, são de 15,7% no caso do CET1 e do Tier 1 e de 18,5% no Capital Total.\nSegundo salienta, nos três casos os rácios situam-se acima dos correspondentes requisitos prudenciais, \"evidenciando uma sólida posição de solvabilidade e uma elevada capacidade de absorção de choques, em linha com o objetivo de manter uma estrutura de capital robusta e sustentável\".\nLeia Também: Montepio chega a acordo com sindicatos para atualizar salários e pensões",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Bronca em Inglaterra. Pro Ref admite erro com Gyokeres no Arsenal-City",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3093867/bronca-em-inglaterra-pro-ref-admite-erro-com-gyokeres-no-arsenal-city#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-03T11:42+00:00",
+   "vista": "2026-12-04T10:24+00:00",
+   "resumen": "",
+   "texto": "A Pro Ref, entidade que regula a arbitragem na Premier League, admitiu que deveria ter sido recomendada a revisão de um lance de penálti nos instantes finais da partida entre Arsenal e Manchester City (2-2), disputada no último domingo, que poderia ter dado a vitória aos visitantes, adianta a BBC esta quinta-feira.\nDe acordo com a estação britânica, a Pro Ref referiu, na mesma missiva, que, apesar de a decisão ser subjetiva, o videoárbitro Darren England deveria ter alertado o árbitro John Brooks para o lance polémico, ocorrido ao sexto minuto de compensação. Na sequência de um cabeceamento de Josko Gvardiol, a bola embateu nas mãos de Viktor Gyokeres.\nNo entanto, não foi isso que sucedeu no Emirates, com Brooks a mandar seguir jogo, depois de England ter analisado as imagens e considerado que Gyokeres tinha os braços em \"posição natural\" - o que desde logo levantou muitas dúvidas, uma vez que o ex-Sporting estava com os cotovelos abertos e levantados, quase como se estivesse a fazer uma manchete no voleibol.\nA BBC refere que os detalhes da carta enviada ao Manchester City ainda não são conhecidos, mas o lance está a ser encarado como um \"erro claro\".\nConcluídas as primeiras 12 jornadas da Premier League, já foram registados sete erros protagonizados pelo VAR.\nCity pediu explicações\nO lance, claro está, deu muito que falar em Inglaterra e o Manchester City não perdeu tempo em pedir explicações públicas. Em forma de comunicado emitido através das plataformas oficiais, os cityzens mostraram-se \"muito desapontados com várias decisões tomadas pelos árbitros\", durante a partida, nomeadamente com o eventual penálti.\nNesse sentido, o City também fez saber que irá enviar uma carta às autoridades competentes exigindo \"uma total explicação\" do que se passou.\nNa zona de entrevistas rápidas da estação televisiva britânica Viaplay, o treinador italiano Enzo Maresca foi igualmente corrosivo: \"Nem sequer vou comentar. É um penálti claro, é muito fácil de se ver. O árbitro disse-me que era uma posição natural. É uma posição natural para um guarda-redes, talvez\".\nNeville classificou decisão como \"chocante\"\nNa antena da Sky Sports, o lance de Gyokeres também foi alvo de um longo debate, com Gary Neville, antigo jogador do Manchester United, a classificar a decisão como \"chocante\".\n\"Não, os braços não estão numa posição natural. É uma decisão chocante. Olhem para as mãos de Gyokeres. É um penálti óbvio\", exclamou Neville.\n\"Os braços dele parecem os de um guarda-redes. Ele usa os braços para bloquear o lance. Por que é que os braços dele estão ali? Quanto mais vemos, mais óbvio fica. Foi um grande jogo, mas as palavras do VAR sobre os braços estarem numa posição natural não estão corretas. Ele olhou para aquilo e só quis o empate\", acrescentou, recolhendo a concordância de Micah Richards, antigo lateral do Manchester City.\n\"É uma decisão vergonhosa. Toda a gente vai dizer que estou do lado azul, mas é uma vergonha. Quando é que saltas assim? Se estás imóvel e tens as mãos no peito, eu percebo, mas não assinalar aquilo, nos últimos momentos de um jogo, é uma vergonha\", lamentou.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Câmara de Vidigueira aprova maior orçamento de sempre para 2027",
+   "enlace": "https://www.noticiasaominuto.com/pais/3093882/camara-de-vidigueira-aprova-maior-orcamento-de-sempre-para-2027#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-03T11:41+00:00",
+   "vista": "2026-12-04T10:24+00:00",
+   "resumen": "",
+   "texto": "A Câmara de Vidigueira, no distrito de Beja, vai contar em 2027 com o seu maior orçamento de sempre, no valor de 15,9 milhões de euros, mais três milhões que o montante previsto para este ano.\nAs Grandes Opções do Plano (GOP) e o Orçamento da Câmara da Vidigueira foram aprovados, na segunda-feira, em reunião do executivo municipal, com os votos favoráveis dos três eleitos do PS e a abstenção dos dois vereadores da CDU (PCP/PEV).\nEm declarações à agência Lusa, o presidente da câmara municipal, Ricardo Bonito (PS), disse tratar-se de \"um orçamento ambicioso e de contas certas\", apresentando \"menos dívida e um investimento recorde de perto de quatro milhões de euros\".\n\"Este é um documento de rigor, de verdade e de ambição realista. Um orçamento que prepara o concelho para crescer, sempre ao lado de quem aqui vive, trabalha e investe\", reforçou.\nSegundo o autarca, em matéria de investimento destacam-se \"a reabilitação de escolas e a requalificação do quartel dos bombeiros, que tem algumas limitações\".\n\"Chove lá dentro e é necessário corrigirmos esta situação, por isso vai ser uma obra que vai avançar no próximo ano\", acrescentou.\nNos planos da autarquia alentejana para 2027 está igualmente a criação do Museu da Casa do Pão, assim como outros projetos ligados à \"identidade de Vidigueira\", nomeadamente o evento Vidigueira Vinho, a Feira de São Tiago ou a candidatura do Vinho de Talha a património da UNESCO.\nA Câmara de Vidigueira vai também, indicou, investir \"na eficiência energética das piscinas municipais e no ciclo urbano da água, com diversas obras, quer na sede do concelho, quer nas freguesias, que vão permitir que se comece a controlar tudo aquilo que são fugas e perdas de água\".\nRicardo Bonito anunciou ainda que \"mais de 60% das GOP vão para a área social, com todos os apoios às famílias mantidos, um novo regulamento de apoio às IPSS [Instituições Particulares de Solidariedade Social], habitação para fixar os jovens e, já em 2027, o Orçamento Participativo\".\nRelativamente aos impostos municipais para o próximo, a Câmara de Vidigueira vai manter uma taxa de 0,30% no Imposto Municipal sobre Imóveis (IMI) para prédios urbanos.\nA taxa de IMI para prédios urbanos pode variar entre os 0,3% e os 0,45%, cabendo aos municípios fixar o valor entre este intervalo.\nJá no Imposto sobre o Rendimento de Pessoas Singulares (IRS), a autarquia mantém uma participação de 5%, mas com a \"particularidade\" de 1% do valor arrecadado pelo município ser investido no novo projeto do Orçamento Participativo.\n\"Assim permitimos que as pessoas possam escolher um projeto para as suas terras\", justificou Ricardo Bonito.\nPor fim, o município vai cobrar uma taxa de 0,01% de derrama para as empresas do concelho com um volume de negócios anual até 150 mil euros e de 1% para as restantes.\nO Orçamento e GOP da Câmara de Vidigueira têm ainda de ser votados em sessão da Assembleia Municipal, a realizar em 16 dezembro, onde o PS tem nove eleitos, a CDU oito e o Chega e a coligação PSD/CDS-PP um cada.\nLeia Também: Preventiva para dois suspeitos de tráfico de droga em Vidigueira",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "SNCGP acusa Igreja de hipocrisia por pedir que greve não seja sentença",
+   "enlace": "https://www.noticiasaominuto.com/pais/3093870/sindicato-acusa-igreja-de-hipocrisia-por-pedir-que-greve-nao-seja-dupla-sentenca-para-presos#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-03T11:41+00:00",
+   "vista": "2026-12-04T10:24+00:00",
+   "resumen": "",
+   "texto": "O Sindicato Nacional do Corpo da Guarda Prisional (SNCGP) acusou hoje a Igreja Católica de hipocrisia por ter apelado a que a greve em curso nas prisões não seja uma dupla sentença para os reclusos.\n\"Caso a Igreja desconheça, recordamos que foi este sindicato quem sempre defendeu a existência de assistência religiosa. Por isso, lamentamos, uma vez mais, o ataque ridículo e hipócrita dirigido a uma greve legítima\", afirmou hoje, em comunicado, a direção do SNCGP, presidido por Frederico Morais.\nO sindicato considerou igualmente \"deplorável que a Igreja não se pronuncie sobre as condições desumanas que a própria cadeia tem para os reclusos e para quem lá trabalha\", alegando que \"uma das grandes preocupações da Igreja deve ser o apoio social aos mais carenciados\".\nA Comissão Episcopal da Pastoral Social apelou na quarta-feira, numa nota, a um equilíbrio entre os direitos laborais e a dignidade dos reclusos, para evitar uma dupla sentença.\n\"Quando uma greve implica ficar na cela 22 horas diárias, a redução ou suspensão das visitas familiares, atividades de formação, acesso a espaços comuns, exercício físico, cantina, lavandaria ou outros serviços essenciais à vida quotidiana, os reclusos enfrentam novas privações, para além daquelas que decorrem da própria condenação. É como se, à sentença judicial que já cumprem, se acrescentasse uma outra sentença, não decretada por qualquer tribunal\", frisou.\nNo comunicado divulgado hoje, o SNCGP estendeu ainda a acusação de hipocrisia a outras personalidades que, no entender da direção do sindicato, têm feito no espaço público \"um ataque indiscriminado\" à greve iniciada em 17 de novembro e com fim previsto para 03 de janeiro.\n\"Pedimos apenas que nos deixem lutar pelos nossos direitos, que cessem as figuras tristes na comunicação social e que, simultaneamente, analisem os serviços mínimos, a Constituição da República Portuguesa e a Carta das Nações Unidas e o Código de Execução de Penas constatando que o sindicato cumpre escrupulosamente estas normas\", concluiu a direção do SNCGP.\nLeia Também: Guardas prisionais denunciam pressões para ultrapassar serviços mínimos",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Von der Leyen anuncia 700 milhões para atrair talento científico para UE",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3093873/von-der-leyen-anuncia-700-me-para-atrair-talento-cientifico-para-uniao-europeia#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-03T11:39+00:00",
+   "vista": "2026-12-04T10:24+00:00",
+   "resumen": "",
+   "texto": "A presidente da Comissão Europeia, Ursula von der Leyen, anunciou hoje um financiamento adicional de 700 milhões de euros para o Conselho Europeu de Investigação, destinado a atrair investigadores e talento científico para a União Europeia (UE).\n\"A Europa está a tornar-se um verdadeiro polo de atração de talento e vamos reforçar ainda mais este esforço. Posso anunciar hoje um financiamento adicional de 700 milhões de euros para o Conselho Europeu de Investigação\", disse Ursula von der Leyen.\nIntervindo na conferência \"Escolher a Europa\" em Munique, na Alemanha, a presidente do executivo comunitário acrescentou que a UE \"mais do que triplicou\" o orçamento desta iniciativa destinada a captar investigadores para o espaço comunitário, que passou de 500 milhões aquando do seu lançamento, em maio de 2025, para agora 1,85 mil milhões de euros.\nAlém disso, \"os nossos Estados-membros estão a investir mais mil milhões de euros em iniciativas nacionais e regionais\", salientou a responsável, numa alusão aos mais de 110 projetos para oportunidades de investigação em toda a Europa.\nNo seu discurso, Ursula von der Leyen defendeu que a UE deve continuar a ser um espaço de \"liberdade científica\", colaboração internacional e investimento na investigação.\n\"Na Europa, a ciência terá sempre uma casa, em liberdade e abertura, com colaboração e com o financiamento de que necessita\", vincou.\nA responsável europeia alertou para as \"ameaças à liberdade académica\" em várias partes do mundo, apontando os ataques russos contra universidades, institutos e laboratórios na Ucrânia como exemplo de uma situação em que a investigação científica está sob pressão.\nA iniciativa \"Escolher a Europa\" foi lançada por Ursula von der Leyen em maio de 2025 e alargou entretanto o seu âmbito à inovação, ao empreendedorismo e ao ensino superior, procurando posicionar a Europa como destino para estudar, investigar, desenvolver novas tecnologias e criar empresas.\nA estratégia pretende reforçar a capacidade da UE competir com outras potências mundiais, nomeadamente os Estados Unidos e a China, na atração de investigadores altamente qualificados, no desenvolvimento de novas tecnologias e na inovação.\nNum contexto de crescente concorrência internacional pelo talento científico e tecnológico, Bruxelas quer afirmar a Europa como um destino de referência para estudar, investigar, criar empresas e transformar conhecimento em crescimento económico, evitando que os melhores talentos e projetos procurem oportunidades fora do espaço europeu.\nLeia Também: Von der Leyen defende \"ação imediata\" para evitar atraso da Europa na IA",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "EUA pedem \"conversações de paz sérias\" na Saara Ocidental",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3093878/saara-ocidental-eua-destacam-retirada-da-onu-e-pedem-conversacoes-de-paz-serias#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-03T11:37+00:00",
+   "vista": "2026-12-04T10:24+00:00",
+   "resumen": "",
+   "texto": "O embaixador dos Estados Unidos junto das Nações Unidas, Mike Waltz, destacou hoje a retirada em segurança dos observadores da Missão das Nações Unidas para o Referendo no Sara Ocidental (Minurso), e pediu \"conversações de paz sérias\".\nNuma mensagem publicada nas redes sociais, após uma reunião com o representante da Frente Polisário na ONU, Sidi Omar, o diplomata norte-americano insistiu na necessidade das negociações para pôr fim ao conflito neste território, que as Nações Unidas consideram ainda pendente de descolonização.\n\"Valorizamos a retirada em segurança dos observadores da ONU do Saara Ocidental e continuamos concentrados no que realmente importa: negociações de paz sérias e uma solução política duradoura\", afirmou.\nWaltz sublinhou que a população sarauí \"merece progressos reais\" na situação e \"não um 'status quo' interminável\".\nPor seu lado, Sidi Omar considerou positiva a reunião com o representante norte-americano, que teve como objetivo \"discutir o caminho para uma solução pacífica, justa e duradoura\", sublinhando que o encontro permitiu transmitir a posição da Frente Polisário após o fim da missão da Minurso.\nA missão concluiu na quarta-feira a retirada de cerca de 30 observadores militares e encerrou cinco postos de controlo no lado oriental do muro de separação construído por Rabat, pondo, na prática, fim à sua actividade, após 35 anos.\nEm concreto, os observadores militares terminaram a sua missão nos postos de Aghouinite, Bir Lahlou, Mehaires, Mijek e Tifariti, do lado sarauí, enquanto permanecem ainda quatro postos com observadores do lado controlado por Marrocos, cuja retirada está pendente.\nEste passo surge na sequência da não renovação do mandato da missão, depois de a Rússia ter vetado, a 31 de outubro, um projeto de resolução apresentado pelos Estados Unidos que apoiava o plano de autonomia marroquino para o Saara Ocidental.\nA retirada da Minurso deverá ficar concluída a 31 de janeiro de 2027, data em que será arriada a bandeira da ONU, anunciou, a 16 de novembro, Alexander Ivanko, responsável pela missão e pelo respetivo desmantelamento.\nO chefe da Minurso falava à estação de televisão marroquina Medi1 TV, a partir do aeroporto de El Aiune, capital do Saara Ocidental, por ocasião da partida do primeiro grupo de elementos da missão.\nDestacada no território desde 1991, a Minurso tinha como principal objetivo organizar um referendo de autodeterminação no Saara Ocidental, território disputado entre Marrocos e a Frente Polisário, movimento de libertação apoiado pela Argélia, desde a retirada de Espanha, em 1975.\nUm veto cruzado dos Estados Unidos e da Rússia no Conselho de Segurança da ONU precipitou, a 31 de outubro, o fim do mandato da missão.\nEm novembro, a ONU anunciou que prevê repatriar cerca de 160 observadores militares e retirar aproximadamente 180 funcionários civis e pessoal associado, no âmbito do processo de desmantelamento da missão.\nMarrocos, que administra 80% do território, propõe uma autonomia sob a sua soberania como solução, sendo apoiado pelos Estados Unidos, enquanto a Frente Polisário, apoiada pela Argélia, reclama a realização de um referendo de autodeterminação que contemple a independência, tal como todas as partes assinaram na sede da ONU, em 1991.\nO Saara Ocidental é oficialmente considerado pela ONU como um território não autónomo desde 1973, inserido no processo de descolonização. Por outro lado, figura na lista de territórios a aguardar descolonização e autodeterminação, sendo frequentemente citado como a \"última colónia da África\".\nLeia Também: Saara Ocidental: ONU concluiu retirada dos observadores da zona leste",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Polícia Marítima apreende lancha rápida na praia da Polvoeira em Alcobaça",
+   "enlace": "https://www.noticiasaominuto.com/pais/3093868/policia-maritima-apreende-lancha-rapida-na-praia-da-polvoeira-em-alcobaca#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-03T11:34+00:00",
+   "vista": "2026-12-04T10:24+00:00",
+   "resumen": "",
+   "texto": "A Polícia Marítima apreendeu hoje uma lança rápida que deu à costa na praia da Polvoeira, no concelho de Alcobaça (Leiria), em circunstâncias que estão a ser investigadas pela Polícia Judiciária, informou a Capitania do Porto da Nazaré.\n\"A Polícia Marítima foi alertada por um pescador, para uma lancha rápida que deu à praia da Polvoeira e que está agora, cerca das 11:00, em processo de remoção\", disse à agência Lusa a capitão do Porto da Nazaré, Diana Azevedo.\nA lancha, apreendida pela Polícia Marítima, foi detetada cerca das 07:30 e foi acionada a Polícia Judiciária (PJ).\nAinda de acordo com a capitão-tenente, \"a PJ está a investigar o caso\", não estando \"ainda confirmado se está relacionado com o narcotráfico\".\nLeia Também: Polícia Marítima portuguesa resgata 111 migrantes na Grécia",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Moçambique lança programa para gerar um milhão de empregos",
+   "enlace": "https://www.noticiasaominuto.com/economia/3093875/mocambique-lanca-programa-para-gerar-um-milhao-de-empregos#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-03T11:34+00:00",
+   "vista": "2026-12-04T10:24+00:00",
+   "resumen": "",
+   "texto": "Moçambique pretende modernizar o setor agrário, impulsionar a produção de alimentos e contribuir para a criação de um milhão de empregos ao longo da próxima década, através do Programa de Desenvolvimento das Cadeias de Valor do Agronegócio lançado hoje.\nO programa foi lançado pelo ministro da Agricultura, Ambiente e Pescas, Roberto Albino, Na província de Sofala, centro do país, no âmbito da campanha agrária 2026/2027 e do Plano de Transformação Agrária, sendo apresentado como um instrumento para aproximar financiamento, inovação e tecnologia dos produtores rurais.\n\"Um programa agrícola deve começar onde se produz, junto de quem produz\", disse o governante, acrescentando que a iniciativa inclui o reforço dos sistemas de sementes, a distribuição de insumos agrícolas e mecanismos de informação sobre riscos climáticos e mercados.\nSegundo o ministro, o programa será implementado em duas fases até 2036 e pretende melhorar a produtividade agrícola, fortalecer as cadeias de valor e aumentar a ligação entre produção e comercialização.\n\"O objetivo é ligar o conhecimento ao produtor\", assinalou, explicando que a iniciativa assenta em três eixos principais: aumento da produtividade, melhoria das infraestruturas físicas e digitais para ligação aos mercados e reforço dos mecanismos de planificação, monitoria e avaliação.\nEntre as metas definidas pelo executivo estão a criação de um milhão de empregos e o aumento da produção agrícola nacional.\n\"Gerar um milhão de empregos, todos esses são metas concretas que, de facto, temos a certeza que vão ser alcançadas\", afirmou.\nO governante defendeu que o aumento da produção passa pela melhoria da qualidade dos insumos utilizados pelos produtores: \"Podemos fazer tudo, mas se não temos boa semente, se não temos melhores alevinos, não vamos conseguir prosperar para o futuro\".\nO programa prevê igualmente uma aposta na digitalização da agricultura, incluindo a utilização de novas tecnologias para aumentar a produtividade e reduzir custos de produção.\n\"Queremos mostrar que tecnologia gera produção\", afirmou o ministro, referindo-se à utilização de drones na sementeira e pulverização de culturas agrícolas demonstrada durante a cerimónia.\nO responsável apelou ainda ao envolvimento do setor privado no armazenamento, transformação e comercialização da produção agrícola, defendendo uma relação baseada em ganhos mútuos: \"Não vos pedimos caridade. Propomos negócio com ganho para as duas partes e para o país\".\nDirigindo-se aos produtores, o ministro insistiu na necessidade de organização em associações para facilitar o acesso ao financiamento e às oportunidades de negócio, frisando que \"a agricultura não precisa de ser o último recurso\".\nO programa contempla igualmente medidas de inclusão económica para jovens, mulheres e antigos combatentes, que o executivo pretende integrar nas diferentes cadeias de valor do setor agrário. Segundo Roberto Albino, o objetivo final é aumentar a produção nacional de alimentos e reduzir a dependência de importações.\n\"Vamos continuar todos a produzir para alimentar Moçambique\", concluiu.\nLeia Também: Moçambique anuncia mecanismos de financiamento para estimular produção",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Preços na produção industrial sobem na zona euro em outubro",
+   "enlace": "https://www.noticiasaominuto.com/economia/3093863/precos-na-producao-industrial-sobem-13-na-zona-euro-em-outubro-puxados-pela-energia#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-03T11:30+00:00",
+   "vista": "2026-12-04T10:24+00:00",
+   "resumen": "",
+   "texto": "Os preços na produção industrial aumentaram 13,1% na zona euro e 12,7% na União Europeia (UE) em outubro, face ao mesmo mês de 2025, impulsionados pelos custos do setor da energia, divulga hoje o Eurostat.\nDe acordo com os dados do serviço estatístico europeu, os preços na produção industrial no setor energético tiveram, em outubro, um aumento homólogo de 36,7% na área do euro e de 35,6% na UE.\nNa variação em cadeia, o indicador acelerou 1,7% tanto na zona euro quanto na UE.\nEntre os Estados-membros, as maiores subidas homólogas foram registadas na Irlanda (23,0%), Bulgária (21,8%) e Itália (20,6%), com a única descida a ser apresentada pelo Luxemburgo (-0,1%).\nJá na comparação com setembro, a Grécia (4,7%), a Irlanda (4,0%) e a Bulgária (3,6%) registaram as mais importantes subidas, com a Finlândia (-0,8%), a Eslováquia (-0,5%), o Luxemburgo (-0,3%) e Malta (-0,1%) a apresentarem recuos no indicador.\nEm Portugal, os preços na produção industrial cresceram 10,5% na variação homóloga e 1,2% face a setembro.\nLeia Também: Produção industrial no Japão cai em outubro em comparação com setembro",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Centro antivenenos está com dificuldades em preencher escalas",
+   "enlace": "https://www.noticiasaominuto.com/pais/3093859/centro-antivenenos-perdeu-medicos-e-esta-com-dificuldades-em-preencher-escalas#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-03T11:29+00:00",
+   "vista": "2026-12-04T10:24+00:00",
+   "resumen": "",
+   "texto": "O Centro de Informações Antivenenos (CIAV) está com dificuldade em preencher as escalas por falta de médicos e há chamadas a serem transferidas para o Centro de Orientação de Doentes Urgentes (ODU) do INEM e a linha SNS24.\nContactado pela Lusa, o INEM confirma os constrangimentos na constituição das escalas médicas, reconhecendo que têm condicionado o funcionamento da equipa médica afeta a este serviço.\nDiz que, quando há mais constrangimentos, o atendimento pode ser assegurado pelo CODU, no caso de chamadas de utentes que procuram aconselhamento, nomeadamente por situações relacionadas com erros na toma de medicação, e pela linha SNS 24, para efeitos de triagem.\nQuestionado sobre se os profissionais de saúde para quem as chamadas do CIAV são encaminhadas têm a mesma formação específica dos médicos da equipa do centro, o INEM não respondeu.\nCom a saída de dois médicos, que se aposentaram, a equipa do CIAV integra atualmente dois médicos do mapa de pessoal do INEM e sete médicos prestadores de serviços.\nO instituto diz que está prevista a integração de mais dois médicos durante o mês de dezembro.\nNeste contexto, o INEM contactou recentemente o Colégio da Especialidade de Farmacologia Clínica da Ordem dos Médicos, que disponibilizou os contactos de oito médicos interessados em colaborar com o CIAV.\n\"Estes profissionais serão integrados no próximo ciclo de formação destinado a novos colaboradores do serviço\", acrescenta.\nO CIAV recebeu no ano passado 27.275 chamadas, uma média de 75 por dia. Em cerca de metade dos casos evitou a ida aos serviços de urgência.\nNo ano passado, o centro registou 842 casos de intoxicações intencionais entre jovens, mais 20% do que em 2024, a maioria com ansiolíticos, sedativos, hipnóticos e antidepressivos.\nCriado em junho de 1982, este centro médico de consulta na área da toxicologia funciona através de um número gratuito (800 250 250), 24 horas por dia.\nLeia Também: Grávida com hemorragia encaminhada pelo INEM para urgência lotada",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Violência doméstica: Homem detido por posse de arma no concelho de Sintra",
+   "enlace": "https://www.noticiasaominuto.com/pais/3093861/violencia-domestica-homem-detido-por-posse-de-arma-no-concelho-de-sintra#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-03T11:26+00:00",
+   "vista": "2026-12-04T10:24+00:00",
+   "resumen": "",
+   "texto": "Um homem de 25 anos foi detido na quarta-feira em Algueirão-Mem Martins, no concelho de Sintra, por detenção de arma de fogo no âmbito de uma investigação por violência doméstica contra a namorada, segundo a PSP.\nO Comando Metropolitano de Lisboa da PSP informou hoje em comunicado que o homem estava a ser investigado no âmbito de um processo por violência doméstica contra a namorada, com quem mantinha uma relação desde março de 2025.\nDesde o início deste ano, o homem tinha comportamentos reiterados de controlo, intimidação e violência física e psicológica, que levaram a vítima a pôr termo ao relacionamento em novembro.\n\"Segundo os elementos recolhidos, o suspeito injuriava e ameaçava de morte a vítima, tendo-a agredido fisicamente em diversas ocasiões, nomeadamente com pontapés, bofetadas e compressão do pescoço, provocando-lhe ferimentos\", conta a PSP.\nNa sequência da investigação e informação de que o suspeito possuía uma arma de fogo na sua residência em Algueirão-Mem Martins, no distrito de Lisboa, foi emitido um mandado de busca domiciliária pela autoridade judiciária competente.\nNo cumprimento do referido mandado, a PSP apreendeu uma arma de fogo alterada e adaptada ao calibre 6,35 milímetros e uma munição do mesmo calibre, tendo o suspeito sido detido em flagrante delito.\nO detido foi presente à Autoridade Judiciária competente, no âmbito da Secção Especializada Integrada de Violência Doméstica do Departamento de Investigação e Ação Penal de Sintra, tendo sido ficado sujeito à medida de coação de Termo de Identidade e Residência.\nLeia Também: Idoso denuncia filho por agressões e ameaças. Suspeito em preventiva",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "NATO reforça presença militar na Roménia diante da ameaça rússia",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3093862/ucrania-nato-reforca-presenca-militar-na-romenia-diante-da-ameaca-de-drones-russos#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-03T11:24+00:00",
+   "vista": "2026-12-04T10:24+00:00",
+   "resumen": "",
+   "texto": "A NATO vai reforçar a sua presença militar na Roménia com novos radares para detetar drones a maior distância e equipas especializadas para responder a estas ameaças, anunciou hoje o ministro dos Negócios Estrangeiros romeno, Dan Neculaescu.\n\"No fundo, trata-se de radares para detetar drones a uma maior distância e de equipas especializadas para ajudar as autoridades romenas a responder com maior eficácia a estas ameaças\", afirmou o ministro numa publicação no Facebook, lembrando que a Turquia também fornecerá, em breve, sistemas antidrones à Roménia.\nO ministro romeno indicou que o comandante supremo aliado na Europa, o general norte-americano Alexus Grynkewich, confirmou o envio durante uma reunião bilateral após o encontro dos ministros dos Negócios Estrangeiros da Aliança Atlântica em Bruxelas, na quarta-feira.\nO chefe da diplomacia romena discutiu ainda, com os seus homólogos da Polónia e da Turquia, a segurança do flanco leste da NATO e as negociações para pôr fim à guerra na Ucrânia.\nAs incursões de drones russos no espaço aéreo romeno tornaram-se uma das principais preocupações de segurança nacional do país, que é membro da União Europeia (UE) e da NATO.\nOs incidentes centram-se no leste da Roménia, particularmente no condado de Tulcea, na fronteira com a Ucrânia, onde também foram encontrados destroços de drones utilizados em ataques russos contra infraestruturas ucranianas junto ao rio Danúbio.\nDesde o início do ano, o Ministério da Defesa da Roménia registou 124 ataques junto à fronteira com a Ucrânia, 39 incursões não autorizadas no seu espaço aéreo, seis drones abatidos e dezenas de casos em que estes aparelhos — ou fragmentos dos mesmos — foram encontrados em território romeno.\nA Roménia e a Bulgária concordaram, na quarta-feira, em reforçar a sua cooperação militar e de segurança no mar Negro face à escalada de ataques com drones contra navios comerciais, que provocaram a morte ou o desaparecimento de pelo menos 40 marinheiros.\nLeia Também: Rússia advertiu Polónia sobre abate de drones russos sobre a Ucrânia",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "IA vai criar \"novo renascimento\" em 2027, diz CEO da OpenAI",
+   "enlace": "https://www.noticiasaominuto.com/tech/3093865/lider-da-openai-diz-que-a-ia-vai-criar-um-novo-renascimento-em-2027#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-03T11:22+00:00",
+   "vista": "2026-12-04T10:24+00:00",
+   "resumen": "",
+   "texto": "O cofundador e CEO da OpenAI, Sam Altman, marcou presente no evento AWS re:Invent 2026 em Las Vegas, nos EUA, e aproveitou a ocasião para dar o mote para o ano de 2027 no que diz respeito à Inteligência Artificial.\nDurante a sua participação no evento, Altman comentou com o CEO da AWS, Matt Garman, que já passaram quatro anos desde o lançamento do ChatGPT - notando que o ritmo a que se tem assistido a mudanças no mundo da Inteligência Artificial tem sido “surpreendente”.\nMais ainda, o líder da OpenAI acredita que, até ao final do próximo ano, é possível que a Inteligência Artificial volte a mudar o panorama da área.\n“Ao olhar para a próxima geração de modelos [de Inteligência Artificial], impressiona-me o facto de estarmos perante algo que será a coisa mais inteligente do Universo, que será algo que nos ajudará a ir além das fronteiras das capacidades de aprendizagem, de engenheira e de criar coisas, descobrir ciência”, explicou Altman de acordo com o site TechRadar. “As pessoas que têm uma ideia e que [anteriormente] precisariam de anos, agora podem apenas fazê-lo e já estamos a ver algumas startups fazerem coisas que, há uns anos, demorariam anos de trabalho\".\nO CEO da OpenAI afirmou também que a IA criou “um novo renascimento”, na medida que as pessoas estão “a juntar áreas muito distintas e a colaborarem a uma velocidade incrível, estão a descobrir formas extraordinárias de criar valor em conjunto”.\nNo que diz respeito ao ano de 2027, Altman acredita que “as pessoas vão perceber que, se tiverem uma boa ideia e souberem trabalhar de forma eficaz com a Inteligência Artificial, serão capazes de construir, criar e descobrirem coisas que são absolutamente fantásticas”.\nO que reserva 2027 para a OpenAI?\nO cofundador e presidente da OpenAI, Greg Brockman, afirmou em novembro que a empresa de Inteligência Artificial estará pronta para uma entrada na bolsa em 2027, notando que a receita da empresa tem crescido nos últimos tempos.\nBrockman partilhou a notícia durante a conferência de tecnologia do The Wall Street Journal, dando a entender que não ficará para trás em relação à sua principal concorrente, a Anthropic.\n“Este ano temos sido muito claros ao dizer que queremos entrar na bolsa quando sentirmos que é certo para nós e estou extremamente otimista sobre a empresa”, afirmou Brockman. “Sinto que fizemos imenso progresso durante este ano e, honestamente, nunca tive mais confiança no que estamos a fazer\".\nApesar do otimismo, Brockman admitiu que o primeiro semestre de 2026 foi “muito duro” para a OpenAI no que diz respeito às capacidades do ChatGPT na área da programação. “Tínhamos o Codex, mas ninguém estava a falar sobre isso e penso que ficámos com a cabeça baixa e executámos”, afirmou o executivo.\nBrockman adiantou que, no terceiro trimestre, a OpenAI obteve os resultados que esperava e reportou um crescimento de 70% em relação ao trimestre anterior. Agora, revela Brockman, a grande maioria da receita gerada pela OpenAI vem de empresas, ao passo que anteriormente dizia respeito a apenas 30%.\n“Há um ano parecia que não estávamos no segmento empresarial, certo? Éramos vistos como uma empresa voltada para o consumidor e muitas das empresas com que começámos a falar diriam, ‘Será que a OpenAI está comprometida com as empresas?’. Mas isso é diferente hoje em dia”, declarou Brockman.\nLeia Também: ChatGPT poderá realizar chamadas e enviar mensagens do seu telemóvel",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Governo prolonga até 2027 garantia pública para jovens comprarem casa",
+   "enlace": "https://www.noticiasaominuto.com/economia/3093855/prorrogacao-da-garantia-publica-vai-ser-publicada-nos-proximos-dias#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-03T11:18+00:00",
+   "vista": "2026-12-04T10:24+00:00",
+   "resumen": "",
+   "texto": "A portaria que estende a garantia pública para a compra de casa ao próximo ano deverá ser publicada nos próximos dias, anunciou hoje o secretário de Estado do Tesouro e Finanças, João Silva Lopes.\n\"Tendo sido um grande sucesso, o Governo decidiu – e posso já anunciar – que nos próximos dias será publicada a portaria que prorroga este regime por mais um ano\", disse João Silva Lopes na abertura da conferência Money Summit, que decorre hoje em Lisboa.\nNa sua intervenção, o governante enalteceu que esta medida, em vigor há quase dois anos, tem sido \"muitíssimo importante para garantir a emancipação de milhares de jovens\".\nJoão Silva Lopes apontou que já foram celebrados cerca de 50 mil contratos com recurso a este mecanismo, num total de 10.000 milhões de euros, o equivalente a metade dos contratos celebrados por jovens até aos 35 anos.\nA garantia pública para o crédito à habitação a jovens até 35 anos (inclusive), atualmente em vigor até ao final deste ano, permite ao Estado garantir, enquanto fiador, até 15% do valor da transação.\nNa prática, e conjugando esta garantia com as regras para a concessão de crédito à habitação, a medida permite que os jovens consigam obter 100% do valor da avaliação da casa, em vez dos 90% de limite que vigoram para a generalidade dos clientes.\nPara o próximo ano, e após aprovação de uma proposta do PSD e CDS-PP, a garantia pública para os jovens será alargada ao crédito para autoconstrução e construção modular, permitindo financiamento até 100% dos custos de aquisição do terreno e empreitada.\nLeia Também: Simulações. Afinal, quanto pode aumentar a prestação da casa este mês?",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Le Pen revogará reconhecimento do Estado da Palestina se for eleita",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3093852/medio-oriente-le-pen-revogara-reconhecimento-do-estado-da-palestina-se-for-eleita-presidente#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-03T11:15+00:00",
+   "vista": "2026-12-04T10:24+00:00",
+   "resumen": "",
+   "texto": "A candidata do partido francês de extrema-direita União Nacional (RN), Marine Le Pen, anunciou hoje que se for eleita Presidente em 2027, revogará o reconhecimento do Estado da Palestina, oficializado por França no ano passado.\nNum encontro com jornalistas da Associação da Imprensa Diplomática Francesa (APDF), Le Pen considerou que, atualmente, o território palestiniano \"é um Estado do Hamas\", o movimento islamista apoiado pelo Irão.\n\"Sim, revogarei o reconhecimento, explicando, ao mesmo tempo, que serei a primeira a defender fervorosamente a existência de dois Estados e, consequentemente, o reconhecimento da Palestina, quando esta deixar de ser um Estado terrorista controlado pelo Hamas\", declarou Le Pen.\nO Presidente, Emmanuel Macron, anunciou oficialmente o reconhecimento do Estado da Palestina por França a 22 de setembro de 2025, durante a 80.ª sessão da Assembleia Geral das Nações Unidas, em Nova Iorque.\nNa altura, outros 11 países tomaram a mesma decisão, elevando para 157 o número de nações que reconhecem a Palestina como um Estado de pleno direito, ou seja, mais de 80% dos membros da ONU.\n\"Sempre considerei que deveria haver dois Estados, mas sempre disse que não deveria ser um Estado do Hamas. Por isso, discordei do anúncio feito por Emmanuel Macron, porque fazê-lo naquele momento significou, na realidade, reforçar o Hamas, quando considero que o Hamas é a pior coisa que pode existir, tanto para a Palestina como para Israel\", acrescentou Marine Le Pen.\nO movimento islamista palestiniano Hamas, responsável pelos ataques sangrentos de 07 de outubro de 2023 em Israel, integra a lista de organizações terroristas da União Europeia (UE) desde 2003.\nDesde julho, o Hamas deixou de exercer oficialmente a administração da Faixa de Gaza, mas mantém uma influência significativa e importantes capacidades militares no terreno, enquanto o exército israelita controla a maior parte do território.\nNo total, mais de 74.750 palestinianos morreram na Faixa de Gaza em ataques israelitas desde 07 de outubro de 2023, quando Israel lançou a ofensiva contra o enclave, em retaliação pela incursão de milícias palestinianas no seu território nesse mesmo dia, durante a qual morreram cerca de 1.200 pessoas e outras 251 foram feitas reféns.\nLeia Também: Le Pen critica \"arrogância\" de Macron por acreditar que voltaria a vencê-la",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Rússia advertiu Polónia sobre abate de drones russos sobre a Ucrânia",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3093858/russia-advertiu-polonia-sobre-abate-de-drones-russos-sobre-a-ucrania#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-03T11:15+00:00",
+   "vista": "2026-12-04T10:24+00:00",
+   "resumen": "",
+   "texto": "A Rússia alertou hoje a Polónia contra a interceção de mísseis russos que sobrevoam a Ucrânia antes de eventualmente entrarem no espaço aéreo polaco.\n\"Seria uma medida altamente conflituosa, uma decisão conflituosa. Isso obrigaria a Rússia a tomar medidas simétricas\", declarou o porta-voz da Presidência da russa, Dmitri Peskov.\nO secretário de Estado norte-americano, Marco Rubio, sancionou uma intervenção da Polónia para abater mísseis russos sobre a Ucrânia.\nSe os polacos quiserem abater um míssil no \"espaço aéreo ucraniano, imagino que terão de coordenar isso com a Ucrânia. Mas não vejo porque é que isso seria controverso\", afirmou Rubio aos jornalistas à margem da cimeira da Aliança Atlântica, em Bruxelas.\nMesmo assim, o secretário-geral da NATO, Mark Rutte, admitiu hoje que a posição não é consensual entre os membros da Aliança Atlântica.\nO chefe da diplomacia francesa, Jean-Noël Barrot também afirmou que as circunstâncias relacionadas com a neutralização dos drones antes da eventual entrada no espaço aéreo da Polónia deve ser objeto de um exame cuidadoso.\nVários países europeus manifestaram na quarta-feira preocupação com o risco de uma expansão do conflito, ao mesmo tempo que sublinharam a necessidade de defender a Ucrânia e de não ceder perante a Rússia.\nEm novembro, três mísseis de cruzeiro russos — segundo Varsóvia — caíram no leste da Polónia.\nA queda, que em pelo menos um dos casos resultou em explosão e incêndio, não fez feridos.\nA Polónia, membro da União Europeia e da NATO, disse que se tratou de uma provocação russa.\nA NATO decidiu colocar uma aeronave de reconhecimento AWACS à disposição da Polónia.\nLeia Também: Rússia denunciou a detenção de jornalista russo nos Estados Unidos",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Euribor cai a 3 meses e sobe a 6 e 12 para máximo de 2 anos no intermédio",
+   "enlace": "https://www.noticiasaominuto.com/economia/3093848/euribor-cai-a-3-meses-e-sobe-a-6-e-12-meses-para-maximo-de-2-anos-no-prazo-intermedio#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-03T11:14+00:00",
+   "vista": "2026-12-04T10:24+00:00",
+   "resumen": "",
+   "texto": "A taxa Euribor desceu hoje a três meses e subiu a seis e a 12 meses em relação a quarta-feira, no prazo intermédio para um máximo desde outubro de 2024.\nA taxa Euribor a seis meses, que passou em janeiro de 2024 a ser a mais utilizada em Portugal nos créditos à habitação com taxa variável, subiu hoje para 3,105%, mais 0,049 pontos percentuais do que na quarta-feira e um máximo desde 18 de outubro de 2024, em que atingiu os 3,028%.\nOs dados mais recentes do Banco de Portugal (BdP), referentes a outubro, indicam que a Euribor a seis meses representava 40,17% do 'stock' de empréstimos para a habitação própria permanente com taxa variável.\nOs mesmos dados indicam que as Euribor a 12 e a três meses representavam 30,93% e 24,3%, respetivamente.\nNo prazo de 12 meses, a taxa Euribor também subiu hoje, para 3,359%, mais 0,037 pontos do que no dia anterior.\nEm sentido contrário, a Euribor a três meses baixou 0,020 pontos para 2,767%.\nA Euribor terminou novembro com a média mensal a subir nos três prazos, mas mais acentuadamente a três meses, que avançou 0,152 pontos para 2,787%.\nJá a média de novembro da Euribor a seis e 12 meses subiu 0,058 pontos para 3,033% e 0,075 pontos para 3,314%.\nComo esperado, o Banco Central Europeu (BCE) manteve as taxas diretoras em 28 de outubro, e, segundo o mercado, adiou a subida das mesmas para a última reunião de política monetária deste ano, que se realiza em Frankfurt em 16 e 17 de dezembro.\nEm 10 de setembro, o BCE subiu as taxas diretoras, em 25 pontos base, depois de as ter mantido em julho.\nEm junho, pela primeira vez desde setembro de 2023, o BCE tinha subido as taxas diretoras, designadamente 25 pontos base, depois de as manter em abril, pela sétima reunião consecutiva e de oito reduções desde que a entidade iniciou o ciclo de cortes em junho de 2024.\nAs Euribor são fixadas pela média das taxas às quais um conjunto de 21 bancos da zona euro está disposto a emprestar dinheiro entre si no mercado interbancário.\nLeia Também: Simulações. Afinal, quanto pode aumentar a prestação da casa este mês?",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Projeto de central solar em Évora e Arraiolos em consulta pública",
+   "enlace": "https://www.noticiasaominuto.com/economia/3093833/projeto-de-central-solar-nos-concelhos-de-evora-e-arraiolos-em-consulta-publica#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-03T11:12+00:00",
+   "vista": "2026-12-04T10:24+00:00",
+   "resumen": "",
+   "texto": "O projeto de uma central solar fotovoltaica nos concelhos de Évora e Arraiolos, com mais de 700 mil painéis e envolvendo um investimento previsto de cerca de 475 milhões de euros, entrou hoje em consulta pública.\nO Estudo de Impacte Ambiental (EIA) da denominada Central Fotovoltaica (CSF) Sol de Évora, consultado pela agência Lusa, está em consulta pública até 18 de janeiro de 2027 no portal Participa, da Agência Portuguesa do Ambiente (APA).\nPromovido pela Newcon40, o projeto, a instalar numa área total de 912,25 hectares, inclui a central solar, um sistema de armazenamento de energia em baterias, duas subestações, uma linha de alta tensão e outra de muita alta tensão.\nSegundo o Resumo Não Técnico (RNT) do EIA, a CSF Sol de Évora vai ter uma potência instalada de 481,226 megawatt-pico e será constituída por 702.520 painéis solares, estimando-se uma produção de energia de 913,1 gigawatt-hora por ano.\n\"Esta produção permitirá evitar a emissão de cerca de 17,8 mil toneladas de CO2eq [dióxido de carbono equivalente], contribuindo para a redução das emissões de gases com efeito de estufa para a descarbonização do setor elétrico\", é salientado.\nO RNT realça que o projeto, com uma vida útil de pelo menos 30 anos, integra \"um dos maiores sistemas de armazenamento de baterias previstos em Portugal\" e uma linha de muito alta tensão, que se prevê que seja partilhada com o projeto de outra CSF.\nO sistema de armazenamento é composto por 160 contentores e possui uma potência nominal de 200 megawatt, capacidade útil de armazenamento de 802,40 megawatt-hora e autonomia de quatro horas.\nEste sistema \"servirá para armazenar a energia em períodos em que ocorra excesso face à potência de 400 megavolt-amperes que limita o projeto, sendo a energia armazenada injetada na rede apenas nos períodos de menor produção\", refere o documento.\nNo RNT, é salientado que o projeto tem, durante a fase de construção, \"potencial para dinamizar a economia local e regional, nomeadamente através da criação de emprego e do aumento temporário da procura de bens e serviços\".\nJá na fase de exploração, destaca-se a \" compensação financeira legalmente prevista para os municípios abrangidos\" e a \"disponibilização de uma unidade de produção para autoconsumo ou da compensação financeira alternativa\".\nQuanto aos impactos negativos do projeto, é reconhecido no documento que, durante a exploração, haverá \"presença permanente das infraestruturas e com a consequente alteração dos usos do solo e da paisagem, incluindo a ocupação e fragmentação de áreas agrícolas, a alteração da qualidade visual da paisagem e os potenciais efeitos sobre os sistemas ecológicos e a fauna\".\nDe acordo com o RNT, o EIA estabelece várias medidas para prevenir, reduzir ou compensar os impactes identificados, com destaque para \"a plantação de 3.129 sobreiros para compensar o abate de 854 exemplares de sobreiro e azinheira\".\nO projeto foi desenvolvido no âmbito da atribuição à Newcon40 do Título de Reserva de Capacidade de Injeção na Rede Elétrica de Serviço Público na Subestação do Divor, através de um acordo com a Rede Elétrica Nacional, é ainda referido.\nEsta é uma das três centrais previstas para esta zona dos concelhos de Évora e Arraiolos, juntamente com os projetos da Hyperion, com 394.500 painéis, e da IncognitWorld 3, que prevê 362.076 módulos.\nLeia Também: Geoparque da UNESCO opõe-se a projeto de central solar na Beira Baixa",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Shawn Mendes e Bruna Marquezine casaram-se? O encontro com o Papa",
+   "enlace": "https://www.noticiasaominuto.com/fama/3093849/shawn-mendes-e-bruna-marquezine-casaram-se-o-encontro-com-o-papa#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-03T11:11+00:00",
+   "vista": "2026-12-04T10:24+00:00",
+   "resumen": "",
+   "texto": "Shawn Mendes e Bruna Marquezine deram o nó? As especulações começaram a circular depois de o casal ter sido visto numa visita ao Vaticano\nO cantor de temas como \"Treat You Better\", de 28 anos, e a atriz brasileira, de 31, encontraram-se com o Papa Leão XIV na quarta-feira, dia 2 de dezembro, em Roma, e há imagens que mostram este momento, onde o casal pediu para o Santo Padre abençoar dois anéis de ouro.\nNum vídeo que foi divulgado nas redes sociais podemos ver o casal a cumprimentar o Papa e depois a atriz fala com o Santo Padre, antes de este acenar com a cabeça enquanto Bruna Marquezine abre a mão e mostra os dois anéis.\nApós a bênção do Papa, Shawn Mendes e Bruna Marquezine agradeceram e sentaram-se. Mas, afinal, que anéis eram aqueles?\nOs representantes da atriz brasileira explicaram mais tarde à revista brasileira Quem que os anéis eram, na verdade, as alianças dos pais de Bruna, Neide Maia e Telmo Maia, \" que foram benzidas pelo Papa\". \"Foi uma bênção pela união dos pais dela, que são cristãos e devotos.\"\n                                                    Bruna Marquezine and Shawn Mendes talking with the Pope! Bruna had asked him to bless her parents wedding rings 🤍 https://t.co/B2sbi01hyj\n— Bruna Marquezine Updates (@bmarquezineinfo) December 2, 2026\nVeja ainda na galeria algumas fotografias do encontro do casal com o Papa.\nLeia Também: Georgina Rodríguez brilha na antestreia de filme com Schwarzenegger",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Ex-primeira-ministra do Bangladesh ajusta calendário de regresso ao país",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3093829/ex-primeira-ministra-do-bangladesh-ajusta-calendario-de-regresso-ao-pais#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-03T11:09+00:00",
+   "vista": "2026-12-04T10:24+00:00",
+   "resumen": "",
+   "texto": "A ex-primeira-ministra bengali Sheikh Hasina, que vive exilada na Índia, deverá regressar ao Bangladesh entre 16 e 31 de dezembro, declarou hoje um dos seus porta-vozes.\nHasina, que liderou o Bangladesh entre 1996 e 2001 e, posteriormente, entre 2009 e 2024 - fugiu do país em agosto de 2024 para a Índia, após semanas de distúrbios que foram reprimidos com extrema violência pelas forças de segurança do país.\nHá um ano, um tribunal do Bangladesh considerou-a culpada de ordenar às suas forças de segurança que abrissem fogo sobre os manifestantes — acusação que sempre negou veementemente —, condenando-a a pena de morte à revelia.\nApesar da ameaça de execução, Sheikh Hasina – de 79 anos – havia anunciado a intenção de regressar ao país no dia 16 de dezembro, o \"Dia da Vitória\", que celebra o fim da guerra da independência contra o Paquistão.\n\"Como não há voo comercial da Biman [a companhia aérea nacional do Bangladesh] nesse dia e o governo não respondeu ao seu pedido [de uma aeronave especial], teve de ajustar o seu retorno\", explicou o seu porta-voz, Syed Mozammel Ali.\n\"Preciso voltar [ao Bangladesh] algures entre 16 e 31 de dezembro\", declarou Hasina, citada pelo seu porta-voz.\n\"Ela regressará por qualquer meio, seja aéreo ou terrestre\", acrescentou Mozammel Ali.\nO Bangladesh solicitou a extradição de Hasina à Índia, que afirma estar a analisar o pedido.\nEm outubro, o procurador do tribunal que a condenou, Muhammad Aminul Islam, recordou que o prazo para recorrer da sentença proferida contra Hasina tinha expirado e que, por isso, não restava outra alternativa senão \"o cumprimento da sua condenação\".\nO governo do Bangladesh, por sua vez, reiterou que a ex-líder só poderia regressar ao país \"detida e algemada\".\nDesde o mês passado que o Bangladesh tem sido palco de uma onda de violência política que resultou em pelo menos 17 mortes, segundo a organização não-governamental (ONG) de defesa dos direitos humanos Ain o Salish Kendra(ASK).\nAs autoridades de Daca atribuíram a responsabilidade destes incidentes ao partido de Hasina — a Liga Awami —, que se encontra agora proscrito.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Dedic, ex-Benfica, festejou contra o Manchester United e acabou… 'detido'",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3093846/dedic-ex-benfica-festejou-contra-o-manchester-united-e-acabou-detido#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-03T11:05+00:00",
+   "vista": "2026-12-04T10:24+00:00",
+   "resumen": "",
+   "texto": "Amar Dedic viu-se envolvido recentemente num grande aparato policial, depois de ter sido visto a transportar arco e flechas em Inglaterra, e decidiu ironizar com o tema na noite de quarta-feira, na hora de festejar os golos de Harvey Barnes na vitória com o Manchester United.\nO jogador inglês 'sacou' do arco nos dois golos apontados e num deles contou com a companhia do ex-Benfica.\nDedic não só imitou o festejo do colega como ainda simulou uma detenção policial.\nO melhor é ver para crer. Confira o vídeo.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Receba de coração aberto o mês de dezembro!",
+   "enlace": "https://www.noticiasaominuto.com/lifestyle/3087461/receba-de-coracao-aberto-o-mes-de-dezembro#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-03T11:04+00:00",
+   "vista": "2026-12-04T10:24+00:00",
+   "resumen": "",
+   "texto": "\"Dezembro é o último mês do ano, o momento de fazer um balanço acerca do período que agora está a findar e definir novas metas e objetivos para o ano que se aproxima. Este é também o mês das festas, das celebrações, de reunir toda a família à volta de uma farta mesa, de reencontrar amigos, de organizar presentes e decorar a casa. Neste mês, as ruas e as lojas revestem-se de uma magia especial, um cenário cheio de luzinhas brilhantes em que o vermelho e o dourado trazem aconchego ao coração. Este ano, aproveite em pleno o mês de dezembro!\nO nome Dezembro vem do Latim \"decem\", que significava dez, pois este era o décimo mês no calendário Romano (segundo o qual o ano começava em março). Os países católicos celebram o nascimento do Menino Jesus na noite de 24 para 25 de dezembro, numa festa antecipada por preparativos que se estendem ao longo de todo o mês, começando logo no dia 1.\nMas já as mais antigas civilizações celebravam o mês de dezembro como um importante rito de passagem, tendo como ponto alto do mês o Solstício de Inverno, a noite mais longa do ano, que acontece por volta do dia 21 e que celebra o nascimento do deus Sol, sendo que os dias vão crescendo progressivamente a partir dessa data.\nNo início do mês de dezembro é tradição fazer a árvore de Natal. Algumas pessoas antecipam-se, outras atrasam-se, mas o dia 1 de Dezembro é geralmente a data escolhida por muitas famílias para enfeitar um pinheiro, que antigamente se ia cortar ao campo, e que hoje em dia costuma ser artificial, guardado de uns anos para os outros juntamente com as restantes decorações de Natal.\nNa era comercial em que vivemos é tradição os pais oferecerem aos filhos um \"calendário do Advento\" feito com 25 pequenas janelas numeradas, atrás das quais se escondem doces, que as crianças vão desvendando na sua contagem decrescente ao longo do mês.\nEste ano, crie uma nova tradição para si próprio. Arranje um boião grande de vidro, decore-o com uma fita bonita à volta da tampa ou pinte-o conforme desejar, para que lhe pareça bonito e apelativo.\nTodos os dias, escreva num papelinho \"Hoje agradeço...\" e agradeça, diariamente, algo que existe na sua vida. Coloque o papelinho dentro do boião e agradeça aos seus Anjos e a Deus, seja qual for a ideia que Dele tiver. Quanto mais agradecer, mais receberá. Este Natal, a gratidão encherá de bênçãos o seu coração e trará maiores alegrias ao seu sapatinho.\nPara além de decorar a sua casa, ilumine a sua vida neste mês. Telefone aos seus amigos, diga-lhes que gosta deles. Escreva cartas. Escreva e-mails e diga o que sente. Abra o seu coração. Pense que está a pendurar enfeites na árvore de Natal ou a compor o seu presépio: embeleze a sua vida. Dê atenção e amor a quem mais os merece.\nCrie uma decoração de Natal original. Só precisa de luzes de Natal, daquelas que se usam para decorar a árvore, molas pequenas e fotografias com as pessoas que mais ama. Pendure as luzes de Natal na sua parede, com o fio esticado, de forma a conseguir ligá-las à tomada de eletricidade. Usando as molas, pendure fotos com as pessoas de quem mais gosta nos espaços entre as lâmpadas. Acenda-as e... traga luz ao amor, à amizade, à união familiar!\nApesar da azáfama de Natal, tenha também tempo para cuidar de si. Os dias que antecedem o Solstício de Inverno (21 de dezembro), são o período em que as noites são cada vez maiores, os dias cada vez mais curtos. Aproveite esta energia da Natureza para fazer renovações na sua vida e para se libertar de comportamentos negativos, do que não lhe faz bem, do que não é saudável nem positivo para si. Assim como os dias vão diminuindo, vá também você reduzindo tudo o que não é bom para si. Liberte-se, deixe que Deus leve o que não lhe faz bem, para criar espaço na sua vida para o que é bom e positivo.\nAcima de tudo, lembre-se que o mês de dezembro, e a mensagem do Natal, é a esperança que se renova a cada novo dia. Deus enviou o Menino Jesus para nos salvar. Acredite, dentro do seu coração. Tenha sonhos novos. E dê o seu melhor para torná-los numa realidade. Faça projetos. Escreva os seus pedidos. Pendure-os no sapatinho ou debaixo de uma árvore. Deixe que a vida lhe traga os mais maravilhosos milagres que tem para lhe oferecer.\nUm dezembro feliz!\"\n_______________________________________________________________\nContacte o Centro Maria Helena através de 21 0929040 ou amigamariahelena@mariahelena.pt\nSite: www.mariahelena.pt\nFacebook: http://www.facebook.com/MariaHelenaTV e https://www.facebook.com/mariahelenapontodeequilibrio\nInstagram - https://www.instagram.com/mariahelenamartins.oficial\nYoutube - https://www.youtube.com/MariaHelenaTV\nTikTok - https://www.tiktok.com/@tarotmariahelena",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "GNR investiga morte de lobo-ibérico encontrado sem cabeça em Bragança",
+   "enlace": "https://www.noticiasaominuto.com/pais/3093837/gnr-investiga-morte-de-lobo-iberico-em-aldeia-de-braganca#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-03T11:03+00:00",
+   "vista": "2026-12-04T10:24+00:00",
+   "resumen": "",
+   "texto": "A GNR está a investigar a morte de um lobo-ibérico que foi encontrado sem cabeça, patas e cauda no domingo em Guadramil, em Bragança, tendo a junta de freguesia condenado hoje o abate deste animal de espécie protegida.\nÀ Lusa, fonte da GNR adiantou hoje que os militares encontraram apenas o tronco do animal, que estava sem os membros e a cabeça e que tudo indica que já estaria morto há alguns dias.\nSegundo a mesma fonte, não foram encontradas as restantes partes do corpo do lobo-ibérico, mas o tronco será enviado para Vila do Conde, no distrito do Porto, onde será feita a necropsia.\nMatar um lobo-ibérico, espécie protegida, é crime ambiental e a GNR está a investigar o caso.\nHoje, a União das Freguesias de Aveleda e Rio de Onor, à qual pertence a aldeia de Guadramil, condenou \"veementemente o abate e a mutilação do lobo-ibérico\", sublinhando que \"a forma como este animal foi encontrado é absolutamente inaceitável\".\n\"A nossa comunidade não se revê, não tolera e demarca-se claramente de atitudes desta natureza, que representam um desrespeito pela vida selvagem, pelo património natural e pelos valores que devem orientar a relação do Homem com a Natureza\", vincou.\nNum comunicado enviado à Lusa, a união de freguesias apelou \"às autoridades competentes para que investiguem integralmente esta ocorrência e apurem as circunstâncias em que o animal morreu e foi mutilado\", salientando que \"o lobo-ibérico faz parte da identidade da paisagem e do equilíbrio natural\" de Guadramil e são uma \"oportunidade para a recuperação da biodiversidade e para o equilíbrio dos ecossistemas\".\n\"Em Guadramil, temos o exemplo de um pastor que, apesar de desenvolver a sua atividade num território onde o lobo está presente, nunca sofreu qualquer ataque destes animais ao seu rebanho. É um exemplo concreto de que a coexistência pode ser uma realidade, sem ignorar as dificuldades e os desafios que naturalmente existem. A presença do lobo é também uma oportunidade para valorizar o território, afirmar a sua identidade e desenvolver o turismo de natureza\", frisou.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Donativo reforça apoio à saúde mental da comunidade portuguesa em Toronto",
+   "enlace": "https://www.noticiasaominuto.com/pais/3093847/donativo-reforca-apoio-a-saude-mental-da-comunidade-portuguesa-em-toronto#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-03T10:59+00:00",
+   "vista": "2026-12-04T10:24+00:00",
+   "resumen": "",
+   "texto": "O Centro Abrigo, em Toronto, apresentou um programa gratuito de apoio à saúde mental, que acompanha já cerca de 100 pessoas, financiado por um donativo de uma família portuguesa.\n\"Vamos inaugurar uma sala dedicada ao aconselhamento, onde as pessoas serão tratadas com a dignidade e o respeito que merecem. Chamamos-lhe a sala da esperança, para que todos os que nela entrarem possam sair com um pouco mais de esperança\", afirmou a codiretora executiva do Centro Abrigo, Gila Raposo, durante a cerimónia de apresentação.\nA iniciativa homenageia a memória de Clara e Virgílio Pires, cujos nomes figuram numa placa comemorativa colocada na nova sala de aconselhamento, tendo o donativo da família permitido assegurar o financiamento do programa durante, pelo menos, dois anos.\nEm declarações à agência Lusa, Gila Raposo alertou para o agravamento dos problemas de saúde mental após a pandemia de covid-19, salientando que a comunidade de expressão portuguesa no Canadá acompanha uma tendência observada na sociedade canadiana em geral.\n\"O Canadá tem feito um imenso esforço para poder acompanhar e dar intervenções adequadas, mas, infelizmente, não é suficiente. Este trabalho de oferecer terapia e aconselhamento à comunidade de expressão portuguesa, de uma forma cultural e linguisticamente adequada, é muito importante\", sublinhou.\nA responsável destacou ainda a persistência do estigma associado à procura de ajuda, particularmente entre os homens, considerando que muitos continuam a sofrer em silêncio perante situações de trauma, isolamento social ou dificuldades pessoais, sem recorrerem a acompanhamento especializado.\nO programa acompanha atualmente cerca de 100 pessoas, sem lista de espera, tendo um custo anual estimado pela responsável em cerca de 100 mil dólares canadianos (64.309 euros), embora o valor global do donativo da família Pires não tenha sido divulgado.\nGila Raposo alertou também para a escassez de profissionais especializados em saúde mental que dominem a língua portuguesa, situação que obriga frequentemente ao recurso a intérpretes durante consultas de psiquiatria.\n\"A procura é maior do que a capacidade de resposta. Muitas vezes, infelizmente, temos acompanhado situações em que a interpretação não é inteiramente fiel à história que a pessoa está a expressar. Não é o serviço mais adequado quando se trata de saúde mental\", explicou.\nA codiretora executiva do Centro Abrigo, Paula De Jesus, afirmou à Lusa que o programa concretiza uma ambição de vários anos da instituição, disponibilizando acompanhamento a pessoas com idade igual ou superior a 18 anos, através de duas profissionais a tempo parcial, com diferentes especializações.\n\"Uma é especialista em dependências, luto e serviços clínicos de saúde mental, e a outra é especialista em trabalhar com jovens adultos e com desafios nos relacionamentos, por exemplo\", explicou a responsável, acrescentando que cerca de 70% dos atuais utentes recorrem aos serviços em português e os restantes 30% em inglês.\nA presidente da direção do Centro Abrigo, Jessica Raposo, destacou durante a cerimónia que a instituição presta anualmente mais de sete mil serviços de apoio a indivíduos e famílias no oeste de Toronto e na região metropolitana, abrangendo áreas como o isolamento social, a saúde mental, as dependências e o acesso a recursos financeiros e emocionais.\nPor sua vez, Lena Barreto, antiga presidente da direção do Centro Abrigo, cargo que exerceu durante oito anos, recordou o percurso do empresário Virgílio Pires, falecido em setembro de 2021, destacando o seu envolvimento na Federação de Empresários e Profissionais e o compromisso com o desenvolvimento da comunidade luso-canadiana.\n\"Ele era alguém que compreendia que o sucesso implica uma responsabilidade adicional, a responsabilidade de retribuir. A verdadeira filantropia não consiste simplesmente em fazer um donativo, mas em acreditar num futuro melhor e contribuir para o construir\", afirmou Lena Barreto.\nVirgílio Pires, filho do empresário, admitiu a possibilidade de a família continuar a apoiar a instituição, salientando que os pais nunca procuraram reconhecimento público pelo seu contributo para a comunidade portuguesa: \"O meu pai sempre fez donativos, mas nunca quis nem precisou de reconhecimento. Fazia-o pela sua própria satisfação. Penso que ficaria feliz com isto\".\nO Centro Abrigo, organização comunitária sem fins lucrativos sediada em Toronto, presta serviços de apoio à comunidade de expressão portuguesa, nomeadamente nas áreas da prevenção da violência doméstica, do acompanhamento de vítimas de abuso, do aconselhamento individual e familiar, do apoio à população sénior e da integração social.\nLeia Também: Luso-canadiana Jessica Raposo assume presidência do Abrigo Centre",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "ULS da Guarda recebe 1,3 milhões para modernizar urgências",
+   "enlace": "https://www.noticiasaominuto.com/pais/3093842/uls-da-guarda-recebe-1-3-me-para-modernizar-urgencias-do-hospital-sousa-martins#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-03T10:59+00:00",
+   "vista": "2026-12-04T10:24+00:00",
+   "resumen": "",
+   "texto": "A Unidade Local de Saúde (ULS) da Guarda assegurou um financiamento de cerca de 1,3 milhões de euros do Ministério da Saúde para aumentar a área assistencial do serviço de Urgência do Hospital Sousa Martins, na Guarda.\n\"Este investimento representa um passo importante na valorização e qualificação da Urgência do Hospital Sousa Martins, permitindo criar melhores condições para a prestação de cuidados de saúde, aumentar a capacidade de resposta e proporcionar um atendimento mais adequado à população\", referiu hoje a ULS, num comunicado do Conselho de Administração enviado à agência Lusa.\nA candidatura da unidade hospitalar da Guarda foi uma das 15 aprovadas a nível nacional, no âmbito do Programa de Incentivo Financeiro à Requalificação dos Espaços dos Serviços de Urgência, destinado a apoiar a modernização e a melhoria das condições físicas e funcionais destes serviços.\nPara o Conselho de Administração, o financiamento obtido constitui \"uma oportunidade relevante para continuar a investir na modernização das infraestruturas e na melhoria dos cuidados de saúde prestados à população\".\nSegundo aquela unidade hospitalar, a intervenção vai consistir no reforço da área assistencial, de forma a melhorar a qualidade e a segurança dos cuidados prestados aos utentes, bem como proporcionar melhores condições de trabalho aos profissionais de saúde.\nA obra deverá estar concluída até 2028 e é \"mais um investimento na qualificação das infraestruturas de saúde da região e no reforço da capacidade assistencial da ULS da Guarda\".\nA ULS gere os hospitais da Guarda (Sousa Martins) e de Seia (Nossa Senhora da Assunção), 13 centros de saúde dos 14 concelhos do distrito e sete unidades de saúde familiar (Carolina Beatriz Ângelo, Ribeirinha e Lameirinhas, na cidade da Guarda; Mimar Mêda, na cidade de Mêda; A Serrana e Nova Estrela, em Seia; e A Travessia, em Celorico da Beira), num total de 140 mil habitantes.\nLeia Também: Idosa morre em urgências do Porto. Foi filha quem a encontrou (há queixa)",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Póvoa de Lanhoso aprova orçamento superior a 50 milhões para 2027",
+   "enlace": "https://www.noticiasaominuto.com/pais/3093844/povoa-de-lanhoso-aprova-orcamento-superior-a-50me-para-2027#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-03T10:57+00:00",
+   "vista": "2026-12-04T10:24+00:00",
+   "resumen": "",
+   "texto": "A Câmara da Póvoa de Lanhoso, distrito de Braga, aprovou, com o voto contra do PSD, as Grandes Opções do Plano e o orçamento para 2027 superior a 50 milhões de euros, mais quatro milhões face a 2026.\nEm comunicado, a autarquia liderada em maioria pelo PS, com quatro vereadores, contra três do PSD, refere que o documento \"assenta numa estratégia de investimento, modernização e rigor financeiro, estabelecendo como prioridades a concretização de obras estruturantes, o apoio às famílias, a transição digital e o reforço da coesão territorial\".\nAs Grandes Opções do Plano e o orçamento de 50,2 milhões de euros vão, em 14 de dezembro, a discussão e votação em Assembleia Municipal, onde o PS também tem maioria.\nO município, liderado por Frederico Castro, sublinha que 2027 \"será decisivo para a execução da Estratégia Local de Habitação\", acrescentando ter \"a perspetiva de concluir a construção de 38 novas habitações em Bobeiro (Fontarcada) e a reabilitação de sete fogos em Garfe, garantindo respostas habitacionais dignas e com rendas reguladas às famílias do concelho\".\n\"Paralelamente, prevê-se que entrem em funcionamento pleno equipamentos importantes para o dia a dia dos/as povoenses: a Loja de Cidadão; o projeto Central Idades (Reabilitação de Escolas para Inclusão Social); e o Pavilhão Desportivo da Escola Básica Gonçalo Sampaio, totalmente requalificado\", indica a Câmara.\nNa área do ambiente, a autarquia adianta que \"também serão realizados importantes investimentos, prevendo-se a conclusão física da construção do Sistemas de Águas Residuais em várias freguesias até ao final de 2027\".\n\"O plano contempla ainda avanços significativos ou a conclusão de projetos como a ampliação do Parque do Pontido, a eficiência energética na piscina coberta municipal, a requalificação do campo de jogos de Monsul, a requalificação do Cine-Fórum dos Bombeiros Voluntários e a adaptação da antiga EB1 de Campo para acolher a Universidade Sénior\", explica o município.\nNa mobilidade e acessibilidades, a autarquia destaca os \"desenvolvimentos no Interface de Transportes e a abertura de um novo arruamento de ligação entre o futuro complexo desportivo e o atual campo de jogos municipal, acompanhado pelo alargamento da zona de estacionamento\".\n\"Quanto à Via Circular, obtida a aprovação da Infraestruturas de Portugal, o município avançará para a aquisição de parcelas e para o lançamento do respetivo concurso público internacional. A reabilitação da Escola Secundária e a valorização do Monte do Pilar e do Castelo mantêm-se igualmente na agenda de prioridades\", diz a Câmara.\nQuanto aos impostos municipais, a Câmara da Póvoa de Lanhoso manteve para 2027 o IMI nos 0,34% e a derrama nos 1,20%, baixando o IRS de 3,75% para 3,5%.\nOs vereadores eleitos pelo PSD aprovaram a redução da participação municipal no IRS para 3,5%, mas votaram contra a manutenção das mesmas taxas da derrama e do IMI.\n\"Reconhecemos as reduções previstas no IMI familiar, em função do número de dependentes, mas consideramo-las insuficientes para aliviar a carga fiscal das famílias. Por isso, continuamos a defender a aplicação da taxa mínima legal de 0,30%\", justificam os vereadores Fátima Alves, José Silva e Sara Lima, em comunicado.\nA taxa do IMI é fixada anualmente pelas autarquias dentro do intervalo que oscila entre os 0,3% e os 0,45% para os prédios urbanos e vai até aos 0,8% nos prédios rústicos.\nQuanto ao orçamento, estes vereadores sustentam que, \"ao fim de cinco anos de governação socialista, o PSD considera\" que se continua \"a discutir muitos dos mesmos investimentos, enquanto os orçamentos aumentam, os prazos de execução são alterados e estão previstas novas utilizações de financiamento bancário\".\n\"O crescimento dos orçamentos deveria ter uma correspondência mais evidente na melhoria das condições de vida dos povoenses: na resolução dos problemas de mobilidade, no acesso à habitação, na qualidade das escolas, na cobertura do saneamento, na criação de emprego e na concretização dos compromissos assumidos com as freguesias\", sublinham.\nO voto contra do PSD, acrescentam, \"não significa que esteja contra os investimentos de que o concelho necessita, significa que não se revê nas opções de gestão deste executivo, nas prioridades estabelecidas, na programação apresentada e nas responsabilidades financeiras que estão a ser assumidas\".\nLeia Também: Póvoa de Lanhoso alarga consulta pública do PDM até 23 de dezembro",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Trânsito cortado na Ponte Luiz I para marcar Porto património da UNESCO",
+   "enlace": "https://www.noticiasaominuto.com/cultura/3093830/transito-com-cortes-na-ponte-luiz-i-para-marcar-porto-patrimonio-mundial-da-unesco#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-03T10:57+00:00",
+   "vista": "2026-12-04T10:24+00:00",
+   "resumen": "",
+   "texto": "As comemorações dos 30 anos da inscrição do Centro Histórico do Porto como Património Mundial da UNESCO obrigam a cortes de trânsito no tabuleiro inferior da Ponte Luiz I entre sexta e terça-feira, foi hoje anunciado.\nEm comunicado, o município do Porto refere que o trânsito estará cortado no tabuleiro inferior da ponte D. Luís entre sexta e terça-feira, entre as 18:00 e as 23:00, para acolher um projeto artístico que \"pretende unir as duas margens\" do rio Douro naquela zona classificada.\n\"A Ponte Luís I vai transformar-se, já esta sexta-feira, às 18:00, numa grande instalação de luz viva, dinâmica e interativa\", salienta a autarquia, referindo-se ao \"O Cubo – O Coração da Cidade – 30 anos de Património Mundial\".\nEsta instalação \"pretende unir as duas margens, pessoas e gerações, tornando-se ponto de partida para uma celebração de um património vivo. O conceito parte de uma imagem simples: a ponte como o coração do Porto\", sustenta.\nA Ponte Luiz I ficará iluminada num projeto artístico de 'light design', com criação do ateliê OCUBO e integrado no programa \"MALHA. Porto, Património de Pessoas\".\nAtravés de um dispositivo interativo que capta o batimento cardíaco, instalado num ponto estratégico das duas ribeiras do rio Douro, \"cada pessoa poderá dar vida ao coração da ponte\".\n\"A luz e a música pulsam ao ritmo do coração do próprio utilizador, transformando cada batimento numa experiência única, pessoal e emocionante\", explica.\nO Centro Histórico do Porto foi classificado como Património Mundial pela UNESCO a 05 de dezembro de 1996, na cidade de Mérida, no México, tendo por base o critério cultural e considerando que \"este bem possui notável valor universal pelo seu tecido urbano e pelos seus inúmeros edifícios históricos que testemunham o desenvolvimento ao longo do último milénio de uma cidade europeia virada para o ocidente pelas suas ligações comerciais e culturais\".\nAtualmente, o \"bem\" denomina-se Centro Histórico do Porto, Ponte Luiz I e Mosteiro Serra do Pilar, este em Vila Nova de Gaia.\nNa véspera do 30.º aniversário, na sexta-feira, decorre uma conferência internacional sobre os \"desafios presentes e futuros de conjuntos urbanos classificados como patrimónios culturais, a sua gestão e sustentabilidade\", no Mosteiro de São Bento da Vitória.\nJá no sábado, os sinos de 12 igrejas do Centro Histórico vão tocar em uníssono, às 12:00, para assinalar a classificação.\n\"Para evocar este momento simbólico, as igrejas do Centro Histórico do Porto e outras da sua envolvente associam-se a uma celebração conjunta que recupera um gesto realizado há exatamente três décadas\", tocando os sinos em simultâneo, às 12:00, e durante cinco minutos.\nLeia Também: Ritual Yaokwa classificado Património Imaterial da UNESCO",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Bebé morre de sarampo no Wisconsin após contrair doença no útero da mãe",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3093820/bebe-morre-de-sarampo-em-wisconsin-apos-contrair-doenca-no-utero-da-mae#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-03T10:56+00:00",
+   "vista": "2026-12-04T10:24+00:00",
+   "resumen": "",
+   "texto": "Um bebé morreu no Wisconsin, nos Estados Unidos, vítima de sarampo, depois de ter contraído o vírus quando estava ainda na barriga da mãe.\nEsta é a primeira morte por sarampo congénito registada neste estado norte-americano, segundo informaram as autoridades de saúde na terça-feira.\nA criança era natural de Grant County mas pouco mais se sabe sobre a sua identidade por respeito à privacidade da família, refere o Washington Post.\nEsta é a quarta morte no estado devido a sarampo, mas a primeira de um bebé que foi infetado ainda no útero da mãe.\nRecorde-se que os Estados Unidos eram, ate ao final deste verão, um país livre de sarampo. Em novembro, o país perdeu o estatuto de país \"livre de sarampo\", anunciou a Organização Pan-Americana de Saúde (OPS), após registarem mais de 5.400 casos este ano, mais do dobro em comparação com 2025.\nNo ano 2000, a doença tinha sido declarada erradicada nos EUA após uma campanha exaustiva de vacinação.\nAgora, pela primeira vez desde 2000, os EUA não cumpriram as normas estabelecidas pela OMS, que consideram um país livre da doença se \"não existirem infeções por sarampo de transmissão local nem surtos que durem doze meses ou mais\".\nSegundo dados dos Centros de Controlo e Prevenção de Doenças (CDC, na sigla em inglês) dos EUA, aproximadamente um terço dos casos de sarampo registados este ano estão relacionados com surtos que começaram em 2025 e continuam a alastrar.\nOs CDC contabilizaram um total de 5.412 casos desde o início de 2026, mais do dobro do recorde registado no ano passado, quando foram notificados 2.242 contágios, então o valor mais alto nas últimas três décadas.\nAlém disso, nos últimos meses, foram registadas 590 hospitalizações e pelo menos seis mortes relacionadas com o sarampo, enquanto vários estados reportaram óbitos adicionais.\nEm 03 de novembro, o estado de Nova Iorque registou a primeira morte por sarampo em mais de 30 anos, uma criança que faleceu por complicações decorrentes da doença, conforme informaram as autoridades de saúde locais.\nLeia Também: Casos de sarampo diminuem em todo o mundo exceto nas Américas",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "ERSE convida interessados a contribuir para novo plano estratégico",
+   "enlace": "https://www.noticiasaominuto.com/economia/3093818/erse-convida-interessados-a-contribuir-para-novo-plano-estrategico#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-03T10:54+00:00",
+   "vista": "2026-12-04T10:24+00:00",
+   "resumen": "",
+   "texto": "A Entidade Reguladora dos Serviços Energéticos (ERSE) está a convidar os interessados a apresentarem contributos para a definição do novo quadro estratégico, numa reflexão sobre os desafios e oportunidades que marcarão a evolução do setor nos próximos anos.\n\"A ERSE inicia um processo de reflexão sobre os principais desafios e oportunidades que irão marcar a evolução do setor energético e o papel da regulação nos próximos anos e convida as partes interessadas ('stakeholders') a apresentarem contributos para a preparação do seu novo quadro estratégico\", referiu a entidade em comunicado.\nAs contribuições são desenvolvidas no âmbito do Plano Estratégico e Financeiro Plurianual 2023-2027 e devem ser submetidas até ao dia 08 de janeiro de 2027, aqui.\nLeia Também: Gasolina e gasóleo ficam mais baratos: Veja os novos preços eficientes",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "PSI em baixa de quase 1% com apenas a REN a subir",
+   "enlace": "https://www.noticiasaominuto.com/economia/3093827/psi-em-baixa-de-quase-1-com-apenas-a-ren-a-subir#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-03T10:52+00:00",
+   "vista": "2026-12-04T10:24+00:00",
+   "resumen": "",
+   "texto": "A bolsa de Lisboa mantinha a tendência da abertura e seguia hoje em baixa de quase 1%, com apenas uma empresa a subir, a REN, e a Ibersol e a Jerónimo Martins com perdas na ordem dos 3,50%.\nCerca das 09:45 em Lisboa, o PSI recuava 0,97% para 9.630,98 pontos, sendo a REN a única ação a valorizar-se, 0,13% para 3,98 euros.\nA liderar as perdas estavam a Ibersol, que recuava 3,56% para 9,20 euros, e a Jerónimo Martins, que perdia 3,44% e se cotava nos 19,08 euros.\nCom perdas acima de 1% seguiam a Teixeira Duarte e o BCP, que caíam 1,64% e 1,28%, respetivamente, para 1,64% e 1,28%, assim como a Sonae e a Mota-Engil, ambas a descerem 1,24%, para 2,39 euros e 4,79 euros, respetivamente.\nCom a mesma tendência, a Navigator recuava 0,95% para 2,92 euros, a Corticeira Amorim caía 0,89% para 6,71 euros, a Altri descia 0,35% para 4,11 euros, a NOS perdia 0,25% para 5,93 euros e a Galp Energia e a Semapa desvalorizavam ambas 0,21%, para 18,90 euros e 19,26 euros, respetivamente.\nTambém em baixa estavam os títulos dos CTT (-0,20% para 5,00 euros), EDP Renováveis (-0,14% para 13,99 euros) e EDP (-0,04% para 5,18 euros).\nNa Europa, as bolsas abriram hoje sem tendência definida, após encerrarem na quarta-feira com subidas de 1% à espera dos dados de sexta-feira sobre o emprego nos EUA, que influenciarão a reunião da Fed sobre taxas de juro.\nÀs 09:10 em Lisboa, o EuroStoxx 600 subia 0,20% para 657,35 pontos e as bolsas de Londres, Paris e Frankfurt avançavam 0,29%, 0,20% 0,40%, respetivamente, enquanto Madrid caía 0,17% e Milão recuava 0,23%.\nHoje o euro mantinha-se em baixa, situando-se nos 1,0825 dólares, níveis que não se registavam desde abril de 2023, e caminha para encerrar o seu ano mais em baixa desde 2015, enquanto o ouro mantinha uma ligeira subida de 0,17% e a onça continuava acima dos 3.600 dólares.\nPor seu lado, o petróleo registava quedas moderadas: o barril de Brent para entrega em fevereiro caía 0,58% para 94,69 dólares, enquanto o West Texas Intermediate (WTI), a referência nos EUA, descia 0,41% para 86,62 dólares, apesar dos últimos ataques registados no Estreito de Ormuz.\nMais acentuada era a queda do gás natural TTF, de 3,12% para 84,77 euros por megawatt-hora.\nA Europa não se deixou influenciar, na abertura, pelo encerramento das bolsas asiáticas, que fecharam com subidas de 3,17% no caso do Kospi sul-coreano e de 1,61% no Nikkei de Tóquio, enquanto o índice de referência da Bolsa de Xangai registou hoje uma ligeira queda de 0,1 %, a bolsa de Shenzhen perdeu 0,15% e o Hang Seng de Hong Kong, ainda por fechar, cedia 0,82%.\nJá os futuros do mercado em Wall Street voltam a abrir com resultados mistos, tal como aconteceu no fecho de quarta-feira, enquanto o Dow Jones Industrial e o S&P 500 caíam 0,49% e 0,05%, respetivamente, o Nasdaq subia moderadamente 0,37%.\nOs investidores estarão atentos à comparência pública de Jensen Huang, presidente executivo da Nvidia, perante o Senado dos EUA, enquanto na Europa e também nos EUA serão divulgados os índices PMI do setor dos serviços e a OCDE apresentará os dados relativos à inflação dos seus países membros e dos principais mercados emergentes.\nQuanto à rendibilidade das obrigações a 10 anos, registam subidas, situando-se a americana nos 5,087%, a alemã nos 3,321% e a francesa nos 4,593%.\nA 'bitcoin' cai hoje mais de 5% e para os 56.000 dólares, afetada pela expectativa de um aumento das taxas de juro por parte da Reserva Federal na próxima semana e face à escassa procura institucional.\nA tudo isto junta-se, segundo os analistas, a preocupação com a recomendação feita pela Agência de Segurança Nacional dos Estados Unidos (NSA) no sentido de acelerar a transição para a criptografia pós-quântica, que reúne métodos concebidos para resistir a ataques de futuros computadores quânticos.\nLeia Também: REN paga dividendo de 0,064 euros por ação em 22 de dezembro",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Pessoas com deficiência? \"Integrar todos não é custo, é investimento\"",
+   "enlace": "https://www.noticiasaominuto.com/pais/3093826/seguro-pede-politicas-publicas-e-fiscalizacao-para-garantir-direitos-de-pessoas-com-deficiencia#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-03T10:49+00:00",
+   "vista": "2026-12-04T10:24+00:00",
+   "resumen": "",
+   "texto": "O Presidente da República, António José Seguro, defendeu hoje que garantir os direitos das pessoas com deficiência só é possível com \"políticas públicas integradas, fiscalização independente\" e participação.\n\"Reconhecer um direito é um ato legislativo, mas a sua garantia só é possível com políticas públicas integradas, fiscalização independente e a participação de quem é titular desse direito\", lê-se numa mensagem divulgada no sítio oficial da Presidência da República na Internet a propósito do Dia Internacional das Pessoas com Deficiência.\nNa semana em que realiza a Presidência Aberta sobre coesão social, o Presidente da República sublinha que \"uma sociedade só é verdadeiramente coesa quando todos podem participar nela em igualdade: na escola, no trabalho, no desporto e no espaço público\".\n\"Integrar todos não é um custo, é um investimento numa sociedade mais justa\", sustentou.\nPara o chefe de Estado, \"neste dia é essencial reconhecer os direitos das pessoas com deficiência, bem como o trabalho das suas famílias, dos cuidadores, das organizações e dos voluntários que, todos os dias, constroem um país mais inclusivo\".\nNa nota, recorda-se que o Presidente da República participou recentemente, em Madrid, na cerimónia oficial do Programa Ibero-Americano de Deficiência, realizada durante a Cimeira Ibero-Americana e que tem vindo a acompanhar diversas iniciativas realizadas em Portugal no âmbito da celebração dos 20 anos da Convenção sobre os Direitos das Pessoas com Deficiência.\n\"Em todos estes fóruns, o Presidente da República tem vindo a referir que vinte anos de Convenção nos obrigam a ir para além do reconhecimento dos direitos e a perguntar que vida esses direitos permitem viver\", lê-se ainda na mensagem.\nO Presidente reforça na nota que a \"autonomia é a medida de qualquer política de inclusão e deve ser assumida como compromisso de toda a sociedade neste dia que é tão importante assinalar\".\nAntónio José Seguro prossegue hoje a sua Presidência Aberta dedicada à coesão social, no Alentejo.\nAo todo, durante esta Presidência Aberta, realizada entre terça e sexta-feira, o chefe de Estado passará por 17 municípios dos distritos de Beja, Castelo Branco, Évora, Lisboa, Portalegre, Santarém e Setúbal.\nLeia Também: António José Seguro prossegue hoje Presidência Aberta no Alentejo",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "PP e Vox iniciam negociações para formação de novo Governo espanhol",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3093828/pp-e-vox-iniciam-negociacoes-para-formacao-de-novo-governo-espanhol#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-03T10:48+00:00",
+   "vista": "2026-12-04T10:24+00:00",
+   "resumen": "",
+   "texto": "Os líderes do Partido Popular (PP, direita) e do Vox (extrema-direita) iniciaram \"conversações com vista à formação de um novo Governo\" em Espanha \"o mais depressa possível\", anunciaram hoje os dois partidos.\nNa sequência das eleições espanholas de 29 de novembro, o presidente do PP, Alberto Núñez Feijóo, e o do Vox, Santiago Abascal, mantiveram \"um primeiro contacto\" com esse objetivo na quarta-feira de manhã, num hotel de Madrid, \"com o objetivo de começar a orientar as conversações com vista à formação de um novo Governo\", disseram os dois partidos, em comunicados similares.\n\"As conversações entre o PP e o Vox decorrerão com a mais absoluta discrição e \"os acordos alcançados\" serão \"divulgados à opinião pública assim que as negociações estiverem concluídas, sem cláusulas ocultas, sem meias verdades\", garantem.\nPP e Voz dizem que têm o objetivo de \"dar a Espanha um Governo estável o mais depressa possível\".\nO PP venceu as eleições legislativas espanholas de 29 de novembro sem maioria absoluta e o Vox foi a terceira força mais votada. Os dois partidos conseguiram no domingo uma maioria absoluta no parlamento espanhol de 186 deputados.\nAinda durante a campanha, Feijóo assumiu a possibilidade de se aliar ao Vox, de extrema-direita, depois das eleições para tirar os socialistas do Governo, após oito anos de executivos liderados por Pedro Sánchez.\nO primeiro passo da nova legislatura espanhola será em 23 de dezembro, quando se constitui o parlamento saído das eleições de domingo, seguindo-se um período incerto até à eleição, pelos deputados, do próximo primeiro-ministro.\nTudo indica que Alberto Núñez Feijóo será o novo primeiro-ministro de Espanha e que será investido com o apoio dos deputados do Vox.\nA maioria das opiniões de analistas e políticos é que o Vox vai pedir para entrar no Governo e os acordos assinados este ano nas regiões da Extremadura, Aragão, Andaluzia e Castela e Leão serão a referência para as negociações para o executivo central.\nAo longo da campanha, Feijóo foi repetindo que as coligações regionais PP/Vox estão a funcionar e na noite eleitoral de domingo, quando fez o discurso de vitória, felicitou Santiago Abascal, sublinhando que foi \"o candidato que mais subiu em percentagem de votos e deputados\".\nOs acordos regionais do PP com o Vox ficaram marcados por estabelecerem, por imposição do partido de extrema-direita, um princípio de \"prioridade nacional\" para o acesso a serviços e apoios públicos, o que, se se transformar em leis, se traduz numa discriminação de imigrantes, segundo os críticos.\nDurante a campanha, Feijóo apresentou um programa eleitoral que propõe um critério de enraizamento ou ligação que seja \"real, duradoura e verificável com Espanha\" para o acesso a apoios e serviços públicos, materializando assim a interpretação que o PP diz fazer do princípio de \"prioridade nacional\" do Vox.\nSantiago Abascal sublinhou na segunda-feira, nas primeiras e únicas declarações públicas até agora após as eleições, que o Vox \"fará valer\" os 4,5 milhões de votos que teve e espera que \"sirvam para uma mudança que inclua o programa mínimo [do Vox]: a prioridade nacional, isto é, primeiro os espanhóis; a desregulamentação da economia, cortes fiscais e, claro, a remigração\".\n\"Espanha precisa que aqueles que nunca deviam ter partido regressem a Espanha e que se vão aqueles que não sabem estar\", disse, sobre o conceito de remigração.\nDepois da constituição do parlamento, em 23 de dezembro, segue-se uma ronda de audições dos partidos com o chefe de Estado, o Rei Felipe VI, a quem comete formalmente indicar um candidato à presidência do Governo.\nCabe depois a esse candidato solicitar ao parlamento a marcação de uma data para a votação de investidura como primeiro-ministro, o que não tem um prazo para acontecer e depende do resultado das negociações de Feijóo e Abascal.\nLeia Também: Empresas portuguesas vão poder ter acesso a mercado mais dinâmico",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Já terminou \"GTA VI\"? Estes são os jogos que são lançados em dezembro",
+   "enlace": "https://www.noticiasaominuto.com/tech/3093825/ja-terminou-gta-vi-estes-sao-os-jogos-que-sao-lancados-em-dezembro#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-03T10:45+00:00",
+   "vista": "2026-12-04T10:24+00:00",
+   "resumen": "",
+   "texto": "Desde o final do verão que os aficionados por videojogos não têm tido falta de grandes lançamentos, com grande parte dos jogos que foram lançados entre o final do terceiro trimestre e o começo do quarto trimestre de 2026 a procurarem evitar competir com “GTA VI”.\nO mais recente jogo da Rockstar Games foi lançado no dia 19 de novembro e, se tem seguido o mundo dos videojogos e as redes sociais, certamente já terá percebido que “GTA VI” continua a ser jogado por milhões de jogadores em todo o mundo - mesmo numa altura em que o modo online ainda não foi lançado.\nNão é portanto de admirar que, em dezembro, não tenhamos tantos lançamentos de videojogos quanto nos meses anteriores. Ainda assim, se não se encontra a jogar “GTA VI” ou já terminou e está à procura de algo novo para jogar, há alguns bons motivos para saber que outros títulos serão lançados nas próximas semanas.\nSem mais demoras, pode ficar a saber na galeria acima os principais jogos que são lançados durante este mês de dezembro.\nLeia Também: A música com mais de 10 anos que ganhou nova 'vida' com \"GTA VI\"",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Vasco da Gama, de Pedro Emanuel, vence, mas falha acesso à Libertadores",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3093832/vasco-da-gama-de-pedro-emanuel-vence-mas-falha-acesso-a-libertadores#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-03T10:42+00:00",
+   "vista": "2026-12-04T10:24+00:00",
+   "resumen": "",
+   "texto": "Os cariocas precisavam de vencer o Vitória e esperar por deslizes de Santos e Bragantino para conseguirem chegar aos seis primeiros lugares, que acabaram por não acontecer, com o Vasco da Gama a ficar em oitavo, a três pontos dos lugares de apuramento para a principal competição de clubes sul-americana.\nOs argentinos Alan Lescano (09 minutos) e Santiago Sosa (53) e Thiago Mendes (43) marcaram os golos do Vasco frente ao conjunto baiano, que teve o português Ruben Ramos a ser lançado aos 59 minutos.\nNum encontro entre o primeiro e o último, o já campeão Flamengo, orientado por Leonardo Jardim, e a relegada Chapecoense terminaram o Brasileirão com um empate a zero golos.\nNa ressaca da conquista da Libertadores e antes da final da Taça do Brasil, Abel Ferreira fez muitas alterações no Palmeiras, com o segundo classificado a empatar a um golo com o Coritiba, que segurou o 13.º lugar e a qualificação para a Taça Sul-Americana.\nAndreas Pereira empatou para o 'verdão' de grande penalidade, aos 90+5 minutos, depois de Breno Lopes ter dado vantagem ao Coritiba, aos 83.\nJá com a terceira posição garantida, o Cruzeiro, de Artur Jorge, terminou o campeonato com a oitava vitória consecutiva, ao bater o Internacional, por 3-2, um resultado que acabou por condenar a equipa de Porto Alegre à despromoção, com o três vezes campeão a descer após nove temporadas.\nObrigado a vencer para manter esperanças de manutenção, o Internacional ainda se adiantou no marcador, por Alerrandro (24 minutos), mas o Cruzeiro deu a volta, pelo argentino Gabriel Rojas (60) e Kaio Jorge (68).\nO colombiano Johan Carbonero (77 minutos) ainda voltou a dar esperança ao 'colorado', mas Wesley (90+2) deu o triunfo ao conjunto de Belo Horizonte.\nCampeão brasileiro e vencedor da Libertadores há dois anos, então sob o comando de Artur Jorge, o Botafogo voltou a cair para a Série B, depois de perder em casa do Santos, por 4-0, num encontro decidido por ex-jogadores do Benfica, com Everton Cebolinha a fazer um hat-trick (04, 17 e 27 minutos) e o argentino Benjamín Rollheiser (90+1) a fechar o resultado.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "2026 será o ano mais quente de sempre em França",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3093823/clima-2026-sera-o-ano-mais-quente-de-sempre-em-franca#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-03T10:42+00:00",
+   "vista": "2026-12-04T10:24+00:00",
+   "resumen": "",
+   "texto": "O ano de 2026 será \"o mais quente de sempre em França\", com uma temperatura média estimada de 15 graus Celsius, anunciou hoje a ministra da Transição Ecológica francesa, Monique Barbut, durante a apresentação do balanço climático anual.\nNum discurso, a governante lamentou que 100 mil hectares, o equivalente a 140 mil campos de futebol, tenham sido consumidos pelas chamas no verão passado.\n\"Também aqui, um triste recorde histórico\", sublinhou Barbut.\nO ano regista uma anomalia térmica significativa de +3,3 graus Celsius face ao período pré-industrial, anterior à utilização em larga escala do carvão, do petróleo e do gás de origem fóssil, que provocou o aquecimento duradouro do clima.\nDeste valor, ainda provisório, o organismo público Météo-France calcula que cerca de 1,9 graus Celsius podem ser diretamente atribuídos às alterações climáticas.\n\"Já podemos afirmar que 2026 é um ano excecional e que antecipa o que será o futuro\", considerou Virginie Schwarz, presidente e directora-geral do Météo-France, durante uma conferência de imprensa.\nAs temperaturas estão elevadas em todo o mundo, impulsionadas por um episódio excecionalmente intenso do fenómeno climático natural El Niño, a que se junta o aquecimento global provocado pela actividade humana.\nEm novembro de 2026, as temperaturas ultrapassaram assim em mais de dois graus Celsius os valores do período pré-industrial, pela primeira vez desde o início dos registos, segundo dados do programa europeu Copernicus, analisados na quarta-feira pela agência France-Presse (AFP).\nBarbut confirmou que o Governo francês tenciona apresentar em breve um plano reforçado de adaptação às alterações climáticas, manifestando a expectativa de o poder apresentar no início da próxima semana, juntamente com o primeiro-ministro.\nNo final de julho, Sébastien Lecornu tinha incumbido a ministra de lhe apresentar novas medidas destinadas a \"acelerar\" a execução do Plano Nacional de Adaptação às Alterações Climáticas.\nLeia Também: Ministra Barbut diz que 2026 será o mais quente de sempre em França",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "IPMA emite aviso amarelo para Açores por chuva forte e trovoada",
+   "enlace": "https://www.noticiasaominuto.com/pais/3093824/ipma-emite-aviso-amarelo-para-acores-por-chuva-forte-e-trovoada#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-03T10:39+00:00",
+   "vista": "2026-12-04T10:24+00:00",
+   "resumen": "",
+   "texto": "O Instituto Português do Mar e da Atmosfera (IPMA) emitiu hoje aviso amarelo para sexta-feira e sábado para as ilhas dos grupos Oriental e Central dos Açores, devido às previsões de chuva, que poderá ser forte, e trovoada.\nSegundo um comunicado do IPMA, nas ilhas do grupo Oriental (São Miguel e Santa Maria) o aviso amarelo, por causa da precipitação por vezes forte, podendo ser acompanhada por trovoada, vai estar em vigor entre as 21h00 locais (22h00 em Lisboa) de sexta-feira e as 12h00 de sábado.\nNo grupo Central (Terceira, Pico, São Jorge, Faial e Graciosa) o aviso amarelo é válido entre as 00h00 locais de sexta-feira e as 06h00 de sábado.\nO aviso amarelo, o menos grave de uma escala de três, é emitido pelo IPMA sempre que existe uma situação de risco para determinadas atividades dependentes da situação meteorológica.\nLeia Também: Governo dos Açores dá tolerância de ponto nos dias 24 e 31 de dezembro",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Diário de Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "OCDE prevê contas equilibradas até 2028 e muita construção de casas em Portugal",
+   "enlace": "https://www.dn.pt/economia/ocde-prev-contas-equilibradas-at-2028-e-muita-construo-de-casas-em-portugal",
+   "publicada": "2026-12-04T10:00+00:00",
+   "vista": "2026-12-04T10:24+00:00",
+   "resumen": "",
+   "texto": "As finanças públicas portuguesas vão continuar em equilíbrio entre 2026 e 2028 e a economia beneficiará de um impulso importante do setor da construção, designadamente na área da habitação, acredita a Organização para a Cooperação e Desenvolvimento Económico (OCDE), nas novas previsões económicas ( outlook ) divulgadas esta sexta-feira, 4 de dezembro. No novo estudo, a OCDE revê em alta o crescimento da economia face ao outlook de junho. Há seis meses esperava um aumento real do Produto Interno Bruto (PIB) de 1,8% este ano e de 1,7% no próximo; agora diz 2,3% e 1,8%, respetivamente. A inflação é que não desarma face às previsões de junho. Segundo a organização sediada em Paris, o agravamento do custo de vida medido pelo Índice Harmonizado de Preços no Consumidor (IHPC) pode rondar 3,2% este ano (igual ao outlook de junho) e 2,6% no próximo (2,5% há seis meses). O nível de desemprego mantêm-se relativamente baixo e contido num planalto de 5,7% da população ativa em 2026 e 2027, menos uma décima do que na previsão anterior, em ambos os anos. Nas contas públicas, a OCDE reitera a estimativa de junho que apontava para um saldo equilibrado (0% do PIB) este ano, situação que se deve repetir com o Orçamento do Estado de 2027. O clube das economias mais ricas previa um pequeno défice no próximo ano (ainda sem medidas novas, isto é, em políticas invariantes), mas agora considera que o ponto de chegada no final de 2027 está mais perto de 0%. Em 2028, o défice público reaparece, mas não vai além de 0,1%, segundo as novas previsões para Portugal. Para a OCDE, isto significa que, tendo em conta a situação estrutural da economia, \"a política orçamental tornar-se-á mais restritiva em 2027 e situar-se-á perto da neutralidade em 2028\". Um saldo projetado em linha com o equilíbrio permitirá ao governo continuar a reduzir o peso da dívida pública. Este deve baixar para 85,2% este ano, 82% em 2027 e 79,3% em 2028. É mais até do que prevê o governo, que diz 87,5% em 2026 e 84,5% em 2027. Como referido, e apesar dos riscos grandes e da incerteza, o crescimento económico ainda é considerado \"resiliente\". Um dos motores, agora que não há mais fundos europeus do Plano de Recuperação e Resiliência (PRR), é o consumo das famílias (como tem sido nos últimos anos) e um novo impulso esperado no setor da construção. A OCDE considera que as medidas do governo para acelerar o aparecimento de casas novas e a forte procura devem ajudar bastante a puxar pela atividade, isto apesar de o setor dizer que está no limite da capacidade e de ter enormes dificuldades em encontrar mão-de-obra. Segundo o estudo dedicado a Portugal, \"prevê-se que o consumo privado permaneça resiliente, apoiado pelo crescimento do rendimento real, pelas medidas de política orçamental e por uma redução gradual da taxa de poupança das famílias\". \"O investimento será impulsionado, no curto prazo, pela execução do Plano de Recuperação e Resiliência (PRR), antes de desacelerar à medida que o programa chegar ao fim\", indica a organização. No entanto, \"o novo pacote de apoio à habitação e a forte procura por casas também apoiarão a dinâmica do setor da construção, apesar das taxas de juro mais elevadas na Zona Euro\". Apesar das incertezas e do tumulto global, \"as exportações deverão ganhar força à medida que a procura externa aumentar\", refere a OCDE. Nesta edição, os economistas da organização já não destacam o papel do turismo, como têm feito. A inflação \"deverá situar-se, em média, em 3,2% em 2026 e diminuir gradualmente, à medida que os preços internacionais da energia recuem e a procura interna modere\". Na análise de riscos, a OCDE considera que a economia pode crescer mais do que se prevê com \"um desempenho das exportações mais forte do que o esperado, sobretudo nos serviços\", e por via de \"uma redução mais acentuada da taxa de poupança das famílias\", se estas drenarem mais valor do seu património para fazer mais consumo, por exemplo. A economia pode ser travada caso se verifiquem \"perturbações prolongadas nos mercados da energia, uma inflação mais persistente e a ocorrência de novos fenómenos meteorológicos extremos\", como novas tempestades (recordemos a Kristin), secas, incêndios de grande magnitude. \"Poderão penalizar o crescimento económico\". Governo \"neutro\" Como referido, a OCDE considera que a política orçamental \"será restritiva em 2027 e globalmente neutra em 2028\". \"Projeta-se que o saldo primário estrutural [saldo sem juros] melhore em 3,3 pontos percentuais do PIB em 2027, refletindo em grande medida o fim gradual das despesas financiadas pelo Plano de Recuperação e Resiliência (PRR) e das medidas temporárias de apoio\". Estes efeitos \"mais do que compensarão o impacto das medidas incluídas na proposta de Orçamento para 2027, nomeadamente a redução do imposto sobre o rendimento das sociedades (IRC), o aumento dos salários da função pública e da despesa social, o acréscimo da despesa com a defesa e a redução da tributação dos rendimentos de arrendamento\". Subsídio do ISP acaba em 2027 A OCDE diz ainda que \"as medidas de apoio relacionadas com fenómenos meteorológicos extremos representaram 0,5% do PIB em 2026 e deverão terminar em 2027, tal como as medidas relacionadas com a energia, incluindo as reduções dos impostos sobre os combustíveis rodoviários e os subsídios\". Nos fundos europeus, também haverá um fim de parte deles. \"Os desembolsos do PRR, que deverão atingir um pico superior a 3% do PIB em 2026 sob a forma de subvenções e empréstimos, mas diminuirão posteriormente, exercendo um efeito negativo sobre o investimento público, apesar do aumento da despesa financiada pelos fundos de coesão europeus\". \"Em 2028, uma nova redução do imposto sobre o rendimento das sociedades deverá proporcionar algum apoio à atividade económica\", espera a OCDE, baseando-se nas promessas do atual governo no seu programa. E uma nota final para o facto de o salário mínimo ter aumentado 5,7% em 2026, devendo ganhar mais 5,4% em 2027 e 5,2% em 2028. \"Vai apoiar o crescimento dos salários\", conclui a OCDE. Bruxelas prevê \"pequenos défices\" em vez dos \"pequenos excedentes\" do Governo OE2027. Governo prevê crescimento superior a 2% apoiado em subida explosiva do investimento privado Banco de Portugal revê crescimento em alta até 2027 e melhora ponto de partida para o Orçamento do Estado Economia portuguesa resiste, mas OE2027 tem pouca margem para grandes medidas FMI vê crescimento português a perder força, contas públicas equilibradas e perigos \"elevados\" na habitação",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diário de Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "'Raios e Sombras'. Memórias e fantasmas da história de França",
+   "enlace": "https://www.dn.pt/cultura/raios-e-sombras-memrias-e-fantasmasda-histria-de-frana",
+   "publicada": "2026-12-04T09:58+00:00",
+   "vista": "2026-12-04T10:24+00:00",
+   "resumen": "",
+   "texto": "Através da acção de alguns distribuidores e exibidores, e também de iniciativas como a Festa do Cinema Francês, a produção cinematográfica francesa tem recuperado uma parte da sua antiga presença no mercado português. Ainda assim, não desapareceram os preconceitos que tendem a classificar os filmes franceses como objetos obrigatoriamente “autorais” e “artesanais”. Realizado por Xavier Giannoli, Raios e Sombras pode ajudar a desmentir tal simplismo — distribuído pela Alambique Filmes, chegou ontem, para já, a salas de Lisboa (Nimas e El Corte Inglés), Porto (Arrábida), Coimbra (Alma Shopping) e Almada (Forum). Em termos industriais, será interessante referir que Raios e Sombras , com um orçamento de 31 milhões de euros, é um dos filmes mais caros da produção francesa dos últimos anos — a Gaumont não investia tanto num único título desde 2018. Nas salas de França ultrapassou os 900 mil espectadores, número impressionante para uma duração que excede as três horas. No seu cerne encontramos memórias da França ocupada pelos nazis. Duas personagens verídicas polarizam a ação: o jornalista Jean Luchaire (1901- 1946) e a atriz, sua filha, Corinne Luchaire (1921-1950). Através das notáveis composições de Jean Dujardin e Nastya Golubeva, deparamos com uma teia política e moral enraizada no contexto da Ocupação — Golubeva, com 21 anos, é mesmo uma admirável revelação, ela que era apenas conhecida através dos filmes dirigidos pelo pai, Leos Carax, em que já participara. Corinne emerge como a voz condutora do filme. Depois da guerra, em 1948, e da execução do pai, condenado por colaboração com os alemães, é ela, sozinha perante um gravador, que tenta por alguma ordem no turbilhão de memórias da França ocupada. Tais memórias são tanto mais perturbantes quanto o pai, antes de ceder aos nazis, se distinguira como um jornalista pacifista, empenhado na amizade franco-alemã, aliás na companhia de Otto Abetz (Auguste Diehl), alemão que acreditava na manutenção do diálogo com Hitler como forma de consolidar a paz na Europa. Com o seu título “roubado” a uma obra poética de Victor Hugo ( Les Rayons et les Ombres , 1840), o filme organiza-se a partir de um dispositivo clássico de “flashback”: para Corinne, os acontecimentos baralham o objectivo e o fantasmático, compelindo-a a lidar com a herança dos crimes do pai, e também de Abetz, que chegou ao posto de embaixador do Terceiro Reich em Paris. Depois de uma bela adaptação de Balzac, Ilusões Perdidas (2021) , Giannoli, sempre com a colaboração de Jacques Fieschi na escrita do argumento, consegue recuperar um modelo tradicional de espetáculo (de grande espetáculo , tendo em conta os já citados meios de produção) que, em última instância, preserva uma relação dinâmica com o classicismo francês. Algumas formas de condenação de Raios e Sombras em França são significativas do seu valor artístico, indissociavelmente ideológico. Na prática, Giannoli “atreve-se” a não aplicar os clichés do politicamente correto para abordar a Ocupação e o colaboracionismo , recusando dividir os franceses entre “puros” e “impuros” separados por uma fronteira sempre nítida, para sempre consolidada. Ele próprio o disse numa entrevista televisiva ( Quotidien , TMC, 13 abril), quando referiu que o seu filme perturba a narrativa segundo a qual “a esquerda não colaborou, foi sempre a extrema-direita\". O filme confronta-se (e confronta-nos) com a densidade de cada personagem, permitindo-nos compreender que a utilização mecânica da dicotomia “direita/esquerda” não é uma fórmula automática de descrição e compreensão das convulsões que se viveram. Nesta perspetiva, faz sentido considerar que Raios e Sombras vem inscrever-se numa galeria de filmes franceses que, ao longo das décadas, têm arriscado lidar com os mesmos temas — bastará citar os exemplos de Tristeza e Compaixão (1969), de Marcel Ophüls, Lacombe Lucien, o Colaboracionista (1974), de Louis Malle, ou Um Herói Muito Discreto (1996), de Jacques Audiard, para lembrar a riqueza e os contrastes de tal galeria.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diário de Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Brasília sem borsalino",
+   "enlace": "https://www.dn.pt/opiniao-dn/braslia-sem-borsalino",
+   "publicada": "2026-12-03T00:01+00:00",
+   "vista": "2026-12-04T10:24+00:00",
+   "resumen": "",
+   "texto": "Na cultura pop inglesa, o filme Borsalino é conhecido por ter sido o programa interrompido pela BBC1 para anunciar o acidente de carro em que Diana, princesa de Gales, morreu a 31 de agosto de 1997. Mas na cultura cinéfila francesa é célebre, sobretudo, por ter sido o primeiro em que os icónicos Alain Delon e Jean-Paul Belmondo, que já se haviam cruzado três vezes em papéis secundários, dividiram o protagonismo no grande ecrã. A obra, de Jacques Deray, aborda o vértice marselhês de um triângulo de poder, à moda daquele que Crasso, Pompeu e Júlio César partilharam na Roma Antiga dois milénios antes, comummente apelidado de French Connection e que gerou outros clássicos do cinema e alguns títulos essenciais de não-ficção. O vértice principal da “conexão francesa” era a máfia corsa, que Delon e Belmondo, de borsalino na cabeça, aquele chapéu de luxo típico dos mafiosos da primeira metade do século passado, representavam no filme. Por reprimirem à força sindicatos e apoiarem os partidos conservadores franceses, os mafiosos traficavam droga à vontade, beneficiando-se da cumplicidade dos políticos locais aliados e do silêncio da CIA, instruída pelas autoridades americanas a apoiá-los em nome da luta contra o comunismo no contexto da Guerra Fria. Na Brasília de 2026 também há conexões à francesa ou triunviratos à romana. Davi Alcolumbre, presidente do Senado, quer ser reeleito, mas para isso precisa dos votos, ou da abstenção, dos senadores bolsonaristas. Os senadores bolsonaristas querem aliviar a pena de Jair Bolsonaro, mas para isso precisam da boa vontade de Alexandre de Moraes, o poderoso juiz do Supremo Tribunal Federal (STF) que os condenou. E Moraes precisa de se salvar de um impeachment , que os maioritários senadores bolsonaristas ameaçam pedir, e conta com a reeleição do amigo Alcolumbre para bloquear esse pedido. Vai daí, Alcolumbre foi em pessoa ao STF pedir a Moraes para ele decidir aliviar a pena dos bolsonaristas condenados por golpe, Jair incluído. Moraes disse sim. Dessa forma, os bolsonaristas votarão para reeleger Alcolumbre que, por sua vez, bloqueará a queda de Moraes. Eis o imoral da história. Salva-se Moraes, enterrado até ao pescoço no escândalo em torno de Daniel Vorcaro, o banqueiro corrupto com quem trocou 316 mensagens, em cujos jatos voou oito vezes e com quem o escritório de advocacia da mulher ganhou 18 milhões de euros em contratos. Salva-se Alcolumbre, também citado no escândalo do banco de Vorcaro e cuja última sondagem Atlas Intel Bloomberg apontava para 81% de avaliação popular negativa contra minúsculos 3% de positiva. E salva-se Bolsonaro, o aprendiz de Jorge Videla, de Augusto Pinochet e de outros tiranetes sul-americanos na arte do golpe de Estado, que foi condenado por, entre outros crimes, ter autorizado um plano de eliminação por envenenamento dos eleitos Lula da Silva e Geraldo Alckmin e do próprio Moraes. Nos conluios da Brasília de 2026, só o borsalino na cabeça está fora de moda desta gente.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Canarias Ahora",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Arde una guagua en plena TF-5",
+   "enlace": "https://www.eldiario.es/canariasahora/sucesos/arde-guagua-plena-tf-5_1_13716387.html",
+   "publicada": "2026-12-04T10:16+00:00",
+   "vista": "2026-12-04T10:24+00:00",
+   "resumen": "Hasta el lugar se desplazaron Bomberos de Tenerife, que procedieron a apagar las llamas en el vehículo, que quedó detenido en la vía, en el margen derecho Una guagua de tamaño mediano de la compañía Lugoca ha ardido este viernes por la mañana, minutos después de las 09.00 horas, en plena TF-5, justo frente al pabellón Santiago Martín de La Laguna, en sentido norte. Hasta el lugar se desplazaron Bomberos de Tenerife, que procedieron a apagar las llamas en el vehículo, que quedó detenido en la vía, en el margen derecho. Camión de bomberos, junto a la guagua que ha ardido este viernes en la TF-5.",
+   "texto": "Arde una guagua en plena TF-5\n                     4 de diciembre de 2026\n                    10:16 h (Hora canaria)\n                \n0\nUna guagua de tamaño mediano de la compañía Lugoca ha ardido este viernes por la mañana, minutos después de las 09.00 horas, en plena TF-5, justo frente al pabellón Santiago Martín de La Laguna, en sentido norte.\nHasta el lugar se han desplazado Bomberos de Tenerife, que están procediendo a apagar las llamas en el vehículo, que quedó detenido en la vía, en el margen derecho.\nComo consecuencia de este incidente, se está formando un atasco en la autopista en sentido norte.\n(Habrá ampliación)",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Samsung Wallet celebra su 10º aniversario en España tras superar los 500 millones de transacciones y añadir nuevas funcionalidades",
+   "enlace": "https://www.laprovincia.es/comunicacion-empresarial/2026/12/04/samsung-wallet-celebra-10o-aniversario-137173278.html",
+   "publicada": "2026-12-04T09:13+00:00",
+   "vista": "2026-12-04T10:24+00:00",
+   "resumen": "Samsung Electronics España celebra el décimo aniversario de su cartera digital, cuyo recorrido en nuestro país comienza con el lanzamiento de Samsung Pay el 2 de junio de 2016. Diez años después, el servicio se presenta como Samsung Wallet, una plataforma que integra pagos, credenciales, llaves de acceso y otros servicios digitales para facilitar el día a día de los usuarios. Bajo el lema ‘Más allá de la cartera digital’, Samsung reúne en Madrid a sus principales partners y representantes de diferentes sectores para poner en valor una década de avances tecnológicos y alianzas que contribuyen a",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
   }
  ]
 }
