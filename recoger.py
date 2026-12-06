@@ -26,6 +26,9 @@ Cambios del 29-nov-2026 (mantenimiento semanal):
   - «video»: los enlaces o títulos que encajan se marcan «solo_video» (Al Jazeera, France 24, RTP).
   - Texto «rss» de menos de 1500 caracteres: «rss (puede estar incompleto)».
   - En las portadas, la lista «descartar_titulos» del periódico se aplica también al título real.
+
+Cambios del 06-dic-2026 (mantenimiento semanal):
+  - Al borrar archivos viejos, borra también los pequeños (-indice y -temas), que crea archivos_pequenos.py.
 """
 
 import json
@@ -344,7 +347,8 @@ def borrar_antiguos(hoy):
     limite = hoy - timedelta(days=DIAS_GUARDADOS)
     for ruta in DATOS.glob("*.json"):
         try:
-            if datetime.strptime(ruta.stem, "%Y-%m-%d").date() < limite:
+            # [:10]: también borra los archivos pequeños (AAAA-MM-DD-indice y AAAA-MM-DD-temas)
+            if datetime.strptime(ruta.stem[:10], "%Y-%m-%d").date() < limite:
                 ruta.unlink()
         except ValueError:
             pass
