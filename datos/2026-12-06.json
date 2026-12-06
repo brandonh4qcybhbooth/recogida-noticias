@@ -1,0 +1,867 @@
+{
+ "fecha": "2026-12-06",
+ "zona_horaria": "Atlantic/Canary",
+ "recogidas": [
+  {
+   "hora": "2026-12-06T00:59+00:00",
+   "por_fuente": {
+    "Renascença": 0,
+    "BBC": 0,
+    "Al Jazeera": 5,
+    "DW": 0,
+    "NPR": 1,
+    "Euronews": 0,
+    "Politico Europe": 0,
+    "France 24": 0,
+    "EUobserver": 0,
+    "RTVE": 0,
+    "elDiario.es": 0,
+    "20minutos": 0,
+    "El Confidencial": 0,
+    "The Objective": 0,
+    "Europa Press": 0,
+    "RTP": 5,
+    "SIC Notícias": 1,
+    "CNN Portugal": 3,
+    "Notícias ao Minuto": 4,
+    "Diário de Notícias": 0,
+    "Canarias Ahora": 0,
+    "RTVC": 1,
+    "Diario de Avisos": 12,
+    "Canarias7": 4,
+    "La Provincia": 4,
+    "El Día": 4,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "Renascença",
+     "error": "ReadTimeout: HTTPSConnectionPool(host='rr.pt', port=443): Read timed out. (read timeout=30)"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 23,
+     "repetidas": 23,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-05T23:09+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-06T00:21+00:00"
+    },
+    "DW": {
+     "leidas": 149,
+     "repetidas": 27,
+     "antiguas": 122,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-05T22:20+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 9,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-06T00:28+00:00"
+    },
+    "Euronews": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-05T20:40+00:00"
+    },
+    "Politico Europe": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-05T17:21+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-05T19:40+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 6,
+     "antiguas": 14,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-05T10:17+00:00"
+    },
+    "RTVE": {
+     "leidas": 60,
+     "repetidas": 38,
+     "antiguas": 18,
+     "descartadas": 0,
+     "no_noticias": 4,
+     "sobran": 0,
+     "mas_reciente": "2026-12-05T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 106,
+     "repetidas": 95,
+     "antiguas": 11,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-05T20:51+00:00"
+    },
+    "20minutos": {
+     "leidas": 190,
+     "repetidas": 160,
+     "antiguas": 29,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-05T23:07+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 15,
+     "repetidas": 10,
+     "antiguas": 5,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-05T18:49+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-05T22:48+00:00"
+    },
+    "Europa Press": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-05T22:12+00:00"
+    },
+    "RTP": {
+     "leidas": 50,
+     "repetidas": 31,
+     "antiguas": 0,
+     "descartadas": 14,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-06T00:30+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 9,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-05T23:34+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 47,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-05T23:50+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 689,
+     "antiguas": 7,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-05T23:56+00:00"
+    },
+    "Diário de Notícias": {
+     "leidas": 1,
+     "repetidas": 1,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-05T21:20+00:00"
+    },
+    "Canarias Ahora": {
+     "leidas": 98,
+     "repetidas": 54,
+     "antiguas": 44,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-05T19:21+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 33,
+     "antiguas": 15,
+     "descartadas": 0,
+     "no_noticias": 11,
+     "sobran": 0,
+     "mas_reciente": "2026-12-05T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Diario de Avisos": {
+     "leidas": 20,
+     "repetidas": 8,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-06T00:14+00:00"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 91,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 5,
+     "sobran": 0,
+     "mas_reciente": "2026-12-05T23:19+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 14,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2026-12-06T00:15+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 14,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2026-12-06T00:15+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 57,
+     "repetidas": 12,
+     "antiguas": 45,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 50,
+     "repetidas": 20,
+     "antiguas": 29,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 0,
+     "antiguas": 20,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-01T08:12+00:00"
+    }
+   },
+   "noticias_nuevas": 44
+  }
+ ],
+ "noticias": [
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Cars swept away as floods devastate Portugal’s Azores",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/6/cars-swept-away-as-floods-devastate-portugals-azores?traffic_source=rss",
+   "publicada": "2026-12-06T00:21+00:00",
+   "vista": "2026-12-06T00:59+00:00",
+   "resumen": "Floodwaters swept cars through the streets of Portugal’s Sao Miguel Island after torrential rain battered the Azores.",
+   "texto": "Cars swept away as floods devastate Portugal’s Azores\nNewsFeed\nCars swept away as floods devastate Portugal’s Azores\nFloodwaters swept cars through the streets of Portugal’s Sao Miguel Island after torrential rain battered the Azores. At least five people have been injured and dozens left homeless.\nPublished On 6 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Iran war live: IRGC says five tankers on fire; Hezbollah protests in Beirut",
+   "enlace": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss",
+   "publicada": "2026-12-06T00:00+00:00",
+   "vista": "2026-12-06T00:59+00:00",
+   "resumen": "Hezbollah says its supporters will continue protests against decision to send a weapons case to country's highest court.",
+   "texto": "Live updatesLive updates, \nIran war live: IRGC says five tankers on fire; Hezbollah protests in Beirut\nHezbollah says its supporters will continue protests against a Lebanese government decision to send a weapons smuggling case to a security court.\nPublished On 6 Dec 2026\n- Iran’s Foreign Minister Abbas Araghchi says a lack of trust is the real obstacle to ending the conflict with the US, and accuses Washington and Israel of wanting to prolong the war.\n- Iran’s IRGC says five oil tankers have exploded and caught fire in the Strait of Hormuz “while carrying out illegal crude oil transfers”.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Full stop saves Palestine Action protester from ‘terrorism’ arrest",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/5/full-stop-saves-palestine-action-protester-from-terrorism-arrest?traffic_source=rss",
+   "publicada": "2026-12-05T23:47+00:00",
+   "vista": "2026-12-06T00:59+00:00",
+   "resumen": "A UK police officer has told a protester that adding a full stop to a Palestine Action sign will prevent arrest.",
+   "texto": "Full stop saves Palestine Action protester from ‘terrorism’ arrest\nNewsFeed\nFull stop saves Palestine Action protester from ‘terrorism’ arrest\nA UK police officer has told a protester that adding a full stop to a Palestine Action support sign will prevent her being arrested on terrorism charges. Watch the exchange here.\nPublished On 5 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Bethlehem Christmas tree lights up during troubled times",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/5/bethlehem-christmas-tree-lights-up-during-troubled-times?traffic_source=rss",
+   "publicada": "2026-12-05T23:39+00:00",
+   "vista": "2026-12-06T00:59+00:00",
+   "resumen": "Bethlehem lit its Christmas tree in Manger Square for a second year since suspending festivities during the Gaza war.",
+   "texto": "Bethlehem Christmas tree lights up during troubled times\nNewsFeed\nBethlehem Christmas tree lights up during troubled times\nBethlehem lit its Christmas tree in Manger Square for a second year since suspending festivities during the Gaza war, as crowds gathered near the Church of the Nativity to mark the start of Christmas.\nPublished On 5 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
+   "enlace": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
+   "publicada": "2026-12-05T23:34+00:00",
+   "vista": "2026-12-06T00:59+00:00",
+   "resumen": "IRGC's naval forces say the vessels were transporting crude oil illicitly and using ‘unauthorised routes'.",
+   "texto": "Five oil tankers catch fire in Strait of Hormuz, Iran says\nIran’s naval forces say the vessels were transporting crude oil illicitly and using ‘unauthorised routes’.\nIran’s Islamic Revolutionary Guard Corps (IRGC) navy has said five tankers caught fire in the Strait of Hormuz after committing multiple violations, including the use of “unauthorised” routes.\n“Five violating oil tankers which had committed multiple violations, including the illicit transport of crude oil, the use of unauthorised routes and the transfer of cargo to larger vessels, were struck by explosions and intense fires,” the IRGC naval forces said on Saturday in a statement carried by Iran’s IRNA news agency.\nThe explosions occurred on Saturday in the eastern part of the Strait of Hormuz as the vessels, which had switched off their tracking systems, attempted to transfer oil, according to IRNA.\nThe IRGC reissued its warning to tanker owners, shipping companies and vessel commanders that disregarding maritime regulations in the Strait of Hormuz could put crew and cargo at serious risk.\nAttacks off UAE coast\nThe IRGC’s statement was issued after the UK Maritime Trade Operations (UKMTO) reported four incidents on Friday and Saturday involving tankers anchored off the United Arab Emirates.\nOne attack took place 10 nautical miles (18.5km) off the coastal town of Fujairah, where three crew members were evacuated to hospital, the agency said, without specifying when it happened.\nA tanker caught fire after being hit by an unknown projectile 18 nautical miles (33km) east of Fujairah at 04:56 GMT on Saturday. The agency said the fire had since been extinguished and all crew members were safe and accounted for.\nA separate attack took place 15 nautical miles (28km) east of Dibba at about 20:06 GMT on Friday.\nThe UKMTO reported an attack on a vessel 9 nautical miles (17km) east of Fujairah on Friday, injuring several crew members.\nGulf states now ‘smack in the middle’ of regional war\nMeanwhile, Qatar’s Foreign Ministry spokesperson Majed al-Ansari told the Doha Forum that Gulf states are “smack in the middle of a conflict that is affecting our existence, our economic models”.\n“We find ourselves now in an international crisis where shipping routes, supply chains, energy, food security, all of it is being threatened every day by the continuation of this crisis,” he said, adding that the US-Israel war on Iran has changed how governments across the Gulf assess threats.\nIran’s Foreign Minister Abbas Araghchi told Al Jazeera at the Doha Forum that the continuing US military build-up in the region and economic pressure on his country could lead to further hostilities, adding that Iran’s armed forces remain ready to respond to further attacks if necessary.\nAraghchi said the US had failed to achieve its objectives in its war on Iran. He insisted that neither military force nor sanctions could resolve the conflict and that negotiations offered the only way forward.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "NPR",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Trump renames 2 California landmarks in honor of John Wayne after airport name change",
+   "enlace": "https://www.npr.org/2026/12/05/nx-s1-6066541/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change",
+   "publicada": "2026-12-06T00:28+00:00",
+   "vista": "2026-12-06T00:59+00:00",
+   "resumen": "President Trump called the decision to remove the movie's star name from the Orange County airport \"terrible.\"",
+   "texto": "Trump renames 2 California landmarks in honor of John Wayne after airport name change\nPresident Trump has renamed two landmarks in California in honor of John Wayne after local officials voted to remove the actor's name from an Orange County airport this week.\nTrump on Friday signed an executive order directing the Interior Department to change San Bernardino National Forest, east of Los Angeles, to \"John Wayne National Forest\" and Santiago Peak to \"John Wayne Peak.\" Wayne filmed two movies, \"North to Alaska\" and \"Shepherd of the Hills,\" in the forest. Santiago Peak is the highest point in Orange County, where Wayne lived.\nThe move follows a 3-2 vote on Tuesday by the Orange County Board of Supervisors to strip Wayne's name from the airport over racist comments made by the actor more than 50 years ago. The airport's name will be reverted back to Orange County Airport, which was changed in 1979 in memory of Wayne. The Academy Award-winning movie star, nicknamed \"Duke,\" was an icon of Hollywood's Golden Age when he was known for his roles in Westerns.\nDuring an interview with Playboy magazine in 1971, Wayne said he was supportive of white supremacy, used a homophobic word and derided indigenous land rights.\n\"I believe in white supremacy until the [B]lacks are educated to a point of responsibility. I don't believe in giving authority and positions of leadership and judgment to irresponsible people,\" Wayne said during the interview.\nHe also said he did not have remorse for native peoples losing their land in America.\n\"I don't feel we did wrong in taking this great country away from them, if that's what you're asking,\" Wayne said. \"Our so-called stealing of this country from them was just a matter of survival. There were great numbers of people who needed new land, and the Indians were selfishly trying to keep it for themselves.\"\nSpeaking to reporters on Friday, the president criticized the decision to remove Wayne's name from the airport as \"terrible.\"\n\"He was an amazing man, 50 years ago he made a statement that was not good,\" Trump said. \"I'm looking into the power of the federal government over that airport.\"\nLater Friday, Trump said he was defending \"the ultimate source of America's strength, our culture,\" before signing the executive order to rename the Southern California landmarks on stage during the Reagan National Defense Forum in Simi Valley, Calif.\n\"One of the fundamental challenges of our time is the defense of Western people, culture, and heritage,\" Trump said during his speech. \"Not only will we not apologize for what the West has achieved, we will promote that heritage proudly.\"\nAfter his remarks, he welcomed members of Wayne's family on stage and signed the executive order. Transportation Sec. Sean Duffy on Friday also said he directed the Federal Aviation Administration to keep the John Wayne Airport name on federal aviation charts.\n\"Even better? We're naming three new sky navigation waypoints over Orange County — JOHNW, WAYNN, and TDUKE… so pilots and air traffic controllers honor the Duke every single day!,\" Duffy posted on social media.\nThe Trump administration's actions were welcomed by Wayne's family.\nJodi Balma, a political science professor at Fullerton College, said renaming the landmarks after Wayne is an \"easy win\" for Trump to curry favor among his supporters following the administration's punishing losses in this year's midterm elections swept by Democrats.\n\"After suffering the midterm defeats, I think that this is his comfort zone,\" Balma said. \"It's easy to, you know, stir up anger and outrage for the defending of these childhood heroes of so many older Americans.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "RTP",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "0h IPMA prolonga até às 05h locais o aviso amarelo para as Ilhas de São Miguel e de Santa Maria",
+   "enlace": "https://www.rtp.pt/noticias/noticiario-antena1/0h-ipma-prolonga-ate-as-05h-locais-o-aviso-amarelo-para-as-ilhas-de-sao-miguel-e-de-santa-maria_a1_1783668",
+   "publicada": "2026-12-06T00:30+00:00",
+   "vista": "2026-12-06T00:59+00:00",
+   "resumen": "",
+   "texto": null,
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "RTP",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "23h IL pede ao PR que acabe com as hesitações e ajude a resolver o que passa à volta do OE",
+   "enlace": "https://www.rtp.pt/noticias/noticiario-antena1/23h-il-pede-ao-pr-que-acabe-com-as-hesitacoes-e-ajude-a-resolver-o-que-passa-a-volta-do-oe_a1_1783666",
+   "publicada": "2026-12-05T23:39+00:00",
+   "vista": "2026-12-06T00:59+00:00",
+   "resumen": "",
+   "texto": null,
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "RTP",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Manchester City empata em Brentford",
+   "enlace": "https://www.rtp.pt/noticias/futebol-internacional/manchester-city-empata-em-brentford_d1783665",
+   "publicada": "2026-12-05T23:36+00:00",
+   "vista": "2026-12-06T00:59+00:00",
+   "resumen": "O Brentford ‘travou’ o ‘vice’ Manchester City na perseguição ao Arsenal, com um empate 1-1, na 14.ª jornada da Liga inglesa, depois de na jornada anterior ter obtido resultado igual com os ‘gunners’.",
+   "texto": "Futebol Internacional\n    \nManchester City empata em Brentford\nO Brentford ‘travou’ o ‘vice’ Manchester City na perseguição ao Arsenal, com um empate 1-1, na 14.ª jornada da Liga inglesa, depois de na jornada anterior ter obtido resultado igual com os ‘gunners’.\n            \n                Com Matheus Nunes e Ruben Dias no ‘onze’, o norueguês Erling Haaland colocou o Manchester City em vantagem na conversão de uma grande penalidade, aos 45 minutos, mas o Brentford, já com Fábio Carvalho em campo, empatou pelo brasileiro Igor Thiago, aos 88.\nO Manchester City, que na terça-feira defronta o FC Barcelona para a fase de liga da Liga dos Campeões, segue na segunda posição da Premier League, com 27 pontos, a três do líder e campeão Arsenal, que no domingo pode alargar a vantagem no embate com o rival londrino Tottenham.\nO Brentford ocupa a sexta posição, com 22, a um ponto do Leeds (quinto) e a dois do Brigthon (quarto), ficando à porta da luta pelos lugares de acesso à Liga dos Campeões.\nO Manchester United respondeu ao ‘apertão’ dos adeptos, que retiveram a equipa à saída para Old Trafford, provocando um atraso de 95 minutos no início do jogo, ao vencer o Coventry, por 3-1, com um golo e duas assistências de Bruno Fernandes.\nUma entrada forte da equipa orientada por Mauricio Pochettino rendeu dois golos pelo brasileiro Matheus Cunha, aos oito e 10 minutos, assistido por Bruno Fernandes, que marcou o 3-0, aos 30, solicitado pelo compatriota Diogo Dalot.\nO Manchester United continuou a dominar e a dispor de oportunidades de golo, uma das mais flagrantes desperdiçada por Bryan Mbeumo, aos 50 minutos, com um remate dentro da área por cima da barra, após mais um passe de Bruno Fernandes.\nO treinador argentino deitou as mãos à cabeça no banco do Manchester United e mais preocupado ficou com o penálti concedido logo a seguir por Matheus Cunha, que Jack Rudoni converteu no 3-1, aos 53 minutos, resultado com que se atingiu o final do jogo.\nApós três derrotas consecutivas na Premier League, o Manchester United, que na terça-feira recebe o Leipzig, para a fase de liga da Liga dos Campeões, somou a sua segunda vitória na prova e segue na 18.ª posição, em zona de despromoção, com 11 pontos.\nO Coventry, única equipa que ainda não empatou nenhum jogo e que teve uma entrada em falso no campeonato, com quatro derrotas consecutivas, segue na 14.ª posição, com 15 pontos.\nEm Stamford Bridge, o Chelsea, com Pedro Neto a titular, ‘afundou’ o Liverpool (3-0), com os ‘reds’, reduzidos a 10 jogadores desde a expulsão de Barcola, aos 60 minutos, a caírem com estrondo, quatro dias antes de defrontarem o FC Porto.\nO triunfo, com golos de Caicedo, aos 17 minutos, Emegha (82) e Estêvão (87), aproxima o Chelsea (sétimo) do top 5.\nCom o português Costinha a titular, o Brighton empatou a 0-0 em casa do Nottingham Forest (15.º, com 14 pontos), e falhou o ataque ao terceiro lugar, uma vez que não tirou partido do desaire do Liverpool.\nUma inesperada derrota do Bournemouth, do português António Silva, na receção ao Hull (2-0), com golos do francês Gourna-Douath, aos 29 minutos, e Belloumi (67), permitiu ao Leeds ‘destroná-lo’ do quinto lugar na Liga.\nO Bournemouth caiu para oitavo, mantendo 22 pontos, os mesmos de Chelsea (sétimo), enquanto o Hull segue logo a seguir com 21 pontos.\nQuem aproveitou o desaire foi o Leeds, que ascendeu à quinta posição, com 23 pontos, depois de vencer na receção ao Ipswich (2-1).\nEm Birmingham, a tarde foi difícil para o Aston Villa (12.º), de Unai Emery, que esteve a perder por 3-0 com um Crystal Palace que vinha do 20.º e último lugar, mas cavalgou na segunda parte uma recuperação que lhe deu o empate (3-3).\n(Com Lusa)",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "RTP",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Seguro felicita grupo coral infantil por \"manter tradição\" do cante alentejano e diz que \"ninguém colhe sem semear\"",
+   "enlace": "https://www.rtp.pt/noticias/pais/seguro-felicita-grupo-coral-infantil-por-manter-tradicao-do-cante-alentejano-e-diz-que-ninguem-colhe-sem-semear_n1783663",
+   "publicada": "2026-12-05T23:30+00:00",
+   "vista": "2026-12-06T00:59+00:00",
+   "resumen": "O Presidente da República recebeu este sábado, no Palácio de Belém, o Grupo Coral Infantil de Ourique, a quem chamou de \"embaixadores de Ourique\". Fala em \"paixão enorme pelo cante alentejano\" por \"trazer mistura de beleza com revolta contra as injustiças\".",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "RTP",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Barcelona alarga vantagem em Espanha",
+   "enlace": "https://www.rtp.pt/noticias/futebol-internacional/barcelona-alarga-vantagem-em-espanha_d1783662",
+   "publicada": "2026-12-05T23:25+00:00",
+   "vista": "2026-12-06T00:59+00:00",
+   "resumen": "O FC Barcelona goleou o Celta de Vigo por 4-1, em jogo da 15.ª jornada da Liga espanhola, deixando provisoriamente o Real Madrid, de José Mourinho, a nove pontos.",
+   "texto": "Futebol Internacional\n    \nBarcelona alarga vantagem em Espanha\nO FC Barcelona goleou o Celta de Vigo por 4-1, em jogo da 15.ª jornada da Liga espanhola, deixando provisoriamente o Real Madrid, de José Mourinho, a nove pontos.\n            \n                Com João Cancelo titular, Gavi, aos 42 minutos, o inglês Anthony Gordon, aos 57, e o brasileiro Raphinha, aos 68 e 81, fizeram os golos dos catalães, enquanto o sueco Williot Swedberg reduziu para os galegos, aos 89.\nNo primeiro tento, Gavi, de fora da área, colocou fora do alcance do guarda-redes, depois Gordon, em lance individual, fletiu para o centro e atirou em arco.\nO brasileiro Raphinha, que só entrou na etapa complementar, sentenciou com um remate forte em zona central, após recuperação ofensiva, e depois bisou ao ‘encostar’ na pequena área, em lance com o guarda-redes fora da baliza.\nO FC Barcelona soma agora 45 pontos - em 16 jogos -, mais nove do que o Real Madrid, que visita o Athletic Bilbau, no domingo, e mais 11 do que o Atlético de Madrid, que é terceiro e recebe o Betis, quarto, com 27.\nO Levante, treinado pelo português Luís Castro, somou hoje o sexto encontro sem vencer na Liga espanhola de futebol, depois de perder em casa do Rayo Vallecano, por 2-1.\nA equipa dos arredores de Madrid chegou ao 2-0, com golos de Jorge De Frutos (24 minutos) e Álvaro García (57), com o camaronês Etta Eyong (79) ainda a reduzir para o Levante.\nDepois de ter sido eliminado da Taça do Rei pelo Antequera, nos distritais da Andaluzia, o Levante volta a ter um resultado negativo e segue em zona de despromoção na Liga espanhola, no 18.º e antepenúltimo posto, com 12 pontos, enquanto o Rayo Vallecano subiu a 12.º, com 18.\nNo primeiro encontro do dia, o Deportivo foi vencer por 2-1 a casa do Racing Santander, que até se adiantou no marcador por Sergio Canales (26), mas os galegos deram a volta, com tentos do italiano Giacomo Quagliata (38) e do gabonês Pierre-Emerick Aubameyang (47).\nNo seu regresso à Liga espanhola, o Deportivo está na 11.ª posição, com 18 pontos, menos dois do que o Racing Santander, que está em oitavo.\nO Villarreal venceu em casa à Real Sociedad, por 3-1, e, mesmo com um jogo a menos, ficou a um ponto do sexto lugar, ocupado pelo seu rival, em mau momento, com a quarta derrota consecutiva.\n(Com Lusa)",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "SIC Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"Procedimentos sem complicações\": Lula da Silva operado a carcinoma e pálpebras",
+   "enlace": "https://sicnoticias.pt/mundo/brasil/2026-12-05-procedimentos-sem-complicacoes-lula-da-silva-operado-a-carcinoma-e-palpebras-9213e405",
+   "publicada": "2026-12-05T23:34+00:00",
+   "vista": "2026-12-06T00:59+00:00",
+   "resumen": "O líder progressista, que iniciará o seu quarto mandato não consecutivo em janeiro próximo, deverá regressar às suas \"atividades habituais\" na próxima segunda-feira, sob vigilância médica.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: HTTP Forbidden for url: https://sicnoticias.pt/mundo/brasil/2026-12-05-procedimentos-sem-complicacoes-lula-da-silva-operado-a-carcin"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "IPMA prolonga até domingo aviso amarelo de chuva para São Miguel e Santa Maria",
+   "enlace": "https://cnnportugal.iol.pt/aviso-amarelo/chuva-forte/ipma-prolonga-ate-domingo-aviso-amarelo-de-chuva-para-sao-miguel-e-santa-maria/20261205/6b14a3600cf29f111c0f5e94",
+   "publicada": "2026-12-05T23:50+00:00",
+   "vista": "2026-12-06T00:59+00:00",
+   "resumen": "O IPMA prolongou at&#xe9; &#xe0;s 05:00 locais de domingo o aviso amarelo de chuva forte, com possibilidade de trovoada, para S&#xe3;o Miguel e Santa Maria. O mau tempo j&#xe1; provocou inunda&#xe7;&#xf5;es, movimentos de massa, viaturas arrastadas e dezenas de desalojados, com 102 ocorr&#xea;ncias registadas pela Prote&#xe7;&#xe3;o Civil",
+   "texto": "O IPMA prolongou até às 05:00 locais de domingo o aviso amarelo de chuva forte, com possibilidade de trovoada, para São Miguel e Santa Maria. O mau tempo já provocou inundações, movimentos de massa, viaturas arrastadas e dezenas de desalojados, com 102 ocorrências registadas pela Proteção Civil\nO Instituto Português do Mar e da Atmosfera (IPMA) prolongou até às 05:00 locais (06:00 em Lisboa) de domingo o aviso amarelo para as ilhas de São Miguel e Santa Maria, devido à previsão de chuva forte.\nO IPMA tinha emitido aviso amarelo para as ilhas do grupo Oriental (São Miguel e Santa Maria), por causa da \"precipitação por vezes forte, podendo ser acompanhada por trovoada\", até às 18:00 locais (mais uma hora em Lisboa) de hoje.\nNum novo comunicado divulgado pelas 21:52 locais, o IPMA estende o aviso amarelo até às 05:00 locais de domingo, devido a previsões de \"precipitação por vezes forte, podendo ser acompanhada de trovoada\".\nO aviso amarelo, o menos grave de uma escala de três, é emitido pelo IPMA sempre que existe uma situação de risco para determinadas atividades dependentes da situação meteorológica.\nA chuva forte que na madrugada de hoje atingiu a ilha de São Miguel, nos Açores, teve maior incidência nos concelhos da Ribeira Grande e da Lagoa, com registo de inundações, movimentos de massa, viaturas arrastadas e dezenas de desalojados.\nForam ainda registadas ocorrências nos concelhos de Ponta Delgada e de Vila Franca do Campo.\nA Proteção Civil registou 102 ocorrências, segundo o seu último balanço divulgado.\nA maioria das famílias desalojadas \"está a ser acolhida por familiares\", mas está \"em curso a procura de uma solução de acolhimento institucional para uma família monoparental com três menores\", adiantou o Governo açoriano, numa nota divulgada esta tarde.\nForam ativados os Planos Municipais de Emergência e Proteção Civil dos concelhos da Lagoa e da Ribeira Grande\nO Governo dos Açores informou também que mobilizou meios humanos e materiais para responder às ocorrências, prestar assistência às famílias e recuperar as condições de segurança nas zonas afetadas, numa \"articulação permanente entre os diferentes serviços regionais e as entidades responsáveis pelas operações de socorro e proteção civil\".\nO presidente do Governo Regional (PSD/CDS-PP/PPM), José Manuel Bolieiro, que hoje visitou locais atingidos pela intempérie, disse que o executivo vai apoiar os residentes na recuperação dos danos através do fundo regional de emergência climática.\nBolieiro também admitiu que o mau tempo na ilha de São Miguel causou prejuízos superiores a 2 milhões de euros em infraestruturas críticas de caráter regional (estradas, muros de suporte de vias e taludes), estando outros danos particulares por calcular.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Lula da Silva submetido a cirurgias para remover lesão no braço e corrigir pálpebras",
+   "enlace": "https://cnnportugal.iol.pt/lula-da-silva/cirurgia-lula/lula-da-silva-submetido-a-cirurgias-para-remover-lesao-no-braco-e-corrigir-palpebras/20261205/6b149ffd0cf2c0fc744b8d28",
+   "publicada": "2026-12-05T23:36+00:00",
+   "vista": "2026-12-06T00:59+00:00",
+   "resumen": "De acordo com um comunicado divulgado pelo Hospital S&#xed;rio-Liban&#xea;s, onde decorreram as interven&#xe7;&#xf5;es, o chefe de Estado brasileiro, de 81 anos, realizou tamb&#xe9;m uma &quot;blefaroplastia inferior bilateral&quot;, uma cirurgia &#xe0;s p&#xe1;lpebras",
+   "texto": "De acordo com um comunicado divulgado pelo Hospital Sírio-Libanês, onde decorreram as intervenções, o chefe de Estado brasileiro, de 81 anos, realizou também uma \"blefaroplastia inferior bilateral\", uma cirurgia às pálpebras\nO presidente do Brasil, Luiz Inácio Lula da Silva, foi submetido este sábado a um procedimento cirúrgico num hospital privado em São Paulo para remover uma \"lesão basocelular\" na pele do braço direito, avançou a agência EFE.\nDe acordo com um comunicado divulgado pelo Hospital Sírio-Libanês, onde decorreram as intervenções, o chefe de Estado brasileiro, de 81 anos, realizou também uma \"blefaroplastia inferior bilateral\", uma cirurgia às pálpebras. \"Todos os procedimentos decorreram sem intercorrências\", lê-se no boletim médico, que adianta que Lula da Silva deverá regressar às suas \"atividades habituais\" já na próxima segunda-feira, com acompanhamento médico.\nEsta intervenção ocorre meses depois de o líder brasileiro ter sido operado, em abril deste ano, para retirar uma lesão cancerígena detetada no couro cabeludo — um tipo de cancro da pele comum e de menor gravidade —, tendo-se submetido logo de seguida a três semanas de radioterapia preventiva, que conciliou com a agenda presidencial.\nO historial clínico do líder do Partido dos Trabalhadores (PT) inclui ainda um cancro na laringe em 2011, superado após sessões de quimioterapia e radioterapia, bem como uma cirurgia de emergência durante o atual mandato devido a uma hemorragia intracraniana provocada por uma queda na residência oficial.\nLula da Silva inicia o seu quarto mandato presidencial não consecutivo a 5 de janeiro, após ter derrotado o senador Flávio Bolsonaro, filho mais velho do antigo presidente Jair Bolsonaro, na segunda volta das eleições realizadas em outubro, com 52% dos votos contra 48%.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Ourivesaria assaltada à mão armada em Sintra. Prejuízo pode chegar aos 200 mil euros",
+   "enlace": "https://cnnportugal.iol.pt/assalto-a-ourivesaria/mao-armada/ourivesaria-assaltada-a-mao-armada-em-sintra-prejuizo-pode-chegar-aos-200-mil-euros/20261205/6b149c700cf29f111c0f5e91",
+   "publicada": "2026-12-05T23:21+00:00",
+   "vista": "2026-12-06T00:59+00:00",
+   "resumen": "Durante o assalto, os propriet&#xe1;rios do estabelecimento foram agredidos fisicamente pelos assaltantes",
+   "texto": "Durante o assalto, os proprietários do estabelecimento foram agredidos fisicamente pelos assaltantes\nUma ourivesaria foi assaltada à mão armada este sábado no concelho de Sintra por três suspeitos, num roubo que terá provocado prejuízos que podem ascender aos 200 mil euros.\nDurante o assalto, os proprietários do estabelecimento foram agredidos fisicamente pelos assaltantes. Segundo o relato das vítimas às autoridades, os suspeitos efetuaram ainda vários disparos com arma de fogo no decurso da ação.\nApós o roubo, o grupo colocou-se em fuga numa viatura que se encontra referenciada num processo por abuso de confiança.\nA Polícia Judiciária (PJ) foi entretanto acionada para o local e deverá assumir a investigação do caso, dada a utilização de armas de fogo e a violência exercida.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Bombeiros profissionais solidários com populações afetadas em São Miguel",
+   "enlace": "https://www.noticiasaominuto.com/pais/3095181/mau-tempo-bombeiros-profissionais-solidarios-com-populacoes-afetadas-em-sao-miguel#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-05T23:56+00:00",
+   "vista": "2026-12-06T00:59+00:00",
+   "resumen": "",
+   "texto": "O Secretariado Regional dos Açores da Associação Nacional dos Bombeiros Profissionais e do Sindicato Nacional dos Bombeiros Profissionais manifestou hoje \"profunda solidariedade\" para com as populações afetadas pela intempérie que assolou a ilha de São Miguel. Num momento \"particularmente exigente\", a estrutura representativa dos bombeiros profissionais nos Açores também expressa o seu \"reconhecimento e profundo agradecimento a todos os bombeiros da ilha de São Miguel que, desde a primeira hora, responderam prontamente aos inúmeros pedidos de socorro, mantendo-se, de forma ininterrupta, na linha da frente, ao serviço e em defesa das suas populações\". No comunicado divulgado nas redes sociais, também é enviado \"um forte abraço de solidariedade aos três camaradas bombeiros que ficaram feridos no decurso das operações de socorro, desejando-lhes uma rápida e plena recuperação\". Também em comunicado, a direção e o comando da Associação Humanitária dos Bombeiros Voluntários de Ponta Delgada expressam a sua \"mais profunda e sentida solidariedade\" para com todas as populações afetadas da ilha de São Miguel, particularmente do concelho da Lagoa. \"Neste dia particularmente difícil, queremos igualmente expressar o nosso mais profundo reconhecimento, orgulho e gratidão aos nossos bombeiros, que, perante condições extremamente adversas, demonstraram, uma vez mais, uma extraordinária capacidade de entrega, coragem, abnegação e dedicação ao próximo\", lê-se na nota publicada na rede social Facebook. Os voluntários de Ponta Delgada apresentam, ainda, \"uma palavra de especial reconhecimento e gratidão\" aos companheiros dos Bombeiros Voluntários de Vila Franca do Campo e da Ribeira Grande, \"pelo precioso apoio prestado, numa inequívoca demonstração de união, fraternidade e solidariedade entre corporações\". \"À população da Lagoa e de toda a ilha de São Miguel, reiteramos a nossa solidariedade, a nossa proximidade e o nosso compromisso. Aos nossos bombeiros, o nosso eterno reconhecimento e a nossa mais profunda gratidão\", lê-se. A chuva forte que na madrugada de hoje atingiu a ilha de São Miguel, nos Açores, teve maior incidência nos concelhos da Ribeira Grande e da Lagoa, com registo de inundações, movimentos de massa, viaturas arrastadas e dezenas de desalojados. Foram ainda registadas ocorrências nos concelhos de Ponta Delgada e de Vila Franca do Campo. A Proteção Civil registou 102 ocorrências, segundo o seu último balanço divulgado. A maioria das famílias desalojadas \"está a ser acolhida por familiares\", mas está \"em curso a procura de uma solução de acolhimento institucional para uma família monoparental com três menores\", adiantou o Governo açoriano, numa nota divulgada esta tarde. Foram ativados os Planos Municipais de Emergência e Proteção Civil dos concelhos da Lagoa e da Ribeira Grande O Governo dos Açores informou também que mobilizou meios humanos e materiais para responder às ocorrências, prestar assistência às famílias e recuperar as condições de segurança nas zonas afetadas, numa \"articulação permanente entre os diferentes serviços regionais e as entidades responsáveis pelas operações de socorro e proteção civil\". O presidente do Governo Regional (PSD/CDS-PP/PPM), José Manuel Bolieiro, que hoje visitou locais atingidos pela intempérie, disse que o executivo vai apoiar os residentes na recuperação dos danos através do fundo regional de emergência climática. Bolieiro também admitiu que o mau tempo na ilha de São Miguel causou prejuízos superiores a 2 milhões de euros em infraestruturas críticas de caráter regional (estradas, muros de suporte de vias e taludes), estando outros danos particulares por calcular. Leia Também: São Miguel e Santa Maria a amarelo devido à chuva até domingo",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Pedro Proença assume \"deceção\" por seleção feminina falhar Mundial2027",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3095179/pedro-proenca-assume-dececao-por-selecao-feminina-falhar-mundial-de-2027#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-05T23:55+00:00",
+   "vista": "2026-12-06T00:59+00:00",
+   "resumen": "",
+   "texto": "O presidente da Federação Portuguesa de Futebol (FPF), Pedro Proença, assumiu hoje a \"deceção para todos\" com a ausência da seleção feminina lusa do Mundial2027, considerando que esta \"merecia\" ser feliz. \"Falhar o Mundial é uma deceção para todos\", admitiu, assumindo que na FPF todos desejavam repetir em 2027, no Brasil, a experiência de 2023, quando se estreou em fases finais de Campeonatos do Mundo, na Nova Zelândia e na Austrália. Depois do desaire, por 2-1, em Guimarães, a equipa das 'quinas' voltou a ser derrotada pela Islândia, agora por 3-1, num desafio que contou com Pedro Proença nas bancadas. \"Queríamos muito estar no Brasil. Mas, no futebol como na vida, aprende-se com as adversidades. Não falta caráter e qualidade a este grupo de trabalho para reagir a esta desilusão\", vincou, ressalvando que as jogadoras comandadas por Francisco Neto \"foram inferiores à Islândia nos dois jogos\". Hoje, em Reiquiavique, Portugal até se adiantou no marcador, com um golo de Tatiana Pinto, aos 26 minutos, mas as islandesas deram a volta, com tentos de Hlín Eiríksdóttir, aos 45+1, Arna Eiríksdóttir, aos 63, e Sveindís Jónsdóttir, aos 80. \"Trabalhámos por mais, jogámos para mais. Merecíamos mais\", reconheceu Proença, considerando \"cruel\" o afastamento no play-off para a formação dirigida por Francisco Neto. O antigo árbitro instou o grupo de trabalho a \"recomeçar já a trabalhar\" para continuar \"o grande trabalho que está a ser feito no futebol feminino\", destacando clubes, associações distritais e FPF. \"Um obstáculo não apaga o que está a ser construído\", sublinhou, Portugal, que não falhava uma grande competição internacional desde 2019, procurava a segunda participação consecutiva em Campeonatos do Mundo A 10.ª edição do Mundial vai ser disputada no Brasil, entre 24 de junho e 25 de julho de 2027. Leia Também: Aula de eficácia da Islândia acaba com o sonho do Mundial para Portugal",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "São Miguel e Santa Maria a amarelo devido à chuva até domingo",
+   "enlace": "https://www.noticiasaominuto.com/pais/3095177/mau-tempo-ipma-prolonga-ate-domingo-aviso-amarelo-de-chuva-para-sao-miguel-e-santa-maria#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-05T23:22+00:00",
+   "vista": "2026-12-06T00:59+00:00",
+   "resumen": "",
+   "texto": "O Instituto Português do Mar e da Atmosfera (IPMA) prolongou até às 05:00 locais (06:00 em Lisboa) de domingo o aviso amarelo para as ilhas de São Miguel e Santa Maria, devido à previsão de chuva forte. O IPMA tinha emitido aviso amarelo para as ilhas do grupo Oriental (São Miguel e Santa Maria), por causa da \"precipitação por vezes forte, podendo ser acompanhada por trovoada\", até às 18:00 locais (mais uma hora em Lisboa) de hoje. Num novo comunicado divulgado pelas 21:52 locais, o IPMA estende o aviso amarelo até às 05:00 locais de domingo, devido a previsões de \"precipitação por vezes forte, podendo ser acompanhada de trovoada\". O aviso amarelo, o menos grave de uma escala de três, é emitido pelo IPMA sempre que existe uma situação de risco para determinadas atividades dependentes da situação meteorológica. A chuva forte que na madrugada de hoje atingiu a ilha de São Miguel, nos Açores, teve maior incidência nos concelhos da Ribeira Grande e da Lagoa, com registo de inundações, movimentos de massa, viaturas arrastadas e dezenas de desalojados. Foram ainda registadas ocorrências nos concelhos de Ponta Delgada e de Vila Franca do Campo. A Proteção Civil registou 102 ocorrências, segundo o seu último balanço divulgado. A maioria das famílias desalojadas \"está a ser acolhida por familiares\", mas está \"em curso a procura de uma solução de acolhimento institucional para uma família monoparental com três menores\", adiantou o Governo açoriano, numa nota divulgada esta tarde. Foram ativados os Planos Municipais de Emergência e Proteção Civil dos concelhos da Lagoa e da Ribeira Grande O Governo dos Açores informou também que mobilizou meios humanos e materiais para responder às ocorrências, prestar assistência às famílias e recuperar as condições de segurança nas zonas afetadas, numa \"articulação permanente entre os diferentes serviços regionais e as entidades responsáveis pelas operações de socorro e proteção civil\". O presidente do Governo Regional (PSD/CDS-PP/PPM), José Manuel Bolieiro, que hoje visitou locais atingidos pela intempérie, disse que o executivo vai apoiar os residentes na recuperação dos danos através do fundo regional de emergência climática. Bolieiro também admitiu que o mau tempo na ilha de São Miguel causou prejuízos superiores a 2 milhões de euros em infraestruturas críticas de caráter regional (estradas, muros de suporte de vias e taludes), estando outros danos particulares por calcular. Leia Também: Pelo menos 90 pessoas desalojadas no concelho açoriano de Lagoa",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Israel: Deputados dissidentes de Bennett juntam-se à bancada de Eisenkot",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3095176/israeleleicoes-deputados-dissidentes-de-bennett-juntam-se-a-bancada-de-eisenkot#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-05T23:16+00:00",
+   "vista": "2026-12-06T00:59+00:00",
+   "resumen": "",
+   "texto": "Os seis deputados da aliança Juntos que se rebelaram contra o seu líder, Naftali Bennett, vão juntar-se à bancada do Yashar! (Íntegro!), partido de Gadi Eisenkot, que espera anunciar até domingo à noite um novo Governo em Israel. Em comunicado, o Yashar! anunciou hoje que os seis membros da bancada parlamentar Beyachad [Juntos] \"pretendem fundir a sua bancada\" com o partido de Eisenkot, poucos dias depois de se terem levantado contra a recusa de Bennett em aceitar o apoio de uma das duas formações árabes no parlamento (Knesset) para viabilizar um Governo da oposição e afastar um executivo liderado por Benjamin Netanyahu. A inclusão dos seis deputados significa que o Yashar! passará a deter 27 lugares no Knesset, empatando com a bancada do Likud, do primeiro-ministro cessante, Benjamin Netanyahu, que alegava a condição de líder do partido mais votado, nas legislativas de 27 de outubro, para ser reconduzido na chefia do Governo. Os parlamentares do Juntos pretendem fundir a sua bancada \"o mais rapidamente possível\", segundo o comunicado. \"Saúdo vivamente a vossa decisão. Cada um de vós demonstrou coragem enquanto líder público, bem como um compromisso com a reforma e a mudança de que Israel necessita\", comentou Eisenkot, citado pelo Yashar!. O Juntos é uma aliança formada pelos partidos dos antigos primeiros-ministros Naftali Bennett e Yair Lapid, e que, no total, elegeu 12 deputados nas legislativas. A decisão apenas vincula a fação de Bennett e não os outros seis indicados pelo Yesh Atid, de Yair Lapid, que hoje esteve reunido com Eisenkot, segundo a imprensa israelita. O Yashar! e o Juntos, duas forças sionistas de centro-direita, formam o chamado bloco da mudança com outras duas formações de base judaica, o Yisrael Beitenu (Israel é a Nossa Casa), do ex-ministro da Defesa Avigdor Lieberman, e a aliança de centro-esquerda Democratas, liderada por Yair Golan. No total, este bloco obteve 48 deputados em 27 de outubro, ficando aquém da maioria absoluta de 61 no Knesset. Na mesma situação encontra-se o Likud, que, apesar de ter vencido a votação, teria 53 deputados na soma do bloco pró-governamental, que inclui a extrema-direita e as duas forças ultraortodoxas. No entanto, uma destas fações, o Judaismo Unido da Torá, não endossou nem Netanyahu nem Eisenkot nas consultas pós-eleitorais realizadas pelo Presidente israelita, Isaac Herzog, contribuindo com esta abstenção para que o líder do Yashar! fosse indicado para formar Governo, beneficiando ainda do apoio dos 19 deputados das duas forças árabes. O suporte parlamentar de uma das fações árabes, Lista Conjunta, foi porém recusado por Naftali Bennett na passada semana, enquanto expressava também desconfiança em relação ao apoio dos grupos ultraortodoxos, minando os derradeiros esforços de Eisenkot para aprovar um Governo no Knesset e provocando ao mesmo tempo uma rebelião no seu grupo parlamentar. Bennett era favorável a um Governo de unidade nacional com o Likud, mas esta opção não reúne consenso entre os outros partidos de oposição e ficou praticamente descartada na sexta-feira por Eisenkot, ao fim de duas semanas de negociações entre representantes do Yashar! e de Netanyahu. Falando hoje pela primeira vez desde a reviravolta que o ostracizou do bloco da mudança, Bennett alegou que, embora desejasse ver Netanyahu desalojado do poder, queria impedir Israel \"a caminhar para o desastre\", formando um Governo que incluísse deputados árabes e ultraortodoxos. O prazo de 28 dias para Eisenkot apresentar uma proposta de Governo expira às 22:00 (hora de Lisboa) de domingo, mas pode ser prolongado por mais 14 dias. O político israelita anunciou, na sexta-feira, que espera formar um Governo \"o mais abrangente possível\", e que, se não o conseguir, submeterá ao parlamento um executivo de \"emergência nacional\", admitindo novas eleições \"passado algum tempo\". As duas formações árabes já sinalizaram que aprovariam um Governo minoritário chefiado por Eisenkot, que, na véspera de expirar o prazo, ainda tentava obter o apoio dos sete deputados do Judaísmo Unido da Torá. Líderes judeus ultraortodoxos estavam reunidos hoje à noite para analisar um eventual apoio a um executivo do bloco da oposição, apesar da sua promessa eleitoral sobre o fim da controversa isenção militar para esta minoria religiosa. Na sexta-feira, o líder do Yashar! e também ex-chefe das forças armadas referiu, sem detalhes, que preconiza um plano sobre o recrutamento dos ultraortodoxos que responda às necessidades do exército e da segurança de Israel, em simultâneo com o respeito pelo \"mundo do estudo da Torá, tal como [o fundador] David Ben-Gurion fez durante a guerra da independência\". A delegação do Judaísmo Unido da Torá encarregada das negociações reuniu-se hoje com um dos líderes espirituais do grupo político, o rabino Moshe-Hillel Hirsch, de 90 anos, segundo imagens divulgadas pelos meios de comunicação israelitas, estando também previsto um encontro com outra autoridade religiosa ultraortodoxa, Dov Landau, de 96. Imagens difundidas hoje à noite exibiam momentos de tensão e confrontos ligeiros junto da residência de Hirsch entre jovens ultraortodoxos e provocadores associados à extrema-direita, em protesto contra um eventual apoio a Eisenkot. De acordo com a imprensa israelita, a formação política deverá anunciar a sua decisão ao líder do Yashar! até domingo de manhã. Se os esforços de Eisenkot falharem, o Presidente israelita deverá escolher outro candidato, que terá outros 28 dias para apresentar uma solução de Governo, não prorrogáveis e sob ameaça de novas eleições. Leia Também: Governo sírio confirma existência de conversações com Israel. \"Mediações\"",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "RTVC",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "91-104 | El Cajasiete Gran Canaria remonta y firma una gran victoria",
+   "enlace": "https://rtvc.es/caja-rural-cb-zamora-vc-cajasiete-gran-canaria-jornada-10-primera-feb-2026-2027-5-diciembre-2026/",
+   "publicada": "2026-12-05T18:55+00:00",
+   "vista": "2026-12-06T00:59+00:00",
+   "resumen": "",
+   "texto": "Los amarillos se impusieron por 91-104 tras una segunda mitad sobresaliente, en la que anotaron 60 puntos\nEl Cajasiete Gran Canaria regresó a la competición tras el parón por la ventana FIBA con una victoria a domicilio frente al Caja Rural CB Zamora. El conjunto dirigido por Bruno Savignani fue de menos a más en el encuentro, que comenzó con dominio local. \nLos zamoranos aprovecharon su acierto exterior y la intensidad de Ty Roberts para abrir una ventaja de hasta ocho puntos en el primer cuarto, que terminó con un ajustado 26-24.\nEl equipo grancanario llegó al descanso siete puntos por debajo (47-40), pero cambió el guion tras el paso por vestuarios. Un parcial de 18-35 en el tercer cuarto, liderado por Joaquín Rodríguez, Pierre Pelos y Carlos Alocén, permitió a los amarillos tomar el control del marcador y cerrar el periodo con diez puntos de ventaja (65-75).\nLa buena actuación ofensiva y el acierto desde el perímetro marcaron el despegue visitante.\nEn el último cuarto, el Cajasiete Gran Canaria amplió su renta hasta los 23 puntos y dejó el partido encarrilado. El encuentro también dejó el debut del canterano Julio Vásquez y una nueva victoria con más de cien puntos anotados, según el balance del club. Los amarillos regresarán este domingo a la isla para preparar el próximo compromiso, el sábado en casa frente al Fibwi Palma.\nAsí llegan los dos equipos al partido\nLa última victoria del Cajasiete Gran Canaria llegó antes del parón, cuando se impuso con autoridad al Bàsquet Menorca por 88-62 en el Gran Canaria Arena. Un resultado que confirmó el buen momento del equipo insular, que también había conseguido dos importantes victorias ante el Inveready Gipuzkoa (87-66) y el Grupo Ureta Tizona Burgos (83-104).\nLos grancanarios presentan, además, uno de los mejores registros ofensivos de la categoría, con 816 puntos anotados en las nueve primeras jornadas, y una diferencia positiva de 142 puntos.\nEnfrente estará un Caja Rural CB Zamora que ocupa la duodécima posición de la tabla en la Primera FEB, con tres victorias y seis derrotas. El conjunto zamorano necesita recuperar terreno después de encadenar dos tropiezos consecutivos.\nSu último resultado fue una derrota a domicilio frente al Insolac Caja 87 por 81-74, en la novena jornada. Anteriormente, también había perdido ante el Alimerka Oviedo Baloncesto, por 81-77, por lo que intentará aprovechar el factor cancha para reencontrarse con la victoria.\nEl equipo zamorano destaca por su propuesta de juego rápido y por intentar imponer su ritmo durante los encuentros. Precisamente, esa es una de las cuestiones que ha señalado el escolta del Gran Canaria Joe Cremo en la previa del partido.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Pedro Hernández Guanir: el científico canario que cartografió los moldes de la mente y el alma de las Islas",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/pedro-hernandez-guanir-psicologia-identidad-canaria/",
+   "publicada": "2026-12-06T00:14+00:00",
+   "vista": "2026-12-06T00:59+00:00",
+   "resumen": "El profesor tinerfeño, de 85 años, referente internacional en la psicología clínica y educativa, vive una “prórroga” creativa apasionante",
+   "texto": "Si el profesor Pedro Hernández Guanir hubiera desarrollado su carrera en Harvard o en Oxford, su nombre encabezaría hoy los manuales internacionales de psicología clínica y educativa. Sin embargo, este catedrático jubilado de la Universidad de La Laguna decidió echar raíces en su tierra, desde donde ha construido una de las obras científicas y culturales más influyentes del ámbito hispano. Creador de la Teoría de los Moldes de la Mente -una arquitectura psicológica respaldada hoy por decenas de tesis doctorales en universidades de todo el mundo- y de la revolucionaria Técnica de Bombeo Terapéutico (TBT), Guanir es también autor de algunas de las pruebas psicométricas más utilizadas en España e Iberoamérica (como el Tamai, Moldes o Tamadul, publicadas por TEA Ediciones). A esta dimensión científica se suma su incansable compromiso con la identidad del Archipiélago, materializado en hitos como el superventas Natura y Cultura de las Islas Canarias o la Gran Enciclopedia Virtual de las Islas Canarias ( GEVIC ). Coincidiendo con su 85º cumpleaños, aniversario que tuvo lugar este 3 de diciembre, el profesor hace balance de una vida incombustible. Lejos de retirarse, vive una “prórroga” creativa apasionante: tras dejar atrás el agnosticismo, acaba de registrar su primer guion cinematográfico -El hombre que no quería ser Dios-, una obra que pronto verá la luz también como novela. MAGNETISMO HUMANO A la pregunta de qué significa llegar a los 85 años con una lucidez envidiable y de dónde saca esa energía, responde que “nace del entusiasmo y la ilusión por seguir contribuyendo a mejorar Canarias, avanzar en la investigación psicológica y disfrutar de lo que llamo el magnetismo humano: la maravilla de la convivencia, de sentirse unido a los amigos y a la familia. Aunque el paso del tiempo se note en pequeñas caídas cotidianas, me siento lúcido y como un árbol que sigue alargando sus ramas para dar sombra a los demás”. GEVIC Pero su vida no ha sido un camino de rosas. GEVIC se ha consolidado como patrimonio público, pero pasó de ser una joya cultural a un calvario administrativo y empresarial. “La historia de GEVIC atraviesa cinco etapas muy marcadas que van desde la máxima ilusión cultural hasta un auténtico calvario institucional y judicial. Es la evolución digital del Natura y Cultura de las Islas Canarias, el mayor superventas editorial de nuestra tierra, un libro presente en hogares, hospitales y casas de emigrantes que elaboramos durante tres años un grupo de amigos -la mayoría de mi pueblo, San Juan de la Rambla- bajo la convicción de que no se puede amar lo que antes no se conoce. Tras casi 20 ediciones y un esfuerzo titánico para actualizar estadísticas sin Internet, mis compañeros me cedieron los derechos y edité cuatro entregas más junto a mi recordado socio Pedro Félix González. Adelantándonos a nuestro tiempo, decidimos dar el salto al mundo digital creando un material multimedia, didáctico e interactivo único, muy por delante de lo que existía entonces. Cuando propuse respaldar el proyecto con capital privado debido a su altísimo coste, desde la Administración me frenaron asegurando que ellos se encargarían de todo y animándome a arrancar”. Pero llegó la crisis y la ruina: “Confiando en esa promesa institucional, llegamos a contratar a 17 profesionales entre informáticos, diseñadores y técnicos. Cuando estalló la crisis económica mundial, la Administración retiró su apoyo y nos dejó solos. Hacer frente a los sueldos y a las indemnizaciones al cerrar supuso una ruina personal de millones de euros. Durante años vivimos un vaivén de promesas frustradas. En 2019, al final del primer Gobierno de Fernando Clavijo, el acuerdo se paralizó por una campaña mediática de desgaste político basada en falsedades sobre su coste. En la legislatura siguiente (el Pacto de las Flores), el entonces consejero Román Rodríguez dejó el expediente aprobado, firmado y respaldado por toda la sociedad y el Consejo Escolar, a falta solo de publicarse en el Boletín Oficial, pero el cambio de Gobierno volvió a frenarlo tras desaparecer documentación en la Consejería. Finalmente, el Ejecutivo actual adquirió la obra, pero de forma profundamente injusta: me excluyeron de la negociación a pesar de ser el creador que conocía el valor real del material interactivo, cerrándose por apenas 800.000 euros, una cifra irrisoria frente a los más de 2,5 millones valorados inicialmente tras ceder yo mis derechos de autor. A todo esto se suma un quinto capítulo muy grave y doloroso. Desde que la Administración abonó esa cantidad a la administradora de la sociedad, nos encontramos inmersos en un litigio judicial abierto. Ella ha tomado decisiones empresariales unilaterales de enorme gravedad -como operaciones de compra y venta, la venta del despacho o la eliminación de personal- sin contar en ningún momento con nosotros, ni conmigo ni con nuestro abogado, negándonos actas e información empresarial básica. Ha pasado más de un año desde aquel pago institucional y ni yo ni los amigos que me prestaron sus ahorros hemos cobrado todavía un solo céntimo. Ha sido una pesadilla muy amarga”. IDENTIDAD CANARIA Y PANORAMA POLÍTICO Mirando el presente de las Islas tras las recientes elecciones, Guanir explica cómo percibe hoy la identidad, la autoestima y el pulso político de la sociedad canaria. “En Canarias siempre ha existido una profunda paradoja identitaria. Históricamente, las encuestas sociológicas han reflejado que los canarios poseen uno de los sentimientos de identidad más altos del Estado, sintiéndose muy vinculados a su tierra. Sin embargo, ese sentimiento ha sido tradicionalmente más vivencial que político, costando mucho traducirlo en votos frente a las grandes siglas estatales”. “Esta dificultad responde en parte a sucesivos desencantos. Ocurrió en la Transición con la Unión del Pueblo Canario (UPC), cuyo principal referente parlamentario en Madrid, Fernando Sagaseta, priorizó a menudo los grandes debates geopolíticos globales -como la OTAN o la Unión Soviética- por encima de los problemas estructurales de las Islas. Más adelante, proyectos como Coalición Canaria (nacida del impulso de corrientes nacionalistas de izquierdas de Gran Canaria en su asociación con las agrupaciones insulares, AIC, cuya raíz fue ATI de Tenerife) fueron sufriendo desgastes y fracturas internas. En esa línea, Nueva Canarias (NC) acabó oscilando entre actuar como un contrapeso insularista en Gran Canaria o funcionar casi como una franquicia del PSOE, llegando incluso a diluirse en las últimas elecciones en plataformas como Unidos por Canarias, sin lograr representación”. “Lo verdaderamente significativo de este último ciclo electoral es la reacción surgida desde la base municipalista en Gran Canaria. Ante esa deriva, líderes locales encabezados por Teodoro Sosa (alcalde de Gáldar) se escindieron de Nueva Canarias para impulsar Primero Canarias, integrándose en confluencia con CC bajo una premisa centrada en la defensa directa de los intereses del Archipiélago. Ese giro permitió no solo revalidar la representación por la provincia tinerfeña, sino recuperar un escaño clave por Las Palmas. Para mí, ese movimiento nacido desde los municipios es el síntoma más claro de un incremento real de la sensibilidad por lo propio y de la necesidad del pueblo canario de creer en sí mismo, al margen de las deficiencias de CC”. DE LAS ESPINAS A LAS ROSAS Hernández Guanir reconoce sus cicatrices: su timidez infantil, su neurosis o la reconciliación con su madre. Pero, ¿cómo alimentó su propia biografía a su teoría de los Moldes de la Mente y cuál es su base científica? “Uno no nace en el vacío; es producto de las rosas y también de sus espinas, a las que hoy amo porque forman parte inseparable de la flor. Mi madre fue mi primer referente: en nuestra panadería ejercía de consejera natural para el vecindario, y años después tuvo la valentía de disculparse por sus limitaciones afectivas en mi infancia, lo que supuso un chute de vida para mí. Pasar de ser el último de la clase y cargar con una neurosis severa a conquistar las cimas académicas me demostró que redimir la autoestima de un pueblo es lo mismo que redimir la propia”. “Por eso rechacé una plaza en la Universidad Complutense para opositar a una cátedra de Psicología y Sociología para Escuelas de Magisterio. Aquel paso fue el punto de partida que me llevó a ser profesor en la Escuela de Magisterio de San Sebastián, a casarme con Edurne y, poco después, a ser expulsado junto a otros profesores -también ajenos a la política- al final del franquismo, tras la maniobra de su director, un antiguo miembro de la División Azul con un perfil ideológico equivalente al de Vox en la actualidad”. Sobre la arquitectura piramidal de la mente sostiene que en su tesis doctoral descubrió que en la psique no importan tanto los contenidos como los moldes mentales, los patrones con los que interpretamos la realidad. “Aunque la psicología y la física operan en sustratos distintos, ambas están gobernadas por el isomorfismo matemático. La estructura piramidal obtenida mediante el análisis factorial del test Moldes refleja las leyes de la termodinámica y la dinámica de sistemas”. “Partimos de 30 moldes (primer orden, equivalentes a vectores de fuerza individuales), que se agrupan en 10 factores (matrices de transferencia de energía) y culminan en tres ejes maestros (tercer orden, un campo unificado que define la curvatura del espacio-tiempo mental): el Eje de Ajuste (estática y fuerza de restitución), el Eje de Espontaneidad Vital (estructuras disipativas de Ilya Prigogine que evitan la congelación por rigidez) y el Eje de Optimización (energía cinética y afrontamiento proactivo). La Técnica de Bombeo Terapéutico (TBT): cuando el psiquismo cae en la rigidez del Cristal de Ego (hiperajuste) o en la inestabilidad del síndrome Yoyó (hiperoptimización), los moldes negativos se cronifican como vías de habituación sináptica que rompen la homeostasis. Ahí interviene la TBT como un operador no lineal de transición de fase: mediante una perturbación rítmica de alta intensidad (psicomotriz, respiratoria y ficciovirtual), interrumpe la sinapsis del bloqueo negativo y reconfigura los receptores neurotransmisores en pocos minutos”. DEL AGNOSTICISMO AL YO PROFUNDO Y EL SALTO AL CINE Alguien que durante años se declaró agnóstico hoy habla abiertamente del Yo profundo y de una energía universal, impulsado por la huella de su esposa Edurne. Fruto de ello nace el guion cinematográfico (y futuro libro) El hombre que no quería ser Dios. “Conocer a Edurne fue el verdadero punto de inflexión de mi vida; su luz hizo que los pétalos aplastaran a las espinas. Tras su partida hace cuatro años, tanto mi hija, mi yerno y mi nieta como yo hemos vivido señales y manifestaciones constatadas que, aunque sean irrepetibles para el método científico clásico, son irrefutables para la experiencia humana y me llevaron a fundirme con esa energía única y universal”. “Precisamente, la herida de aquella injusta expulsión en San Sebastián al final del franquismo -y el tormento obsesivo del ‘¿cómo es posible?’ que sufrí entonces- es el núcleo dramático de mi guion registrado El hombre que no quería ser Dios (Jesús: ¿Hombre o Dios?), que también estoy transformando en novela. En esta obra abordo la figura de Jesús desde una perspectiva multiplánica que une neurodiversidad, física cuántica y psicología clínica, explorando el drama íntimo de un ser humano extraordinario que lucha contra el perfeccionismo de su propia mente antes de revolucionar el mundo”. MENSAJE FINAL: ROMPER EL CAPARAZÓN Al preguntarle sobre el mensaje que desea dejarle a los lectores canarios y a las nuevas generaciones, apela a un mensaje que coincide con la esencia de lo que planteaba el gran referente del cristianismo: “El amor es el motor de todo, y la espiritualidad consiste en fundirse con la naturaleza, con los demás y con esa energía suprema, viendo lo divino en el prójimo. Pero el Evangelio exige amar al prójimo como a ti mismo, y para amar a los demás hay que empezar por quererse y respetarse uno mismo. En Canarias necesitamos romper, como los cangrejos, el caparazón de la esclavitud y el sometimiento histórico; abandonar el complejo colonial que nos hace decir que sí a todo lo de fuera despreciando lo nuestro. Amar a Canarias es amarnos a nosotros mismos para abrirnos al mundo con firmeza y dignidad, recordando que una isla no es un lugar aislado, sino el punto mejor comunicado con el resto del planeta”.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Una madre de Tenerife denuncia la retirada del apoyo en el aula a su hija con TEA",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/madre-tenerife-denuncia-retirada-apoyo-escolar-hija-tea/",
+   "publicada": "2026-12-06T00:01+00:00",
+   "vista": "2026-12-06T00:59+00:00",
+   "resumen": "Ha presentado una veintena de reclamaciones para recuperar un auxiliar dependiente de Educación que tuvo durante seis cursos, negándosele la posibilidad de inclusión e igualdad con sus compañeros",
+   "texto": "La madre de una niña de 11 años con trastorno del espectro autista (TEA), que cursa 5º de Primaria en el Aula Enclave del CEIP Playa de las Américas , denuncia que la Consejería de Educación quiere imponer el traslado de su expediente al Centro de Educación Especial (CEE) de Adeje y, para ello, desde el inicio de curso le ha retirado su auxiliar de apoyo . Pese a que la familia ha presentado una veintena de reclamaciones ante la Consejería, sus técnicos han redactado informes psicopedagógicos que supuestamente demostrarían que su hija no cumple los criterios de escolarización para continuar en un centro ordinario, sino que debería pasar al de educación especial, una imposición a la que se niega la familia, que demanda su educación inclusiva real. El próximo 16 de diciembre tendrá lugar una reunión de discrepancia. Nayra Fariña afirma a DIARIO DE AVISOS que desde que comenzó su escolarización hace seis años, su hija Sofía “ha contado con una auxiliar de apoyo asignada exclusivamente para ella. Aunque no siempre ha sido la misma persona, ha tenido durante todos estos años ese recurso individualizado, imprescindible para acompañarla, ayudarla a desenvolverse, mantener sus rutinas y participar en las actividades escolares. Para justificar esta necesidad, como familia aportábamos su certificado de dependencia grado III cada año”. Señala que, durante estos seis años, su hija “ha aprendido, evolucionado y avanzado, tal y como acreditan los informes de sus terapeutas, que la conocen desde hace años. Sin embargo, el pasado 9 de septiembre, al comenzar el curso escolar, nos encontramos con que le habían retirado su auxiliar. No es la primera vez que ocurre: en 2024 ya tuvimos que reclamar ante la Consejería y, tras nuestra petición, recuperó ese apoyo durante el resto de aquel curso, y continuó en el curso 2025-2026”. Fariña sostiene que la Administración se ampara en que la normativa general de las aulas enclave y los criterios de escolarización “establecen una maestra y una auxiliar para atender al conjunto del alumnado. Pero nadie nos ha dado una explicación individualizada que justifique el por qué nuestra hija, después de haber contado durante seis años con ese recurso, ahora debe prescindir de él, negándole su posibilidad de inclusión e igualdad con sus compañeros”. Desde el inicio del curso escolar, la familia ha presentado una veintena de reclamaciones a través de la sede electrónica, dirigidas a Dirección Territorial, Inspección Educativa y Ordenación Educativa. “Apenas he recibido respuesta a las primeras reclamaciones y solo una llamada telefónica reciente relacionada con una reclamación presentada el 2 de noviembre. Seguimos sin una solución”. Durante la conversación, Nayra Fariña denuncia que la retirada de este apoyo fundamental para su hija le ha provocado al inicio de curso “desregulaciones y dificultades para mantener sus rutinas y su estabilidad”, ya que esta figura a su lado genera una relación de confianza y seguridad. Voluntad Agradece al Centro de Educación Infantil y Primaria (CEIP) Playa de las Américas su apoyo y que, “con toda su buena voluntad”, intente cubrir esa carencia con un auxiliar propio con los recursos disponibles, recurriendo a personal que cambia constantemente. “Sin embargo, esto no solo perjudica a mi hija, sino también al resto del alumnado, que ve cómo se redistribuyen los apoyos del Aula Enclave para intentar atender a Sofía”. La familia afirma que lucha “por una educación inclusiva real. Queremos que nuestra hija pueda relacionarse con sus iguales, aprender, evolucionar y desarrollar sus capacidades en un centro ordinario, como lleva haciendo durante seis años”. Considera que su hija “no es menos que los demás por tener una discapacidad. No puede verse privada de oportunidades ni obligada a abandonar su entorno educativo porque la Administración no le proporcione los recursos que necesita”. Por todo ello, reclama que repongan el auxiliar educativo a su hija, “porque Sofía es capaz de continuar en el entorno en el que está a día de hoy, pero sigue haciéndole falta un auxiliar para todas las tareas dentro del centro educativo”. “No vamos a dejar de luchar por nuestra hija. Ni vamos a permitir que la falta de recursos se convierta en una excusa para apartarla de su entorno educativo”, finaliza Nayra Fariña. Se ‘inventan’ un diagnóstico que no tiene en el informe para enviarla al CEE Con la reciente apertura del Centro de Educación Especial en Adeje, el equipo de orientación de la Consejería ha planteado un cambio de modalidad educativa para Sofía, aprovechando su desregulación al principio del curso por la falta de su persona de referencia y la ayuda dentro del centro educativo, propuesta que rechaza la familia. “Hemos presentado informes de evolución que demuestran que nuestra hija aprende, avanza y tiene capacidad para seguir desarrollándose en su entorno educativo actual”, y afirma que “nos resulta especialmente grave que se retire el apoyo que durante seis años ha permitido a nuestra hija participar y avanzar, y que después se pretendan utilizar las dificultades derivadas de esa falta de apoyo para justificar que debe cambiar a un centro de educación especial”. Fariña denuncia que la Consejería ha realizado una actualización del informe psicopedagógico sin informarles y sin contar con ellos. “Fuimos citados para conocer sus conclusiones y se nos pidió firmarlo ese mismo día. Solicitamos una copia para revisarla, pero no se nos facilitó.” Además, denuncia que se ha incluido un diagnóstico (TGC) “que no tiene y entendemos que se está utilizando para fundamentar el cambio de modalidad educativa que quieren imponer”. Para finalizar, Nayra reitera que su hija “no es un diagnóstico, no es un expediente y no es un problema que haya que trasladar a otro centro”. “No pedimos privilegios, pedimos recursos, respeto y una educación inclusiva”.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Santa Cruz da Luz verde a las demoliciones para crear el nuevo paseo peatonal que bordeará San Rafael y San Roque",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/santa-cruz-demoliciones-paseo-san-rafael-san-roque/",
+   "publicada": "2026-12-06T00:00+00:00",
+   "vista": "2026-12-06T00:59+00:00",
+   "resumen": "La Gerencia de Urbanismo desbloquea la reordenación del entorno del cementerio con el fin de construir los peatonales, obras que se licitarán en 2027, tras tres años de espera",
+   "texto": "La Gerencia Municipal de Urbanismo de Santa Cruz de Tenerife acaba de dar un paso clave para desbloquear, después de tres años de espera, la reordenación del entorno situado en la parte trasera del histórico cementerio de San Rafael y San Roque , declarando la conformidad urbanística que legitima las actuaciones de demolición de viviendas contempladas en los proyectos de ejecución con el fin de poder construir el futuro paseo peatonal que bordeará el camposanto capitalino. La concejala de Urbanismo, Zaida González, ha anunciado a DIARIO DE AVISOS que “el expediente administrativo acaba de ser firmado y remitido al área de Obras e Infraestructuras, dando así por cumplido el trámite de cooperación interadministrativa previsto en la Ley del Suelo y de los Espacios Naturales Protegidos de Canarias, tras la solicitud promovida por Proyectos Urbanos del propio Ayuntamiento”. Al tratarse de un procedimiento sometido a este régimen especial entre administraciones municipales, la resolución de la Gerencia deja constancia de que los trabajos de demolición y posterior ejecución de la construcción, edificación y uso del suelo del entorno del camposanto quedan legitimados “sin necesidad de solicitar licencia urbanística ni presentar comunicación previa”. Tras este avance administrativo, el concejal de Obras, Javier Rivero, ha explicado que tras el visto bueno de Urbanismo los próximos pasos que seguirá el Consistorio capitalino para materializar la transformación de este espacio público seguirán su curso para el modificado del proyecto, del que ahora se tramitará su aprobación. De este modo, el edil añadió que ahora los esfuerzos se centrarán en completar la aprobación definitiva del proyecto modificado antes de iniciar el expediente de contratación pública, fijando el horizonte del primer trimestre de 2027 para sacar las obras a concurso. Okupas La transformación del entorno del cementerio, proyecto que comenzó a tramitarse en 2023, no ha estado exenta de problemas para poder llevar a cabo las expropiaciones y, posteriores demoliciones, de viviendas sin uso en la zona. La última fue comunicada por Rivero en el pasado pleno municipal, donde, tras una pregunta al respecto formulada por el PSOE, el concejal confirmó la presencia de okupas en viviendas expropiadas con el fin de poder ejecutar el perimetral del paseo peatonal. Tras haberse culminado el proceso de expropiación de los inmuebles afectados y estar el proyecto de urbanización aprobado, el Consistorio se ha visto imposibilitado a dar comienzo a las obras, ante la existencia de personas ocupando el interior de viviendas sin título habilitante. El procedimiento de expropiación forzosa en este entorno para crear los peatonales ha supuesto una inversión de tres millones de euros, afectando a 14 propiedades, entre viviendas y solares, situadas en las calles Los Molinos, Leoncio Rodríguez y Hermanos Logman.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Juan Ayuso: “El euro digital no sustituirá al efectivo; los ciudadanos elegirán cómo quieren pagar”",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/juan-ayuso-euro-digital-efectivo-pagos/",
+   "publicada": "2026-12-06T00:00+00:00",
+   "vista": "2026-12-06T00:59+00:00",
+   "resumen": "El director general de Operaciones, Mercados y Sistemas de Pago del Banco de España explica las claves del futuro medio de pago público, desmonta los bulos sobre su privacidad y destaca las medidas para garantizar su accesibilidad",
+   "texto": "Tras su reciente conferencia en Tenerife, Juan Ayuso charla con DIARIO DE AVISOS sobre el euro digital , su futura incorporación a nuestra vida cotidiana y las ventajas que traerá consigo contar con un nuevo medio de pago público, gratuito y seguro, adaptado a la realidad actual. Incide en que la accesibilidad y la inclusión son fundamentales en su diseño y afirma que se están tomando medidas para tener en cuenta las necesidades de los colectivos vulnerables. -¿Por qué se ha decidido crear el euro digital? “El proyecto nace porque nuestra forma de pagar está cambiando. Cada vez hacemos más compras por Internet y cuando pagamos electrónicamente no tenemos una alternativa pública a la que recurrir como ocurre con el efectivo en los pagos presenciales. Con el euro digital, los ciudadanos tendrán la opción de disfrutar de las características del efectivo (gratuito, seguro, universalmente aceptado…) en sus pagos digitales. El objetivo no es reemplazar los billetes y monedas, sino complementarlos. Además, a día de hoy, una parte muy significativa de los pagos electrónicos depende de las tarjetas. La gran mayoría de las que utilizamos en Europa, la totalidad en España, dependen de empresas no europeas. Por tanto, para realizar una actividad tan relevante como pagar, dependemos estratégicamente de un actor extranjero. El euro digital reducirá esta dependencia, ofreciendo una alternativa europea para poder pagar en toda la zona euro”. -¿Cuándo será una realidad el euro digital y qué pasos hay que dar para poder usarlo? “Todavía no se ha tomado la decisión de cuándo emitir el euro digital. Estamos trabajando en su desarrollo, pero su lanzamiento debe esperar a contar con un marco legal adecuado. Los colegisladores europeos están trabajando en un reglamento y es previsible que lo adopten en los próximos meses. A partir de entonces, podremos hacer los desarrollos y realizar pruebas para asegurar que todo funciona correctamente. Según estima el BCE, una vez que se apruebe la normativa, serán necesarios, al menos dos años y medio para poder lanzarlo”. -Del euro digital se dicen muchas cosas, como que sustituirá al efectivo o servirá para que controlen lo que gastamos. ¿Hay algo de cierto en ello? “La respuesta rápida es que son bulos interesados. En un proyecto como este es razonable que surjan dudas y preocupaciones. No se pretende, en ningún caso, hacer desaparecer el efectivo. Al contrario, se está trabajando también para hacerlo más robusto. Efectivo y euro digital son dos opciones complementarias con una misma finalidad. Será el ciudadano quien elija cómo quiere pagar. Sobre la privacidad, los bancos centrales no vamos a tener ninguna visibilidad sobre qué pagos hacen los ciudadanos y tampoco podremos restringir en qué o cuándo gastan sus euros digitales”. -¿Por qué es importante mantener el efectivo? “Aunque los pagos digitales van en aumento, sigue habiendo mucha gente que prefiere utilizar el efectivo. Según una encuesta reciente del Banco de España, más de la mitad de los ciudadanos lo utiliza diariamente y lo considera su medio de pago principal. Aunque se pretende que el euro digital sea fácil de usar, incluso para personas poco acostumbradas a las nuevas tecnologías, eso no quiere decir que el efectivo vaya a dejar de tener sentido. Es importante que los ciudadanos puedan pagar con el medio que más les conviene”. -¿Qué medidas se están tomando para que el euro digital sea inclusivo y accesible? “La accesibilidad y la inclusión son cuestiones que se están teniendo en cuenta en el diseño del euro digital desde el inicio. Al fin y al cabo, se trata de un bien público y es importante que esté al alcance de todos los ciudadanos. Su uso será lo más sencillo posible y se están tomando medidas para tener en cuenta las necesidades de los colectivos vulnerables. Algunos ejemplos de estas medidas son dar a los ciudadanos la posibilidad de hacer sus pagos con una tarjeta física en vez del móvil, ofrecer atención y ayuda presencial o desarrollar una aplicación del Eurosistema que incorpore los requisitos de accesibilidad más exigentes. Para esto último, el BCE está colaborando con la Fundación ONCE”. -¿Será necesario disponer de una cuenta bancaria para utilizar el euro digital? “No, no será necesario tener una cuenta bancaria para utilizar el euro digital. Precisamente, uno de sus objetivos es que esté al alcance de todos, también de aquellas personas que no tienen una cuenta bancaria que no desean tenerla. Por tanto, una entidad no podrá exigir al usuario que tenga o abra una cuenta bancaria convencional para acceder a los servicios del euro digital. Además, la entidad designada de la que hablaba anteriormente garantizará que cualquier usuario no bancarizado que lo desee pueda acceder al euro digital”.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Ana Delia Hernández: “El Tribunal de Instancia ha provocado una ralentización tremenda de todos los expedientes”",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/ana-delia-hernandez-tribunal-instancia-santa-cruz-tenerife/",
+   "publicada": "2026-12-06T00:00+00:00",
+   "vista": "2026-12-06T00:59+00:00",
+   "resumen": "La presidenta de los jueces capitalinos denuncia que \"la nueva Ciudad de la Justicia en Santa Cruz ni está ni se lA espera\"",
+   "texto": "Conoce la casa como pocos, donde además se le respeta y se la valora. Ha dado un paso al frente refrendado con su elección como decana del partido capitalino, cargo ahora denominado como Presidencia del Tribunal de Instancia tras la histórica reorganización de nuestra administración de Justicia. La magistrada Ana Delia Hernández (Santa Cruz de Tenerife, 1969) habla con tono suave, pero es la firmeza de sus argumentaciones lo que desvela el criterio propio y aplomo que le otorga saber de lo que habla. -Mujer, canaria y decana de los jueces de Santa Cruz. Nada habitual de lo que se estilaba cuando usted comenzó… “[Sonríe] Ya había mujeres, pero es verdad que la proporción de mujeres era claramente inferior. En mi promoción ya había un buen número de mujeres. Lo del 50% es de hace como diez años y, desde entonces, somos más y además ahora la mayoría de las nuevas incorporaciones son mujeres”. -Pese a esa mayoría creciente, es ahora cuando las juezas están llegando a los puestos más altos. “Nuestro escalafón se basa sobre todo en la antigüedad. Era una cuestión de tiempo que llegasen más mujeres. Hoy en día incluso tenemos una presidenta del Consejo General del Poder Judicial”. -Lo cierto es que conoce perfectamente nuestra Justicia porque la gran parte de su carrera es en la Isla… “Así es. Mi primer destino fue en Vilanova i la Geltrú [Barcelona], y después en el Registro Civil de Las Palmas de Gran Canaria. Después llegué a Santa Cruz, donde pasé 23 años en el mismo juzgado de primera instancia”. -¿No pasó por Granadilla? “Yo aprobé casi al mismo tiempo las oposiciones de secretaria judicial y las de juez. Tomé posesión como secretaria judicial y mi plaza era en Granadilla, pero me fui de licencia de estudios a la escuela judicial y al final nunca trabajé efectivamente como secretaria judicial”. -¿Qué le motivó a presentarse a su cargo actual? “Me apetecía a nivel personal un cambio y quise pedir la confianza de mis compañeros para poder desempeñar la función. Me pareció que era el momento vital y profesional adecuado para dar el paso y, bueno, tuve la suerte de que mis compañeros me votaran como presidenta del Tribunal de Instancia, por lo cual estoy sumamente agradecida. Ahora espero poderles devolver la confianza haciendo aquello para lo que me han elegido, que es para defender y servir como portavoz del Partido Judicial de Santa Cruz de Tenerife. Y de las necesidades, que no son pocas y no son las de los compañeros, sino de los ciudadanos que tienen que acceder a la justicia”. -Llega tras uno de los mayores cambios organizativos de la Justicia. Pese a ser poco tiempo, ¿podría hacer un balance de la implantación del Tribunal de Instancia en esta capital? “El balance ha de ser necesariamente provisional, pero no demasiado positivo, porque ha sido un cambio muy grande que de entrada ha producido una ralentización tremenda de todas las tramitaciones de los expedientes, de todas las tramitaciones judiciales que estaban en curso, de la entrada de asuntos, etc. Todo esto los ciudadanos lo tienen que haber notado, y nosotros también”. -¿Por qué esa ralentización? “Porque hay bondades teóricas e inconvenientes en la práctica. Un sistema así tenía que haber sido dotado de medios económicos y materiales y personales de medios económicos, materiales y personales, no con una carpeta presupuestaria cero”. -Ya su asociación profesional [Francisco de Vitoria, mayoritaria en Canarias] criticaba eso antes de su implantación, y en eso coincidían exactamente con los sindicatos… “Es que vamos a ver… Uno de los últimos anuncios estrella que efectuó el ministro de Justicia, ahora en funciones, fue la creación de 500 plazas judiciales más en el territorio nacional, de las cuales cinco vienen al territorio de la Comunidad Autónoma de Canarias. Podemos crear 100, 20 o poner las 500 en Canarias o en cualquier otra comunidad autónoma, pero si hay más jueces y no hay más personal en las plantillas y más letrados de la administración de justicia, así como más medios materiales, no sirve absolutamente de nada”. -De ahí ese atasco… “Claro, Los jueces son el cuello de la botella. Todo este sistema está diseñado para que todo se transmita y vaya pasando las distintas etapas procesales hasta llegar al juez, que es el que tiene que resolver. Pero si en las distintas etapas procesales no hay personas que las lleven a cabo o personas suficientes es que ni llega al juez”. -Antes, el mismo asunto pasaba por los mismos funcionarios, lo que ahora no ocurre. Ese es un cambio fundamental a la hora de trabajar… “Sí. Ahora los funcionarios se dividen en fases el procedimiento, fases a nivel de tramitación y gestión, se entiende, y claro que no es lo mismo. De hecho se nota, pues inevitablemente se tienen que producir cortes temporales. Cuando un asunto pasa de un funcionario a otro, el siguiente tiene que familiarizarse con lo que anteriormente había sido tramitado. Mirar a ver qué hay para poder seguir. La teoría estaba bien, pero en la práctica tiene que ir acompañada de otras medidas”. La magistrada Hernández toma el pulso a la administración de Justicia en la capital tinerfeña durante la entrevista./ FRAN PALLERO -Pues llueve sobre mojado, porque Canarias es líder en litigiosidad y además la carencia de sedes judiciales en Santa Cruz de Tenerife es crónica… “Ese problema es fundamental en Santa Cruz de Tenerife. Imagine una hipótesis deseable por la que se incrementase la plantilla en 100 funcionarios. ¿Dónde los ponemos? No tenemos espacio físico para colocar plantillas, jueces, etc. Porque no hay una ciudad de la justicia como sí hay en las Palmas de Gran Canaria y se han retrasado , ya se sabe cómo, todas las soluciones a este respecto. Es una dispersión de sedes judiciales intolerable”. -La futura Ciudad de la Justicia no abrirá sus puertas hasta el próximo siglo… “A ver: La nueva ciudad de la justicia ni está ni se la espera en Santa Cruz de Tenerife. Y la solución puente, que es el edificio Auditorio, está prevista para 2029. No sabemos si principios o finales de 2029. Y durante esos tres años ¿qué hacemos?. Porque el tribunal de instancia se ha puesto a funcionar mucho antes que eso. Ahora mismo tienen que venir tres magistrados nuevos aquí en junio y no sabemos dónde los vamos a poner, y estamos devanándonos los sesos”. -Alguna mejora hubo, como en los juzgados de violencia de género tras la denuncia de DIARIO DE AVISOS que hizo suya TSJC y Fiscalía… “Sí. Pero siguen habiendo carencias. También le digo que todas estas cosas se van anunciando y las administraciones competentes son las que tienen ir respondiendo con medios. No el día antes sino con una cierta previsión, porque los jueces, los sindicatos, todos los implicados, lo hemos advertido con tiempo y lo vamos a seguir advirtiendo”. -Otro cambio importante ha sido la implantación de los llamados Medios Adecuados de Solución de Conflictos (MASC). ¿Funcionan? “Adecuados relativamente, porque la verdad es que los conflictos no se han solucionado y, una vez más, todo muy bien sobre el papel pero en la práctica es un requerimiento normal y corriente como los que había antes. Ahora hay más costes hasta para el ciudadano porque es preceptivo haber acudido a esos medios. Haría falta reforzar sistemas de mediación, no tanto prejudicial sino intrajudicial. En sistemas como el alemán o el austriaco tienen sistemas de mediación intrajudicial donde los jueces reciben formación específica y una exención, por así decirlo, de trabajo jurisdiccional para poder mediar”. -¿Cómo siguen funcionando con tantas carencias? “Por voluntarismo. Aquí la gente trabaja y lo que funciona, funciona por el voluntarismo de los implicados. Con los medios que hay, se hace lo que se puede y a veces más de lo que se puede. Eso hay que tenerlo en cuenta”. -¿Cómo valora la gestión de la actual Consejería? “Tengo la misma opinión que de las anteriores consejerías: mejorable. La actual directora general de relaciones con la administración de Justicia es una persona comprometida y responsable, pero creo que la administración de Justicia requiere más atención”.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Adiós al emblemático Capricho Café de Santa Úrsula",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/adios-capricho-cafe-santa-ursula-tenerife/",
+   "publicada": "2026-12-06T00:00+00:00",
+   "vista": "2026-12-06T00:59+00:00",
+   "resumen": "Tras sobrevivir a una pandemia, años de obras y la falta de personal, Ruymán Hernández traspasa el negocio que abrió hace casi 14 años en Cuesta de la Villa, caracterizado por el trato al cliente y los golpes de suerte de la lotería",
+   "texto": "El Capricho Café , un emblemático establecimiento ubicado en Cuesta de la Villa , en Santa Úrsula , caracterizado por el trato al cliente y los golpes de suerte en la lotería , bajó su persiana para siempre. Tras casi 14 años al frente de este negocio abierto en junio de 2013, Ruymán Hernández Pérez , su propietario, tomó una difícil decisión que ha pillado por sorpresa a buena parte de su clientela y de los vecinos y vecinas del municipio: traspasar el local. “Ha sido todo muy rápido, aunque llevaba mucho tiempo meditando la decisión. Se dio la oportunidad y no quise dejarla pasar. Confío en que la nueva propiedad le ponga el mismo cariño que le pusimos todo el personal y yo”, subraya. Detrás de este paso no hay un único motivo, sino una acumulación de desgaste. Al golpe de la pandemia de la covid-19 se sumaron primero las obras de la rotonda de Cuesta de la Villa y, después, los trabajos de saneamiento de la calle. Esta última actuación se alargó más de lo previsto y se convirtió en una mochila cada vez más pesada. A ello se unieron la sensación de falta de apoyo institucional y las crecientes dificultades para encontrar personal dispuesto a cubrir turnos en un sector como la hostelería. En el caso de su establecimiento, además, el horario era una ventaja, ya que se extendía hasta pasada la medianoche. Durante una década, el Capricho Café también fue sinónimo de fortuna, porque la actividad de cafetería se compaginó con la de punto receptor de Loterías y Apuestas del Estado y repartió premios destacados, como dos segundos premios de la Lotería de Navidad, un cuarto, un quinto y una Bonoloto de más de un millón de euros. Afrontar un cambio de rumbo no es nuevo para él. Ya tuvo que reinventarse cuando se quedó en paro en plena crisis económica, a pesar de contar con formación universitaria y experiencia previa como asesor laboral. Fue entonces cuando apostó por emprender en Santa Úrsula, localidad en la que también residió durante 12 años, hasta que el peso de los gastos del negocio le obligó a dejar su alquiler y regresar a Santa Cruz de Tenerife. Ruymán Hernández le dice adiós a la etapa del Capricho Café con la vista puesta en lo personal. Su objetivo inmediato es disfrutar de unas vacaciones anuales, ganar tiempo libre y recuperar “un poco de vida, la que no tuve durante casi 14 años, aunque fueron muchos los buenos momentos vividos”, confiesa.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "El ‘lobby’ turístico municipalista de Canarias cumple diez años",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/asociacion-municipios-turisticos-canarias-diez-anos/",
+   "publicada": "2026-12-06T00:00+00:00",
+   "vista": "2026-12-06T00:59+00:00",
+   "resumen": "Cinco alcaldes canarios crearon a finales de 2016 la Asociación de Municipios Turísticos de Canarias con el objetivo de “ganar fuerza en la defensa de los intereses comunes”",
+   "texto": "Se cumplen diez años del paso que dieron cinco alcaldes canarios para crear una entidad que defendiera los “intereses comunes” de sus municipios. El 1 de diciembre de 2016 nacía la Asociación de Municipios Turísticos de Canarias (AMTC) tras un pacto cerrado por José Miguel Rodríguez Fraga, alcalde de Adeje, José Julián Mena (Arona), Pedro Martín (Guía de Isora), Onalia Bueno (Mogán) y Marco Aurelio Pérez (San Bartolomé de Tirajana) . La nueva asociación, formada por los principales municipios turísticos del sur de Tenerife y Gran Canaria (reciben más del 75% de los visitantes que llegan al Archipiélago), surgía con los objetivos de fomentar la cooperación a través del desarrollo de proyectos comunes y lograr nuevas fuentes de financiación a través de iniciativas conjuntas ante la Unión Europea, entre otras metas, según sus estatutos. ENTIDAD ABIERTA En la presentación, que tuvo lugar en el Centro de Desarrollo Turístico Costa Adeje (CDTCA), José Miguel Rodríguez Fraga, que sería designado primer presidente, dejó claro que el nuevo organismo permanecía abierto a la incorporación de nuevos municipios. Pedro Martín apuntó que la unidad de los sures no tenía “intenciones exclusivas ni excluyentes” y José Julián Mena destacó la importancia de contar con “una voz conjunta ante organismos nacionales e internacionales”. Por su parte, Onalia Bueno destacó que el nuevo proyecto colocaba a los cinco ayuntamientos en una “posición mejor frente a las administraciones”, mientras que Marco Aurelio Pérez habló de “unidad de acción” para “ganar más peso institucional”. Diez años después, la asociación se ha ensanchado con la incorporación de nuevos municipios hasta aumentar a 14 los socios, que generan el 35% del Producto Interior Bruto (PIB) regional. A los ya reseñados hay que sumar el Puerto de la Cruz, San Miguel de Abona y Santiago del Teide (Tenerife), Teguise, Tías y Yaiza (Lanzarote) y Antigua, La Oliva y Pájara (Fuerteventura). En estos diez años, la asociación ha logrado algunos de sus propósitos, entre ellos la aprobación de la Ley de Municipios Turísticos de Canarias, en el Parlamento autonómico o la obtención de fondos de la Unión Europea para impulsar proyectos comunes. Pero también se ha anotado otros objetivos relevantes, como constituirse en central de contratación en 2021 o la puesta en marcha de un sistema de inteligencia turística para la mejora de la competitividad de los destinos. HERRAMIENTA EFICAZ “Después de diez años podemos decir que la asociación ha ido cumpliendo con los objetivos que se marcó en sus inicios y que, en algunos casos, incluso ha superado esas metas”, manifestó ayer a DIARIO DE AVISOS Rodríguez Fraga, quien recordó que la finalidad es “ser una herramienta útil y eficaz para mejorar la gestión de los ayuntamientos en el sector económico más importante de las Islas”. En ese sentido, subrayó el papel de “interlocutor indispensable” de la asociación con los agentes que operan en el turismo y para el resto de administraciones insulares, autonómicas y nacionales. Después de subrayar la importancia de que el empleo y la riqueza generada en estos municipios se distribuya en la sociedad, el presidente de la AMTC subrayó algunos de los logros alcanzados: “Sin duda, uno de los mayores éxitos ha sido sacar adelante la ley de municipios turísticos en el Parlamento de Canarias y haber sido capaces de atraer fondos europeos para desarrollar proyectos comunes”. El alcalde adejero resalta que se trata de un “órgano de consenso, experiencia y gobernanza” y apuntó los cinco ejes claves sobre los que gira la labor de la asociación que preside: defensa de la base económica y social, las personas en el centro de la gestión, una voz unificada en la gobernanza y financiación (frente a sobrecostes en servicios públicos como limpieza, seguridad y socorrismo), impulso a la sostenibilidad y digitalización e interlocución frente a retos como impulsar un gran pacto por el turismo, que incluye -enfatiza- no criminalizar a los destinos turísticos frente a problemas como el acceso a la vivienda.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Juan Manuel Palerm, arquitecto: “El parque García Sanabria necesita una gerencia propia; no basta con plantar, cortar y podar”",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/juan-manuel-palerm-parque-garcia-sanabria-centenario/",
+   "publicada": "2026-12-06T00:00+00:00",
+   "vista": "2026-12-06T00:59+00:00",
+   "resumen": "El autor de la última gran reforma del emblemático jardín de Santa Cruz analiza su estado actual y propone nuevos usos sin renunciar a su esencia histórica",
+   "texto": "El arquitecto, catedrático de Arquitectura por la Universidad de Las Palmas de Gran Canaria, y cofundador y director del estudio arquitectónico Palerm & Tabares de Nava, Juan Manuel Palerm , fue el autor de la última gran reforma integral vivida en el parque García Sanabria , la cual se llevó a cabo entre 2004 y 2008, previa a su declaración como Bien de Interés Cultural (BIC). El experto considera que este recinto botánico emblemático de Santa Cruz de Tenerife , que además celebra este año su centenario, ha resistido muy bien el paso del tiempo. No obstante, reclama que sería necesaria una dirección propia para el propio parque, además de nuevas formas de disfrutarlo, adaptadas al siglo XXI, pero sin que impliquen perder su esencia de jardín urbano. -Veinte años después de acometer la gran reforma integral en el parque García Sanabria, ¿qué valoración hace del estado actual de este espacio? “El parque aguanta. Lo que se hizo entonces, con una reforma compleja que respetó los elementos fundamentales que ya existían, ha funcionado. Es verdad que en los últimos años han aparecido algunos problemas que, si no se atienden, pueden desvirtuar el proyecto en el futuro, como cuestiones relacionadas con los materiales y su mantenimiento. Los espacios se conservan bastante bien y la vegetación también, pero se han introducido algunos elementos arbustivos en los bordes que no respondían al concepto original”. -¿Qué es lo que hace diferente al García Sanabria respecto a otros parques urbanos? “Su singularidad radica en la combinación de dos conceptos. Por un lado, tiene un trazado de inspiración neoclásica, con diagonales y recorridos interiores. Por otro, posee una organización vegetal extraordinaria, con una convivencia de especies de distintas procedencias y un carácter subtropical. No es un bosque ni un jardín botánico convencional. Es un jardín urbano con una dimensión histórica y una riqueza vegetal muy particular que lo hace único en el mundo. Esa combinación es su gran valor y hay que conservarla”. -¿Considera que el parque necesita una nueva reforma? “No hablaría tanto de una renovación como de una gestión adecuada. El parque tiene una globalidad y unos conceptos muy claros que no podemos perder. Si hay que introducir cambios, se hacen, pero siempre con un criterio. Por ejemplo, recuperaría la tierra batida que había en la espiral, en lugar de sustituirla por un conglomerado pétreo. También hay que tener cuidado con las superficies drenantes y con las intervenciones que puedan alterar la visión contemplativa del jardín”. -¿Qué es lo que propone, entonces, para su mantenimiento? “Una gestión integral y específica del parque. Cuando realizamos la reforma propusimos en el plan director que existiera una oficina propia, una gerencia o una dirección exclusiva para el García Sanabria. No es lo mismo gestionar este espacio que cualquier otro parque o jardín de Santa Cruz. Aquí confluyen vegetación, fuentes, esculturas, iluminación, actividades culturales y usos ciudadanos. Hace falta alguien que coordine todas esas cuestiones y que tenga una visión global. No basta con plantar, cortar y podar”. -¿Considera insuficientes los recursos humanos y económicos que se destinan al García Sanabria? “Desconozco cómo se organizan los recursos o cuál es la dotación económica actual para el parque. Lo que sí puedo decir, como autor del proyecto y como alguien que lo visita habitualmente, es que se ha mantenido bastante bien, pero hay problemas que empiezan a detectarse y que convendría abordar antes de que vayan a más”. -El parque García Sanabria se ha convertido también en epicentro de fiestas, actividades y acontecimientos multitudinarios. ¿Cree que es un uso adecuado para el recinto? “Hay situaciones que he visto que no me parecen adecuadas, aunque pueden ser errores puntuales. El parque soporta muchas actividades y se ha convertido en una especie de plaza del pueblo, además de ser un espacio turístico. Precisamente por eso necesita una gestión que determine qué usos son compatibles con su naturaleza. No podemos olvidar que no es una calle urbana ni un espacio libre convencional. Tiene unas características patrimoniales y ambientales que exigen un cuidado diferente”. -¿Se ha quedado pequeño para la ciudad? “No lo creo. El parque tiene unos 70.000 metros cuadrados y su grandeza no está en su tamaño, sino en su condición de jardín. Si lo medimos como un espacio para grandes acontecimientos o actividades lúdicas, podemos pensar que se ha quedado pequeño. Pero esa no es su naturaleza. Es un parque-jardín y ahí reside precisamente su valor”. -Si el Ayuntamiento de Santa Cruz decidiera acometer nuevas mejoras en el parque, ¿usted qué propondría? “Hay cosas que cambiaría. Por ejemplo, la cafetería junto al Reloj de Flores me parece desproporcionada, tanto por su dimensión como por su configuración formal. También multiplicaría las zonas de estancia para los ciudadanos, con espacios diferentes y más flexibles. Me gustaría que hubiera lugares donde alguien pudiera trabajar con su ordenador, sentarse a leer, bailar o desarrollar actividades culturales. También echo en falta una mayor presencia de la música. El parque puede ofrecer muchas más posibilidades de encuentro y convivencia”. -¿Y las zonas infantiles? “Creo que los espacios para juegos infantiles actuales no responden a lo que debería ser la relación de un niño con un jardín. El juego no consiste únicamente en instalar una nave pirata o un elemento prefabricado. Hay que permitir que los niños descubran el agua, la tierra, las plantas y los materiales. Que puedan experimentar, tocar y relacionarse con la naturaleza. El jardín ofrece una oportunidad educativa extraordinaria y debemos fomentar la autonomía del niño, no dirigir constantemente su actividad”. -¿Cómo se puede modernizar el García Sanabria sin alterar su identidad histórica? “El parque tiene que entrar en el siglo XXI y también en el XXII, pero sin perder esa esencia extraordinaria que posee. Se pueden incorporar nuevas tecnologías, espacios de trabajo, conectividad o nuevas actividades. Lo importante es que todo se haga desde el conocimiento de lo que representa el jardín. La protección patrimonial no puede significar que no se haga nada. Al contrario: reconocer su valor implica invertir, desarrollar proyectos y aportar nuevas ideas. Es un espacio vivo y necesita una atención cotidiana”. -Uno de los debates recurrentes es la seguridad nocturna, máxime tras los últimos actos de vandalismo ocurridos en su interior. ¿Es partidario de cerrar el parque por las noches? “Este parque no está concebido para cerrarse. Es un jardín urbano y debe ser un espacio libre. Cuando elaboramos el plan director ya abordamos la seguridad e incluso propusimos instalar cámaras de vigilancia. En aquel momento nos hicieron retirarlas, aunque después se volvieron a colocar. La seguridad es importante, pero no pasa por cerrar el recinto”. -¿Qué medidas propondría para mejorar su seguridad? “Fundamentalmente, mejorar la percepción visual y la iluminación. Hay que evitar que el crecimiento excesivo de los arbustos impida ver los recorridos y reconocer a las personas que se encuentran en ellos. La vegetación debe cuidarse también desde ese punto de vista. Y respecto a la iluminación, no se trata simplemente de colocar más farolas. El proyecto dispone de un sistema de focos que permite iluminar distintas zonas, a modo de teatro. Lo que hay que hacer es regularlo a medida que crecen los árboles y cambia la vegetación. Tenemos capacidad de iluminación, pero hace falta una gestión que sepa utilizarla”. -¿Le preocupa que se estén introduciendo intervenciones aisladas que terminen alterando el conjunto? “Sí. Ese es uno de los problemas que pueden surgir cuando no existe una dirección global. En el diagnóstico que hicimos encontramos muchísimos tipos diferentes de farolas, porque cada cierto tiempo alguien había añadido una nueva solución para resolver una necesidad puntual. Eso no debería suceder en un espacio con este valor patrimonial. Las actuaciones no pueden ser unilaterales ni responder únicamente a problemas inmediatos. Deben formar parte de una estrategia común”. -Cuando llevó a cabo la gran reforma integral del García Sanabria, ¿qué fue lo más difícil de afrontar? “En aquel momento se empezó casi de cero en el diseño, pero manteniendo aquellos elementos fundamentales que existían, tanto desde el punto de vista vegetal como de materiales. Este parque nació a través de un trazado neoclásico a finales del siglo XIX, basado en las diagonales y en una serie de recorridos internos o vericuetos en los que la vegetación nunca siguió un planificado previo. Por ello, lo que nos encontramos fue un parque convertido más en jardín urbano, en su concepto casi subtropical, donde especies diferentes de todo el mundo convivían entre ellas. Un modelo que no existe en el mundo y que decidimos mantener, combinándolo con el nuevo trazado espiral que lo bordea hoy en día”. -¿Qué momento recuerda aún de los vividos durante el tiempo que duró la obra? “Ganamos el concurso en 1999 y a raíz de ahí realizamos un diagnóstico exhaustivo del parque para detectar los puntos a mejorar. Una vez concluido, hicimos el proyecto de ejecución, que lo entregamos al Ayuntamiento capitalino en 2004. No obstante, ya iniciadas las obras, dos años más tarde llegó la tormenta subtropical Delta, que destruyó todo lo que se había hecho, arrancando árboles del suelo, cuyas raíces destrozaron, a su vez, pavimentos, alcantarillado y muchas cosas. Pese a ello, hubo que inaugurar el García Sanabria en 2006 a petición del Consistorio, pero nosotros seguimos trabajando casi dos años más en el proyecto”. -¿Y lo más curioso que detectó en ese diagnóstico? “Una de las cosas más curiosas es que nos encontramos más de 17 tipos de farolas diferentes para iluminar diversas zonas en el interior del parque, derivadas de que un señor llegaba y ponía luz según el modelo de báculo de ese momento. Todo eso lo cambiamos por luces de superficie y puntos verticales con focos”. -El parque cumple cien años. ¿Es una buena oportunidad para replantear su futuro? “Sin duda. Pero hay que entender que su historia es incluso anterior a su inauguración. Desde décadas antes se estaban comprando terrenos y planteando distintas iniciativas para crear espacios de convivencia ciudadana. A finales del siglo XIX y principios del XX empezó a consolidarse en Europa la idea de que las ciudades necesitaban lugares para el encuentro, el disfrute y el contacto con la vegetación. El García Sanabria forma parte de esa evolución y tiene un valor histórico que debemos reconocer”. -¿Cree que la ciudadanía es consciente del valor patrimonial que alberga este jardín urbano? “Todavía queda mucho por hacer para divulgarlo. Hay muy poco publicado sobre el parque y no hablo de hacer un folleto turístico o una publicación de marketing, sino de desarrollar estudios y libros desde una perspectiva científica, histórica y cultural. El parque cambia con los años y merece que se investigue y se explique lo que significa”. -¿Qué supondría perder la singularidad del parque? “Sería perder una parte de su potencia cultural y simbólica. El jardín no es simplemente un conjunto de metros cuadrados, unas plantas que hay que conservar o un espacio donde los niños pueden jugar. También tiene que ver con la belleza, con la sensibilidad y con la manera en que las personas se relacionan con su entorno. Un jardín permite descubrir cosas que a veces no somos capaces de expresar”. -¿El García Sanabria podrá celebrar cien años más? “Por supuesto. Hay jardines en el mundo, como los persas, que tienen más de mil años. No sé si el de Santa Cruz llegará a tener dos mil, pero sí creo que tiene una potencia cultural y simbólica extraordinaria. Para conseguir que perdure hay que mimarlo, cuidarlo y entenderlo desde una concepción de jardín. No se trata exclusivamente de mantenerlo, sino de cultivarlo todos los días”. Juan Manuel Palerm, arquitecto y director del estudio Palerm & Tabares de Nava. | Fran Pallero Un jardín urbano que ha evolucionado de manera “informal” Juan Manuel Palerm ofreció recientemente una conferencia en el Colegio de Arquitectos para abordar la evolución del parque García Sanabria de Santa Cruz de Tenerife, un recinto que este año celebra el centenario de su nacimiento. En su ponencia, Palerm destacó que el jardín urbano, con una superficie de 70.000 metros cuadrados, “no solo constituye un pulmón verde vital para la ciudad, sino que es también un lugar arraigado en la historia de la capital y en el imaginario colectivo de sus habitantes”. Concebido a finales del siglo XIX, la idea de crear un gran jardín público comenzó a materializarse a partir de 1926, año en el que el proyecto fue encomendado a una firma de Granada. “Inspirado en un diseño novecentista, que incluía senderos diagonales y una gran rotonda central, el jardín fue evolucionando de manera algo informal. La incorporación de más de 120 especies de plantas, llegadas al puerto desde los cinco continentes, sumada a la instalación de pavimentos, mobiliario urbano, iluminación y esculturas, así como un pequeño zoológico y un minigolf, lo dotó de un carácter híbrido de parque urbano”.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "John Hewko, secretario general de Rotary International: “Mientras no lleguemos a cada niño, no daremos la lucha por terminada”",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/john-hewko-rotary-international-entrevista-tenerife/",
+   "publicada": "2026-12-06T00:00+00:00",
+   "vista": "2026-12-06T00:59+00:00",
+   "resumen": "Con motivo de su primera visita a Tenerife, John Hewko ha compartido con DIARIO DE AVISOS su experiencia al frente de Rotary International y las reflexiones que han marcado su trayectoria en el ámbito de la cooperación internacional.",
+   "texto": "Para entender la labor de John Hewko , quizá haya que empezar por una pregunta que él mismo plantea al hablar de los proyectos de Rotary . ¿Qué ocurre en una comunidad cuando quienes llegaron para ayudar se marchan? Para el secretario general de Rotary International y de la Fundación Rotaria, buena parte del éxito reside en que esa comunidad pueda seguir adelante por sí misma. Esa convicción guía el trabajo de una organización que lleva décadas movilizando a personas de todo el mundo para hacer frente a grandes desafíos humanitarios y cuyos socios tienen también muy presente lo que sucede cerca de casa. Con motivo de su primera visita a Tenerife, Hewko ha compartido con DIARIO DE AVISOS su experiencia al frente de Rotary y las reflexiones que le han acompañado a lo largo de su trayectoria. – ¿Qué le llamó la atención en su primera visita a Tenerife? “Ha sido un placer visitar Tenerife por primera vez y pasar tiempo con los socios de Rotary de todo el archipiélago. Me asombró la variedad de proyectos que llevan a cabo, tanto a nivel local como internacional, así como su dedicación a las comunidades a las que prestan servicio. Las Islas Canarias se encuentran en una situación especialmente interesante, con vínculos de larga data con Europa, África y Latinoamérica. Esas relaciones brindan a los clubes rotarios oportunidades para establecer alianzas que pueden beneficiar a comunidades mucho más allá de las islas”. – Sus padres nacieron en Ucrania y usted participó en la elaboración del primer borrador de su Constitución tras la independencia. ¿Cómo ha vivido la guerra y cómo ve el futuro del país? “Ucrania forma parte de mí, tanto a nivel personal como profesional. Mis padres nacieron allí, y yo pasé una parte importante de mi carrera profesional trabajando en Ucrania durante los primeros años de su independencia. Además, soy socio fundador del Club Rotario de Kiev. Tuve el privilegio de contribuir al desarrollo del marco jurídico y constitucional de Ucrania tras su independencia. Fue un periodo de enorme esperanza y optimismo respecto al futuro del país. Por eso, ha sido muy doloroso ser testigo de la destrucción y el sufrimiento que ha causado la guerra. Millones de vidas se han visto trastocadas, se han separado familias y se han devastado comunidades enteras. Sin embargo, al mismo tiempo, la resiliencia del pueblo ucraniano ha sido una fuente de inspiración y la labor de Rotary en Ucrania tiene hoy más valor que nunca. Soy consciente de los enormes retos a los que se enfrenta Ucrania, pero su pueblo ha sabido estar a la altura de todos ellos y creo que afrontará el reto de la reconstrucción del país con orgullo y entusiasmo. Esto requerirá años de esfuerzo constante y apoyo internacional. Pero mi confianza en el pueblo ucraniano es plena. Pude comprobar de cerca su determinación durante los primeros años de la independencia, y hoy vuelvo a verla”. – En Tenerife ha conocido el proyecto rotario que permitió acoger a 110 madres y niños ucranianos. ¿Qué destacaría de esta iniciativa? “El Club Rotario de Puerto de la Cruz aunó esfuerzos con la aerolínea Binter, Canarias con Chernóbil, familias de acogida locales y otros colaboradores para organizar la iniciativa. Supuso un enorme esfuerzo de coordinación, pero ya contábamos con las relaciones y los recursos necesarios. Los socios de Rotary sabían a quién acudir y cómo movilizar a otras personas para prestar ayuda. Por supuesto, encontrar refugio es solo el principio para las familias que se han visto obligadas a abandonar sus hogares. Muchas siguen teniendo dificultades para adaptarse a un nuevo entorno, sobre todo los niños que han sufrido el trauma de la guerra. Por eso, es importante seguir prestando atención a su salud mental y su bienestar. Lo que más me impresionó fue la disposición de la gente de Tenerife a asumir la responsabilidad de ayudar a las familias cuyas vidas se habían visto tan afectadas por una guerra que se libraba a miles de kilómetros”. – En un mundo marcado por los conflictos y las desigualdades, ¿qué capacidad tiene la sociedad civil para transformar la realidad? “Los gobiernos y las instituciones internacionales desempeñan un papel fundamental a la hora de afrontar los grandes retos mundiales. Sin embargo, las organizaciones de la sociedad civil suelen conocer mucho mejor las necesidades de cada comunidad. Conocen a las personas afectadas, comprenden su realidad y, a menudo, pueden actuar con mayor rapidez y de forma más directa. También considero que la sociedad civil desempeña un papel cada vez más importante a la hora de mantener las relaciones y fomentar la cooperación cuando las divisiones políticas dificultan estas cuestiones. Esto es lo que yo denomino multilateralismo de persona a persona ”. – ¿Qué hace que un proyecto de voluntariado siga dando frutos cuando termina la intervención de Rotary? “Yo diría que la mayor fortaleza de Rotary es la combinación del conocimiento del entorno local y los recursos de una organización internacional. Sin embargo, a lo largo de los años también hemos aprendido que, para que un proyecto tenga éxito, es necesaria una planificación minuciosa. Debemos comprender el problema que estamos tratando de resolver, establecer objetivos realistas y evaluar si los estamos alcanzando. Asimismo, debemos plantearnos qué sucederá cuando finalice la participación inicial de Rotary. El objetivo es dotar a las comunidades de los recursos y la capacidad necesarios para que puedan seguir avanzando por sí mismas”. – Rotary lleva décadas luchando contra la polio. ¿Qué falta para erradicarla? “Hemos logrado avances extraordinarios en la erradicación de la polio, pero la recta final está resultando ser una de las etapas más difíciles. Desde 1988, los casos de poliovirus salvaje se han reducido en más de un 99,9 %. Más de 20 millones de personas que, de no ser por ello, habrían quedado paralizadas, pueden caminar hoy en día, y se han salvado más de 1,5 millones de vidas. Los socios de Rotary han aportado más de 3.000 millones de dólares estadounidenses a esta iniciativa, además de innumerables horas de trabajo voluntario. En la actualidad, el poliovirus salvaje es endémico solo en dos países: Afganistán y Pakistán. Una de las cuestiones que más me preocupan en estos momentos es la reducción de los fondos destinados al desarrollo internacional y a la salud mundial. No podemos permitirnos perder los avances que hemos logrado. Si no logramos erradicar la polio, en el plazo de una década podrían llegar a quedar paralizados hasta 200.000 niños al año a causa de esta enfermedad. Sabemos cómo detener esta enfermedad. Pero mientras no lleguemos a cada niño, no daremos la lucha por terminada”. – Desde su experiencia con la Organización Mundial de la Salud, ¿qué otras amenazas le preocupan? “Una de las cosas que más me preocupan es la creciente dificultad para mantener la confianza de la población en la vacunación y otras medidas de salud preventivas. Estamos observando un descenso de la cobertura de vacunación en algunas comunidades, acompañado de desinformación y desconfianza. Enfermedades que sabemos cómo prevenir, como el sarampión, vuelven a suponer una amenaza para los niños en aquellos lugares donde han descendido las tasas de vacunación. Sin embargo, el éxito de las campañas de vacunación también depende de la confianza de los padres y de las comunidades. Los trabajadores de la salud y los voluntarios locales desempeñan un papel fundamental, ya que suelen ser personas que las familias conocen y en las que confían”. – ¿Cómo se construye la paz entre comunidades cada vez más divididas? “A través de nuestros Centros de Rotary pro Paz, ofrecemos becas a profesionales que deseen desarrollar sus competencias en materia de prevención de conflictos, mediación y construcción de la paz. Estos profesionales posteriormente trabajan en gobiernos, organizaciones internacionales, la sociedad civil y comunidades de todo el mundo, donde aportan sus conocimientos prácticos y su compromiso con la búsqueda de soluciones a las causas de los conflictos. A nivel local, los clubes rotarios reúnen a personas que pueden tener opiniones políticas, creencias religiosas y orígenes culturales diferentes. Ellos aprenden a trabajar en equipo en proyectos que son importantes para sus comunidades. Esa experiencia puede contribuir a forjar relaciones que, de otro modo, quizás no existirían”. – En Canarias se habla de Venezuela como la “octava isla”. ¿Cómo se traducen esos vínculos en ayuda a quienes más lo necesitan? “Los clubes rotarios de las Islas Canarias mantienen relaciones con socios de Rotary en Venezuela, quienes conocen las necesidades de sus comunidades y pueden ayudar a determinar dónde sería más útil la ayuda. Ya hemos visto ejemplos de esa cooperación. Tras los terremotos ocurridos en Venezuela a principios de este año, los clubes rotarios de toda España, y de manera destacada todos los clubes rotarios de Canarias, se movilizaron para prestar ayuda. Gracias a la colaboración con los socios de Rotary en Venezuela, esta iniciativa permitió proporcionar suministros de emergencia y refugio temporal a las familias afectadas. También existen oportunidades para establecer colaboraciones a más largo plazo, especialmente en materia de salud y educación. Los clubes rotarios de Venezuela ya ofrecen servicios médicos a comunidades más desfavorecidas y prestan apoyo a los niños y las familias”. – Tras sus encuentros con las instituciones canarias, ¿en qué ámbitos ve posibilidades de colaboración? “Quiero expresar mi agradecimiento por la cálida bienvenida que me brindaron el presidente del Gobierno de las Islas Canarias, Fernando Clavijo, y la presidenta del Cabildo de Tenerife, Rosa Dávila. Los recursos y conocimientos especializados de las instituciones públicas pueden complementar las redes de voluntarios, las competencias profesionales y las conexiones internacionales de Rotary. Existen posibilidades de cooperación en ámbitos como la asistencia médica, la educación y la ayuda a las familias vulnerables, así como en proyectos humanitarios en los que participen otros países”. – ¿Cómo se está reinventando Rotary para conectar con las nuevas generaciones y garantizar el relevo del voluntariado? “Creo que las generaciones más jóvenes tienen un gran interés en marcar la diferencia en sus comunidades. El reto para Rotary consiste en ofrecerles oportunidades de participación que se adapten a sus vidas. Un ejemplo que destaqué en nuestra reciente Convención de Taipéi es el Club Rotario de Formosa Happiness, en Taiwán. El club rediseñó sus actividades para que los cónyuges y los hijos de los socios pudieran participar junto a ellos en las actividades de servicio a la comunidad. La participación en los eventos del club se triplicó y el número de socios aumentó un 10 % en tan solo un año. He animado a los clubes rotarios a mostrarse abiertos a nuevas ideas y formas diferentes de hacer las cosas. Nuestras tradiciones son importantes, pero no deberían impedirnos adaptarnos a las personas que darán continuidad a Rotary en el futuro”. – ¿Qué oportunidades abre para Canarias la Convención Internacional de Rotary en Barcelona en 2027? “La Convención de Rotary International, que se celebrará en Barcelona del 26 al 30 de junio de 2027, reunirá a más de 17.000 participantes procedentes de más de 150 países. En el caso de los clubes rotarios de las Islas Canarias, considero que será una ocasión especialmente propicia para seguir fortaleciendo sus vínculos con África y Latinoamérica. La Convención reunirá a personas que se enfrentan a muchos de los mismos retos y ofrece un marco excelente para explorar nuevas formas de cooperación”. – Después de tantos años dedicado a la cooperación internacional, ¿qué le sigue dando esperanza en la capacidad del ser humano para construir un mundo mejor? “He tenido el privilegio de conocer a personas extraordinarias en comunidades de todo el mundo. Muchas de ellas realizan su labor en circunstancias muy difíciles. Cuentan con recursos limitados, se enfrentan a obstáculos que a menudo escapan a su control y no siempre ven reconocidos sus logros. Y, pese a todo, siguen adelante. Es algo que he observado en repetidas ocasiones a lo largo de mis años en Rotary. Hay personas que asumen responsabilidades que no tendrían por qué asumir. Dedican su tiempo, comparten sus conocimientos y buscan formas de ayudar a sus vecinos. Y muchas de ellas mantienen ese compromiso durante décadas. Sin embargo, sigo conociendo a personas que están decididas a mejorar la vida de los demás, independientemente de las dificultades a las que se enfrenten. Después de todos estos años, esa sigue siendo la parte de mi trabajo que más gratificante me resulta. Y eso es, precisamente, lo que me da esperanza”.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "El Cabildo de Tenerife costeará la gestión del residuo orgánico en los municipios",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/cabildo-de-tenerife-gestion-residuos-organicos-municipios/",
+   "publicada": "2026-12-06T00:00+00:00",
+   "vista": "2026-12-06T00:59+00:00",
+   "resumen": "La materia biodegradable supone casi la mitad de los desechos que acaban en el contenedor gris; el reto consiste en impulsar la recogida selectiva en coordinación con los ayuntamientos",
+   "texto": "El Cabildo de Tenerife informó ayer de que destinará 61 millones de euros a la Dirección Insular de Residuos en 2027 para continuar desarrollando el modelo de gestión Tenerife + Sostenible . La planificación económica pone el foco en la mejora de los servicios, el desarrollo de nuevas infraestructuras, la modernización de las instalaciones existentes y el impulso de la educación ambiental y la concienciación ciudadana. Según explicó la Corporación insular, uno de los principales desafíos de la gestión es reducir la cantidad de materia orgánica que acaba en el contenedor de basura mezclada, el gris, donde representa aproximadamente el 45% de los residuos. Para ello, el Cabildo, en colaboración con los ayuntamientos, continuará impulsando la recogida selectiva a través del contenedor marrón, asumiendo el coste de la gestión de esta materia orgánica para transformarla en compost y facilitando también la adquisición de contenedores municipales. La prestación del servicio de gestión de residuos contará en 2027 con una dotación de 49 millones de euros. Esta cantidad permitirá garantizar la gestión de los residuos de la Isla y avanzar en la modernización de las infraestructuras. Entre las actuaciones previstas destaca la finalización de las obras de urbanización del Complejo Ambiental, con una inversión de 52,8 millones de euros, así como la culminación de las mejoras en la planta de clasificación de residuos mezclados, que cuenta con una inversión de 19,5 millones de euros. También se contempla la incorporación de nuevos vehículos y contenedores para mejorar la prestación del servicio. Blanca Pérez, consejera insular de Medio Natural, Sostenibilidad, Seguridad y Emergencias, destacó que “la gestión de los residuos es uno de los grandes retos ambientales de Tenerife y requiere planificación, inversión y, sobre todo, la implicación de toda la ciudadanía”. “Desde el Cabildo de Tenerife estamos avanzando hacia un modelo más moderno y sostenible, que no se limite a gestionar los residuos que generamos, sino que permita recuperar materiales, reducir los desechos y convertirlos en nuevos recursos. Este presupuesto refleja nuestro compromiso con una isla más responsable ambientalmente y preparada para afrontar los desafíos de futuro”, puso de relieve la consejera.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Vecinos del centro de Santa Cruz denuncian el mal estado del pavimento y exigen al Consistorio su sustitución",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/vecinos-santa-cruz-denuncian-mal-estado-pavimento-centro/",
+   "publicada": "2026-12-06T00:00+00:00",
+   "vista": "2026-12-06T00:59+00:00",
+   "resumen": "La asociación El Perenquén denuncia el deterioro del pavimento del centro de Santa Cruz de Tenerife y reclama su sustitución por motivos de seguridad",
+   "texto": "¿Te tocó? Comprueba tu décimo de la Lotería de Navidad\nPatrocinado por\n¿Te ha tocado? Comprueba tu décimo de la Lotería de Navidad\nImporte por décimo de 20 €.\nLa asociación de vecinos Urban Centro El Perenquén ha denunciado el actual estado del pavimento en el casco histórico de Santa Cruz, donde el suelo instalado en el marco del proyecto Urban lleva años provocando caídas y accidentes entre residentes, comerciantes, compradores y visitantes.\nDesde la asociación subrayan que las actuales condiciones de la vía pública vulneran tanto la ley estatal como la regional de Accesibilidad, “normativas que exigen explícitamente que el pavimento sea liso, antideslizante y sin resaltes”.\nFrente a este requisito legal, los vecinos advierten de la presencia generalizada de adoquines sueltos, juntas abiertas, desniveles y superficies resbaladizas, lo que convierte el tránsito cotidiano en un “peligro constante”, afectando además de manera especial a los colectivos más vulnerables, como las personas con movilidad reducida.\nPor ello, El Perenquén exige al Ayuntamiento de Santa Cruz la sustitución inmediata del pavimento acorde a la ley.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "El alumbrado navideño de La Laguna enciende nuevos retos y sorpresas",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/luces-la-laguna-navidad-retos-premios/",
+   "publicada": "2026-12-06T00:00+00:00",
+   "vista": "2026-12-06T00:59+00:00",
+   "resumen": "El Ayuntamiento impulsa la nueva edición de ‘Luces de La Laguna’ con experiencias de realidad aumentada y minijuegos que irán acompañadas de premios para los participantes",
+   "texto": "El Ayuntamiento de La Laguna , a través del área de Servicios Municipales , pone en marcha la segunda edición de Luces de La Laguna , una iniciativa que convierte el alumbrado navideño en el hilo conductor de una aventura interactiva por rincones del municipio. La propuesta, gratuita, incorpora retos, experiencias de realidad aumentada, minijuegos y más de 25 premios, además de una modalidad en papel para disfrutar de esta actividad sin utilizar dispositivos móviles. La actividad propone localizar más de 21 bolas navideñas, cada una de las cuales esconde una prueba que los participantes deberán superar para liberar la luz que guarda en su interior. Para participar es necesario disponer de un teléfono móvil con conexión a Internet y acceder a la página web , sin necesidad de descargar ninguna aplicación. A través de un mapa interactivo y con la ayuda de Chispi, el personaje que guía la aventura, los jugadores deberán resolver acertijos y superar desafíos que les permitirán obtener cartas coleccionables con historias y curiosidades de cada paraje. Entre las experiencias figuran contemplar cómo nieva en la plaza del Adelantado, descubrir la tumba de Amaro Pargo en Santo Domingo, observar la cúpula de las constelaciones en la plaza del Cristo o cargar virtualmente los cañones de la Librea de Valle de Guerra. El concejal del área, Fran Hernández, destaca la acogida que tuvo esta iniciativa durante las pasadas fiestas, en las que participaron más de 4.000 personas. “Queremos que nuestro alumbrado navideño sea mucho más que un espectáculo visual, que se convierta en una invitación a salir a la calle”, señala. Como novedad, la plataforma incorpora herramientas que permiten a los participantes formar equipos, seguir los avances de otros jugadores y compartir en redes sociales las luces que hayan conseguido liberar. Asimismo, esta edición incluye una versión en papel, que podrá descargarse e imprimirse, con diferentes enigmas sobre el plano histórico de la ciudad, una alternativa para quienes prefieran disfrutar de la experiencia sin pantallas. La iniciativa contempla también el sorteo de premios, entre los que figuran una Nintendo Switch 2, una cámara de acción o vales de compra de 100 euros. Por cada siete retos superados, los participantes podrán elegir un número vinculado al sorteo de la Lotería de El Niño. Los números que más se aproximen a los premiados serán los que obtengan los regalos.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Siria, el precio de la libertad",
+   "enlace": "https://www.canarias7.es/internacional/oriente-proximo/siria-precio-libertad-20261205005555-ntrc.html",
+   "publicada": "2026-12-05T22:55+00:00",
+   "vista": "2026-12-06T00:59+00:00",
+   "resumen": "Dos años después de la caída de Assad, la crisis económica, la desconfianza de las minorías religiosas y la presión militar de Israel ponen a prueba el proyecto de la nueva Siria de Ahmed al Sharaa",
+   "texto": "Siria, el precio de la libertad\nDos años después de la caída de Assad, la crisis económica, la desconfianza de las minorías religiosas y la presión militar de Israel ponen a prueba el proyecto de la nueva Siria de Ahmed al Sharaa\nMikel Ayestaran\nEnviado especial. Damasco\nAntes la bolsa de pan costaba 200 libras (1,2 céntimos de euro) y ahora cuesta 4.000 (24 céntimos), pero hay que mirar también ... otras cosas». Mohamed Saleh Al Hariri tiene 49 años y trabaja como panadero desde 1987. La guerra le obligó a cerrar su establecimiento en Jobar, uno de los barrios de Damasco más castigados por los combates, y en 2013 trasladó el negocio al barrio cristiano de Bab Touma, en la Ciudad Vieja de la capital. El precio del pan se ha multiplicado por veinte desde la caída de Bashar al Assad, pero este veterano panadero pide paciencia y defiende los cambios introducidos por las nuevas autoridades. «Antes las colas para comprar pan eran de cuatro o cinco horas y la harina era de muy mala calidad, en ocasiones llena de gorgojos», asegura al frente de las modernas máquinas con las que produce catorce toneladas de pan cada día.\nDos años después de la caída del régimen de Bashar al Assad, se acabaron las tarjetas de racionamiento y las largas esperas. Ahora hay pan, el problema es tener dinero para comprarlo. La retirada de las subvenciones estatales ha disparado también el precio del gas, la electricidad y otros productos de primera necesidad, mientras las nuevas autoridades apuestan por la liberalización del mercado. «Creo que deben volver las ayudas para la población, sobre todo para los más necesitados», admite Al Hariri, que pide tiempo porque «es un Gobierno nuevo, solo lleva dos años y debemos ser pacientes. Hemos esperado catorce años y debemos seguir esperando».\nLa economía es el monotema en las conversaciones de una Damasco lluviosa que ultima los preparativos para la celebración del segundo aniversario de la caída del régimen y Día de la Liberación –8 de diciembre–, una fecha que muchos sirios reivindican como la de su nueva independencia. Los barbudos armados que patrullaban las calles durante los primeros meses de la transición han desaparecido de buena parte de la capital y los policías de tráfico han regresado a sus puestos.\nHay casas de cambio en cada esquina, uno de los negocios más florecientes, y los nuevos billetes, ilustrados con frutas y productos agrícolas en lugar de los retratos de los Assad, circulan ya de mano en mano. La familia que gobernó Siria durante más de medio siglo ha desaparecido de los billetes, pero la falta de dinero se ha convertido en la gran preocupación de los sirios.\nDel pan a los hoteles de lujo\nEid Nayib lleva cuarenta años vendiendo ropa en el histórico zoco de Hamidiye, la principal arteria comercial de la Ciudad Vieja. En su tienda, The Flower Red, hay vestidos tradicionales de boda de distintos lugares de Oriente Medio. El comerciante muestra un vestido negro con inscripciones del Corán cuyo precio asciende a un millón de libras sirias (unos 60 euros al cambio). «Antes teníamos clientes del Golfo, marroquíes, argelinos y libios. Ahora no hay ninguno, pero lo importante es que el antiguo régimen se ha ido y ha llegado uno nuevo, y las cosas, si Dios quiere, mejorarán», señala Nayib, que todavía no percibe los beneficios del levantamiento de las sanciones internacionales.\nA pocos metros de The Flower Red, Abu Manar regenta un establecimiento de artesanía en el que su familia trabaja desde 1964. Recuerda con nostalgia la primera década de este siglo, cuando los turistas estadounidenses, japoneses y europeos llenaban las calles. La guerra acabó con aquella época de prosperidad y la caída de Assad no ha servido, de momento, para recuperarla. «El gas ha pasado de 20.000 a 170.000 libras (de 1,20 a 10,20 euros al cambio). La electricidad ha subido más de un 700%. Todo está subiendo y trabajamos para sobrevivir, no podemos ahorrar», lamenta.\nMientras los pequeños comerciantes esperan la llegada de clientes, las autoridades anuncian inversiones multimillonarias y megaproyectos inmobiliarios que incluyen hoteles de lujo y grandes centros comerciales. El Gobierno de Ahmed Al Sharaa confía en que la inversión extranjera se convierta en el motor de la reconstrucción, pero la situación es de emergencia: 15,6 millones de personas, según Naciones Unidas, necesitan asistencia humanitaria.\n«El mayor problema ahora mismo que hay en Siria es la situación económica», sostiene una experta europea en cooperación con una larga trayectoria en el país, que alerta del impacto de las políticas de liberalización económica sobre una población empobrecida y un tejido productivo devastado por la guerra. La experta cuestiona también las prioridades del Gobierno de Al Sharaa, que apuesta por una inversión extranjera «que se está dirigiendo en su gran mayoría a financiar proyectos inmobiliarios en las grandes ciudades, principalmente Damasco y Alepo», mientras los servicios públicos siguen sin capacidad para atender las necesidades de la población. «En un futuro inmediato la pobreza no se va a reducir y, lo que es peor, la desigualdad crecerá», advierte.\nTras más de diez años de guerra civil, el régimen de Al Assad cayó el 8 de diciembre de 2024 y comenzó un periodo de transición\nAbu Manar celebró el final de la dictadura, pero no oculta su decepción con algunos aspectos de la nueva etapa. «Estamos muy contentos de habernos librado de todas las agencias de seguridad, pero ¿dónde están la democracia y las libertades de las que tanto nos hablaban? Esa es la clave de todo, de la economía, de la estabilidad, de todo», apunta este vendedor, rodeado de exquisitas cajas de madera con incrustaciones de nácar sobre las que se acumula el polvo. Steven Heydemann, investigador del Brookings Institution, advierte en un análisis publicado con motivo del segundo aniversario de la caída de Assad de que «la transición comienza a mostrar signos de desgaste», pese a los importantes logros de los dos primeros años.\nEl experto critica la «terapia de choque» aplicada a la economía y cuestiona un modelo de gobierno «fuertemente centralizado, opaco, personalista y excluyente», basado en el sistema que Al Sharaa y su círculo de confianza ensayaron durante años en Idlib, al norte, en la frontera con Turquía. La concentración del poder en manos del presidente y la falta de transparencia en la gestión de la reconstrucción amenazan, según Heydemann, con reproducir las prácticas del «capitalismo clientelar» del régimen de Assad.\nLa seguridad antes que el pan\nSin embargo, las prioridades cambian cuando los interlocutores pertenecen a alguna de las minorías religiosas del país. En marzo de 2025 se produjeron las matanzas de alauitas en la costa mediterránea; en junio, un atentado contra la iglesia de Mar Elías, en Damasco, golpeó a la comunidad cristiana, y en julio fue el turno de los drusos, con una matanza en Sueida, al sur del país. Estos tres episodios alimentaron la desconfianza de las minorías hacia las nuevas autoridades y pusieron en entredicho sus promesas de construir una Siria inclusiva.\nAbo Yousif Fahed Haedar es un jeque druso y superviviente de la violencia sectaria que sacudió Sueida y dejó más de 1.700 muertos, según Naciones Unidas. «La caída del régimen de Assad fue una bendición de Dios Todopoderoso. Todo el pueblo sirio se sintió aliviado y optimista de que Siria comenzaría una nueva era, pero llevamos dos años oscuros. Teníamos la esperanza de tener un Estado civil y democrático, donde la ley protegiera a todos», lamenta Haedar desde su casa en Yaramana, a las afueras de Damasco, y denuncia la actuación de grupos armados extremistas y la falta de protección por parte de las autoridades.\nDurante el conflicto, el territorio quedó dividido entre el régimen en Damasco, grupos opositores e islamistas en el noroeste (Idlib) y una administración autónoma liderada por los kurdos en el noreste\n«No queremos que pavimenten mi calle, ni quiero un bonito semáforo… Para las minorías, la seguridad es más importante que la comida. Doy prioridad a mi seguridad, a mi vida y a la de mis hijos antes que a la seguridad alimentaria», protesta el jeque. El miedo es también una palabra recurrente entre los cristianos del barrio damasceno de Bab Sharqi, donde los adornos navideños iluminan ya las calles, aunque son mucho más discretos que en el pasado. Abu Roland, de 67 años, no oculta su temor ante el futuro de su comunidad. «El miedo que siento ahora nunca lo había sentido antes. Estamos indefensos y Occidente no se da cuenta de que esta gente, cuando acabe con nosotros, irá a por ellos. No pararán en Siria», advierte.\nAaron Y. Zelin, investigador del Washington Institute for Near East Policy, considera que resulta engañoso seguir calificando de yihadistas a los antiguos dirigentes de Hayat Tahrir al Sham (HTS) que gobiernan Siria y cree más apropiado definirlos como «islamistas conservadores». En un análisis publicado por el Hudson Institute, identifica el surgimiento de lo que denomina «omeyadismo», en referencia al antiguo califato omeya que tuvo su capital en Damasco, una identidad política basada en la primacía de la mayoría suní. El encaje de esta identidad en una sociedad diversa como la siria será, en opinión de Zelin, una de las «pruebas decisivas de la transición».\nIsrael, el tercer gran desafío\nA la pobreza y las tensiones sectarias se suma la presión militar de Israel, que aprovechó el vacío de poder generado por la caída de Assad para ampliar su presencia militar en territorio sirio y ocupar nuevas zonas del sur. El viernes, el Ejército israelí anunció una nueva operación contra seis individuos armados a los que acusó de haber disparado contra uno de sus drones. Israel esgrime la protección de los drusos para justificar algunas de sus operaciones, un argumento que no convence a todos los miembros de esta comunidad. «Israel no es la solución; es el problema», sentencia el jeque Haedar, quien recuerda que «Israel tiene sus propios objetivos». Frente a las aspiraciones separatistas de algunos líderes de su comunidad, el religioso reivindica su condición de sirio, ya que «no podemos aceptar ninguna división de nuestro país».\nEn Damasco hay ganas de fiesta. Las autoridades mantienen el martes como jornada festiva nacional y millones de sirios vivirán este segundo aniversario con una mezcla de esperanza y preocupación. Los sirios han conseguido borrar los rostros de los Assad de sus billetes y de sus calles, donde antes eran omnipresentes. Ahora necesitan que esos billetes les permitan llegar a fin de mes y que el 8 de diciembre sea una fecha que todos puedan celebrar, con independencia de su religión.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "«La inmigración no es un derecho universal»",
+   "enlace": "https://www.canarias7.es/internacional/inmigracion-derecho-universal-20261206004950-ntrc.html",
+   "publicada": "2026-12-05T22:49+00:00",
+   "vista": "2026-12-06T00:59+00:00",
+   "resumen": "",
+   "texto": "«La inmigración no es un derecho universal»\nMadrid\n– Hablemos de inmigración. Usted dice que el Estado debe ser sincero sobre sus costes. Y que la hospitalidad se consolida asentada en instituciones capaces ... de determinar quién entra, con qué reglas y con qué horizonte. Es decir, no es partidaria de abrir las puertas y que pase todo el mundo.\n– Soy consciente de que necesitamos inmigración. En Europa no hemos asumido plenamente que somos territorio de inmigración. Cuando Merkel abrió las puertas en Alemania en 2015, hizo lo mismo que Sánchez en 2026. Pero en este tiempo Europa ha tomado conciencia de que no se puede hacer así. Es preciso adoptar una política proactiva.\n– ¿Cómo?\n– Partamos del hecho de que la inmigración no es un derecho universal. Australia y Canadá, con el valor simbólico que ambos países tienen en este sentido, ya lo han entendido. En cambio, en EE UU, salvo los trumpistas acérrimos, no creen que la inmigración ponga en cuestión sus principios.\n– La cuestión parece cómo lograr que llegue esa inmigración sin que se produzcan rechazo ni desajustes en los países de recepción.\n– Claro. Porque es cierto que la llegada de inmigrantes ha inflado el PIB, pero también que ha generado grandes tensiones en los servicios sociales porque una vez que el inmigrante está en territorio europeo, con la ley en la mano, debes prestarle asistencia. Por eso la UE ha abordado un planteamiento de inmigración legal y ordenada, que al tiempo respete todos los tratados internacionales.\n– ¿Qué haría usted?\n– El número de personas que entran en la Unión Europea apelando a la Convención de Ginebra es enorme. Eso exige un proceso largo de verificación de la documentación antes de conceder los correspondientes permisos. Mientras eso se hace, se pierde el inmigrante y entonces ese expediente es papel mojado. Soy absolutamente partidaria de centros fuera de la UE, centros de tránsito y de examen de esos papeles. No hablo solo de refugio y asilo, las figuras clásicas, sino de otras que se creen, de forma que mientras están allí se compruebe que responden a los requisitos de la política de inmigración proactiva de la UE.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Los sindicatos ponen deberes al nuevo Gobierno: menos jornada, más salario y un despido más caro",
+   "enlace": "https://www.canarias7.es/economia/sindicatos-ponen-deberes-nuevo-gobierno-jornada-salario-20261206000845-ntrc.html",
+   "publicada": "2026-12-05T22:08+00:00",
+   "vista": "2026-12-06T00:59+00:00",
+   "resumen": "CC OO y UGT fijan 17 compromisos para los primeros cien días de legislatura y reclaman un pacto de Estado por la vivienda, una reforma fiscal y límites al impacto de la inteligencia artificial sobre el empleo",
+   "texto": "Los sindicatos ponen deberes al nuevo Gobierno: menos jornada, más salario y un despido más caro\nCC OO y UGT fijan 17 compromisos para los primeros cien días de legislatura y reclaman un pacto de Estado por la vivienda, una reforma fiscal y límites al impacto de la inteligencia artificial sobre el empleo\nJ. A. González\nLos sindicatos no quieren conceder cien días de gracia al nuevo Gobierno, sino cien días de reformas. CC OO y UGT han diseñado una hoja ... de ruta de 150 propuestas para la próxima legislatura con la que aspiran a recuperar las iniciativas que quedaron pendientes, consolidar los avances laborales de los últimos años y abrir nuevas batallas en materia de salarios, vivienda y reparto de la riqueza. A ellas se suman las reivindicaciones de CSIF, que reclama unos nuevos Presupuestos para reforzar los servicios públicos.\nEl diagnóstico de CC OO y UGT es que España crece, pero los bolsillos de los trabajadores no lo hacen al mismo ritmo. El encarecimiento de los alquileres, la pérdida de poder adquisitivo y la desigual distribución de los beneficios empresariales están en el centro de las reivindicaciones que motivaron la huelga general del pasado 11 de noviembre. «Exigimos que la nueva legislatura no empiece de cero», advierten las centrales en su documento programático.\nLa reducción de la jornada laboral vuelve a situarse en primera línea de la agenda sindical. CC OO y UGT reclaman aprobar las 37,5 horas semanales sin merma salarial, implantar un registro horario digital accesible en tiempo real para la Inspección de Trabajo y abrir una negociación para avanzar hacia las 32 horas. Quieren, además, que las sanciones por incumplir la normativa sobre jornada se apliquen por cada trabajador afectado.\nEl otro gran frente laboral será el despido. Las centrales exigen una reforma que eleve su coste mediante indemnizaciones disuasorias, establezca una cuantía mínima, recupere los salarios de tramitación y deje en manos del trabajador la elección entre la readmisión y la indemnización. También plantean limitar la contratación a tiempo parcial, fijando un máximo del 80% de la jornada y un tope al porcentaje de plantilla bajo esta modalidad.\nEn el terreno salarial, la prioridad pasa por blindar por ley un salario mínimo equivalente, al menos, al 60% del sueldo medio, garantizar su actualización cada 1 de enero y evitar que las subidas del SMI queden neutralizadas por la absorción de complementos salariales.\nLa vivienda, en la agenda\nLos sindicatos han convertido la crisis habitacional en una reivindicación laboral de primer orden. De poco sirve, sostienen, mejorar los salarios si una parte creciente de estos acaba en manos de los propietarios de viviendas. Por ello, reclaman un pacto social y político que convierta la vivienda en el quinto pilar del Estado del bienestar.\nLas centrales exigen medidas contra la precariedad habitacional y beneficios bancarios\nLa agenda sindical apunta igualmente a los beneficios empresariales. CCOO y UGT defienden una tributación efectiva mínima del 15% en el impuesto sobre sociedades para todas las empresas, impuestos permanentes sobre los beneficios extraordinarios de la banca y las energéticas y el fin de los privilegios fiscales de las socimis y las sicavs.\nEl blindaje de las pensiones vinculadas al IPC, el refuerzo de la sanidad y la educación públicas, la eliminación de la tasa de reposición y la mejora de las prestaciones por desempleo completan las grandes líneas de su programa.\nDesde el ámbito del empleo público, CSIF reclama al próximo Ejecutivo que gobierne «con sentido de Estado» y apruebe cuanto antes unos Presupuestos Generales del Estado que permitan reforzar las plantillas de la sanidad, la educación, el SEPE, la Seguridad Social o la Agencia Tributaria. Coincide con CC OO y UGT en la necesidad de eliminar la tasa de reposición y pide, además, sancionar a los gestores públicos que incumplan la ley sobre temporalidad y mejorar las condiciones de jubilación.\nEl sindicato recuerda que todavía quedan pendientes de desarrollar varios aspectos del acuerdo marco firmado el pasado noviembre, desde la agilización de los procesos selectivos hasta la mejora del mutualismo administrativo, la promoción interna y la carrera profesional. También reclama negociar la recuperación de la estructura salarial anterior a los recortes de 2010, una cuestión sobre la que está pendiente de un pronunciamiento del Tribunal Constitucional tras presentar un recurso.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Los apóstoles españoles de Warren Buffett",
+   "enlace": "https://www.canarias7.es/economia/apostoles-espanoles-warren-buffett-20261206000818-ntrc.html",
+   "publicada": "2026-12-05T22:08+00:00",
+   "vista": "2026-12-06T00:59+00:00",
+   "resumen": "Durante décadas, inversores españoles viajaron cada mayo a Nebraska para escuchar al Oráculo de Omaha en unas juntas que eran «como ir a un concierto de rock» y que, cuentan, les cambiaron la vida",
+   "texto": "Los apóstoles españoles de Warren Buffett\nDurante décadas, inversores españoles viajaron cada mayo a Nebraska para escuchar al Oráculo de Omaha en unas juntas que eran «como ir a un concierto de rock» y que, cuentan, les cambiaron la vida\nA casi dos mil kilómetros de Wall Street, en pleno Medio Oeste estadounidense, el capitalismo tenía su particular santuario. Los apóstoles de Warren Buffett peregrinaban ... una vez al año a Omaha, Nebraska. Rafael Soto hizo su primer viaje en 2016, convenciendo a duras penas a su mujer de que, dada la avanzada edad del inversor y de su socio Charlie Munger, seis años mayor que él, no podía demorarlo mucho más. Tenía entonces tres hijos pequeños. «Cualquier día me van a fallecer, y es la ilusión de mi vida». Pero los años iban pasando, Soto seguía viajando a Omaha, «y mi mujer decía: 'Bueno, ¿estos, qué?'», cuenta con una carcajada.\nLa junta de accionistas de Berkshire Hathaway ha sido descrita como el «Woodstock del capitalismo». Pero, tal y como lo relata Rafael Soto, aquellos encuentros anuales, al menos con Buffett y Munger en el escenario, se parecían más a un cruce entre la peregrinación a La Meca y un concierto de Taylor Swift. «Yo he llegado a estar a las 4:30 de la mañana haciendo cola para entrar». Y, cuando abrían las puertas, tocaba correr. «Salías, literalmente, corriendo a pillar un sitio. Pero, vamos, que, como yo, corriendo estaban también tipos que gestionan miles de millones. Aquello es muy democrático, todo el mundo hace la cola y no hay sitios VIP».\n«A mí hoy mis amigos me han dado el pésame». Soto, probablemente el español que más veces ha acudido a la junta de accionistas de Berkshire Hathaway, tiene una foto con Warren Buffett en su perfil de X, aunque nunca llegó a conocerlo en persona. La foto, un montaje de IA, es un homenaje al hombre cuya muerte este miércoles, a los 96 años, ha supuesto para él un golpe casi personal. Este inversor y divulgador financiero vendió sus empresas y ahora se dedica a gestionar su propio capital siguiendo la filosofía del 'value investing' que Buffett predicó, que consiste en la adquisición de activos de calidad a un precio inferior a su valor intrínseco. Pero su deuda con el inversor de Omaha va mucho más allá del dinero. «Fuera de mi familia y amigos, ha sido sin duda la persona que más ha marcado mi vida… Espero poder mantener la compostura en esta charla».\n«Fuera de mi familia y amigos, es la persona que más ha marcado mi vida»\nRafael Soto\nInversor y divulgador financiero\nConvertido en una suerte de santo del capitalismo, especialmente después de que decidiera donar gran parte de su fortuna valorada en unos 145.000 millones de euros, Warren Buffett ha dejado una profunda huella en discípulos de todo el mundo, también en España.\nEn Cobas Asset Management, una de las gestoras españolas especializadas en inversión en valor, una de las salas de reuniones lleva el nombre de Buffett. En la pared, uno de sus mandamientos: «El precio es lo que pagas, el valor es lo que recibes». Entre sus enseñanzas, Gonzalo Recarte, director general de Cobas, destaca la paciencia, el sentido común, la independencia de criterio y algo fundamental: «Comprar negocios, no acciones; es decir, nosotros compramos acciones de compañías que, lógicamente, cotizan en Bolsa, pero actuamos como si compráramos el negocio entero».\nApuntar a la Luna\nAntes de montar Magallanes Value Investors, la sociedad gestora que lidera, Iván Martín, entonces un joven inversor entusiasmado con la filosofía de Warren Buffett, compró acciones de Berkshire simplemente para ir a la junta de accionistas en Omaha. Y ya de paso, por qué no, apuntar a la Luna. «Pensé que, ya que iba, por qué no escribirle una carta muy sincera, profunda y personal, y proponerle montar una gestora en España. Yo quería aprender, lo podía hacer sin recibir remuneración, me ponía en sus manos. De fenómeno groupie de los Rolling Stones, vamos».\nLo hizo, y la carta llegó a manos de Buffett. No solo eso, también le contestó de su puño y letra; eso sí, en el hueco del membrete de la misma carta que Marín le había enviado. «Es que era austero hasta para eso», bromea. Le dio calabazas, pero con delicadeza, contándole que justo acababa de contratar a un par de gestores para hacer ese trabajo, poniéndolo a su nivel. «Me elevó la moral. Nunca un no fue una motivación tan fuerte para mí como para conseguir mis sueños». Era Buffett en estado puro haciendo de Buffett. O Warren haciendo de Warren, como dice Martín. Esa carta, por supuesto, está enmarcada, aunque solo desde el año pasado y para complacer a unos inversores alemanes tan forofos del de Omaha como él.\n«Ha hecho mucho bien a la sociedad porque apostó por un capitalismo preocupado por el ser humano»\nIván Martín\nSocio fundador de Magallanes Value Investors\n«Para mí», cuenta Iván Martín, «ha sido mi lucero; sin él, Magallanes no existiría. Siento como si se me hubiera muerto un tío muy querido. Ha hecho mucho bien a la sociedad, porque apostó por un capitalismo consciente, preocupado por el ser humano».\nSus «apóstoles», o como dice en broma Martín, los seguidores de «lo que parece, peligrosamente, una secta», admiran no solo las enseñanzas financieras del inversor, que les ha hecho ganar dinero — mucho, quizás—, sino también su manera de encarar la vida: fue austero, un hombre de costumbres que no se alejó de su Omaha natal, que vivió en la misma casa que compró en 1958, que desayunaba cada día en el McDonald's —sorprendente también su longevidad con esa alimentación— y que apostaba por el valor de las cosas y de las personas. La muerte suele dulcificar hasta las biografías más complicadas, pero la figura de Buffett, una rara avis en un mundo de Trumps, ostentación y tiburones, genera un inédito consenso: nadie habla mal de él.\nLa última carta\nEn su última carta a los inversores, el magnate, ya consciente de su enfermedad, habló de las personas importantes de su su vida, de su mejor amigo durante 64 años, Charlie Munger, de su familia, de su hogar, de las personas que trabajaron con él. En definitiva, de una vida en la que lo personal y lo profesional estuvieron fuertemente entrelazados. «Busca los héroes adecuados y cópialos», decía en la misiva, una enseñanza redundante entre sus discípulos.\n«Me conmovió profundamente», confiesa Iván Martín, que no pudo resistirse a enviarle otra carta. «Quise contarle, con muchísima ilusión, que me había ido muy bien. Me salió del alma. Gracias mil, tío Warren».",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El tic tac de la mudanza de la UD Las Palmas a San Fernando: las obras deben comenzar en un mes",
+   "enlace": "https://www.laprovincia.es/ud-las-palmas/2026/12/06/tic-tac-mudanza-ud-palmas-137228712.html",
+   "publicada": "2026-12-06T00:00+00:00",
+   "vista": "2026-12-06T00:59+00:00",
+   "resumen": "La reforma del nuevo Estadio Municipal San Fernando de Maspalomas a la nueva casa de la UD con 20.000 butacas debe comenzar en un mes. El recinto sureño, que será subsede de la Copa Mundial de 2030 en Gran Canaria y vale de zona de entrenamiento para las selecciones participantes, es la solución del club que preside Miguel Ángel Ramírez para ‘huir’ de las obras del Gran Canaria las dos próximas temporadas -de agosto de 2027 a junio de 2029-.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El Guaguas y el Olímpico muestran su músculo",
+   "enlace": "https://www.laprovincia.es/deportes-canarias/2026/12/06/guaguas-olimpico-muestran-musculo-137228485.html",
+   "publicada": "2026-12-05T23:15+00:00",
+   "vista": "2026-12-06T00:59+00:00",
+   "resumen": "Dos triunfos y tres derrotas son el resultado de la jornada para los cinco representativos grancanarios en la élite del voleibol nacional. El Guaguas y el Emalsa Gran Canaria no fallaron en sus compromisos ligueros; mientras que la cruz cayó del lado del Heidelberg Volkswagen, el Sayre y el Suac.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Encendido de la Navidad en Moya con Nimbo, el nuevo guardián de los sueños",
+   "enlace": "https://www.laprovincia.es/gran-canaria/2026/12/06/encendido-navidad-moya-nimbo-nuevo-137228304.html",
+   "publicada": "2026-12-05T23:09+00:00",
+   "vista": "2026-12-06T00:59+00:00",
+   "resumen": "La Villa de Moya dio la bienvenida a la Navidad con la llegada de Nimbo, un nuevo personaje que protagonizó ante cientos de personas el espectáculo audiovisual Nimbo y los sueños de la Villa de Moya sobre la fachada de la iglesia de Nuestra Señora de Candelaria, antesala del encendido del alumbrado.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "¿Y si un videojuego pudiera ser el guardián de tu mente y tu memoria? IA con propósito para cuidar tu bienestar",
+   "enlace": "https://www.laprovincia.es/economia/activos/2026/12/05/videojuego-pudiera-guardian-mente-memoria-137187745.html",
+   "publicada": "2026-12-05T22:59+00:00",
+   "vista": "2026-12-06T00:59+00:00",
+   "resumen": "La tecnología se ha convertido en uno de los principales motores de transformación de nuestra sociedad. Los avances en inteligencia artificial, el análisis de datos y las nuevas herramientas digitales están abriendo oportunidades para dar respuesta a algunos de los grandes desafíos de nuestro tiempo.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El Tenerife Libby’s recupera la sonrisa y logra el pase a la Copa de la Reina",
+   "enlace": "https://www.eldia.es/deportes-canarias/2026/12/06/tenerife-libby-s-recupera-sonrisa-137228753.html",
+   "publicada": "2026-12-06T00:05+00:00",
+   "vista": "2026-12-06T00:59+00:00",
+   "resumen": "El Tenerife Libby’s La Laguna volvió a reencontrarse con la victoria este sábado tras imponerse al Heidelberg Volkswagen (3-1) en el Pabellón Pablos Abril. Pese a haber quedado tocadas emocionalmente de su eliminación el miércoles en la CEV Chellenge Cup, las de Ricardo Lemos cambiaron el chip y ofrecieron una sólida actuación ante el segundo clasificado de la Liga Iberdrola, en un derbi marcado por la intensidad y la igualdad en los momentos decisivos. Así, las blanquiazules ganaron el primer set (25-18), y aunque cayeron en el segundo (19-25), volvieron a llevarse las dos siguientes mangas (",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Spencer y Beichl se llevan la K30 más internacional",
+   "enlace": "https://www.eldia.es/deportes-canarias/2026/12/06/spencer-beichl-llevan-k30-internacional-137228672.html",
+   "publicada": "2026-12-06T00:03+00:00",
+   "vista": "2026-12-06T00:59+00:00",
+   "resumen": "La Tenerife Outdoor K42 Anaga Marathon continúa escribiendo páginas memorables en su XVI edición. Después de los récords de Roberto Delorenzi y Vivien Bonzi en la jornada inaugural, este sábado el protagonismo recayó en el británico Tom Spencer y el palmero Yoel de Paz Baeza, vencedores de la Hidrogest Archipiélago K30 y la Old Peak K12, respectivamente. Ambos protagonizaron actuaciones sobresalientes que les permitieron pulverizar las anteriores plusmarcas de sus modalidades en una jornada en la que también brillaron la austríaca Veronika Beichl y la lagunera Marta Arnay, ganadoras de las res",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Entre guantes, confianza y aprendizaje",
+   "enlace": "https://www.eldia.es/deportes/ud-tenerife/2026/12/06/guantes-confianza-aprendizaje-137228663.html",
+   "publicada": "2026-12-06T00:02+00:00",
+   "vista": "2026-12-06T00:59+00:00",
+   "resumen": "En su tercera temporada en el club, Jesús Carrillo vive su labor con la ilusión de quien ha alcanzado el fútbol profesional después de muchos años de trabajo, pero también con la responsabilidad de formar parte de un proyecto construido durante mucho tiempo. Para él, contribuir desde su área al rendimiento de las porteras y al crecimiento de la entidad supone «una responsabilidad importante».",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El Marino golea y hunde aún más al Villaverde Norte",
+   "enlace": "https://www.eldia.es/deportes-canarias/2026/12/06/marino-golea-hunde-villaverde-norte-137228661.html",
+   "publicada": "2026-12-05T23:54+00:00",
+   "vista": "2026-12-06T00:59+00:00",
+   "resumen": "El Marino goleó en su visita a un Villaverde Norte que sigue sin levantar cabeza en la última posición (0-3). Kadia, quien perdonó primero una pena máxima, abrió el marcador en el ecuador del primer tiempo; mientras que Adri Toledo selló la goleada con un doblete en la recta final. Los marinistas se quedan sextos a un solo punto de la promoción de ascenso.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  }
+ ]
+}
