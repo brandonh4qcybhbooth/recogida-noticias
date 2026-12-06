@@ -994,6 +994,332 @@
     }
    },
    "noticias_nuevas": 8
+  },
+  {
+   "hora": "2026-12-06T04:01+00:00",
+   "por_fuente": {
+    "RTP": 0,
+    "Diário de Notícias": 0,
+    "BBC": 0,
+    "Al Jazeera": 2,
+    "DW": 0,
+    "NPR": 0,
+    "Euronews": 0,
+    "Politico Europe": 0,
+    "France 24": 0,
+    "EUobserver": 0,
+    "RTVE": 0,
+    "elDiario.es": 0,
+    "20minutos": 0,
+    "El Confidencial": 3,
+    "The Objective": 0,
+    "Europa Press": 0,
+    "SIC Notícias": 0,
+    "CNN Portugal": 0,
+    "Notícias ao Minuto": 2,
+    "Renascença": 0,
+    "Canarias Ahora": 0,
+    "RTVC": 0,
+    "Diario de Avisos": 0,
+    "Canarias7": 0,
+    "La Provincia": 0,
+    "El Día": 0,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "RTP",
+     "error": "ValueError: no se encontraron noticias en la portada"
+    },
+    {
+     "fuente": "Diário de Notícias",
+     "error": "RSSVacio: el RSS no tiene noticias"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 23,
+     "repetidas": 23,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-06T03:21+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 23,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-06T03:40+00:00"
+    },
+    "DW": {
+     "leidas": 149,
+     "repetidas": 28,
+     "antiguas": 121,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-06T01:49+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-06T00:28+00:00"
+    },
+    "Euronews": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-05T20:40+00:00"
+    },
+    "Politico Europe": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-05T17:21+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-05T19:40+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 6,
+     "antiguas": 14,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-05T10:17+00:00"
+    },
+    "RTVE": {
+     "leidas": 60,
+     "repetidas": 39,
+     "antiguas": 17,
+     "descartadas": 0,
+     "no_noticias": 4,
+     "sobran": 0,
+     "mas_reciente": "2026-12-05T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 106,
+     "repetidas": 95,
+     "antiguas": 11,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-05T20:51+00:00"
+    },
+    "20minutos": {
+     "leidas": 190,
+     "repetidas": 160,
+     "antiguas": 29,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-05T23:07+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 15,
+     "repetidas": 7,
+     "antiguas": 5,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-06T04:00+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-05T22:48+00:00"
+    },
+    "Europa Press": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-05T22:12+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-05T23:34+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-05T23:50+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 693,
+     "antiguas": 5,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-06T03:56+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 25,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 98,
+     "repetidas": 54,
+     "antiguas": 44,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-05T19:21+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 34,
+     "antiguas": 15,
+     "descartadas": 0,
+     "no_noticias": 11,
+     "sobran": 0,
+     "mas_reciente": "2026-12-05T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Diario de Avisos": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-06T00:14+00:00"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 95,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 5,
+     "sobran": 0,
+     "mas_reciente": "2026-12-05T23:19+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2026-12-06T00:15+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2026-12-06T00:15+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 57,
+     "repetidas": 12,
+     "antiguas": 45,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 50,
+     "repetidas": 20,
+     "antiguas": 29,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 0,
+     "antiguas": 20,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-01T08:12+00:00"
+    }
+   },
+   "noticias_nuevas": 7
   }
  ],
  "noticias": [
@@ -1692,6 +2018,90 @@
    "resumen": "",
    "texto": null,
    "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Flash floods injure at least five, displace dozens in Portugal’s Azores",
+   "enlace": "https://www.aljazeera.com/news/2026/12/6/flash-floods-injure-at-least-five-displace-dozens-in-portugals-azores?traffic_source=rss",
+   "publicada": "2026-12-06T03:40+00:00",
+   "vista": "2026-12-06T04:01+00:00",
+   "resumen": "Floodwaters sweep away cars and inundate homes on Sao Miguel, the archipelago's largest island.",
+   "texto": "Flash floods injure at least five, displace dozens in Portugal’s Azores\nHeavy overnight rainfall triggered widespread flash flooding across Sao Miguel Island in the Azores archipelago.\nFlash floods have left at least five people injured and dozens displaced on Portugal’s Sao Miguel Island in the Azores archipelago.\nFollowing heavy overnight rainfall, local authorities advised residents to stay indoors as emergency crews responded.\nTV footage showed floodwater sweeping cars through streets and residents clearing mud from their homes.\nIn several places, vehicles swept away by floodwaters piled up, forming makeshift dams that caused water levels to rise, Lagoa Mayor Frederico Sousa told Portuguese public television.\nAt least five people “were hurt while trying to save their belongings and also as a result of the powerful flow of water”, Sousa told reporters.\nAbout 20 other people needed medical assistance, most of them for hypothermia, he added.\n“We had to evacuate bedridden people who were unable to move after families alerted us to their situation,” Sousa said.\nPortugal’s national weather agency issued a yellow alert for Sao Miguel, warning of heavy rain and possible thunderstorms. Yellow is the lowest of three weather alert levels.\nSao Miguel, the largest and most populous island in the Azores, is home to about 140,000 people.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Hegseth calls Fort Hood execution by firing squad ‘justice’",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/6/hegseth-calls-fort-hood-execution-by-firing-squad?traffic_source=rss",
+   "publicada": "2026-12-06T02:51+00:00",
+   "vista": "2026-12-06T04:01+00:00",
+   "resumen": "US Defense Secretary Pete Hegseth called the firing squad execution of Fort Hood gunman Nidal Hasan ‘justice’.",
+   "texto": "Hegseth calls Fort Hood execution by firing squad ‘justice’\nNewsFeed\nHegseth calls Fort Hood execution by firing squad ‘justice’\nUS Defense Secretary Pete Hegseth called the firing squad execution of Fort Hood gunman Nidal Hasan ‘justice’. It was the first military execution by firing squad since the Second World War.\nPublished On 6 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "El Confidencial",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Cortes de tráfico hoy domingo 6 de diciembre en varias zonas muy concurridas de Madrid por la Carrera de la Constitución y la procesión de San Nicolás",
+   "enlace": "https://www.elconfidencial.com/espana/madrid/2026-12-06/cortes-trafico-constitucion-zonas-madrid-1qrt_4478874/",
+   "publicada": "2026-12-06T04:00+00:00",
+   "vista": "2026-12-06T04:01+00:00",
+   "resumen": "El distrito de Barajas sufrirá restricciones a la circulación durante tres horas, mientras cuatro líneas de autobuses urbanos modificarán sus itinerarios",
+   "texto": "Cortes de tráfico hoy domingo 6 de diciembre en varias zonas muy concurridas de Madrid por la Carrera de la Constitución y la procesión de San Nicolás\nEl distrito de Barajas sufrirá restricciones a la circulación durante tres horas, mientras cuatro líneas de autobuses urbanos modificarán sus itinerarios\nMadrid afronta un nuevo fin de semana de restricciones a la circulación coincidiendo con el puente de diciembre. La celebración de una nueva edición de la Carrera de la Constitución este domingo, 6 de diciembre, obligará a cortar el tráfico en diferentes calles del distrito de Barajas durante buena parte de la mañana, además de provocar modificaciones en los recorridos habituales de varias líneas de autobuses urbanos.\nEl Ayuntamiento de Madrid ha informado de que las restricciones comenzarán aproximadamente a las 10:30 horas y se prolongarán hasta las 13:30 horas. Durante este intervalo, los conductores encontrarán limitaciones de acceso a diferentes vías del distrito con motivo del paso de los corredores y del dispositivo establecido para garantizar la seguridad de los participantes y del resto de usuarios de la vía pública.\nLa prueba deportiva coincide con una de las jornadas festivas más señaladas del calendario nacional y con un puente en el que se prevén numerosos desplazamientos por la capital. Por este motivo, el Consistorio madrileño recomienda planificar los trayectos con antelación y evitar circular por las calles afectadas mientras se desarrolla la competición.\nLas restricciones se concentrarán en el distrito de Barajas, donde discurrirán los diferentes recorridos de la cita deportiva. Según la información facilitada por el Ayuntamiento de Madrid, los viales afectados serán los siguientes:\n- Calle de Alhaurín.\n- Calle de Arroyomolinos.\n- Calle del Timón.\n- Calle de Alar del Rey.\n- Calle de Artemisa.\n- Calle de la Aeronave.\n- Paseo del Zurrón.\n- Calle de la Playa de Barlovento.\n- Calle del Simún.\n- Glorieta de los Almendrales.\n- Calle de la Playa de Riazor.\n- Calle de la Playa de América.\n- Calle de Alcañiz.\n- Calle del Gran Poder.\nLos horarios comunicados por las autoridades municipales tienen carácter aproximado, por lo que la recuperación de la circulación habitual dependerá del desarrollo de la carrera. Los vecinos y quienes tengan previsto desplazarse hasta este punto de Madrid deberán tener en cuenta las posibles dificultades para acceder a determinadas calles durante la mañana del domingo.\nLas restricciones a la circulación de este domingo no se limitarán al distrito de Barajas. La celebración de la Procesión de San Nicolás también provocará cortes de tráfico en el distrito de Centro entre las 13:00 y las 15:30 horas, aproximadamente. Los viales afectados serán Atocha, Amor de Dios, Huertas, San José, Santa María, Plazuela de San José, Jesús, Moratín, San Pedro, Santa Inés y Santa Isabel. Asimismo, el paso de la comitiva religiosa obligará a modificar los itinerarios habituales de las líneas 6, 26 y 32 de la Empresa Municipal de Transportes (EMT).\nCuatro líneas de autobuses de la EMT modificarán sus recorridos\nLas consecuencias de la celebración de la Carrera de la Constitución también se dejarán notar en el transporte público de superficie. La Empresa Municipal de Transportes (EMT) modificará los itinerarios habituales de las líneas 105, 115, 151 y 166 debido a las restricciones establecidas en las calles por las que transcurrirá la competición.\nLos viajeros que utilicen estos autobuses durante la mañana del domingo podrán consultar los desvíos y las posibles alteraciones de sus paradas habituales a través de la página web oficial de la EMT. La información permitirá conocer las alternativas disponibles antes de salir de casa y evitar contratiempos durante los desplazamientos por el distrito.\nPor su parte, el Ayuntamiento de Madrid aconseja recurrir al transporte público frente al vehículo particular durante las horas en las que permanezca activo el dispositivo de movilidad. El Metro puede constituir una alternativa para quienes necesiten acceder a Barajas sin depender de las vías afectadas por la carrera.\nAquellos conductores que deban realizar desplazamientos de largo recorrido por la capital tienen como alternativa la M-30 y la M-40, las dos vías de circunvalación recomendadas por las autoridades municipales para evitar las zonas sometidas a restricciones. La previsión del Consistorio es que los cortes finalicen alrededor de las 13:30 horas, una vez concluida la actividad deportiva.\nMadrid afronta un nuevo fin de semana de restricciones a la circulación coincidiendo con el puente de diciembre. La celebración de una nueva edición de la Carrera de la Constitución este domingo, 6 de diciembre, obligará a cortar el tráfico en diferentes calles del distrito de Barajas durante buena parte de la mañana, además de provocar modificaciones en los recorridos habituales de varias líneas de autobuses urbanos.\n- Cortes de tráfico en esta concurrida zona del centro de Madrid hoy 29 de noviembre El Confidencial\n- Maratón de Valencia 2026: recorrido, horarios y cortes de tráfico este domingo 6 de diciembre M. V.\n- Cortes en Cercanías y Metro de Madrid durante todo el puente de diciembre: estaciones y líneas afectadas El Confidencial",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "El Confidencial",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Los hoteles de lujo de Cetursa en Sierra Nevada deberán esperar a 2028",
+   "enlace": "https://www.elconfidencial.com/espana/andalucia/2026-12-06/los-hoteles-de-lujo-de-cetursa-en-sierra-nevada-deberan-esperar-a-2028_4479041/",
+   "publicada": "2026-12-06T04:00+00:00",
+   "vista": "2026-12-06T04:01+00:00",
+   "resumen": "La producción de nieve permite iniciar la temporada de esquí y reactivar la economía de la estación durante el puente, con 18 alojamientos en funcionamiento",
+   "texto": "Cetursa , la empresa pública de la Junta de Andalucía que gestiona Sierra Nevada , ha vuelto a adjudicar esta semana a Deloitte el contrato de consultoría para definir el modelo de explotación de los dos hoteles de lujo que proyecta desde hace más de dos años en pleno centro de Pradollano. Lo ha hecho después de que el Tribunal Administrativo de Recursos Contractuales de la Junta de Andalucía anulara la primera adjudicación, también a favor de esta firma. La consultora dispone de doce meses para realizar los trabajos, lo que sitúa previsiblemente el horizonte de apertura del primero de los hoteles, como pronto, en 2028 . Se trata de uno de los proyectos más ambiciosos de Cetursa para elevar la categoría de la oferta turística de la estación de esquí. El primer establecimiento, de cuatro estrellas superior, debería haber abierto sus puertas hace ahora un año y el segundo, de cinco estrellas, coincidiendo con el inicio de la temporada que acaba de comenzar. Como adelantó El Confidencial en julio de 2024, Cetursa preveía invertir unos diez millones de euros en la transformación de dos de sus establecimientos hoteleros, que pasarían a contar con 170 habitaciones y capacidad para unas 340 personas. La operación forma parte de la estrategia del consejero delegado de Cetursa, Jesús Ibáñez , para captar a turistas con mayor capacidad de gasto y mejorar la rentabilidad de sus activos inmobiliarios. El contrato adjudicado de nuevo a Deloitte , por importe de 166.250 euros más IVA , contempla el sondeo del mercado para conocer el interés de los operadores hoteleros, la definición de la estrategia de explotación de los establecimientos, la elaboración de los pliegos y el asesoramiento durante el proceso de licitación. Los inmuebles seguirán siendo propiedad de Cetursa. Hotel Telecabina y a su derecha el actual edificio de oficinas de Cetursa que se unirá. El plazo de ejecución del contrato sitúa el horizonte de finalización de los trabajos de consultoría a finales de 2027 , cuando se cumplirán dos años de la fecha en la que debería haber abierto el primero de los hoteles. La transformación de ambos establecimientos requerirá, además, la ejecución de las correspondientes obras. Cetursa no ha concretado por ahora a este periódico un nuevo calendario de apertura. El primero de los hoteles proyectados, de cuatro estrellas superior, surgirá de la unión del actual Hotel Telecabina , de dos estrellas, con el edificio de oficinas de Cetursa en la plaza de Andalucía. Ambos inmuebles estarán comunicados mediante una pasarela superior cerrada y compartirán recepción y servicios. La actuación permitirá incorporar 50 nuevas habitaciones . Para acometer esta transformación, Cetursa debe trasladar previamente sus oficinas al antiguo Centro Deportivo Montebajo , un edificio de cuatro plantas subterráneas que llevaba años en desuso. El calendario que manejaba la compañía en 2024 contemplaba realizar el traslado del personal en abril de 2025, una vez concluida la temporada de esquí. Las obras de adecuación de la nueva sede no fueron adjudicadas hasta junio de 2025. Cetursa traslada sus oficinas y abrirá dos hoteles de 4 y 5 estrellas en Sierra Nevada José Luis Losa La empresa pública de la Junta ha invertido 90 millones en cinco años para renovar la estación de esquí, que esta temporada logró la mayor facturación de su historia: 45 millones El pasado 12 de noviembre, Cetursa adjudicó a Nagar Decoración el suministro e instalación del mobiliario, las mamparas y las taquillas de las nuevas oficinas por 1.168.115 euros más IVA , diecinueve meses después de la fecha prevista inicialmente para el traslado del personal. Cetursa confirma a El Confidencial que las obras de adecuación de Montebajo continúan y que su previsión es realizar el traslado de las oficinas y de los servidores informáticos al término de la temporada que acaba de comenzar, en la primavera de 2027, dos años después de lo previsto inicialmente . Al tratarse de una actuación bajo techo, los trabajos podrán continuar durante los meses de invierno. Una vez abierto el nuevo establecimiento de cuatro estrellas superior, Cetursa tenía previsto cerrar el actual Apartahotel Trevenque , de tres estrellas, para convertirlo en un hotel de cinco estrellas a escasos metros de los principales remontes de Sierra Nevada. La empresa pública no ha precisado cuándo comenzarán las obras. Vista exterior del Apartahotel Trevenque, que será reformado. La tramitación de los proyectos hoteleros ha sufrido, además, un contratiempo este otoño. El pasado 22 de octubre, Ibáñez tuvo que declarar nulo el contrato de consultoría y asesoramiento para la transformación de sus establecimientos hoteleros, formalizado con Deloitte apenas siete semanas antes, tras prosperar el recurso presentado por una de las empresas excluidas del concurso. El Tribunal Administrativo de Recursos Contractuales de la Junta de Andalucía había estimado el 23 de septiembre el recurso de Iniciativas Sociales Productivas , anulando tanto su exclusión del concurso como la adjudicación a Deloitte y obligando a Cetursa a revisar la documentación aportada por la recurrente para acreditar su solvencia técnica. El pasado 6 de noviembre, el tribunal dio por concluido el incidente de ejecución de aquella resolución tras comprobar que la empresa pública había acordado la nulidad del contrato, su liquidación y el cese de los trabajos . Desde Cetursa atribuyen parte de los retrasos a las incidencias surgidas durante los procedimientos de contratación pública, algunas de ellas ajenas a su control, que han obligado a revisar las previsiones iniciales. Las demoras, no obstante, son anteriores al recurso contra la adjudicación de la consultoría hotelera. Cuando el tribunal dictó su resolución, en septiembre de 2026, el traslado de las oficinas acumulaba ya diecisiete meses de retraso. 140 millones para transformar Sierra Nevada El retraso en la transformación hotelera coinciden con el mejor momento de Cetursa en términos de ingresos. La empresa pública cerró el ejercicio el pasado 30 de junio con una facturación récord de 55 millones de euros , un 7,3% más que el anterior, y un beneficio neto de 8,09 millones, cerca de un 5% inferior al de la temporada precedente. En apenas dos ejercicios, la cifra de negocio de la compañía ha crecido cerca de un 20%. Ese récord se logró pese a las dificultades que atravesó la estación el pasado invierno. En marzo, la sucesión de borrascas de febrero provocó daños estructurales en el telesilla Laguna —una de cuyas pilonas se dobló por el peso del hielo— y un hundimiento en la principal carretera de acceso a Pradollano. Cetursa consiguió traer desde Zaragoza e instalar una nueva pilona en apenas 40 días. La recuperación de la actividad en marzo, el segundo mejor de la historia de la estación según Ibáñez, permitió compensar parte del negocio perdido en febrero. Sierra Nevada cerró la campaña con 896.241 esquiadores , un 3,9% más que la anterior, pese a haber tenido que cerrar sus instalaciones durante 16 jornadas por las condiciones meteorológicas. Último día de la pasada temporada. (EFE Pepe Torres) Cetursa cifra en 140 millones de euros la inversión realizada durante los últimos ocho años, frente a los 90 millones que había desembolsado en los cinco primeros ejercicios de gestión de Ibáñez. La empresa pública ha destinado 17 millones a preparar la nueva temporada , después de los 19 millones de la anterior. Según Cetursa, buena parte de los esfuerzos se han dirigido a reducir la dependencia de la estación de las condiciones meteorológicas. Sierra Nevada ha incorporado dos nuevos equipos de fabricación de nieve, instalados en Borreguiles y en la mitad inferior de la pista de El Río, y ha impermeabilizado la balsa de Borreguiles para evitar pérdidas de agua. También ha acometido revisiones extraordinarias de los telesillas Stadium, Laguna y Montebajo, además de incorporar una nueva máquina pisapistas y cuatro motos de nieve. A las inversiones de Cetursa se suman los más de 26 millones de euros comprometidos por la Consejería de Fomento, Articulación del Territorio y Vivienda para la mejora de los accesos a la estación y las obras de emergencia que hubo que acometer tras las borrascas del pasado invierno. Los trabajos se interrumpirán durante la temporada de esquí para facilitar la llegada de visitantes. Treinta años después de los Mundiales de esquí de 1996, que cambiaron la fisonomía de Sierra Nevada y que tuvieron que aplazarse un año por falta de nieve, la empresa pública estudia nuevas actuaciones de envergadura. Entre ellas figura la construcción de un telecabina hasta las inmediaciones del radiotelescopio , situado a unos 2.850 metros de altitud, como alternativa a la sustitución de los telesillas Jara y Monachil, dos proyectos que tenían asignada inicialmente una inversión conjunta de 22 millones de euros. Con ello se pretende, entre otras cosas, reducir la incidencia de los episodios de viento sobre el funcionamiento de los remontes. Telesilla de Sierra Nevada. El otro gran proyecto es el telecabina urbano de Los Peñones , cuya inversión se estima entre 35 y 40 millones de euros. Sustituiría al actual telesilla Parador y mejoraría las conexiones entre las distintas cotas de Pradollano. Cetursa ha descartado por las dificultades geotécnicas la construcción del funicular soterrado que había previsto inicialmente. La actuación está vinculada al futuro desarrollo urbanístico de Los Peñones, una de las grandes bolsas de suelo pendientes de ordenar en la estación. Sierra Nevada pasaría así de disponer de dos a cuatro telecabinas. En el calendario deportivo destaca este invierno el regreso de la competición internacional a La Visera , una de las pistas más emblemáticas de Sierra Nevada, que acogerá los días 20 y 21 de marzo la final de la Copa de Europa de Baches. Nueva temporada La nueva temporada ha comenzado con un escenario meteorológico bien distinto al de hace un año. La escasez de precipitaciones ha obligado a Cetursa a aprovechar todas las ventanas de frío de las últimas semanas, en ocasiones limitadas a unas pocas horas durante la madrugada, para fabricar nieve. Tras la apertura turística de la estación el pasado sábado 28 de noviembre, con actividades recreativas para los visitantes que no esquían, Cetursa reconvirtió el lunes parte de esas instalaciones en una zona de iniciación al esquí. El miércoles puso en funcionamiento el primer telesilla de la campaña, el Emile Allais. La estación afronta el puente con 2,7 kilómetros esquiables repartidos en cinco pistas y un aforo máximo de 1.800 esquiadores. La apertura de las primeras pistas antes del puente de la Constitución y la Inmaculada ha permitido arrancar la temporada a restaurantes, escuelas de esquí, comercios y tiendas de alquiler de material. A los siete alojamientos que abrieron el pasado fin de semana se suman otros once durante este puente, lo que eleva a 18 los establecimientos abiertos . Está prevista la incorporación de otros tres el próximo fin de semana, según los datos facilitados por Cetursa a El Confidencial. Aficionados a los deportes de invierno durante la inauguración de la temporada de invierno para uso turístico de la Estación de Sierra Nevada en Granada. (EFE Pepe Torres) La empresa pública confía en poder incorporar otros dos telesillas durante el puente si el descenso de las temperaturas y de la humedad permite reanudar la producción de nieve, interrumpida por las condiciones meteorológicas de los últimos días. Los sistemas de innivación, que han podido funcionar incluso con temperaturas positivas gracias a la baja humedad ambiental, han permitido a Sierra Nevada iniciar la temporada de esquí pese a la escasez de precipitaciones, mientras Baqueira Beret ha tenido que aplazar la apertura de su área esquiable.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "El Confidencial",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Interior registra casi 5.000 llegadas de inmigrantes a Canarias en la segunda quincena de noviembre",
+   "enlace": "https://www.elconfidencial.com/espana/2026-12-06/interior-registra-casi-5-000-llegadas-de-inmigrantes-a-canarias-en-la-segunda-quincena-de-noviembre_4479493/",
+   "publicada": "2026-12-06T04:00+00:00",
+   "vista": "2026-12-06T04:01+00:00",
+   "resumen": "Los datos del ministerio cifran en 29.081 las llegadas en lo que va de año, un 73% más que en 2025",
+   "texto": "Las estadísticas oficiales del Ministerio del Interior registran 4.717 llegadas de inmigrantes a Canarias solo en las dos últimas semanas de noviembre. Con esos datos, el total en lo que va de año en el archipiélago asciende a las 29.081 , lo que supone un incremento del 73% en el mismo periodo del 2025. Estas cifras consultadas por ElConfidencial recogen la evolución oficial cada 15 días. La última correspondía a las llegadas hasta el 15 de noviembre y arrojaba el dato de 24.364 llegadas a Canarias. La inmensa mayoría, en torno a 20.000 personas, arribaron a las islas entre el 14 de septiembre y el 24 de noviembre, según los registros del ministerio a los que tuvo acceso este periódico. 182 ocupantes de dos cayucos llegan a El Hierro auxiliados por Salvamento y Guardia Civil EFE Salvamento Marítimo y la Guardia Civil auxiliaron a 182 personas, entre ellas diez menores, tras localizar dos embarcaciones al sur de la isla canaria Es la consecuencia de la crisis que tuvo su epicentro en la isla de El Hierro, una de las más severas por el alto ritmo de llegadas desde que se tienen registros. El departamento que dirige Fernando Grande-Marlaska hizo varias proyecciones de escenarios. En el peor de los casos, dibujaban una situación de estrés con un total de 40.800 llegadas a Canarias en todo el año . Para ello era necesario que el mes de noviembre terminase con un ritmo de llegadas de 779 llegadas al día y que el mes de diciembre registrase una media de 300 diarias. La media del mes de noviembre se ha quedado en 314 personas al día. Estadísticas en toda España Por su parte, el dato total a nivel nacional , que incluye no solo Canarias, sino también Baleares, Ceuta y Melilla y la Península, presenta un total de 49.410 llegadas , un 44% más que el mismo periodo del año pasado. El dato a 30 de noviembre son 5.172 personas más que el dato a 15 de noviembre , lo que acredita que la ruta canaria acapara la inmensa mayoría de tráfico en esta recta final de año. Salvamento auxilia a 380 migrantes en siete embarcaciones en El Hierro y Lanzarote EFE Los equipos de rescate auxiliaron a personas procedentes de Senegal tras cinco días de travesía y las trasladaron a puertos de ambas islas en siete embarcaciones Ceuta sigue sin presentar cambios porque el Ministerio del Interior decidió congelar la estadística de la ciudad autónoma tras la crisis por la entrada masiva de julio. La novedad en este caso es que, por primera vez, se hace eco de un informe de la Guardia Civil sobre el número de personas que han retornado a Marruecos desde el 30 de julio. \"Durante los días 30 y 31 de julio se estima que accedieron irregularmente a la ciudad autónoma, al menos, 88.146 personas, que ya han regresado a Marruecos \", dice el documento. Esta cifra, adelantada en su día por ElConfidencial, deja en evidencia el relato del Gobierno sobre el número de personas que entraron, que cifraron en torno a los 72.000. Un informe policial aportado a la investigación sobre la avalancha que dirige la Audiencia Nacional baraja que entraron hasta 125.000 personas.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "BAV apela a mais voluntários para ampliar apoio social",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3095191/bav-apela-a-mais-voluntarios-para-ampliar-apoio-social#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-06T03:56+00:00",
+   "vista": "2026-12-06T04:01+00:00",
+   "resumen": "",
+   "texto": "O Banco Alimentar da Venezuela, um projeto inspirado no congénere português, lançou um apelo à mobilização de mais apoio, sublinhando que poucas horas semanais de trabalho coletivo são decisivas para alargar a ajuda a dezenas de milhares de pessoas. \"Há muitas pessoas que precisam de nós. São muitas mãos, muitos corações que fazem parte disto. Ninguém faz este trabalho sozinho. E é esse o nosso apelo, porque ainda faltam [mais mãos]. Só dar um par de horas à semana faz toda a diferença\", afirmou no sábado a presidente da organização. Marianela Fernandes Camacho, luso-venezuelana, falava à agência Lusa em Guatire (48 quilómetros a leste de Caracas), onde está situado o armazém do Banco Alimentar da Venezuela (BAV), vincando que o modelo dos bancos alimentares depende da participação contínua da sociedade civil para evitar a sobrecarga das equipas e multiplicar a capacidade de resposta. Explicou ainda que a rotatividade e o envolvimento de mais pessoas permitem tornar o esforço mais sustentável e chegar a mais quem precisa, não apenas a crianças, mas também a idosos, pessoas sem abrigo e famílias em situação vulnerável. \"Quando somos muitas pessoas, o trabalho acaba por ser menos e fazemos grandes coisas\", acrescentou. Marianela Fernandes Camacho precisou que o BAV foi criado há cerca de três anos como uma organização privada, sem fins lucrativos, ao serviço de outras instituições, e que cresceu de cinco para 67 organizações sociais apoiadas, chegando a quase 100.000 pessoas em 12 estados do país e com cerca de 300 voluntários por mês. A ideia, explicou, surgiu durante o seu mestrado em Desenvolvimento e Cooperação Internacional no ISEG - Universidade de Lisboa, após conhecer a presidente da Federação Portuguesa dos Bancos Alimentares Contra a Fome, Isabel Jonet, tendo sido o tema do trabalho final de mestrado, um conceito que adaptou à realidade venezuelana, mantendo o nome em português. \"E daí surgiu a ideia numa conversa com ela e também porque a Venezuela não tinha um banco alimentar\", disse, fazendo finca-pé na importância de \"perceber que os voluntários são o coração do banco\" e que \"é preciso trabalhar em conjunto e fomentar a solidariedade\". Após o duplo sismo de 24 de junho, a estrutura já montada permitiu canalizar bens alimentares e de primeira necessidade, como produtos de higiene, fraldas e colchões, recolhidos junto de empresas locais, congéneres da região, como na Colômbia, e também da comunidade portuguesa local e da Madeira, nomeadamente da Ribeira Brava, apoiando necessidades no estado de La Guaira, o mais afetado do país. De acordo com Marianela Fernandes Camacho, as campanhas de recolha em conhecidas cadeias de supermercados locais de portugueses, como Plazas e Gama, e nas padarias Rosita, funcionam como momentos de mobilização solidária, com pesagem, registo e entrega às instituições sociais. \"E assim como as coisas chegam, são contabilizadas, são pesadas e depois são entregues. O trabalho é transparente\", sublinhou. A luso-venezuelana disse ainda sentir-se cada vez mais motivada com o trabalho que realiza e com a solidariedade que tem encontrado. \"Há muitas pessoas boas no mundo que acabam por fazer parte de uma mesma iniciativa, que partilham a mesma missão\", disse, sublinhando que é também um trabalho para o qual \"é preciso ter coração, lidar com situações que são duras e difíceis\". Apesar do crescimento, Marianela Fernandes Camacho insistiu que continuam a fazer falta \"mãos\", alimentos, parcerias empresariais, financiamento e um espaço maior, de preferência na região capital, para armazenar e operar. Leia Também: Doadas mais de 2 mil toneladas de alimentos ao Banco Alimentar em 2 dias",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Diocese de Setúbal apoia famílias afetadas nos Açores com 10 mil euros",
+   "enlace": "https://www.noticiasaominuto.com/pais/3095190/diocese-de-setubal-apoia-familias-afetadas-nos-acores-com-10-mil-euros#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-06T03:46+00:00",
+   "vista": "2026-12-06T04:01+00:00",
+   "resumen": "",
+   "texto": "A Diocese de Setúbal vai atribuir 10 mil euros à Cáritas Diocesana de São Miguel, nos Açores, destinados ao apoio às famílias mais afetadas pelo mau tempo, anunciou o bispo de Setúbal, o cardeal Américo Aguiar. O também capelão nacional da Liga dos Bombeiros Portugueses manifestou solidariedade para com \"todas as famílias afetadas, nomeadamente as que se encontram desalojadas\", numa época \"tão particularmente especial e sensível de preparação para o Natal\". \"A Diocese de Setúbal quer associar à sua oração um gesto concreto e simbólico de partilha fraterna, atribuindo 10.000 euros à Cáritas Diocesana, em São Miguel, destinados ao apoio às famílias mais afetadas\", escreveu Américo Aguiar numa carta datada de sábado. \"Neste momento de provação, expresso a minha especial comunhão com a Diocese de Angra e com o seu Bispo, D. Armando Esteves Domingues, assegurando-lhes a nossa proximidade, amizade e oração\", acrescentou. Na mesma mensagem, o bispo de Setúbal dirigiu uma palavra de reconhecimento às corporações de bombeiros, agentes de proteção civil e autoridades, destacando o \"espírito de missão, coragem e generosidade\" de todos os que estão ao serviço das populações atingidas. A chuva forte que na madrugada de sábado atingiu a ilha de São Miguel, nos Açores, teve maior incidência nos concelhos da Ribeira Grande e da Lagoa, com registo de inundações, movimentos de massa, viaturas arrastadas e dezenas de desalojados. Foram ainda registadas ocorrências nos concelhos de Ponta Delgada e de Vila Franca do Campo. A Proteção Civil registou 102 ocorrências, segundo o seu último balanço divulgado. A maioria das famílias desalojadas \"está a ser acolhida por familiares\", mas está \"em curso a procura de uma solução de acolhimento institucional para uma família monoparental com três menores\", adiantou o Governo açoriano, numa nota divulgada na tarde de sábado. Foram ativados os Planos Municipais de Emergência e Proteção Civil dos concelhos da Lagoa e da Ribeira Grande. O Governo dos Açores informou também que mobilizou meios humanos e materiais para responder às ocorrências, prestar assistência às famílias e recuperar as condições de segurança nas zonas afetadas, numa \"articulação permanente entre os diferentes serviços regionais e as entidades responsáveis pelas operações de socorro e proteção civil\". O presidente do Governo Regional (PSD/CDS-PP/PPM), José Manuel Bolieiro, que visitou locais atingidos pela intempérie, disse que o executivo vai apoiar os residentes na recuperação dos danos através do fundo regional de emergência climática. Bolieiro também admitiu que o mau tempo na ilha de São Miguel causou prejuízos superiores a dois milhões de euros em infraestruturas críticas de caráter regional (estradas, muros de suporte de vias e taludes), estando outros danos particulares por calcular. Numa outra reação, o Secretariado Regional dos Açores da Associação Nacional dos Bombeiros Profissionais e do Sindicato Nacional dos Bombeiros Profissionais também manifestou \"profunda solidariedade\" para com as populações afetadas pela intempérie que assolou a ilha de São Miguel. Num momento \"particularmente exigente\", a estrutura representativa dos bombeiros profissionais nos Açores expressa \"reconhecimento e profundo agradecimento a todos os bombeiros da ilha de São Miguel que, desde a primeira hora, responderam prontamente aos inúmeros pedidos de socorro, mantendo-se, de forma ininterrupta, na linha da frente, ao serviço e em defesa das suas populações\", lê-se num comunicado divulgado no sábado. Leia Também: Diocese de Angra manifesta solidariedade às populações em São Miguel",
+   "texto_estado": "rss"
   }
  ]
 }
