@@ -3,33 +3,37 @@ name: Recoger noticias
 on:
   schedule:
     # Hora UTC (en invierno es la misma que en Canarias; en verano, Canarias va 1 hora por delante).
-    # GitHub se salta muchas ejecuciones programadas (solo hace 3 o 4 al día).
-    # Por eso, cada ejecución no se para: recoge 5 veces, con 1 hora entre una y otra
-    # (29-nov-2026). Si GitHub lanza otra mientras tanto, espera en cola y sigue después.
+    # GitHub se salta muchas ejecuciones programadas (solo hace 2 o 3 al día).
+    # Por eso (06-dic-2026): cada ejecución recoge 5 veces, una cada hora, y al acabar
+    # se vuelve a lanzar sola. Estas horas programadas solo sirven de respaldo
+    # por si la cadena se corta.
     - cron: "17 * * * *"     # cada hora, en el minuto 17
-    - cron: "41 5,6 * * *"   # dos fijas antes del resumen de la mañana (5:41 y 6:41)
-  workflow_dispatch:          # botón para lanzarla a mano
+  workflow_dispatch:          # botón para lanzarla a mano (y la usa la propia tarea para relanzarse)
 
 permissions:
   contents: write
+  actions: write              # para poder relanzarse sola
 
 concurrency:
   group: recoger
-  cancel-in-progress: false
+  cancel-in-progress: false   # si llega otra mientras tanto, espera en cola (solo se guarda una)
 
 jobs:
   recoger:
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 340
     steps:
       - uses: actions/checkout@v4
 
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+          cache: pip
 
       - name: Instalar lo necesario
-        run: pip install -r requirements.txt
+        run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -r requirements.txt
 
       - name: Recoger 5 veces, una cada hora
         run: |
@@ -40,6 +44,8 @@ jobs:
             # Traer lo último del repositorio (por si se subió algo nuevo a mano).
             git pull --rebase || echo "No se pudo actualizar; sigo con lo que hay."
             python recoger.py || echo "La recogida $vuelta ha fallado; sigo."
+            # Archivos pequeños (índice y temas). Si fallan, la recogida ya está guardada.
+            python archivos_pequenos.py || echo "Los archivos pequeños han fallado; sigo."
             git add datos
             if ! git diff --cached --quiet; then
               git commit -m "Recogida $(TZ=Atlantic/Canary date '+%Y-%m-%d %H:%M')"
@@ -53,3 +59,11 @@ jobs:
               sleep 3600
             fi
           done
+          # Espera antes de relanzarse, para que la siguiente recogida caiga 1 hora después.
+          sleep 3300
+
+      - name: Volver a lanzarse
+        if: ${{ !cancelled() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run recoger.yml --ref main
