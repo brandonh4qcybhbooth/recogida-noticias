@@ -663,6 +663,337 @@
     }
    },
    "noticias_nuevas": 8
+  },
+  {
+   "hora": "2026-12-07T02:27+00:00",
+   "por_fuente": {
+    "RTP": 0,
+    "BBC": 0,
+    "Al Jazeera": 3,
+    "DW": 1,
+    "NPR": 0,
+    "Euronews": 0,
+    "Politico Europe": 0,
+    "France 24": 2,
+    "EUobserver": 0,
+    "RTVE": 0,
+    "elDiario.es": 0,
+    "20minutos": 0,
+    "El Confidencial": 1,
+    "The Objective": 0,
+    "Europa Press": 0,
+    "SIC Notícias": 0,
+    "CNN Portugal": 0,
+    "Notícias ao Minuto": 0,
+    "Diário de Notícias": 3,
+    "Renascença": 0,
+    "Canarias Ahora": 0,
+    "RTVC": 0,
+    "Diario de Avisos": 0,
+    "Canarias7": 0,
+    "La Provincia": 0,
+    "El Día": 0,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "RTP",
+     "error": "ValueError: no se encontraron noticias en la portada"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 37,
+     "repetidas": 37,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-07T01:32+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 22,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-07T01:24+00:00"
+    },
+    "DW": {
+     "leidas": 149,
+     "repetidas": 25,
+     "antiguas": 123,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-07T01:28+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-06T20:46+00:00"
+    },
+    "Euronews": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-06T22:49+00:00"
+    },
+    "Politico Europe": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-06T18:09+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 22,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-07T02:05+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 4,
+     "antiguas": 16,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-06T19:00+00:00"
+    },
+    "RTVE": {
+     "leidas": 56,
+     "repetidas": 25,
+     "antiguas": 25,
+     "descartadas": 0,
+     "no_noticias": 6,
+     "sobran": 0,
+     "mas_reciente": "2026-12-06T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 105,
+     "repetidas": 85,
+     "antiguas": 20,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-06T21:32+00:00"
+    },
+    "20minutos": {
+     "leidas": 194,
+     "repetidas": 152,
+     "antiguas": 41,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-06T22:43+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 15,
+     "repetidas": 10,
+     "antiguas": 4,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-07T02:00+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-06T22:40+00:00"
+    },
+    "Europa Press": {
+     "leidas": 10,
+     "repetidas": 9,
+     "antiguas": 1,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-06T20:22+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-06T23:59+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-06T23:48+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 425,
+     "antiguas": 275,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-06T23:56+00:00"
+    },
+    "Diário de Notícias": {
+     "leidas": 9,
+     "repetidas": 6,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-07T01:39+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 25,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 97,
+     "repetidas": 31,
+     "antiguas": 66,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-06T20:26+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 26,
+     "antiguas": 19,
+     "descartadas": 0,
+     "no_noticias": 15,
+     "sobran": 0,
+     "mas_reciente": "2026-12-06T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Diario de Avisos": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-07T00:00+00:00"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 96,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 4,
+     "sobran": 0,
+     "mas_reciente": "2026-12-06T23:05+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2026-12-07T00:59+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2026-12-07T00:59+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 54,
+     "repetidas": 1,
+     "antiguas": 53,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 50,
+     "repetidas": 12,
+     "antiguas": 37,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 0,
+     "antiguas": 20,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-01T08:12+00:00"
+    }
+   },
+   "noticias_nuevas": 10
   }
  ],
  "noticias": [
@@ -1253,6 +1584,126 @@
    "resumen": "Ibiza afronta uno de los grandes desafíos de los destinos turísticos de éxito: mantener una actividad esencial para su economía sin que la concentración de vehículos comprometa la movilidad, el entorno natural y la calidad de vida de los residentes. La respuesta consiste en gestionar los flujos y anticiparse a la saturación.",
    "texto": null,
    "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Eisenkot wants to be different from Netanyahu",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/7/eisenkot-wants-to-be-different-from-netanyahu?traffic_source=rss",
+   "publicada": "2026-12-07T01:24+00:00",
+   "vista": "2026-12-07T02:27+00:00",
+   "resumen": "Al Jazeera’s Marwan Bishara says Eisenkot’s bid to replace Netanyahu is a turning point for Israeli politics.",
+   "texto": null,
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Context as Eisenkot says he has formed a new government in Israel",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/7/context-as-eisenkot-says-he-has-formed-a-new-government-in-israel?traffic_source=rss",
+   "publicada": "2026-12-07T01:22+00:00",
+   "vista": "2026-12-07T02:27+00:00",
+   "resumen": "Gadi Eisenkot says he is ready to present a new government to Israel’s parliament, potentially ending Netanyahu's rule.",
+   "texto": "Context as Eisenkot says he has formed a new government in Israel\nNewsFeed\nContext as Eisenkot says he has formed a new government in Israel\nGadi Eisenkot says he is ready to present a new government to Israel’s parliament, potentially ending Benjamin Netanyahu’s long grip on power. Eisenkot now needs a simple majority vote in the Knesset as Al Jazeera’s Nour Odeh explains.\nPublished On 7 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Israeli opposition leader Eisenkot forms a government. What’s next?",
+   "enlace": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next?traffic_source=rss",
+   "publicada": "2026-12-07T01:14+00:00",
+   "vista": "2026-12-07T02:27+00:00",
+   "resumen": "The Knesset meets this week to vote on Eisenkot's government, which could mark the end of Netanyahu's political career.",
+   "texto": "Israeli opposition leader Eisenkot forms a government. What’s next?\nThe Knesset meets this week to vote on Eisenkot’s government, which could mark the end of Netanyahu’s political career.\nIsraeli opposition leader Gadi Eisenkot has cleared a key hurdle in his effort to usher in a new era for Israel and put an end to Prime Minister Benjamin Netanyahu’s tenure.\nEisenkot said on Sunday he has formed a government and will present the coalition to parliament for a confidence vote this week. The Yashar party leader, who has been furiously negotiating with parties across Israel’s ideological spectrum to create a government, made the announcement just before the midnight deadline.\nEisenkot created an emergency government with the support of 46 members of parliament. While the coalition is being framed as a victory, he could still face an uphill battle as he remains well short of the parliamentary majority needed to approve the government.\nHere’s what we know about the next steps and whether Israel will see a new government next week.\nWhen will Israel’s parliament vote on the government?\nIt’s now on Israel’s parliament, the Knesset, to approve or reject Eisenkot’s government. Legally, the vote must be held by this coming Sunday, although Nomi Bar-Yaacov, an Israeli analyst with the Geneva Centre for Security Policy, predicted it could be held by Wednesday amid growing pressure to remove Netanyahu.\nA relative newcomer to Israeli politics, Eisenkot now has just days to gain a vote of confidence from the Knesset. If approved, Eisenkot’s government will immediately be sworn in and take over from Netanyahu.\nEisenkot, whose Change bloc won 48 seats in Israel’s parliamentary elections to Netanyahu’s 53, has confirmed yes votes from 46 Knesset members. The position of the seven members of the ultra-Orthodox United Torah Judaism (UTJ) remains uncertain, making them potential kingmakers.\nWhy was an emergency government formed?\nEisenkot formed an emergency government – a quick coalition to end political gridlock – without first ensuring a parliamentary majority.\nNo party won a majority in the 120-seat Knesset in the October 27 elections. At least 61 seats are needed to form a majority government.\nThe political situation is fragile, which will likely drive the vote before the deadline, Bar-Yaacov told Al Jazeera.\n“The forces against [Eisenkot] are relentless,” she said, with Netanyahu still rallying support against him in a bid to maintain power.\n“Giving [Eisenkot] an extra hour, let alone 14 days, is risky,” she said, cautioning that a political vacuum with Netanyahu in power could restart the war on Iran.\nAbed Abou Shhadeh, a Jaffa-based political analyst, told Al Jazeera that Netanyahu will “do everything”, including “doubling down on incitement” to challenge Eisenkot.\nIsraeli President Isaac Herzog, who assigns incoming members of parliament to form a government, gave Eisenkot weeks to complete the task. Despite barely meeting the Sunday deadline, Eisenkot’s support appears to be growing.\nWho is in the new government – and who’s not?\nEisenkot has reportedly reached tentative deals with four parties across the political spectrum, including his own Yashar party, former Prime Minister Yair Lapid’s Yesh Atid, Avigdor Liberman’s right-wing Yisrael Beiteinu and left-wing Democrats led by Yair Golan.\nBut no alliances or cabinet roles have been announced, with negotiations continuing. Bar-Yaacov speculated that the Palestinian party Ra’am and UTJ could join the government, but Eisenkot earlier said he would not include Palestinian parties to avoid jeopardising his support with more conservative parties.\nSeveral leaders, including Lapid, reportedly a frontrunner for foreign minister, and Jabareen of the Arab-led Joint List, congratulated Eisenkot on forming the government, a sign he has their support in parliament. Bar-Yaacov said Golan, a supporter of Palestinian rights, was slated to replace far-right leader Itamar Ben-Gvir as national security minister.\nWhat hurdles does Eisenkot face?\nEisenkot is framing the government as a victory for centrism and reform, saying it draws on three main blocs: Likud, ultra-Orthodox parties and his Change coalition parties. But Israel’s fractured political landscape is certain to come into play as legislators decide whether to approve the new government.\nThe decision will set the course for Israeli policies for up to four years – or as long as the government manages to stay in power – after Netanyahu’s 19 total years in power.\nEisenkot has tried to peel away support from Netanyahu’s right-wing Likud alliance. But it could still block Eisenkot’s coalition with the UTJ party, which opposes mandatory conscription on religious grounds.\nAlthough Netanyahu will continue to be caretaker prime minister until parliament approves a new government, he still faces charges of fraud, bribery and breaches of trust in three separate corruption cases. He has asked to postpone his trials to attend to his ministerial duties, including the war on Iran.\nRegardless of his charges, Netanyahu still wields power and influence over his electoral base. Thousands of demonstrators rallied outside of parliament in Jerusalem, reciting racist, anti-Arab chants, after Netanyahu called for an emergency protest against any coalition that includes Palestinian parties.\nOther war hawks and right-wing figures are unlikely to support Eisenkot. After Eisenkot announced he formed a government, Religious Zionism party leader Bezalel Smotrich warned: “Eisenkot and his people are deliberately choosing a minority government that relies on Israel’s enemies.”\nWhat role will Palestinian parties play?\nIsrael’s Palestinian parties won a record 19 Knesset seats, helping Eisenkot secure the mandate but are unlikely to serve in his government. Still, they could be the kingmakers in the Knesset, said Al Jazeera’s correspondent in the occupied West Bank, Nour Odeh.\nArab parties “show signs of approval” for Eisenkot, but whether Palestinians should support his political rise is “causing big division within the Palestinian political discourse”, Shhadeh said.\nThe Joint List, which focuses on Arab-Jewish cooperation and an end to Israel’s settler expansionist policies in the occupied West Bank, previously ruled out being part of the government. Ra’am, which focuses on improving resources and quality of life for Arabs in Israel, has been open to the idea.\nEisenkot earlier said that Ra’am would not be part of any government he leads. Prior to his election, Eisenkot pledged to lead a government that recognises Israel as a Jewish state, supports universal military service and the designation of Hamas as a “terrorist organisation” that must be dismantled.\nWill the Gaza genocide or settler violence impact the vote or policies?\nWidespread support for Israel’s genocidal war on Gaza by Israel’s leaders, lawmakers and the public means the proposed coalition’s Gaza policies are unlikely to sway members of parliament.\nNetanyahu’s rival, Naftali Bennett, is a fierce critic of the prime minister but firmly supports his Gaza campaign and has backed off supporting Eisenkot.\nWhile considered a centrist within Israel, Eisenkot supports the genocidal war on Gaza and existing illegal settlements in the occupied West Bank and opposes Palestinian statehood.\nThe split among parties is more pronounced on pogroms in the occupied West Bank. Eisenkot and allies have expressed opposition to settler violence that is escalating under Netanyahu’s government and the international scrutiny it has brought, Bar-Yaacov said.\nShe expects a “sea change” in policy to stem settler pogroms. Eisenkot, a former military chief of staff, has “vowed to crack down on” settler violence, she said.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "DW",
+   "bloque": "Internacional / Europa",
+   "bloque_principal": "Internacional",
+   "titulo": "US military kills 2 in Caribbean boat strike",
+   "enlace": "https://www.dw.com/en/us-military-kills-2-in-caribbean-boat-strike/a-80154239?maca=en-rss-en-all-1573-rdf",
+   "publicada": "2026-12-07T01:28+00:00",
+   "vista": "2026-12-07T02:27+00:00",
+   "resumen": "No evidence was provided to back up the claim that the boat had been involved in smuggling drugs. Almost 250 people have been killed in similar operations since last year.",
+   "texto": "US military kills 2 in Caribbean boat strike\nDecember 7, 2026\nThe US military said on Sunday it had killed two \"narco-terrorists\" in a strike on a boat in the Caribbean Sea in a return to attacks that have been described as extrajudicial killings.\nUS Southern Command (SOUTHCOM) said a \"go-fast vessel\" had been \"operating along established narco-trafficking routes,\" with \"confirmed intelligence\" linking the vessel to drug smuggling, in a post on X.\nThey added that two people on the boat had been killed. No evidence was provided that the boat was carrying drugs.\nSOUTHCOM provided black-and-white footage of the strike, as in previous instances. It showed a projectile hitting the vessel which appeared not to be moving before being hit.\nHow many people have been killed in US strikes on small boats?\nUS strikes on alleged drug smuggling boats in the Caribbean and Eastern Pacific Ocean have killed at least 245 people since the Trump administration began operations against what it branded as \"narcoterrorism\" in September 2025.\nDespite the numerous strikes, the White House has provided little evidence to back up its claims.\nDemocrats and military legal scholars have described the strikes as extrajudicial killings and at least two lawsuits have been filed — one by an Ecuadorian fisherman who survived an attack, and the other by the family of two Trinidadians killed in another attack.\nPresident Donald Trump and his administration have claimed fentanyl is being brought into the US by such boats. They have also claimed operations such as the strikes on boats have reduced the amount of drugs being smuggled into the US.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "France 24",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Pro-reunification opposition tops Northern Cyprus parliamentary election",
+   "enlace": "https://www.france24.com/en/europe/20261207-pro-reunification-opposition-tops-northern-cyprus-parliamentary-election",
+   "publicada": "2026-12-07T02:05+00:00",
+   "vista": "2026-12-07T02:27+00:00",
+   "resumen": "Northern Cyprus’s pro-reunification opposition won Sunday’s parliamentary election, near-complete results showed, boosting prospects for renewed talks with Greek Cypriots. The centre-left Republican Turkish Party took 25 of 50 seats with 40.3% of the vote, falling one short of a majority, a year after voters elected pro-unification President Tufan Erhurman.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/europe/20261207-pro-reunification-opposition-tops-northern-cyprus-parliamentary-elect"
+  },
+  {
+   "fuente": "France 24",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "US government seeks oversight of AI cryptography work, Altman says",
+   "enlace": "https://www.france24.com/en/technology/20261207-us-government-oversight-ai-cryptography-altman",
+   "publicada": "2026-12-07T01:40+00:00",
+   "vista": "2026-12-07T02:27+00:00",
+   "resumen": "OpenAI CEO Sam Altman said the US government wants to oversee leading artificial intelligence companies’ work on cryptography, including how algorithms are verified and who gets access to them. His remarks, in a podcast posted on Sunday, follow media reports that US intelligence officials have asked companies to pause encryption work.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/technology/20261207-us-government-oversight-ai-cryptography-altman"
+  },
+  {
+   "fuente": "El Confidencial",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "El nombre de niño de origen canario que se abre paso en la NBA: tiene cuatro letras y raíces guanches",
+   "enlace": "https://www.elconfidencial.com/espana/islas-canarias/2026-12-07/nombre-nino-canario-nba-raices-guanches_4478777/",
+   "publicada": "2026-12-07T02:00+00:00",
+   "vista": "2026-12-07T02:27+00:00",
+   "resumen": "Esta denominación masculina, especialmente arraigada en Tenerife, recuperó popularidad durante el siglo XX y hoy la llevan más de 5.000 personas en España",
+   "texto": "La tradición onomástica de Canarias conserva nombres que evocan la historia y la identidad de sus antiguos pobladores. Muchos de ellos recuperaron protagonismo durante el siglo XX y hoy siguen presentes entre las nuevas generaciones . Es el caso de este nombre de niño de origen guanche que, con apenas cuatro letras y un fuerte arraigo en Tenerife, ha traspasado las fronteras del archipiélago hasta hacerse un hueco en la NBA . Se trata de Aday , el nombre del pívot zaragozano Aday Mara , que el pasado mes de junio fue elegido por los Oklahoma City Thunder en el puesto número 12 del Draft de la NBA de 2026 . Su vínculo con Canarias procede de su madre, Angélica Gómez , exjugadora de voleibol natural de Santa Cruz de Tenerife. Durante aquella ceremonia, el baloncestista rindió homenaje a sus raíces tinerfeñas con una chaqueta que incorporaba la silueta de la isla y la bandera canaria. El precioso nombre italiano de niña casi desconocido en España: solo 68 personas lo tienen y es más común en Canarias Marina Velasco Aunque en España solo lo llevan 68 personas, este nombre femenino de raíz italiana goza de mayor popularidad en Italia, Perú, Francia, Argentina y Estados Unidos El origen y significado de Aday La etimología de este nombre masculino, especialmente vinculado a la tradición guanche de Tenerife , guarda una estrecha relación con la geografía insular. De acuerdo con la interpretación lingüística más aceptada, sus raíces bereberes apuntan a un significado concreto: \" el que vive abajo\" o \"el de abajo\" . Esta denominación habría servido para identificar a quienes habitaban en los valles o las zonas próximas al litoral, frente a los residentes de las áreas más elevadas. Aunque también se le han atribuido significados como \"agua\" o \"padre del sol\" , estas interpretaciones carecen de suficiente respaldo académico. Aday Mara, pívot de los Oklahoma City Thunder, durante una entrevista concedida a EFE en Milwaukee el pasado 28 de noviembre. (EFE/Andrea Montolivo) Al igual que otros nombres indígenas, Aday cayó en desuso tras la conquista de Canarias , cuando las denominaciones cristianas desplazaron a las autóctonas. Su recuperación llegó durante la segunda mitad del siglo XX , coincidiendo con el r esurgimiento de nombres como Yeray, Jonay o Nauzet . Desde entonces, muchas familias han encontrado en estas opciones una forma de reivindicar su identidad y mantener vivo el patrimonio lingüístico y cultural del archipiélago. El curioso nombre de niño que enamora en Canarias: de origen hebreo, es el segundo en el ranking de 2024 El Confidencial Ha ganado una notable popularidad en los últimos años: en España hay 3.937 personas llamadas así y su edad media es de apenas 4,7 años ¿Cuántas personas se llaman Aday en España? Según los datos del Instituto Nacional de Estadística (INE) , 5.325 personas se llaman Aday en España , con una edad media de apenas 12,5 años. Santa Cruz de Tenerife y Las Palmas son las provincias con mayor proporción de habitantes que llevan este nombre, aunque también tiene presencia en Cádiz, Barcelona y Salamanca. Fuera del baloncesto, esta denominación cuenta con representantes conocidos como el exfutbolista y entrenador Aday Benítez o el chef canario Aday Martín , que se alzó con el segundo puesto en el certamen de Mejor Arrocero del Mundo.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diário de Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Do PRR aos Vales ESG: a sustentabilidade como oportunidade económica",
+   "enlace": "https://www.dn.pt/opiniao-dn/do-prr-aos-vales-esg-a-sustentabilidade-como-oportunidade-econmica",
+   "publicada": "2026-12-07T01:39+00:00",
+   "vista": "2026-12-07T02:27+00:00",
+   "resumen": "",
+   "texto": "O Plano de Recuperação e Resiliência (PRR) representou uma oportunidade para Portugal modernizar a sua economia, reforçar a competitividade das empresas e acelerar a transição ambiental. Além dos investimentos realizados, trouxe a obrigatoriedade da integração de critérios ambientais nas decisões de financiamento, através da introdução do princípio DNSH ( Do No Significant Harm ). Este critério determina que os investimentos financiados não podem prejudicar significativamente nenhum dos seis objetivos ambientais da União Europeia, incluindo a mitigação e adaptação às alterações climáticas, a economia circular, a proteção dos recursos hídricos e da biodiversidade. Pelo menos em teoria, a decisão de financiar deixou, assim, de depender exclusivamente dos benefícios económicos e sociais esperados. Naturalmente, a sua aplicação também revelou dificuldades. Para muitas empresas, o DNSH traduziu-se sobretudo em novas exigências documentais, nem sempre acompanhadas de informação, formação e instrumentos técnicos adequados. Tal pode ter levado ao tratamento deste princípio como um exercício administrativo, em vez de ser compreendido como uma prática de gestão de risco ambiental que pode evitar custos futuros. De qualquer forma esta experiência constitui uma aprendizagem relevante para a próxima geração de políticas públicas. O desafio é agora evoluir de uma lógica de não causar danos para uma abordagem em que a sustentabilidade contribua ativamente para a criação de valor económico. É neste contexto que merece destaque o lançamento previsto dos Vales ESG, no âmbito do Portugal 2030, destinados a apoiar a integração de critérios ambientais, sociais e de governação nas empresas. Trata-se de um instrumento de menor dimensão financeira, mas com potencial para aproximar a sustentabilidade das decisões quotidianas das pequenas e médias empresas, que são os fornecedores das grandes empresas em Portugal e na Europa. Conhecer os consumos energéticos, melhorar a utilização de recursos, reduzir desperdícios, valorizar os trabalhadores e reforçar os mecanismos de governação são medidas que podem contribuir diretamente para a produtividade, a redução de custos e a competitividade. O PRR demonstrou que é possível integrar preocupações ambientais nas políticas de investimento público. Os Vales ESG poderão representar mais um passo na aproximação entre sustentabilidade e gestão empresarial. O importante é aproveitar esta continuidade para transformar critérios ambientais e sociais em capacidades permanentes das empresas para melhorarem a sua gestão de risco, a sua ligação aos financiadores e aumentarem a sua diferenciação no mercado. O verdadeiro legado dos fundos europeus não estará apenas nos montantes executados, mas na qualidade do investimento realizado e nas competências que permanecem depois de terminado o financiamento. Portugal tem agora a oportunidade de consolidar esta evolução, fazendo da sustentabilidade não apenas uma condição para receber apoios públicos, mas um instrumento de produtividade, inovação e criação de riqueza agora focado nas PME.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diário de Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "A Europa quer fábricas. Mas quem as financia?",
+   "enlace": "https://www.dn.pt/opiniao-dn/a-europa-quer-fbricas-mas-quem-as-financia",
+   "publicada": "2026-12-07T01:33+00:00",
+   "vista": "2026-12-07T02:27+00:00",
+   "resumen": "",
+   "texto": "Uma empresa portuguesa conquista uma encomenda internacional de dois milhões de euros. Tem tecnologia, engenheiros, capacidade produtiva e um cliente de referência. Mas pode ter de recusar o contrato. Não por falta de competência, mas por falta de financiamento para o executar. É uma contradição sobre a qual a Europa deveria refletir. O Relatório Draghi , publicado em setembro de 2024, estima que a União Europeia necessita de um investimento adicional anual entre 750 e 800 mil milhões de euros até 2030 para concretizar os seus objetivos estratégicos e reforçar a sua competitividade. Queremos recuperar autonomia estratégica, reduzir dependências externas e reconstruir capacidade industrial. Mas estaremos a preparar o sistema financeiro para financiar essa ambição? Depois de ter trabalhado na banca e de liderar, hoje, empresas industriais, reconheço a legitimidade das preocupações de ambos os lados. A banca tem de proteger os depositantes, gerir riscos e respeitar exigências prudenciais. A indústria precisa de capital antes de conseguir gerar receitas. Uma máquina industrial pode demorar meses a fabricar. Os materiais são comprados, os salários pagos e a engenharia desenvolvida muito antes de o cliente liquidar a fatura. É o paradoxo financeiro da reindustrialização: precisamos de empresas que cresçam, mas o próprio crescimento pode criar dificuldades de tesouraria. Não defendo menos rigor na concessão de crédito. Defendo uma avaliação do risco que, sem comprometer a prudência financeira, reconheça as especificidades e o potencial da atividade industrial. Proponho quatro mudanças concretas. Primeiro, generalizar o financiamento de encomendas industriais confirmadas, mediante avaliação da solvabilidade do comprador, da margem contratual e da capacidade de execução do fabricante. Segundo, complementar o rating financeiro com um rating de capacidade industrial. Tecnologia própria, certificações, diversificação de clientes e histórico de execução também são indicadores relevantes de risco. Terceiro, adaptar os mecanismos de garantia pública ao ciclo dos contratos industriais. Portugal dispõe do Banco Português de Fomento e de instrumentos europeus como o InvestEU. Poderíamos utilizá-los para partilhar parte do risco associado a encomendas elegíveis, mantendo a responsabilidade dos bancos e dos empresários. Quarto, mobilizar capital paciente. A indústria precisa de investidores preparados para acompanhar ciclos de sete, dez ou mais anos, e não apenas resultados trimestrais. Estas medidas devem ter contrapartidas: transparência financeira, capitalização dos empresários, controlo de custos e responsabilização pelos resultados. Não se trata de financiar empresas inviáveis com dinheiro público. Trata-se de evitar que empresas viáveis percam oportunidades por inadequação dos instrumentos financeiros. E deveríamos medir o sucesso não apenas pelo crédito concedido, mas pelas exportações concretizadas, pelos empregos qualificados criados e pelo investimento produtivo realizado. Num mundo de crescente fragmentação geopolítica, a capacidade industrial tornou-se também uma questão de segurança económica. A Europa não pode discutir autonomia estratégica nas cimeiras e ignorar as condições financeiras necessárias para a construir nas fábricas. Uma política industrial começa com uma visão. Mas só se concretiza quando alguém está disposto a financiar a sua execução.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diário de Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Espanha domou a direita radical",
+   "enlace": "https://www.dn.pt/opiniao-dn/espanha-domou-a-direita-radical",
+   "publicada": "2026-12-07T01:02+00:00",
+   "vista": "2026-12-07T02:27+00:00",
+   "resumen": "",
+   "texto": "Com uma participação eleitoral muito elevada, própria das décadas de 1970 e 1980, quando a jovem democracia ainda entusiasmava, Espanha expressou nas urnas uma vontade inequívoca de mudança. Os resultados são conhecidos: pela primeira vez em democracia, o conjunto da direita (PP, Vox e SALF) recebeu mais de metade dos votos; elegeu 184 deputados, superando confortavelmente os 176 necessários à maioria absoluta. Já o PSOE teve um dos piores resultados da sua história em número de deputados. Talvez porque os dois piores resultados de sempre, em 2015 e 2016, também foram de Pedro Sánchez, o secretário-geral dos socialistas demitiu-se. Termina, por fim, a etapa em que o PSOE acumulou derrotas históricas, tanto em legislativas, como em eleições autonómicas. O partido que sobra está descaracterizado, sem massa crítica, incapaz de ganhar ao centro, sem o apelo popular e interclassista inaugurado por Felipe González. Voltando ao dia 29 de Novembro, ao contrário do que se diz e escreve, o resultado da direita radical populista não foi extraordinário. É verdade que o Vox foi o partido que mais cresceu. Mas cresceu pouco. Primeiro, perdeu o jogo das expectativas. As sondagens sugeriam que duplicaria a sua representação parlamentar, passando de 33 deputados para 64-66. Ficou com 52. Segundo, estes 52 deputados são um regresso ao passado. Nas legislativas anteriores, de 2023, o Vox sofreu uma derrota pesada e ficou com os referidos 33 mandatos. Vinha precisamente de 52. Ou seja, este ano o Vox apenas recuperou os mandatos perdidos. Regressou ao ponto onde estava em 2019. Portanto, parece haver um tecto ao crescimento da direita radical. O Vox estancou na posição de terceiro partido nacional, sem hipóteses de competir pelo segundo lugar nem, por maioria de razão, pelo primeiro. São poucos os países europeus onde a direita radical está tão contida. A par da limitação evidente de força parlamentar, também nos planos programático e discursivo o Vox terá sido domado. Ainda antes do início da campanha eleitoral, deixou cair temas essenciais para o partido como o aborto, a eutanásia, a ideologia de género e o ataque à arquitectura territorial do país. A Espanha de regiões autónomas, uma regionalização tão acentuada que quase produz uma federação, foi sempre um alvo a abater para o Vox, que tinha o objectivo declarado de recentralizar o poder no Estado. Tudo isto foi abandonado para facilitar um acordo de governo com o PP. Ouvimos com frequência que os partidos europeus de centro-direita se estão a radicalizar por influência da nova direita populista, mas Espanha oferece-nos o exemplo contrário: os radicais aproximam-se do centro. A ‘melonização’ do Vox diz-nos mais sobre a capacidade política do PP de Alberto Núñez Feijóo do que sobre as insuficiências de Santiago Abascal, timoneiro da direita radical espanhola. Enquanto o PSD se situou ao centro e entregou de bandeja todo o espaço de direita ao Chega, o PP assumiu-se sempre como a casa das direitas (liberais e conservadoras, republicanas e monárquicas, cosmopolitas e tradicionalistas), o que obriga o Vox a uma luta constante para ganhar terreno. Ora, lutar cansa. E o cansaço dá azo a erros. Porventura mais importante, Feijóo não implementou linhas vermelhas, nem cordões sanitários, forçando o Vox a pagar os custos (e as dores) da governação em Executivos regionais. Ao contrário de outros partidos europeus da direita radical, o Vox não se pôde resumir a bravatas inconsequentes e a agendas políticas maximalistas. Os próximos quatro anos revelarão o verdadeiro alcance desta estratégia de contenção. Mas não é um mau princípio de conversa. É certamente mais promissor do que o que temos deste lado da fronteira. Politólogo. Escreve sem aplicação do Acordo Ortográfico. ============2024 - OPINIÃO - Corpo Texto CAP_0030 (6642222)============",
+   "texto_estado": "rss"
   }
  ]
 }
