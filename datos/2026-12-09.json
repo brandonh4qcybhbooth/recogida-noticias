@@ -1002,6 +1002,337 @@
     }
    },
    "noticias_nuevas": 10
+  },
+  {
+   "hora": "2026-12-09T03:51+00:00",
+   "por_fuente": {
+    "RTP": 0,
+    "BBC": 0,
+    "Al Jazeera": 1,
+    "DW": 1,
+    "NPR": 0,
+    "Euronews": 0,
+    "Politico Europe": 5,
+    "France 24": 0,
+    "EUobserver": 0,
+    "RTVE": 1,
+    "elDiario.es": 0,
+    "20minutos": 0,
+    "El Confidencial": 0,
+    "The Objective": 0,
+    "Europa Press": 0,
+    "SIC Notícias": 0,
+    "CNN Portugal": 0,
+    "Notícias ao Minuto": 1,
+    "Diário de Notícias": 0,
+    "Renascença": 0,
+    "Canarias Ahora": 0,
+    "RTVC": 0,
+    "Diario de Avisos": 0,
+    "Canarias7": 0,
+    "La Provincia": 0,
+    "El Día": 0,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "RTP",
+     "error": "ValueError: no se encontraron noticias en la portada"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 31,
+     "repetidas": 27,
+     "antiguas": 4,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-09T02:54+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-09T03:01+00:00"
+    },
+    "DW": {
+     "leidas": 149,
+     "repetidas": 24,
+     "antiguas": 124,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-09T03:46+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-09T01:05+00:00"
+    },
+    "Euronews": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-08T21:57+00:00"
+    },
+    "Politico Europe": {
+     "leidas": 10,
+     "repetidas": 5,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-09T03:00+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-09T01:11+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-08T19:00+00:00"
+    },
+    "RTVE": {
+     "leidas": 53,
+     "repetidas": 33,
+     "antiguas": 16,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-08T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 100,
+     "repetidas": 80,
+     "antiguas": 20,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-08T18:57+00:00"
+    },
+    "20minutos": {
+     "leidas": 188,
+     "repetidas": 153,
+     "antiguas": 34,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-08T23:55+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 15,
+     "repetidas": 11,
+     "antiguas": 4,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-08T17:50+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-08T22:40+00:00"
+    },
+    "Europa Press": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-08T22:01+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-09T00:51+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-09T00:01+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 652,
+     "antiguas": 46,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-09T03:42+00:00"
+    },
+    "Diário de Notícias": {
+     "leidas": 14,
+     "repetidas": 13,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-09T00:04+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 25,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 85,
+     "repetidas": 39,
+     "antiguas": 45,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-08T20:30+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 32,
+     "antiguas": 16,
+     "descartadas": 0,
+     "no_noticias": 12,
+     "sobran": 0,
+     "mas_reciente": "2026-12-08T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Diario de Avisos": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-09T00:00+00:00"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 96,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 4,
+     "sobran": 0,
+     "mas_reciente": "2026-12-08T23:05+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-08T23:59+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-08T23:59+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 54,
+     "repetidas": 10,
+     "antiguas": 44,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 49,
+     "repetidas": 17,
+     "antiguas": 31,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 0,
+     "antiguas": 20,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-01T08:12+00:00"
+    }
+   },
+   "noticias_nuevas": 9
   }
  ],
  "noticias": [
@@ -1940,6 +2271,114 @@
    "resumen": "Ex-Benfica bisou nos golos e nas assistências, num jogo com oito golos. Confira todos os resultados da Champions.",
    "texto": "Liga dos Campeões\nBayern de Munique perde em casa com o Slavia de Praga\n09 dez, 2026 - 23:50 • Inês Braga Sampaio\nEx-Benfica bisou nos golos e nas assistências, num jogo com oito golos. Confira todos os resultados da Champions.\nO Bayern de Munique perdeu em casa, de forma surpreendente, com os checos do Slavia de Praga, por 5-3, esta terça-feira, na Liga dos Campeões.\nHiroki Ito abriu o marcador para os alemães logo aos cinco minutos e os adeptos bávaros terão pensado que se avizinhava uma vitória tranquila. Nem por isso: o ex-Benfica David Jurásek empatou aos 19 minutos, assistiu para o golo da reviravolta, da autoria de Oskar Kubiak, aos 40, e, nos descontos da primeira parte, bisou para o 3-1.\nLennart Karl reduziu a abrir o segundo tempo, ao minuto 49, e o Bayern partiu para cima do Slavia com uma pressão intensa, em busca do golo do empate. Até que Jurásek voltou a abrir o livro e bisou nas assistências, com novo cruzamento para o bis, de golos, de Kubiak. Era apenas a segunda vez que o Bayern sofria quatro golos em casa para as competições da UEFA, depois de uma derrota, por 4-0, com o Real Madrid, em abril de 2014.\nAos 76 minutos, Michael Olise voltou a dar esperança aos bávaros, com um golo \"à Robben\", porém, dois minutos depois (78), os campeões checos marcaram outra vez, pelos pés de Mubarak Suleiman.\nO Slavia de Praga nunca tinha vencido fora de casa na Champions. A equipa checa somou também a primeira vitória na prova em 19 anos. Jurásek, com dois golos e duas assistências, foi eleito o melhor em campo.\nTodos os resultados:\nAEK 3-3 Galatasaray\nRoma 0-0 Sporting\nBayern 3-5 Slavia Praga\nAston Villa 1-1 PSG\nManchester United 1-1 Leipzig\nBarcelona 2-1 Manchester City\nVilllarreal 4-2 Sabah\nViking 3-2 Feyenoord\nNápoles 2-1 Club Brugge\n- Bola Branca 18h16\n- 08 dez, 2026",
    "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "AI is ‘slipping beyond our control’, top Microsoft executive warns",
+   "enlace": "https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns?traffic_source=rss",
+   "publicada": "2026-12-09T03:01+00:00",
+   "vista": "2026-12-09T03:51+00:00",
+   "resumen": "Microsoft's second-ranking executive calls for ‘bolder approach’ to AI regulation, ‘comprehensive’ federal legislation.",
+   "texto": "AI is ‘slipping beyond our control’, top Microsoft executive warns\nMicrosoft’s second-ranking executive calls for ‘bolder approach’ to AI regulation, including ‘comprehensive’ federal legislation.\nMicrosoft has issued an urgent call for sweeping regulation of AI, with the tech giant’s second-in-command warning that the frontier technology is “slipping beyond our control”.\nMicrosoft Vice Chair and President Brad Smith appealed for a “bolder approach” to AI safety on Tuesday as he outlined a series of proposals, including stronger international cooperation and “comprehensive and ambitious” federal legislation in the United States.\nSmith said regulations should include legal limits on the development of the “most dangerous” capabilities, government evaluations of advanced models, and know-your-customer requirements for cloud service providers.\nSmith said that while AI had huge promise in areas such as healthcare and education, countries and AI developers were running a race with “no clear finish line” and “without rules”.\nHe warned that governments and Silicon Valley leaders were at risk of soon being “outrun by an intelligence no one fully understands”.\n“AI must remain under human control,” Smith wrote in a lengthy post on Microsoft’s official blog.\n“Yet in 2026, AI systems have defied instructions, AI-enabled cyberattacks have penetrated and taken down services, and experts warn that frontier model capabilities may soon outpace effective human oversight. Put simply, technology is moving faster than our collective ability to keep the public safe.”\nSmith’s appeal comes amid a growing divergence between Washington and US states on AI regulation, as well as a lack of meaningful coordination between the US and China on managing the potential dangers of the frontier technology.\nThe US Congress has yet to pass legislation regulating AI amid partisan divisions and resistance from President Donald Trump, who has stressed the need for the US to maintain dominance in the sector.\nIn the absence of federal legislation, 30 US states passed or enacted 115 AI-related laws between January 1 and October 15, on top of 73 laws added to the books during the previous 12 months, according to the Transparency Coalition.\nCalls for greater regulation of AI have been building in recent weeks amid rapid progress in the capabilities of frontier models, including breakthroughs in cryptography that threaten encryption standards that protect much of the global internet.\n“Despite President Trump’s suggestion we don’t need to – and indeed shouldn’t – regulate frontier AI, the pressure is mounting even within the industry to slow down development,” Toby Walsh, a professor of AI at the University of New South Wales’ AI Institute in Sydney, Australia, told Al Jazeera.\n“Recent cyber attacks, and AI results around encryption show we are in an increasingly dangerous world. And if we don’t want next and future years to have more and more dangerous incidents, we definitely need to act now, as Brad Smith warns,” Walsh said.\nAnthropic CEO Dario Amodei, who has called on AI companies to “pace the frontier” of development, on Tuesday welcomed the introduction of a slew of AI bills in California, including the Keeping Human Control of AI Act, which would impose limits on AI self-improvement and computing resources dedicated to frontier research.\nAmodei said that while it was too early for Anthropic to take a position on the bills, he and his colleagues were “broadly happy to see them”.\n“There are also various areas where we have concerns or questions – mainly around the potential for perverse incentives or where our operational experience doesn’t match the assumptions of a given provision,” Amodei said on X.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "DW",
+   "bloque": "Internacional / Europa",
+   "bloque_principal": "Internacional",
+   "titulo": "Nigeria allows states to form own police forces amid rising attacks",
+   "enlace": "https://www.dw.com/en/nigeria-allows-states-to-form-own-police-forces-amid-rising-attacks/a-80174449?maca=en-rss-en-all-1573-rdf",
+   "publicada": "2026-12-09T03:46+00:00",
+   "vista": "2026-12-09T03:51+00:00",
+   "resumen": "Nigerian President Bola Tinubu signed the legislation on Tuesday, saying it would bring law enforcement closer to the people. But critics fear powerful state governments could misuse these new police forces.",
+   "texto": "Nigeria allows states to form own police forces amid rising attacks\nDecember 9, 2026\nNigeria has decentralized its police system, allowing its 36 states to now set up their own police forces.\nPresident Bola Tinubu signed the legislation on Tuesday.\n\"In (signing the bill), we take a decisive and irreversible step toward decentralizing policing, and toward placing the safety and security of our communities where they rightly belong: closer to the hands of our people,\" Tinubu said in a statement.\nNigeria's federal police will continue to operate, coexisting with the new state police forces.\nThe federal police will maintain control over border patrols, counterterrorism, organized crime operations and national security.\nWhat's behind Nigeria's police reforms?\nNigeria faces multiple security crises, including a long-running jihadist insurgency in the northeast as well as non-ideological criminal gangs, known locally as \"bandits,\" that regularly raid rural towns.\nTinubu's government had argued that devolving the federal police force would allow for a more nimble approach to policing in Nigeria's vast rural areas where police presence is limited.\nBut critics fear that Nigeria's powerful state governors could use the police as a personal force to crack down on political opponents.\nDevolving Nigeria's police force required a constitutional change with approval from at least two thirds of the 36 state assemblies. The states supported the change unanimously.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Politico Europe",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Conservatives grapple with Kemi Badenoch’s Brexit bind",
+   "enlace": "https://www.politico.eu/article/conservatives-grapple-with-kemi-badenochs-brexit-bind/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "publicada": "2026-12-09T03:00+00:00",
+   "vista": "2026-12-09T03:51+00:00",
+   "resumen": "The Tory leader's punchier position on Brexit is worrying some of her colleagues.",
+   "texto": "LONDON — Brexit has become perilous ground for the Conservatives — and some of Kemi Badenoch’s allies fear she has strolled right into a political trap set by Andy Burnham. The Conservative leader placed herself front and center in the House of Commons opposition to the prime minister’s new deal with Brussels on Monday. In a pugnacious performance, she accused Burnham of trying to reverse Brexit “through the back door,” saying he’s attempting a “massive giveaway of British power” — an apparent challenge to her right-wing rival Nigel Farage for the pro-Brexit pulpit. The Reform UK leader was immediately out of the traps to decry a “betrayal” after Burnham reignited the Brexit debate at his party conference in October, while Badenoch initially tread more softly. It was a Conservative government that took Britain out of the bloc with a deal that the public — and many business leaders who Badenoch now needs to win over — are dissatisfied with. Badenoch’s punchier position this week has worried some of her top allies, who acknowledge Burnham’s Europe push has put Badenoch in a tricky bind. An EU flag, flown by people taking part in a pro-rejoin the EU demonstration in central London in October 2026. | Justin Tallis/AFP via Getty Images “[It is] an unwise and an unforced error,” one shadow minister said, warning the party leader shouldn’t be stumbling onto a battleground chosen by Burnham. A second shadow minister added: “I don’t understand why she’s allowing herself to get sucked into this. The original line that people don’t want this painful debate reopened is the right one. We shouldn’t be fighting this issue on his terms — it’s a complete distraction.” Like others quoted in this piece, both opposition frontbenchers were granted anonymity to discuss sensitive internal debates amid concerns it will reignite the acrimony of the 2016 EU referendum. The landscape that Burnham has built The “national conversation” on Brexit that Burnham sparked earlier this year has helped him galvanize support among progressive voters and bring Labour out in front in opinion polls — even if it is unclear where that conversation will end up. It has also entrenched the deep splits on the right of British politics, where Farage is trying — and so far failing — to supplant the establishment center-right Conservatives with his insurgent party. Farage has repeatedly claimed that if he hadn’t been born, there would’ve been no Brexit. His voters remain vehemently euroskeptic and he continues to argue that it’s not Brexit that failed, rather it’s the deal that former Tory Prime Minister Boris Johnson secured that didn’t work. For Badenoch, it’s far more complicated. Conservative voters are split over whether the U.K. should be getting closer again with its biggest trading partner. She also wants to win over supporters of the more centrist Liberal Democrats, who tend to be more supportive of the EU. Those votes could be crucial in the Tory heartlands of the south of England. That’s why her gambit on Monday — leading the opposition response to EU minister Hamish Falconer’s debate on Burnham’s EU deal with the EU, rather than sending a shadow minister — surprised some colleagues and critics alike. Troy story Spectacles on, Badenoch made an impassioned attempt to forensically take down the legislation. She agreed with veteran Brexiteer MPs that the government taking powers to implement future EU rules without the need for separate acts of parliament represents a “Trojan horse” to hand Brussels powers. Labour’s overwhelming Commons majority means the bill enacting the deal will continue its passage through the U.K. parliament, but Badenoch vowed to repeal it if she takes power — effectively committing to reintroduce the food and agriculture checks it aims to banish. Farage — whose Reform UK party has just eight MPs — lacks the official platform awarded to Badenoch as the official leader of the opposition and had to settle for making a song and dance of his debate intervention, raging against a “complete breach … a democratic outrage” on social media . It’s a distinction Badenoch has been trying to draw out. Reform UK Leader Nigel Farage delivers a pro-Brexit speech in Stoke-on-Trent, England, on Nov. 30, 2026. | Christopher Furlong/Getty Images “Kemi is showing that she and the Conservatives are across the detail, whereas Reform just shoot from the hip,” said one senior adviser to the Conservative leader. “But also, millions of people voted Remain, and might still regret Brexit, but they won’t support the idea of handing over powers over our laws on food, energy and tech to EU politicians.” But an adviser to Farage claimed to be unconcerned. “We have ran on it for weeks, now she’s finally taken some bait and dived in head first which will hurt her in the South and they’re already dead in the North,” they said. “I think she’s just worried she’s being squeezed out of the debate, but if she thinks she can beat Nigel on the Brexit debate then I say go ahead and try.” A second Reform adviser argued Badenoch’s case was undermined by her former party co-chair Dominic Johnson describing Burnham’s EU plan as “ eminently sensible .” “This is personal for her,” they added. “It can’t be strategy and tactics has to be about one person’s desire.” Badenoch, who believes her role as Conservative leader is that of “standard bearer of the right ,” supported Brexit in 2016. “I imagine she wants to front up and be seen as the Brexit spiritual leader,” said one senior Labour adviser. “The challenge for her is that, come the election, is she really going to go in with an anti-business manifesto?” That, indeed, will be a challenge for Badenoch, when her party would rather focus on issues of perceived strength against Labour, like tax and the economy. It would, however, become increasingly hard for the leader of the right’s oldest and most successful party to try to duck what could be the big debate of the next election. Luke Tryl, of the More in Common think tank, said that though Badenoch would rather the issue wasn’t on the table at all, she is probably best placed to benefit from a “serious times” message. “Given Badenoch can’t outflank Reform in Brexit bombast, the Tories’ only hope of playing a bad hand is to try and carve out their unique lane as the grown-ups in the room,” he said. “A message that Burnham is taking the U.K. on a path without a map and Farage is only interested in blowing things up may be the best way to unite more pragmatically minded voters to the Tories left and right.” Tryl also made the case that it’s not just in the Brexit-backing north of England where Badenoch needs to win back Reform voters, but in her southern heartlands too. He points to polling which suggests winning over Reform voters could be key for the Tories in unseating Lib Dems in the south of England. It is a fight Farage is dead keen to have. On Wednesday he’s holding a press conference in Westminster to accuse Badenoch of planning her own “ surrender ” to the EU. In time the Conservative leader will rebut that — and round and round the right-wing parties will go on the Brexit merry-go-round brought to town by Andy Burnham. Emilio Casalicchio contributed reporting.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Politico Europe",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Tusk targets Poland’s ‘veto machine’ president ahead of 2027 election",
+   "enlace": "https://www.politico.eu/article/tusk-targets-poland-veto-machine-president-nawrocki-ahead-2027-election/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "publicada": "2026-12-09T03:00+00:00",
+   "vista": "2026-12-09T03:51+00:00",
+   "resumen": "The pro-EU prime minister is seeking build campaign momentum by attacking the nationalist president’s prolific use of vetoes.",
+   "texto": "WARSAW — For Polish President Karol Nawrocki, vetoes are a magic weapon that he’s betting will establish him as the pre-eminent force on the country’s nationalist right and help topple pro-EU liberal Prime Minister Donald Tusk in a crunch election next year. But signs suggest the former amateur boxer and security guard, closely allied with U.S. President Donald Trump, has overplayed his veto card — giving Tusk an opening to go on the attack and rebuild his political momentum. Since taking office in August 2025, Nawrocki has vetoed a record 55 laws on topics such as abortion and rights for same-sex couples to burnish his credentials as Poland’s supreme conservative powerbroker. It’s even earned him the nickname of wetomat — the automated machine churning out vetoes. However, three of his latest legislative blocks — one on a tax rate reform (including a cut for mid-income earners) and two easing Poland’s strict abortion laws — appear to have played into Tusk’s hands. A new survey conducted by SW Research for the Onet news portal, which, like POLITICO, is part of the Axel Springer Global Reporters Network, found that 53.7% of those polled opposed Nawrocki’s veto last week of the two laws that sought to slightly liberalize restrictions on abortion, while only 30.3% backed the president. Nawrocki insists he is protecting the “most vulnerable citizens” with his moves on abortion, and struck a Thatcherite tone with his refusal of the new tax rate, underlining that “the government must remember that it does not have its own money.” Poland’s Prime Minister Donald Tusk speaks to press in Beijing on Dec. 8, 2026. | Pool photo by Adek Berry/AFP via Getty Images But Tusk has smelled blood, slamming the president as “heartless” over his double veto on abortion and comparing him to the “Grinch” for seeking to take Poles’ money before Christmas by killing the government’s tax reforms. While the prime minister does not have enough votes in parliament to reverse the presidential interventions, there are signs that Tusk can seize the vetoes’ unpopularity to score points against both Nawrocki and the right-wing opposition Law and Justice party that supports him. Overall, about two-thirds of voters back easing abortion rules tightened under the previous right-wing government under PiS. Nawrocki’s core supporters and the Roman Catholic Church favor the current restrictive approach. Tusk’s Civic Coalition has led POLITICO’s Poll of Polls all year and now has the support of 33%, while PiS has plunged from 27% in January to 20% now. Nawrocki’s personal popularity is also flagging. A poll by the Pollster organization found 40% of those surveyed viewed the president positively, down 4 percentage points from September. That is not to say Tusk is more popular personally; indeed, another ranking still puts Nawrocki a clear 20 points ahead of the prime minister in popularity. Poland’s President Karol Nawrocki in Ankara for a NATO summit, July 8, 2026. | Altan Gocher/Hans Lucas/AFP via Getty Images The upshot is that both men are now locked in a binary battle for support ahead of next year’s general election. “One of Tusk’s tactics is to polarize the political scene,” said Aleks Szczerbiak, a professor at the University of Sussex who studies Polish politics. The president is doing the same. “Nawrocki’s political calculation is that there is no point in pursuing a ‘president of all the Poles’ strategy … he’s happy to be the nascent leader of the political right.” Complex electoral math Civic Coalition’s 13-point lead in polls does not, however, mean that Tusk has a lock on winning the next election. Polish politics all depends on messy coalition building, on both sides. Tusk’s party leads a coalition that also includes smaller parties ranging from the socialist Left to the centrist Poland 2050 and the conservative-agrarian Polish People’s Party, or PSL. Under Poland’s electoral system, parties need at least 5% support to win seats in parliament. Poland 2050 is well below that while PSL is on the borderline. If they don’t make it into parliament, then the four main parties on the right would likely win a majority of seats and form the next government — assuming they can overcome their own deep policy and personality conflicts. Tusk is considering ways to improve his chances by uniting his coalition into a single electoral grouping. Scooping up all the smaller parties means that fewer votes are wasted by falling below the 5% threshold. A United Surveys poll published by news website Wirtualna Polska on Nov. 27 put a united governing bloc at 41.6%. A seat projection based on the poll gave Tusk’s united grouping a majority of 241 seats in the 460-seat parliament, compared with 211 if the parties ran separately. “Food for thought,” Tusk said in a post on X in response to the survey. But the smaller parties are balking. “Politics is not just about arithmetic. It is also about emotions and specific issues that matter to Poles. People are mobilized when they can vote for those issues,” Magdalena Biejat, a deputy Senate speaker who is backed by the Left, said. The party is polling at about 7%, enough to enter parliament on its own. She underlined that the Left’s platform is “to a large extent completely different” from the PSL’s. “I find it difficult to imagine a coherent platform for a coalition spanning the entire spectrum from right to left when it comes to human rights, social rights or even the rule of law,” Biejat said. PSL also insists it’s going it alone next year. “We’re preparing to run independently. It won’t be possible to form a government without PSL in the next parliamentary term, just as in this one,” party leader and Deputy Prime Minister Władysław Kosiniak-Kamysz said last week. The right is also divided PiS leader Jarosław Kaczyński faces a different problem. His party no longer dominates the Polish right as it once did — and that is creating a vacuum for Nawrocki to fill as an overarching unifier of the right. The crowded right wing of Polish politics now includes the libertarian Confederation party, the far-right, antisemitic and anti-EU Confederation of the Polish Crown led by European Parliament member Grzegorz Braun, and a breakaway center-right group headed by former Prime Minister Mateusz Morawiecki that is close to the 5% threshold. That has Kaczyński floating the idea of a joint electoral ticket. “We emphasize the importance of unity on the right. That’s why we have repeatedly called on representatives of other opposition parties to put their differences aside,” said Radosław Fogiel, a PiS lawmaker and longtime Kaczyński aide. “The most important thing today is removing this government from power,” Fogiel added. But Confederation has rejected the proposal. “There will absolutely be no single bloc, and everybody is perfectly aware of that. Trying to cram all or some of the right-wing parties into a single bloc would lead to electoral defeat. It would be a gift to Donald Tusk,” said Michał Wawer, a Confederation lawmaker, adding: “Any potential agreements or compromises with PiS are something we will consider only after the election, provided the parliamentary arithmetic allows for it.” For Tusk to stay in power, he needs support for his government to improve. A survey last month found that only 29% of those surveyed backed his administration, while 44% were opposed. The clash with Nawrocki over vetoes is helping him. “In order to have a good shot of winning, there would have to be a fundamental change in how the government is perceived,” Szczerbiak said. “The thing he does have going for him is fragmentation on the political right.”",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Politico Europe",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Cyprus wants to join Rwanda migrant deportation scheme",
+   "enlace": "https://www.politico.eu/article/cyprus-wants-to-join-rwanda-migrant-deportation-scheme/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "publicada": "2026-12-09T03:00+00:00",
+   "vista": "2026-12-09T03:51+00:00",
+   "resumen": "\"We want to have this as an option so that we can put pressure on rejected asylum-seekers,\" said Deputy Migration Minister Nicholas Ioannides.",
+   "texto": "Cyprus is keen to join a wider European plan to deport rejected asylum-seekers to Rwanda. “This is another necessary form of pressure that would send a message, both to smugglers and to third-country nationals, that member states will not tolerate any abuse of asylum and return procedures,” Deputy Migration Minister Nicholas Ioannides told POLITICO in an interview. The controversial partnership between the East African nation and Austria, Denmark, Germany, Greece and the Netherlands was presented last month in Vienna. The five countries and Kigali are expected to sign the deal early next year, as the continent takes a tougher line on migration. EU legislation adopted this year made it possible for countries to negotiate deals to set up such deportation centers as long as they comply with obligations — including judicial oversight and not sending people to places where they face serious harm. Ioannides asserted that Cyprus has one of the EU’s most effective migrant return programs, but the offshore deportations would work as an additional tool. “Some migrants, regardless of nationality, may not cooperate. Therefore, we want to have this as an option so that we can put pressure on rejected asylum-seekers, apart from prison,” he added. Cyprus is one of several countries that have signaled a desire to join the deportation hub partnership, but the core five European countries have suggested they won’t expand it until the hub in Rwanda is up and running — and proven to work. Ioannides said the five countries welcome Cyprus joining the scheme. For Ioannides, EU discussions on sanctions against Rwanda over its support for rebel forces that have taken control of large areas of eastern Congo are unrelated to the migration response — and the bloc should continue working with Kigali regardless. Rwanda rejects international criticism regarding its military involvement, framing its actions strictly as “defensive measures” necessary for national protection. “These are separate issues,” said Ioannides. “If it is determined that Rwanda bears significant responsibility, we will have to look into that. At this time, there is nothing standing in the way of this cooperation.” Since 2024, when it established a migration ministry, Cyprus has spearheaded a hard-line returns policy for migrants entering the country illegally. Courts and human rights groups have targeted the Mediterranean island over violent pushbacks or violations of judicial decisions. Ioannides, however, said that tough policies paid off, noting that since 2022, illegal migration flows have been reduced by 92% and some 40,000 returns have taken place, while the number of pending applications has been cut in half. Schengen expansion Last week, the European Commission announced that Cyprus is ready to join the EU’s passport-free Schengen area and will become its 30th member at a currently undefined point in the future. The Strovilia Crossing Point at the green line border between the Republic of Cyprus and the self-declared Turkish Republic of North Cyprus, July 20, 2023. | Iakovos Hatzistavrou/AFP via Getty Images “It will facilitate Cyprus’ connectivity with the rest of Europe and enhance security in the wider region,” Ioannides said. “It is also in the interest of the other member states, as it extends the application of Schengen information systems and rules to the southernmost tip of Europe.” Cyprus is a unique case as the island has been divided since 1974, when Turkish forces occupied its northern area. If it joins the Schengen area without resolving this issue, the Green Line — currently a U.N. buffer zone between the breakaway Turkish Cypriot north and the Greek Cypriot south — risks becoming a de facto hard external border of the EU. Critics fear a hard border would restrict Turkish Cypriots’ ability to exercise the same free-movement rights as Greek Cypriots and make the island’s division permanent in practice. Ioannides downplayed those concerns, arguing that the free movement of Turkish Cypriot citizens will not be affected. Final approval of a country joining Schengen requires a unanimous vote by EU governments. Austria, Germany and the Netherlands have so far been hesitant to give their backing. Experts have warned that the lifting of controls could allow Cyprus to serve as a gateway for migrants, as its proximity to the Middle East maintains the risk of sudden waves. “We are constantly on alert for flows due to tensions in the region, and that will not change regardless of the Schengen entry,” Ioannides said. “Our track record on migration — the sharp decline in migration flows and the absence of secondary migration — demonstrates that there will be no threat to the rest of Europe or the Schengen area.” Hanne Cokelaere contributed to this report from Brussels.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Politico Europe",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Where Europe still has an edge in the global tech race",
+   "enlace": "https://www.politico.eu/article/europe-technology-ai-microchips-politico-28-2027/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "publicada": "2026-12-09T03:00+00:00",
+   "vista": "2026-12-09T03:51+00:00",
+   "resumen": "An early look at our POLITICO 28 power ranking spotlights the Europeans shaping the future of AI.",
+   "texto": "POLITICO 28 Where Europe still has an edge in the global tech race An early look at our POLITICO 28 power ranking spotlights the Europeans shaping the future of AI. By KATHRYN CARLSON Illustration and portraits by Robert Carter for POLITICO Europe is falling behind in the global tech race. Its most innovative companies flee to the U.S., seeking fat wallets and an entrepreneurial culture, while those that stay behind are stymied by bureaucracy and a stagnant mindset. Or so the prevailing narrative goes. This year’s POLITICO 28 power ranking — our annual list of the 28 people poised to shape European politics and policy in the year ahead — tells a more complicated story. One of the themes that emerged from months of reporting and conversations with decision-makers across the continent was that Europe isn’t just being shaped by the technologies of the future — it’s helping shape them. Advertisement Europe may still catch a cold when Silicon Valley sneezes, but it’s also helping write the rules for the AI era, with the EU rolling out landmark legislation to tackle the technology’s risks. And despite its reputation as a tech backwater, the continent has strengths of its own: a critical position in the global chip supply chain; an AI challenger with serious financial and political backing; and some of the world’s most influential thinkers wrestling with how to keep the technology safe. Ahead of the full ranking being published on Thursday, we’re offering a daily sneak peek of this year’s most powerful people shaping Europe’s future. Here’s an early look at three of the people helping the continent compete in the global tech race. Christophe Fouquet THE LINCHPIN As America and China vie for AI supremacy, one low-key European CEO holds some serious leverage in the dispute: Christophe Fouquet, who heads the Dutch chipmaking equipment giant ASML. Heading what’s arguably Europe’s most strategically important company — worth roughly half a trillion dollars and employing more than 44,000 people — Fouquet is the poster child for European competitiveness. He’s also front and center in global fights over where critical technologies like his extreme ultraviolet lithography machines can be sold. Six EU countries have now declared themselves against a U.S. congressional bill that would require European governments to abide by Washington’s restrictions on exports of chipmaking equipment to China. Fouquet is also lobbying closer to home, pushing the European Commission to take a more innovation-friendly stance. And he’s putting money behind European tech: Last year, ASML invested €1.3 billion in French AI firm Mistral, acquiring an 11% stake. Arthur Mensch THE MODEL CITIZEN The CEO of French artificial intelligence firm Mistral, Arthur Mensch, has led the charge for Europe not to abandon its fight to develop the most cutting-edge AI technologies. As Europe’s political leaders push for the continent to shift away from trying to catch U.S. front-runners in developing the most advanced AI models and focus instead on the applications, Mensch argues Europe needs to either “build or surrender,” warning that giving up the frontier model would “end up costing Europe what remains of its place in the world.” Mensch has the clout to convince Europe’s leaders. He secured €3 billion in fresh investment in September, a record fundraising round for a privately held European tech company, and has won the backing of French President Emmanuel Macron. With Mistral firmly positioned as a French champion, he looks well set to continue to enjoy his government’s support, whatever happens after next year’s presidential election. Demis Hassabis THE DEEP MIND Demis Hassabis, co-founder of London-based AI lab Google DeepMind and founder of drug-discovery startup Isomorphic Labs, has helped secure the British capital’s position as a hub for the AI industry. Now chair of Google DeepMind and chief scientist of its American parent company Alphabet, he is also a global voice in the debate around how to safeguard humanity from the risks of the technology. As governments worldwide scratch their heads over how to regulate the most cutting-edge AI models, which some experts warn could pose existential risks, Hassabis has pitched an industry-funded standards body to oversee the newest frontier models. Considered one of the technology’s elder statesmen, he has the ear of every AI CEO who matters — and a Nobel Prize and U.K. knighthood to boot. Advertisement",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Politico Europe",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "YouTube nets a win from UK social media ban for kids",
+   "enlace": "https://www.politico.eu/article/youtube-nets-a-win-from-uk-social-media-ban-for-kids/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "publicada": "2026-12-08T16:48+00:00",
+   "vista": "2026-12-09T03:51+00:00",
+   "resumen": "Messaging platform Discord was less fortunate.",
+   "texto": "LONDON — U.K. officials have spent the last five months fleshing out plans to ban social media for under-16s. Today we got to see the results of their work after the government laid the first set of regulations before parliament, starting the clock on restrictions coming into force next May. POLITICO gave the rules, which are closely modeled on Australia’s social media ban, a read — looking for an early indication of who is up and who is down. We found one unlikely winner from this first phase of the regulation: YouTube. And one tech firm which seems to have lost out: messaging platform Discord. YouTube The good news for YouTube is that the U.K. decided to follow Australia’s model by specifically restricting account-based access, meaning under-16s surfing YouTube without logging in will still be A-OK from May. “For the services that are quite strongly locked down to accounts only, the ban might create a perverse incentive to offer a richer logged out experience,” said Owen Bennett, an independent online safety consultant who previously led international online safety policy at Ofcom. One caveat: The government is already looking at using the next set of regulations, coming in May, to restrict logged-out experiences. “We will close the loophole that allows platforms to push infinite feeds to logged out users,” Digital Secretary Lisa Nandy told the Commons. YouTube has long tried to steer policymakers away from considering it “social media” at all, arguing the platform is a different model to platforms like Instagram or TikTok. “We are in our own lane,” Alex Rawle, YouTube’s director of public policy, told MPs earlier this year. The argument is that YouTube is for watching content that you’re interested in, rather than interacting with people you know. TikTok has made similar arguments. YouTube did not immediately respond when contacted by POLITICO. Discord Discord, the messaging platform popular with gamers, was less lucky. Discord hasn’t been caught by Australia’s ban, but the U.K. government said it is confident it will be caught by the British rules, which exempt messaging services but define ‘direct messaging’ narrowly enough that Discord likely won’t benefit. The Department for Digital, Culture, Media and Sport did not confirm when contacted by POLITICO exactly why the government namechecked Discord. Watch this space, though. The government’s view is not the final say. Ministers aren’t technically in charge of declaring services to be in or out of scope. It’s ultimately up to the U.K.’s online safety regulator Ofcom to publish and maintain a list of banned services. Discord did not immediately respond when contacted by POLITICO.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "RTVE",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "El tiempo hoy 9 de diciembre en España: las nieblas densas y las heladas marcarán este miércoles",
+   "enlace": "https://www.rtve.es/noticias/20261209/tiempo-hoy-espana-9-diciembre/17348750.shtml",
+   "publicada": "2026-12-09T03:00+00:00",
+   "vista": "2026-12-09T03:51+00:00",
+   "resumen": "",
+   "texto": "El tiempo hoy 9 de diciembre en España: las nieblas densas y las heladas marcarán este miércoles\n- Las temperaturas máximas bajarán de forma generalizada en el país\n- Consulta el tiempo y toda la información meteorológica en RTVE.es\nEste miércoles 9 de diciembre estará marcado por la estabilidad en la Península y Baleares debido a la influencia de un anticiclón situado al noroeste de Galicia. Predominarán los cielos poco nubosos o despejados, aunque se esperan nieblas matinales en zonas del interior.\nNieblas densas en las mesetas y el interior de Galicia\nLas nieblas podrán ser densas y algo persistentes en ambas mesetas, el interior de Galicia y las depresiones del nordeste. En algunos puntos de Castilla y León, además, podrán ser engelantes.\nAdemás, durante la primera mitad del día se esperan algunas lloviznas dispersas en el Estrecho y el Cantábrico oriental, donde habrá cielos con nubes bajas.\nDescenso generalizado de las temperaturas máximas\nLas temperaturas máximas bajarán de forma generalizada en el país. La excepción estará en el sudeste, las depresiones del nordeste y los archipiélagos, donde se espera un ligero ascenso. Por su parte, las mínimas subirán en el Cantábrico occidental y el valle del Ebro, mientras que en el resto predominarán los descensos ligeros.\nTambién se esperan heladas en las montañas de la mitad norte y del sureste peninsular, así como en las mesetas. Podrán ser moderadas en los sistemas Central e Ibérico, la cordillera Cantábrica, los Pirineos, el sur de Galicia y, puntualmente, en la meseta norte.\nEn relación al viento, será flojo de componente norte en el interior y el Cantábrico, y del oeste en el Mediterráneo. El cierzo soplará moderado en el valle del Ebro, con posibles rachas muy fuertes en puntos del litoral y prelitoral de Tarragona. En el Ampurdán, la tramontana será moderada, con intervalos fuertes y rachas muy fuertes en las zonas expuestas. Por su parte, el levante moderado irá amainando en Alborán y el Estrecho.\nCalima en Canarias\nEn Canarias predominarán los cielos despejados, aunque se esperan intervalos nubosos durante la madrugada en el norte de las islas montañosas. En estas zonas también se prevén precipitaciones débiles.\nLa calima tendrá mayor concentración en altura y será significativa en las cumbres de Gran Canaria. Además, no se descarta en las medianías y cumbres de las islas montañosas, así como en las islas de la provincia oriental.\nLas temperaturas mínimas tendrán pocos cambios o bajarán ligeramente, mientras que las máximas se mantendrán sin cambios importantes o subirán ligeramente. Por último, el viento será moderado del este y nordeste, con intervalos fuertes en las vertientes sureste y noroeste de las islas montañosas y en la mitad oeste de las islas más orientales. En estas zonas no se descartan rachas muy fuertes.\n*Sigue las últimas noticias sobre el tiempo y la previsión meteorológica en RTVE.es",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Nancy Pelosi despede-se do Congresso dos EUA defendendo classes populares",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3096365/nancy-pelosi-despede-se-do-congresso-dos-eua-defendendo-classes-populares#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-09T03:42+00:00",
+   "vista": "2026-12-09T03:51+00:00",
+   "resumen": "",
+   "texto": "Figura emblemática da política norte-americana há quatro décadas e primeira mulher a presidir à Câmara dos Representantes, a democrata Nancy Pelosi despediu-se do Congresso dos EUA com um discurso de defesa das classes populares. \"Temos o dever de responder às necessidades das famílias trabalhadoras. Mas não estamos aqui apenas para as ajudar a sobreviver, temos de as ajudar a ter sucesso\", declarou na terça-feira a deputada de São Francisco a partir do hemiciclo da Câmara dos Representantes. \"Temos de utilizar sempre o poder que o povo nos confia para mudar fundamentalmente o funcionamento do nosso país (...) para que este esteja ao serviço de todos\", acrescentou a deputada de 86 anos. Quando \"cheguei em 1987, apenas 12 mulheres democratas ocupavam assentos na Câmara dos Representantes. Desde o primeiro dia, assumi como missão aumentar esse número\", acrescentou. Nas eleições de novembro, \"o povo americano elegeu um número recorde de 120 mulheres democratas que ocuparão assentos aqui na próxima legislatura. E sabem que mais? Queremos ainda mais\", continuou a californiana. A saída de Nancy Pelosi, que se concretizará no início de janeiro, surge na sequência da ampla vitória dos democratas nas eleições intercalares. Durante o primeiro mandato de Donald Trump (2017-2021), Pelosi destacou-se como uma das principais opositoras do republicano, inicialmente como líder da minoria na Câmara dos Representantes e, a partir de 2019, como presidente da Câmara, quando os democratas recuperaram a maioria. O anúncio, em novembro de 2025, da sua retirada da vida política foi recebido com alegria por Donald Trump. \"Uma mulher horrível que fez um péssimo trabalho\", afirmou o Presidente norte-americano. No papel de presidente da Câmara dos Representantes, cargo que já tinha ocupado entre 2007 e 2011, Nancy Pelosi assumiu um papel de destaque. Acostumada às lutas entre partidos, mas também às disputas internas, a estratega foi, em grande parte, responsável pela aprovação da reforma da saúde de Barack Obama em 2010 e pelos gigantescos planos de investimento de Joe Biden em 2021. Quando Biden foi pressionado a não se recandidatar às eleições de 2024, devido a preocupações com o estado de saúde do ex-presidente, muitos atribuíram a Nancy Pelosi um papel fundamental nos bastidores para que essa decisão fosse tomada. Esta terça-feira, Joe Biden elogiou a sua \"trajetória excecional\" na rede social X, afirmando que \"a História\" recordaria Pelosi como \"uma das maiores presidentes da Câmara dos Representantes de todos os tempos\". Leia Também: EUA. Democratas conquistam melhor resultado na Câmara desde 1992",
+   "texto_estado": "rss"
   }
  ]
 }
