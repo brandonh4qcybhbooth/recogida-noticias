@@ -1338,6 +1338,337 @@
     }
    },
    "noticias_nuevas": 10
+  },
+  {
+   "hora": "2026-12-10T04:06+00:00",
+   "por_fuente": {
+    "RTP": 0,
+    "BBC": 0,
+    "Al Jazeera": 1,
+    "DW": 1,
+    "NPR": 0,
+    "Euronews": 0,
+    "Politico Europe": 3,
+    "France 24": 0,
+    "EUobserver": 0,
+    "RTVE": 3,
+    "elDiario.es": 0,
+    "20minutos": 0,
+    "El Confidencial": 3,
+    "The Objective": 0,
+    "Europa Press": 0,
+    "SIC Notícias": 0,
+    "CNN Portugal": 0,
+    "Notícias ao Minuto": 0,
+    "Diário de Notícias": 0,
+    "Renascença": 1,
+    "Canarias Ahora": 0,
+    "RTVC": 0,
+    "Diario de Avisos": 0,
+    "Canarias7": 1,
+    "La Provincia": 0,
+    "El Día": 0,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "RTP",
+     "error": "ValueError: no se encontraron noticias en la portada"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 37,
+     "repetidas": 36,
+     "antiguas": 1,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-10T03:04+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-10T03:42+00:00"
+    },
+    "DW": {
+     "leidas": 146,
+     "repetidas": 32,
+     "antiguas": 113,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-10T03:30+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-10T02:07+00:00"
+    },
+    "Euronews": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-09T21:10+00:00"
+    },
+    "Politico Europe": {
+     "leidas": 10,
+     "repetidas": 0,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 7,
+     "sobran": 0,
+     "mas_reciente": "2026-12-10T04:00+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-09T22:30+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-09T19:00+00:00"
+    },
+    "RTVE": {
+     "leidas": 60,
+     "repetidas": 41,
+     "antiguas": 13,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-09T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 112,
+     "repetidas": 94,
+     "antiguas": 18,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-09T21:28+00:00"
+    },
+    "20minutos": {
+     "leidas": 200,
+     "repetidas": 171,
+     "antiguas": 28,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-10T01:48+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 12,
+     "repetidas": 3,
+     "antiguas": 6,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-10T04:00+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-10T01:44+00:00"
+    },
+    "Europa Press": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-09T20:03+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-10T00:57+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-10T00:09+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 700,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-10T03:00+00:00"
+    },
+    "Diário de Notícias": {
+     "leidas": 12,
+     "repetidas": 12,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-10T00:02+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 89,
+     "repetidas": 46,
+     "antiguas": 42,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-09T20:26+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 32,
+     "antiguas": 17,
+     "descartadas": 0,
+     "no_noticias": 11,
+     "sobran": 0,
+     "mas_reciente": "2026-12-09T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Diario de Avisos": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-10T00:01+00:00"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 91,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 8,
+     "sobran": 0,
+     "mas_reciente": "2026-12-10T02:36+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2026-12-10T00:24+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2026-12-10T00:28+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 59,
+     "repetidas": 12,
+     "antiguas": 47,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 51,
+     "repetidas": 18,
+     "antiguas": 32,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 0,
+     "antiguas": 20,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-01T08:12+00:00"
+    }
+   },
+   "noticias_nuevas": 13
   }
  ],
  "noticias": [
@@ -3044,6 +3375,162 @@
    "resumen": "",
    "texto": "O mês passado foi o novembro mais quente de sempre no mundo e o primeiro da história com uma temperatura média global superior a 2ºC acima dos níveis pré-industriais. O mês atingiu 2,05 ºC acima da média de novembro de 1850-1900, indicam os dados do Serviço Copernicus para as Alterações Climáticas (C3S), implementado pelo Centro Europeu de Previsões Meteorológicas a Médio Prazo (ECMWF). Segundo o balanço hoje divulgado o mês marcou também o outono boreal (setembro-novembro) mais quente alguma vez registado a nível global. No documento o serviço aponta que o recorde mensal sucede a um período de \"anomalias diárias excecionais na temperatura global\". O C3S especifica, em comunicado, que as temperaturas atingiram ou ultrapassaram os 2°C acima dos níveis pré-industriais em 15 dias de novembro, incluindo um recorde de 12 dias consecutivos, de 19 a 30 de novembro. Novembro foi também o quarto mês consecutivo a ultrapassar os 1,5°C acima da média pré-industrial, um valor que os países se comprometeram a tentar não ultrapassar quando do Acordo de Paris sobre o clima, em 2015. No mar a temperatura média global da superfície também atingiu um máximo histórico para novembro, atingindo os 20,92°C, o que representa um aumento de 0,77ºC em relação à média de 1991-2020, \"a maior anomalia absoluta alguma vez registada para qualquer mês\". No documento o serviço C3S recorda que está a decorrer um evento \"El Niño\" (aquecimento das águas do oceano Pacífico equatorial) sem precedentes, que está aquecer ainda mais o clima, já muito quente devido às atividades humanas. Na região do \"El Niño\", em novembro, a temperatura atingiu 3,30ºC acima da média de 1991-2020. Mas também, segundo o documento, o calor excecional sobre o Ártico e os continentes do Hemisfério Norte \"contribuiu substancialmente para o recorde da temperatura global\". Num hemisfério norte excecionalmente quente partes da Europa estiveram entre as poucas regiões mais frias do que a média. No balanço agora divulgado, e tendo em conta os 11 meses de dados de temperatura global, 2026 é o segundo ano mais quente de que há registo \"e é cada vez mais provável que seja pelo menos tão quente como 2024, o ano mais quente de que há registo\". Há, especifica, uma probabilidade superior a 70% de que 2026 seja tão quente ou mais quente que 2024. Citado no comunicado o diretor do C3S, Carlo Buontempo, afirmou que \"o mês passado oferece uma antevisão alarmante da direção que o nosso clima está a tomar. Embora as temperaturas médias globais a atingir 2°C acima dos níveis pré-industriais sejam excecionais, não é inesperado, dada a atual tendência de aquecimento, nem significa que o limite de longo prazo do Acordo de Paris tenha sido ultrapassado\". Leia Também: Copernicus: Mês passado foi outubro mais quente alguma vez registado",
    "texto_estado": "rss"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Air strikes intensify on Sanaa as Saudi Arabia, Houthis trade harsher blows",
+   "enlace": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows?traffic_source=rss",
+   "publicada": "2026-12-10T03:42+00:00",
+   "vista": "2026-12-10T04:06+00:00",
+   "resumen": "Government forces said 133 air strikes had been carried out against the Houthis in Sanaa over a 24-hour period.",
+   "texto": "Air strikes intensify on Sanaa as Saudi Arabia, Houthis trade harsher blows\nGovernment forces said 133 air strikes had been carried out against the Houthis in Sanaa over a 24-hour period.\nThe internationally recognised government in Yemen has said scores of air strikes targeting the armed Houthi movement had hit the capital, Sanaa, in the latest escalation of fighting.\nThe government military said in a statement on Wednesday that 133 air strikes were carried out against Houthi targets in Sanaa over a 24-hour period, citing military sources.\n“Saudi Arabia has stepped up air strikes in Ansar Allah Houthi areas, targeting positions in Sanaa, Hodeidah, the port of Mocha, in the northern provinces of Saada, and also al-Jawf and Marib,” Al Jazeera’s correspondent in Sanaa, Yousef Mawry, reported on Wednesday.\nThe kingdom and the Iran-backed Houthis have been trading blows for months as fighting inside Yemen pits the Riyadh-backed government against the powerful armed group.\nThe targets included command and operations centres, weapons depots and military manufacturing facilities, according to the government statement.\n“Among the key sites targeted was a facility in the Beit Baws area, which, according to sources, the militia uses for producing ballistic missile fuel, assembling drones and hosting meetings between Houthi leaders and foreign military and technical experts,” it added.\nThe Iran-backed group has been attacking targets across Saudi Arabia since the conflict flared up in July, but has especially focused on landmarks in the capital city Riyadh since late November.\nSome of the latest attacks targeted the Kingdom Tower in central Riyadh on Wednesday, which Saudi authorities said damaged the iconic building and wounded 13 people.\nThe Houthis said the attack was in retaliation for ongoing Saudi aerial attacks in areas under their control in Yemen.\n“Whenever Saudi buildings are attacked, it leads to a bigger response from Saudi Arabia. Yemeni people are expecting Saudi air strikes, not only here in Sanaa, but throughout the country, including the areas under control of the group,” Mawry added.\nExpanded battlefield\nThe Houthi military spokesperson Yahya Saree said on Wednesday that Saudi forces carried out 68 air strikes and missile attacks over a 24-hour stretch in Sanaa, Lahij, al-Jawf, Marib, Saada, Hajjah, Amran, Taiz and Hodeidah.\nGovernment forces asserted on Wednesday they have conducted 675 targeting operations throughout the country, including air strikes, artillery barrages and drone attacks.\nAmong the attacks cited in the statement, they claimed drone strikes on Houthi gatherings and vehicles southeast of al-Hazm, the capital of northern al-Jawf governorate.\nMeanwhile, in Taiz, an official at French NGO Premiere Urgence Internationale told Al Jazeera that a health centre located “near active front lines” in al-Ahyoq, in al-Waziyah district of Taiz, was hit and destroyed. It was not immediately clear which side was responsible.\nThe area is heavily contested between government and Houthi forces, and the city of Taiz itself continues to endure a Houthi siege which has choked off the flow of aid and basic necessities.\nNo one was injured, the aid worker said, adding that “armed forces controlling the area instructed the facility’s staff to evacuate the premises ahead of the strike”.\nThe media centre of the government forces said early on Thursday they are engaged in “heroic confrontations” against the Houthis on the city’s western fronts.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "DW",
+   "bloque": "Internacional / Europa",
+   "bloque_principal": "Internacional",
+   "titulo": "Ukraine: Rubio calls Zelenskyy's remarks 'ungrateful' to US",
+   "enlace": "https://www.dw.com/en/ukraine-rubio-calls-zelenskyy-s-remarks-ungrateful-to-us/a-80186003?maca=en-rss-en-all-1573-rdf",
+   "publicada": "2026-12-10T03:30+00:00",
+   "vista": "2026-12-10T04:06+00:00",
+   "resumen": "Washington's top diplomat has told Kyiv to show more gratitude for US aid. Marco Rubio also warned that an end to Russia's war may be a long way off, even as other US negotiators point to progress in talks.",
+   "texto": "Ukraine: Rubio calls Zelenskyy's remarks 'ungrateful' to US\nDecember 10, 2026\nUS Secretary of State Marco Rubio on Wednesday called Ukrainian President Volodymyr Zelenskyy's remarks about US support \"ungrateful\" after Zelenskyy said the Trump administration did not want Ukraine to defeat Russia's invasion.\nThe rebuke came as US envoys met Ukrainian and European officials and Rubio warned against expecting a quick end to the fighting.\nWhat did Zelenskyy say about Trump?\nAsked by the news website Politico whether US President Donald Trump's administration wanted Ukraine to win, Zelenskyy replied, \"No. No, of course they don't want this.\" He said Washington had the power to stop Russian President Vladimir Putin, adding, \"I don't see the will.\"\nZelenskyy argued that the White House sees a Russian defeat as an escalation.\nIn a separate interview, he said he had not been invited to next week's Group of 20 summit in Miami and questioned whether Trump or Putin was calling the shots. Ukraine is outside the G20. Putin was invited, but the Kremlin said Foreign Minister Sergey Lavrov would lead Russia's delegation.\n\"I think it's an ungrateful statement,\" Rubio said at his year-end news conference when asked about Zelenskyy's recent remarks. He said the US had provided more aid to Ukraine than any other country and urged Zelenskyy to express \"appreciation and gratitude\" toward Washington.\nHow close are Russia and Ukraine to a deal?\nRubio said he saw little prospect of a peace deal anytime soon.\n\"We should all operate under the assumption that a war that's gone on for almost five years is not on the verge of a resolution,\" Rubio told reporters.\nTrump's envoys Steve Witkoff and Jared Kushner, the president's son-in-law, have pointed to progress on security arrangements for Ukraine after the war. Kushner said last week that Russia was interested in a lasting peace. US mediation has yet to produce an agreement to end the fighting.\nThe Trump administration has threatened to halt military aid to Ukraine if Congress fails to reach a deal to keep the US government open by Friday, according to a draft Pentagon memo.\nZelenskyy told a Finnish newspaper that he had not been in contact with Trump since the US president addressed a meeting of Ukraine's allies last month.\nAlongside other peace efforts, Washington has held separate talks with Moscow on law enforcement. US Attorney General Todd Blanche confirmed that FBI Director Kash Patel had made an unannounced trip to Russia for discussions on cybersecurity and counterterrorism.\nBlanche did not say whom Patel met. He cited Rubio's case for keeping channels open, saying it would be \"foolish for us not to engage our counterparts at every level,\" even where the countries disagree.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Politico Europe",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "“Made with Europe” is a model for cancer innovation",
+   "enlace": "https://www.politico.eu/sponsored-content/made-with-europe-is-a-model-for-cancer-innovation/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "publicada": "2026-12-10T04:00+00:00",
+   "vista": "2026-12-10T04:06+00:00",
+   "resumen": "Developing medicine is global and collaborative by nature, and Europe's ability to contribute to that innovation is key to bringing groundbreaking treatments to patients faster.",
+   "texto": "When a patient joins a clinical trial in Lyon, Warsaw or any other city, the treatment may be delivered in a local hospital, but the science behind it is not. Research can start in one part of the world and the same trial may be running in a dozen other countries and regions. This is how modern cancer research works, giving European physicians early experience with new medicines and patients the opportunity to access these medicines sooner. However, as Europe’s share of clinical trials continues to decline, these opportunities are at risk. Giancarlo Benelli, senior vice president and head of Europe, BeOne Medicines At the same time, Europe faces another challenge: medicines shortages have caused harm to patients, and geopolitical shocks have exposed weak points in global supply chains. The Critical Medicines Act, provisionally agreed by EU institutions in May, responds to this in two ways: it builds resilience requirements into how critical medicines are procured, and it offers incentives to manufacture them in Europe. The proposed Industrial Accelerator Act applies a similar “Made in EU” logic. Pharmaceuticals are outside its scope for now, but the debate over how these principles should apply to innovative medicines has begun. However, strengthening Europe’s pharmaceutical competitiveness requires more than manufacturing incentives. It also means creating the right conditions to attract and sustain clinical research, including both industry-sponsored trials and investigator-initiated studies. Cancer innovation is global by design. Many trials depend on finding enough patients with a rare mutation or a specific tumor subtype, something no single country, and often no single continent, can do alone. The question is then not whether Europe should continue to participate in global research, but whether Europe is at the table when trials are designed and new standards of care take shape. Strengthening Europe’s pharmaceutical competitiveness requires more than manufacturing incentives. It also means creating the right conditions to attract and sustain clinical research, including both industry-sponsored trials and investigator-initiated studies. The same is true for manufacturing, where the location of a factory is becoming a less reliable indicator of where value is created. Industrial policy still pictures plants turning out standardized products at scale. That model remains important, but in some cell and gene therapies, manufacturing is now woven into specialized laboratories and hospital networks, and the “factory” of the future may be a connected ecosystem rather than a single building. Europe does not have to choose between resilience and openness. In oncology, a narrow “Made in Europe” test — or any equivalent requirement based on geographic origin — could weaken the very capabilities we want to strengthen. Applied bluntly, origin rules would tell global developers that Europe is a market to be supplied, not a partner to work with. A better ambition is “Made with Europe”: rewarding the value created here, in the laboratory and the clinic as much as on the factory floor, while keeping the global collaboration that cancer innovation depends on. Europe should not design tomorrow’s industrial policy around yesterday’s model of innovation, nor try to reproduce every capability inside its borders regardless of cost. The question is not “Where was this medicine made?” but, “What did Europe help create?” A better ambition is “Made with Europe”: rewarding the value created here, in the laboratory and the clinic as much as on the factory floor, while keeping the global collaboration that cancer innovation depends on. Over the past decade, the number of commercial clinical trials worldwide grew by 38 percent, while the European Economic Area’s share fell from 22 percent in 2013 to 12 percent in 2023, according to an IQVIA study for EFPIA . That meant 60,000 fewer trial places for European patients and fewer resources for European hospitals and investigators to build expertise in the next generation of cancer care. But this decline is not inevitable. Spain overtook Germany in 2023 as the European country with the most trial starts, helped by quick implementation of EU trial rules and close cooperation between hospitals and industry. Clinical trials have become strategic infrastructure. At BeOne Medicines, Europe is a core part of our global strategy and our largest contributor to in-house clinical development by patient enrolment. We have enrolled more than 5,000 patients in over 50 studies across more than 30 European countries. Europe is not a market that receives medicine after it has been developed elsewhere. European patients and clinicians help create the evidence on which that medicine is built. That is why European preference should be judged by the capabilities it builds in Europe, not by where a company or a factory happens to be. Origin-based criteria have a legitimate role where supply is genuinely vulnerable. For innovative medicines, Europe should also count the value created through clinical research and partnerships with its healthcare systems. Europe is not a market that receives medicine after it has been developed elsewhere. European patients and clinicians help create the evidence on which that medicine is built. My message is simple: continue believing in Europe, and match that belief with execution. If Europe rewards the capabilities created with its patients, scientists and caregivers, it can attract the investment that could bring medicines to patients sooner. “Made with Europe” is the only way to make sure the next generation of cancer medicines is developed here, not only delivered here. Disclaimer POLITICAL ADVERTISEMENT The sponsor is BeOne Medicines. The advertisement relates to EU pharmaceutical and industrial policy and advocates for European preference criteria that recognise clinical research, healthcare partnerships and pharmaceutical innovation alongside local manufacturing . More information here .",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Politico Europe",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Deposit protection: ​C​​​ustomer confidence is crucial",
+   "enlace": "https://www.politico.eu/sponsored-content/deposit-protection-customer-confidence-is-crucial/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "publicada": "2026-12-10T04:00+00:00",
+   "vista": "2026-12-10T04:06+00:00",
+   "resumen": "The European Commission is making a fresh push for a common European system of deposit protection. The aim is to offer more protection, but customers would be no better off. ​That is why the Savings Banks Finance Group opposes the plans.​",
+   "texto": "When you entrust your money to a bank, the first question you ask is: ​​​“​Are my savings safe?​”​​​ But in a crisis, it matters just as much that accounts stay open, payments go through and loans keep running reliably. ​​This is not just about protecting assets. It is also about keeping established banking relationships running without interruption. This confidence is what makes investment possible: savings fund loans, and loans fund investment. All of this depends on the strongest possible deposit protection. The European Commission is therefore right to withdraw its 2015 proposal for a European Deposit Insurance Scheme (EDIS). But plans for a new Single Deposit Insurance Mechanism (SDIM) at European level offer no improvement. The key features now under discussion would split up tried-and-tested protection networks and pool risks across Europe. That would be EDIS through the back door. Early support is better than picking up the pieces Across the EU, the law already provides dependable protection for deposits of up to €100,000 per depositor per bank. But a deposit guarantee scheme ​​only pays out once a credit institution is in crisis and, at the very least, facing insolvency ​—​​​ a situation best avoided. That is why the institutional protection scheme ​​of the Savings Banks network acts earlier. It identifies risks early at savings banks, Landesbanken, Landesbausparkassen (public-sector building societies) and DekaBank, and steps in with support where needed to prevent financial difficulties from developing in the first place. It works like a warning light on a car’s dashboard. It gives you time to get to the garage before the engine fails and you have to call a breakdown truck. As a result, since the scheme was established in 1973, no customer of a member institution has lost any deposits. And existing contractual relationships have continued without interruption. This confidence is what makes investment possible: savings fund loans, and loans fund investment. One brand, one network, one safety net Under the SDIM plans being discussed, institutions with total assets of €30 billion or more ​—​​​ including large savings banks, Landesbanken, DekaBank and one Landesbausparkasse ​—​​​ would come under a European framework. All others would remain protected at national level. ​​In practice, SDIM would leave no room for prevention at European level for large institutions. Instead of stepping in early to prevent trouble, the Brussels body would either put an institution into resolution or pay out to depositors. For all other institutions in the Savings Banks network, nothing would change: the preventive mechanism would continue to apply. That makes no sense. Large and small savings banks operate the same business model and share the same brand: the red ​​​“​S​”​​​. If a large savings bank were put into resolution, confidence in smaller banks could be damaged too. More than that, the entire German financial market would be shaken to its foundations. That would shift risks onto institutions that cannot control them. Institutional protection, with its preventive role, is recogni​z​​​ed in European law. It depends on a functioning network in which all members stand by one another. Splitting the network would call that very principle into question. Liability and responsibility go hand in hand ​​​One of the key lessons of the financial crisis was that liability and responsibility go hand in hand. It would run counter to that lesson if SDIM allowed a European resolution fund to bridge liquidity shortfalls by lending to national deposit guarantee schemes without requiring full repayment. That would shift risks onto institutions that cannot control them. It is better to keep solidarity-based support where responsibility can actually be exercised. In its current form, SDIM cannot deliver better protection or greater confidence in Europe’s financial markets. Europe needs confidence, not fresh disruption Europe needs substantial additional investment in technology, industry and infrastructure. That calls for a stronger European capital market, not the needless disruption of safeguards that have proved their worth. Much of the funding needed must come from within local communities: from households, small and medium-sized businesses​,​ and municipalities. Anyone who weakens these customers’ confidence in the safety of the banks they rely on ​—​​​ mainly savings banks and cooperative banks in Germany ​—​​​ makes further investment harder and harms our common European cause. In its current form, SDIM cannot deliver better protection or greater confidence in Europe’s financial markets. It calls proven preventive safeguards into question and creates new risks to financial stability. If the Commission presses ahead, recogni​z​​​ed institutional protection schemes must remain fully exempt ​—​​​ including every member, whatever its size or supervisory classification. The Savings Banks network must remain intact and keep its ability to provide early support on its own. One network. One system. Disclaimer POLITICAL ADVERTISEMENT The sponsor is Deutscher Sparkassen und Giroverband – DSGV Europe . The political advertisement is linked to advocacy regarding the European Commission’s planned new EU deposit insurance proposal . More information here .",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Politico Europe",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Global warming breaches 2C for first time in monthly record",
+   "enlace": "https://www.politico.eu/article/global-warming-breaches-2c-for-first-time-in-monthly-record/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "publicada": "2026-12-10T03:01+00:00",
+   "vista": "2026-12-10T04:06+00:00",
+   "resumen": "Last month was the hottest November by a wide margin, EU scientists found.",
+   "texto": "BRUSSELS — The world crossed a totemic warming threshold for the first time last month as El Niño and continued fossil fuel pollution pushed global temperatures to new heights. November became the first month on record to exceed 2 degrees Celsius above pre-industrial levels, clocking in at 2.05 C, according to data released by the European Union’s Copernicus observation service Thursday. The past fall was also the warmest ever recorded. In 2015, world governments agreed under the Paris Agreement to limit global warming to “well below” 2 C and ideally to 1.5 C. Those values refer to the long-term temperature rise averaged over multiple decades, which currently hovers around 1.4 C. The United Nations said earlier this year that halting warming at 1.5 C is no longer possible. “Last month offers a stark preview of where our climate is heading,” said Carlo Buontempo, director of the Copernicus Climate Change Service. “While average global temperatures reaching 2 C above pre-industrial levels is exceptional, it is not unexpected given the current warming trend, nor does it mean that the Paris Agreement’s long-term threshold has been crossed,” he added. “That said, it marks a significant milestone in our changing climate.” A powerful El Niño — a naturally occurring phenomenon that brings warmer temperatures around the globe on top of the effects of climate change — is partially driving the record heat. The event is expected to last until at least March next year . But as greenhouse gas emissions continue to rise, human-caused warming is also pushing temperatures higher, a trend that will only worsen. “This exceptionally strong El Niño contributing to this warmth will come and go, but the underlying, human-induced warming trend will persist, and these exceedances will become more frequent,” said Buontempo. Half the days in November, including 12 consecutive days at the end of the month, registered above 2 C, Copernicus data shows. That made it the warmest November on record by a wide margin, far surpassing the previous high from 2023. The hottest day, Nov. 28, hit 2.3 C above the pre-industrial average. With the year nearly over, 2026 is the second warmest year on record — for now. According to Copernicus, the entire 12-month period is “increasingly likely” to tie with 2024 as the hottest-ever year on record and “virtually certain” to exceed 1.5 C above pre-industrial levels.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "RTVE",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "La Tierra supera un nuevo umbral climático: noviembre es el primer mes 2 °C por encima de los niveles preindustriales",
+   "enlace": "https://www.rtve.es/noticias/20261210/tierra-umbral-noviembre-2-0c-encima-niveles-preindustriales/17350183.shtml",
+   "publicada": "2026-12-10T03:00+00:00",
+   "vista": "2026-12-10T04:06+00:00",
+   "resumen": "",
+   "texto": "La Tierra supera un nuevo umbral climático: noviembre es el primer mes 2 °C por encima de los niveles preindustriales\n- La comunidad internacional se comprometió a no superar este hito en el Acuerdo de París\n- El fenómeno de El Niño, el más intenso desde que hay registros, amplifica los efectos de la crisis climática de origen humano\nMes tras mes, la humanidad sigue batiendo récords en cuanto al aumento de temperaturas. El último lo ha dado a conocer este jueves el servicio de observación europeo Copernicus: por primera vez desde que comenzaron los registros -en 1979-, un mes entero ha registrado una temperatura media de dos grados por encima de los niveles previos a la Revolución Industrial, cuando el ser humano comenzó a quemar combustibles fósiles y a sobrecalentar la atmósfera.\nNoviembre, que es también el mes con una mayor anomalía respecto a los valores promedio, ha tenido temperaturas de más de 2 °C respecto a niveles preindustriales durante 12 días consecutivos, del 19 al 30. No es la primera vez en la historia en la que se supera el calentamiento de dos grados en un día puntual, pero sí la ocasión en la que esto ha ocurrido durante tantos días, y también la primera vez en la que se da de media durante un mes.\nEsto es especialmente relevante porque los dos grados son la barrera psicológica que la comunidad internacional se comprometió a no superar en el Acuerdo de París de 2015. Concretamente, aquel histórico pacto obligaba a los países a \"mantenerel aumento de la temperatura media mundial muy por debajo de los 2 °C con respecto a los niveles preindustriales y proseguir con los esfuerzos para limitar el aumento de la temperatura a 1,5 °C\". Por encima de estos umbrales se desencadenarían efectos más desastrosos del cambio climático de los que ya estamos viviendo, y la ONU asume que el límite de 1,5 °C terminará superándose.\nYa son 32 meses que han estado por encima de los 1,5 grados de calentamiento —la gran mayoría desde 2023, lo que demuestra que el calentamiento se está acelerando—, pero este noviembre es el primero que alcanza el umbral más alto del Acuerdo de París.\nQue un mes concreto supere los dos grados de calentamiento no supone que se haya incumplido el Acuerdo de París —para ello se toma la temperatura media de varios años—, pero el dato \"supone un hito significativo\" y \"nos ofrece un claro anticipo de hacia dónde se dirige nuestro clima\", ha señalado el director del Servicio de Cambio Climático de Copernicus, Carlo Buontempo.\nUn récord amplificado por El Niño\nAl factor estructural del cambio climático se une otro de carácter temporal, el fenómeno de El Niño. Se trata de un proceso cíclico que cada ciertos años calienta las aguas del Pacífico oriental, frente a Ecuador y Perú, pero que tiene consecuencias en todo el mundo en cuanto a cambios de temperatura y precipitaciones. Provoca, por ejemplo, sequías en el sudeste asiático y, en cambio, en el este de África acrecienta el riesgo de lluvias torrenciales. A nivel global, la evaporación de un Pacífico sobrecalentado eleva la temperatura media y altera la circulación atmosférica.\nEl Niño de este año, que seguirá al menos hasta la próxima primavera, está siendo, además, el más intenso desde que hay registros. La temperatura en la región del Pacífico que se toma como referencia para monitorizar el fenómeno ha alcanzado los 3,30 °C por encima de la media de 1991-2020, la anomalía más alta registrada en los datos de Copernicus.\nSi a ello se suman los efectos de la crisis climática de origen humano, que lleva décadas haciendo subir las temperaturas del planeta, el resultado al que apuntan los principales organismos científicos es el de un 2026 que se convertirá en el año más cálido desde que hay registros. Copernicus calcula que es ya el segundo año más caluroso y es cada vez más probable que sea al menos tan cálido como 2024, que ostenta por ahora el récord. También dan por descontado que 2026 se convertirá en el segundo que exceda el calentamiento de 1,5 grados, por detrás de 2024.\n\"Este fenómeno de El Niño, excepcionalmente intenso y que contribuye a este calor, vendrá y se irá, pero la tendencia subyacente al calentamiento, provocada por el ser humano, persistirá, y estos casos de superación de los valores máximos se volverán más frecuentes\", ha apuntado Buontempo.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "RTVE",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Al menos cinco muertos en dos ataques terroristas en Colombia y De la Espriella asegura que uno iba dirigido contra él",
+   "enlace": "https://www.rtve.es/noticias/20261210/ataques-terroristas-colombia-espriella/17350900.shtml",
+   "publicada": "2026-12-10T02:44+00:00",
+   "vista": "2026-12-10T04:06+00:00",
+   "resumen": "",
+   "texto": "Al menos cinco muertos en dos ataques terroristas en Colombia y De la Espriella asegura que uno iba dirigido contra él\n- El mandatario colombiano defiende que su seguridad y el helicóptero en el que iba a viajar han sido los objetivos\n- \"Los socios de Petro y el heredero de las FARC me quieren matar\", ha escrito el presidente en X\nDos nuevos ataques con drones han dejado al menos cinco muertos y 15 heridos este miércoles en Colombia y su presidente, Abelardo de la Espriella, asegura que el primero de ellos iba dirigido contra él y el helicóptero en el que iba a viajar, y ha atribuido el suceso a disidencias de las FARC.\n\"A los narcoterroristas les reitero: ¡NO ME INTIMIDAN! No van a detenerme ni a quebrantar mi determinación de devolverles la seguridad y la tranquilidad a los colombianos\", ha escrito el dirigente en la primera de dos publicaciones en X sobre el incidente. \"Los socios de Petro y el heredero de las FARC me quieren matar. No la tendrán fácil: estoy preparado para ganar esta guerra, protegido por Dios, la Virgen y mi amada Fuerza Pública\", ha escrito en la segunda.\nEl mandatario acababa de llegar a la localidad de Pasto, en el sur del país.\n\"Lamentablemente, esta acción criminal cobró la vida de una mujer y dejó a un ciudadano en estado crítico. A sus familias les expreso mi más profunda solidaridad y todo mi respaldo\", informó De la Espriella en un primer momento.\nMás tarde, la Oficina en Colombia del Alto Comisionado de las Naciones Unidas para los Derechos Humanos ha confirmado la muerte de las dos víctimas. Según la información preliminar aportada por el organismo, se habría utilizado un dron con cargas explosivas que detonaron al interior de la vivienda de una familia, en inmediaciones de las instalaciones de un colegio que habría sido adecuado como helipuerto para la visita presidencial a Pasto, en el municipio de Nariño.\nEl secretario de Estado de EE.UU., Marco Rubio, da validez a la teoría del presidente colombiano y asegura estar \"profundamente preocupado\". \"Este acto de cobardía no hará desistir ni intimidará al Gobierno de (Donald) Trump en su compromiso de combatir a los criminales despiadados de nuestra región\", ha escrito Rubio, también en X.\n\"Estamos en guerra, la estamos ganando y vamos a ganarla definitivamente. Es una guerra contra el narcoterrorismo, el crimen organizado, la corrupción y todas las formas y expresiones de violencia. No vamos a retroceder. Nuestra determinación es absoluta y nuestro compromiso es inquebrantable: devolverles la seguridad, la tranquilidad y la libertad a todos los colombianos, con toda la fuerza del Estado y en el marco de la Constitución y la ley\", ha concluido De la Espriella en su exposición del hecho, antes de agradecer las muestras de afecto y apoyo.\nOtros líderes latinoamericanos, como la presidenta de Perú, Keiko Fujimori, o la opositora venezolana, María Corina Machado, también han mostrado su solidaridad con De la Espriella, condenando el ataque y dando su apoyo a los familiares de las víctimas.\nUn menor entre los muertos en el ataque al norte del país\nPocos minutos después, De la Espriella también ha tenido que lamentar otro atentado, este en el norte del país, cerca de la frontera con Venezuela, en la convulsa región colombiana del Catatumbo.\n\"De acuerdo con el reporte preliminar, el ataque narcoterrorista con drones en el barrio 1.º de Enero -en el departamento de Norte de Santander- deja 15 personas afectadas, tres fallecidas, entre ellas un menor de edad. ¡Una barbarie que condeno con toda la contundencia!\", ha señalado el mandatario en X.\nTras hablar con el alcalde de la localidad y el gobernador de la región, De la Espriella ha ordenado desplegar toda la ayuda necesaria para garantizar el traslado y la atención de los heridos y para recuperar las viviendas afectadas y reconstruir lo que sea necesario.\nEl Catatumbo es una región que, a pesar de ser rica en recursos naturales, tiene altos índices de pobreza y bajos niveles de desarrollo, y desde hace décadas es una zona en disputa por grupos guerrilleros y paramilitares.\nEn esta zona del país, conformada por los municipios de Ábrego, Convención, El Carmen, El Tarra, Hacarí, La Playa, San Calixto, Sardinata, Teorama y Tibú; tienen presencia la guerrilla del Ejército de Liberación Nacional (ELN) y el Frente 33 de las disidencias de las FARC, entre otros grupos.\n\"A los narcoterroristas que perpetraron este execrable atentado los vamos a perseguir sin descanso y les vamos a hacer responder, con todo el peso de la ley, por cada gota de sangre inocente derramada. ¡No habrá impunidad!\", ha asegurado De la Espriella.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "RTVE",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "El tiempo hoy 10 de diciembre en España: bancos de niebla densa en varias zonas del interior",
+   "enlace": "https://www.rtve.es/noticias/20261210/tiempo-hoy-espana-10-diciembre/17350239.shtml",
+   "publicada": "2026-12-10T03:00+00:00",
+   "vista": "2026-12-10T04:06+00:00",
+   "resumen": "",
+   "texto": "El tiempo hoy 10 de diciembre en España: bancos de niebla densa en varias zonas del interior\n- Se esperan heladas moderadas en las montañas de la mitad norte, el sur de Galicia y en la meseta norte\n- Consulta el tiempo y toda la información meteorológica en RTVE.es\nLa influencia del anticiclón, con su centro situado al oeste de Galicia, dejará este jueves una jornada estable en la Península y Baleares, según la Agencia Estatal de Meteorología (Aemet).\nHay probabilidad de bancos de niebla densa en la meseta norte y Extremadura, el interior de Galicia y las depresiones del nordeste, así como rachas muy fuertes de cierzo en el prelitoral y litoral de Tarragona y de Castellón y de tramontana en zonas del Ampurdán, en Girona. También se esperan heladas moderadas en las montañas de la mitad norte, el sur de Galicia y, puntualmente, en la meseta norte.\nPredominio de cielos poco nubosos o despejados\nPese a las nieblas, se espera un predominio de cielos poco nubosos o despejados. Solo en el norte de Galicia y el Cantábrico se prevén cielos con nubes bajas, más abundantes en la mitad oriental, donde los restos de un frente, según la Aemet, dejarán a últimas horas precipitaciones débiles que continuarán el viernes y que se podrían extender a los Pirineos, con una cota de nieve en torno a los 1.800 metros.\nEn Canarias, donde continuará la presencia de calima, se prevén intervalos nubosos en el norte de las islas montañosas y despejados en el resto.\nSuben ligeramente las temperaturas máximas\nLas temperaturas máximas subirán de forma ligera en los tercios norte y este peninsular y seguirán sin cambios en el resto. En cuanto a las mínimas, tenderán a subir en la mitad norte y a descender en el sur y en el Cantábrico. Pocos cambios en las temperaturas se prevén en el archipiélago canario, donde el viento será moderado y del este, con algún intervalo fuerte.\nSe esperan heladas en las montañas de la mitad norte y del sureste peninsular y en las mesetas. Serán puntualmente moderadas en los sistemas Central e Ibérico, la cordillera Cantábrica, los Pirineos, el sur de Galicia y, de forma puntual, en la meseta norte.\nEn el interior, en Galicia y en el Cantábrico, predominará el viento flojo de componente norte, que variará a oeste y soplará moderado. Soplará del oeste en el Mediterráneo.\nEn el valle del Ebro, se espera cierzo con probables rachas muy fuertes en el prelitoral y litoral de Tarragona y de Castellón a últimas horas, y tramontana en el Ampurdán con intensidad moderada e intervalo de viento fuerte y rachas muy fuertes en zonas expuestas.\n*Sigue las últimas noticias sobre el tiempo y la previsión meteorológica en RTVE.es",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "El Confidencial",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Castilla y León pisa el acelerador para cambiar el modelo de construcción de viviendas",
+   "enlace": "https://www.elconfidencial.com/espana/castilla-y-leon/2026-12-10/castilla-y-leon-pisa-el-acelerador-para-cambiar-el-modelo-de-construccion-de-viviendas_4480817/",
+   "publicada": "2026-12-10T04:00+00:00",
+   "vista": "2026-12-10T04:06+00:00",
+   "resumen": "Un nuevo hub busca impulsar la modalidad industrializada, que ya se impulsa en las normas autonomicas del Gobierno de coalición del PP y Vox en la comunidad",
+   "texto": "Hasta ahora, la construcción generaba los puestos de trabajo allí donde se levantaban las viviendas, pero en el futuro eso no tendrá por qué ser así. La industrialización del sector permite fabricar partes de la futura casa, o bloque, en naves situadas en provincias como Ávila o Burgos, para luego ser ensambladas en su destino final , que puede estar en Oviedo, por poner un ejemplo. Es toda una revolución del sector que ya ha empezado a andar y que el gobierno de Castilla y León quiere impulsar de forma decidida para convertir a esta autonomía en referente del noroeste español y de Portugal. Este miércoles, el consejero de Economía y Hacienda, Carlos Fernández Carriedo , anunció la creación de un hub específico dedicado a la construcción industrializada que será gestionado por el clúster Hábitat Eficiente (AEICE). “El de la construcción es un sector que va a crecer en los próximos años, pues habrá que construir muchas más viviendas, y Castilla y León se puede beneficiar aunque las viviendas no estuvieran aquí”, explicó Carriedo en una jornada celebrada en Palencia para dar a conocer las nuevas iniciativas y a la que asistieron más de 230 profesionales de la comunidad. El consejero destacó también que el gobierno autonómico ha sido el primero de España en aprobar un plan sectorial para impulsar el sector del hábitat con 392 millones para su periodo de aplicación . A ello hay que añadir el impulso que se espera del nuevo hub y de la propia administración que va a incluir este tipo de construcción entre las normativas que regulen la construcción de vivienda pública. Fabricar pisos como coches: Ávila se lanza a la construcción industrializada de vivienda Vidal Arranz. Valladolid El grupo Avintia proyecta en el polígono de Vicolozano el primer gran complejo fabril de España dedicado a la vivienda para construir 5.000 al año. Invertirá 45 millones y creará 300 empleos En la actualidad el sector del hábitat aglutina a 24.678 empresas en Castilla y León , con 81.500 empleos y una cifra de negocio de 18.174 millones de euros. Actualmente exporta 1.400 millones de euros anuales , fundamentalmente en materiales, pero esta cifra puede crecer también gracias a la industrialización, que permitiría exportar partes acabadas de la vivienda para ensamblarla con las demás en otros países. Hoy en día, sólo una pequeña parte del sector de la vivienda se dedica a la construcción industrializada . Enrique Cobreros, que es el director del Clúster Hábitat Eficiente, estima que pueden ser 100 las empresas que trabajen ya en el desarrollo de componentes industrializados, o en el montaje de las viviendas, y 800 empresas más que nutren a este sector con el suministro de materiales o recursos. La empresa más relevante en la comunidad es Avintia , que construye 2.500 viviendas al año en Aranda de Duero y que aspira a producir otras 5.000 más en Ávila, en el polígono de Vicolozano, una vez concluya dentro de algo más de un año una inversión de 45 millones de euros . Algunas de estas viviendas irán destinadas al sector público y otras al privado. Porcentajes mínimos El director del clúster admite que la transformación vendrá de la mano de la administración , que promoverá la construcción de este tipo de viviendas al fijar unos mínimos en los pliegos públicos. “Existe un compromiso de construir en esta legislatura 5.000 viviendas públicas , de las que al menos un millar (un 20%) deben ser industrializadas”, explica Cobreros. Pero el objetivo es que el conjunto del sector trabaje ya con los nuevos métodos y tecnologías, al menos en un 30%. “La industrialización es el futuro del sector; yo no tengo duda. No va a haber vuelta atrás”. El director del clúster reconoce que esta transformación se intentó sin éxito en otros dos momentos de la historia : la Revolución Industrial y tras la II Guerra Mundial. “Lo que marca la diferencia ahora es que tenemos la tecnología adecuada para su desarrollo ”. Por eso está convencido de que el cambio es ya imparable. Gonzalo Bernardos, economista: \"El problema de España no es la vivienda, ni el paro; es el horrible funcionamiento de la Administración pública\" El Confidencial El experto ha cuestionado las prioridades de los partidos políticos y ha señalado las dificultades burocráticas como uno de los principales obstáculos para mejorar los servicios públicos y resolver los problemas del país No obstante, admite que el proceso de transformación que se está iniciando llevará muchos años y advierte de que tendrá que resolver algunos problemas que ya están empezando a señalarse. Por ejemplo, cómo lograr que la estandarización de los procesos no vaya en detrimento del diseño de los edificios y su calidad estética . O qué soluciones dar a la pérdida de empleo que puede provocar la automatización de los procesos productivos. Los trabajadores desempeñarán su labor en mejores condiciones —a cubierto, sin las penalidades de la intemperie—, lo que facilitará la incorporación de mujeres, y, además, gracias a la tecnificación, será necesaria menos cualificación, lo que facilitará encontrar operarios, pero el número total de empleados puede reducirse. “Ahora mismo existen cuestiones en las que hay que trabajar, como el diseño. Estamos hablando con los colegios de arquitectos para buscar el modo de hacer una arquitectura bella con construcción industrializada”, explica Enrique Cobreros. “Estoy convencido de que será perfectamente posible”. La renovación del sector supondrá también una transformación del tipo de materiales que se utilizarán en las edificaciones , pues no es de esperar que los nuevos edificios vayan a seguir construyéndose con ladrillo. “Hay un cierto nerviosismo en las empresas”, admite Cobreros, “pero es posible usar otro tipo de materiales cerámicos” que mantengan la actividad en las industrias actuales. Hay mucho camino por andar en un proceso que, con toda seguridad, va a revolucionar la construcción tal como la conocíamos hasta ahora. Por eso, iniciativas como el hub, el clúster y el plan sectorial de Castilla y León quieren colocar a esta comunidad en los puestos de cabeza de España y convertirla en un referente nacional , según Carriedo. “Es un objetivo realista”, apunta el director del clúster Hábitat Eficiente. Cobreros resalta la existencia de cuatro universidades, varios centros tecnológicos y empresas que van a coordinar su actuación para impulsar la investigación y el desarrollo de nuevos proyectos. Y, además, resalta que Castilla y León cuenta con una buena situación estratégica, con una buena red de carreteras y ferrocarriles, y una gran disponibilidad de suelo industrial en los polígonos que se han desarrollado en los últimos años en las nueve provincias.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "El Confidencial",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "La Generalitat reclama 49 millones a Ribera y 18 a Sanitas por liquidaciones 'infladas' en concesiones de hospitales",
+   "enlace": "https://www.elconfidencial.com/espana/comunidad-valenciana/2026-12-10/generalitat-ribera-sanitas-liquidaciones-covid_4480727/",
+   "publicada": "2026-12-10T04:00+00:00",
+   "vista": "2026-12-10T04:06+00:00",
+   "resumen": "La Conselleria de Sanidad comunica a los operadores un ajuste económico tras aplicar el nuevo criterio del Consell Juridic y corregir el efecto arrastre que provocó el sobrecoste del covid",
+   "texto": "La Generalitat Valenciana ya ha puesto cifras al ajuste económico en las liquidaciones cruzadas con sus concesionarios hospitalarios del efecto arrastre derivado de los mayores costes asumidos durante los años de la pandemia del coronavirus. Según ha podido saber ElConfidencial, la Conselleria de Sanidad que dirige el popular Marciano Gómez dictó el pasado mes de octubre varias resoluciones de “reequilibrio económico-financiero” en los departamentos de salud que han estado o están en manos de operadores privados. Los ajustes han implicado la reclamación a Ribera Salud de 49 millones de euros por liquidaciones hasta 2023 de Torrevieja, Denia y Elche-Crevillente y de 18 millones de euros hasta 2022 a Sanitas, gestor de Manises hasta 2024 , cuando revirtió del centro hospitalario al sistema de gestión pública. El pago todavía no se ha efectuado porque las dos compañías sanitarias privadas han recurrido las resoluciones por la vía administrativa, tras presentar alegaciones y como fase previa a la interposición de recursos ante el Contencioso-Administrativo . Habrá que esperar para ver si los tribunales consolidan el criterio favorable a la administración autonómica. La reclamación económica, que coge a Ribera en pleno proceso de búsqueda de comprador para su propietario matriz, el grupo francés Vivalto Santé , tiene su justificación en un dictamen del Consell Jurídic Consultiu (CJC) de enero de este año que matizó el criterio de cálculo de la cápita o sistema de financiación con cargo al presupuesto público de las actividades de los operadores que gestionaban hospitales o áreas de salud mediante concesión administrativa. A solicitud del conseller Marciano Gómez, tras una advertencia de la Intervención autonómica, el equivalente autonómico al Consejo de Estado decidió revisar su propio criterio establecido en 2012 para fijar la base de cálculo de la prima que reciben las concesionarias de hospitales de la Conselleria de Sanidad para cubrir el coste de sus actividades asistenciales. El órgano consultivo concluyó que no podían tomarse como referencia para fijar los compromisos de gasto de ejercicios futuros los años afectados por el enorme estrés asistencial (de coste) que generó la pandemia del coronavirus , una situación extraordinaria. Sanidad calcula en unos 400 millones el impacto favorable para las arcas públicas del nuevo criterio del CJC La cláusula 19 de los contratos concesionales establece que la prima de cada ejercicio se calcula tomando como base la prima definitiva del año anterior, ajustada al incremento capitativo consolidado de la Generalitat, con límites máximo (gasto sanitario estatal) y mínimo (IPC). Este sistema funciona en escenarios ordinarios, pero encadena anualidades. Lo que ocurre en un ejercicio se convierte en la base del siguiente. Y ahí surgió el problema. Durante los años 2020, 2021 y 2022, el gasto sanitario real se disparó por la emergencia del covid, incorporando partidas extraordinarias, no estructurales y no recurrentes. Al consolidarse ese gasto real en la prima definitiva, y utilizarse después como base para ejercicios posteriores, lo excepcional se convertía en estructural. El resultado era una prima per cápita \"inflada\" que no se corrige automáticamente cuando el sistema sanitario vuelve a niveles de gasto ordinarios, advertía la Intervención de la Generalitat. Como consecuencia de esa advertencia de la Intervención, el conseller Marciano Gómez elevó la consulta al Consell Jurídic para que aclarase la posición jurídica de cálculo teniendo en cuenta el factor distorsionador del covid. El corazón del dictamen del CJC está en el análisis del llamado \"efecto arrastre\" que provocaba en los compromisos de gasto futuro calcular los costes sobre la base de los años covid. Esto es lo que ahora ha corregido Sanidad, que estima en cerca de 400 millones el cálculo final a su favor de las liquidaciones pendientes , que heredó sin resolver del Consell del Botànic. Además de los 263 millones ingresados de liquidaciones pendientes por realizar antes del 2023 y previas al dictamen del CJC, se han sumado los 67 millones ahora reclamados y otros 45 millones de euros que Sanidad requirió a ambas empresas (y que ya ha cobrado) por la derivación de pacientes oncológicos de sus áreas de salud al Instituto Valenciano de Oncología (IVO), que este centro privado había facturado a su vez a la Conselleria. Se estima que, sin la aplicación del nuevo criterio del Consell Jurídic, la Generalitat habría tenido que abonar otros 60 millones adicionles a Ribera hasta 2030 por los años pendientes de concesión del Hospital de Elche-Crevillente, la única que sigue en régimen de gestión privada, pese a su titularidad pública.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "El Confidencial",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "La izquierda lleva a Extremadura la batalla por convertir el aborto en un arma de desgaste tras el 29N",
+   "enlace": "https://www.elconfidencial.com/espana/2026-12-10/extremadura-batalla-izquierda-aborto-desgaste_4480806/",
+   "publicada": "2026-12-10T04:00+00:00",
+   "vista": "2026-12-10T04:06+00:00",
+   "resumen": "Unidas Podemos y el PSOE han convertido el rechazo de PP y Vox a una moción para llevar el aborto a los hospitales públicos en una campaña contra Guardiola, que ya ha saltado a Andalucía",
+   "texto": "Una moción rechazada en la Asamblea de Extremadura se ha convertido en campo de batalla de la izquierda tras su derrota en las generales del 29 de noviembre. Unidas por Extremadura y el PSOE acusan al Gobierno de María Guardiola de negar a las extremeñas el aborto en la sanidad pública. Los dos partidos han llevado esta lucha a las redes, al Defensor del Pueblo y, también, a Andalucía. La Junta lo niega. \"El aborto está garantizado y lo paga el Servicio Extremeño de Salud (SES) \", aseguran fuentes de la Consejería de Sanidad, aunque casi siempre se practica en una clínica privada . Era así también con los gobiernos socialistas. Lo nuevo no es la situación, sino el uso político que se hace de ella. El 3 de diciembre , PP y Vox, que suman mayoría absoluta, tumbaron una moción de Unidas por Extremadura que contaba con el apoyo del PSOE. La iniciativa, registrada el 20 de noviembre tras una interpelación en el pleno, instaba a la Junta a “cesar la derivación sistemática” de mujeres a clínicas privadas y a otras comunidades. “No podemos resignarnos a que nuestros pueblos se queden sin niños”: así planta cara Extremadura a la despoblación EC Brands La comunidad autónoma, que experimentará el mayor declive demográfico en el corto plazo, reivindica la natalidad en los núcleos rurales como una pieza clave para frenar el problema Fijaba dos plazos . En tres meses, la Consejería de Salud debía habilitar en cada área de salud un hospital público de referencia que practicara abortos. En dos, entregar a la Asamblea un plan con los profesionales no objetores disponibles, área por área. Pedía además una guía pública de hospitales y que, si el SES no llegaba a tiempo, la Junta pagara directamente la clínica y el desplazamiento. Hoy casi todo se deriva a un mismo centro. Según los datos que recoge la propia moción, de las 1.250 mujeres que pidieron abortar en 2025 a través del SES, 1.230 fueron enviadas a la clínica Guadiana Los Arcos , en Badajoz, y 20 a Ginesur, en Sevilla. Según el Ministerio de Sanidad , el 99,86% de los abortos de Extremadura se hicieron ese año en centros privados. Obesidad, eutanasia y aborto: tres preguntas incómodas para quienes te piden el voto el 29-N Andrea Muñoz En plena campaña, los partidos discrepan sobre cómo garantizar el acceso al aborto y regular la eutanasia. Además, apenas concretan cómo tratar la obesidad en la edad adulta ¿Por qué PP y Vox dijeron no? El PP justificó su voto en los “plazos ficticios” de la moción. Su diputada Margarita Núñez sostuvo que una moción no crea equipos ni cubre guardias o vacaciones, y que la derivación a clínicas viene de lejos, aunque admitió que es mejorable. Vox votó en contra por principio: su portavoz, Inés Checa , invocó la defensa de la vida . El argumento de fondo es la objeción de conciencia . La memoria del acuerdo marco con el que la Junta acaba de licitar el servicio a clínicas, por 768.370 euros el primer año y hasta 3,2 millones con prórrogas, atribuye la imposibilidad de prestarlo con medios propios al “ejercicio generalizado del derecho legítimo a la objeción de conciencia” de los facultativos. Hay 101 profesionales inscritos como objetores, confirman fuentes de la Consejería de Salud de la Junta de Extremadura. Unidas compara esa cifra con los 20.000 trabajadores del SES. La Consejería argumenta que esa plantilla incluye personal de gestión y conserjes, y sostiene que el problema no es cuántos objetan, sino que un aborto exige un equipo completo de varias especialidades, disponible dentro de los plazos legales. Según esas fuentes, los objetores no se reparten por igual entre especialidades y áreas de salud, y eso dificulta formar equipos completos. (function(){function e(){window.addEventListener(`message`,function(e){if(e.data[`datawrapper-height`]!==void 0){var t=document.querySelectorAll(`iframe`);for(var n in e.data[`datawrapper-height`])for(var r=0,i;i=t[r];r++)if(i.contentWindow===e.source){var a=e.data[`datawrapper-height`][n]+`px`;i.style.height=a}}})}e()})(); Por eso, insiste la Consejería, el SES no renuncia a practicar abortos en sus centros cuando pueda reunir esos equipos. El contrato con clínicas es la alternativa para cuando no sea posible, de modo que ninguna mujer se quede sin atender . El PP sí apoyó en marzo de 2024 otra moción de Unidas para integrar el aborto “de manera progresiva” en la red pública. Fuentes de la Consejería explican la diferencia por los plazos: aquella no fijaba ninguno y esta exigía resultados en dos y tres meses. De la votación a la campaña La votación no cambió la ley ni la forma de prestar el servicio. Pero en los días siguientes la izquierda la convirtió en munición . En un vídeo difundido por Unidas, Fernández acusa al PP de esperar a que “se derogue la ley del aborto” para no tener que cumplirla. El PSOE de Cáceres ha difundido otro en el que David Zambrano , socialista y médico del Hospital Universitario de Cáceres, asegura que el Gobierno de Guardiola “no permite” abortar en hospitales públicos y “niega” ese derecho a las extremeñas. En redes sociales llegó a circular que “PP y Vox han prohibido el aborto en Extremadura”, un mensaje que plataformas de verificación han calificado de falso . Este miércoles, Unidas llevó la derivación sistemática a clínicas privadas ante el Defensor del Pueblo . La Junta habla de campaña. Su portavoz, Elena Manzano , pidió este miércoles: “Basta ya de mentir, basta ya de enturbiar”. Fuentes de la Consejería de Salud califican de “torticera” la iniciativa y la sitúan en la estrategia de la izquierda tras perder las generales. Moncloa entra en precampaña: el PSOE reactiva la reforma del aborto y la eliminación de las injurias al Rey Ana Sánchez Pedro Sánchez busca movilizar el voto republicano, femenino y LGTBI, pero también ganar transversalidad: acelerará también las redes sociales en menores de edad y el apoyo a docentes y alumnos Andalucía, el siguiente frente El PSOE andaluz ha abierto el mismo frente contra Juanma Moreno . Lleva esta semana al Parlamento una proposición no de ley para que la Junta garantice el aborto en la sanidad pública de las ocho provincias, active en un mes el registro de objetores y retire las ayudas a entidades que acosan a las mujeres a las puertas de las clínicas. Su secretaria de Igualdad, Olga Manzano , recuerda que de los más de 20.000 abortos de 2025 en Andalucía, solo 75 se hicieron en centros públicos. El PSOE andaluz difundió este miércoles un vídeo con ese dato en el que la diputada María Márquez lo enlaza con el nuevo escenario nacional : “En 2025 no gobernaba la extrema derecha con Moreno Bonilla en Andalucía. Por tanto, no ha necesitado Moreno Bonilla y el Partido Popular a la extrema derecha en este caso para no hacer una política efectiva de protección a los derechos de las mujeres”. Márquez alerta además de “la preocupación que existe, evidente, ante el futuro gobierno que se forme en nuestro país” y de “la desprotección que podamos sufrir tantas mujeres” en Andalucía y en el resto de España. El 29-N, de fondo El PP ganó las generales con 134 escaños tras el recuento del voto exterior y, con los 52 de Vox , suma mayoría absoluta. En campaña, Feijóo prometió reabrir el debate sobre el consentimiento paterno para las chicas de 16 y 17 años. También defendió que no puede “obligar a un médico” a practicar un aborto. La izquierda se apoya en la ley. La reforma de 2023 obliga a las comunidades a garantizar la prestación en la red pública. Y el decreto que aprobó el propio Gobierno de Guardiola en 2025 establece que el SES debe organizarse “siempre de forma que se garantice el personal sanitario necesario”. Unidas reclama lo mismo desde 2019. Desde la Junta de Extremadura aseguran que el derecho al aborto está \"totalmente garantizado\". El Consejo de Estado avisa al Gobierno: para blindar el aborto en la Constitución debe convocar elecciones Ana B. Ramos El dictamen que debate este jueves el órgano consultivo reprocha al Ejecutivo que no utilice la reforma agravada de la Carta Magna a través del artículo 15 para regularlo como derecho fundamental, pero avala continuar con la tramitación Los datos de Sanidad, sin embargo, no reparten responsabilidades por partidos. Lo que hoy se reprocha a Guardiola ya ocurría antes . En 2023 , año en que el PSOE dejó la Junta, no se registró ninguno en un centro público extremeño. Y la propia Unidas admite que la pública no los hacía con los socialistas. Cantabria ( 87,8% ), Galicia ( 83,2% ) y La Rioja ( 81,9% ), las tres gobernadas por el PP, encabezan la lista de abortos en centros públicos. En el extremo opuesto está Castilla-La Mancha , del socialista Emiliano García-Page, con un 0,05% , por debajo incluso de Extremadura (0,14%). En junio, más de 25 colectivos, entre ellos Amnistía Internacional , CCOO y UGT, acusaron al Gobierno de Page de mantener bloqueado el aborto en sus hospitales.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"Sintam-se livres para se sentirem livres\". Arrancou o Tribeca Festival Lisboa",
+   "enlace": "https://rr.pt/noticia/vida/2026/12/09/sintam-se-livres-para-se-sentirem-livres-arrancou-o-tribeca-festival-lisboa/496869/?utm_medium=rss",
+   "publicada": "2026-12-09T23:53+00:00",
+   "vista": "2026-12-10T04:06+00:00",
+   "resumen": "Gare Marítima de Alcântara, um local simbólico da ligação entre Lisboa e Nova Iorque, acolheu esta quarta-feira a cerimónia de abertura do festival, que decorre até domingo e de que a Renascença é \"media partner\".",
+   "texto": "Tribeca Festival Lisboa 2026\n\"Sintam-se livres para se sentirem livres\". Arrancou o Tribeca Festival Lisboa\n09 dez, 2026 - 23:53 • Daniela Espírito Santo , Inês Braga Sampaio , João Malheiro\nGare Marítima de Alcântara, um local simbólico da ligação entre Lisboa e Nova Iorque, acolheu esta quarta-feira a cerimónia de abertura do festival, que decorre até domingo e de que a Renascença é \"media partner\".\nA terceira edição do Tribeca Lisboa abriu, esta quarta-feira, na Gare Marítima de Alcântara, com a liberdade a servir de mote para os cinco dias do festival, que acontecerá, precisamente, na Avenida da Liberdade.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\nAlguns dos nomes em destaque no cartaz, como Alec Baldwin, Bob Odenkirk, W. Kamau Bell e Daniela Ruah, andaram livremente pela sala de cerimónias, iluminada a rosa e violeta e decorada com velas. A noite antes da deslocação para o centro de Lisboa ficou marcada pelos discursos do diretor-executivo do grupo Impresa, Francisco Pedro Balsemão; da CEO da Tribeca Enterprises, Rebecca Glashow; e do presidente da Câmara Municipal de Lisboa, Carlos Moedas.\nO primeiro a discursar perante as dezenas de convidados foi Balsemão, que destacou o simbolismo de levar o Tribeca para a Avenida da Liberdade, no coração da capital. À terceira, foi possível \"trazer o Tribeca para o centro da cidade, para o centro de Portugal\", justamente na avenida que dá nome ao que a organização pretende explorar, através da criatividade.\n\"Temos de ser um farol da liberdade\"\n\"Para termos sucesso, temos de ser um farol da liberdade: liberdade para falar, pensar, criticar, fazer o que achamos que é melhor para o mundo\", salientou, antes de proferir a frase que pode bem virar lema do festival: \"Sintam-se livres para se sentirem livres no nosso país.\"\nO diretor do Grupo Impresa fez questão de realçar que é, de resto, a \"diversidade e multiplicidade de pontos de vista, abordagens e opiniões\" que faz da versão lisboeta do Tribeca \"algo único no mundo\". Parte do que distingue o evento, acrescentou, é o facto de a criatividade estar \"no cerne\" do que é feito.\n\"Contamos histórias através da criatividade\", disse o gestor, marcando o compasso para esta terceira versão do certame.\n\"Estamos no caminho certo. Construímos algo que não só traz a Portugal uma marca internacional como o Tribeca, mas também uma plataforma que leva Portugal ao mundo\", apontou.\n\"Contar histórias é essencial para a vitalidade de qualquer cidade\"\nIgual visão tem Rebecca Glashow, que, num jeito tipicamente nova-iorquino, fez um discurso breve sobre \"o sentido de visão extraordinário\" de quem trouxe o Tribeca até terras portuguesas. A CEO espera que, nesta terceira edição, se continuem a criar \"colaborações com sentido\", até porque, defende, \"contar histórias é essencial para a vitalidade de qualquer cidade\".\nPor isso, garante, a intenção é \"dar palco a novas vozes\" e \"criar novas avenidas\" para os artistas \"partilharem a sua visão\", numa \"partilha sem paralelo, de cultura e criatividade, através do Atlântico\".\nTambém Carlos Moedas aproveitou o seu discurso para destacar \"a alma de Lisboa\", cidade \"da liberdade\", onde, num passado ainda recente, \"as pessoas sonhavam atravessar o Atlântico para Nova Iorque\".\nDe Lisboa para Nova Iorque (e, agora, vice-versa)\nRecordando o período da Segunda Guerra Mundial, altura em que muitos refugiados judeus escapavam do regime nazi e viam em Portugal uma plataforma para fugirem para os Estados Unidos da América, o autarca relembrou a história de um jovem fotógrafo desses tempos, que captou o drama de quem fugia \"das feridas da guerra\".\n\"Hoje devemos voltar a recordar essas feridas\", afirma, destacando que a escolha do espaço onde decorreu o evento, a Gare Marítima de Alcântara, não foi acidental — daí saiu quem procurou refúgio nos EUA e, agora, o caminho é, simbolicamente, o contrário.\nA noite terminou com um concerto iluminado pela luz de centenas de velas, com um grupo de três violinistas e uma violoncelista a interpretar algumas das bandas sonoras mais icónicas do mundo do cinema.\nO Tribeca Lisboa decorre até domingo, com sessões de cinema, \"talks\" e gravações de podcasts a decorrer no Cinema São Jorge, no Teatro Tivoli BBVA e no Capitólio. Haverá \"talk shows\", conversas e concertos entre os eventos confirmados, alguns dos quais com entrada gratuita. Pelo certame vão passar nomes como Alec Baldwin, Bob Odenkirk, Isla Fischer, Zach Woods e W. Kamau Bell.\nA Renascença é media partner do evento. O podcast de filmes e séries \"Watch Party\" estará no Tribeca Festival Lisboa para detalhar tudo em rr.pt e trazer entrevistas exclusivas em próximos episódios.\n- Noticiário das 3h\n- 10 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "La poesía canaria, la música y la ilustración se unen en 'La Ventana'",
+   "enlace": "https://www.canarias7.es/cultura/musica/poesia-canaria-musica-ilustracion-unen-ventana-20261210043600-nt.html",
+   "publicada": "2026-12-10T02:36+00:00",
+   "vista": "2026-12-10T04:06+00:00",
+   "resumen": "La Casa-Museo León y Castillo de Telde acoge el espectáculo este viernes, protagonizado por Ana Falcón, Andrea González y Ana Guadalupe",
+   "texto": "La poesía canaria, la música y la ilustración se unen en 'La Ventana'\nLa Casa-Museo León y Castillo de Telde acoge el espectáculo este viernes, protagonizado por Ana Falcón, Andrea González y Ana Guadalupe\nLas Palmas de Gran Canaria\nLa Casa Museo León y Castillo de Telde acoge el viernes 11 de diciembre, a las 19.00 horas, el espectáculo 'La Ventana', una propuesta ... escénica interdisciplinar de Aladurma Producciones que combina poesía, música e ilustración en directo para acercar la literatura canaria al público a través de una experiencia artística multisensorial.\nDurante aproximadamente sesenta minutos, la poeta Andrea González recitará versos de autores y autoras del archipiélago, acompañada por la música de piano de la cantautora Ana Falcón, mientras la ilustradora Ana Guadalupe transforma las palabras en imágenes elaboradas en directo. Una combinación de lenguajes artísticos que convierte cada poema en una experiencia en la que la palabra, la melodía y la imagen dialogan y se complementan.\n'La Ventana' invita al público a mirar, escuchar y sentir simultáneamente, en un recorrido por las emociones, las historias y los paisajes que evoca la poesía. La propuesta plantea así un encuentro entre diferentes disciplinas creativas, en el que cada lenguaje artístico aporta una nueva dimensión a los versos y contribuye a crear un instante de belleza compartida.\nLa iniciativa tiene entre sus principales objetivos fomentar la lectura y poner en valor la literatura canaria, acercando la poesía a nuevos públicos mediante un formato escénico cercano y accesible. Asimismo, busca impulsar el diálogo entre la literatura, la música y las artes visuales, además de favorecer la participación y la experiencia cultural en espacios patrimoniales.\nCantante y compositora, Ana Falcón mantiene una estrecha vinculación con la música desde su infancia, cuando comenzó su formación en la Escuela Municipal de Música de Valsequillo, de la mano de su abuela, a los cinco años.",
+   "texto_estado": "descargado"
   }
  ]
 }
