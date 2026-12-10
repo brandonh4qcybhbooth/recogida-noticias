@@ -1007,6 +1007,337 @@
     }
    },
    "noticias_nuevas": 10
+  },
+  {
+   "hora": "2026-12-10T03:05+00:00",
+   "por_fuente": {
+    "Renascença": 0,
+    "BBC": 0,
+    "Al Jazeera": 4,
+    "DW": 0,
+    "NPR": 1,
+    "Euronews": 0,
+    "Politico Europe": 1,
+    "France 24": 0,
+    "EUobserver": 0,
+    "RTVE": 0,
+    "elDiario.es": 0,
+    "20minutos": 1,
+    "El Confidencial": 0,
+    "The Objective": 0,
+    "Europa Press": 0,
+    "RTP": 2,
+    "SIC Notícias": 0,
+    "CNN Portugal": 0,
+    "Notícias ao Minuto": 1,
+    "Diário de Notícias": 0,
+    "Canarias Ahora": 0,
+    "RTVC": 0,
+    "Diario de Avisos": 0,
+    "Canarias7": 0,
+    "La Provincia": 0,
+    "El Día": 0,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "Renascença",
+     "error": "ReadTimeout: HTTPSConnectionPool(host='rr.pt', port=443): Read timed out. (read timeout=30)"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 37,
+     "repetidas": 36,
+     "antiguas": 1,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-10T03:04+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 21,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-10T02:36+00:00"
+    },
+    "DW": {
+     "leidas": 146,
+     "repetidas": 33,
+     "antiguas": 113,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-10T00:39+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 9,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-10T02:07+00:00"
+    },
+    "Euronews": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-09T21:10+00:00"
+    },
+    "Politico Europe": {
+     "leidas": 10,
+     "repetidas": 0,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 9,
+     "sobran": 0,
+     "mas_reciente": "2026-12-10T03:00+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-09T22:30+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-09T19:00+00:00"
+    },
+    "RTVE": {
+     "leidas": 60,
+     "repetidas": 41,
+     "antiguas": 16,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-09T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 112,
+     "repetidas": 94,
+     "antiguas": 18,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-09T21:28+00:00"
+    },
+    "20minutos": {
+     "leidas": 200,
+     "repetidas": 170,
+     "antiguas": 28,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-10T01:48+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 15,
+     "repetidas": 13,
+     "antiguas": 2,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-10T02:00+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-10T01:44+00:00"
+    },
+    "Europa Press": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-09T20:03+00:00"
+    },
+    "RTP": {
+     "leidas": 50,
+     "repetidas": 37,
+     "antiguas": 0,
+     "descartadas": 11,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-10T02:27+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-10T00:57+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-10T00:09+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 699,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-10T03:00+00:00"
+    },
+    "Diário de Notícias": {
+     "leidas": 13,
+     "repetidas": 13,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-10T00:02+00:00"
+    },
+    "Canarias Ahora": {
+     "leidas": 89,
+     "repetidas": 46,
+     "antiguas": 42,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-09T20:26+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 32,
+     "antiguas": 17,
+     "descartadas": 0,
+     "no_noticias": 11,
+     "sobran": 0,
+     "mas_reciente": "2026-12-09T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Diario de Avisos": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-10T00:01+00:00"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 92,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 8,
+     "sobran": 0,
+     "mas_reciente": "2026-12-09T23:09+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2026-12-10T00:24+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2026-12-10T00:28+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 59,
+     "repetidas": 12,
+     "antiguas": 47,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 51,
+     "repetidas": 18,
+     "antiguas": 32,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 0,
+     "antiguas": 20,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-01T08:12+00:00"
+    }
+   },
+   "noticias_nuevas": 10
   }
  ],
  "noticias": [
@@ -2593,6 +2924,126 @@
    "resumen": "\"A Reserva Federal faz tudo o que pode para matar a economia, potencialmente a melhor da história da América\", acusa o Presidente dos Estados Unidos, após o presidente da Fed ter feito \"orelhas moucas\" ao pedido de Trump.",
    "texto": "Estados Unidos\nTrump acusa Reserva Federal de querer \"matar\" a economia por subir juros\n10 dez, 2026 - 01:07 • Lusa\n\"A Reserva Federal faz tudo o que pode para matar a economia, potencialmente a melhor da história da América\", acusa o Presidente dos Estados Unidos, após o presidente da Fed ter feito \"orelhas moucas\" ao pedido de Trump.\nO presidente norte-americano, Donald Trump, acusou na quarta-feira a Reserva Federal (Fed) de querer \"matar\" a economia, após o banco central ter aumentado a sua taxa de juro de referência.\n\"A Reserva Federal faz tudo o que pode para matar a economia, potencialmente a melhor da história da América. Mais do que subir a taxa, eles deveriam baixá-la\", escreveu na sua plataforma, Truth Social.\nO líder dos Estados Unidos da América (EUA) disse mesmo que a Fed \"tem uma espécie de 'pânico' da inflação\".\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\n\"Em vez de subir a taxa de juro, deveriam baixá-la, utilizando esse enorme diferencial monetário para reduzir a dívida\". Assim, \"os nossos custos com os juros diminuiriam e a nossa economia arrancaria\", frisou.\nEstados Unidos\nReserva Federal ignora Trump e aumenta taxas de juro\nAntes da decisão da Reserva Federal, Donald Trump (...)\nA Fed decidiu na quarta-feira aumentar a taxa de juro de referência em 25 pontos-base, para o intervalo entre 4,00% e 4,25%.\nNo comunicado em que divulgou a decisão, tomada por unanimidade, o Comité Federal de Mercado Aberto disse que a \"inflação mantém-se elevada\".\nNeste contexto, apontou no texto que \"a inflação continua elevada\", salientando que \"a decisão de política monetária hoje anunciada contribuirá para assegurar um regresso atempado da inflação ao objetivo de 2,00%\".\nA decisão foi tomada em oposição à vontade de Trump.\nVários meios noticiaram que Trump enviou, durante o fim de semana, um email aos membros do Conselho de Governadores – o órgão máximo da Fed , reiterando a sua posição de que as taxas de juro deveriam ser significativamente reduzidas.\n- Noticiário das 1h\n- 10 dez, 2026",
    "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Iraq bans Grand Theft Auto VI",
+   "enlace": "https://www.aljazeera.com/news/2026/12/10/iraq-bans-grand-theft-auto-vi?traffic_source=rss",
+   "publicada": "2026-12-10T02:36+00:00",
+   "vista": "2026-12-10T03:05+00:00",
+   "resumen": "The country's media regulator says society and children must be protected from 'harmful' content.",
+   "texto": "Iraq bans Grand Theft Auto VI\nThe country’s media regulator says society and children must be protected from ‘harmful’ content.\nIraq has announced a ban on the blockbuster video game Grand Theft Auto VI, according to a statement issued by its media regulator.\nCiting the game’s controversial content, Iraq’s state news agency INA reported that the government’s Communications and Media Commission sought to “protect society, particularly children, from harmful digital content”.\nBusinesses violating the ban by continuing to sell or distribute the video game could face fines of 30 million Iraqi dinars (approximately $20,000), according to Anadolu Agency.\nThe commission also said it would contact Rockstar Games, Grand Theft Auto’s developer and publisher, to prevent its sale and availability in Iraq.\nAlthough Grand Theft Auto is one of the world’s most successful video games, it has always been at the centre of controversy, particularly for its violent and sexually explicit content.\nReleased on November 19 after a 13-year hiatus, the game launched to rave reviews, selling an estimated 60 million copies and reaching $3.8bn in sales that same week.\nThe game has also proven lucrative for the wider industry, with many users also buying the latest PlayStation as the game’s graphics cannot run on older versions.\n“When a release like this becomes a major cultural event in the [United States] and a shared global conversation, it says a lot about both the scale of the games industry and the place games now hold in people’s lives,” said Mark DeLoura from GDC Festival of Gaming.\nThe immersive game had an aggregate score of 99 out of 100 on Metacritic, based on more than 150 reviews, as it began dropping on game consoles worldwide. The storyline follows the adventures of Jason Duval and Lucia Caminos, a Bonnie and Clyde-like duo entangled in a criminal conspiracy.\nLike previous instalments in the series, the game depicts aggressive and violent scenes with pedestrians, gun violence, confrontation with the police and the hyper-sexualisation of its female characters.\nIraq is not the only country to restrict the game. While Japan has not banned Grand Theft Auto, it is censored for nudity and violence in the country, according to the Video Games Chronicle.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Nvidia cuts Jensen Huang’s pay to $1, warns of ‘material’ penalties risk",
+   "enlace": "https://www.aljazeera.com/economy/2026/12/10/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-penalties-risk?traffic_source=rss",
+   "publicada": "2026-12-10T02:21+00:00",
+   "vista": "2026-12-10T03:05+00:00",
+   "resumen": "Chip giant releases latest quarterly earnings after missing deadline over 'weaknesses' in internal controls.",
+   "texto": "Nvidia cuts Jensen Huang’s pay to $1, warns of ‘material’ penalties risk\nChip giant releases latest quarterly earnings after missing deadline over ‘weaknesses’ in internal controls.\nNvidia has revealed that it slashed CEO Jensen Huang’s salary to $1 after his reinstatement and acknowledged that it is “reasonably possible” it will face penalties for violating US export controls.\nNvidia made the disclosures on Wednesday in a pair of filings with the Securities and Exchange Commission, including its delayed quarterly earnings, as it faces scrutiny over the transfer of its GPUs to China.\nHuang agreed to the nominal salary and to forfeit unvested equity awards worth approximately $189m when he returned as CEO last month following his resignation over his extramarital relationships, according to one of the filings.\nHuang had received a base salary of $1.5m, as part of a total compensation package worth more than $36m.\nHuang, who was romantically involved with a woman accused of working with Chinese intelligence, also agreed to forfeit any new cash incentives or equity awards through January 2028, according to the filing.\nChief Financial Officer Colette Kress was granted a $250,000 cash stipend and stock awards with a target value of $20m in recognition of “the significant additional responsibilities” she took on during her brief tenure as interim CEO, in addition to a stock-based retention bonus potentially worth $15m provided to four top executives.\nToken salaries are not uncommon at major corporations, where leaders often derive the bulk of their compensation through company stock, with billionaire executives including Elon Musk and Larry Ellison accepting symbolic pay packages of $1 or less.\n“In the case of Nvidia, the company at the same time announced that Huang would be forfeiting all his unvested equity awards, but he remains the company’s largest non-fund stockholder,” Steven Bank, a professor of business law at UCLA, told Al Jazeera.\n“Cutting his salary to $1 is therefore designed to signal to the market that he will be focused on raising the company’s stock price, thus aligning his interests with those of the company’s stockholders,” Bank said.\n“In the context of a company that is in the throes of a perceived governance crisis, the hope is that this will be reassuring to the market.”\nIn a separate filing detailing its quarterly results, Nvidia acknowledged that it could face “material” fines and penalties if found to have violated restrictions on the export of advanced chips to China.\nThe Santa Clara, California-based firm said it was reviewing “certain Taiwan deliveries of controlled products” involving one unnamed customer and would self-report any identified breaches.\n“We cannot estimate a reasonably possible loss or range of loss, given the early stage of this matter and uncertainties,” the chip giant said.\nNvidia also disclosed that US prosecutors served the company with a grand jury subpoena seeking information on Megaspeed, the Singapore-based data centre company at the centre of US government inquiries into chip smuggling to China, in December last year.\nThe $3.2 trillion firm said it provided information in response to the subpoena and was continuing to “work cooperatively” with government agencies investigating Megaspeed, whose former executive Alice Huang was romantically involved with the Nvidia CEO.\nThe ongoing investigations could “incur substantial costs” and “adversely affect our business, financial condition, reputation, and stock price,” Nvidia said, adding that adverse determinations could subject it to “civil and criminal liabilities” or “injunctions restricting or prohibiting us from manufacturing or selling certain products.”\nNvidia posted net profit of $65.3bn on revenue of $115.8bn in the three-month period that ended October 25, up from a $59.7bn profit on revenue of $96.2bn in the previous quarter.\nNvidia had on Friday announced that it would not be able to file its latest earnings report by the deadline after it identified “material weaknesses” in its internal financial reporting controls.\nShares of Nvidia, which have plunged more than 40 percent from their peak, rose 2.3 percent on Wednesday, followed by a 1.2 percent gain in after-hours trading.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Ukraine, US and Europe weigh peace talks with Russia",
+   "enlace": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia?traffic_source=rss",
+   "publicada": "2026-12-10T02:05+00:00",
+   "vista": "2026-12-10T03:05+00:00",
+   "resumen": "US envoy Jared Kushner warns efforts to end the Russia-Ukraine war still face 'significant challenges'.",
+   "texto": "Ukraine, US and Europe weigh peace talks with Russia\nTalks come as US envoy Jared Kushner warns efforts to end the Russia-Ukraine war still face ‘significant challenges’.\nOfficials from Ukraine, the United States and Europe have discussed advancing talks to end the Russian war on Ukraine, despite Washington publicly expressing frustration with Kyiv.\nRustem Umerov, Kyiv’s chief negotiator, announced on Wednesday that Ukrainian, US, European and NATO officials agreed on positions for the next rounds of negotiations on ending the war in a weekly virtual meeting.\n“We have agreed positions on the future of the talks process,” Umerov wrote on Telegram.\nHe said progress on security guarantees for Ukraine was also discussed. Ukraine and its Western allies have demanded that Russia not threaten Ukrainian territory.\nThe officials also discussed a “Ukraine Prosperity Plan” to support post-war reconstruction and economic support.\nUS envoy Jared Kushner echoed Umerov’s account of a shared stance in future talks, but he said that “significant challenges” still face peace efforts.\n“While significant challenges remain, the teams continue to work closely and intensively toward the shared objectives of ending this terrible war,” Kushner wrote on X.\n‘Ungrateful’ Zelenskyy\nThe unity sentiment from the meeting contrasted with US Secretary of State Marco Rubio’s rebuke of Ukraine’s President Volodymyr Zelenskyy as “ungrateful” on Wednesday.\nRubio’s comment came in response to a question about Zelenskyy telling the news website Politico that he did not believe the US wanted Ukraine to emerge as the victor in the war with Russia.\n“I think it’s an ungrateful statement. The United States has provided more assistance to Ukraine than any country in the world,” Rubio said.\nThe US top diplomat also expressed pessimism about the prospects of an end to the Russia-Ukraine war.\n“We should all operate under the assumption that a war that’s gone on for almost five years is not on the verge of a resolution,” Rubio told reporters.\nPostponed meeting\nWhile European and Ukrainian officials discussed a unified front to end the war, a meeting in Paris between French President Emmanuel Macron and Zelenskyy to discuss the war was postponed due to scheduling issues, the French presidency said on Wednesday. The statement was issued shortly after announcing the visit.\n“By mutual agreement, it was decided to postpone the visit of President Volodymyr Zelenskyy, initially scheduled for tomorrow [Thursday],” the Elysee said, adding it would be held soon.\nMacron was due to reiterate France’s support for Ukraine and discuss with Zelenskyy “the need to continue discussions on ways to strengthen Ukraine’s ability to defend itself against intensifying Russian attacks”, with particular attention to “strengthening Ukraine’s air defences”, the Elysee said.\nThe visit was intended to prepare for a meeting of the anti-ballistic missile coalition, bringing together Ukraine and its European partners in Paris on December 16.\nThe eventual meeting will cover ways to increase “pressure on the Russian war effort” and review security guarantees, which the French presidency described as “a key element of any lasting settlement to the conflict”, the Elysee said.\nRussian vs NATO\nAs discussions continued between Ukraine and its allies, Russia took aim at NATO, accusing the alliance of accelerating preparations for a possible armed conflict with Moscow.\nRussian Foreign Ministry spokeswoman Maria Zakharova said on Wednesday that Russia has repeatedly emphasised that it has neither reason nor intention to attack NATO countries, but “has historical experience of these countries attacking its territory and people”.\n“We have expressed our readiness to formalise our position on this matter in a legally binding document. At the same time, it is obvious that the alliance, literally hell-bent on its course, continues to prepare for a direct military confrontation with our country,” Zakharova told a news conference in Moscow.\n“Its aggressive preparations raise questions about the true intentions of this so-called ‘purely defensive alliance’,” she added.\nZakharova also criticised NATO Secretary-General Mark Rutte for his remarks earlier this month that NATO was strengthening its defence, including its ability to counter missile and drone threats, citing what he described as Russia’s “hostile activities”.\n“He made the same statement again, hypocritically. In fact, we understand perfectly well what they are trying to achieve. But they will not succeed,” she said.\nMoscow has repeatedly called for a broader European security framework, including legally binding guarantees limiting NATO’s military activity in Eastern Europe and Ukraine.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan",
+   "enlace": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan?traffic_source=rss",
+   "publicada": "2026-12-10T02:00+00:00",
+   "vista": "2026-12-10T03:05+00:00",
+   "resumen": "The move comes shortly after the UAE withdrew from the Quad bloc of nations that aimed to end the devastating conflict.",
+   "texto": "US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan\nThe move comes shortly after the UAE withdrew from the Quad bloc of nations that aimed to end the devastating conflict.\nUnited States Secretary of State Marco Rubio has called for an immediate 90-day ceasefire in Sudan to pause the raging conflict there.\nSpeaking at the US Department of State’s final news conference of the year, Rubio said Washington was dedicated to an end to the fighting, which he described as a “proxy war”.\n“We have people who do nothing all day but work the Sudan portfolio,” Rubio said, pointing to senior adviser for Arab and African affairs Massad Boulos’s efforts. “What we need is a 90-day ceasefire … but the problem we continue to face in Sudan is that whenever we’re on the verge of advancing, [the parties] walk away from the peace deal.”\nThe remarks come days after the United Arab Emirates pulled out of a four-nation group which sought to find a resolution but had made little progress.\nRubio called for regional engagement to end the war, which has demolished the Sudanese state and wrought mass displacement.\n“At a minimum, what we really want to see is assistance reaching people in the single worst humanitarian crisis in the world,” he added.\nMounting drone attacks\nFighting broke out between the Sudanese Armed Forces (SAF) and the armed opposition group Rapid Support Forces (RSF) in April 2023. The fighting has since spread to 13 of the country’s 18 states.\nCivilians have endured torture, rape, forced disappearance, mass displacement and enslavement. The United Nations has called the war a “humanitarian nightmare”.\nThe armed conflict monitor ACLED has tracked more than 58,000 reported deaths, though the true figure is likely higher – between 150,000 and 400,000.\nThe UN says more than 80 percent of the 1,390 civilians killed in the first half of this year were killed in drone attacks, a defining feature of the war. Between June and November, 840 civilians were killed, nearly 520 of them by drones.\nRejection, obstruction\nThe United Arab Emirates this month withdrew from the Quad, a four-country group seeking a resolution to the Sudanese civil war that included Egypt, Saudi Arabia and the US.\nThe move comes amid mounting evidence that Abu Dhabi had recruited, trained and deployed Colombian fighters to support the RSF’s efforts to seize control across the country.\nIn September, Washington withheld a visa from SAF chief Abdel Fattah al-Burhan ahead of the UN General Assembly in an apparent bid to pressure him into accepting a ceasefire proposal.\n“All these efforts that serve the interest of the Sudanese people primarily were rejected by the army, rejected by al-Burhan and Yasser al-Atta [chief of staff of the SAF],” Fathi Abu Ammar, a Sudanese academic and editor-in-chief of al-Wasat newspaper, told Al Jazeera.\n“They all tried to obstruct them by setting broad lines for the peace they want.”",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "NPR",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "House passes bill that would ban lawmakers from buying stocks",
+   "enlace": "https://www.npr.org/2026/12/09/nx-s1-6070728/congress-stock-trading-ban",
+   "publicada": "2026-12-10T02:07+00:00",
+   "vista": "2026-12-10T03:05+00:00",
+   "resumen": "The bill would bar lawmakers from stock purchases, but also apply to the president, vice president and members of the Supreme Court.",
+   "texto": "House passes bill that would ban lawmakers from buying stocks\nThe House of Representatives passed legislation on Wednesday that would restrict members of Congress from trading stocks and other financial assets, a bill aimed at addressing longtime voter concerns about lawmakers exploiting their positions for financial gain.\nThe bill would bar lawmakers and their immediate families from stock purchases, but goes further to include restrictions on the president and his family, the vice president and his family, as well as members of the Supreme Court and their families. It passed with bipartisan support, 296-126.\nThe bill would, however, still allow officials to hold and sell stocks they already own; diversified funds would also be exempt from the new rules.\nThe legislation was brought by Wisconsin Republican Bryan Steil, who called the measure \"our opportunity to make a huge stand\" during a speech on the House floor ahead of the vote.\n\"The Senate needs to quickly pass this and get it to President Trump's desk,\" Steil wrote afterwards.\nThe bill now moves to the Senate, where it faces an uncertain future with just weeks remaining until a new Congress is seated and Democrats claim the majority in the House and Senate.\nHouse Minority Leader Hakeem Jeffries, the New York Democrat widely expected to be elected speaker in January, has said that a ban on stock trading will be priority legislation for Democrats in the new Congress.\nSteil's bill passed the House after a competing measure from Florida Republican Anna Paulina Luna failed.\nAhead of the vote on her bill, Luna told NPR that \"the floor goblins are trying to kill it\" and warned that lawmakers who opposed the measure would face tough pushback from voters.\n\"I think people are going to have a tough time explaining to their constituents why they intentionally torpedoed something that would prevent the pumping and dumping of stocks,\" said Luna. \"This is an issue supported by 99% of Americans. If they're smart, it'll pass.\"\nLuna's bill would have prevented lawmakers from buying stocks, but the restrictions in her bill would have applied to a broader range of public officials and included limits for trades on cryptocurrencies and other digital assets. But it came under criticism from some lawmakers who said the bill contained unacceptable loopholes.\n\"I am grateful to my colleagues on the other side, including Representative Luna, even though I don't think that this bill achieves what you and I want it to achieve,\" Rep. Pramila Jayapal said in remarks on the House floor.\nJayapal, a Washington Democrat and former chair of the Congressional Progressive Caucus, said that lawmakers on both sides of the aisle had worked for years to develop more comprehensive, bipartisan legislation that she argued would be more effective than the two measures that received votes Wednesday.\nJayapal continued: \"This bill doesn't do what it should do. It does not ban stock trading.\"\nBut that will change in just a matter of weeks, she said, once Democrats are in the majority.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Politico Europe",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Jean-Luc Mélenchon",
+   "enlace": "https://www.politico.eu/list/politico-28-class-of-2027/jean-luc-melenchon/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "publicada": "2026-12-10T03:00+00:00",
+   "vista": "2026-12-10T03:05+00:00",
+   "resumen": "France",
+   "texto": "At a time when left-leaning parties around the world are wrestling with how to counter the rise of the populist right, Jean-Luc Mélenchon is betting that the path back to political power lies not through the center, but further to the left. With students and citizens taking to the streets over underfunded public services and the rising cost of living, Mélenchon has channeled popular discontent into support for his radical economic agenda. Having shifted the center of gravity of French left-wing politics away from the more moderate Socialists, he is polling second in the run-up to next year’s presidential election. Born in Morocco to French parents of Spanish descent, he began his political career as a Trotskyist activist before joining the Socialist Party out of admiration for François Mitterrand, the first left-wing president of France’s Fifth Republic. He then rose within the party’s ranks before breaking away to form his own organization in 2008. He has since run in every presidential election — but never made it to the second round. This will be the 75-year-old political veteran’s fourth bid for the presidency. But while his hardline policies, combativeness and eloquence have made him the French left’s leading figure — and particularly popular among voters aged 18 to 24 — they have also made him a divisive one. His campaign pledge to “set fire” to a large chunk of France’s national debt has horrified central bankers, Brussels policymakers and the Paris political elite, raising questions about whether the plan could be reconciled with eurozone rules. He has also faced accusations of antisemitism, which he vigorously denies. The challenge for Mélenchon is to broaden his appeal. He’s trailing far-right leader Marine Le Pen according to recent polls . If none of the many centrists in the race surpass him, the second round of voting will be a face-off between the two political extremes. In a November poll testing that match, Le Pen led Mélenchon by 68% to 32% — suggesting he would struggle to win over voters beyond his committed base. Mélenchon first contemplated a face-to-face battle with Le Pen more than a decade ago. “I know what awaits me,” he said in 2012. “It will come down to them and us, and everyone else will have disappeared.” A victory for Mélenchon would offer left-wing parties well beyond France a potential roadmap back to power. A crushing defeat would expose the limitations of his approach. Check out the full POLITICO 28: Class of 2027 , and read the Letter from the Editors for an explanation of the thinking behind the ranking.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Álvaro Escassi y responde si prefiere dejar o que le dejen: \"Yo soy muy sentimental\"",
+   "enlace": "https://www.20minutos.es/television/alvaro-escassi-responde-si-prefiere-dejar-que-le-dejen-yo-soy-muy-sentimental_7071477_0.html",
+   "publicada": "2026-12-10T01:48+00:00",
+   "vista": "2026-12-10T03:05+00:00",
+   "resumen": "Con el DNI como prueba y una mesa entera dudando, defendió su lado blando en 'La Mesa' de Antena 3.",
+   "texto": "Álvaro Escassi y responde si prefiere dejar o que le dejen: \"Yo soy muy sentimental\"\nBasado en hechos observados y verificados directamente por nuestros periodistas o por fuentes informadas.\nElígenos como tu fuente preferida en Google.\nCon el DNI como prueba y una mesa entera dudando, defendió su lado blando en 'La Mesa' de Antena 3.\nLa conversación sobre relaciones de pareja en La mesa, el programa de Cristina Pardo, desembocó en una pregunta sin respuesta cómoda: qué es preferible, dejar o que te dejen. Álvaro Escassi, sentado a la mesa, fue de los primeros en contestar y no necesitó pensárselo demasiado.\n\"A mí que me dejen\", contestó Escassi. Desde la mesa le sugirieron el motivo, que así uno se ahorra tomar la decisión, y él se agarró a su lado más blando para justificar una elección que a algunos les sonó demasiado cómoda.\nEl escepticismo no tardó en llegar, y Escassi echó mano de pruebas materiales. \"Le he tenido que enseñar mi DNI\", contó, convencido de que cuando habla de sus emociones la gente no lo toma en serio y necesita comprobar quién es.\nLas risas no movieron su postura. Cuando alguien le preguntó quién podía dudar de que fuera él, aclaró que lo del documento era solo un ejemplo y volvió al argumento de fondo: \"Yo soy muy sentimental, y es verdad\", insistió.\nLa pregunta siguió dando vueltas por la mesa, y Paz Padilla tomó el bando contrario. \"Sin lugar a dudas, es mejor dejar\", defendió, convencida de que así se evita el drama, aunque admitió que luego llega otro tipo de drama.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "RTP",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "01h Farmácias esperam reforço de vacinas",
+   "enlace": "https://www.rtp.pt/noticias/noticiario-antena1/01h-farmacias-esperam-reforco-de-vacinas_a1_1784419",
+   "publicada": "2026-12-10T02:27+00:00",
+   "vista": "2026-12-10T03:05+00:00",
+   "resumen": "",
+   "texto": null,
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "RTP",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Sporting perde em casa na primeira mão dos '16 avos' da Taça CEV de voleibol",
+   "enlace": "https://www.rtp.pt/noticias/sporting/sporting-perde-em-casa-na-primeira-mao-dos-16-avos-da-taca-cev-de-voleibol_d1784401",
+   "publicada": "2026-12-09T22:34+00:00",
+   "vista": "2026-12-10T03:05+00:00",
+   "resumen": "O Sporting perdeu hoje com os alemães do VfB Friedrichshafen na primeira mão dos 16 avos de final da Taça CEV de voleibol, saindo derrotado por 3-1 do jogo disputado no Pavilhão João Rocha, em Lisboa.",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Copernicus: Novembro mais quente de sempre supera 2ºC acima da média",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3097024/copernicus-novembro-mais-quente-de-sempre-supera-2c-acima-da-media#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-10T03:00+00:00",
+   "vista": "2026-12-10T03:05+00:00",
+   "resumen": "",
+   "texto": "O mês passado foi o novembro mais quente de sempre no mundo e o primeiro da história com uma temperatura média global superior a 2ºC acima dos níveis pré-industriais. O mês atingiu 2,05 ºC acima da média de novembro de 1850-1900, indicam os dados do Serviço Copernicus para as Alterações Climáticas (C3S), implementado pelo Centro Europeu de Previsões Meteorológicas a Médio Prazo (ECMWF). Segundo o balanço hoje divulgado o mês marcou também o outono boreal (setembro-novembro) mais quente alguma vez registado a nível global. No documento o serviço aponta que o recorde mensal sucede a um período de \"anomalias diárias excecionais na temperatura global\". O C3S especifica, em comunicado, que as temperaturas atingiram ou ultrapassaram os 2°C acima dos níveis pré-industriais em 15 dias de novembro, incluindo um recorde de 12 dias consecutivos, de 19 a 30 de novembro. Novembro foi também o quarto mês consecutivo a ultrapassar os 1,5°C acima da média pré-industrial, um valor que os países se comprometeram a tentar não ultrapassar quando do Acordo de Paris sobre o clima, em 2015. No mar a temperatura média global da superfície também atingiu um máximo histórico para novembro, atingindo os 20,92°C, o que representa um aumento de 0,77ºC em relação à média de 1991-2020, \"a maior anomalia absoluta alguma vez registada para qualquer mês\". No documento o serviço C3S recorda que está a decorrer um evento \"El Niño\" (aquecimento das águas do oceano Pacífico equatorial) sem precedentes, que está aquecer ainda mais o clima, já muito quente devido às atividades humanas. Na região do \"El Niño\", em novembro, a temperatura atingiu 3,30ºC acima da média de 1991-2020. Mas também, segundo o documento, o calor excecional sobre o Ártico e os continentes do Hemisfério Norte \"contribuiu substancialmente para o recorde da temperatura global\". Num hemisfério norte excecionalmente quente partes da Europa estiveram entre as poucas regiões mais frias do que a média. No balanço agora divulgado, e tendo em conta os 11 meses de dados de temperatura global, 2026 é o segundo ano mais quente de que há registo \"e é cada vez mais provável que seja pelo menos tão quente como 2024, o ano mais quente de que há registo\". Há, especifica, uma probabilidade superior a 70% de que 2026 seja tão quente ou mais quente que 2024. Citado no comunicado o diretor do C3S, Carlo Buontempo, afirmou que \"o mês passado oferece uma antevisão alarmante da direção que o nosso clima está a tomar. Embora as temperaturas médias globais a atingir 2°C acima dos níveis pré-industriais sejam excecionais, não é inesperado, dada a atual tendência de aquecimento, nem significa que o limite de longo prazo do Acordo de Paris tenha sido ultrapassado\". Leia Também: Copernicus: Mês passado foi outubro mais quente alguma vez registado",
+   "texto_estado": "rss"
   }
  ]
 }
