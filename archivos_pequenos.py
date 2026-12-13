@@ -43,7 +43,7 @@ def estado_corto(n):
         return "cortado"
     if e.startswith("no_pedido"):
         return "solo_titular"
-    if e == "rss (puede estar incompleto)":
+    if e == "rss (puede estar incompleto)" or e.startswith("puede estar incompleto"):
         return "puede_estar_incompleto"
     if e == "rss":
         return "descargado"

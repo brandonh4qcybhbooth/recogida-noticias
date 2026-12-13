@@ -20,11 +20,11 @@
   {"nombre": "The Objective", "bloque": "España", "tipo": "rss", "url": "https://theobjective.com/feed/"},
   {"nombre": "Europa Press", "bloque": "España", "tipo": "rss", "url": "https://www.europapress.es/rss/rss.aspx"},
 
-  {"nombre": "RTP", "bloque": "Portugal", "tipo": "rss", "url": "https://www.rtp.pt/noticias/rss", "descartar": "_v[0-9]+$", "video": "^[0-9]{1,2}h ", "portada_si_vacio": {"url": "https://www.rtp.pt/noticias/", "patron": "_n[0-9]+$"}},
+  {"nombre": "RTP", "bloque": "Portugal", "tipo": "rss", "url": "https://www.rtp.pt/noticias/rss", "descartar": "_v[0-9]+$", "selector_texto": ".article-lead, .article-body", "video": "^[0-9]{1,2}h ", "portada_si_vacio": {"url": "https://www.rtp.pt/noticias/", "patron": "_n[0-9]+$"}},
   {"nombre": "SIC Notícias", "bloque": "Portugal", "tipo": "rss", "url": "https://rss.impresa.pt/feed/latest/sicnot.rss"},
   {"nombre": "CNN Portugal", "bloque": "Portugal", "tipo": "rss", "url": "https://cnnportugal.iol.pt/rss.xml"},
   {"nombre": "Notícias ao Minuto", "bloque": "Portugal", "tipo": "rss", "url": "https://www.noticiasaominuto.com/rss/ultima-hora", "max_por_recogida": 40},
-  {"nombre": "Diário de Notícias", "bloque": "Portugal", "tipo": "rss", "url": "https://www.dn.pt/feed"},
+  {"nombre": "Diário de Notícias", "bloque": "Portugal", "tipo": "rss", "url": "https://www.dn.pt/feed", "portada_extra": {"url": "https://www.dn.pt/", "minimo": 10}},
   {"nombre": "TSF", "bloque": "Portugal", "tipo": "chrome", "nota": "bloquea a GitHub (403)", "url": "https://www.tsf.pt/"},
   {"nombre": "Renascença", "bloque": "Portugal", "tipo": "rss", "url": "https://rr.pt/rssfeed-ultimas"},
   {"nombre": "Jornal de Notícias", "bloque": "Portugal (reserva)", "tipo": "chrome", "nota": "bloquea a GitHub (403)", "url": "https://www.jn.pt/"},

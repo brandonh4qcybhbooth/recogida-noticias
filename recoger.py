@@ -29,6 +29,12 @@ Cambios del 29-nov-2026 (mantenimiento semanal):
 
 Cambios del 06-dic-2026 (mantenimiento semanal):
   - Al borrar archivos viejos, borra también los pequeños (-indice y -temas), que crea archivos_pequenos.py.
+
+Cambios del 13-dic-2026 (mantenimiento semanal):
+  - «portada_extra»: si el RSS falla o trae menos de «minimo» noticias, se lee también la portada (Diário de Notícias).
+  - «selector_texto»: segunda forma de sacar el texto si la primera no saca nada (RTP).
+  - Las páginas se leen como UTF-8 (letras rotas en la BBC).
+  - Textos provisionales («en ampliación», «em atualização») se marcan como incompletos.
 """
 
 import json
@@ -84,6 +90,10 @@ SOLO_NOMBRE = re.compile(r"^(?:[A-ZÁÉÍÓÚÑ][a-záéíóúñü]+|de|del|la|y
 MURO_PAGO = re.compile(
     r"available only to .{0,40}subscribers|subscribe to (?:read|continue)|"
     r"solo para suscriptores|exclusivo para suscriptores|exclusivo para assinantes", re.IGNORECASE)
+PROVISIONAL = re.compile(
+    r"noticia en (ampliaci[oó]n|elaboraci[oó]n)|habr[aá] ampliaci[oó]n|"
+    r"(we are|our journalists are) working on this|[\(\[]\s*em atualiza\w+\s*[\)\]]|^\s*em atualiza\w+\s*$",
+    re.IGNORECASE | re.MULTILINE)
 MESES = {"enero": 1, "febrero": 2, "marzo": 3, "abril": 4, "mayo": 5, "junio": 6, "julio": 7,
          "agosto": 8, "septiembre": 9, "setiembre": 9, "octubre": 10, "noviembre": 11,
          "diciembre": 12}
@@ -100,6 +110,14 @@ def descargar(url):
         r = requests.get(url, headers=CABECERAS_2, timeout=30)
     r.raise_for_status()
     return r
+
+
+def html_de(r):
+    """Texto de la página leído como UTF-8 (si no lo es, como diga el servidor)."""
+    try:
+        return r.content.decode("utf-8")
+    except UnicodeDecodeError:
+        return r.text
 
 
 def clave(enlace):
@@ -150,7 +168,7 @@ def leer_rss(url):
 
 def buscar_rss_en_portada(url):
     r = descargar(url)
-    sopa = BeautifulSoup(r.text, "html.parser")
+    sopa = BeautifulSoup(html_de(r), "html.parser")
     for l in sopa.find_all("link", type=re.compile("rss|atom")):
         if l.get("href"):
             return urljoin(url, l["href"])
@@ -164,7 +182,7 @@ def parece_articulo(ruta):
 
 def leer_portada(url, patron=None):
     r = descargar(url)
-    sopa = BeautifulSoup(r.text, "html.parser")
+    sopa = BeautifulSoup(html_de(r), "html.parser")
     dominio = urlparse(url).netloc.removeprefix("www.")
     vistos, noticias = set(), []
     for a in sopa.find_all("a", href=True):
@@ -190,6 +208,26 @@ def leer_portada(url, patron=None):
 
 
 def leer_fuente(f):
+    """Como leer_principal, añadiendo la portada si el RSS falla o trae muy pocas noticias."""
+    extra = f.get("portada_extra")
+    try:
+        lista, origen = leer_principal(f)
+    except Exception:
+        if not extra:
+            raise
+        return leer_portada(extra["url"], extra.get("patron")), "portada (el RSS falló)"
+    if extra and len(lista) < extra.get("minimo", 10):
+        try:
+            mas = leer_portada(extra["url"], extra.get("patron"))
+        except Exception:  # noqa: BLE001
+            return lista, origen
+        vistos = {clave(n["enlace"]) for n in lista}
+        lista = lista + [dict(n, portada=True) for n in mas if clave(n["enlace"]) not in vistos]
+        origen = "rss + portada"
+    return lista, origen
+
+
+def leer_principal(f):
     """Devuelve (lista de noticias, de dónde se leyó)."""
     if f["tipo"] == "portada":
         return leer_portada(f["url"], f.get("patron")), "portada"
@@ -283,19 +321,31 @@ def titulo_del_articulo(html):
 
 # ---------- Texto ----------
 
-def bajar_articulo(enlace):
+def texto_por_selector(html, selector):
+    """Texto de los bloques de la página que indica «selector_texto»."""
+    sopa = BeautifulSoup(html, "html.parser")
+    for x in sopa(["script", "style"]):
+        x.decompose()
+    partes = [e.get_text(" ", strip=True) for e in sopa.select(selector)]
+    return re.sub(r"\s+", " ", " ".join(partes)).strip()
+
+
+def bajar_articulo(enlace, selector=None):
     """Devuelve (texto, estado, fecha, título) del artículo."""
     try:
         r = descargar(enlace)
     except Exception as e:  # noqa: BLE001
         return None, f"no_descargado: {type(e).__name__}: {str(e)[:150]}", None, None
     fecha, titulo = None, None
+    html = html_de(r)
     try:
-        fecha = fecha_del_articulo(r.text)
-        titulo = titulo_del_articulo(r.text)
+        fecha = fecha_del_articulo(html)
+        titulo = titulo_del_articulo(html)
     except Exception:  # noqa: BLE001
         pass
-    texto = trafilatura.extract(r.text, url=enlace, include_comments=False)
+    texto = trafilatura.extract(html, url=enlace, include_comments=False)
+    if selector and (not texto or len(texto) < TEXTO_MINIMO):
+        texto = texto_por_selector(html, selector)
     if not texto or len(texto) < TEXTO_MINIMO:
         return None, "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)", fecha, titulo
     return texto, "descargado", fecha, titulo
@@ -308,6 +358,8 @@ def marcar_texto(n):
         return
     if n["texto_estado"] == "rss" and len(texto) < TEXTO_RSS_SUFICIENTE:
         n["texto_estado"] = "rss (puede estar incompleto)"
+    if PROVISIONAL.search(texto):
+        n["texto_estado"] = "puede estar incompleto: texto provisional"
     if MURO_PAGO.search(texto[-600:]) or MURO_PAGO.search(texto[:600]):
         n["texto_estado"] = "cortado: muro de pago"
     elif len(texto) > MAX_TEXTO:
@@ -424,7 +476,8 @@ def main():
                 "texto": n["texto_rss"] or None,
                 "texto_estado": "rss" if n["texto_rss"] else None,
                 "_articulo": f.get("articulo", True),
-                "_portada": origen != "rss",
+                "_portada": n.get("portada", not origen.startswith("rss")),
+                "_selector": f.get("selector_texto"),
                 "_extra": f.get("descartar_titulos"),
                 "_video": f.get("video"),
                 "_det": det,
@@ -436,7 +489,7 @@ def main():
                  if n["_articulo"] and (len(n["texto"] or "") < TEXTO_RSS_SUFICIENTE
                                         or n["publicada"] is None)]
     with ThreadPoolExecutor(HILOS) as hilos:
-        resultados = hilos.map(lambda x: bajar_articulo(x["enlace"]), por_bajar)
+        resultados = hilos.map(lambda x: bajar_articulo(x["enlace"], x["_selector"]), por_bajar)
         for n, (texto, estado, fecha, titulo) in zip(por_bajar, resultados):
             if texto and len(texto) > len(n["texto"] or ""):
                 n["texto"], n["texto_estado"] = texto, estado
@@ -466,7 +519,7 @@ def main():
             n["texto_estado"] = "solo_video"
         if n["publicada"]:
             n["publicada"] = n["publicada"].astimezone(ZONA).isoformat(timespec="minutes")
-        del n["_articulo"], n["_portada"]
+        del n["_articulo"], n["_portada"], n["_selector"]
         guardar.append(n)
 
     for f in fuentes:
