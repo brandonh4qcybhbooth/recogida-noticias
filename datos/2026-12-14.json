@@ -332,6 +332,337 @@
     }
    },
    "noticias_nuevas": 42
+  },
+  {
+   "hora": "2026-12-14T02:00+00:00",
+   "por_fuente": {
+    "RTP": 0,
+    "BBC": 0,
+    "Al Jazeera": 2,
+    "DW": 1,
+    "NPR": 0,
+    "Euronews": 0,
+    "Politico Europe": 0,
+    "France 24": 3,
+    "EUobserver": 0,
+    "RTVE": 0,
+    "elDiario.es": 0,
+    "20minutos": 1,
+    "El Confidencial": 0,
+    "The Objective": 0,
+    "Europa Press": 0,
+    "SIC Notícias": 0,
+    "CNN Portugal": 0,
+    "Notícias ao Minuto": 1,
+    "Diário de Notícias": 4,
+    "Renascença": 2,
+    "Canarias Ahora": 0,
+    "RTVC": 0,
+    "Diario de Avisos": 0,
+    "Canarias7": 0,
+    "La Provincia": 0,
+    "El Día": 0,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "RTP",
+     "error": "ValueError: no se encontraron noticias en la portada"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 29,
+     "repetidas": 24,
+     "antiguas": 5,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-13T23:34+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 23,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-14T00:50+00:00"
+    },
+    "DW": {
+     "leidas": 141,
+     "repetidas": 24,
+     "antiguas": 116,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-14T01:51+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-13T22:28+00:00"
+    },
+    "Euronews": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-13T21:47+00:00"
+    },
+    "Politico Europe": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-13T20:01+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 21,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-14T01:14+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 5,
+     "antiguas": 15,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-13T19:00+00:00"
+    },
+    "RTVE": {
+     "leidas": 60,
+     "repetidas": 30,
+     "antiguas": 26,
+     "descartadas": 0,
+     "no_noticias": 4,
+     "sobran": 0,
+     "mas_reciente": "2026-12-13T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 108,
+     "repetidas": 84,
+     "antiguas": 23,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-13T22:38+00:00"
+    },
+    "20minutos": {
+     "leidas": 186,
+     "repetidas": 157,
+     "antiguas": 27,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-14T00:36+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 15,
+     "repetidas": 13,
+     "antiguas": 2,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-13T22:00+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-14T00:04+00:00"
+    },
+    "Europa Press": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-13T22:21+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-13T23:59+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-14T00:50+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 390,
+     "antiguas": 309,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-14T01:42+00:00"
+    },
+    "Diário de Notícias": {
+     "leidas": 15,
+     "repetidas": 11,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-14T01:31+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 23,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 93,
+     "repetidas": 40,
+     "antiguas": 52,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-13T20:38+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 29,
+     "antiguas": 19,
+     "descartadas": 0,
+     "no_noticias": 12,
+     "sobran": 0,
+     "mas_reciente": "2026-12-13T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Diario de Avisos": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-14T00:00+00:00"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 96,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 4,
+     "sobran": 0,
+     "mas_reciente": "2026-12-13T23:11+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-13T23:59+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-13T22:59+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 60,
+     "repetidas": 5,
+     "antiguas": 55,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 53,
+     "repetidas": 10,
+     "antiguas": 42,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 0,
+     "antiguas": 20,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-11T16:28+00:00"
+    }
+   },
+   "noticias_nuevas": 14
   }
  ],
  "noticias": [
@@ -838,6 +1169,174 @@
    "resumen": "¿Te sientes cansado incluso después de dormir? ¿El trabajo o tus rutinas diarias te agotan hasta el punto de no poder más? Cuidado. Puede que no sea solo cansancio acumulado. Podrías estar atravesando el síndrome de desgaste profesional o burnout.",
    "texto": null,
    "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Democrats announce Philadelphia as pick for 2028 presidential convention",
+   "enlace": "https://www.aljazeera.com/news/2026/12/14/democrats-announce-philadelphia-as-pick-for-2028-presidential-convention?traffic_source=rss",
+   "publicada": "2026-12-14T00:50+00:00",
+   "vista": "2026-12-14T02:00+00:00",
+   "resumen": "The Democratic National Committee said the 'diverse city' would represent the 'broad coalition' it hopes to build.",
+   "texto": "Democrats announce Philadelphia as pick for 2028 presidential convention\nThe Democratic National Committee said the ‘diverse city’ would represent the ‘broad coalition’ it hopes to build.\nThe Democratic National Committee (DNC) has announced that its next national convention will be held in Philadelphia, Pennsylvania, ahead of the 2028 presidential race.\nIn a statement on Sunday, DNC chair Ken Martin cited Philadelphia’s importance to United States history as the site of the signing of the Declaration of Independence in 1776 and the Constitution in 1787.\n“More than 250 years ago, the American experiment took root in this city,” Martin wrote.\n“Now, Democrats will gather just miles from Independence Hall to nominate our next president and vice president, and write the next chapter of our nation.”\nSeveral other cities were considered, including Atlanta, Georgia; Boston, Massachusetts; Chicago, Illinois; and Denver, Colorado.\nBut Philadelphia was selected after a “rigorous site selection process”, according to DNC officials.\nStill, the choice reflects a strategic decision for Democrats, who lost the state of Pennsylvania to Republican Donald Trump in the 2024 presidential race.\nPennsylvania is a key swing state, one that has the power to determine which party wins the presidency in 2028.\nAs the state with the fifth-largest population, it also ties with Illinois for the fifth-largest number of Electoral College votes, with 19 each.\nOver the past decade, the state has alternated between backing Democrats and Republicans for the presidency.\nBefore Trump’s victory in the state in 2024, Pennsylvania tilted towards Democrat Joe Biden in 2020. And in 2016, the state unexpectedly swung towards Trump, helping to deliver the Republican leader his first presidential victory.\nEach time, the race to win Pennsylvania was decided by small margins, less than 2 percentage points.\nCourting a diverse voter base\nThe DNC did not mention its 2024 election loss in Sunday’s statement. Instead, it highlighted how Pennsylvania fit into its efforts to forge a more diverse election-season calendar.\n“Our nominee will launch their general election campaign in a thriving, diverse city in a presidential battleground state reflecting the broad coalition that will power Democrats to retake the White House,” the DNC wrote.\nRoughly 10.9 percent of the state’s population is Black, and 8 percent identify as Latino or Hispanic, according to the US census.\nThose proportions are even higher in Philadelphia itself, where 38 percent of residents identify as Black and 14.9 percent as Latino or Hispanic.\nWhile those demographics have traditionally leaned towards Democrats, Trump made significant gains among both Latino and Black voters in 2024.\nThe Pew Research Center estimated that Trump had whittled down the Democratic advantage among Hispanic voters to just 3 percentage points in 2024. And while Black voters continued to heavily back Democrats in the 2024 presidential race, Trump almost doubled his support among the demographic, earning 15 percent of their votes.\nIn recent presidential election cycles, Democrats have attempted to reconfigure their primary calendar to better represent minority voters.\nFor decades, Iowa and New Hampshire had kicked off the presidential caucuses and primaries for both parties.\nBut starting with the 2024 presidential race, the DNC attempted to put South Carolina — a more populous and racially diverse state — at the top of its calendar, prompting backlash that rural areas were being pushed to the back burner.\nNew Hampshire Democrats also argued that state law required them to hold the first primary in the country. They proceeded to hold a January 2024 primary, against the wishes of the DNC.\nEarlier this year, the DNC announced it would continue into the 2028 presidential election season with South Carolina once again placed at the start of its primary calendar. The southern state would be followed by Nevada, then New Hampshire.\nBuilding on midterm momentum\nIn Sunday’s statement, the DNC also suggested it was looking to this year’s midterm elections for clues to determine its strategy in 2028.\nIn Pennsylvania, for instance, Democrats flipped four congressional districts and defended all the seats they already held. That, in turn, helped the left-wing party win control of the US Congress.\nDemocrats also flipped the Pennsylvania state Senate, giving the party a “trifecta” of power, with the governor’s mansion and both chambers of the state legislature in its grasp.\nThe DNC noted it was the first time in 33 years that Democrats had secured such a “trifecta” in Pennsylvania.\nSo far, it is unclear which Democrats might run for the presidency in 2028. One possible frontrunner, Representative Alexandria Ocasio-Cortez, announced last week she would run for the Senate in her home state of New York instead.\nDozens of other names have been floated, including outgoing California Governor Gavin Newsom, former Vice President Kamala Harris, progressive Representative Ro Khanna, Senator Jon Ossoff of Georgia and Kentucky Governor Andy Beshear.\nThe national convention generally takes place at the end of the primary season, and it serves as a platform for the party to officially unveil its nominee for the presidency.\nThe 2028 Democratic National Convention will take place over four days, from August 7 to 10, 2028, at the Xfinity Mobile Arena.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Australia remembers Bondi Beach mass shooting a year after tragedy",
+   "enlace": "https://www.aljazeera.com/news/2026/12/14/australia-remembers-bondi-beach-mass-shooting-a-year-after-tragedy?traffic_source=rss",
+   "publicada": "2026-12-14T00:38+00:00",
+   "vista": "2026-12-14T02:00+00:00",
+   "resumen": "Australians fly flags at half-mast, will hold a minute's silence nationwide and memorial service at Sydney Opera House.",
+   "texto": "Australia remembers Bondi Beach mass shooting a year after tragedy\nAustralians fly flags at half-mast, will hold a minute’s silence nationwide and memorial service at Sydney Opera House.\nFlags are flying at half-mast as Australia marks one year since the deadly attack on a Jewish festival at Bondi Beach in Sydney – the nation’s worst mass shooting in decades.\nA minute’s silence will be held nationwide at 6:42pm local time (07:42 GMT) on Monday – the moment the first shots rang out.\nThe commemoration will end with a memorial service at the Sydney Opera House on Monday night.\nFifteen people were killed on December 14, 2025, including Holocaust survivors and 10-year-old Matilda Bee Britvan, the youngest victim. Dozens more were injured.\nAn elderly woman became the 16th victim last month, dying from complications linked to her wounds.\nThe alleged gunmen – father and son Sajid and Naveed Akram – who police said were inspired by the ISIL (ISIS) armed group, are accused of opening fire on Jewish families celebrating the first day of Hanukkah on the iconic Sydney beach.\nIndian-born Sajid Akram, 50, was fatally shot by police at the scene.\nHis 25-year-old Australian-born son, Naveed, survived his injuries and remains in custody facing nearly 80 charges, including terrorism and murder.\n‘Much more to do’\nThe Bondi shooting has challenged Australia’s image as a success story of tolerance and multiculturalism.\nIt also prompted the ruling Labor Party to crack down on gun ownership and introduce new laws allowing the government to ban extremist political groups, some of which have been criticised by civil liberties groups who said the laws conflated pro-Palestinian protest with anti-Semitism.\n“An attack on Jewish Australians is an attack on all Australians and our values,” Prime Minister Anthony Albanese said in a prerecorded video message broadcast on Monday. He is in Miami for the G20 leaders’ summit.\n“We know we have much more to do, and we will take more action when we receive the Royal Commission into Antisemitism and Social Cohesion on the 18th of December.”\nThe interim report, tabled in parliament in April and published on the Royal Commission’s website, contained 14 recommendations focused on strengthening counterterrorism responses.\nLifesavers pay tribute to victims\nHundreds of surf lifesavers, who are credited with rescuing dozens of people in the immediate aftermath of the shooting, gathered on Bondi Beach in a moment of unity at dawn on Monday.\nThey embraced and stood arm in arm before taking to the sea, oars raised in tribute to those who lost their lives a year ago.\n“We say that no one died alone that night,” Bondi Surf Bathers Life Saving Club president Liz Webb told The Associated Press news agency. “Everybody had a lifesaver by their side.”\nJewish leaders hailed those who intervened in the attack as representing the real Australia. Among them was Syria-born fruit seller Ahmed al-Ahmed, who rushed to tackle one of the gunmen and wrestled a gun from the attacker. The Sydney resident received Australia’s highest civilian bravery award last month.\n“If we saw the worst of Australia on that fateful day a year ago, we have subsequently seen the best of Australia,” said Rabbi Yossi Friedman, a Bondi local who lost his friends Rabbi Eli Schlanger and Rabbi Yaakov Levitan in the shooting.\nBut, he said, “We don’t want a permanent situation where you have to have police officers with rifles and higher walls and more bollards.”\nFollowing the October 7, 2023, Hamas attack on Israel and Israel’s retaliatory war on Gaza, Australian Jews told leaders that they feared simmering anti-Semitic hatred, visible in a spate of firebombings and vandalism against Jewish schools, synagogues and businesses, would ignite into something even worse.\nMany of the country’s 117,000 Jews said they fear it will happen again.\n“There’s still an element of disbelief,” Alex Ryvchin of the Executive Council of Australian Jewry said. “In our hearts you still can’t quite believe it happened.”\nThe Executive Council of Australian Jewry recorded 2,062 anti-Jewish incidents between October 1, 2023, and September 30, 2024 – a 316 percent increase over the previous 12 months.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "DW",
+   "bloque": "Internacional / Europa",
+   "bloque_principal": "Internacional",
+   "titulo": "World leaders prepare for G20 summit in Miami",
+   "enlace": "https://www.dw.com/en/world-leaders-prepare-for-g20-summit-in-miami/live-80214236?maca=en-rss-en-all-1573-rdf",
+   "publicada": "2026-12-14T01:51+00:00",
+   "vista": "2026-12-14T02:00+00:00",
+   "resumen": "US President Donald Trump is hosting world leaders for the G20 summit in Miami. The agenda is to steer it as economic summit, but the wars in Iran and Ukraine and trade tensions are likely to dominate the talks.",
+   "texto": "World leaders prepare for G20 summit in Miami\nPublished December 14, 2026last updated December 14, 2026\nWhat you need to know\n- World leaders have arrived in Miami for the two-day G20 summit hosted by US President Donald Trump at his private golf resort\n- Trump is set to meet Chinese President Xi Jinping for a private dinner on Tuesday, with trade talks high on the agenda\n- Xi Jinping met with European Union chiefs ahead of the G20 summit on Sunday, according to Xinhua news agency\n- The summit has been billed as one with sights on economic issues, but the wars in Ukraine and Iran loom over the summit\n- Russia's President Vladimir Putin declined attendance but is expected to join the summit virtually; Ukraine wasn't invited\nFollow the latest developments, reactions and key moments from the G20 summit in Florida here:\nUK's Andy Burnham vows to confront Putin over Ukraine at G20\nBritish Prime Minister Andy Burnham has promised to call out Russian President Vladimir Putin over the war in Ukraine, if the Russian leader joins the G20 summit in Miami by video link.\nPutin has declined to attend in person, but US President Donald Trump said he would participate remotely.\n\"The right thing to do is stay in the room and unequivocally call out Russia's illegal invasion of Ukraine, and to call for an immediate ceasefire,\" Burnham told reporters on his way to Miami.\nThe British leader said confronting Putin directly would be more effective than walking out in protest. He also said Putin would not be invited to next year's G20 summit in Manchester, when Britain takes over the rotating presidency of the G20.\nUkrainian President Volodymyr Zelenskyy has not been invited to the Miami summit, despite the war being a key topic of discussion.\nGerman Chancellor Merz arrives in Miami for G20 summit\nGerman Chancellor Friedrich Merz has arrived in Miami for the G20 summit, accompanied by his wife Charlotte, and Finance Minister Lars Klingbeil.\nAhead of the two-day summit, Merz is scheduled to meet with Chinese President Xi Jinping on Sunday evening, following talks with Indian Prime Minister Narendra Modi.\nThe chancellor also plans bilateral meetings with Turkish President Recep Tayyip Erdogan and Canadian Prime Minister Mark Carney on the sidelines of the summit.\nWhile US President Donald Trump has focused the summit's agenda exclusively on economic issues, Merz intends to raise the war in Ukraine.\nTrump to host Xi for private dinner after G20 summit: What to know\nUS President Donald Trump is set to host Chinese President Xi Jinping for a private dinner on Tuesday evening, following the G20 summit in Miami.\nThe meeting will be their fourth this year and comes as the world's two largest economies seek to maintain a fragile trade truce. The current agreement expires on January 10, with Trump hoping to secure an extension.\nThe two countries remain at odds over tariffs and China's exports of rare earth minerals, which are crucial for industries ranging from electric vehicles to defense technology.\nBut the White House has played down expectations of a major breakthrough. Officials described the dinner as an opportunity to review the current state of US-China trade relations, saying no major announcements were expected.\nWhat to expect from this year's G20 leaders' summit\nTrade tensions between the United States and China are expected to take center stage at the G20 summit.\nAll eyes will be on US President Donald Trump's private dinner with Chinese President Xi Jinping on Tuesday. The two leaders are expected to discuss extending a trade truce that expires on January 10.\nTrump could also finalize trade agreements with countries including Vietnam and India.\nThe war in Ukraine will also be on the agenda. Russian President Vladimir Putin is expected to join the summit remotely, while Ukrainian President Volodymyr Zelenskyy was not invited. Despite recent diplomatic efforts, a major breakthrough toward ending the war appears unlikely.\nAnother key topic is artificial intelligence. Leaders are expected to discuss the growing threat of AI-powered cyberattacks and ways to strengthen international cooperation.\nThe summit also comes amid tensions over the war in Iran, adding to the diplomatic challenges facing world leaders in Miami.\nWelcome to our G20 live blog!\nWorld leaders are arriving in Miami, Florida, for this year's G20 summit, hosted by US President Donald Trump.\nThe two-day meeting kicks off on Monday at Trump's National Doral golf resort, with leaders from the world's major economies gathering amid growing geopolitical tensions.\nWe have reporters on the ground and we're going to be following diplomatic meetings and developments as they unfold.\nStay with us for the latest updates.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "France 24",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "EU leaders press Xi for ‘tangible and lasting’ trade results ahead of G20 summit",
+   "enlace": "https://www.france24.com/en/americas/20261214-eu-xi-trade-g20-summit",
+   "publicada": "2026-12-14T01:14+00:00",
+   "vista": "2026-12-14T02:00+00:00",
+   "resumen": "European Union leaders Ursula von der Leyen and Antonio Costa called for “tangible and lasting results” on trade issues during talks with Chinese President Xi Jinping on Sunday ahead of the US-hosted G20 summit in Miami. The meeting came amid a fragile trade truce between Brussels and Beijing.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/americas/20261214-eu-xi-trade-g20-summit"
+  },
+  {
+   "fuente": "France 24",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Democratic socialist Nithya Raman becomes Los Angeles mayor ahead of 2028 Olympics",
+   "enlace": "https://www.france24.com/en/americas/20261214-democratic-socialist-nithya-raman-los-angeles-mayor",
+   "publicada": "2026-12-14T00:34+00:00",
+   "vista": "2026-12-14T02:00+00:00",
+   "resumen": "Nithya Raman was sworn in on Sunday as the 44th mayor of Los Angeles, becoming the first democratic socialist to lead the city. The India-born former city council member, who defeated fellow Democrat and incumbent Mayor Karen Bass, faces mounting pressure to tackle homelessness and repair streets before the 2028 Olympics.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/americas/20261214-democratic-socialist-nithya-raman-los-angeles-mayor"
+  },
+  {
+   "fuente": "France 24",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Trump urges ‘respect’ for Putin as UK vows to confront Russian leader at G20",
+   "enlace": "https://www.france24.com/en/americas/20261214-trump-calls-for-respect-for-putin-as-uk-vows-to-confront-russian-leader-at-g20",
+   "publicada": "2026-12-14T00:20+00:00",
+   "vista": "2026-12-14T02:00+00:00",
+   "resumen": "US President Donald Trump said on Sunday he expected world leaders to be “respectful” when Russian President Vladimir Putin joins the G20 summit by video link. British Prime Minister Andy Burnham had vowed to “call out” Putin over the war in Ukraine. Trump is hosting the summit near Miami, Florida.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/americas/20261214-trump-calls-for-respect-for-putin-as-uk-vows-to-confront-russian-le"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "'GH VIP 9' zanja los rumores de cierre y anuncia una sorpresa para Tres Cantos: \"¡Alguien famoso llega a la casa!\"",
+   "enlace": "https://www.20minutos.es/television/gh-vip-9-zanja-los-rumores-cierre-anuncia-una-sorpresa-para-tres-cantos-alguien-famoso-llega-casa_7072924_0.html",
+   "publicada": "2026-12-14T00:36+00:00",
+   "vista": "2026-12-14T02:00+00:00",
+   "resumen": "Un concursante entrará casi un mes después del arranque, sustituirá a Paloma González y llegará conociendo todas las tramas de la casa.",
+   "texto": "'GH VIP 9' zanja los rumores de cierre y anuncia una sorpresa para Tres Cantos: \"¡Alguien famoso llega a la casa!\"\nBasado en hechos observados y verificados directamente por nuestros periodistas o por fuentes informadas.\nElígenos como tu fuente preferida en Google.\nUn concursante entrará casi un mes después del arranque, sustituirá a Paloma González y llegará conociendo todas las tramas de la casa.\nLos rumores de cancelación llevaban días rodando por las redes cuando Telecinco respondió sin nombrarlos: con un concursante nuevo. La respuesta llegó en la Noche de confesiones de GH VIP, de la mano de Ion Aramendi.\nEl presentador leyó un comunicado de la dirección del concurso en nombre del Súper, con el que el programa salió al paso de las especulaciones. Antes de hacerlo, avisó a la audiencia: \"¿Queréis Gran Hermano? ¡Tenéis más Gran Hermano!\". El mensaje anticipaba un giro en la convivencia de la casa.\nEl anuncio resonó en el plató. \"¡Alguien famoso llega a la casa!\", se oyó cuando se confirmó la novedad. Los concursantes son ahora 11, pero dejarán de serlo en breve, porque el recién llegado ocupará el hueco de Paloma González, que abandonó el programa de forma voluntaria.\nDe su identidad, de momento, no hay nada confirmado y el programa guarda el misterio. Aramendi solo dejó una pista: \"Alguien famoso, alguien que os encanta y que conocéis muy bien\", avanzó, sin dar más datos sobre el perfil del fichaje.\nEmpezará de cero casi un mes después de iniciada la edición, pero con ventaja: entrará conociendo movimientos, tramas y estrategias de los actuales habitantes. El resto de detalles llegará en la siguiente gala, donde Jorge Javier Vázquez ampliará la información.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Líderes da UE pedem a Xi Jinping maior abertura do mercado chinês",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3098990/lideres-da-ue-pedem-a-xi-jinping-maior-abertura-do-mercado-chines#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-14T01:42+00:00",
+   "vista": "2026-12-14T02:00+00:00",
+   "resumen": "",
+   "texto": "O Presidente chinês, Xi Jinping, reuniu-se no domingo, antes da cimeira do G20 em Miami, com os líderes da União Europeia (UE), que apelaram a uma melhoria \"tangível\" das relações comerciais. O encontro, que contou com a participação da presidente da Comissão Europeia, Ursula von der Leyen, e do presidente do Conselho Europeu, António Costa, realizou-se na Florida, na véspera da abertura oficial da cimeira. As fortes tensões entre a UE e Pequim estiveram este ano à beira de se transformar numa guerra comercial aberta, até à trégua negociada em outubro. No centro do problema está, para a UE, o elevado défice comercial com a China, que desde o ano passado ronda os mil milhões de euros por dia. Os responsáveis europeus sublinharam, junto do líder chinês, a \"necessidade urgente\" de alcançar \"resultados tangíveis e duradouros, nomeadamente em matéria de acesso ao mercado, igualdade de condições de concorrência e fiabilidade das cadeias de abastecimento\", segundo um comunicado. Os dirigentes europeus pediram ainda a Xi Jinping que \"apoie uma via credível para a paz\" na Ucrânia. A televisão estatal chinesa CCTV noticiou igualmente um encontro entre o Presidente chinês e o chanceler alemão, Friedrich Merz. Leia Também: China confirma viagem de Xi Jinping a Miami na próxima semana",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Diário de Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Reserva estratégica",
+   "enlace": "https://www.dn.pt/opiniao-dn/reserva-estratgica",
+   "publicada": "2026-12-14T01:31+00:00",
+   "vista": "2026-12-14T02:00+00:00",
+   "resumen": "",
+   "texto": "Há poucas semanas, dezenas de milhares de antigos militares britânicos receberam uma carta assinada pelo chefe do ramo em que serviram. Não era uma convocatória, mas um lembrete: continuavam a integrar a Reserva Estratégica do Reino Unido e deviam manter os contactos actualizados. Londres quis que cada um soubesse que pode vir a ser chamado. Não se trata dos voluntários que treinam ao fim-de-semana, mas de antigos militares profissionais que conservam a obrigação legal de regressar em caso de crise grave: os oficiais, por toda a vida; os praças e sargentos, até aos 55 anos e por um período após a saída que pode chegar aos 18. São cerca de 95 mil. A Armed Forces Bill , em discussão em Westminster, propõe elevar esse limite para os 65 anos e baixar o patamar legal: deixará de ser necessário aguardar uma emergência nacional ou um ataque, bastando a preparação para a guerra. A Rússia não tem hoje condições para uma guerra convencional contra a Europa e levará anos a recuperá-las. Faz, entretanto, uma guerra híbrida que sobe a temperatura aos poucos para nos habituar. Usemo-la como vacina. Uma reserva não se improvisa no dia da crise: ou existe antes, com nomes, moradas, competências e regras conhecidas, ou não existe. Os britânicos descobriram algo menos vistoso e mais importante: o Ministério da Defesa não tinha contactos actualizados de dezenas de milhares de reservistas e recorre agora ao fisco para os localizar. A carta não é propaganda, é inventário. Antes de mobilizar, é preciso saber quem se pode mobilizar e onde está. E Portugal? Aqui a palavra presta-se a equívocos, porque a “reserva” dos militares de carreira é outra figura. O equivalente à reserva britânica está na Lei do Serviço Militar . A de 1987, do tempo do serviço obrigatório, previa ainda uma Reserva Territorial para quem nunca servira. A de 1999 simplificou: uma Reserva de Recrutamento, dos 18 aos 35 anos, e uma Reserva de Disponibilidade, que deixa os ex-militares convocáveis durante seis anos. Em 2020, um despacho ministerial deu um ano a um grupo de trabalho para propor a sua regulamentação. Seis anos depois, temos o conceito, mas falta o mecanismo. O Brasil chama todos os anos os militares que saíram nos últimos cinco anos a actualizar os seus dados. O problema não é apenas jurídico; é de informação. Para convocar alguém é preciso encontrá-lo, e as Forças Armadas não têm acesso a bases de dados actualizadas, como as da Segurança Social ou da Autoridade Tributária. O Estado sabe sempre onde estamos quando nos quer cobrar, mas não quando precisa de nós. Resolvê-lo não exige nenhuma revolução, apenas um protocolo de interoperabilidade com as devidas garantias de protecção de dados. Há ainda um terceiro problema: as pessoas não sabem. Quantos dos que serviram em regime de contrato nos últimos seis anos sabem que estão na Reserva de Disponibilidade? Um dever que ninguém conhece não é um dever, é uma ficção legal. A carta britânica é, antes de mais, um acto de cidadania. Num país em que, em Março, o Exército tinha pouco mais de metade das praças autorizadas, a questão não é académica. A reserva responde à quantidade, quando é preciso crescer depressa; não resolve a captação de engenheiros, operadores de drones e especialistas em ciberdefesa, que exige um programa próprio, a que voltarei. Mas operacionalizar o que já está na lei é barato: regulamentar as reservas, dar às Forças Armadas acesso aos dados de que precisam e explicar a cada cidadão as suas obrigações. O exemplo do nosso aliado mais antigo nem sequer exige grande investimento, apenas vontade de fazer a parte aborrecida do trabalho. A reserva estratégica de um país não está nos paióis. Está nas pessoas que um dia vestiram a farda e num Estado que saiba onde encontrá-las. Escreve sem aplicação do Acordo Ortográfico",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diário de Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "As lições da História sobre como se perdeu a paz em 1914",
+   "enlace": "https://www.dn.pt/opiniao-dn/as-lies-da-histria-sobre-como-se-perdeu-a-paz-em-1914",
+   "publicada": "2026-12-14T01:22+00:00",
+   "vista": "2026-12-14T02:00+00:00",
+   "resumen": "",
+   "texto": "No início de 1914, poucos europeus imaginavam que, antes do fim do verão, estariam envolvidos numa guerra que destruiria quatro impérios e transformaria o mundo. A Europa vivia um período de extraordinário progresso científico, tecnológico e económico e a interdependência comercial entre as grandes potências parecia ser uma garantia de paz. O assassinato do arquiduque Francisco Fernando, em Sarajevo, não explica sozinho a Primeira Guerra Mundial. Cada governo defendia os seus interesses e a engrenagem das alianças e dos planos de mobilização militar tornou a escalada cada vez mais difícil de travar. As decisões cabiam a círculos restritos, sujeitos a um escrutínio limitado, que falharam na avaliação das consequências das suas escolhas. A Europa de 2026 é muito diferente, mas algumas circunstâncias que antecederam a 1.ª Guerra merecem atenção. Temos uma guerra no continente, uma corrida ao armamento, incerteza quanto à solidez das alianças e nacionalismos que voltam a condicionar as relações entre Estados. Vladimir Putin contesta a ordem de segurança europeia construída depois da Guerra Fria. Donald Trump questiona compromissos transatlânticos que os europeus davam por adquiridos e privilegia a negociação direta entre grandes potências. E os europeus têm dificuldade em decidir sobre a própria segurança. A pedido do governo cessante espanhol, António Costa adiou para janeiro as negociações do Conselho Europeu sobre o próximo Orçamento da União. Em janeiro, Espanha poderá ter um governo com a participação do Vox. A 6 de dezembro, em Roma, Marine Le Pen defendeu uma aliança entre as três nações latinas e mediterrânicas, Itália, França e Espanha, para dar uma nova orientação à União Europeia. Uma vitória da extrema-direita nas presidenciais francesas permitir-lhe-ia tentar concretizar o seu projeto de uma Europa das nações. Na Alemanha, a AfD conquistou a chefia do governo da Saxónia-Anhalt, o primeiro governo regional liderado pela extrema-direita desde 1945. Estes partidos não têm posições idênticas sobre a Rússia, a Ucrânia ou a NATO. Mas a alteração dos equilíbrios nacionais poderá afetar a capacidade dos europeus para decidirem em conjunto, quando mais precisam dela. Temos instrumentos que os nossos antepassados não tinham. A União Europeia foi construída para substituir a rivalidade entre Estados pela negociação permanente. A NATO oferece um quadro de defesa coletiva. E as democracias dispõem de mecanismos de escrutínio das decisões de quem governa. A lição de 1914 não é que as alianças sejam perigosas. A sua rigidez pode limitar a margem de decisão política, tal como a sua fragilidade pode levar um adversário a subestimar a determinação dos aliados. Em ambos os casos, o risco é o erro de cálculo. É aí que reside o paralelo com 1914. Precisamos de alianças suficientemente credíveis para dissuadir uma agressão e de instituições capazes de preservar a margem de decisão política necessária para evitar uma escalada. A credibilidade dissuade e a deliberação ajuda a evitar o erro. O risco é voltarmos a tomar decisões que, isoladamente, parecem razoáveis mas que, no conjunto, nos aproximam de um futuro que não desejamos. Os dirigentes europeus de 1914 desperdiçaram as oportunidades que tiveram para evitar a guerra. Nós temos a vantagem de conhecer a sua história. Resta saber se aprendemos com ela. Professor convidado UCP/UNL/UÉ ============2024 - OPINIÃO - Corpo",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diário de Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "David contra Golias… com um Davide pelo meio!",
+   "enlace": "https://www.dn.pt/opiniao-dn/david-contra-golias-com-um-davide-pelo-meio",
+   "publicada": "2026-12-14T01:09+00:00",
+   "vista": "2026-12-14T02:00+00:00",
+   "resumen": "",
+   "texto": "Na quarta-feira, no Estádio José Alvalade, o jogo entre os lisboetas Sporting e Atlético, para a Taça de Portugal, em futebol, será uma espécie de David contra Golias. E, nesta competição, os Golias podem cair – que o diga o FC Porto, que não se esquece, de certeza absoluta, de uma visita do Atlético ao Estádio do Dragão, onde foi ganhar por 1-0, com um golo do avançado brasileiro Davide. Sim, Davide, também com “e” no fim... Na próxima quarta-feira, de um lado estará um dos maiores clubes do mundo, da principal Liga portuguesa. Do outro, um emblema também carregado de história e carisma, que disputa atualmente a Liga 3. Sou sportinguista assumido, mas tenho seis costelas e meia do Atlético. A minha passagem pela presidência da Junta de Freguesia de Alcântara, durante 12 anos, permitiu-me conhecer melhor as gentes daquele maravilhoso bairro, a sua história e os seus clubes. E foi nesse percurso que aprendi a gostar verdadeiramente do emblema da Tapadinha. Um clube que chegou a disputar a 1.ª Divisão até finais dos anos 70, que conheceu depois um longo e doloroso declínio, passou pelos campeonatos distritais e andou, durante demasiado tempo, nas ruas da amargura. Mas não desistiu. Nos últimos anos, com raça e persistência, começou a dar sinais de retoma, com a liderança de Ricardo Delgado. Mais tarde chegou Gifford Miller e foi constituída uma SAD para comandar apenas o futebol profissional. O investidor americano passou por Alcântara, apaixonou-se pelo bairro e pelo emblema (como eu o percebo...) e decidiu abraçar um projeto ambicioso: devolver o Atlético aos principais palcos do futebol português. É uma aposta que merece ser acompanhada e apoiada – Ricardo Delgado, por seu turno, continua a fazer um excelente trabalho no clube. E, já agora, importa dizê-lo: o Atlético merece outro apoio das entidades públicas. A Tapadinha é um património desportivo e afetivo de Alcântara e de Lisboa. As suas instalações precisam de melhores condições, de manutenção e de investimento. As entidades públicas não podem ficar à margem deste desafio. Devem ter um papel mais ativo na preservação e valorização de um clube com tanta história. Quanto ao jogo, para meu bem, não estarei em Portugal nesse dia, fico dispensado de enfrentar uma decisão particularmente complicada: onde me sentaria? No lado do anfitrião, entre os sportinguistas, ou no meio dos meus amigos alcantarenses, a puxar pelo Atlético? Ufa! Ainda bem que não estou cá... Mas estarei atento, naturalmente, ao decorrer do jogo ou através da transmissão televisiva ou através de uma qualquer aplicação onde consiga ir sabendo o resultado. E tenho uma certeza: ganhe quem ganhar, vou deitar-me com um sorriso no rosto. Desejo que seja um grande jogo, que a festa da Taça esteja à altura da ocasião e, como costuma dizer-se, que vença o melhor, com a certeza de que se o Sporting facilitar... Bom, não vou fazer contas de cabeça, nem sofrer por antecipação. Os treinadores e jogadores que resolvam. Eu, desta vez, vejo de longe, com o coração dividido e a certeza de que, aconteça o que acontecer, Lisboa sai a ganhar.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diário de Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Presos dentro da prisão",
+   "enlace": "https://www.dn.pt/opiniao-dn/presos-dentro-da-priso",
+   "publicada": "2026-12-14T00:59+00:00",
+   "vista": "2026-12-14T02:00+00:00",
+   "resumen": "",
+   "texto": "Imagine passar 22 horas por dia fechado numa cela. Um espaço reduzido, partilhado com várias pessoas, sem privacidade e onde o ruído, a tensão e a ausência de espaço pessoal se tornam parte do quotidiano. Imagine repetir esta experiência durante dias, semanas. Sem saber quando poderá voltar a receber uma visita, participar numa atividade, receber assistência espiritual ou retomar o acompanhamento psicológico. Esta é a realidade que muitos reclusos enfrentam atualmente, na sequência da greve dos guardas prisionais. Importa começar por reconhecer, de forma clara, a legitimidade desta greve. Os guardas prisionais desempenham funções exigentes, num contexto de elevada responsabilidade, desgaste e risco. Têm direito a condições de trabalho dignas, segurança, reconhecimento profissional e remuneração adequada. Defender estes direitos é também defender um sistema prisional mais justo e funcional. Mas existe um outro lado desta realidade que não podemos ignorar. A privação da liberdade constitui, por si só, uma pena. Não deveria traduzir-se numa privação adicional de condições básicas de dignidade, saúde e bem-estar psicológico. O confinamento prolongado em espaços reduzidos, sobretudo quando partilhados por várias pessoas, pode intensificar sentimentos de ansiedade, irritabilidade, desesperança e perda de controlo. A ausência de rotinas, de atividade física, de estímulos e de contacto com o exterior agrava vulnerabilidades psicológicas preexistentes e pode aumentar a conflitualidade. A interrupção das visitas familiares representa outra dimensão particularmente preocupante. Para muitas pessoas privadas da liberdade, estes encontros constituem uma das poucas oportunidades de preservar vínculos afetivos, manter um sentido de pertença e alimentar a esperança de um futuro diferente. São também fundamentais para os filhos, pais, companheiros e outros familiares que permanecem do lado de fora dos muros. Também a interrupção de consultas de acompanhamento psicoterapêutico que são asseguradas por profissionais externos merece especial atenção. A continuidade da intervenção psicológica não é um privilégio. É uma necessidade de saúde mental, particularmente relevante numa população onde existem múltiplas situações de sofrimento psicológico e vulnerabilidade emocional. Interromper estes processos pode comprometer progressos alcançados e dificultar a gestão de situações de crise. E tudo isto acontece em plena época natalícia. Um período simbolicamente associado à família, à proximidade e ao reencontro, mas que, para quem está privado da liberdade, pode acentuar sentimentos de solidão, saudade e exclusão. Não se trata de colocar os direitos dos guardas prisionais contra os direitos dos reclusos. Nem de esquecer as vítimas dos crimes ou desvalorizar a responsabilidade de quem os cometeu. Trata-se de reconhecer que a dignidade humana não é um prémio atribuído a quem cumpre as regras. É um direito que não desaparece com uma condenação. Cabe ao Estado encontrar respostas que respeitem os direitos laborais dos profissionais e assegurem condições mínimas de humanidade às pessoas privadas da liberdade. Porque uma sociedade também se avalia pela forma como trata aqueles que estão atrás das grades.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Protesto em Lisboa: cinco manifestantes identificados e processo segue para o Ministério Público",
+   "enlace": "https://rr.pt/noticia/pais/2026/12/14/protesto-em-lisboa-cinco-manifestantes-identificados-e-processo-segue-para-o-ministerio-publico/497412/?utm_medium=rss",
+   "publicada": "2026-12-14T00:23+00:00",
+   "vista": "2026-12-14T02:00+00:00",
+   "resumen": "Alguns manifestantes invadiram a zona interditada e a polícia interveio.",
+   "texto": "Protesto em Lisboa: cinco manifestantes identificados e processo segue para o Ministério Público\n14 dez, 2026 - 00:23 • Olímpia Mairos , com Cristina Nascimento\nAlguns manifestantes invadiram a zona interditada e a polícia interveio.\nOs cinco manifestantes que tinham sido retidos pela PSP na Praça do Município, em Lisboa, não foram detidos nem vão ser presentes a tribunal. Foram apenas identificados, confirmou à RTP o comandante da operação policial.\nSegundo o comissário Dinarte Diniz, foram feitas cinco identificações e levantado um auto de contraordenação a uma manifestante por ocultação da cara.\nEm declarações à RTP, o responsável explicou que os cinco manifestantes saíram em liberdade, depois de terem estado retidos junto dos agentes policiais. As identificações seguem agora os respetivos trâmites legais, podendo os manifestantes vir a ser chamados a prestar declarações.\nA infração por ocultação da cara foi registada como contraordenação.\nO incidente ocorreu por volta da meia-noite, quando os ânimos começaram a exaltar-se e várias dezenas de manifestantes tentaram derrubar as baias que delimitavam o perímetro de segurança.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\nDurante os momentos de maior tensão, foi lançado um petardo e rebentaram engenhos de fumo.\nOs manifestantes responderam com palavras de ordem, entre as quais \"Cheira a ditadura\", e exigiram a libertação das pessoas detidas.\nNo local permanecem vários elementos das equipas de intervenção rápida da PSP e da Polícia Municipal, que acompanham a situação.\nEsta tarde, Fabian Figueiredo do BE anunciou que vai apresentar uma queixa contra o presidente da Câmara de Lisboa, Carlos Moedas, ao Presidente da Assembleia da República , por alegadamente ter dado ordens para impedir o acesso à Praça do Município, em Lisboa.\n\"Deu ordens expressas à polícia para não deixar passar um deputado, um vereador e também advogadas. Isto é gravíssimo\", declarou o deputado do Bloco de Esquerda à Renascença.\nTambém Catarina Martins contestou as restrições de acesso à praça, classificando como \"ilegal\" a instrução que atribui a Carlos Moedas. A eurodeputada criticou o facto de ter sido permitida a circulação de turistas com destino a um hotel, enquanto cidadãos, jornalistas e advogados estavam impedidos de passar.\n\"Cada vez que algum de nós aceita uma ordem discricionária que limita, por exemplo, a liberdade de imprensa ou a liberdade dos eleitos, estamos a aceitar que se instale o autoritarismo no nosso país\", afirmou.\nCatarina Martins contestou ainda a manutenção das baias de segurança e comprometeu-se a questionar o cumprimento do Estado de direito democrático.\n[notícia atualizada às 1h05 de 14 de dezembro de 2026]\n- Noticiário das 1h\n- 14 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Problema técnico suspende resgate dos corpos e da avioneta que caiu na Galiza",
+   "enlace": "https://rr.pt/noticia/mundo/2026/12/14/problema-tecnico-suspende-resgate-dos-corpos-e-da-avioneta-que-caiu-na-galiza/497411/?utm_medium=rss",
+   "publicada": "2026-12-14T00:14+00:00",
+   "vista": "2026-12-14T02:00+00:00",
+   "resumen": "As operações serão retomadas esta segunda-feira às 9h00 locais.",
+   "texto": "Problema técnico suspende resgate dos corpos e da avioneta que caiu na Galiza\n14 dez, 2026 - 00:14 • Lusa\nAs operações serão retomadas esta segunda-feira às 9h00 locais.\nAs operações de resgate da avioneta que caiu ao largo da Galiza, em Espanha, e dos corpos dos três ocupantes foram suspensas devido a um problema técnico, informou a Guardia Civil.\n\"Um problema técnico está a impedir a continuação dos trabalhos durante a noite\", indicou a Guardia Civil num comunicado divulgado pela meia-noite local (23h00 em Lisboa).\nNa mesma nota é especificado que as operações serão retomadas na segunda-feira às 9h00 locais, sem especificar mais pormenores sobre o problema técnico.\nAs correntes marítimas e a profundidade a que a aeronave se encontra, a mais de 70 metros, dificultaram as buscas ao longo do dia.\nO avião acidentado, um modelo Tecnam com matrícula espanhola, descolou no passado domingo, 6 de dezembro, da cidade da Maia, no distrito do Porto, com um tripulante e dois passageiros, todos cidadãos portugueses, segundo confirmou o governo português.\nO Gabinete de Prevenção e Investigação de Acidentes com Aeronaves e Acidentes Ferroviários (GPIAAF) está a participar nas operações de recuperação da aeronave, disse hoje à Lusa fonte da instituição.\nA presença do GPIAAF acontece através de dois investigadores, sendo que um está desde sábado no local, a trabalhar, e o segundo foi hoje, acrescentou a fonte.\nAinda segundo a mesma fonte, os investigadores irão \"acompanhar os trabalhos de recolha da aeronave e dar sequência à investigação liderada pela autoridade de investigação espanhola\".\nA participação do GPIAAF acontece por direito próprio enquanto representantes do Estado Português acreditados junto da investigação e coordenada com a autoridade espanhola que lidera a investigação de segurança operacional, explicou.\n- Noticiário das 1h\n- 14 dez, 2026",
+   "texto_estado": "descargado"
   }
  ]
 }
