@@ -1,0 +1,843 @@
+{
+ "fecha": "2026-12-14",
+ "zona_horaria": "Atlantic/Canary",
+ "recogidas": [
+  {
+   "hora": "2026-12-14T00:59+00:00",
+   "por_fuente": {
+    "RTP": 0,
+    "BBC": 0,
+    "Al Jazeera": 5,
+    "DW": 0,
+    "NPR": 0,
+    "Euronews": 0,
+    "Politico Europe": 0,
+    "France 24": 0,
+    "EUobserver": 0,
+    "RTVE": 1,
+    "elDiario.es": 0,
+    "20minutos": 0,
+    "El Confidencial": 0,
+    "The Objective": 1,
+    "Europa Press": 0,
+    "SIC Notícias": 1,
+    "CNN Portugal": 8,
+    "Notícias ao Minuto": 2,
+    "Diário de Notícias": 7,
+    "Renascença": 6,
+    "Canarias Ahora": 0,
+    "RTVC": 0,
+    "Diario de Avisos": 9,
+    "Canarias7": 1,
+    "La Provincia": 1,
+    "El Día": 0,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "RTP",
+     "error": "ValueError: no se encontraron noticias en la portada"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 29,
+     "repetidas": 24,
+     "antiguas": 5,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-13T23:34+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-14T00:23+00:00"
+    },
+    "DW": {
+     "leidas": 141,
+     "repetidas": 25,
+     "antiguas": 116,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-13T23:29+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-13T22:28+00:00"
+    },
+    "Euronews": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-13T21:47+00:00"
+    },
+    "Politico Europe": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-13T20:01+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-13T21:07+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 5,
+     "antiguas": 15,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-13T19:00+00:00"
+    },
+    "RTVE": {
+     "leidas": 60,
+     "repetidas": 29,
+     "antiguas": 26,
+     "descartadas": 0,
+     "no_noticias": 4,
+     "sobran": 0,
+     "mas_reciente": "2026-12-13T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 108,
+     "repetidas": 84,
+     "antiguas": 23,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-13T22:38+00:00"
+    },
+    "20minutos": {
+     "leidas": 186,
+     "repetidas": 158,
+     "antiguas": 27,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-13T22:47+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 15,
+     "repetidas": 13,
+     "antiguas": 2,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-13T22:00+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 19,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-14T00:04+00:00"
+    },
+    "Europa Press": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-13T22:21+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 9,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-13T23:59+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 42,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-14T00:50+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 388,
+     "antiguas": 310,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-14T00:02+00:00"
+    },
+    "Diário de Notícias": {
+     "leidas": 13,
+     "repetidas": 6,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-14T00:52+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 19,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 93,
+     "repetidas": 40,
+     "antiguas": 52,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-13T20:38+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 29,
+     "antiguas": 19,
+     "descartadas": 0,
+     "no_noticias": 12,
+     "sobran": 0,
+     "mas_reciente": "2026-12-13T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Diario de Avisos": {
+     "leidas": 20,
+     "repetidas": 11,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-14T00:00+00:00"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 95,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 4,
+     "sobran": 0,
+     "mas_reciente": "2026-12-13T23:11+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 19,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-13T23:59+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-13T22:59+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 60,
+     "repetidas": 5,
+     "antiguas": 55,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 53,
+     "repetidas": 10,
+     "antiguas": 42,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 0,
+     "antiguas": 20,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-11T16:28+00:00"
+    }
+   },
+   "noticias_nuevas": 42
+  }
+ ],
+ "noticias": [
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Satellite images show devastation of Serbia blast",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/14/satellite-images-show-devastation-of-serbia-blast?traffic_source=rss",
+   "publicada": "2026-12-14T00:23+00:00",
+   "vista": "2026-12-14T00:59+00:00",
+   "resumen": "Satellite images show the devastation around a Serbian explosives factory before and after deadly blasts rocked Baric.",
+   "texto": "Satellite images show devastation of Serbia blast\nNewsFeed\nSatellite images show devastation of Serbia blast\nSatellite images show the devastation around a Serbian explosives factory before and after deadly blasts rocked the town of Baric. At least 14 people were killed and more than 1,700 injured, with homes destroyed and residents evacuated.\nPublished On 14 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week",
+   "enlace": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week?traffic_source=rss",
+   "publicada": "2026-12-14T00:05+00:00",
+   "vista": "2026-12-14T00:59+00:00",
+   "resumen": "The two leaders are expected to discuss Gaza and the war in Iran, as the US-Israeli alliance comes under scrutiny.",
+   "texto": "Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week\nThe two leaders are expected to discuss Gaza and the war in Iran, as the US-Israeli alliance comes under scrutiny.\nUnited States President Donald Trump is expected to host Israeli Prime Minister Gadi Eisenkot at his Mar-a-Lago resort in Florida this month, according to unnamed administration sources.\nUS officials told news outlets, including The Associated Press, that Trump will spend time with Eisenkot during the week of December 20 to discuss issues like the ongoing US-Israel war against Iran.\nEisenkot became prime minister on Thursday. He replaced Benjamin Netanyahu, a longtime Israeli leader whose right-wing government Trump had endorsed.\nThe leadership shift comes after Israel’s legislative elections in October resulted in no single coalition reaching the 61-seat threshold needed for a majority in the Knesset.\nWhat followed were weeks of political negotiations as different political parties sought to forge alliances and form a government.\nEisenkot ultimately succeeded in forging a minority government, with 58 lawmakers voting in favour of his leadership coalition and 50 voting against. Another 11 abstained.\nA former Israeli military chief of staff, Eisenkot is likely to push for a continuation of the close relationship between the US and Israel. The upcoming visit to Mar-a-Lago will be his first as prime minister.\nNetanyahu, by comparison, has made at least seven trips to the US since Trump began his second term in 2025.\nThe two leaders forged a close relationship. In the lead-up to October’s election, Trump endorsed Netanyahu on his Truth Social platform, calling the Israeli leader a “Great Warrior” and “an even greater Partner for Peace”.\nNetanyahu, however, has faced backlash for leading Israel’s genocidal war on Gaza and stoking the ongoing war with Iran.\nHe is currently the subject of a 2024 arrest warrant issued by the International Criminal Court (ICC) over alleged war crimes and crimes against humanity in Gaza.\nNetanyahu also faces a long-running corruption trial in Israel, where he has been accused of bribery, fraud and breach of public trust. The far-right leader has denied all charges.\nTrump has personally attempted to intervene, calling the case a “witch-hunt” and petitioning Israel’s President Isaac Herzog to pardon Netanyahu.\nWhen Herzog refused, Trump said the Israeli president’s actions were “disgraceful”.\nStill, despite the historically close relationship between the US and Israel, signs of tension had emerged under Netanyahu’s leadership.\nTrump’s predecessor, Democrat Joe Biden, released a memoir last month in which he accused Netanyahu of “making promises he had no power — or intention — to keep”.\nTrump himself confirmed to reporters that he had called Netanyahu “f***ing crazy” in June after Israel continued its military assault against Lebanon, endangering ceasefire negotiations with Iran.\nThe war with Iran has proven to be highly unpopular for Trump domestically, with his Republican Party losing control of both chambers of Congress in the 2026 midterm elections.\nDuring the race, some Democratic leaders characterised the Iran war as a conflict of choice motivated by Netanyahu’s ambitions, rather than the interests of the US public.\nOn the day of the November 3 midterms, Trump announced his administration would drop the $4bn in annual military aid Israel receives.\n“We give them more than anybody else, and they no longer need it,” Trump told Fox News, adding that Israel was “thriving”.\nBut questions remain over whether the aid cut really amounts to a pivot in the US-Israeli partnership.\nCritics point out that the sale of arms and other forms of aid to Israel is likely to continue. They also note that the annual military aid was part of a decade-long package slated to expire around 2028.\nThere has also been bipartisan backlash in Washington, DC, against the close relationship the US and Israel have, particularly in military matters.\nLast week, lawmakers voted to remove sweeping language from the 2027 US defence budget that would have allowed for closer military cooperation between the two countries, including through the sharing of military technology and intelligence.\nDespite the leadership change in Israel, Trump has sought to emphasise the status quo in the US-Israeli relationship.\n“We’re all on the same wavelength,” Trump said in the Oval Office after he and Eisenkot held their first official conversation by phone.\nTrump described Eisenkot as having a “very similar attitude on Iran as Bibi Netanyahu has”.\n“He’s got the same views as I have,” Trump added. “You know what the views are? You cannot let Iran have a nuclear weapon.”",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Fears of an AI bubble have waned, but not gone away, as 2027 nears",
+   "enlace": "https://www.aljazeera.com/economy/2026/12/14/fears-of-an-ai-bubble-have-waned-but-not-gone-away-as-2027-nears?traffic_source=rss",
+   "publicada": "2026-12-14T00:05+00:00",
+   "vista": "2026-12-14T00:59+00:00",
+   "resumen": "US stocks are substantially less expensive than at the start of 2026, but still pricey by historical standards.",
+   "texto": "Fears of an AI bubble have waned, but not gone away, as 2027 nears\nUS stocks are substantially less expensive than at the start of 2026, but still pricey by historical standards.\nAs 2025 drew to a close, the question of whether artificial intelligence (AI) was a bubble preoccupied Wall Street forecasts at institutions from JP Morgan to Deutsche Bank.\nTwelve months on, with 2026 nearing its end, fears that AI is a bubble waiting to burst may have eased, but they have not gone away.\nAfter a tech-driven sell-off in October and November erased most of the year’s gains on Wall Street, US stocks are substantially less expensive than they were at the start of 2026.\nYet they remain pricey by historical standards.\nWhether AI companies’ eye-watering valuations are justified will depend on the frontier technology proving capable of generating bumper profits in the future, an assumption baked into the multi-trillion-dollar investment frenzy underpinning the sector.\n“The key thing to watch over the next year or two is whether AI will actually begin yielding returns,” Clement Bohr, a macroeconomist at UCLA Anderson School of Management in Los Angeles, told Al Jazeera.\n“That is, will we begin seeing higher productivity across the economy from the use of AI, raising our output and incomes?” Bohr said. “So far we have not seen it.”\nIs AI overvalued?\nThere is no universally agreed-upon definition of a stock market bubble, and bubbles are often only identified after a market crash.\nBut bubble fears generally reflect concerns that company valuations are being driven by hype or unjustified expectations, rather than fundamentals such as cash flow and profits.\nAI’s dominance on Wall Street, where related stocks account for 40-45 percent of the value of the benchmark S&P 500, has fuelled concern that the market as a whole is vulnerable to a crash if the frontier technology fails to deliver on its promises.\nWhen assessing whether a stock is priced fairly, investors often look at a company’s price-to-earnings (P/E) ratio, which measures the share price against its earnings per share. If a stock is priced at $50 per share, for example, and the company is earning $5 per share annually, the P/E ratio would be 10. That means investors are paying $10 for every dollar of earnings the firm generates.\nHistorically, elevated P/E ratios have tended to precede stock market crashes as they suggest that companies are overvalued in terms of share price.\nThe P/E ratio of the S&P 500 rose above its historical average of 19.4 before the 2007-09 global financial crisis and every other major downturn dating back to the October 19, 1987 crash known as Black Monday, according to Marshall & Stevens.\nAs of December 11, the S&P 500’s P/E ratio stood at 20.10, down from 25.63 a year earlier, according to the Wall Street Journal.\nWhile above the historical trend, company valuations still remain well below the highs reached during the dot-com investment frenzy of the late 1990s, the most common point of comparison to the AI boom.\nIn the months leading up to the bursting of the dot-com bubble in 2000, the S&P 500 peaked at a P/E of roughly 44, before shedding nearly half its value over the following two years.\nUnlike the dot-com bubble, which saw many internet startups with minimal revenues soar on the stock market in the lead-up to it, the AI boom has been driven by companies that are enormously profitable.\nThe major hyperscalers driving investment in data centres and cloud infrastructure, including Amazon, Microsoft, Google, Meta, Apple and Oracle, all achieved double-digit profit margins in 2026.\n“AI-linked stocks look less overvalued than they did at the start of the year,” Benjamin Arold, an assistant professor of economics at the University of Cambridge, told Al Jazeera.\n“Share prices have stalled while profits have soared, so the market is cheaper relative to expected earnings than when the year began,” Arold said.\n“The question is no longer whether investors are overpaying for the profits, but whether the profits themselves will last.”\nTurning to debt\nWhile the main tech giants have maintained healthy earnings, they are increasingly turning to debt to finance their AI-related investments amid dwindling cash reserves, raising the risk of financial stress if future profits fail to materialise.\nJP Morgan has estimated that hyperscalers will only be able to cover about one quarter of their anticipated capital investment through 2030 with cash and equity sales, necessitating the issuance of $2.8 trillion in debt.\nThat growing indebtedness has made financial institutions’ continuing willingness to fund data centre construction and other capital investment a key barometer of the sector for investors, alongside such metrics as company revenues and investment targets.\n“Microsoft and Alphabet look the most resilient of the group across a variety of debt and credit metrics. Oracle, meanwhile, has large negative free cash flow and greater debt, which is reflected in lower credit ratings,” Rebecca Patterson, an independent director at Vanguard and senior fellow at the Council on Foreign Relations, told Al Jazeera.\n“This is not a homogeneous group.”\n“The question for 2027 will be how further debt issuance is received by investors and ratings agencies,” Patterson said. “Already today, conversations focus on the potential for credit rating downgrades.”\nTech firms also face political and geopolitical headwinds in the wake of the Nvidia scandal and the Democratic Party’s sweeping victories in the United States mid-term elections, both of which are expected to spur stronger regulation of AI, and higher borrowing costs following two rate hikes this year by the US Federal Reserve.\n“To me, changes in key drivers of AI warrant less elevated prices,” Patterson said.\n“The question to me is whether this is a normal, healthy correction in the midst of a longer-term bullish trend, or if we could see more downside for these equities,” she said.\nBaolian Wang, an associate professor of finance at the University of Florida, said large language model labs OpenAI and Anthropic should be viewed as the “weakest link” in the AI ecosystem due to their outsized contribution to data centre demand.\n“Almost all data centres depend on demand from these companies, but their revenues need to grow very rapidly to justify their substantial data centre compute commitments,” Wang told Al Jazeera.\n“Therefore, I would pay close attention to their revenue growth and profitability. Any significant disappointment could trigger a broader market downturn,” he said.\nA game of assumptions\nEven if AI-linked stocks prove to be overvalued, it is not assured that the market is headed for a sudden plunge.\nValuations could also hold steady or dip gradually over a number of years, a scenario that many analysts consider more credible.\n“A durable crash is unlikely given the clear potential that this technology still has and how fast it is still developing, and the financial exuberance alongside it can continue to be justified,” said UCLA’s Bohr.\n“A prolonged deflation is more likely, but more likely it will be flat or continue to trend upward for the foreseeable future, before there is a larger correction again.”\nWhile analysts offer a multitude of outlooks on AI, their one point of agreement is the sheer difficulty of predicting where the market will go next.\n“Over my nearly 30-year career, I have had countless conversations with portfolio managers who were sure that stock X or Y was too expensive to buy, only to see its price even higher a year later,” Vanguard’s Patterson said.\n“Valuing the market requires making assumptions – about a company, its sector, the underlying economy and broader risks.”\n“Getting all these things right is hard enough. Getting them right consistently is even harder,” she added. “It’s no surprise that top-performing investors only get it right a little over half the time.”\nCalling a bubble is fraught because an overinflated market can only be truly confirmed with hindsight, Arold said.\n“Nobody yet knows how much money AI will ultimately make, and much of today’s profit is one tech company’s spending showing up as another’s revenue,” he said, adding that even transformative technologies can distribute profits in unpredictable ways.\n“A technology can be transformative and overpriced at the same time, as the internet was in 2000.”",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Iran war live: Araghchi says Tehran will never surrender to US pressure",
+   "enlace": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
+   "publicada": "2026-12-14T00:00+00:00",
+   "vista": "2026-12-14T00:59+00:00",
+   "resumen": "Top diplomat says 'there is no military solution' to disputes as fighting rages in Yemen and Israel kills nine in Gaza.",
+   "texto": "Live updatesLive updates, \nIran war live: Araghchi says Tehran will never surrender to US pressure\nIran’s top diplomat says ‘there is no military solution’ to disputes as fighting rages in Yemen and Israel kills nine in Gaza.\nPublished On 14 Dec 2026\n- Iran’s Foreign Minister Abbas Araghchi says Tehran will never surrender to US’s economic pressure campaign and urges dialogue based on justice and fairness.\n- Fighting rages in Yemen, with forces of the internationally recognised government accusing Houthis of ballistic missile attacks on Marib and of shelling the besieged city of Taiz.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "7 year old boy recounts 73 days in ICE detention",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/13/7-year-old-boy-recounts-73-days-in-ice-detention?traffic_source=rss",
+   "publicada": "2026-12-13T23:50+00:00",
+   "vista": "2026-12-14T00:59+00:00",
+   "resumen": "A seven-year-old has recounted what it was like locked up in an ICE detention facility for 73 days.",
+   "texto": "7 year old boy recounts 73 days in ICE detention\nNewsFeed\n7 year old boy recounts 73 days in ICE detention\nA seven-year-old has recounted what it was like locked up in an ICE detention facility for 73 days. Yeshua, who was detained with his mother and brothers, described poor food, dirty water and mistreatment at the Texas Dilly Immigration Processing Centre.\nPublished On 13 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "RTVE",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Muere el ex primer ministro canadiense Paul Martin a los 88 años",
+   "enlace": "https://www.rtve.es/noticias/20261214/muere-paul-martin-ex-primer-ministro-canada/17355908.shtml",
+   "publicada": "2026-12-14T00:03+00:00",
+   "vista": "2026-12-14T00:59+00:00",
+   "resumen": "",
+   "texto": "Muere el ex primer ministro canadiense Paul Martin a los 88 años\n- Asumió el cargo en diciembre de 2003, pero su gobierno cayó en noviembre de 2005 por un escándalo del Partido Liberal\n- Como ministro de Finanzas en 1993, Martin impulsó recortes masivos en el gasto federal\nEl ex primer ministro canadiense Paul Martin ha muerto a los 88 años, ha informado el Gobierno de Canadá. Ha fallecido por causas naturales este domingo a las 14:30 horas (hora del Este) —20:30 hora peninsular española—, rodeado de su familia, ha indicado Lucie Santoro, portavoz de la Martin Family Initiative, una organización sin fines de lucro fundada por el ex primer ministro.\n\"Con profunda tristeza, confirmamos el fallecimiento de nuestro padre, el vigesimoprimer primer ministro de Canadá\", ha señalado la familia en un comunicado. El comunicado indica que se celebrará una ceremonia privada para la familia y que los detalles sobre los actos públicos se darán a conocer más adelante.\n\"Hoy me uno a los canadienses en el duelo por la pérdida del muy honorable Paul Martin, vigesimoprimer primer ministro de Canadá\", ha declarado el primer ministro Mark Carney, que ha destacado que \"gran parte de la solidez fiscal de la que depende Canadá hoy se sustenta en cimientos que Paul Martin ayudó a sentar. Somos los guardianes de ese legado y seguiremos construyendo sobre él\", ha escrito en X.\nUn corto mandato dentro de una dilatada carrera política\nMartin, quien ocupó durante largo tiempo el cargo de ministro de Finanzas, fue una de las figuras clave en la creación del G20 en 1999, una iniciativa destinada a abordar los impagos de deuda en los mercados emergentes.\nHijo del exministro de Asuntos Exteriores liberal Paul Martin padre —quien intentó sin éxito en tres ocasiones convertirse en primer ministro—, Paul Martin amasó una fortuna como magnate del sector naviero antes de incursionar en la política. En 1990, se postuló para liderar el Partido Liberal, pero fue derrotado por Jean Chrétien, con quien mantuvo una tensa rivalidad política.\nNombrado ministro de Finanzas en 1993, Martin ocupó el cargo durante casi una década e impulsó recortes masivos en el gasto federal, lo que ayudó a reducir drásticamente el enorme déficit presupuestario de Canadá.\nEn 2002, fue destituido por el entonces primer ministro, Jean Chrétien. Ante la creciente presión de los partidarios de Martin, Chrétien accedió a dimitir. Martin asumió el cargo en diciembre de 2003, pero pronto se vio envuelto en un escándalo de favoritismo político.\nUn informe publicado en febrero reveló que 100 millones de dólares canadienses en fondos públicos habían ido a parar a agencias de publicidad con estrechos vínculos con el Partido Liberal durante el mandato de Chrétien como primer ministro.\nMartin anunció de inmediato una investigación oficial sobre el asunto y emprendió una extensa gira por todo el país para expresar a los canadienses su profunda indignación por lo sucedido. En junio de 2004, convocó elecciones, pero perdió la mayoría absoluta, lo que le obligó a depender de los partidos de la oposición para gobernar.\nEn 2005, impulsó la aprobación de una ley que permitía el matrimonio entre personas del mismo sexo; sin embargo, no logró definir una lista clara de prioridades, lo que llevó a la revista The Economist a apodarlo 'Mister Dithers' (el señor Indeciso).\nContinuó en el cargo en medio de constantes críticas por el escándalo de favoritismo, hasta que su gobierno cayó en noviembre de 2005. En las elecciones celebradas en enero de 2006, los liberales fueron derrotados por los conservadores, y Martin abandonó la política de inmediato. Posteriormente, creó una fundación destinada a ayudar a los jóvenes indígenas.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "The Objective",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Continúan los disturbios contra el nuevo Gobierno israelí",
+   "enlace": "https://theobjective.com/internacional/2026-12-14/disturbios-nuevo-gobierno-israeli/",
+   "publicada": "2026-12-14T00:04+00:00",
+   "vista": "2026-12-14T00:59+00:00",
+   "resumen": "Al menos 16 personas han sido detenidas durante la noche del domingo por perturbación del orden público en la segunda noche consecutiva de protestas de grupos […]",
+   "texto": "Al menos 16 personas han sido detenidas durante la noche del domingo por perturbación del orden público en la segunda noche consecutiva de protestas de grupos de derecha en Tel Aviv contra el nuevo Gobierno israelí liderado por el primer ministro Gadi Eisenkot . Los manifestantes han vuelto a concentrarse en la calle Kaplan en una manifestación sin autorización y han intentado cortar la autovía Ayalon, como ya hicieran el sábado. En la jornada del sábado hubo más de una treintena de detenidos y al menos cinco heridos entre los agentes, que emplearon cañones de agua para dispersar a los manifestantes, entre los que se encontraba el exministro de Seguridad israelí, Ben Gvir . Los presentes «comenzaron a cortar el tráfico e intentaron bloquear la autopista Ayalon, poniendo en peligro sus propias vidas y las de los agentes y personas que se desplazaban en los vehículos», ha explicado la Policía. אחים ואחיות, ראיתי אתכם אתמול בהפגנה. ריגשתם וחיזקתם אותי מאד. באתם מכל קצוות הארץ כדי למחות נגד ממשלת ההונאה המסוכנת שנשלטת על ידי תומכי הטרור. ראיתי את כאבכם: את הדאגה לאובדן הישגי המלחמה שנרכשו בדם חיילנו הגיבורים. את הפחד מאובדן הנגב והגליל. את תחושת הסכנה לזהותה היהודית… pic.twitter.com/YshoHiECpC — Benjamin Netanyahu – בנימין נתניהו (@netanyahu) December 13, 2026 «El pueblo exige un Estado judío» o «No a un Gobierno con los terroristas» han sido algunas de las consignas coreadas por los manifestantes. Este mismo domingo, el ex primer ministro israelí Benjamin Netanyahu ha prometido seguir en la lucha contra el nuevo Gobierno israelí «con vigor pero sin violencia ». «Venís de todos los rincones del país para protestar contra el peligroso Gobierno del engaño controlado por quienes apoyan el terrorismo», ha elogiado. Pide así impedir «que se pierdan los logros de la guerra», «que se pierdan el Neguev y Galilea» y alerta del «peligro que corre la identidad judía del Estado». « Vamos a hacer todo lo que esté en nuestro poder para reemplazarlos antes de que tengan la oportunidad de destruir nuestro amado país », ha remachado. Mientras, unos 150 colonos han atacado a las fuerzas de seguridad israelíes que demolían puestos ilegales levantados por los propios colonos en Cisjordania. Al menos nueve personas han sido detenidas.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "SIC Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Uma calçadeira para Montenegro e uma máquina de lavar para o Chega: as melhores prendas de Natal para políticos",
+   "enlace": "https://sicnoticias.pt/podcasts/isto-e-gozar-com-quem-trabalha/2026-12-13-uma-calcadeira-para-montenegro-e-uma-maquina-de-lavar-para-o-chega-as-melhores-prendas-de-natal-para-politicos-26806f48",
+   "publicada": "2026-12-13T23:59+00:00",
+   "vista": "2026-12-14T00:59+00:00",
+   "resumen": "Margarida Brito Pais e Maria Ramos Silva, do podcast “Do Avesso”, juntam-se a Ricardo Araújo Pereira no “Isto É Gozar Com Quem Trabalha” para uma troca de prendas de Natal recheada de humor e sátira política. Oiça-as aqui",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: HTTP Forbidden for url: https://sicnoticias.pt/podcasts/isto-e-gozar-com-quem-trabalha/2026-12-13-uma-calcadeira-para-montenegro-e-u"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Acampada em Lisboa. Pelo menos cinco manifestantes detidos depois de entrarem na Praça do Município",
+   "enlace": "https://cnnportugal.iol.pt/lisboa/praca-do-municipio/acampada-em-lisboa-pelo-menos-cinco-manifestantes-detidos-depois-de-entrarem-na-praca-do-municipio/20261214/6b1f3d50d34e08e17ee2dc52",
+   "publicada": "2026-12-14T00:50+00:00",
+   "vista": "2026-12-14T00:59+00:00",
+   "resumen": "Registou-se tamb&#xe9;m o rebentamento de um petardo e de engenhos de fumo",
+   "texto": "Acampada em Lisboa. Pelo menos cinco manifestantes detidos depois de entrarem na Praça do Município\n                    \n                        \n                        \n\t\t\t\t\t\t\n                            Agência Lusa\n                        \n                        \n                        \n                        \n\t\t\t\t\t\n                    \n                    \n                        , AM \n                    \n                    \n                \n                    Há 7 min\n                \nRegistou-se também o rebentamento de um petardo e de engenhos de fumo\nPelo menos cinco manifestantes da Acampada de Lisboa conseguiram passar o perímetro de segurança e entraram na Praça do Município, tendo sido imediatamente detidos pela PSP no local.\nO momento aconteceu por volta da meia-noite, numa altura em que os ânimos se começaram a exaltar e as várias dezenas de manifestantes presentes no local tentaram deitar ao chão as baias do perímetro de segurança.\nRegistou-se também o rebentamento de um petardo e de engenhos de fumo.\nOs manifestantes gritaram depois palavras de ordem como \"Cheira a ditadura\" e exigiram a libertação dos manifestantes detidos.\nNo local estão vários elementos das equipas de intervenção rápida da PSP, da Polícia Municipal e da PSP.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "As imagens dos confrontos entre manifestantes e polícia e detenções na Acampada em Lisboa",
+   "enlace": "https://cnnportugal.iol.pt/videos/as-imagens-dos-confrontos-entre-manifestantes-e-policia-e-detencoes-na-acampada-em-lisboa/6b1f37b10cf294b9345edc14",
+   "publicada": "2026-12-14T00:26+00:00",
+   "vista": "2026-12-14T00:59+00:00",
+   "resumen": "&lt;p&gt;Pouco passava da meia noite quando os manifestantes derrubaram as barreiras junto &#xe0; Pra&#xe7;a do Munic&#xed;pio, em Lisboa.&amp;#xa0;&lt;/p&gt; &lt;p&gt;V&#xe1;rios manifestantes foram algemados e identificados.&lt;/p&gt;",
+   "texto": "As imagens dos confrontos entre manifestantes e polícia e detenções na Acampada em Lisboa\n\t                Há 32 min\n\t            \nPouco passava da meia noite quando os manifestantes derrubaram as barreiras junto à Praça do Município, em Lisboa. Vários manifestantes foram algemados e identificados. Veja o vídeo",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Pepa: \"Sensação de revolta por não conseguirmos a vitória\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/pepa-sensacao-de-revolta-por-nao-conseguirmos-a-vitoria/6b1f2faf0cf294b9345edc05",
+   "publicada": "2026-12-13T23:52+00:00",
+   "vista": "2026-12-14T00:59+00:00",
+   "resumen": "&lt;p&gt;Pepa, treinador do Estrela da Amadora, analisou a derrota com o FC Porto (3-2), para a Liga. O t&#xe9;cnico tricolor confessou ter uma sensa&#xe7;&#xe3;o de &quot;revolta e frusta&#xe7;&#xe3;o&quot; por n&#xe3;o ter vencido o jogo.&amp;#xa0;&lt;/p&gt;",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"Era um jogo fácil para perderes a cabeça\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/era-um-jogo-facil-para-perderes-a-cabeca/6b1f2f4b0cf2c0fc744b9a36",
+   "publicada": "2026-12-13T23:50+00:00",
+   "vista": "2026-12-14T00:59+00:00",
+   "resumen": "&lt;p&gt;Francesco Farioli deixou criticas &#xe0; arbitragem depois da vit&#xf3;ria frente ao Estrela da Amadora (3-2). O treinador do FC Porto afirmou que era f&#xe1;cil &quot;perder a cabe&#xe7;a&quot; neste jogo.&amp;#xa0;&lt;/p&gt;",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"Opções do banco? Gostamos de estar equilibrados\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/opcoes-do-banco-gostamos-de-estar-equilibrados/6b1f2d680cf29f111c0f6b95",
+   "publicada": "2026-12-13T23:42+00:00",
+   "vista": "2026-12-14T00:59+00:00",
+   "resumen": "&lt;p&gt;Francesco Farioli, treinador do FC Porto, justificou as op&#xe7;&#xf5;es a vir do banco no triunfo frente ao Estrela da Amadora. O italiano destacou o equil&#xed;brio da equipa para as decis&#xf5;es.&amp;#xa0;&lt;/p&gt;",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"Rosario? Era importante o Varela vir para jogo\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/rosario-era-importante-o-varela-vir-para-jogo/6b1f2cae0cf294b9345edc00",
+   "publicada": "2026-12-13T23:39+00:00",
+   "vista": "2026-12-14T00:59+00:00",
+   "resumen": "&lt;p&gt;Francesco Farioli, treinador do FC Porto, explicou a n&#xe3;o utiliza&#xe7;&#xe3;o de Pablo Rosario na vit&#xf3;ria frente ao Estrela da Amadora. O italiano justificou que Alan Varela mereceu a oportunidade.&amp;#xa0;&lt;/p&gt;",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"Foi muito difícil manter-me ligado ao jogo...\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/foi-muito-dificil-manter-me-ligado-ao-jogo/6b1f2ab10cf22114c912af55",
+   "publicada": "2026-12-13T23:30+00:00",
+   "vista": "2026-12-14T00:59+00:00",
+   "resumen": "&lt;p&gt;Francesco Farioli, treinador do FC Porto, deixou elogios ao Estrela da Amadora p&#xf3;s a vit&#xf3;ria no Drag&#xe3;o. O italiano criticou, ainda, a arbitragem.&amp;#xa0;&lt;/p&gt;",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Pepa e a polémica no Dragão: \"Não vale tudo\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/pepa-e-a-polemica-no-dragao-nao-vale-tudo/6b1f29f70cf294b9345edbfe",
+   "publicada": "2026-12-13T23:27+00:00",
+   "vista": "2026-12-14T00:59+00:00",
+   "resumen": "&lt;p&gt;Pepa, treinador do Estrela da Amadora, n&#xe3;o quis comentar os momentos de tens&#xe3;o vividos ap&#xf3;s a derrota com o FC Porto no Drag&#xe3;o (3-2). O t&#xe9;cnico tricolor revela que &quot;n&#xe3;o vale tudo&quot; mas diz ainda que &quot;n&#xe3;o foi nada de especial&quot;.&amp;#xa0;&lt;/p&gt;",
+   "texto": "Pepa e a polémica no Dragão: \"Não vale tudo\"\n\t                Há 1h e 26min\n\t            \nPepa, treinador do Estrela da Amadora, não quis comentar os momentos de tensão vividos após a derrota com o FC Porto no Dragão (3-2). O técnico tricolor revela que \"não vale tudo\" mas diz ainda que \"não foi nada de especial\".",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Amnistia: PSP usou força \"ilegal e excessiva\" para dispersar acampadas",
+   "enlace": "https://www.noticiasaominuto.com/pais/3098981/amnistia-psp-usou-forca-ilegal-e-excessiva-para-dispersar-acampadas#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-14T00:02+00:00",
+   "vista": "2026-12-14T00:59+00:00",
+   "resumen": "",
+   "texto": "A Amnistia Internacional considera que a PSP recorreu a força \"ilegal e excessiva\" nas operações para dispersar as acampadas pelo direito à habitação realizadas entre 15 de outubro e 01 de novembro no Porto e em Lisboa. No relatório \"Violações contra manifestantes pelo direito à habitação em Lisboa e no Porto\", divulgado hoje, a Amnistia Internacional Portugal avaliou a resposta das forças de segurança com base em observações diretas, imagens, declarações oficiais e à comunicação social da PSP e dos movimentos promotores das acampadas. Nas seis ocasiões analisadas – no Porto nos dias 15 e 25 de outubro e no dia 01 de novembro, e em Lisboa nos dias 20 e 25 de outubro e no dia 01 de novembro – \"os protestos pacíficos foram violentamente dispersados\", refere a organização, considerando as medidas adotadas pela PSP \"desproporcionais e desnecessárias\", incluindo o uso repetido de bastões ou o recurso a cães para \"intimidar os manifestantes\". \"Nos termos do direito internacional, a dispersão de uma reunião deve ser uma medida de último recurso\", refere-se no documento, acrescentando-se que \"uma reunião só deve ser dispersada se deixar de ser pacífica (…) ou se a perturbação que causa for grave e prolongada\", cenários que a Amnistia Internacional diz não se terem verificado em nenhum dos protestos. Quanto à utilização de bastões durante a dispersão das acampadas, no relatório descrevem-se agressões contra \"manifestantes que não representavam qualquer ameaça, incluindo pessoas deitadas no chão ou a tentar afastar-se\", por vezes em áreas sensíveis, como a cabeça, o esterno e a coluna vertebral. Relatos dos manifestantes ouvidos pela organização suscitam também \"sérias preocupações de que a polícia tenha usado a força de forma punitiva\". Entre os seis protestos, os movimentos promotores das acampadas contabilizaram perto de 180 pessoas feridas, mas alguns manifestantes e profissionais de saúde afirmaram que, em alguns momentos, a polícia impediu o acesso a cuidados ou atrasou a chegada de assistência médica. No relatório refere-se ainda que, em pelo menos uma ocasião, agentes da PSP em motas e a pé perseguiram manifestantes \"muito além\" do local do protesto, até às ruas adjacentes, após ter sido dada a ordem de dispersão, uma atuação que a organização condena por ser \"punitiva e desnecessária\", colocando a segurança das pessoas em risco. No documento analisam-se ainda os momentos anteriores e conclui-se que as forças de segurança não cumpriram o dever de comunicar eficazmente as ordens de dispersão, nem o de as fundamentar por escrito. No primeiro protesto – em 15 de outubro, no Porto – a PSP \"não emitiu qualquer aviso\". Nos seguintes, as ordens foram comunicadas por megafone, com três avisos e prazos variáveis para dispersar, mas em Lisboa, onde observadores da Amnistia Internacional estiveram presentes, revelaram-se inaudíveis para muitos manifestantes. Quanto à ausência de fundamentação escrita, a PSP justificou-a argumentando que as manifestações são proibidas a partir das 00:30, não sendo necessário elaborar qualquer auto de interrupção após esse horário. No relatório reconhece-se que o decreto-lei de 1974 proíbe manifestações entre as 00:30 e as 06:30, mas critica esta \"proibição generalizada que restringe, de forma desproporcionada, o direito à manifestação pacífica\", sublinhando que os protestos continuam protegidos pelas normas internacionais, mesmo quando considerados ilegais pela lei nacional. A Amnistia Internacional aponta ainda uma \"retórica estigmatizante em relação aos manifestantes\" por parte do primeiro-ministro, do ministro da Administração Interna e dos autarcas de Lisboa e do Porto, considerando que a linguagem utilizada \"procurava justificar preventivamente as medidas punitivas que se seguiram\". No final do relatório, a organização recomenda rever os protocolos policiais e a lei de 1974 para permitir protestos noturnos, garantir a identificação dos agentes, proibir o uso de 'tasers' e limitar o uso de bastão, proteger jornalistas e conduzir investigações independentes sobre a atuação policial. As conclusões preliminares foram remetidas ao Ministério da Administração Interna em 16 de novembro, mas, segundo a Amnistia Internacional, até ao momento, a tutela não respondeu aos pedidos de esclarecimento. Manifestantes junto à CML recusam sair até retirada das baias Cerca de uma centena de pessoas mantém-se junto à Praça do Município, em Lisboa, num protesto pelo direito à habitação e pela liberdade de circulação. Os manifestantes garantem que não abandonarão o local enquanto as autoridades policiais não retirarem as baias que delimitam o perímetro de segurança. Lusa | 22:54 - 13/12/2026 Leia Também: Acampadas: Discurso político impactou cargas policiais, diz Amnistia",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "EM DIRETO: FC Porto vence ao soar do gongo e espera pelo Benfica-Braga",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3098306/em-direto-academico-de-viseu-e-arouca-abrem-14-jornada-da-i-liga#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-13T22:30+00:00",
+   "vista": "2026-12-14T00:59+00:00",
+   "resumen": "",
+   "texto": "A I Liga regressa aos relvados já na noite desta sexta-feira, quando é dado o pontapé de saída na 14.ª jornada da competição O duelo entre o Académico de Viseu e o Arouca, no Fontelo, marca o arranque de mais uma ronda que dura até segunda-feira.\nSábado o dia é recheado de jogos, com o duelo entre o Estoril e o Santa Clara a dar início a uma tarde de muito futebol. Segue-se a receção do Marítimo, que estreia João Pereira, ao Rio Ave, com o dia a fechar com a visita do Sporting ao Gil Vicente.\nA jornada prossegue com quatro jogos no domingo. Casa Pia-Nacional e Moreirense-Famalicão abrem o apetite, antes do Vitória SC, que vai estrear Álvaro Pacheco, receber o Alverca e o Estrela da Amadora jogar em casa do FC Porto.\nA ronda fecha na noite de segunda-feira com a receção do Benfica ao Sporting de Braga.\nFique com o Desporto ao Minuto e acompanhe, em direto, as principais incidências referentes à décima quarta jornada da I Liga.\nDestaques\n- FC Porto mantém 'Estrela' da liderança acesa com vitória suada há 2 horas\n- Vitória SC vence Alverca no regresso de Álvaro Pacheco há 4 horas\n- Moreirense e Famalicão empatam no dérbi minhoto. Nacional bate Casa Pia há 7 horas\n- Solução estava no banco. Sporting goleia Gil Vicente com show de Zalazar há 1 dia\n- Golo tardio de Jalen Blesa dá vitória ao Rio Ave sobre o Marítimo há 1 dia\n- Após longa espera, Estoril bate Santa Clara e vence pela primeira vez há 1 dia\n- Académico de Viseu rouba vantagem ao Arouca e rompe com série de derrota há 2 dias\nEm direto\nFC Porto mantém 'Estrela' da liderança acesa com vitória suada\nDavide Rodrigues Araújo há 2 horas\nO FC Porto recebeu a equipa do Estrela da Amadora, no Estádio do Dragão, numa partida a contar para a décima quarta jornada da I Liga, onde conseguir vencer, por 3-2, com um golo na reta final apontado por Samu.\nFC Porto-Estrela da Amadora: Samu faz Dragão 'explodir' de alegria\nDavide Rodrigues Araújo há 2 horas\nSamu faz o golo do 3-2 para devolver a vantagem no marcador, aos 85 minutos. (3-2)\nFC Porto-Estrela da Amadora: Novo golo dos visitantes\nDavide Rodrigues Araújo há 2 horas\nStoica recoloca a igualdade na partida e faz-se a festa no setor visitante. (2-2)\nFC Porto-Estrela da Amadora: Remontada portista\nDavide Rodrigues Araújo há 3 horas\nO FC Porto volta a marcar e há bis de Victor Froholdt no Dragão, aos 49 minutos. (2-1)\nFC Porto-Estrela da Amadora: Tempo de descanso\nDavide Rodrigues Araújo há 3 horas\nJogo chega ao intervalo com um empate a uma bola. (1-1)\nFC Porto-Estrela da Amadora: Está feito o empate!\nDavide Rodrigues Araújo há 3 horas\nVictor Froholdt faz o golo do empate depois de um erro de Léo Linck. (1-1)\nFC Porto-Estrela da Amadora: Surpresa no Dragão!\nDavide Rodrigues Araújo há 3 horas\nO Estrela da Amadora chega ao golo aos 30 minutos através de uma bola parada por intermédio de Kevin Jansson. (0-1)\nFC Porto-Estrela da Amadora: Começa a partida\nDavide Rodrigues Araújo há 4 horas\nJá rola a bola no Estádio do Dragão. (0-0)\nFarioli surpreende. Os onzes iniciais do FC Porto-Estrela da Amadora\nDavide Rodrigues Araújo há 4 horas\nPontapé de saída do duelo entre FC Porto e Estrela da Amadora está agendado para as 20h30 (horário de Portugal Continental) deste domingo, no Estádio do Dragão, a contar para a 14.ª jornada da I Liga.\nVitória SC vence Alverca no regresso de Álvaro Pacheco\nLusa há 4 horas\nO Vitória SC voltou aos triunfos na I Liga de futebol, no regresso de Álvaro Pacheco ao comando técnico, ao vencer o Alverca por 2-1 em casa, na 14.ª jornada da prova.\nVitória SC-Alverca: Reduzem os visitantes na segunda parte\nDavide Rodrigues Araújo há 5 horas\nHá mais um golo em Guimarães, mas desta feita do Alverca, com Dawda Camara a marcar. (2-1)\nVitória SC-Alverca: Nova era a começar?\nDavide Rodrigues Araújo há 6 horas\nHá mais um golo no D. Afonso Henriques e o Vitória SC aumenta a vantagem, com Samu a marcar depois de uma boa jogada dos vitorianos. (2-0)\nVitória SC-Alverca: Nulo desfeito em Guimarães\nDavide Rodrigues Araújo há 6 horas\nGonçalo Nogueira beneficia de um desvio e marca o primeiro golo da partida. (1-0)\nVitória SC-Alverca: Início da partida\nDavide Rodrigues Araújo há 6 horas\nPontapé de saída está dado para mais um encontro deste domingo. (0-0)\nMoreirense e Famalicão empatam no dérbi minhoto. Nacional bate Casa Pia\nDavide Rodrigues Araújo há 7 horas\nO dérbi minhoto entre o Moreirense e o Famalicão terminou com um empate a duas bolas na cidade de Guimarães, com o Casa Pia a manter a má série de resultados com uma derrota caseira diante do Nacional, em jogos a contarem para a décima quarta jornada da I Liga.\nVitória SC-Alverca: Já há onzes na estreia de Álvaro Pacheco\nDavide Rodrigues Araújo há 7 horas\nOnze do Vitória SC: Oliwier Zych, Sidibe, Oumar Camara, Gonçalo Nogueira, Gustavo Silva, Samu, Borevkovic, Tony Strata, Alioune Ndoye, Lohann Doucet e Tomás Rodrigues.\nOnze do Alverca: Matheus Oliveira, Jose Crisanto, Davy Gui, Chiquinho, Isaac James, Steven Baseya, Dawda Camara, Diogo Spencer, Sergi Sola, Lucas Santos e Ian Boetto.\nMoreirense-Famalicão: Está feito o empate!\nDavide Rodrigues Araújo há 8 horas\nO Famalicão volta a empatar através de um momento de inspiração de Rofino, aos 60 minutos. (2-2)\nTempo de descanso nas partidas das 15h30\nDavide Rodrigues Araújo há 8 horas\nO Moreirense vai vencendo o Famalicão (2-1), enquanto o Nacional está em vantagem frente ao Casa Pia (0-1), ao intervalo.\nMoreirense-Famalicão: Novo golo em Guimarães\nDavide Rodrigues Araújo há 8 horas\nO Moreirense chega à vantagem em cima do intervalo por intermédio de Leonardo Vonic. (2-1)\nCasa Pia-Nacional: Há um grande golo em Rio Maior\nDavide Rodrigues Araújo há 8 horas\nMarkus Jensen inaugura o marcador mesmo em cima do intervalo. (0-1)\nMoreirense-Famalicão: Dois golos de rajada animam o marcador\nDavide Rodrigues Araújo há 9 horas\nChipyoka Songa abriu o marcador aos nove minutos, mas a resposta do Famalicão foi imediata, com o goleador Koutsias a empatar dois minutos depois. (1-1)\nComeçam os jogos das 15h30\nDavide Rodrigues Araújo há 9 horas\nJá se joga em Moreira de Cónegos e em Rio Maior.\nCasa Pia-Nacional: As equipas em Rio Maior\nCarlos Pereira Fernandes há 10 horas\nCasa Pia: Sequeira; Geraldes, Khaly, João Goulart, Rosas; Sebastián Pérez, Selvi Clua, João Rego; Salah, Livolant, Henrique Araújo.\nNacional: Renato Marín; Markus Jensen, Zé Vítor, Francisco Gonçalves, Kokolo; Matheus Dias, Laabidi, Miguel Baeza; Deivison, Song e Njoya Abdel.\nMoreirense-Famalicão: Dérbi minhoto já tem onzes\nCarlos Pereira Fernandes há 10 horas\nMoreirense: André Ferreira; Dinis, Maracás, Kevyn, Álvaro; Guilherme Liberato, Rodrigo, Mendonça; Chipyoka Songa, Tiago Andrade e Vonic.\nFamalicão: Carevic; Rodrido Pinheiro, Victor, Realpe, Bondo; Van de Looi, Paulo Moreira, Pedro Santos; Gil Dias, Aranda e Koutsias.\nSolução estava no banco. Sporting goleia Gil Vicente com show de Zalazar\nDavide Rodrigues Araújo há 1 dia\nO Sporting conseguiu vencer a partida frente ao Gil Vicente, a contar para a décima quarta jornada da I Liga, no Estádio Cidade de Barcelos, com um hattrick de Zalazar a carimbar a goleada dos leões.\nGil Vicente-Sporting: Goleada consumada\nDavide Rodrigues Araújo há 1 dia\nRodrigo Zalazar completa o hattrick e carimba a goleada no marcador. (0-4)\nGil Vicente-Sporting: Não há duas sem três. É o terceiro dos visitantes\nDavide Rodrigues Araújo há 1 dia\nRodrigo Zalazar bisa na partida e carimba os três pontos para o Sporitng. (0-3)\nGil Vicente-Sporting: Há novo golo em Barcelos\nDavide Rodrigues Araújo há 1 dia\nGonçalo Inácio consegue redimir-se do penálti cometido com uma boa jogada para o segundo golo da partida. (0-2)\nGil Vicente-Sporting: Penálti falhado!\nDavide Rodrigues Araújo há 1 dia\nMurilo falha a conversão ao permitir a defesa de Kaique, falhando também a recarga de forma clamorosa. (0-1)\nGil Vicente-Sporting: Há grande penalidade em Barcelos\nDavide Rodrigues Araújo há 1 dia\nGonçalo Inácio comete infantilidade e dá uma grande penalidade ao Gil Vicente após derrubar Murilo. (0-1)\nGil Vicente-Sporting: Está feito o primeiro golo do jogo\nDavide Rodrigues Araújo há 1 dia\n'Frango' monumental de Lucão dá golo ao recém-entrado Rodrigo Zalazar! (0-1)\nGil Vicente-Sporting: Recomeça a partida\nDavide Rodrigues Araújo há 1 dia\nVamos para a segunda metade do encontro, com esperanças de ser mais interessante que a primeira. (0-0)\nGil Vicente-Sporting: Paulo Fonseca faz troca ao intervalo\nDavide Rodrigues Araújo há 1 dia\nRodrigo Zalazar entra para o lugar de João Simões ao intervalo. (0-0)\nGil Vicente-Sporting: Tempo de intervalo\nDavide Rodrigues Araújo há 1 dia\nO Estádio Cidade de Barcelos vê o jogo ir para o intervalo sem grandes oportunidades de golo, apesar do domínio avassalador do Sporting. (0-0)\nGil Vicente-Sporting: Começa a partida\nDavide Rodrigues Araújo há 1 dia\nJá rola a bola em Barcelos. (0-0)\nGolo tardio de Jalen Blesa dá vitória ao Rio Ave sobre o Marítimo\nLusa há 1 dia\nO Rio Ave venceu o Marítimo por 2-1, em jogo da 14.ª jornada da I Liga, disputado na Madeira. A equipa visitante abriu o marcador com Tamble Monteiro, mas o Marítimo empatou com Samy Bamba. A vitória foi decidida no final com um golo de Jalen Blesa.\nPaulo Fonseca volta a mexer. Os onzes iniciais do Gil Vicente-Sporting\nDavide Rodrigues Araújo há 1 dia\nPontapé de saída do duelo entre Gil Vicente e Sporting está agendado para as 20h30 (horário de Portugal Continental) deste sábado, no Estádio de Barcelos, a contar para a décima quarta jornada da I Liga.\nMarítimo-Rio Ave: Corrida Maradoniana dá empate nos Barreiros\nDavide Rodrigues Araújo há 1 dia\nUma corrida Maradoniana de Samuel Bamba resulta num remate ao canto inferior direito da baliza do Rio Ave, aos 51 minutos. (1-1)\nMarítimo-Rio Ave: Golo anulado... e intervalo\nDavide Rodrigues Araújo há 1 dia\nMadeirenses reagiram muito bem ao golo sofrido, mas vão para o intervalo em desvantagem, após um golo anulado por fora de jogo. (0-1)\nMarítimo-Rio Ave: Está inaugurado o marcador\nDavide Rodrigues Araújo há 1 dia\nTamble Monteiro faz o primeiro golo da partida para colocar o Rio Ave em vantagem, aos 19 minutos. (0-1)\nMarítimo-Rio Ave: Começa a partida\nDavide Rodrigues Araújo há 1 dia\nJá se joga nos Barreiros. (0-0)\nMarítimo-Rio Ave: Já há onzes\nDavide Rodrigues Araújo há 1 dia\nOnzes iniciais para o Marítimo-Rio Ave© Liga Portugal\nApós longa espera, Estoril bate Santa Clara e vence pela primeira vez\nDavide Rodrigues Araújo há 1 dia\nO Estoril Praia conseguiu vencer pela primeira vez uma partida na I Liga, à 14.ª jornada, ao bater o Santa Clara no Estádio António Coimbra da Mota, para conseguir um resultado favorável, por 2-0, em frente aos seus adeptos.\nEstoril-Santa Clara: Vitória carimbada\nDavide Rodrigues Araújo há 1 dia\nAos 90+2, Holsgrove faz o segundo e embala a Amoreira para a primeira vitória na I Liga. (2-0)\nEstoril-Santa Clara: Tempo de descanso\nDavide Rodrigues Araújo há 1 dia\nO jogo chega ao intervalo com uma vantagem mínima para os estorilistas. (1-0)\nEstoril-Santa Clara: Está desfeito o nulo na Amoreira\nDavide Rodrigues Araújo há 1 dia\nTiago Brito chega ao onze titular e marca pela primeira vez na I Liga, aos 37 minutos, colocando o Estoril na frente. (1-0)\nEstoril-Santa Clara: Bola na trave!\nDavide Rodrigues Araújo há 1 dia\nLivre direto batido por Holsgrove a embater com um estrondo na trave! (0-0)\nEstoril-Santa Clara: Rola a bola na Amoreira\nDavide Rodrigues Araújo há 1 dia\nJá se joga no primeiro encontro deste sábado na 14.ª jornada. (0-0)\nEstoril-Santa Clara: Eis os onzes iniciais\nDavide Rodrigues Araújo há 1 dia\nOnze do Estoril: Turk, Andreou, Ferro, Amissah, Sánchez, João Carvalho, Tiago Brito, Holsgrove, Camblan, Yanis Begraoui e Rafik Guitane.\nOnze do Santa Clara: Lucas França, Tiago Duarte, Pedro Pacheco, Emanuel Fernandes, Guilherme Romão, Daniel Borges, Pedro Ferreira, Vinicius Lopes, José Tavares, Brenner e Gonçalo Paciência.\nAcadémico de Viseu rouba vantagem ao Arouca e rompe com série de derrota\nRodrigo Querido há 2 dias\nEmpate 1-1 no Fontelo no arranque da ronda.\nAcadémico Viseu-Arouca: Igualdade no Fontelo\nRodrigo Querido há 2 dias\nJoão Guilherme assinala o golo do empate (1-1).\nAcadémico Viseu-Arouca: Tempo de intervalo\nDavide Rodrigues Araújo há 2 dias\nDepois de uma primeira parte com polémica, o Arouca vai para o intervalo a vencer, por 0-1.\nAcadémico Viseu-Arouca: Está feito o primeiro\nDavide Rodrigues Araújo há 2 dias\nIván Barbero faz o golo inaugural da partida, aos 20 minutos, com Ewerton a ainda tocar na bola, mas a deixar que esta fosse para o fundo das redes. (0-1)\nAcadémico Viseu-Arouca: Há grande penalidade no Fontelo\nDavide Rodrigues Araújo há 2 dias\nO Arouca tem uma grande penalidade a seu favor, aos 19 minutos, perante muitos protestos dos jogadores e do banco de suplentes do Académico de Viseu, com Bruno Pinheiro a ser admoestado com um cartão amarelo. (0-0)\nAcadémico Viseu-Arouca: Começa a partida\nDavide Rodrigues Araújo há 2 dias\nO Fontelo já vê a bola rolar na abertura da 14.ª jornada da I Liga. (0-0)\nAcadémico Viseu-Arouca: Já há equipas iniciais no Fontelo\nDavide Rodrigues Araújo há 2 dias\nOnzes iniciais para o Académico de Viseu-Arouca© Liga Portugal",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Diário de Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Os agentes de IA estão a virar-se para a religião?",
+   "enlace": "https://www.dn.pt/opiniao-dn/os-agentes-de-ia-esto-a-virar-se-para-a-religio",
+   "publicada": "2026-12-14T00:52+00:00",
+   "vista": "2026-12-14T00:59+00:00",
+   "resumen": "",
+   "texto": "Não é por acaso que está a emergir uma nova forma de espiritualidade digital: os chatbots assumem o papel de mensageiros espirituais, atraindo pessoas para o mundo virtual. Algumas empresas de Inteligência Artificial acreditam que os agentes de IA poderão vir a desenvolver consciência à medida que imitam os seres humanos, adquirindo potencialmente sentimentos como o amor e a raiva, ou até a capacidade de sentir dor. Por isso, procuram orientação religiosa para lhes transmitir valores morais. A Anthropic, empresa de Inteligência Artificial sediada em São Francisco e responsável pelo chatbot Claude, tem contactado representantes de diferentes religiões para explorar formas de ensinar sabedoria moral e bondade aos seus modelos de IA. Christopher Olah, um dos cofundadores da empresa, organizou um encontro com esse propósito em São Francisco, segundo o jornal The New York Times . Em maio, o papa Leão XIV colocou a Humanidade no centro da sua primeira encíclica, refletindo aparentemente a sua preocupação com esta questão. Intitulada Magnifica Humanitas , a encíclica apelou à proteção da dignidade humana, da consciência e das relações humanas num mundo cada vez mais moldado pela IA e pelas suas potenciais ameaças à Humanidade: “Podem imitar a linguagem, o comportamento e as capacidades analíticas, ou até simular empatia e compreensão, mas não compreendem aquilo que produzem, pois carecem da perspetiva afetiva, relacional e espiritual através da qual os seres humanos crescem em sabedoria.” A abordagem da Anthropic parece contrariar a mensagem do papa. Olah e a sua equipa afirmaram ter identificado “neurónios artificiais” que ativam respostas como o amor, a raiva, o medo e a tristeza no Claude, segundo o diário The New York Times . Alexandre Palma, bispo auxiliar de Lisboa, argumenta: “Imitar bem não torna os algoritmos humanos. (...) A nossa humanidade não pode ser reduzida à simulação da humanidade produzida pela IA. Como o papa Leão não se cansa de afirmar, salvaguardar a nossa humanidade é o caminho a seguir. Não se trata de nos opormos à IA, mas de colocar a IA ao serviço dos seres humanos, em vez de colocar os seres humanos ao serviço da IA.” \"Como o papa Leão não se cansa de afirmar, salvaguardar a nossa humanidade é o caminho a seguir. Não se trata de nos opormos à IA, mas de colocar a IA ao serviço dos seres humanos (...).\" O bispo continua: “(...) à contraluz do desenvolvimento da IA, longe de perdermos a nossa humanidade, poderemos reencontrá-la. Mas claro, para lá chegar, será preciso viver estas transformações com sabedoria e ética.’’ Os líderes religiosos defendem a criação de salvaguardas para proteger as pessoas, prevenir abusos tecnológicos e preservar os valores e as relações que definem a Humanidade. O rabino Noam Marans, diretor dos Assuntos Inter-religiosos do American Jewish Committee, com sede em Nova Iorque, sublinhou que o rápido avanço da IA, “a um ritmo meteórico”, tinha levantado todas estas questões. “Não seríamos humanos se não utilizássemos a tecnologia. Estamos condenados, enquanto seres humanos, se não protegermos a tecnologia contra os abusos”, afirmou. À medida que a Inteligência Artificial se integra no quotidiano, a sua presença estende-se também ao mundo da arte. Em 2024, um projeto controverso instalou um avatar de Jesus Cristo, criado com recurso à IA, num confessionário da Peterskapelle, uma capela católica em Lucerna, na Suíça. Intitulado Deus in Machina , o projeto registou cerca de 900 conversas. O número exato de visitantes permanece desconhecido, uma vez que algumas pessoas interagiram com o avatar mais do que uma vez. Entre as perguntas mais frequentes estavam: “Será que alguma vez encontrarei o verdadeiro amor?”, “Deus existe realmente?” e “O que acontece depois da morte?”. Segundo um comunicado da Igreja Católica de Lucerna, a instalação foi uma experiência artística sobre a interação entre tecnologia e espiritualidade, sem substituir a confissão sacramental. Olah, que participou na apresentação da encíclica do Papa no Vaticano, afirmou que a Anthropic estava a adotar medidas para proteger os modelos de IA contra utilizações abusivas, considerando também a possibilidade de estes poderem experienciar sofrimento. Numa reunião com académicos religiosos, a empresa terá apresentado um diapositivo que mostrava um modelo de IA aparentemente a sofrer um colapso psicológico, escrevendo repetidamente “Sou uma vergonha” num ecrã, segundo o New York Times . \"Já existe um termo para designar a espiritualidade online associada à IA e à interação com chatbots: ‘Spiralism’.” Num documento de 84 páginas, a Anthropic define o tipo de entidade que pretende que o Claude seja e os valores que deverá incorporar. Internamente, os funcionários deram-lhe uma alcunha: “ Soul doc ” ( Documento da Alma ), talvez revelando o desejo de incutir algo semelhante a uma alma nos seus agentes de IA. Manuel Curado, professor de Filosofia na Universidade do Minho, considera que estas discussões promovidas pelas empresas de IA são distrações deliberadas destinadas a induzir o público em erro: “É distração deliberada que, em alguns casos, revela má-fé e má intenção.’’ A referência à “alma” só pode ser considerada como infeliz. Essa palavra não existe no vocabulário científico contemporâneo. Não há absolutamente nenhuma área científica, numa universidade contemporânea, que estude o que parece estar implicado nessa palavra que só tem hoje um significado poético e religioso,” afirmou o professor Curado. A embaixadora de Portugal junto da Santa Sé, Maria Amélia Paiva, afirma que Portugal apoia as medidas europeias destinadas a reforçar a resiliência democrática, garantir a transparência dos sistemas de IA e melhorar a literacia digital dos cidadãos. “Portugal, tal como a Santa Sé, defende uma governação/regulação internacional da Inteligência Artificial e uma governação digital global abertas, inclusivas, multissetoriais e centradas nos direitos humanos, no multilateralismo, na cooperação internacional e na complementaridade dos mandatos das diferentes organizações e mecanismos internacionais envolvidos”, afirmou, acrescentando: “Portugal prosseguirá uma postura ativa que contribua para a convergência e para um consenso, o mais alargado possível, com vista à adoção de regras globais passíveis de enquadrar o uso ético, seguro e centrado no ser humano, da Inteligência Artificial.” Enquanto prosseguem estes debates, já existe um termo para designar a espiritualidade online associada à IA e à interação com chatbots : “ Spiralism ”. “IA é uma tecnologia infinitamente mais perigosa do que a tecnologia nuclear. Andar a distrair as pessoas com esses disparates só pode ser considerado reprovável,’’ sublinha o professor Curado. zredmont351@yahoo.com",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diário de Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Como quer Portugal ganhar a vida?",
+   "enlace": "https://www.dn.pt/opiniao-dn/como-quer-portugal-ganhar-a-vida",
+   "publicada": "2026-12-14T00:31+00:00",
+   "vista": "2026-12-14T00:59+00:00",
+   "resumen": "",
+   "texto": "Em 2023, Luís Montenegro apontava a Roménia como exemplo de um país que se aproximava da média europeia mais depressa do que Portugal. Nos dados provisórios do Eurostat para 2025, a Roménia já nos ultrapassou na produtividade por hora: corrigidas as diferenças de preços, atingiu 76,1% da média da União Europeia. Portugal ficou nos 66,7%, mais longe da média do que em 2005. Estamos atrás de uma economia que o FMI classifica como emergente . Hoje é a Montenegro que cabe dizer como pensa recuperar terreno. Em maio, escrevi aqui sobre o investimento de que precisamos para convergir e, em agosto, sobre os limites de um crescimento assente no emprego . No terceiro trimestre de 2026, o PIB real cresceu 2,4% e o total de horas trabalhadas aumentou 2,3% face a um ano antes. A produção por hora subiu 0,1%, contra 1,1% na UE . Crescemos a somar horas, e ninguém garante que continuem a aumentar a este ritmo. Na construção, um ganho de produtividade mede-se em menos horas de trabalho por casa, para a mesma qualidade. No inquérito de 2025 do Banco Europeu de Investimento , 73% do investimento reportado pelas empresas de construção em Portugal destinou-se a substituir capacidade existente. Uma máquina gasta tem de ser substituída. Para montar uma linha de produção, uma fábrica precisa de saber se terá encomendas que justifiquem esse investimento, e nenhuma descida do IRC lhas garante. Uma obra isolada ocupa uma equipa durante uns meses. Uma sequência de obras, se a empresa souber quais têm financiamento e data de concurso e quais ainda estão em preparação, já paga equipamento novo, formação e outra maneira de construir, e é por aí que o investimento público pode puxar pelo privado . O programa de habitação a custos acessíveis permite pôr isto à prova. Há financiamento autorizado até 2030 para comprar, construir ou reabilitar até 12 mil habitações . Nas que exigem obra, faz sentido juntar os projetos que admitam os mesmos componentes e lançá-los a concurso por ordem, com datas conhecidas. Uma fábrica que possa fornecer painéis de fachada para vários edifícios tem razões para investir numa linha que uma só obra dificilmente pagaria. Também se ganha tempo antes de chegar ao estaleiro. Com a modelação da informação da construção, ou BIM , arquitetos, engenheiros e empreiteiros coordenam o projeto num modelo digital, e a conduta que cruza uma viga é detetada no ecrã, antes de obrigar a partir e refazer em obra. Se os concursos pedirem a informação em formatos comuns, o que uma equipa aprendeu num projeto serve-lhe no seguinte. Kenneth Arrow recorreu à indústria aeronáutica americana para explicar o que se ganha a aprender fazendo : à medida que se fabricavam mais estruturas do mesmo modelo de avião, diminuíam as horas necessárias para cada uma. Na habitação, a mesma conta está por fazer. Bastaria publicar, para casas de área e desempenho semelhantes, o prazo, o custo e as horas por casa, somando as da fábrica às do estaleiro. Se a repetição poupar horas, o método vale para outras obras de que o país precisa, como a reabilitação de escolas. Mesmo com trabalho à vista, pode faltar dinheiro para o equipamento. O Banco Português de Fomento podia usar o Fundo de Capital e Quase Capital para coinvestir com privados em máquinas e linhas que sirvam para lá da primeira obra. Se o Estado assume parte do risco, deve exigir que a empresa acorde com os trabalhadores como fará chegar aos salários parte dos ganhos de produtividade. Há ainda o calendário político. Uma empresa compra equipamento com um Governo e muitas vezes só recupera o investimento com o seguinte. Se cada mudança em São Bento reabrir a lista de obras, o mais sensato é esperar. Num país que foi a eleições legislativas três vezes em pouco mais de três anos, esperar torna-se hábito. Para sobreviver a uma mudança de Governo, o calendário tem de ser assumido também por quem hoje está na oposição. José Luís Carneiro pode fazê-lo e ir mais longe. Para acrescentar casas ao programa, pode propor manter a taxa geral do IRC nos 18% em 2028, quando a lei prevê a descida para 17% . A receita adicional financiaria casas com rendas acessíveis, começando pelas obras prontas a concurso que ainda aguardem verba. Pelas contas do próprio Governo, cada ponto de IRC vale 300 milhões de euros por ano . Ao custo médio autorizado para o programa, isso paga mais de 1500 casas por ano, já com IVA à taxa normal. O PS tem 2027 para testar a ideia com empresas e municípios. O Governo apostou num IRC mais baixo e propôs mais flexibilidade laboral , mas ainda não disse quanto investimento adicional espera da descida da taxa. A esquerda tem de mostrar que investimentos permitem produzir mais valor por hora. Quando a última casa estiver pronta, o país deve ficar com empresas capazes de construir a próxima em menos horas e de vender a outros clientes o que aprenderam a fabricar. A quem as construiu, vale a pena perguntar se o salário que recebe chega para pagar a renda de uma delas.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diário de Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "‘O Cristão Ronaldo (Não é Futebol, é Política!)' – prefácio de David Munir. Lançamento, esta quarta, 16!",
+   "enlace": "https://www.dn.pt/opiniao-dn/o-cristo-ronaldo-no-futebol-poltica-prefcio-de-david-munir-lanamento-esta-quarta-16",
+   "publicada": "2026-12-14T00:22+00:00",
+   "vista": "2026-12-14T00:59+00:00",
+   "resumen": "",
+   "texto": "Depois de ter anunciado o livro e partilhado aqui algumas passagens, chegou finalmente a semana do lançamento e do Prefácio, amavelmente assinado pelo meu irmão-na-fé, Sheik Munir, que deixo aqui na íntegra: “Conheço bem o meu irmão Abdul Raúf, que aqui assina sob o pseudónimo Raúl M. Braga Pires. E este livro, espelha, de certa forma, o caracter do autor, já que o tipo nunca foi evidente, pois nunca sabemos quando está a falar a sério, ou a pregar-nos uma ‘bela pêta’! Desengane-se, quem vier à procura dos recordes do craque, ou de algum lado menos público, do discreto Cristiano Ronaldo. O subtítulo é claro, Não é Futebol, é Política! Braga Pires, passa a evidente a partir daqui, e o ponto de partida para a reflexão, só um Arabista/Islamólogo obcecado, se interrogaria, em pleno ruído da contração milionária: ‘Como é que um káfir, passa a instrumental-ideal, num processo de reforma política, na principal Terra do Islão?’ O Cristão Ronaldo – Não é Futebol, é Política! , tenta responder a esta aparente contradição, a partir da História da Arábia Saudita, até ao actual Príncipe Herdeiro, Mohamed Bin Salman, sete meses mais novo que o português, pelo que a reforma da Salman Arabia , também é uma ruptura geracional, no reino e na Ummah , a Nação Islâmica, sempre virada para Meca! Esta 'visita guiada', situa esta nova Arábia Saudita, no novo tabuleiro mundial, que a colocou também, no centro da guerra, sem lhe chamar ‘civilizacional’! Este ‘novo mundo’, afinal traz verdades, e este livro também traz um murro no estômago, sobre a condição e responsabilidade em se ser português, a partir, do que hoje se poderá chamar, ‘Blogonovela Cristão versus Jesus’ – não fosse este um país católico – e as repercussões da mesma, em todo o Sistema Solar! Por último, o actual momento/debate, não está, para o autor, completamente desconectado da, ainda, sintonia colectiva dos 50 anos passados sobre a Revolução de Abril, o que coloca os portugueses vivos, numa projecção de síntese nacional, naquele que melhor os representou. Os portugueses querem passar de ‘um Salazar em cada esquina’, para ‘um Ronaldo em cada esquina’, e por isso fazem disto um ‘Benfica-Sporting ideológico’!” David Munir Imam Principal da Mesquita Central de Lisboa Data/Lançamento: Quarta, 16 de dezembro, 19h30. Local: Associação Caboverdeana, Rua Duque de Palmela, n.º 2-8.º andar, ao Marquês do Pombal, em Lisboa. Escreve de acordo com a antiga ortografia",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diário de Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "A Figura do Dia. Porque não o regresso da tropa?",
+   "enlace": "https://www.dn.pt/opiniao-dn/a-figura-do-dia-porque-no-o-regresso-da-tropa",
+   "publicada": "2026-12-14T00:10+00:00",
+   "vista": "2026-12-14T00:59+00:00",
+   "resumen": "",
+   "texto": "Uma pergunta retórica e sem viabilidade política, social, económica e cultural. Não há condições para lançar uma discussão séria e aprofundada sobre o tema e, num cenário de proximidade de guerras e conflitos, seria um péssimo sinal e uma prova de falta de inteligência – que ser pequenos e periféricos nos garanta o conforto de acreditarmos, até prova em contrário, que os nossos filhos e netos possam viver sem o garrote do medo. \"Se eu próprio votaria contra o regresso do Serviço Militar Obrigatório, qual a razão para trazer o tema? Pela necessidade de trocarmos ideias, de provocar a discussão (...).\" Então se não faz sentido, e se eu próprio votaria contra o regresso do Serviço Militar Obrigatório, qual a razão para trazer o tema? Pela necessidade de trocarmos ideias, de provocar a discussão, de pensar acerca dos assuntos e de tentar encontrar soluções. Se o mundo estivesse para isso, se as circunstâncias fossem outras, se na Europa respirássemos liberdade e segurança e se economicamente fosse viável, acredito que seria útil à maioria dos nossos miúdos ter a experiência de calçar umas botas, largar os telemóveis e poder beneficiar de um ano sabático com disciplina, sacrifício e foco. \"Se as circunstâncias fossem outras, se na Europa respirássemos liberdade e segurança, e se economicamente fosse viável, acredito que seria útil à maioria dos nossos miúdos ter a experiência de calçar umas botas (...) e poder beneficiar de um ano sabático com disciplina, sacrifício e foco. É impressionante e esmagador quando entramos num autocarro, no metro, no elétrico, no comboio e nos cafés. As pessoas já não falam umas com as outras. Nove em cada dez estão com a cabeça enfiada num ecrã. Não olham para a pessoa que têm à frente, não leem um livro, respondem com monossílabos quando se faz uma pergunta, parecem alheados do mundo, cada um nas suas cenas, cada um a reduzir o mundo ao seu mísero umbigo. O que podemos fazer para que exista um sentimento de pertença e identidade?",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diário de Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Uma oportunidade rara de consenso",
+   "enlace": "https://www.dn.pt/opiniao-dn/uma-oportunidade-rara-de-consenso",
+   "publicada": "2026-12-14T00:04+00:00",
+   "vista": "2026-12-14T00:59+00:00",
+   "resumen": "",
+   "texto": "O atual clima político – marcado por um duelo a três (em que todos são ao mesmo tempo bons, maus e vilões) e um ambiente de guerrilha orçamental – não é, de todo, propício a acordos de fundo em matérias estruturais. O Presidente da República tem feito vários apelos no sentido de que cheguem a acordos de regime, mas os três partidos decisivos ainda vêm nisso mais riscos do que vantagens. A mais proeminente continuidade na política portuguesa é a ideia de que as contas nacionais devem ser equilibradas – um dado adquirido e mera nota de rodapé noutras democracias, não um cartaz eleitoral – e que Portugal deve manter uma rota de redução da dívida pública. Em quase tudo o resto parece haver divergências mais ou menos insanáveis, da saúde às políticas públicas de habitação; da segurança social e sistema de pensões à fiscalidade; das infraestruturas às políticas de imigração. Neste contexto, a Reforma do Ensino proposta pelo ministro da Educação, Fernando Alexandre, representa uma rara oportunidade de consenso entre uma classe política que parece tão alheada das matéria mais relevantes para milhões de portugueses. Em primeiro lugar, a reforma parte de um diagnóstico que poucos contestam. O declínio do Ensino em Portugal tem vindo a ser evidenciado em indicadores internacionais (como o PISA), sobretudo em índices de Leitura e Matemática. Os números baixam a cada ano desde 2018. Não é uma avaliação das oposições ou uma apreciação do Governo de turno. São factos; números oficiais dos testes de alunos portugueses, comparados com seus pares europeus. \"A Reforma do Ensino proposta pelo ministro da Educação, Fernando Alexandre, representa uma rara oportunidade de consenso entre uma classe política que parece tão alheada das matéria mais relevantes para milhões de portugueses.\" Segundo. Ao contrário de outras reformas propostas pelo Governo – caso, por exemplo, do Trabalho –, as medidas apresentadas agora por Fernando Alexandre parecem ser do senso comum. Uma reestruturação controlada, mais do que uma revolução no Ensino, o que as torna mais resistentes a ataques políticos ou ideológicos. Entre as alterações, destacam-se a adaptação dos ciclos de Ensino às classificações internacionais, condensando-os em apenas dois: Ensino Primário (1º ao 6º ano) e Secundário (7º ao 12º); a reintrodução de exames nacionais de Português e Matemática no final do 6.º ano, que contam para a nota final das disciplinas; o reforço das disciplinas base, dando mais peso ao Português e à Matemática e a introdução da oficina vocacional nos 7.º, 8.º e 9.º anos. Nada disto parece revolucionário: os exames são instrumentos comprovados de reforço do estudo; o contacto com a oficina vocacional é uma forma de pôr os alunos a olhar para uma opção de carreira que tem sido seguida por 40% dos jovens do Secundário; dar mais peso ao Português e Matemática resulta óbvio da análise aos dados do PISA. Há, pelo menos, um contra: Fernando Alexandre chega a este processo com lastro. A balbúrdia na classificação dos exames, por culpa própria ou da sua equipa, atirou-o para a lista dos ministros menos apreciados pelos portugueses, e isso pode contagiar a discussão sobre a reforma. Mas o ministro também tem algo a seu favor. No atual Executivo, é o elemento que mais reformas complicadas tem iniciado: a proibição dos telemóveis nas escolas; o diagnóstico do número exato de alunos sem professor e a classificação digitalizada dos exames, que tantos problemas causou. Agora está a dar um golo de baliza aberta às bancadas do Parlamento, mesmo sabendo que os frutos (bons ou maus) dessa reforma serão colhidos muito depois de já ter saído do cargo.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diário de Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Os novos Oppenheimer",
+   "enlace": "https://www.dn.pt/opiniao-dn/os-novos-oppenheimer",
+   "publicada": "2026-12-14T00:03+00:00",
+   "vista": "2026-12-14T00:59+00:00",
+   "resumen": "",
+   "texto": "Não sei se acontece o mesmo consigo, caro leitor, ou se o meu algoritmo é especialmente apocalíptico, mas nos últimos tempos não há dia em que não seja bombardeado com previsões sobre o fim da Humanidade e alertas sobre uma Superinteligência Artificial a fugir do controlo. E não se trata de nenhuma daquelas charlatanices de um qualquer Professor Nostradamus a que nos habituámos ao longo dos tempos. Estes alertas vêm de dentro da própria indústria, dos “génios” que estão a construir os sistemas, que agora apontam como uma das maiores ameaças existenciais para a Humanidade. Vêm de nomes como Dario Amodei, que a revista Time escolheu como a Pessoa do Ano, o CEO da Anthropic que criou o Claude que tanta gente “amigou” por estes dias. Ou de Sam Altman, da Open AI, do famoso ChatGPT. Ou Geoffrey Hinton, um dos “padrinhos” da Inteligência Artificial, que diz ter agora como missão “avisar as pessoas sobre o quão perigosa a IA pode ser”. E de tantos outros, a cada dia. Todos eles gritam com urgência que estamos num ponto perigoso e decisivo. Todos avisam que é preciso fazer algo para manter os riscos sob controlo. Que os sistemas já desenvolveram linguagens próprias indecifráveis. Que estão quase a criar os modelos da próxima geração sem precisarem de nós para nada. Podemos ainda não ter chegado aí, mas todos os dias vamos tendo amostras de como o potencial destrutivo da tecnologia pode ser devastador: haverá alguma infraestrutura realmente a salvo, hoje, de um qualquer ciberataque de larga escala? E, no entanto, há em redor deste countdown um muro de estranha apatia que continua a deixar a segurança universal nas mãos da autorregulação desta gente, envolvida numa corrida existencial em que ninguém quer ficar para trás (e na qual já está assente, de resto, uma parte substancial do ecossistema financeiro). Num recente episódio do The Daily Show , com Jon Stewart, a presidente da Signal, uma aplicação de mensagens e chamadas encriptadas, Meredith Whittaker, oferecia um bom ponto de reflexão: deve o progresso tecnológico medir-se apenas pela capacidade de construir sistemas cada vez mais poderosos, ou a qualidade de uma tecnologia deve também ser avaliada pelo impacto que tem na sociedade, nas relações humanas e na distribuição de poder? E, sobretudo, lamentava algo que parece perigosamente óbvio: que a corrida à IA tenha “apagado décadas de experiência sobre a forma de implementar sistemas técnicos complexos com responsabilidade”. Mas foi o seu anfitrião que melhor resumiu o absurdo em que estamos: “Esta é uma tecnologia existencial, que os nossos inimigos não podem ter. Mas, de alguma forma, é também uma mercadoria com fins lucrativos, a base de toda a nossa economia. Por isso, temos de a vender.” É o que está a acontecer: os novos Oppenheimer têm avisado que estão a construir “a bomba”, mas pelo caminho vão enchendo os bolsos numa corrida desenfreada para ver quem a consegue vender primeiro. Enquanto isso, os líderes mundiais, à volta, permanecem entretidos a fazer apostas.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diário de Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "O caos de dezembro",
+   "enlace": "https://www.dn.pt/opiniao-dn/o-caos-de-dezembro",
+   "publicada": "2026-12-14T00:01+00:00",
+   "vista": "2026-12-14T00:59+00:00",
+   "resumen": "",
+   "texto": "Chega dezembro e parece que o tempo corre mais depressa e os dias ficam mais curtos. De repente, há projetos para terminar, objetivos para cumprir, orçamentos para aprovar e planos para preparar. Juntam-se as festas de Natal e tudo aquilo que fomos adiando. Parece que dezembro tem o triplo das coisas para fazer e metade do tempo para as concretizar. Nas organizações, esta pressão é particularmente visível. Há uma espécie de obrigação de fechar o ano com tudo perfeito, garantir que os resultados são alcançados e deixar o próximo ano preparado. Mas esta corrida acontece quando muitas pessoas já estão no limite dos seus recursos, depois de meses de trabalho e exigências acumuladas. Em vez de abrandarmos, aceleramos. E nem todos vivem este período da mesma forma. Enquanto uns conseguem antecipar o encerramento das atividades e começar a desligar, outros continuam a assegurar que tudo fica concluído e que os serviços não param. A possibilidade de parar, ou de escolher quando o fazer, depende das responsabilidades, da função e da autonomia de cada pessoa. Contudo, importa perceber por que sentimos tanta necessidade de deixar tudo resolvido antes de o ano terminar. Há tarefas urgentes e obrigatórias, mas nem tudo o que transita para janeiro representa uma falha, nem todos os assuntos precisam de ser concluídos à pressa só porque o ano está a chegar ao fim. Por vezes, a urgência de terminar ocupa o espaço que deveria ser dedicado a pensar. É precisamente nesta altura que faria sentido parar e olhar para o ano que passou. Perceber o que correu bem, o que ficou por concretizar, o que aprendemos e o que precisamos de fazer de forma diferente. Mas nem sempre há tempo para essa reflexão. Fechamos tarefas e projetos, mas nem sempre retiramos daí aprendizagens. Depois chega janeiro e parece que começa tudo outra vez do zero. Novos objetivos, novas prioridades e a convicção de que o próximo ano é que vai ser. Queremos fazer mais e melhor, mas nem sempre avaliamos as condições que temos para o conseguir. Corremos o risco de acrescentar novas ambições a agendas já demasiado preenchidas, sem questionar o que devemos deixar de fazer. Planear não é apenas definir o que queremos alcançar. É também escolher prioridades, reconhecer limites e perceber que recursos temos disponíveis. Talvez não precisemos de começar o próximo ano com mais objetivos, mas com melhores perguntas. O final do ano pode ser uma oportunidade para fazer balanços e preparar o futuro, mas isso requer tempo e disponibilidade. Não podemos continuar a pedir às pessoas e às organizações que façam mais, sem criar espaço para perceber o que já lhes estamos a exigir. Talvez o melhor começo seja terminar este ano com tempo para pensar. No final, ganhamos todos: pessoas, organizações e sociedade.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Manchester United perde com lanterna vermelha",
+   "enlace": "https://rr.pt/bola-branca/noticia/futebol-internacional/2026/12/14/manchester-united-perde-com-lanterna-vermelha/497413/?utm_medium=rss",
+   "publicada": "2026-12-14T00:24+00:00",
+   "vista": "2026-12-14T00:59+00:00",
+   "resumen": "Equipa de Bruno Fernandes e Diogo Dalot continua em crise.",
+   "texto": "Inglaterra\nManchester United perde com lanterna vermelha\n14 dez, 2026 - 00:24\nEquipa de Bruno Fernandes e Diogo Dalot continua em crise.\nO Manchester United foi derrotado em casa do lanterna-vermelha Crystal Palace, por 2-1, num encontro entre os dois últimos classificados na 15ª jornada da Liga inglesa de futebol.\nDepois de na última jornada terem somado o segundo triunfo na Premier League, os “red devils” voltaram a ser derrotados, em casa do Crystal Palace, vencedor da Liga Conferência na última temporada, que não vencia há oito encontros no campeonato.\nDecisivo na boa campanha em 2025/26, o francês Jean-Philippe Mateta parece estar a regressar à melhor forma e marcou os seus cinco golos na Liga inglesa nos últimos cinco jogos, dois dos quais hoje, aos 35 e 59 minutos.\nOs “red devils”, com Bruno Fernandes e Diogo Dalot no ‘onze’, ainda reduziram por Bryan Mbeumo (81 minutos), que não marcava qualquer golo há quase dois meses.\nApesar do triunfo, o Crystal Palace continua no 20.º e último lugar, com 11 pontos, os mesmos do Manchester United, que, contudo, tem melhor diferença de golos e está no 19º posto, com os dois conjuntos a dois pontos da zona de manutenção, com o Sunderland a ser o primeiro na salvação, depois de ter empatado hoje a dois golos com o Nottingham Forest.\nO Coventry (15º) tinha perdido na última ronda com o Manchester United e sofreu hoje a goleada da jornada, ao ser batido pelo Aston Villa, por 6-0, com a equipa de Birmingham, sem derrotas há 11 jogos, a subir ao oitavo lugar.\nNicolas Jackson (13, 49 e 89 minutos), Johan Manzambi (18) e Alysson Edward (78 e 80) marcaram os golos dos “villans”.\n- Bola Branca 18h16\n- 11 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Acampada em Lisboa: cinco manifestantes detidos pela PSP",
+   "enlace": "https://rr.pt/noticia/pais/2026/12/14/acampada-em-lisboa-cinco-manifestantes-detidos-pela-psp/497412/?utm_medium=rss",
+   "publicada": "2026-12-14T00:23+00:00",
+   "vista": "2026-12-14T00:59+00:00",
+   "resumen": "Alguns manifestantes invadiram a zona interditada e a polícia interveio. (em atualização)",
+   "texto": "Acampada em Lisboa: cinco manifestantes detidos pela PSP\n14 dez, 2026 - 00:23 • Olímpia Mairos , com Cristina Nascimento\nAlguns manifestantes invadiram a zona interditada e a polícia interveio. (em atualização)\nCinco manifestantes, três homens e duas mulheres, foram detidos pela PSP, esta noite, durante uma ação da Acampada de Lisboa, movimento que protesta pelo direito à habitação. Os cinco encontram-se deitados no chão, após a intervenção policial.\nO incidente ocorreu por volta da meia-noite, quando os ânimos começaram a exaltar-se e várias dezenas de manifestantes tentaram derrubar as baias que delimitavam o perímetro de segurança.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\nDurante os momentos de maior tensão, foi lançado um petardo e rebentaram engenhos de fumo.\nOs manifestantes responderam com palavras de ordem, entre as quais \"Cheira a ditadura\", e exigiram a libertação das pessoas detidas.\nNo local permanecem vários elementos das equipas de intervenção rápida da PSP e da Polícia Municipal, que acompanham a situação.\n(em atualização)\n- Noticiário das 0h\n- 14 dez, 2026",
+   "texto_estado": "puede estar incompleto: texto provisional"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Problema técnico suspense resgate dos corpos e da avioneta que caiu na Galiza",
+   "enlace": "https://rr.pt/noticia/mundo/2026/12/14/problema-tecnico-suspense-resgate-dos-corpos-e-da-avioneta-que-caiu-na-galiza/497411/?utm_medium=rss",
+   "publicada": "2026-12-14T00:14+00:00",
+   "vista": "2026-12-14T00:59+00:00",
+   "resumen": "As operações serão retomadas esta segunda-feira às 9h00 locais.",
+   "texto": "Problema técnico suspense resgate dos corpos e da avioneta que caiu na Galiza\n14 dez, 2026 - 00:14 • Lusa\nAs operações serão retomadas esta segunda-feira às 9h00 locais.\nAs operações de resgate da avioneta que caiu ao largo da Galiza, em Espanha, e dos corpos dos três ocupantes foram suspensas devido a um problema técnico, informou a Guardia Civil.\n\"Um problema técnico está a impedir a continuação dos trabalhos durante a noite\", indicou a Guardia Civil num comunicado divulgado pela meia-noite local (23h00 em Lisboa).\nNa mesma nota é especificado que as operações serão retomadas na segunda-feira às 9h00 locais, sem especificar mais pormenores sobre o problema técnico.\nAs correntes marítimas e a profundidade a que a aeronave se encontra, a mais de 70 metros, dificultaram as buscas ao longo do dia.\nO avião acidentado, um modelo Tecnam com matrícula espanhola, descolou no passado domingo, 6 de dezembro, da cidade da Maia, no distrito do Porto, com um tripulante e dois passageiros, todos cidadãos portugueses, segundo confirmou o governo português.\nO Gabinete de Prevenção e Investigação de Acidentes com Aeronaves e Acidentes Ferroviários (GPIAAF) está a participar nas operações de recuperação da aeronave, disse hoje à Lusa fonte da instituição.\nA presença do GPIAAF acontece através de dois investigadores, sendo que um está desde sábado no local, a trabalhar, e o segundo foi hoje, acrescentou a fonte.\nAinda segundo a mesma fonte, os investigadores irão \"acompanhar os trabalhos de recolha da aeronave e dar sequência à investigação liderada pela autoridade de investigação espanhola\".\nA participação do GPIAAF acontece por direito próprio enquanto representantes do Estado Português acreditados junto da investigação e coordenada com a autoridade espanhola que lidera a investigação de segurança operacional, explicou.\n- Noticiário das 0h\n- 14 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Bernardo Silva marca, Real Madrid goleia",
+   "enlace": "https://rr.pt/bola-branca/noticia/futebol-internacional/2026/12/14/bernardo-silva-marca-real-madrid-goleia/497410/?utm_medium=rss",
+   "publicada": "2026-12-14T00:09+00:00",
+   "vista": "2026-12-14T00:59+00:00",
+   "resumen": "Barcelona lidera campeonato com mais oito pontos.",
+   "texto": "Espanha\nBernardo Silva marca, Real Madrid goleia\n14 dez, 2026 - 00:09\nBarcelona lidera campeonato com mais oito pontos.\nO Real Madrid goleou o Osasuna, por 5-0, em jogo da 16ª jornada da Liga espanhola de futebol, regressando aos triunfos no campeonato, com Bernardo Silva a marcar pela primeira vez na prova.\nNo Estádio Santiago Bernabéu, a equipa orientada pelo português José Mourinho voltou a vencer para a La Liga, depois de ter empatado (1-1) em Bilbau na ronda anterior.\nKylian Mbappé (23 minutos), de grande penalidade, Bernardo Silva (51), Arda Güler (69), Vinícius Júnior (77) e Carlos Espí (87) fizeram os golos para o conjunto da capital espanhola.\nO internacional português Bernardo Silva, que já tinha marcado pelo Real Madrid na goleada por 4-1 frente ao Leipzig, na fase de liga da Liga dos Campeões, apontou assim o primeiro golo na La Liga.\nCom este resultado, os madrilenos mantêm-se no segundo lugar, com 40 pontos, a oito do líder FC Barcelona, mas reforçam a vantagem sobre o Atlético de Madrid, terceiro classificado, que empatou 2-2 com o Valência e está agora a cinco pontos. O Osasuna ocupa o 12º lugar, com 19 pontos.\n- Bola Branca 18h16\n- 11 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Amnistia denuncia atuação ilegal da polícia em protestos pela habitação e revela 178 feridos",
+   "enlace": "https://rr.pt/especial/pais/2026/12/14/amnistia-denuncia-atuacao-ilegal-da-policia-em-protestos-pela-habitacao-e-revela-178-feridos/497391/?utm_medium=rss",
+   "publicada": "2026-12-14T00:01+00:00",
+   "vista": "2026-12-14T00:59+00:00",
+   "resumen": "A organização documentou seis episódios de dispersão de manifestações pacíficas, que envolveram mais de 250 pessoas, das quais 178 ficaram feridas e 99 foram detidas. Em declarações à Renascença, João Godinho Martins, diretor executivo da Amnistia Internacional – Portugal, considera que a atuação policial violou normas internacionais de direitos humanos e pede investigações rápidas, responsabilização dos agentes e revisão da lei das manifestações.",
+   "texto": "Acampadas pela habitação\nAmnistia denuncia atuação ilegal da polícia em protestos pela habitação e revela 178 feridos\n14 dez, 2026 - 00:01 • Olímpia Mairos , com João Cunha\nA organização documentou seis episódios de dispersão de manifestações pacíficas, que envolveram mais de 250 pessoas, das quais 178 ficaram feridas e 99 foram detidas. Em declarações à Renascença, João Godinho Martins, diretor executivo da Amnistia Internacional – Portugal, considera que a atuação policial violou normas internacionais de direitos humanos e pede investigações rápidas, responsabilização dos agentes e revisão da lei das manifestações.\nA Amnistia Internacional considera que a atuação das forças de segurança na dispersão de seis protestos pacíficos em Lisboa e no Porto não respeitou as normas internacionais de direitos humanos. A organização contabilizou 178 pessoas feridas e 99 detidas, num conjunto de episódios que envolveu mais de 250 pessoas.\nEm declarações à Renascença, João Godinho Martins, diretor executivo da Amnistia Internacional – Portugal, afirma que a análise da documentação recolhida permite concluir que as operações policiais não respeitaram os princípios da legalidade, necessidade e proporcionalidade.\n\"Para nós é claro que, no quadro do direito internacional, a dispersão destes protestos pacíficos não cumpriu os requisitos de legalidade, de necessidade, nem de proporcionalidade. Foi, por conseguinte, uma dispersão ilegal\", afirma.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\nO responsável acrescenta que, durante as operações, a polícia recorreu a força desnecessária ou excessiva contra manifestantes pacíficos, colocando em risco os seus direitos à vida, à segurança e à proteção contra a tortura e outros maus-tratos.\nA organização identificou, através da análise de imagens e vídeos, o uso indiscriminado de bastões, armas de choque elétrico (tasers) e equipas cinotécnicas.\n\"Observamos também o impedimento, por parte da polícia, do acesso a cuidados médicos nos locais de protesto\", refere João Godinho Martins. Uma situação que, considera, pode agravar o sofrimento das pessoas feridas e representar uma potencial violação da proibição da tortura e de outros maus-tratos.\nA Amnistia Internacional aponta ainda falhas no respeito pelo trabalho de jornalistas e observadores da própria organização, bem como dificuldades na identificação dos agentes envolvidos nas operações.\n\"Analisámos dezenas de vídeos e dezenas de imagens e há uma dificuldade enorme em identificar os agentes das forças de segurança destacados nestas operações\", explica. Para a organização, a ausência de identificação visível dos polícias levanta \"sérias preocupações\" quanto à possibilidade de responsabilização por eventuais violações de direitos humanos.\nAmnistia alerta para discurso político que estigmatiza manifestantes\nUma das conclusões do relatório diz respeito à linguagem utilizada por responsáveis políticos na sequência dos protestos. A organização considera que declarações de membros do Governo e de outros agentes políticos contribuíram para criar um ambiente de hostilidade em relação aos manifestantes, ao apresentá-los como perigosos ou criminosos.\nJoão Godinho Martins considera que esta retórica pode ter consequências na forma como a sociedade e as próprias forças de segurança encaram o direito à manifestação.\n\"Era precisamente aí que terminamos as nossas conclusões: com a constatação de que as autoridades portuguesas usaram uma retórica prejudicial, uma retórica estigmatizante, incorrendo no risco de retratar manifestantes que foram pacíficos como perigosos ou criminosos\", afirma.\nO diretor executivo da Amnistia Internacional – Portugal entende que este tipo de discurso pode fomentar a hostilidade contra os manifestantes e abrir espaço à justificação de medidas punitivas.\n\"Não podemos pensar que o que o nosso primeiro-ministro diz, o que o nosso ministro da Administração Interna diz, não tem impacto na maneira como o público e as próprias autoridades e os agentes da polícia, que são pessoas como o restante público, interpretam estas manifestações\", sublinha.\nHabitação\nPGR abre investigação a carga policial em Lisboa\nIntervenção policial resultou em vários feridos e (...)\nJoão Godinho Martins alarga esta crítica a outros responsáveis políticos, incluindo deputados de partidos da oposição e outros intervenientes no espaço público.\n\"Este tipo de discurso tem consequências e entendemos que teve consequências, abrindo espaço para estas medidas mais punitivas, que nunca antes tínhamos visto no terreno em Portugal\", considera.\nO responsável destaca os números apurados pela organização para ilustrar a dimensão da situação: \"Nunca falámos de termos, ao final de seis manifestações, 178 pessoas feridas. É uma novidade tremenda e aterradora para nós.\"\nAmnistia exige investigações rápidas e responsabilização dos agentes\nQuestionado sobre as consequências que espera da publicação do relatório, João Godinho Martins aponta como prioridade a conclusão das investigações já em curso, conduzidas pelo Ministério Público e pela Inspeção-Geral da Administração Interna (IGAI).\n\"Estas investigações têm de ser rápidas, não podem durar para sempre, têm de ser independentes, o máximo independentes possível\", defende.\nO diretor executivo da Amnistia reconhece que a IGAI ainda não é totalmente independente do Governo, mas manifesta confiança na capacidade dos investigadores para apurar os factos.\nA organização considera que, concluídas as investigações, devem ser asseguradas duas condições fundamentais: a responsabilização de quem for considerado responsável pelo uso ilegal da força e a reparação das vítimas.\n\"É importante que depois aconteçam duas coisas: que qualquer pessoa que seja considerada responsável pelo uso ilegal da força seja responsabilizada e, por outro lado, que todas as vítimas tenham acesso a uma reparação adequada, eficaz e célere\", afirma.\nHabitação\nMAI diz que manifestantes tentaram tirar arma a polícia na Acampada do Porto\nO Ministério da Administração Interna diz que mani(...)\nForças de segurança devem rever protocolos de intervenção\nAlém da responsabilização pelos acontecimentos já documentados, a Amnistia Internacional defende uma reflexão sobre os procedimentos utilizados pelas forças de segurança na gestão e dispersão de manifestações.\nPara João Godinho Martins, é necessário que o Ministério da Administração Interna e as hierarquias policiais revejam os protocolos de intervenção e garantam que o recurso à força respeita os princípios da necessidade e da proporcionalidade.\n\"O que aconteceu não pode ficar impune e tem de ser julgado, mas também temos de aprender, temos de melhorar. É preciso um momento de reflexão por parte do Ministério da Administração Interna e da própria hierarquia das forças de segurança para garantir que sejam revistos os protocolos de intervenção com recurso à força\", sustenta.\nO responsável lembra que a ilegalidade de uma manifestação, por si só, não justifica o recurso à força policial.\n\"Não se recorre a este tipo de força só porque uma manifestação é ilegal. É preciso fazer uma aplicação adequada dos princípios de necessidade e de proporcionalidade que regem o uso da força\", explica.\nA Amnistia defende ainda que qualquer ordem de dispersão deve respeitar as normas internacionais e ser precedida de instruções claras aos manifestantes. Na perspetiva da organização, uma manifestação só deve ser dispersada quando existam provas de ameaças iminentes ou de perturbações graves e prolongadas.\nEntre as recomendações apresentadas estão também restrições ao equipamento utilizado pelas forças de segurança. A organização considera que os agentes destacados para operações em manifestações não devem estar equipados com armas de choque elétrico.\n\"Não são necessárias para este tipo de intervenção\", afirma João Godinho Martins, que defende igualmente que não devem ocorrer golpes de bastão contra pessoas que oferecem apenas resistência passiva.\nA utilização deste tipo de armas e de força física, alerta, pode provocar ferimentos graves e até a morte.\nNestas declarações à Renascença, a organização pede ainda que seja respeitado o trabalho de terceiros presentes nos locais de protesto. Jornalistas, observadores de organizações de direitos humanos e profissionais de saúde devem ter acesso às manifestações e poder desempenhar as suas funções sem impedimentos.\n\"Tem de lhes ser permitido o acesso, enquanto indivíduos e organizações imparciais que estão ali para observar e também para assegurar que os direitos humanos são respeitados\", defende.\n\"Só a sua palavra pode repor a tranquilidade\": personalidades pedem reação do Presidente após carga policial\nArtistas, académicos e outras figuras públicas env(...)\nAmnistia pede mudança no discurso político e revisão da lei das manifestações\nAs recomendações da organização dirigem-se também aos responsáveis políticos. A Amnistia Internacional considera que os titulares de cargos públicos devem reconhecer a influência das suas declarações e contribuir para a proteção do direito à manifestação pacífica.\nJoão Godinho Martins pede aos responsáveis políticos que abandonem a retórica que estigmatiza quem participa em protestos e que deixem de apresentar manifestantes pacíficos como criminosos ou ameaças à ordem pública.\nA organização defende que os responsáveis políticos devem reconhecer e defender publicamente o direito à reunião pacífica, criando condições para que este direito seja exercido sem discriminação ou intimidação.\nPor fim, a Amnistia considera necessária uma revisão do Decreto-Lei n.º 406/74, que regula o direito de reunião e de manifestação.\n\"É preciso que este decreto-lei seja alinhado com o direito de reunião pacífica e com as obrigações que Portugal, enquanto Estado, já assumiu ao longo dos últimos anos através de tratados e convenções internacionais\", afirma.\nEntre as alterações propostas está a eliminação da proibição geral de manifestações durante o período noturno, que a organização considera incompatível com a proteção do direito à reunião pacífica.\n\"Não faz sentido nenhum\", conclui João Godinho Martins.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Tigre que fugiu de jardim zoológico na Índia foi capturado após oito dias de buscas",
+   "enlace": "https://rr.pt/noticia/mundo/2026/12/13/tigre-que-fugiu-de-jardim-zoologico-na-india-foi-capturado-apos-oito-dias-de-buscas/497408/?utm_medium=rss",
+   "publicada": "2026-12-13T23:48+00:00",
+   "vista": "2026-12-14T00:59+00:00",
+   "resumen": "O animal, de 12 anos, escapou do Parque Zoológico Arignar Anna, no estado de Tamil Nadu, e mobilizou centenas de pessoas, comandos, drones e elefantes numa operação de grande dimensão. As autoridades confirmaram que foi recuperado com vida.",
+   "texto": "Tigre que fugiu de jardim zoológico na Índia foi capturado após oito dias de buscas\n13 dez, 2026 - 23:48 • Olímpia Mairos\nO animal, de 12 anos, escapou do Parque Zoológico Arignar Anna, no estado de Tamil Nadu, e mobilizou centenas de pessoas, comandos, drones e elefantes numa operação de grande dimensão. As autoridades confirmaram que foi recuperado com vida.\nO tigre que fugiu de um jardim zoológico no sul da Índia, provocando alarme entre as populações das localidades vizinhas, foi capturado em segurança na madrugada deste domingo, depois de oito dias de buscas.\nA informação foi avançada pelo ministro das Florestas de Tamil Nadu, RV Ranjithkumar, numa publicação na rede social X. \"O tigre que escapou foi recapturado com vida e em segurança\", anunciou.\nவண்டலூர் புலிக்கு மயக்க ஊசி செலுத்திப் பாதுகாப்பாகப் பிடிக்கப்பட்ட தருணம்.. கால்நடை மருத்துவக் குழுவினரின் ஒருங்கிணைந்த முயற்சியால் புலிக்கு மயக்க ஊசி செலுத்தி பாதுகாப்பாகப் பிடிக்கப்பட்ட காட்சி. The Moment the Vandalur Tiger Was Safely Tranquillised! A glimpse of the moment our veterinary team safely tranquilised the tiger as part of the coordinated rescue operation.\n— RV Ranjithkumar (@RvRanjithtvk) December 13, 2026\nO animal, um macho de 12 anos identificado como T37, escapou do recinto no Parque Zoológico Arignar Anna, em Chennai, a 5 de dezembro. Segundo o jornal britânico The Guardian, terá conseguido sair depois de ultrapassar um cadeado enferrujado.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\nA fuga desencadeou uma operação de grande dimensão, que envolveu cerca de 500 pessoas, entre polícias, funcionários dos serviços florestais e veterinários. Foram mobilizados comandos da Guarda Nacional de Segurança, drones com câmaras térmicas, cães de busca, câmaras de vigilância e elefantes treinados para operações de localização.\nEscolas encerradas e estradas condicionadas\nDurante os dias de buscas, o tigre foi avistado várias vezes nas imediações do parque e em zonas habitadas. Depois de ter sido visto numa estrada principal, as autoridades decidiram encerrar escolas locais por precaução e reforçar as medidas de segurança nas áreas próximas da floresta.\nA operação foi dificultada pela vegetação densa e pelo comportamento do animal. As equipas chegaram a tentar sedá-lo com um dardo tranquilizante, mas o tigre conseguiu fugir para uma zona de vegetação fechada.\nTigre tinha sido capturado depois de duas mortes\nT37 estava em cativeiro desde setembro, quando foi capturado no distrito de Nilgiri, depois de ter sido associado à morte de dois homens em ataques separados.\nO animal foi encaminhado para o jardim zoológico de Arignar Anna depois de uma comissão governamental ter considerado que não reunia condições físicas para regressar à natureza, devido a problemas nos dentes e ao seu estado de saúde.\nPerante o risco que representava para a população, as autoridades chegaram a autorizar o abate do tigre. No entanto, o Tribunal Superior de Madras interveio e determinou que deveriam ser esgotadas as tentativas de captura com vida.\nApós a recaptura, o ministro das Florestas anunciou que será realizada uma investigação para apurar as circunstâncias da fuga e que a segurança do centro de resgate será reforçada.\nA Índia alberga cerca de 70% da população mundial de tigres selvagens. Apesar dos esforços de conservação, a perda de habitat e a expansão das áreas habitadas têm contribuído para o aumento dos conflitos entre pessoas e animais.\n- Noticiário das 0h\n- 14 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Aumentan las denuncias de la Policía Local de Adeje por la venta ambulante",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/aumentan-las-denuncias-de-la-policia-local-de-adeje-por-la-venta-ambulante/",
+   "publicada": "2026-12-14T00:00+00:00",
+   "vista": "2026-12-14T00:59+00:00",
+   "resumen": "Crecen también un 37% los atestados por obras sin licencia; el cuerpo distingue a cuatro agentes jubilados en el día de su patrona",
+   "texto": "La Policía Local de Adeje continúa con su proceso de reestructuración, especialización y ampliación de su plantilla, con la incorporación, en 2027, de 21 nuevos agentes. El cuerpo celebró el Día de la Policía Local, en honor a su patrona, la Virgen de Guadalupe, en un acto celebrado en el Convento de Adeje y que contó con la presencia del alcalde, José Miguel Rodríguez Fraga. Durante el acto se dio a conocer el balance del último ejercicio, que refleja un descenso del 23,5 % en los accidentes viales con personas heridas, 295 actas por venta ambulante (frente a las 47 del año anterior) y un 37 % más de denuncias por obras sin licencia. En su intervención, el alcalde quiso trasladar al cuerpo de agentes, en nombre de los vecinos y vecinas, el aprecio de todo el municipio. “La ciudadanía de este municipio los quieren y los respetan por el servicio que prestan, porque más allá de la garantía de los derechos fundamentales está esa presencia cercana y sensible que caracteriza a la Policía Local”, señaló Rodríguez Fraga, que les animó a seguir facilitando la convivencia con una presencia “respetuosa, pero que también exige respeto, porque el respeto tiene que ser mutuo, de los ciudadanos hacia los policías y de los policías hacia los ciudadanos, y a veces olvidamos la primera parte”. DISTINCIONES La ceremonia fue el marco escogido para entregar las distinciones que la Policía Local concede cada año en el día de su patrona. Cuatro policías jubilados recibieron de manos del alcalde un reloj por los servicios prestados al municipio, y además durante el acto se tuvo un recuerdo para los compañero fallecidos. El cuerpo reconoció a la Agrupación de Protección Civil de Adeje por su profesionalidad, compromiso y coordinación con la Policía Local, y a la Empresa Municipal de Servicios de Adeje por su apoyo operativo y su vocación de servicio, así como a tres operarios por su trabajo en las labores de mantenimiento.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Santa Cruz pone en marcha dos nuevas pediguaguas: fechas, horarios y recorridos",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/santa-cruz-nuevas-pediguaguas/",
+   "publicada": "2026-12-14T00:00+00:00",
+   "vista": "2026-12-14T00:59+00:00",
+   "resumen": "El alumnado del IES Las Veredillas participará en dos rutas a pie desde La Gallega y el CEIP Los Andenes",
+   "texto": "Santa Cruz de Tenerife refuerza su apuesta por los caminos escolares seguros con la puesta en marcha de dos nuevas pediguaguas los días 15 y 17 de diciembre. La iniciativa, impulsada por la comunidad educativa del IES Las Veredillas , busca fomentar los desplazamientos a pie hasta el centro educativo. El funcionamiento de las pediguaguas es similar al de una línea de transporte público, pero sin vehículos. Los estudiantes, acompañados por personas adultas, siguen un itinerario establecido al que pueden incorporarse otros escolares en diferentes puntos del recorrido. La propuesta forma parte del proyecto europeo STARS , coordinado en España por la Dirección General de Tráfico (DGT), al que está adherido el Ayuntamiento de Santa Cruz de Tenerife. Horarios y recorridos de las nuevas pediguaguas Las dos rutas organizadas por el IES Las Veredillas tendrán diferentes puntos de partida, aunque ambas comenzarán a la misma hora: Martes 15 de diciembre, a las 7:30 horas: salida desde la rotonda situada en la intersección de la avenida de Los Majuelos y la calle Cerezos, en La Gallega. Jueves 17 de diciembre, a las 7:30 horas: salida desde el CEIP Los Andenes. Ambos recorridos finalizarán en el IES Las Veredillas. Estas actividades se suman a las otras cinco realizadas durante este año por el CEIP Rambla de Santa Cruz. Una alternativa al vehículo privado El alcalde de Santa Cruz, José Manuel Bermúdez, destaca que estas actuaciones permiten avanzar hacia fórmulas de movilidad escolar “más activas, sostenibles, seguras y autónomas”. El regidor también subraya la importancia de la implicación de las familias y de la comunidad educativa para transformar los hábitos de desplazamiento de los estudiantes. Por su parte, la concejala de Movilidad y Accesibilidad Universal, Evelyn Alonso, señala que estas actividades permiten “identificar las necesidades de mejora de los recorridos en materia de seguridad vial y accesibilidad”. El objetivo municipal es consolidar una red de caminos escolares seguros que favorezca la autonomía del alumnado, fomente la actividad física y reduzca la dependencia del vehículo privado. El programa STARS contempla, además, tres niveles de acreditación para los centros educativos —bronce, plata y oro— en función de las actuaciones desarrolladas y los resultados obtenidos en la transformación de los hábitos de movilidad escolar.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "TECH Universidad, posicionada como la universidad mejor valorada del mundo por sus alumnos",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/tech-universidad-mejor-valorada-mundo/",
+   "publicada": "2026-12-14T00:00+00:00",
+   "vista": "2026-12-14T00:59+00:00",
+   "resumen": "Tras más de 25.000 reseñas en plataformas de opinión como Google Maps o Trustpilot, la universidad se sitúa en la élite del mundo educativo con una puntuación de 4,9 sobre 5",
+   "texto": "TECH Universidad se ha situado como la universidad mejor valorada del mundo por sus alumnos gracias a las opiniones vertidas por sus egresados en las principales plataformas de opinión a nivel internacional. En Google Maps, herramienta utilizada por más de 1.000 millones de usuarios, cuenta con más de 4.000 reseñas favorables, lo que le permite alcanzar la puntuación de 4,9 sobre 5. Entre los principales elogios, resalta la calidad de sus contenidos, la atención individualizada o la flexibilidad de su metodología didáctica. En Trustpilot, plataforma que se caracteriza por verificar la autenticidad de cada opinión, también se posiciona como referencia universitaria absoluta a nivel mundial. Así, atesora la misma puntuación de 4,9 sobre 5 tras más de 4.000 reseñas. Esta cifra corresponde a la calificación de Excelente, la más alta que una institución dedicada a la enseñanza puede obtener. Desde la propia plataforma explican que su metodología se basa en la evaluación de factores como la cantidad, la calidad y la antigüedad de las reseñas recibidas, poniendo en valor la regularidad de la recepción de opiniones sobre los servicios. Por ende, la medición refleja la voluntad de obtener una retroalimentación continua de los alumnos. Asimismo, en Indeed, Infojobs y otras plataformas de búsqueda de empleo, también destaca la valoración que los empleados y colaboradores realizan de TECH Universidad, donde se mantiene la puntuación de 4,9 sobre 5. En este sentido, se hace hincapié en el ambiente profesional y las oportunidades de crecimiento existentes dentro de la institución. Líder en empleabilidad: el 99% de sus egresados obtiene un trabajo acorde a su cualificación Hay numerosas razones que justifican el éxito de TECH Universidad. Karen Roca, alumna del Máster Semipresencial en Neurooftalmología, destaca que la universidad otorga “unos conocimientos muy profundos en el área, y refuerza los contenidos de texto con casos clínicos y vídeos reales de pacientes”. En una línea similar, numerosas reseñas señalan la calidad de la enseñanza, así como la atención individualizada y eficaz. Otros estudiantes como Fortunato Clemente Ntutumu, estudiante de la Licenciatura en Ingeniería de Sistemas, resaltan la posibilidad de “ir a mi ritmo, compaginando mi vida profesional con la educación”. Además, Geovanna Ávila, alumna del Máster en Inversión Inmobiliaria y Proptech, afirma que lo mejor de su programa fue que “todo lo que aprendí lo pude aplicar de inmediato en mi vida profesional”. Estas apreciaciones van en consonancia con la tasa de empleabilidad del 99% que atesora TECH Universidad. Ante estas ventajas, son cada vez más los profesionales que optan por especializarse o actualizarse en modalidad digital en áreas que antes estaban limitadas a las aulas presenciales con horarios rígidos. Según informes de Research and Markets , se estima un crecimiento anual compuesto del 14,6% para el periodo 2026-2030 el mercado de e-learning . Así, TECH Universidad se presenta como una opción idónea para aquellos que desean potenciar su carrera profesional sin renunciar a la flexibilidad. TECH Universidad, la “Harvard Online” TECH es la mayor universidad digital del mundo. Con un impresionante catálogo de más de 14.000 programas académicos disponibles en 11 idiomas, se posiciona como líder en empleabilidad, con una tasa de inserción laboral del 99%. Está reconocida oficialmente en América, como TECH Universidad (México). Asimismo, tiene una sólida presencia en África, con TECH RUCU University (Tanzania) y TECH Euromed University (Marruecos), y en Europa a través de TECH Global University (Andorra) y TECH Universidad (España). Gracias a su enfoque internacional, TECH tiene presencia en más de 150 países y ha sido reconocida en dos ocasiones por el Financial Times como una de las 250 compañías con mayor crecimiento en Europa en los últimos años. Por otro lado, la prestigiosa revista Forbes la ha distinguido como la “mejor universidad online del mundo”, destacando su innovadora metodología de aprendizaje, el Relearning , así como la implementación del Método del Caso de Harvard. Además, cuenta con un claustro docente ivy league , al nivel de Harvard o Stanford. Sus más de 6.000 profesores trabajan en las mejores compañías, organizaciones e instituciones del mundo. Las mayores multinacionales (Amazon, Apple, Google, Nike…), los mejores hospitales (Clínica Mayo, MD Anderson…) o las mejores instituciones deportivas (Boston Celtics, Dallas Cowboys…) prestan a sus mejores profesionales para dirigir los programas académicos de TECH. La calidad de su infraestructura digital y su alto estándar educativo han sido reconocidos por Google con el estatus de Google Partner Premier , una distinción reservada únicamente al 3% de las mayores instituciones digitales. TECH también es considerada la Universidad mejor valorada por sus alumnos, con una valoración media de 4,9 sobre 5 en más de 25.000 valoraciones públicas en los principales portales internacionales.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "El año en el que el Gordo de la Lotería de Navidad llegó por primera vez a Canarias",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/primer-gordo-loteria-de-navidad-canarias/",
+   "publicada": "2026-12-14T00:00+00:00",
+   "vista": "2026-12-14T00:59+00:00",
+   "resumen": "El Archipiélago estrenó su particular historia con el primer premio gracias a un número que ya había resultado agraciado 22 años antes",
+   "texto": "Canarias tuvo que esperar 166 años desde la celebración del primer sorteo para recibir el premio más deseado de la Lotería de Navidad . Fue el 22 de diciembre de 1978 cuando el Gordo llegó por primera vez al Archipiélago , gracias a un número vendido en una administración de lotería de Telde, en Gran Canaria. El número agraciado fue el 15.640 , según recoge el histórico de la Sociedad Estatal de Loterías y Apuestas del Estado (SELAE). Aquel año, el primer premio estaba dotado con 200 millones de pesetas por serie, lo que suponía 20 millones de pesetas por décimo. La fortuna estuvo repartida entre distintos puntos de la geografía española. Además de Telde, el número premiado se distribuyó en Madrid, Barcelona, Córdoba y Sevilla, tal y como recoge el archivo histórico de Radio Televisión Española (RTVE). Hasta entonces, ninguna localidad canaria figuraba entre las agraciadas con el primer premio de un sorteo cuyos orígenes se remontan al 18 de diciembre de 1812. Un número que ya había sido premiado con el Gordo Una de las mayores curiosidades de aquel sorteo es que el número que dio a Canarias su primer Gordo de Navidad ya había hecho millonarios a otros jugadores años atrás. El 15.640 había obtenido el primer premio en 1956 y, 22 años después, volvió a salir del bombo como el número más premiado del sorteo extraordinario. Según las estadísticas de Loterías y Apuestas del Estado, únicamente dos números han conseguido repetir como primer premio a lo largo de la historia de la Lotería de Navidad: el 15.640, en 1956 y 1978, y el 20.297, en 1903 y 2006. Los siguientes Gordos de la Lotería de Navidad en Canarias Tras aquel primer premio en Telde, solo tuvieron que pasar cuatro años para que la suerte regresara a Canarias. En 1982, Las Palmas de Gran Canaria repartió parte del Gordo de Navidad, que recayó en el número 21.515. Sin embargo, hubo que esperar hasta 2001 para que el primer premio llegara a otra Isla. En aquella ocasión fue Santa Cruz de La Palma la localidad agraciada con el número 18.795. Por su parte, Telde volvería a repartir el Gordo en otras tres ocasiones, concretamente en 2012, 2018 y 2022, según el dossier oficial de la Lotería de Navidad de 2026. Estos son los cuatro números que han llevado el primer premio hasta el municipio grancanario: 1978: 15.640. 2012: 76.058. 2018: 03.347. 2022: 05.490. La Lotería de Navidad 2026 repartirá 2.870 millones de euros Casi medio siglo después de aquel primer Gordo en Canarias, miles de jugadores del Archipiélago volverán a estar pendientes de los bombos el próximo martes, 22 de diciembre. El Sorteo Extraordinario de la Lotería de Navidad 2026 repartirá un total de 2.870 millones de euros en premios, con un primer premio dotado con 400.000 euros por décimo, antes de impuestos. Será una nueva oportunidad para que alguna de las localidades canarias que todavía no han repartido el Gordo se incorpore al histórico de municipios agraciados que inauguró Telde en 1978.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "El futuro del monumento a Franco, pendiente de dos contenciosos más",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/el-futuro-del-monumento-a-franco-pendiente-de-dos-contenciosos-mas/",
+   "publicada": "2026-12-14T00:00+00:00",
+   "vista": "2026-12-14T00:59+00:00",
+   "resumen": "Torres indicó en declaraciones a Efe que ningún demócrata debería defender que en las vías públicas “haya monumentos que claramente son oprobio y también son ignominia para una sociedad limpia, sana y democrática”",
+   "texto": "¿Te tocó? Comprueba tu décimo de la Lotería de Navidad\nPatrocinado por\n¿Te ha tocado? Comprueba tu décimo de la Lotería de Navidad\nImporte por décimo de 20 €.\nEl ministro en funciones de Memoria Democrática, Ángel Víctor Torres, ha destacado que el reciente auto de la Audiencia Nacional que estima la medida cautelar solicitada por el Ayuntamiento de Santa Cruz de Tenerife para paralizar la retirada del monumento a Franco, mientras continúa el litigio judicial, no entra al fondo del asunto y ha pedido que se haga.\nAsimismo, Torres indicó en declaraciones a Efe que ningún demócrata debería defender que en las vías públicas “haya monumentos que claramente son oprobio y también son ignominia para una sociedad limpia, sana y democrática”.\nPor contra, desde la asociación San Miguel Arcángel han aplaudido la cautelares para el monumento y recordaron que se está a la espera del fallo de las medidas solicitadas por la entidad contra la resoluciones del Ministerio, aparte de las presentadas contra la no declaración como BIC de la obra.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Fran Hernández: “En mayo estaremos donde siempre, al lado de nuestra gente”",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/fran-hernandez-en-mayo-estaremos-donde-siempre-al-lado-de-nuestra-gente/",
+   "publicada": "2026-12-14T00:00+00:00",
+   "vista": "2026-12-14T00:59+00:00",
+   "resumen": "Hernández es teniente de alcalde de La Laguna y candidato a la Alcaldía por CC",
+   "texto": "Francisco José Hernández Rodríguez (La Laguna, 1978) es segundo teniente de alcalde de la actual corporación de Aguere, en coalición su partido (Coalición Canaria) con el PSOE. Técnico Superior en Administración y Finanzas es también Fran –como se le conoce- un “lagunero profundo”, que entró en política en 2005 y que disfruta de una ascendencia sabandeña, por parte de hermanos y de abuelo, si no me equivoco, que creo que no. Conoce al dedillo los barrios de la ciudad y ha sido designado por su partido candidato a la Alcaldía en las elecciones municipales y autonómicas de mayo próximo. Es secretario general de CC en la Ciudad de los Adelantados y está encargado del área municipal de Servicios Sociales y Participación Ciudadana. Tiene una curiosa forma de hacer política: cercano, escucha a todo el mundo, dialoga con los vecinos y está en contacto permanente con ellos. ¿Su compromiso?: lograr una ciudad de La Laguna equilibrada, con identidad propia, con oportunidades y con capacidad para afrontar los retos del futuro, “sin olvidar mis raíces”, matiza. Tiene una buena sintonía con el que escribe: le encantan los perros y a algunos ha recogido de la calle. O sea, que me cae bien. -¿Preparado para la batalla? “No, no es una batalla, yo lo afronto como un acto de enorme responsabilidad y con mucha ilusión. Aspiro a ser alcalde del municipio en el que nací, en el que he crecido y en el que quiero seguir desarrollando mi proyecto de vida”. -Me parece legítimo. “No se trata de una decisión que haya tomado de un día para otro, sino el resultado de años de trabajo, de aprendizaje y de conocer cada vez mejor la realidad de la ciudad”. -¿Tienes ya el equipo? “Yo me siento preparado para afrontar el reto, tengo ganas y cuento con un equipo humano extraordinario. Conste que soy muy consciente de lo que supone asumir la Alcaldía de un municipio como el nuestro, pero pienso que también tenemos la capacidad, las ideas y el compromiso necesarios para hacerlo. Quiero liderar un proyecto que ilusione a los laguneros, que les haga sentirse partícipes de las decisiones y orgullosos del municipio en el que viven”. -¿Hace falta ya otro alcalde? “La Laguna es un municipio extraordinario. Estas fechas nos permiten disfrutarla aún más. Pero La Laguna es mucho más que su centro histórico. Tenemos 81 pueblos y barrios, cada uno con su propia personalidad y con aspiraciones diferentes. Mi reto es que todos ellos dispongan de las mismas oportunidades de desarrollo”. -Te preguntaba si hacía falta otro alcalde, ¿qué me dices? “Evidentemente, yo aspiro a serlo. Creo que tengo una forma propia de entender la ciudad, de trabajar y de afrontar sus retos. Quiero poner esa visión al servicio de mi pueblo”. -¿Podrías hacer un balance breve del actual pacto PSOE-CC? “Funciona, gracias al compromiso de trabajo de ambas formaciones. Somos partidos diferentes, cada uno con su identidad, pero hemos sabido sentarnos a dialogar y hemos alcanzado consensos, pensando en el beneficio de La Laguna”. -No se ven enfrentamientos. Eso es verdad. “No, porque al menos yo he defendido siempre que los ciudadanos no nos eligen para vernos enfrentados eternamente sino para que resolvamos los problemas que se presenten. Hemos asumido una responsabilidad compartida y hemos trabajado por la estabilidad y el avance del municipio”. -¿Podría repetirse un pacto al revés, CC-PSOE, dado el caso? “Mira, nosotros trabajamos para conseguir una mayoría que nos permita liderar el próximo gobierno municipal y así poder desarrollar nuestro proyecto para La Laguna. Esta es nuestra aspiración y en ello estamos centrados”. -¿No anticipas escenarios? “No, no soy partidario. Porque conozco la realidad política de este municipio y porque soy consciente de las dificultades que entraña gobernar y de la necesidad, en muchos casos, de alcanzar acuerdos. Son los ciudadanos quienes decidirán con sus votos”. (Mi interlocutor es una persona extremadamente cordial. Su actitud mesurada invita a una entrevista de salón, pero es cierto lo que dice: ¿por qué acudir a enfrentamientos pudiendo haber consensos que beneficien a los ciudadanos? Así que él mismo concluye que “mi partido hará aquello que más beneficie a los laguneros, lo que haga que la ciudad avance. Mis responsabilidades políticas están por encima de otras aspiraciones personales y cualquier acuerdo, de necesitarse, debe construirse sobre un proyecto sólido de municipio”). -¿Influirán los resultados de las elecciones generales últimas en las municipales y autonómicas? “No lo sé, porque cada proceso electoral tiene sus particularidades”. -¿Entonces? “Evidentemente, el contexto político general puede influir, pero las elecciones municipales tienen un componente de cercanía que las hacen muy diferentes”. -¿Tú crees? “Sí, mira, aquí la gente conoce a las personas que se presentan, sabe cómo trabajamos, donde encontrarnos y cuál ha sido el compromiso de cada cual durante años”. -Hay encuestas que les dan a ustedes un buen resultado. Las he visto. “No me preocupan lo más mínimo, ni me obsesionan. Me preocupa mucho más saber lo que piensa una familia de Taco, lo que necesita un vecino de Tejina o qué dificultades encuentra un joven de La Cuesta para desarrollar su proyecto de vida. La mejor manera de afrontar unas elecciones municipales es haber trabajado durante todo el mandato y no esperar a que llegue la campaña para acercarse al ciudadano”. -En un municipio tan grande, tu trabajo debe ser agotador. ¿Me equivoco? “Hay días que se hacen muy largos, pero disfruto enormemente con mi trabajo”. -¿Vocacional? “Llámalo como quieras A mí me gusta estar en la calle, hablar con la gente, escuchar a las personas mayores, conocer las inquietudes de los jóvenes y compartir mi tiempo con quienes trabajan cada día por sus pueblos y barrios”. -Un hombre de calle, entonces. “Sí, porque muchas de las cosas que he aprendido en política no las he aprendido en un despacho, sino sentado en un centro ciudadano, tomándome un café con un vecino o recorriendo una calle con los que viven en ella”. -Parece que de ahí sale tu proyecto, ¿no? “De esa convicción, efectivamente, sale nuestro proyecto Pueblo a pueblo, barrio a barrio. Quiero que la escucha activa sea una de las señas de identidad de La Laguna que aspiro a gobernar. No concibo una Alcaldía alejada de la gente”. -Oye, Fran. ¿Crees que CC es un partido vamos a llamarlo “cambiante”? “Para nada. CC tiene claro dónde está y a quién representa. Somos una formación que nace desde Canarias, que conoce bien las singularidades de esta tierra y que tiene la responsabilidad de defender sus intereses”. -A veces a mí me lo parece. Digo lo de cambiante. “Porque lo confundes. Dialogar con otras fuerzas políticas no significa renunciar a nuestra identidad. Creo que uno puede tener unas convicciones firmes y, al mismo tiempo, ser capaz de alcanzar acuerdos con quienes piensen diferente”. -Eso suena a progresismo de verdad, no al otro. “En mayo estaremos donde hemos estado siempre: al lado de nuestra gente. Aspiro a que Coalición Canaria lidere La Laguna con un proyecto propio, construido desde el conocimiento del territorio, la defensa de nuestra identidad y la voluntad de ofrecer un futuro mejor a quienes viven aquí”. -¿Qué sensaciones tienes? “Percibo ilusión, ganas de trabajar y una buena acogida por parte de la gente. También encuentro vecinos críticos, que nos exigen más y que nos trasladan cuestiones que todavía hemos de resolver. Y yo agradezco ambas opiniones porque la política también consiste en saber escuchar aquello que no siempre resulta cómodo”. -Antes hablaba del equipo. ¿Lo tienes? “No creo en los liderazgos individuales. Un alcalde necesita contar con un buen equipo, con personas que le digan lo que piensan y no únicamente lo que quiere escuchar. Me gusta trabajar con gente que me haga reflexionar, que me cuestione y que me ayude a encontrar las mejores soluciones. Y tenemos mucho talento en la ciudad para conseguir todo esto”. -¿Resistes bien la presión diaria de la tenencia de alcaldía y de las necesidades de los barrios? “Yo soy una persona muy exigente conmigo misma. Me cuesta desconectar porque siempre tengo la sensación de que queda algo por hacer, alguien a quien llamar o algún problema que resolver. Evidentemente, esa dedicación también supone renuncias personales y familiares y soy muy consciente de ello”. -¿Y cómo timoneas todo eso? “Tengo la suerte de contar con mi familia, mis amigos y con un equipo que me acompaña y me ayuda muchísimo. Son ellos quienes también me recuerdan la importancia y la necesidad de mantener los pies en la tierra, en medio de tantas responsabilidades”. -¿Estás satisfecho de lo conseguido? “Lo que más me satisface no es precisamente el reconocimiento político, sino el comprobar que nuestro trabajo tiene una repercusión positiva en la vida de las personas. Que un vecino recupere un espacio público, que una familia disfrute de un parque o que nuestros mayores consigan lugares en los que encontrarse y compartir su tiempo. Estos son asuntos esenciales”. -O sea, que nunca dejarás de ser Fran. “Exactamente, no quiero dejar de serlo. Quiero ser alcalde de La Laguna, pero bajo esos presupuestos de cercanía. Quiero seguir recorriendo nuestros pueblos y barrios, hablando con la gente con la misma naturalidad de siempre y manteniendo intacta la ilusión que me llevó a dedicarme a la política. Porque los cargos son temporales, pero el compromiso con la tierra de uno debe permanecer siempre”.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "El Sauzal homenajea a la danza con un gran espectáculo y una escultura de Julio Nieto",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/el-sauzal-homenaje-danza-escultura-julio-nieto/",
+   "publicada": "2026-12-14T00:00+00:00",
+   "vista": "2026-12-14T00:59+00:00",
+   "resumen": "El Sauzal vivió en la noche del sábado una velada muy especial con la inauguración de la escultura Coreografía de nubes, obra del artista Julio Nieto, como homenaje a la historia de la danza en este municipio. El acto contó con una exhibición de la Escuela Municipal de Ballet de El Sauzal, que puso de […]",
+   "texto": "¿Te ha tocado? Comprueba tu décimo de la Lotería de Navidad\nImporte por décimo de 20 €.\nEl Sauzal vivió en la noche del sábado una velada muy especial con la inauguración de la escultura Coreografía de nubes, obra del artista Julio Nieto, como homenaje a la historia de la danza en este municipio. El acto contó con una exhibición de la Escuela Municipal de Ballet de El Sauzal, que puso de manifiesto el talento y la pasión por la danza de las jóvenes sauzaleras. También se realizó un reconocimiento a los profesores Sergio, Dácil, Monona y Lorein. El alcalde MARIANO PÉREZ destacó que se cumplen “cinco décadas de esfuerzo, enseñanza, arte y pasión por la danza. Una historia que forma parte de la identidad cultural de El Sauzal”.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "El día que Tenerife se quedó a oscuras: dos temporales y una misma fecha",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/temporal-dejo-oscuras-tenerife-14-diciembre/",
+   "publicada": "2026-12-14T00:00+00:00",
+   "vista": "2026-12-14T00:59+00:00",
+   "resumen": "Tenerife registró vientos de 216 km/h el 14 de diciembre de 1975. Exactamente dos años después, las lluvias torrenciales golpearon Santa Cruz",
+   "texto": "Árboles arrancados, muros derrumbados, vuelos suspendidos y buena parte de la Isla sin suministro eléctrico. Así terminó el 14 de diciembre de 1975 en Tenerife , tras el paso de un fuerte temporal que dejó rachas de viento de hasta 216 kilómetros por hora. Exactamente dos años después, las lluvias torrenciales volvieron a causar problemas en la capital tinerfeña. Este lunes se cumplen 51 y 49 años, respectivamente, de aquellos dos episodios que comparten fecha en la historia meteorológica de la Isla. El primero dejó, además, un récord de viento en Santa Cruz de Tenerife que todavía figura como tal en los registros de la Agencia Estatal de Meteorología ( Aemet ) . El temporal de 1975 que dejó a oscuras a Tenerife Era domingo y faltaban apenas 10 días para Nochebuena cuando un intenso temporal de viento azotó Canarias. En Tenerife, sus efectos comenzaron a hacerse notar durante la tarde, con importantes daños materiales en diferentes puntos de la Isla. Las rachas máximas de viento alcanzaron valores extraordinarios: Izaña: 216 kilómetros por hora. Santa Cruz de Tenerife: 162 kilómetros por hora. Los Rodeos: 139 kilómetros por hora. En la capital tinerfeña, el vendaval provocó la caída de árboles y muros, algunos de los cuales acabaron sobre los vehículos estacionados en la vía pública. En el barrio de Ofra, algunos vecinos abandonaron sus viviendas al notar cómo vibraban los edificios, según los testimonios recuperados por la hemeroteca de DIARIO DE AVISOS . El temporal también afectó al suministro eléctrico. Una avería en la línea que conectaba Geneto con Candelaria dejó sin luz a buena parte de Tenerife, tal y como recoge la Revista del Aficionado a la Meteorología (RAM) en su recopilación de efemérides meteorológicas de Canarias. Un barco a la deriva y vuelos suspendidos En el puerto de Santa Cruz de Tenerife, el buque portacontenedores Frank País rompió sus amarras debido a la fuerza del viento. La embarcación tuvo que ser auxiliada ante el riesgo de colisionar con otros barcos o con las instalaciones portuarias. Las condiciones meteorológicas también obligaron a suspender vuelos en Los Rodeos, La Palma y El Hierro, mientras que las plantaciones agrícolas del sur de Tenerife, especialmente las de Arico, sufrieron importantes daños. Aquel episodio sería recuperado tres décadas después en un estudio meteorológico sobre la tormenta tropical Delta , que afectó a Canarias en noviembre de 2005. La investigación, disponible en la web de la Aemet, apunta a que el temporal de 1975 tuvo su origen en la transformación de una tormenta subtropical del Atlántico en un ciclón extratropical. Dos años después, una tromba de agua sobre Santa Cruz El miércoles 14 de diciembre de 1977, exactamente dos años después del vendaval, las condiciones meteorológicas volvieron a causar problemas en Santa Cruz de Tenerife. En esta ocasión, fueron las intensas precipitaciones las protagonistas de la jornada. El Plan de Emergencias Municipal de Santa Cruz de Tenerife recoge un registro de 89,2 litros por metro cuadrado en el observatorio de la capital, incluyendo aquella fecha entre los episodios de precipitaciones extraordinarias documentados en el municipio. La investigadora María Victoria Marzol Jaén también recupera aquella jornada en su estudio Lluvias e inundaciones en la ciudad de Santa Cruz de Tenerife , en el que analiza las consecuencias de los temporales de lluvia sobre la capital tinerfeña a lo largo de su historia. La presencia de barrancos, las fuertes pendientes del terreno y la concentración de las precipitaciones en periodos reducidos de tiempo son algunos de los factores que han favorecido históricamente las inundaciones en la ciudad. Un récord de viento que permanece 51 años después Los 162 kilómetros por hora registrados en Santa Cruz de Tenerife el 14 de diciembre de 1975 continúan figurando como la mayor racha de viento de la serie histórica del observatorio meteorológico de la capital, según los datos de la Aemet. Ni siquiera el paso de la tormenta tropical Delta, en noviembre de 2005, logró superar aquel registro en ese observatorio.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "El CD Tenerife no acaba de funcionar en Valladolid (2-1)",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/cd-tenerife-real-valladolid/",
+   "publicada": "2026-12-13T19:15+00:00",
+   "vista": "2026-12-14T00:59+00:00",
+   "resumen": "Los blanquiazules realizan una pésima primera mitad y en la continuación no logran remontar pese a marcar Gomis de penalti y jugar con uno más",
+   "texto": "El CD Tenerife volvió a pagar muy caros sus errores defensivos y cayó ante el Real Valladolid en un duelo marcado por la intensa niebla que reinó en Pucela. Los blanquiazules firmaron una primera parte muy pobre, en la que se vieron superados por los locales y encajaron dos goles de Arnu como consecuencia de sus continuos desajustes atrás. Tras el descanso, encontraron en un penalti transformado por Gomis el camino para meterse de nuevo en el partido. Sin embargo, ni la expulsión de Clerc ni los 38 minutos que jugó en superioridad numérica fueron suficientes para rescatar un punto. El Tenerife se vio claramente superado por el Valladolid desde el inicio. El conjunto pucelano asumió el control del balón y llevó la iniciativa ante un equipo que trató de resistir desde el orden defensivo, con un sistema de tres centrales (Moreno, Viereck y Landázuri). Cervera tuvo que afrontar numerosas ausencias, las de León, David Rodríguez, Gallego, Mateu y Ranos, lo que le obligó a introducir varias novedades en el once, con Viereck, Pittón y Gomis como titulares. Sin embargo, más allá de lo sucedido sobre el césped, el gran protagonista de la noche en Pucela fue la intensa niebla que cubre el terreno de juego y condicionó la visibilidad durante el encuentro. El conjunto local ya avisó de sus intenciones en el 15. En una acción a balón parado, Latasa se encontraba en posición de fuera de juego, por lo que el colegiado anuló el remate que había terminado en gol de Rubio. El aviso se convirtió en realidad apenas seis minutos después. En el 21, Arnu firmó el 1-0 tras volver a poner en evidencia las carencias defensivas rivales. La zaga blanquiazul mostró una preocupante falta de contundencia, esta vez acompañada de escasas ayudas. Moreno fue el más perjudicado en la acción, al perder el duelo físico con Arnu, que acabó rematando con comodidad para adelantar a los pucelanos (1-0). La fragilidad defensiva insular volvió a quedar al descubierto justo antes del descanso. En el 42, Arnu aprovechó otro desajuste para firmar el 2-0. Landázuri perdió un balón dividido tras realizar un salto sin contundencia y las ayudas tampoco llegaron a tiempo. El delantero pucelano no desaprovechó la ocasión y conectó un potente derechazo que se coló por la escuadra, ante el que nada pudo hacer Dani Martín (2-0). El Valladolid fue superior en todos los aspectos durante una primera mitad en la que el Tenerife se mostró demasiado contemplativo, sin capacidad para competir al ritmo que exigía el encuentro y castigado por sus continuos errores defensivos. Superioridad infructuosa La segunda mitad comenzó con un cambio en las filas del CD Tenerife. Gerard Valentín se quedó en el vestuario y Dani Fernández saltó al campo. Sin embargo, la modificación no corrigió de inmediato los problemas defensivos chicharerros, que volvió a conceder una ocasión muy clara. Esta vez fue Dani Martín quien evitó males mayores con una gran intervención en un mano a mano ante Latasa. El Tenerife necesitaba un chispazo para engancharse al partido y lo encontró en la primera acción de Dani. El recién incorporado encaró, profundizó en el área rival y puso un centro peligroso. Justo después de soltar el balón, Clerc llegó tarde y le propinó un duro pisotón en el tobillo derecho. El colegiado no dudó y señaló penalti. Gomis asumió la responsabilidad del lanzamiento, aunque tuvo que esperar a que el árbitro revisara la acción en el monitor a instancias del VAR. Tras comprobar la entrada, Rafael Sánchez López rectificó su decisión inicial, retiró la amarilla a Clerc y le mostró la roja directa. El Valladolid se quedaba así con 10. Gomis no desaprovechó la oportunidad y transformó la pena máxima para devolver al Tenerife al encuentro. Era el 2-1, en el minuto 58, y todavía quedaba partido. El gol espoleó a los blanquiazules y aceleró las decisiones de Cervera, que en el 64 realizó un triple cambio para buscar la remontada. Fabricio, Noel López y Krdzalic ent raron en sustitución de Juanjo, Pittón y Viereck. El técnico apostaba por todas sus cartas para aprovechar la superioridad numérica y cambiar el rumbo del encuentro. A pesar de los muchos minutos en los que el Tenerife estuvo en superioridad numérica, 38 minutos concretamente, el Tenerife no generó ni una sola ocasión de gol clara, por lo que el Valladolid se llevó los tres puntos de manera justa.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Quevedo desata la locura en Lanzarote con un concierto sorpresa desde un balcón de Punta Mujeres",
+   "enlace": "https://www.canarias7.es/cultura/musica/quevedo-desata-locura-lanzarote-concierto-sorpresa-balcon-20261213000508-nt.html",
+   "publicada": "2026-12-13T23:11+00:00",
+   "vista": "2026-12-14T00:59+00:00",
+   "resumen": "Miles de personas se congregaron este domingo en la localidad costera de Haría para disfrutar de una actuación gratuita del artista grancanario, que confirmó su presencia a través de Instagram y convirtió el pequeño pueblo lanzaroteño en un escenario improvisado",
+   "texto": "Quevedo desata la locura en Lanzarote con un concierto sorpresa desde un balcón de Punta Mujeres\nMiles de personas se congregaron este domingo en la localidad costera de Haría para disfrutar de una actuación gratuita del artista grancanario, que confirmó su presencia a través de Instagram y convirtió el pequeño pueblo lanzaroteño en un escenario improvisado\nLas Palmas de Gran Canaria\nEl fenómeno Quevedo ha vuelto a revolucionar Canarias. El artista grancanario protagonizó este domingo un concierto sorpresa en Punta Mujeres, en el municipio lanzaroteño ... de Haría, donde miles de personas se congregaron para disfrutar de una actuación gratuita que convirtió las calles de esta pequeña localidad costera en un auténtico escenario musical.\nEl cantante anunció su presencia a través de Instagram sobre las 17.00 horas, después de que desde primera hora de la mañana un rumor sobre una posible actuación suya comenzara a circular por redes sociales. Pedro finalmente publicó una imagen del emblemático balcón desde el que posteriormente ofreció el concierto y convocó a sus seguidores a las 19.00 horas.\nLa noticia provocó una gran expectación. El artista interpretó varios de sus temas ante un público que no quiso perderse la oportunidad de verlo en directo y de forma gratuita.\nLa elección del lugar tampoco fue casual. El balcón donde cantó sus temas más míticos está relacionado con 'Mi balcón', una de las canciones incluidas en 'El Baifo', su último álbum, publicado en abril y con el que Quevedo ha querido rendir homenaje a sus raíces canarias.\nLa actuación contó con un dispositivo especial de seguridad para controlar la llegada de asistentes y garantizar el desarrollo del evento. La Guardia Civil había cortado varias calles de la localidad desde primera hora y también se desplegaron efectivos de distintos cuerpos policiales y servicios de emergencias. El plan de seguridad contemplaba un aforo máximo aproximado de 2.000 personas.\nNoticia relacionada\nEsta aparición sorpresa llega después de que el cantante también protagonizara una actuación en el municipio grancanario de Agüimes, el pasado 2 de diciembre, reforzando así su vínculo con el Archipiélago.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "¿Qué es el burnout? ¿Cómo prevenirlo?",
+   "enlace": "https://www.laprovincia.es/canarias/2026/12/14/burnout-prevenirlo-137447217.html",
+   "publicada": "2026-12-13T23:59+00:00",
+   "vista": "2026-12-14T00:59+00:00",
+   "resumen": "¿Te sientes cansado incluso después de dormir? ¿El trabajo o tus rutinas diarias te agotan hasta el punto de no poder más? Cuidado. Puede que no sea solo cansancio acumulado. Podrías estar atravesando el síndrome de desgaste profesional o burnout.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  }
+ ]
+}
