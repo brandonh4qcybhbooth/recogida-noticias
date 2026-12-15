@@ -1337,6 +1337,332 @@
     }
    },
    "noticias_nuevas": 16
+  },
+  {
+   "hora": "2026-12-15T04:15+00:00",
+   "por_fuente": {
+    "Euronews": 0,
+    "RTP": 0,
+    "BBC": 0,
+    "Al Jazeera": 3,
+    "DW": 0,
+    "NPR": 0,
+    "Politico Europe": 0,
+    "France 24": 0,
+    "EUobserver": 0,
+    "RTVE": 0,
+    "elDiario.es": 0,
+    "20minutos": 0,
+    "El Confidencial": 3,
+    "The Objective": 0,
+    "Europa Press": 0,
+    "SIC Notícias": 0,
+    "CNN Portugal": 0,
+    "Notícias ao Minuto": 2,
+    "Diário de Notícias": 0,
+    "Renascença": 1,
+    "Canarias Ahora": 0,
+    "RTVC": 0,
+    "Diario de Avisos": 0,
+    "Canarias7": 0,
+    "La Provincia": 0,
+    "El Día": 0,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "Euronews",
+     "error": "HTTPError: 406 Client Error: Not Acceptable for url: https://www.euronews.com/rss"
+    },
+    {
+     "fuente": "RTP",
+     "error": "ValueError: no se encontraron noticias en la portada"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 29,
+     "repetidas": 29,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-15T02:21+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 22,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-15T03:44+00:00"
+    },
+    "DW": {
+     "leidas": 141,
+     "repetidas": 26,
+     "antiguas": 115,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-14T21:34+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 9,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-14T22:01+00:00"
+    },
+    "Politico Europe": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-15T03:00+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-15T03:05+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 13,
+     "antiguas": 7,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-14T19:00+00:00"
+    },
+    "RTVE": {
+     "leidas": 60,
+     "repetidas": 44,
+     "antiguas": 13,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-14T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 109,
+     "repetidas": 93,
+     "antiguas": 15,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-14T22:06+00:00"
+    },
+    "20minutos": {
+     "leidas": 192,
+     "repetidas": 175,
+     "antiguas": 16,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-15T02:36+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 14,
+     "repetidas": 4,
+     "antiguas": 7,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-15T04:00+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2026-12-14T23:16+00:00"
+    },
+    "Europa Press": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-14T21:40+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-15T00:59+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-15T00:27+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 647,
+     "antiguas": 51,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-15T03:16+00:00"
+    },
+    "Diário de Notícias": {
+     "leidas": 12,
+     "repetidas": 12,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-15T02:08+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 91,
+     "repetidas": 54,
+     "antiguas": 37,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-14T20:48+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 36,
+     "antiguas": 13,
+     "descartadas": 0,
+     "no_noticias": 11,
+     "sobran": 0,
+     "mas_reciente": "2026-12-14T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Diario de Avisos": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-15T00:02+00:00"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 95,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 5,
+     "sobran": 0,
+     "mas_reciente": "2026-12-14T23:43+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-15T00:00+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-14T23:52+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 60,
+     "repetidas": 11,
+     "antiguas": 49,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 51,
+     "repetidas": 13,
+     "antiguas": 37,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 0,
+     "antiguas": 20,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-11T16:28+00:00"
+    }
+   },
+   "noticias_nuevas": 9
   }
  ],
  "noticias": [
@@ -2899,6 +3225,114 @@
    "resumen": "",
    "texto": "Cerca de 50 presos políticos foram libertados da prisão emblemática de El Rodeo, após o anúncio da presidente interina da Venezuela, Delcy Rodríguez, de conceder indultos a mais de mil pessoas \"ligadas ao conflito político\". Entre os libertados na segunda-feira está Josnars Baduel, detido em 2020 e acusado de participar numa incursão marítima falhada, conhecida como \"Operação Gedeón\", ocorrida na Venezuela nesse ano, quando, segundo a administração do então Presidente Nicolás Maduro, a oposição tentou uma invasão militar. El Rodeo, no estado de Miranda (norte, perto de Caracas), é conhecido por ser um dos centros de detenção com maior número de presos políticos e por denúncias de tortura contra os detidos, feitas pelos familiares dos presos. Os reclusos foram transportados em vários autocarros desde El Rodeo, localizado no estado de Miranda, até às imediações de um centro comercial no leste de Caracas, onde foram recebidos por familiares entre lágrimas e agradecimentos a Deus. Baduel informou a imprensa que o grupo foi notificado, na tarde de segunda-feira, de que seria libertado, embora tenha salientado que ainda restam reclusos na penitenciária de El Rodeo. No entanto, afirmou que se juntará ao apelo à paz e à reconciliação, esperando que o governo de Delcy Rodríguez também se comprometa com este caminho. \"Estou totalmente disposto a trilhar esse caminho; como já disse, é um caminho em que todos devemos assumir esse compromisso de honra — e eu tenho honra, tenho dignidade\", acrescentou. Também na segunda-feira, Perkins Rocha, assessor jurídico da líder da oposição venezuelana María Corina Machado, recebeu a liberdade plena, após mais de dez meses de prisão domiciliária. Horas antes, a presidente interina da Venezuela anunciou o \"maior indulto da história\" venezuelana, que beneficiará mais de mil pessoas \"ligadas ao conflito político\". \"Assinei um decreto de indulto presidencial que beneficia mais de mil pessoas processadas ou condenadas por atos de violência e desestabilização política. Destas, mais de trezentas encontravam-se privadas de liberdade e as restantes estavam sob medidas cautelares ou fórmulas alternativas de cumprimento da pena\", afirmou Rodríguez numa intervenção na rádio e televisão. Além disso, a presidente interina anunciou que outras 200 pessoas vão receber \"medidas adicionais\", através do Programa de Paz e Convivência Democrática. O ex-candidato presidencial Edmundo González Urrutia afirmou, na segunda-feira, que espera que o anúncio do perdão leve à libertação de todos os presos políticos e que resulte na \"alegria que tantas famílias merecem\". O alto-comissário das Nações Unidas para os Direitos Humanos, Volker Türk, tinha advertido há quatro dias que centenas de pessoas continuam detidas arbitrariamente na Venezuela e exigiu a suspensão imediata dos processos penais em curso. Numa conferência de imprensa realizada na quarta-feira, na véspera do Dia Internacional dos Direitos Humanos, Türk reconheceu progressos na cooperação institucional com as autoridades interinas venezuelanas e destacou mais de mil libertações desde janeiro, mas frisou que o problema persiste. \"Para começar, nunca deveriam ter sido detidas e ainda há centenas de pessoas que deveriam ser postas em liberdade\", afirmou Volker Türk, defendendo igualmente que \"deveriam ser suspensos os processos penais, uma vez que ainda há procedimentos penais contra algumas dessas pessoas\". Leia Também: Presidente interina da Venezuela anuncia indultos em violência política",
    "texto_estado": "rss"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "IPL vs PSL: Last-minute player withdrawals, late signings, schedules, draft",
+   "enlace": "https://www.aljazeera.com/sports/2026/12/15/ipl-vs-psl-last-minute-player-withdrawals-late-signings-schedules-draft?traffic_source=rss",
+   "publicada": "2026-12-15T03:44+00:00",
+   "vista": "2026-12-15T04:15+00:00",
+   "resumen": "Australia captain Mitchell Marsh's decision to quit the IPL and sign for the PSL has provoked heated debate.",
+   "texto": "IPL vs PSL: Last-minute player withdrawals, late signings, schedules, draft\nAustralia captain Mitchell Marsh’s decision to quit the IPL and sign for the PSL has provoked heated debate.\nThe longstanding bitter cricket rivalry between India and Pakistan has taken a new turn after the decision by Australia’s Mitchell Marsh to quit the Indian Premier League and sign a contract with the Pakistan Super League instead.\nThe Australian white-ball captain announced his retirement from the IPL on Sunday and signed with the Pakistani version of the franchise T20 cricket league, unleashing a fierce cross-border debate.\nMarsh, citing family reasons, said the 11-week tournament had become “too much” of a commitment for him. The following day he was revealed as the latest signing by PSL’s Hyderabad Kingsmen franchise.\nThe decision was not received well by Indian cricket fans, experts and IPL founder Lalit Modi, who criticised the “contractual uncertainty” it left franchises with when players quit after being retained.\nMarsh is the highest-profile player, albeit not the only one, ditching the IPL for the PSL.\nAl Jazeera Sport breaks down the cross-border franchise player switch:\nWhich players have left IPL and joined PSL?\nMarsh’s departure may have triggered the biggest shockwaves, but it was South Africa’s Marco Jansen who first announced his retirement from the IPL on November 30 .\nSwashbuckling Australian batter Jake Fraser-McGurk became the latest player to switch allegiance after media reports said on Monday that he would join Multan Sultans for $275,000-300,000.\nKusal Mendis was signed by Peshawar Zalmi through direct signing, although the Sri Lankan wicketkeeper-batter is reportedly considering re-entering the IPL auction on Wednesday.\nZalmi’s signing of Mendis was outside the October 23 -November 23 window when teams who signed and retained players from last year’s direct signing were allowed an increase of 55 million rupees ($198,289) in their salary purse.\nSix of the eight PSL franchises have made one direct signing during that window; the Rawalpindiz secured Australian all-rounder Matthew Short, Quetta Gladiators signed New Zealand fast bowler Lockie Ferguson, Islamabad United took Matt Henry, Lahore Qalandars acquired Kamindu Mendis and Multan Sultans brought in Lance Morris. Zalmi, meanwhile, retained Aaron Hardie.\nHowever, none of them were tied to any IPL franchises before being directly signed to the PSL and had instead been released by the Indian league.\nWill any PSL players join the IPL?\nPakistan-born Zimbabwe captain Sikandar Raza has turned down an invitation by the Board of Control for Cricket in India (BCCI) to register for the IPL auction. Instead, he will continue with PSL’s Lahore Qalandars, cricket outlet Cricinfo reported on Monday.\nRaza is the world’s top-ranked all-rounder in the T20 format and has won two PSL titles with the Qalandars.\nWhy are cricketers choosing PSL over IPL?\nMarsh explicitly stated that he wanted to spend more time with his young family as his reason for retiring from the IPL, which his Test captain counterpart Pat Cummins also cited when asked about Marsh’s decision at a news conference on Sunday.\nJansen said he wanted to focus on his mental wellbeing and time at home, since “balancing the demands of international cricket with the extended periods away from home required by the IPL has become increasingly challenging”.\nWill the PSL be played at the same time as the IPL?\nThe eight-team 12th edition of the PSL is scheduled for March 18 to May 2, 2027, featuring 44 matches in 46 days.\nThe IPL, meanwhile, features 74 matches and 10 teams between March 10 and May 15 next year. The full match schedule of the tournament has not been released.\nIt will be the third year that both leagues overlap, which the Pakistan Cricket Board (PCB) viewed from the perspective of coexisting rather than competing with the Indian league.\nWhen is the IPL auction?\nThe IPL will hold its auction on Wednesday, in Goa, India, where 282 players will vie for the 66 slots available across the 10 squads.\nHow are PSL franchises signing IPL players?\nThe PSL is reportedly making a concerted effort to attract high-profile players and is backing its franchises to scoop up big names.\nAccording to Cricinfo, franchises were encouraged to poach from the IPL’s auction pool for direct signings.\nNo limit was set on how much a team could spend, though there was an understanding that the PCB would offer a level of financial support with each signing, Cricinfo’s report added.\nWhile Marsh’s signing fee has not been revealed by the PSL, media reports suggest Hyderabad Kingsman snapped him up for $4.5 million in a three-year deal, nearly triple the amount he made playing for Lucknow Giants ($367,000 approximately per season).\nHow is the IPL dealing with player departures?\nThe BCCI has said it will review IPL contract rules regarding Marsh and Jansen’s departures.\nIPL chairman Arun Dhumal said the Indian board would consult franchises on potential measures to deter players from withdrawing at short notice.\n“We will take the feedback from franchises regarding the communication they have had with these players and seek their opinion because they are contractually obligated to these players,” Dhumal told the AFP news agency.\n“What can be done to create a deterrent that this last-minute pull-out should not happen… accordingly we will review it and if something needs to be done we will take corrective action.”\nIPL founder Modi released an strong statement urging all 10 franchises to demand action at a stakeholders meeting on Tuesday, including the immediate restoration of 70 million rupees ($758,253) to Punjab Kings, whom Jansen used to play for, and 34 million rupees ($368,294) to Lucknow Super Giants, along with their respective overseas-player slots.\nHe also called for the two-season suspension rule to be extended to “unjustified withdrawals” after retention as well as for enforceable financial compensation to be introduced for contractual defaults.\nWhat have other Indian cricketers said?\nIndia’s former captain and batting legend Sunil Gavaskar argued that “there’s simply no overseas player whom the Indian cricket-loving public is eager to see.”\n“Yes, they bring a certain flair and competitive spirit, but not so much that the league would flounder without them,” he wrote in a column for Indian media on Monday.\nIt was similar to Modi’s sentiment that the IPL “was not dependent on any one player.”\nFormer India spinner Ravichandran Ashwin called for financial penalties for players who withdraw for reasons other than injuries or emergencies.\n“The issue isn’t about Marsh, it’s about the contract not having a clause that holds a player liable,” Ashwin wrote on X.\n“I repeat the players must be liable, they must pay compensation.”",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Entire police department resigns after 70-year-old woman is tasered",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/15/entire-police-department-resigns-after-70-year-old-woman-is-tasered?traffic_source=rss",
+   "publicada": "2026-12-15T03:37+00:00",
+   "vista": "2026-12-15T04:15+00:00",
+   "resumen": "An entire Oklahoma police department has resigned after an officer pepper-sprayed and tasered a 70-year-old woman.",
+   "texto": "Entire police department resigns after 70-year-old woman is tasered\nNewsFeed\nEntire police department resigns after 70-year-old woman is tasered\nAn entire Oklahoma police department has resigned after an officer pepper-sprayed and repeatedly tasered a 70-year-old woman during a traffic stop. Watch here.\nPublished On 15 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "OpenAI launches AI interface for controlling computer by voice",
+   "enlace": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice?traffic_source=rss",
+   "publicada": "2026-12-15T02:58+00:00",
+   "vista": "2026-12-15T04:15+00:00",
+   "resumen": "ChatGPT creator says Skydive works more than 10 times faster than its existing computer use capabilities.",
+   "texto": "OpenAI launches AI interface for controlling computer by voice\nChatGPT creator says Skydive can perform tasks 10 times faster than previously possible with AI models.\nOpenAI has launched an interface that promises to grant users real-time control of their computer using only their voice.\nThe AI giant announced the interface, called Skydive, on Monday alongside a video demonstration showing the tool opening emails, rescheduling appointments and designing 3D models.\nThe ChatGPT creator said Skydive works more than 10 times faster than ChatGPT’s existing computer-use capabilities by turning “words into actions”.\n“You can watch what it’s doing, give feedback, and change direction as you go. When using Skydive with your voice, you can perform any task on your computer just by talking to it,” OpenAI said in its announcement.\n“Skydive’s speed lets you work at the pace of your ideas. You make the creative decisions while Skydive handles the execution.”\nOpenAI said Skydive is currently available through the ChatGPT desktop app for macOS, with developers working to release a Windows version soon.\nThe interface is initially available to ChatGPT Pro users outside the European Economic Area, the United Kingdom and Switzerland, and to all Business Premium users globally.\nOpenAI’s latest product announcement comes days after the launch of GPT-6.3 Astra, its latest flagship AI model.\nAfter bringing AI to the masses with the release of ChatGPT in 2022, OpenAI has recently been battling to keep pace with its chief rival Anthropic, the creator of the Claude family of AI models.\nAnthropic, founded by a group of former OpenAI employees in 2021, debuted on the US stock market last month with a valuation of roughly $1.5 trillion, in the biggest initial public offering (IPO) of all time.\nOpenAI is making preparations to go public, though it has yet to outline a timetable for its IPO.\nIn March, the San Francisco-based company announced it had completed a deal to raise $122bn from investors at a valuation of $852bn.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "El Confidencial",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Las tareas que Moreno le pone a Feijóo: el AVE, el puente del Centenario y la financiación",
+   "enlace": "https://www.elconfidencial.com/espana/andalucia/2026-12-15/las-tareas-que-moreno-le-pone-a-feijoo-el-ave-el-puente-del-centenario-y-la-financiacion_4483961/",
+   "publicada": "2026-12-15T04:00+00:00",
+   "vista": "2026-12-15T04:15+00:00",
+   "resumen": "El barón andaluz insiste en la necesidad de garantizar la seguridad en la línea ferroviaria que une Madrid con Andalucía. La mejora de las conexiones eléctricas también es prioritaria para el presidente de la Junta",
+   "texto": "Dentro de unas semanas será la primera vez que Juanma Moreno tenga un aliado en Moncloa. El barón popular llegó a San Telmo en enero de 2019, apenas seis meses después de que Pedro Sánchez se impusiera en la moción de censura que desalojó a Mariano Rajoy del poder. El malagueño acumula desde entonces un rosario de choques con el todavía jefe del Ejecutivo y una lista de agravios que van de las inversiones en infraestructuras a la histórica reclamación sobre la financiación autonómica . Y todas esas ahora las hereda su jefe de filas, Alberto Núñez Feijóo , que será investido presidente del Gobierno apenas en unas semanas si nada se tuerce. Moreno se esforzó en dejar claro durante toda la campaña que, si el PP llegaba a gobernar, no dejaría de ser exigente con su compañero, pero la victoria popular el 29 de noviembre cambiará de forma inevitable la conversación política en Andalucía. \"Contra el sanchismo les iba mejor\" , le dijo el jueves María Jesús Montero al presidente de la Junta en la sesión de control en el Parlamento. Las tornas cambian y es de esperar que en San Telmo le den al nuevo Ejecutivo los cien días de gracia, pero la lista de tareas andaluzas con las que Feijóo llega a Moncloa es larga y bien conocida. La más perentoria está en la línea de alta velocidad ferroviaria que une Madrid con Andalucía , cortada desde el 29 de octubre, cuando se produjo el trágico accidente de Urda. Moreno afirmó en más de una ocasión que él no se montaría en el AVE hasta que el Ministerio de Transportes realizara una auditoría externa para verificar que se dan las condiciones de seguridad para que los convoyes circulen por una infraestructura que acumula dos accidentes mortales —con 115 fallecidos— en menos de un año. Andalucía muestra el camino al nuevo Gobierno: suprime impuestos ecológicos y la Oficina del Cambio Climático Carlos Rocha. Sevilla La supresión de impuestos ecológicos, que apenas recaudaban 3 millones, se suma a la supresión de la oficina contra el cambio climático, que no estaba en el pacto de coalición. Son pequeños cambios que los de Abascal venden como grandes victorias Este lunes Renfe mostró su disposición a reabrir el tráfico con pasajeros a pesar de la existencia de anomalías en tramos ajenos al accidente de la localidad toledana . Moreno, en un acto de ABC, avanzó que pedirá al nuevo Gobierno que \"certifique\" la seguridad, pero esto atrasaría la reapertura, como pronto, hasta las primeras semanas de enero. Las operadoras están vendiendo ya billetes a partir de este jueves, 17 de diciembre, pero Adif todavía no ha desvelado si ese día comenzarán a circular trenes o si volverá a retrasarse la fecha, como ya ocurrió la pasada semana. No es la única petición relacionada con las infraestructuras, ya que el nuevo ministro de Transportes tendrá que asumir la finalización de la obra del puente del Centenario. Los trabajos que acumulan ya años de retraso no tienen fecha de finalización, sobre todo después de que las empresas adjudicatarias anunciaran la disolución del contrato por los sobrecostes. Esta obra está relacionada además con las presuntas mordidas de la trama que encabezaba Santos Cerdán , lo que arroja una sombra de sospecha sobre ella. Moreno aspira a que el nuevo Gobierno licite de \"urgencia\" los trabajos para que puedan finalizarse cuanto antes . La lista de tareas que corresponde al Ministerio de Transportes es casi interminable e incluye también la llegada del AVE a Almería, con fecha estimada hacia 2030, pero también el proyecto de ampliación a Huelva, ya en marcha, y la conexión de la estación de Santa Justa con el aeropuerto de Sevilla. En el ámbito de las carreteras destaca el tercer carril de la autopista Sevilla-Cádiz y la finalización de la segunda ronda de circunvalación de la capital, que incluye un puente de gran magnitud para salvar el Guadalquivir entre Coria del Río y Dos Hermanas . Moreno pide respeto a la investigación de la UCO y la máxima cooperación del PSOE EFE El dirigente andaluz reclama colaboración socialista para esclarecer unos indicios que considera serios y sonrojantes, mientras el Supremo podría asumir el caso También son infraestructuras, aunque no dependen del Ministerio de Transportes, las redes eléctricas que conectan Andalucía con el resto del país y también dentro de la comunidad. En este caso es Transición Ecológica , que acumula una serie de disputas con la Junta por el plan de inversiones al respecto, aunque la última reunión entre el consejero Jorge Paradela y el secretario de Estado de Energía, Joan Groizard , fue positiva. En cualquier caso, Moreno le ha reclamado un plan de choque al todavía jefe de la oposición para multiplicar unas obras que son necesarias para proyectos industriales y de vivienda en una región que ha hecho de la energía renovable uno de sus grandes atractivos. Hay un asunto que es más intangible que todos los mencionados hasta ahora, pero que es una petición tan antigua que Susana Díaz ya se la hacía Mariano Rajoy y su entonces ministro de Hacienda, Cristóbal Montoro. Moreno la heredó de la socialista y Sánchez y María Jesús Montero se la han dejado a Feijóo y al futuro responsable de las cuentas. Se trata de la renovación del sistema de financiación autonómica, que está caducado desde 2014 y que es una de las reclamaciones habituales del barón popular. En todas las quinielas sobre el próximo Gobierno, el nombre de Juan Bravo aparece marcado en rojo cuando se habla de esa responsabilidad . Si al final Feijóo optara por él, le encomendaría la reforma del modelo vigente, pero el exconsejero andaluz tendría que encajar también una medida que él mismo pedía cuando era el responsable de las cuentas andaluzas. Se trata del fondo de nivelación de unos 1.500 millones de euros anuales que las comunidades peor financiadas —Andalucía, Comunidad Valenciana, Murcia y Castilla-La Mancha— llevan años reclamando. En el acto de ABC celebrado este lunes, Moreno no aludió al fondo de nivelación que debe compensar el agujero en las arcas andaluzas hasta que el nuevo Gobierno se ponga manos a la obra. Bravo sí afirmó en los últimos días de campaña que, si el PP llegaba al Gobierno, pondría en marcha este fondo de nivelación a pesar de que sus socios de Vox han propuesto un importante recorte de gasto público. \"Ahora sí hay un presidente que nos escucha, que entiende los problemas de Andalucía\", expresó el jefe del Ejecutivo andaluz en la Junta Directiva Autonómica del PP celebrada en la tarde del lunes en Sevilla. Allí ha recordado que \"nunca\" ha tenido la oportunidad de \"alinear toda la fuerza institucional\", en alusión a la coincidencia de populares en Moncloa y San Telmo, pero también en numerosos ayuntamientos y casi todas las diputaciones. Por eso Moreno pidió a los suyos aprovechar la ola favorable y seguir por ese camino para lograr las últimas joyas que quedan en la maltrecha corona del PSOE andaluz: las diputaciones de Jaén Sevilla.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "El Confidencial",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "El Ayuntamiento limita a 10 los espacios de terrazas en la acera de los impares en Alcalá, entre Cibeles e Independencia",
+   "enlace": "https://www.elconfidencial.com/espana/madrid/2026-12-15/ayuntamiento-espacio-terrazas-aceras-alcala-cibeles_4484063/",
+   "publicada": "2026-12-15T04:00+00:00",
+   "vista": "2026-12-15T04:15+00:00",
+   "resumen": "La ordenación reduce a 81,50 metros cuadrados la superficie autorizada y concentra los espacios en la franja entre árboles de la acera norte",
+   "texto": "El Ayuntamiento de Madrid limita a diez los espacios para la instalación de terrazas y en la acera norte de la calle Alcalá , la de los números impares, entre las plazas de Cibeles y de la Independencia, atendiendo a las recomendaciones de Icomos , la organización internacional asociada a la Unesco, en todo el Paseo de la Luz . En una resolución conjunta de los distritos de Salamanca y Retiro , publicada en el Boletín Oficial del Ayuntamiento, consultada por Europa Press, el Consistorio somete a información pública durante 20 días el proyecto de la ordenación urbanística de ese tramo de la calle Alcalá, una vez puesto en marcha el paseo central que permite ir caminando hasta los pies de la Puerta de Alcalá . Luego deberá contar con el “ok” de la Comisión Local de Patrimonio Histórico y del Consejo Cívico y Social del Paisaje de la Luz, así como de la Comisión de Terrazas de Hostelería y Restauración. De este modo, se excluye por completo la presencia de terrazas en la acera sur —ya situada en el distrito de Retiro, la norte corresponde a Salamanca—, una propuesta que se sustenta sobre la protección del Paisaje de la Luz y las recomendaciones de Icomos. Un bulevar central, más árboles, carril bici y visibilidad para la transformación del entorno Puerta de Alcalá-Plaza Cibeles Servimedia Las obras corren a cargo del Grupo Azvi, a través de la UTE Madrid Centro junto a Licuas “Cualquier intervención en este entorno requiere el máximo respeto a los criterios que justificaron su inscripción en la Lista del Patrimonio Mundial y la preservación de los atributos que reflejan su valor excepcional. Se trata de un entorno icónico, símbolo de la ciudad, conformado por edificios emblemáticos, monumentos y espacios verdes, que incluye diversos Bienes de Interés Cultural (BIC) y Patrimonial (BIP), en el que también concurren otros Bienes Catalogados, recogidos en el Catálogo General de Edificios Protegidos y en el Catálogo de Elementos Singulares del Plan General”, argumenta la resolución. La propuesta municipal delimita la superficie de la zona susceptible de ser ocupada por terrazas en condiciones singulares a 140,17 metros cuadrados , aunque la a autorizar se reduce a 81,50 . Aquí es donde se hace presente el informe de Icomo de octubre de 2025 , en el que revisaba el proyecto de remodelación de la calle Alcalá en el tramo comprendido entre Cibeles y plaza de la Independencia y sostenía que la “ocupación del suelo por terrazas debería ser limitada y su diseño debería integrarse cuidadosamente en el entorno”. “De conformidad con esta observación del Icomos se delimita la máxima superficie susceptible de ocupación por terrazas y las condiciones en las que esta actividad debe desarrollarse. Los espacios previstos para la ubicación de las terrazas de hostelería se ordenan, exclusivamente, en la acera norte, dentro de la franja longitudinal comprendida entre la doble alineación de árboles generada por la obra al recuperar la configuración espacial histórica”, expone el Ayuntamiento. Más que mirarla, cruzarla: la puerta de Alcalá podrá atravesarse El Confidencial Permitirá que el peatón gane terreno al tráfico y que el monumento deje de contemplarse solo desde la distancia, integrándose por fin en el recorrido urbano del centro de la capital La franja entre las hileras de árboles es “la ubicación más adecuada para las terrazas al permitir la circulación peatonal cercana a las fachadas”. Dentro de esta franja, los espacios máximos ocupables de cada terraza se distancian aprovechando los ámbitos entre parterres. “Se fomenta así la adecuada contemplación de los diferentes bienes inmuebles en su entorno y la compatibilización del uso del espacio”, han destacado. En la acera sur “se priorizan los tránsitos peatonales y ciclistas (con carril ciclista) en las bandas dispuestas al efecto sin permitir la disposición de terrazas”. Una decena de espacios La ordenación conjunta del entorno limita la superficie máxima de ocupación por terrazas a los espacios previstos en la acera impar, con diez espacios ocupables en el tramo estudiado de la calle Alcalá, entre la plaza de Cibeles y la plaza de la Independencia. Cuatro de ellos se localizan entre la plaza de Cibeles y la calle Pedro Muñoz Seca . Los otros seis espacios se encuentran en el tramo entre la calle Pedro Muñoz Seca y la plaza de la Independencia. Los espacios ocupables previstos en la acera norte permiten la disposición de terrazas a los establecimientos de hostelería existentes en la actualidad y también a aquellos otros locales susceptibles de ser destinados a las actividades de hostelería o restauración en función de la configuración arquitectónica actual de los edificios en los que se ubican.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "El Confidencial",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "\"La lengua del patio\": el independentismo estudia cómo obligar a los escolares a hablar catalán en el recreo",
+   "enlace": "https://www.elconfidencial.com/espana/cataluna/2026-12-15/independentismo-escolares-catalan-patio_4484232/",
+   "publicada": "2026-12-15T04:00+00:00",
+   "vista": "2026-12-15T04:15+00:00",
+   "resumen": "El fenómeno de los ‘hijos interruptores’ alarma a círculos radicales, que ya incluso llegan a plantearse la creación de escuelas con segregación por idioma",
+   "texto": "Según los independentistas, el catalán está en peligro de extinción. Pero, según los independentistas, la salud institucional del catalán es muy buena. Este contrasentido sume al soberanismo catalán en un bucle semántico que origina pintorescas conclusiones políticas para mantener vivo el sentimiento identitario catalán, aun a riesgo de parecer incongruente. Quemadas ya muchas etapas y argumentos para reivindicar la separación de España , el independentismo aborda ahora el estado de la lengua catalana como una de sus últimas excusas para que no desaparezca el independentismo . En otras palabras, la defensa a ultranza del catalán es la principal herramienta que tiene ese soberanismo que ya ha probado todo para separarse de España. Hasta ahora, el tema estrella de la confrontación lingüística era la oposición a que el 25% de la escolarización se deba hacer en castellano, que es también lengua oficial. El independentismo ha acusado a los tribunales de justicia de imponer el castellano en las escuelas, cuando solo se quiere asegurar la impartición de una asignatura más en castellano , impartiéndose el 75% restante de la educación en catalán. En foros e instancias internacionales, entidades y partidos independentistas han llegado a denunciar un “ genocidio cultural ” de España contra Cataluña por este motivo. Independentistas radicales lanzan una campaña para boicotear los turrones que no etiquetan en catalán Antonio Fernández Los soberanistas deploran que la firma de Agramunt Torrons Vicens haya elegido una canción en castellano para su anuncio de Navidad Pero ahora se quiere dar un paso más allá: La Xarxa de Famílies pel Català (Xafa, Red de Familias por el Catalán) cree que “el modelo de inmersión lingüística de las escuelas catalanas ya no nos sirve”. O sea, que el modelo que decían que todos los países europeos alababan (otra de las falsedades que se hicieron circular) ahora ya no sirve. Y eso es por una cuestión: si bien en el modelo de escuela catalán se obliga al alumno a impartir casi todas las asignaturas en catalán, otra cosa son las relaciones personales de los alumnos. Y ahí es donde el independentismo quiere meter baza. La Plataforma per la Llengua , más conocida como la “ONG del catalán”, ya metió espías en los colegios catalanes , con el visto bueno de ERC, que entonces gobernaba la Generalitat , para vigilar en qué lengua hablaban los niños durante su ocio. El siguiente paso es muy sencillo: hacer que los niños tengan que hablar también catalán en sus ratos libres o con sus compañeros, una medida que puede erosionar los derechos fundamentales de los infantes. En medio de toda la parafernalia ideológica , XAFA deja escapar algunos asertos que evidencian sus contradicciones: “El catalán tiene una presencia mayoritaria en los contextos académicos y formales, especialmente en los usos escritos, mientras que el castellano predomina en las relaciones informales entre el alumnado”. Por eso, ahora quieren atacar las relaciones individuales y privadas de los escolares. Talleres reveladores El pasado sábado, mientras Carles Puigdemont llegaba a Cataluña tras la aplicación de su amnistía, la XAFA y la entidad Tallers per la Llengua organizaban la jornada “La lengua del patio. Cómo y por qué hay que garantizar el derecho a hacer amigos en catalán”. Es una reflexión de cómo hacer que los niños hablen catalán entre ellos durante su tiempo libre o de ocio. Además, la jornada trata de estudiar el futuro de la inmersión lingüística. La preocupación del independentismo es que los niños de habla catalana sean minoría en una clase y ello “acabe condicionando la lengua de comunicación”. No la de educación, sino la de comunicación. “Hemos de crear una política lingüística catalana y esta política no será ni convencional ni ortodoxa”, advertía XAFA ante la jornada, en la que se habló de la necesidad de tomar medidas ante el crecimiento del número de niños no catalanohablantes en las escuelas catalanas. El informe clave de Junts califica varias veces como \"trágala\" el decreto del PSOE y señala diez motivos para rechazar la iniciativa Juan Fernández-Miranda El partido de Puigdemont detalla una decena de argumentos para tumbar la iniciativa porque excluye sus principales propuestas, invade competencias de la Generalitat, ya no se puede enmendar, cambia el IRPF y castiga al propietario Las bases de la XAFA lo dicen claramente: “Los centros educativos han de convertirse en el motor principal de la revitalización del catalán entre niños y jóvenes. Es preciso revertir la situación en que la mayoría de las escuelas actúan como espacios de socialización en castellano y muchos alumnos no catalanohablantes no llegan a alcanzar un dominio fluido del catalán oral”. Ante ello, la XAFA ha diseñado un modelo de Proyecto Lingüístico de Centro (PLC) que se envió a todos los centros educativos. Este documento establece que el catalán “es la lengua propia de Cataluña y la lengua vehicular y de aprendizaje, comunicación, cohesión y participación del centro. Su situación sociolingüística, como lengua minorizada en su propio territorio , y la necesidad de preservar los derechos de los catalanes como minoría lingüística justifican la adopción de medidas específicas que favorezcan el uso y la transmisión entre las nuevas generaciones”. Grupos de segregación “El profesorado procurará que las actividades cooperativas, las conversaciones académicas, los trabajos en pareja o grupo, los debates y las exposiciones orales generen oportunidades para que el alumnado no solo conozca el catalán , sino que adquiera el hábito y la seguridad necesarios para hablarlo con los compañeros”. En la jornada del 12 de diciembre quedó claro que en 3 institutos y una escuela “se hacen trabajos en grupos de 4 y se crean grupos de mayoría catalanohablante para que el catalán se convierta de forma natural en la lengua del grupo”. Así, este idioma debe ser consolidado “como lengua habitual de comunicación no solo institucional y académica del centro, sino que también se convierta en una lengua de relación natural entre los miembros de la comunidad educativa”. El documento afirma que “el catalán mantiene una posición sólida como lengua vehicular y académica, especialmente en los contextos formales y escritos. En cambio, su presencia es menor en los usos orales e informales , donde el castellano es la lengua predominante”. De hacer caso a esta reflexión, lo que la entidad pretende es extender la obligatoriedad del uso de la lengua al ámbito privado , lo que entra en un pantanoso terreno que afecta a las libertades individuales y genera polémica política, ya que raya la imposición privada autoritaria . El 'renacer educativo catalán': con uniforme, sin pendientes ostentosos ni uñas pintadas Antonio Fernández La escuela El Roser revoluciona la enseñanza concertada en la Cataluña interior con medidas de comportamiento y vestimenta y vigilando los insultos y el acoso en redes sociales Por eso, su proyecto indica que “aunque la mayoría de los alumnos son competentes en catalán, esta no es la lengua predominante en las relaciones sociales informales, donde el castellano actúa como lengua dominante ”. Y asegura que “se ha detectado un fenómeno creciente de alumnos con el catalán como lengua familiar que abandonan el uso habitual del catalán al incorporarse a las dinámicas sociales del centro y pasan a comportarse, en la práctica, como castellanohablantes activos. Este fenómeno, conocido como el de los ‘hijos interruptores’, es motivo de preocupación porque indica que la transmisión familiar del catalán no garantiza que la lengua se mantenga como lengua de socialización entre los jóvenes”. Así, una de las iniciativas de las plataformas independentistas ha sido el diseño de una red de centros inmersivos . “La escuela catalana, hoy, es una herramienta que acelera el proceso de sustitución lingüística: enseña catalán, ciertamente, pero sobre todo socializa en castellano. Es decir, convierte el castellano en lengua habitual entre sus alumnos y en la lengua viva incluso entre los niños de familia catalanohablante”, dice un documento de la XAFA. Esa red de escuelas trata de ser el antídoto del independentismo a las sentencias de los tribunales , que obligan a dar un 25% de las asignaturas en castellano. Para la XAFA, “hay margen para el contraataque”. “Se trataría de ganar terreno lingüístico por el flanco descubierto de la aplicación de metodología inmersiva”, añade. En busca de los 8 apellidos catalanes: campaña para aumentar la natalidad… solo entre catalanes Antonio Fernández. Barcelona Asociaciones cívicas y partidos políticos independentistas como Aliança Catalana se implican en fomentar parejas entre catalanes para \"preservar la lengua y la cultura\" Lo que propone esta asociación de padres es “emplazar a los claustros a considerar formalmente la aplicación consciente e intensiva de la inmersión que influya especialmente en la interacción sistemática en catalán entre alumno-profesor y alumno-alumno. Se trataría de escuelas que, motivadas por el golpe de la sentencia del Constitucional y la necesidad de establecer medidas compensatorias para proteger el catalán , deben tomar la decisión de iniciar un proceso de transición hacia un nuevo proyecto lingüístico de escuela”. La XAFA calcula que tiene a su disposición un centenar de escuelas que, “bajo el impacto psicológico de la sentencia del TC , serán el núcleo de esa nueva red educativa y están dispuestas “temporalmente a asumir cambios compensatorios en favor del catalán”.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Japão pede à UE que não discrimine veículos elétricos japoneses",
+   "enlace": "https://www.noticiasaominuto.com/auto/3099643/japao-pede-a-ue-que-nao-discrimine-veiculos-eletricos-japoneses#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-15T03:16+00:00",
+   "vista": "2026-12-15T04:15+00:00",
+   "resumen": "",
+   "texto": "A primeira-ministra do Japão, Sanae Takaichi, pediu esta segunda-feira à presidente da Comissão Europeia (CE), Ursula von der Leyen, igualdade de tratamento aos veículos elétricos japoneses, durante a cimeira de líderes do G20 nos Estados Unidos. \"Takaichi afirmou que existe uma grande preocupação no Japão, sobretudo no setor industrial, relativamente à Lei de Aceleração Industrial da União Europeia (UE)\", indicou o Ministério dos Negócios Estrangeiros japonês num comunicado, acrescentando que a primeira-ministra solicitou medidas para garantir que os veículos elétricos exportados do Japão beneficiem do mesmo tratamento preferencial que os produzidos na UE. Por seu lado, Von der Leyen manifestou disponibilidade para cooperar na resolução do problema, durante o encontro bilateral realizado à margem da cimeira do G20 na Flórida, segundo o comunicado japonês. Takaichi e Von der Leyen manifestaram ainda a intenção de reforçar os laços entre o Japão e a UE e \"confirmaram a intenção de iniciar conversações com vista à concretização de uma ambiciosa 'Parceria de Confiança' no próximo encontro\", acrescentou um comunicado conjunto. O Japão reagiu com preocupação a um acordo alcançado entre França e Alemanha para promover a \"preferência europeia\" na indústria automóvel, que ameaça excluir os gigantes japoneses do mercado europeu de veículos elétricos, e tem procurado garantir que estes sejam abrangidos pelo regime preferencial atualmente em discussão na UE. Na segunda-feira, uma comissão do Parlamento Europeu aprovou um acordo sobre a Lei de Aceleração Industrial, que dará preferência aos produtos fabricados na Europa quando forem atribuídos fundos públicos a setores estratégicos, como o automóvel ou o siderúrgico, e imporá novas condições aos grandes investidores estrangeiros, sobretudo da China. No entanto, os eurodeputados defenderam a inclusão do Reino Unido, Japão, Coreia do Sul e dos países da Associação Europeia de Comércio Livre, Noruega, Suíça, Islândia e Liechtenstein, no âmbito da designação \"made in Europe\" (fabricado na Europa) para os automóveis, o que lhes permitiria beneficiar do mesmo tratamento preferencial concedido aos produtores comunitários. Leia Também: Japão e ASEAN manifestam preocupação com \"coação económica\"",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Colômbia vive uma das piores vagas de ações armadas desde há uma década",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3099642/colombia-vive-uma-das-piores-vagas-de-acoes-armadas-desde-ha-uma-decada#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-15T03:14+00:00",
+   "vista": "2026-12-15T04:15+00:00",
+   "resumen": "",
+   "texto": "A violência política na Colômbia causou 19 mortes nos últimos dias, com o país a viver uma das piores vagas de ações armadas desde há uma década. Desde que tomou posse em agosto, o novo presidente, Abelardo de la Espriella, está a promover uma ofensiva contra vários grupos de guerrilha, paramilitares e traficantes de droga. Por vezes, os civis são apanhados no fogo cruzado destes confrontos. No domingo à noite, 13 civis foram assassinados e outros sete feridos em Padilla, no Departamento de Cauca, região onde opera principalmente uma dissidência das Forças Armadas Revolucionárias da Colômbia (FARC), que recusou assinar o acordo de paz em 2016. Antes, neste mesmo domingo, seis soldados tinham sido mortos e quatro feridos durante um ataque com drones, na região de Catatumbo, perto da fronteira com a Venezuela, que o governo atribuiu ao Exército de Libertação Nacional (ELN). Também no domingo, foram feitos ataques com drones a duas bases militares, mo Departamento de Bolivar, que causaram ferimentos a cinco militares, também atribuídos ao ELN. Em outro local do país, El Patia, do Departamento de Cauca, perto da fronteira com o Equador, ainda no domingo, um ataque com um camião armadilhado feriu seis militares. No sábado, um comissariado de polícia em Ipiales, também na fronteira com o Equador foi atacado com explosivos, o que causou ferimentos em um polícia e cinco civis. Na quarta-feira, o próprio presidente afirmou ter sido alvo de um atentado em Pasto, no sudoeste colombiano, especificando que o seu helicóptero tinha sido visado por um drone O engenho caiu sobre uma casa, matando os seus dois habitantes, e o atentado foi atribuído a dissidentes das FARC. Os ataques com drones aumentaram 140% depois de Espriella ter tomado posse, o qual já avançou que o governo vai adquirir sistemas de defesa anti-drone e dotar-se \"de toda a tecnologia necessária para contrariar estes ataques\". Espriella, que é apoiado Donald Trump, também já anunciou a chegada à Colômbia de cinco helicópteros UH-60 Black Hawk destinados à polícia, oferecidos pelos EUA. Leia Também: Colômbia sofre seis atentados em apenas 72 horas",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "“Vais ter uma vida boa”: Gisèle Pelicot encontra Joanne Young, britânica drogada e violada por vários homens",
+   "enlace": "https://rr.pt/especial/mundo/2026/12/15/vais-ter-uma-vida-boa-gisele-pelicot-encontra-joanne-young-britanica-drogada-e-violada-por-varios-homens/497567/?utm_medium=rss",
+   "publicada": "2026-12-15T02:15+00:00",
+   "vista": "2026-12-15T04:15+00:00",
+   "resumen": "\"Ela tem a idade da minha filha. Fico profundamente comovida\", conta Pelicot. Entre lágrimas, ambas questionam a violência sexual que sofreram ao longo dos últimos anos como resultado dos esquemas montados pelos próprios maridos. \"Sei que é verdade, mas não me acredito\", disse Young. \"É surreal pensar que estava a experienciar o mesmo. Como nos vamos livrar disto tudo?\"",
+   "texto": "Abusos sexuais\n“Vais ter uma vida boa”: Gisèle Pelicot encontra Joanne Young, britânica drogada e violada por vários homens\n15 dez, 2026 - 02:15 • Catarina Magalhães\n\"Ela tem a idade da minha filha. Fico profundamente comovida\", conta Pelicot. Entre lágrimas, ambas questionam a violência sexual que sofreram ao longo dos últimos anos como resultado dos esquemas montados pelos próprios maridos. \"Sei que é verdade, mas não me acredito\", disse Young. \"É surreal pensar que estava a experienciar o mesmo. Como nos vamos livrar disto tudo?\"\nReunidas em Paris. De mãos dadas, Gisèle Pelicot conheceu, pela primeira vez, Joanne Young, a mulher britânica que foi vítima de um esquema de violação montado na net pelo próprio marido.\nA uma semana da sentença agendada deste que é o primeiro caso judicial deste tipo no Reino Unido, Young confessou que parte da coragem veio da mulher que lidou com a mesma situação nos tribunais da capital francesa, em finais de 2024.\nQuando a inglesa descobriu que estava a ser drogada, amarrada, abusada e publicitada em sites de swing durante 13 anos sem consentimento, decorria o julgamento de Pelicot contra o marido e os outros 50 homens que a violaram durante quase uma década. E a decisão foi fácil: fazer o mesmo e avançar sem esconder a identidade.\n\"Ver-te a levantar e abdicar do anonimato tornou o meu processo muito mais fácil para eu fazer o mesmo\", disse Young no programa de entrevistas \"Newsnight\" da emissora britânica BBC.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\n\"Sei que é verdade o que me aconteceu, mas não me acredito..., mas, ao mesmo tempo, acredito que tenha acontecido mais coisas que eu não saiba. É surreal pensar que eu estava a experienciar o mesmo.\"\nPelicot sacudiu a responsabilidade de ter a inspirado para renunciar ao anonimato: \"Talvez te tenha dado um pequeno empurrão, mas acho que encontraste forças dentro de ti mesma para começar\", disse, sem esconder a emoção do encontro.\n\"Fico comovida em vê-la nesta situação tão nova. Ela tem a idade da minha filha\", contou Pelicot.\nReino Unido\nQuatro homens culpados por drogar e violar mulher durante 13 anos. Marido montou esquema na net\n\"A pessoa em quem mais confiava no mundo traiu-me (...)\nA francesa elogiou, ao longo da conversa, a \"dignidade\" e postura da britânica, acreditando que isso lidou ao sucesso do seu julgamento.\n\"Também me mantive muito calma. Nunca demonstrei a minha indignação. E, quando olho para si, penso que também está a manter a mesma dignidade durante todo o processo.\"\nO antigo autarca conservador, Philip Young, de 50 anos, admitiu no início deste ano ter drogado e violado repetidamente a ex-mulher no Tribunal Criminal de Winchester, mas, das 56 acusações, negou oito relacionadas com pornografia extrema. \nTanto Pelicot como Young ainda não conseguem entender como e quando é que a violação por influência de álcool ou drogas terminará globalmente perante os casos que vão surgindo na comunicação social.\n\"Como nos vamos livrar disto tudo?\", questionaram.\nFilósofa Manon Garcia\n\"Numa sala com 30 crianças, provavelmente 5 são violadas\". Caso Pelicot mostra \"falhas\" face à violência sexual\nEspecialista em filosofia feminista, política e mo(...)\nE o amor? Pelicot atirou para o ar a chance de a inglesa encontrar, em breve, \"o amor verdadeiro e autêntico\", sem \"condenar todos os homens\".\nApesar deste episódio ter tido \"um impacto devastador\" na sua vida e na dos filhos, Young disse ter \"finalmente\" conhecido alguém e reforçou: \"é importante que todos vejam que é possível ter uma vida realmente feliz depois de tudo o que passamos\".\nA sentença vai ser proferida entre 21 e 22 de dezembro, tendo todos os seis homens ficado em prisão preventiva, incluindo o ex-marido que Young \"adoraria\" que nunca saísse fora das grades. O marido de Pelicot e outros 50 homens culpados foram condenados, na penúltima semana de 2024, à pena máxima de 20 anos.\nAté lá, ambas não se vão esquecer dos desejos de felicidade mútuos antes de um abraço longo no final da entrevista.\n\"Vais ter uma vida boa, disso tenho certeza\", garantiu Gisèle Pelicot. \"E o teu caso poderá continuar a ajudar os outros, porque ainda és muito jovem.\"",
+   "texto_estado": "descargado"
   }
  ]
 }
