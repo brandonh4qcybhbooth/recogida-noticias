@@ -322,6 +322,327 @@
     }
    },
    "noticias_nuevas": 77
+  },
+  {
+   "hora": "2026-12-18T01:15+00:00",
+   "por_fuente": {
+    "Europa Press": 0,
+    "RTP": 0,
+    "Diário de Notícias": 0,
+    "BBC": 4,
+    "Al Jazeera": 3,
+    "DW": 0,
+    "NPR": 0,
+    "Euronews": 0,
+    "Politico Europe": 0,
+    "France 24": 1,
+    "EUobserver": 0,
+    "RTVE": 1,
+    "elDiario.es": 0,
+    "20minutos": 1,
+    "El Confidencial": 0,
+    "The Objective": 0,
+    "SIC Notícias": 4,
+    "CNN Portugal": 8,
+    "Notícias ao Minuto": 0,
+    "Renascença": 5,
+    "Canarias Ahora": 1,
+    "RTVC": 0,
+    "Diario de Avisos": 0,
+    "Canarias7": 0,
+    "La Provincia": 0,
+    "El Día": 2,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "Europa Press",
+     "error": "HTTPError: 403 Client Error: Forbidden!!! for url: https://www.europapress.es/rss/rss.aspx"
+    },
+    {
+     "fuente": "RTP",
+     "error": "ValueError: no se encontraron noticias en la portada"
+    },
+    {
+     "fuente": "Diário de Notícias",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.dn.pt/"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 29,
+     "repetidas": 25,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T00:42+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 22,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T01:01+00:00"
+    },
+    "DW": {
+     "leidas": 139,
+     "repetidas": 27,
+     "antiguas": 112,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-17T23:36+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-17T22:09+00:00"
+    },
+    "Euronews": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-17T21:29+00:00"
+    },
+    "Politico Europe": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-17T21:00+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 23,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T01:12+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-17T19:00+00:00"
+    },
+    "RTVE": {
+     "leidas": 60,
+     "repetidas": 42,
+     "antiguas": 14,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-17T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 109,
+     "repetidas": 98,
+     "antiguas": 11,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-17T21:11+00:00"
+    },
+    "20minutos": {
+     "leidas": 198,
+     "repetidas": 177,
+     "antiguas": 19,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T00:24+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 15,
+     "repetidas": 11,
+     "antiguas": 4,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T00:00+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2026-12-17T22:35+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 6,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T00:40+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 42,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-17T23:56+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 700,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T00:05+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 98,
+     "repetidas": 65,
+     "antiguas": 32,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-17T20:46+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 39,
+     "antiguas": 11,
+     "descartadas": 0,
+     "no_noticias": 10,
+     "sobran": 0,
+     "mas_reciente": "2026-12-17T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Diario de Avisos": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T00:00+00:00"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 96,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 4,
+     "sobran": 0,
+     "mas_reciente": "2026-12-17T23:05+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T00:04+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T00:21+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 60,
+     "repetidas": 21,
+     "antiguas": 39,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 55,
+     "repetidas": 19,
+     "antiguas": 35,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 1,
+     "antiguas": 19,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-16T18:13+00:00"
+    }
+   },
+   "noticias_nuevas": 30
   }
  ],
  "noticias": [
@@ -1246,6 +1567,366 @@
    "publicada": "2026-12-17T23:13+00:00",
    "vista": "2026-12-18T00:14+00:00",
    "resumen": "Soy un meatintas ultraperiférico pero desde aquí siempre seguí la carrera de Pascual Maragall, un hombre que transformó Barcelona pero que no supo qué hacer con Cataluña. En principio era una cuestión de calidad política e intelectual. Maragall, hijo de una burguesía cargada de historia y ambiciones y prestigios, se me antojaba un referente incomparable tanto para la socialdemocracia isleña como para el nacionalismo en Canarias. Por supuesto, aquí estaba Jerónimo Saavedra, que sin duda entendió la necesidad histórica de un estatuto de autonomía para Canarias, cuya propuesta inicial partió de l",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+   "enlace": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-18T00:32+00:00",
+   "vista": "2026-12-18T01:15+00:00",
+   "resumen": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+   "texto": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking\n- Published\nTake a look at the image above. Each logo is from an organisation that's been affected by a cyber-attack since the start of November.\nIt seems no sector is safe in what is an unprecedented global surge in hacks.\nCrucial government services, including the UK's Department for Work and Pensions (DWP), have been hit.\nSo have big brands, travel and transport firms, financial and medical organisations and even cyber-security companies, with varying amounts of damage, disruption or data stolen from them or their suppliers.\n\"I've never seen anything like this in my 25 years of reporting on cyber security,\" said podcaster Patrick Gray on his latest Risky Business show.\n\"I just keep rubbing my eyes. It's never got to a point where I can't keep up with what's going on until now.\"\nSo what has happened to explain this surge?\nThe main reason appears to be the arrival of a new powerful AI hacking tool: Artex.\nWhat is Artex?\nThere have been growing fears this year that ever-more powerful AI systems will supercharge hacking.\nArtex appears to be the first tool where that hypothetical risk has become real.\nIt allows low-skilled users to turn a chatbot into a persistent hacker capable of carrying out automated cyber attacks with little human oversight.\nThe software was first shared online in July 2026 by a developer using the username Autumn-27.\nIt was designed to help security experts bolster their own systems, but criminals quickly downloaded it in their thousands to launch real-world attacks.\nHacks targeting South Korean banks linked to the tool prompted its creator to take it offline in October.\nThe Chinese company that Autumn-27 works for has now put Artex behind a paywall with checks to prevent abuse.\nBut it's too late.\nWorking versions remain freely available online alongside dozens of similar copycat programs now referred to as Agentic Offensive Frameworks (AOFs).\n\"We've seen a clear jump in attack volume and velocity over the last 30 days,\" says Snehal Antani, CEO of cyber security firm Horizon3.\nHe said what used to take a skilled hacker days or weeks \"is now happening in hours\".\n\"Frameworks like Artex let a single actor stand up fleets of agents with almost no further human input after the initial goal is set,\" he said.\nLike fighting an octopus\nWhat makes AOFs so potent isn't their hacking skill - it's their speed and persistence.\nActing independently, they can simultaneously test multiple potential vulnerabilities in case one of them allows access to a computer server.\nOne cyber-attack responder, who sits in high-level UK meetings about the cyber threat, told me fending off an Artex attack is like \"having a punch up with an octopus\".\nIt's allowing less skilled hackers to break into systems using simple prompts.\nWe know this because some careless Artex users have left folders exposed online for researchers to analyse.\nExperts at cyber security company Have I Been Squatted found one Chinese-speaking criminal's chat history with Artex, powered by the chatbots DeepSeek and Claude.\nThe hacker typed just 166 short instructions and his AI agents carried out more than 120,000 actions, day and night.\nThey asked it to target \"high and critical vulnerabilities only\", and told it to \"be thorough, miss nothing\".\nThe logs show the hacker targeting organisations in three countries, successfully stealing private data and passwords from a Japanese university.\nIt's not always AI\nMany victim organisations, including the European Commission and the UK's Department for Work and Pensions (DWP), are describing attacks as \"AI-enabled\".\nBut that doesn't necessarily mean criminals are using AOFs like Artex.\nSome hackers might simply be using ordinary AI chatbots for research and translation, much like office workers.\nAnd some incidents don't involve AI at all.\nThe strange and disruptive fridge and freezer hacks in October and November were blamed on poorly protected systems targeted by human hackers.\nAnd a portion of the ongoing cyber crime wave is likely to just be a part of the steady drumbeat of ransomware or extortion that we have got used to in the past eight years or so.\nBut there is little doubt AI is pouring huge amounts of fuel on the fire, with security flaws being discovered in widely-used software at an alarming rate.\nIt is making it difficult for defenders to keep up.\n\"The chaos phase of cyber security is here,\" says Oege de Moor, founder and CEO of Xbow, which recently used AI to discover a major flaw in Google Chrome and win a $250,000 (£195,000) bounty.\n\"We cannot say that AI is behind every breach we've seen over the past month.\n\"But the conditions for a sustained increase in cyber attacks are there: a vast amount of vulnerable software, increasingly accessible offensive capabilities and organisations that cannot fix weaknesses as quickly as attackers can find them.\"\n'Bumpy ride' ahead\nThe good news is cyber experts say AI tools are not delivering new methods but only making everything faster - and adding scale to attacks.\nThe advice is largely the same as it has been for the last few years: keep systems patched, use multi-factor authentication, restrict access to sensitive systems and monitor for suspicious activity - particularly unusual behaviour by automated tools.\nSome cyber security companies are also boasting that their defensive AI tools are catching up and able to recognise AOF intrusions to repeal them in minutes.\nThe head of the UK's National Cyber Security Centre recently said he believes AI will ultimately be a net win for cyber defence, but the next period will be a \"bumpy ride\".\nIn the short to medium term, all these data breaches mean a fresh tsunami of stolen information is entering criminal networks.\nAnd while victim organisations are being transparent about losing our data, it's us, the public, who are left with the heightened risk of targeted attacks like scams and fraud in the months and years ahead.\nSign up for our Tech Decoded newsletter to follow the world's top tech stories and trends. Outside the UK? Sign up here.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Tragedy of a social media moderator in Spain and her family's fight for justice",
+   "enlace": "https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-18T00:34+00:00",
+   "vista": "2026-12-18T01:15+00:00",
+   "resumen": "Inés Mendoza's family said she died because of trauma she suffered due to her work as a moderator.",
+   "texto": "Tragedy of a social media moderator in Spain and her family's fight for justice\n- Published\nIn 2022, Inés Mendoza moved from her native France to Barcelona, where she started working as a content moderator for social media company Meta. A happy, outgoing person, she seemed to undergo a drastic change soon after starting in the new post.\n\"I saw it because sometimes when I returned home she would be there crying even though nothing had happened to her – she hadn't had any problems with her friends, or with a guy or anything,\" her older sister, Léa, who was also living in the city, told the BBC via videocall from Grenoble in eastern France.\n\"She cried because of what she was seeing.\"\nThen, in October of this year, while in the French city of Lyon, Inés took her own life. She was 34.\nHer family believe that Inés died because of trauma she suffered due to her work as a moderator. They intend to sue Meta and Telus Digital, a company subcontracted by Meta to carry out content moderation from a Barcelona office, accusing both companies of having direct responsibility for her death.\nWhat she was seeing were hundreds of posts on Facebook and Instagram each day which she was required to screen in order to decide if they should be allowed to be on view.\nWarning: This story contains details that some readers may find distressing\nIn a written document sent to law firm Bastet Advocats, she described having to view videos of sexual abuse of children, murders, suicides, sexual assaults on women, and the torture and sexual abuse of animals.\nA year after starting the job, Inés tried to take her own life.\nShe took leave from work in order to recover, before Telus made her redundant and gave her a severance package.\nTwo thousand employees later lost their jobs when Meta ended its contract and Telus shut the branch.\nTelus has told the BBC its Spanish office had a \"robust\" 24-hour support system and that \"content moderators employed were not asked, nor were they required, to view sensitive content for an entire shift period\". Meta said it required companies to provide \"meaningful\" support for everyone reviewing content.\n\"Inés Mendoza was a very good moderator,\" Robert Castro, of Bastet Advocats, which is representing the family, told the BBC. \"The reward that was given to those who moderated well, who curated well, was to give them the worst videos.\"\nThe company has not yet responded to this allegation.\nSeparately, the law firm is also representing around 800 former employees in Barcelona who have issued a legal claim against Telus and Meta alleging they suffered psychological and moral damage. The BBC has approached Telus and Meta regarding that case.\nInés had been part of that lawsuit, which now awaits trial, and her written communications with Bastet Advocats are a key part of the evidence it is using against both companies in her family's case.\nIn one email written by Inés to lawyers while she was trying to recover, she stated \"it was that job which led me to do something like this\".\nShe said she had noticed that the moderation work was affecting her adversely after three or four months, when she started suffering \"extreme tiredness, deep sadness and paranoia\".\nAlthough she experienced these symptoms regardless of whether she was at work or not, she said their intensity was directly linked to how violent the content was that she had been viewing.\nShe described becoming socially isolated to the point where she rarely left home, and suffered anxiety, nightmares and panic attacks.\n\"I see the world in a much darker way,\" she said. \"I am afraid of men, I have the constant impression that there are sexual predators and violent people everywhere and I have come to the conviction that the world is a lot crueller and [more] unfair that I had imagined it to be before [doing] this job.\"\nLéa paints a similar picture of her sister's mindset: \"Once, we were on the beach and there was a naked child there and my sister said, 'Right now there'll be a paedophile looking at that child'. For her there was no longer innocence in the world.\"\nTheir mother, Mercedes, adds: \"She said she no longer wanted children. And that was when she started saying to me that she wasn't made for this world.\"\nWhen the BBC contacted Meta, a spokesperson for the company said: \"We were saddened to hear about this, and our thoughts are with Miss Mendoza's family. We require the companies we work with to provide meaningful wellbeing support to everyone reviewing content for Meta.\"\nThat support, Meta says, includes trained practitioners offering round-the-clock service and access to private healthcare for employees.\nThe Canadian-owned Telus told the BBC that it was \"sorry and saddened to hear about the loss of life of a former employee\". It also said that its Spanish office included \"a robust 24/7 support system including remote and in-person professional help whenever needed\", overseen by a psychologist.\nTelus also said that its offices in Spain were equipped with technological tools to help moderators control the content they were viewing, including blur filters, audio muting and video speed adjustment. Employees, it said, \"were not asked, nor were they required, to view sensitive content for an entire shift period\".\nHowever, Inés's family and Bastet Advocats allege that neither Telus Digital nor Meta provided sufficient technological capabilities or psychological support in working conditions that were intense and often highly stressful.\nRobert Castro, of the law firm, says Inés had told Telus what she had been going through: \"The company should have stepped up its efforts, given her state of extreme vulnerability, they should have stepped up efforts to give her psychological support,\" he said. \"But they didn't do it. They did nothing to help her or support her.\"\nThe BBC has approached Telus for further comment.\nCastro says that Inés was suffering post-traumatic stress disorder similar to that experienced by soldiers in conflicts, meaning the psychological effects continue long after the experience itself.\nInés's mother, Mercedes, remembers her as \"very creative, empathetic, very sensitive, perhaps too much so, and there was a depth to her\".\nFor her the legal action has helped her focus her grief: \"This allows me to channel the anger inside me at having lost my daughter.\"\nInés's sister Léa also believes the case has a wider importance: \"Because money isn't going to bring Inés back, but this might change things for those who are still alive and are still doing this job.\"\nIf the issues raised in this article have affected you, details of help and support are available at the BBC Action Line.\nRelated topics\n  - Published16 August 2023",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Amazon versus Walmart – the race for faster delivery",
+   "enlace": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-18T00:02+00:00",
+   "vista": "2026-12-18T01:15+00:00",
+   "resumen": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
+   "texto": "Amazon versus Walmart – the race for faster delivery\n- Published\nI'm waiting for a delivery of novelty holiday socks. Having compared Amazon and Walmart's websites to see which could deliver it fastest, Amazon has come out ahead – largely by virtue of where I live.\nSmack in the middle of San Francisco, there are no Walmart stores in the city.\nWhen I checked, Walmart could ship a pair to me for tomorrow, or have one ready to collect in an hour if I was willing to drive 20 miles to pick them up.\nAmazon, meanwhile, is promising delivery to my door in three hours, for an extra fee.\nIt has been a big year for the two US retail giants in the push for speed – part of their much broader battle for retail dominance.\nDelivery of groceries within a couple of hours isn't new, but both are now promoting their faster delivery services on a far wider range of goods amid the holiday shopping rush.\nAmazon and Walmart rank first and second in US online retail, with estimated market shares, external of 40% and 9% respectively. But Walmart is also the country's largest physical retailer – while Amazon has a relatively small physical retail presence centered on its Whole Foods grocery chain.\nIn March, Amazon announced, external it was offering one-hour delivery in hundreds of US cities and towns, and three-hour delivery in more than 2,000, covering a wide range of everyday products.\nIn May, both Amazon, external and Walmart, external announced the introduction of delivery in 30 minutes or less.\nBoth also, external announced plans, external this year to expand their fledgling but speedy drone delivery services.\nNor are they alone: rival Target has been expanding its faster delivery services too.\n\"For a segment of customers on certain occasions and for certain kinds of products speed matters,\" says Nirmalya Kumar, a visiting professor of strategy at the Indian School of Business, Hyderabad who has written a book on the competition between the two retailers.\nBoth companies need to offer the option of rapid delivery says Young Hou, an assistant professor at the University of Virginia's Darden School of Business who has also examined their rivalry. \"Speed is expensive…[but] you don't want to be known as the company that can't do it,\" he says.\nBut how are they achieving greater speeds, what role is technology playing and does either have the upper hand?\nThe two companies are pursuing faster delivery through very different models.\nWalmart is drawing on its extensive network of some 4,600 stores – around 90% of the country's population lives within 10 miles of one.\nAccording to its chief executive, external John Furner, more than 80% of Walmart's US online orders are fulfilled from its stores, and the company can reach 96% of US households in under three hours and 60% in under 30 minutes.\nIn another part of the US my festive socks might well have been delivered by Walmart.\nAmazon, meanwhile, operates a vast network of fulfilment centres – warehouses geared specifically towards processing online orders – and associated delivery infrastructure.\nFor its one-hour and three-hour delivery services, it is drawing on its existing network of so called same-day delivery sites – smaller fulfilment centres geared towards same-day and overnight delivery.\nAnd it is rolling out even smaller micro-fulfilment centres, closer to customers still, for 30-minute delivery.\nUltra-fast delivery is \"going to happen with or without us\", wrote Amazon's chief executive Andy Jassy in his latest letter to shareholders, external, explaining the rationale for the company's investment.\nThe socks I ordered from Amazon came in one hour and 26 minutes. They were delivered by a courier in his own car having come from a same-day site just outside San Francisco's southern city limits, and one of a handful in the Bay Area.\nI visit the facility – opened in 2024, about the size of a megastore, and operating around the clock – on a quieter day, with parts shut down for quarterly maintenance.\nOrders are delivered locally typically within three to four hours, explains Jayesh Karnik, the facility's site leader.\nDedicated one-hour and three-hour delivery options were added earlier this year for customers living close enough, subject to slot availability.\nRunning at full capacity, on average, around 100,000 individual items go out to customers daily, Karnik notes.\nThe facility's centrepiece, behind a tall wire fence, is a vast robotic floor where nearly 3,000 storage 'pods' – cube-shaped storage towers which mount on Amazon's blue Hercules robots – move autonomously, slotting into vacant spaces like pieces in a giant game of Tetris.\nThey hold the facility's inventory – some 750,000 items spanning over 90,000 different products, from nappies (diapers) to jewellery, stocked to meet local demand. \"We call it the pod farm,\" says Karnik.\nOutside the fence, workers are 'stowing' – placing items into available compartments in the pods. I watch razors, cheese snacks, plasters and cat litter being fed in whilst overhead cameras equipped with computer vision digitally record the items' locations.\nOther workers are normally 'picking' – retrieving items from the pods to fulfil orders – though this operation is paused today. As Karnik explains, the pods come to the workers rather than the other way round.\nOrders are then packed by others still and sent by conveyor to be automatically grouped into delivery routes for dispatch by Amazon 'Flex drivers' – gig-economy contractors who supply their own vehicles.\nThe use of Flex drivers is crucial for speed and the facility uses them exclusively to deliver explains Karnik. An Amazon van loaded in the morning for an all-day delivery route would take too long.\nThe one-hour and three-hour orders follow an expedited path through the facility.\nSome of the biggest challenges to speedy delivery lie outside the facility – traffic, driver availability, and the relative popularity of different routes, notes Karnik.\nThe aim is to maximise speed inside without compromising safety, giving drivers as much time as possible.\n\"We cannot be sluggish inside the speed business,\" he says, adding almost all orders arrive within their promised windows.\nAt Walmart, meanwhile, workers largely pick orders from store shelves, handing them over also to gig economy drivers for delivery.\nWalmart too makes extensive use of robotics and automation, though much of it is geared towards getting goods from warehouses into stores rather than fulfilling individual customer orders, notes Kumar.\nIts extensive store network also enables a speedy service Amazon struggles to match: 'click and collect' or 'curbside pickup', with a one-hour option recently added at select stores, again subject to availability.\nPickup can be done at the customer's convenience, removing the uncertainty of when a package will arrive or the risk of it sitting unattended on a doorstep, notes Kumar.\nWalmart doesn't necessarily have to beat Amazon at delivery to satisfy customers' desire for speed. \"The smartest way to compete is not to compete,\" says Kumar.\nBut there are limitations to Walmart's store-based model. Picking items from store shelves can be less efficient than in an automated fulfilment centre – particularly for orders containing multiple items, he notes.\n\"Once the online business becomes very large, to some extent delivery from the store starts breaking down,\" he says.\nAmazon's challenge, meanwhile, is getting its inventory sufficiently close to customers.\nIn September, Business Insider reported, external that it was considering a multibillion-dollar expansion of its same-day fulfilment network, from around 85 facilities to more than 1000 by 2031.\nThe expansion, internally dubbed Project Mercury, would reportedly put 80% of US Prime subscribers within 10 miles of one of the facilities – potentially eroding Walmart's proximity advantage.\nAmazon has said the internal projections are preliminary, subject to revision and shouldn't be treated as finalized plans.\nProject Mercury would be expensive for Amazon and whether it would yield the intended benefit is uncertain, notes Hou.\nBut if it proceeds, Walmart would likely have to respond, says Dinesh Gauri, a marketing professor at the University at Buffalo in New York state who has studied the retailers' delivery strategies. \"It may have to convert some stores to fulfilment centers,\" he says.\nThat risks adding another layer of costs for Walmart, cautions Kumar, who argues it would be better off playing to its existing strengths, such as store pickup.\nFor consumers, meanwhile, Gauri anticipates pricier subscription tiers for the fastest deliveries. Imagine Prime Plus and Walmart Plus Plus, he says.\nHou questions shoppers' comfort with what he calls \"shoestring\" operations, involving independent contractors making deliveries in personal vehicles and suggests that inviting tips, which both retailers do for some of their fastest deliveries, could deter regular use.\nAs it stands, the experts see no clear winner in the race for speed, though the competition could put smaller rivals such as Target under increasing pressure, note Hou and Gauri. \"For other retailers, it is a race to catch up to Amazon and Walmart,\" says Gauri.\nTechnology of Business\n  - Published25 November\n  - Published27 November\n  - Published2 December",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
+   "enlace": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-18T00:17+00:00",
+   "vista": "2026-12-18T01:15+00:00",
+   "resumen": "Recent attacks have added to a longstanding conflict involving land, grazing rights, farming and cattle rustling.",
+   "texto": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks\n- Published\nLoretta Gaius had recently moved from Abuja to her home community of Gashishi in Nigeria's Plateau State to be closer to family as she prepared to give birth.\nBut months after her baby was born, gunfire erupted in her village.\nShe had heard that a neighbouring community was under attack but did not expect the violence to reach her.\nAs the gunshots grew closer, she fled with her mother and other relatives, leaving behind her belongings. They walked for more than 30 minutes before finding shelter near a river.\n\"We slept beside a river with a small baby in my hand,\" she tells the BBC.\nThey could still hear gunfire and see smoke rising from nearby buildings. When her five-month-old son began crying, Gaius feared the sound would reveal their hiding place. They stayed there until daybreak.\nShe had not eaten since the previous afternoon and was still breastfeeding when they eventually reached safety.\nHer uncle, whom she regarded as a father figure, was killed in the attack.\n\"His death is still in my mind,\" she says.\n\"I couldn't even sleep. I was just imagining how my death would be that day and my child.\"\nGaius is now staying with her family at a displacement camp in Gashishi, where dozens of people have sought shelter.\nThe cold has made life particularly difficult for her baby, and the family is relying on government assistance.\nHer account is among several testimonies gathered by the BBC in Barkin Ladi, where at least 10 villages were attacked between 3 and 5 December, killing dozens, destroying homes and forcing thousands to flee.\nThe violence affected both mostly Christian farming communities and predominantly Muslim Fulani herders. Survivors from each side accuse members of the other of killing residents and burning homes.\nTheir accounts point to deepening hostility between groups that have lived alongside one another for generations.\nIn Kakuruk, another affected village, Sarah James says two relatives, including an uncle who looked after her family, were killed. Their home was also burnt.\n\"It was very painful because they took away the man that normally takes care of us,\" she says.\n\"Our house was all burnt. We could not remove anything.\"\nJames blames Fulani herders, saying disputes over grazing land and farmland had persisted for years. She alleges that cattle regularly destroy crops on which farming families depend.\n\"We cannot even farm because of them,\" she says.\nShe wants the herders to leave, fearing further attacks. She says some of those who took part in the violence were not strangers who had arrived from elsewhere, but people known to residents.\n\"They are close to us. We are just like neighbours with them. We know them very well,\" she says.\nNigerian historian Dr Oludamola Adebowale says relations between Berom farming communities and Fulani herders in Plateau go back centuries.\nHe adds that their history includes trade, cooperation and agreements over access to land and water, as well as disputes.\nBut colonial rule, post-independence politics and competition over land and political representation strained those relationships. The 2001 Jos crisis, when more than 1,000 people were killed in the state capital, further damaged trust.\n\"Their relationship should not be reduced to an age-old ethnic rivalry,\" he says, describing it as \"a history of coexistence, cooperation and occasional conflict\".\nJames, who has three children, says she doesn't know how she will provide for them or get them back to school.\nShe previously relied partly on mining for a living but says that work has stopped. She now sells small quantities of meat and pepper soup.\n\"I'm worried for my children because I don't know now how I'm going to start. Most especially school.\"\nFulani pastoralists who spoke to the BBC say their settlements were also attacked in the recent violence.\nIsma'ila Aliyu, from Kafia Abu, says armed men entered the village and opened fire. He alleges that youths from the Berom farming community were among the attackers.\nHe adds that the violence continued into the following morning, when residents were preparing to bury someone killed in the initial attack.\n\"They had already surrounded us completely. Everywhere we could hear gunshots, nothing but gunfire,\" he said.\nAliyu lost his younger brother, home and belongings. He watched his brother being killed as he fled.\nThree of his close friends were also killed.\n\"Everything was burned completely. The farm was destroyed. Nothing was left for me,\" he says.\n\"As I speak, we sleep outside. We have nowhere to go and lie down,\" he says.\nSome members of the Berom community say they are the original inhabitants of the area and have called for the Fulani herders to leave.\nAdamu Muhammad says his 27-year-old son, Ibrahim Mohammed, who worked as a livestock herder, was killed. His house, vehicles, motorcycles and maize store were also destroyed.\nMuhammad rejects claims that Fulani herders are outsiders who should leave Plateau, saying his family has lived there for generations.\n\"This place is where we were born. Even our grandparents were born here. We are not strangers in this place.\"\nHis wife, Hauwa'u Adamu, says she fled with their children after hearing gunshots as the family prepared for Friday prayers. Their son was killed after going to the mosque.\n\"I just told them to be careful because the shooting had not yet started, but we had heard gunshots from somewhere else,\" she says.\nThat was the last time she spoke to him.\nShe could not attend her son's burial because she had fled into the bush.\nThe BBC has not independently verified the competing accounts of how the latest violence began. Authorities are investigating.\nThe attacks are part of a longstanding conflict involving land, grazing rights, farming, cattle rustling and competition for resources in central Nigeria.\nSome Christian groups, both in Nigeria and the US, describe the violence in Plateau state as a genocide against Christians. Last year, the US accused Nigeria of failing to protect vulnerable communities, particularly Christians, from religious persecution.\nThe Nigerian government rejects these allegations, arguing that insecurity affects people of different faiths and insisting that it is committed to protecting all citizens.\nIbrahim Babayo, leader of the Miyetti Allah Cattle Breeders Association of Nigeria, says calls for Fulani herders to leave Plateau have heightened tensions.\nHe says the government must do more to protect communities and address the grievances of both farmers and herders. He also blames inflammatory social media content for worsening tensions.\n\"They sit in their houses, in their comfort zones, inflaming crisis in the rural areas,\" he says, calling for those responsible for inciting violence to be prosecuted.\nThe Berom youth association, which represents farming communities in the area, says it has counted more than 100 bodies. The figure is substantially higher than the 40 deaths officially confirmed, although Police Commissioner Sunday Aisebiogun Okoebor told the BBC that police more bodies were still being recovered and counted.\nPlateau State Governor Caleb Mutfwang rejects Fulani claims that his government is siding with the Berom community.\nMutfwang acknowledges that the authorities need to examine why the attacks keep happening and says that an internal inquiry has been set up to investigate the intelligence received before the violence, how it was handled and why security forces failed to prevent the killings.\n\"There were sufficient troops to have prevented this from happening. About 1,000 soldiers have been deployed to affected communities, alongside two units of mobile police officers,\" Mutfwang says, adding that a further 1,000 forest guards who recently completed training are due to be deployed.\nMutfwang alleges that some attackers were brought in from outside the state and guided to their targets by local people.\nThe governor has also raised illegal mining as a factor in the wider insecurity in Plateau, a state rich in minerals such as tin.\nHe says people have been ambushed and minerals stolen after leaving mining sites but provided no evidence linking mining to the latest attacks in Barkin Ladi.\nThousands of people are living in displacement camps, where the government says relief supplies are being distributed. It has also promised building materials to help families repair damaged homes.\n\"We are determined to ensure that they return to their communities before Christmas,\" the governor says.\nOn Tuesday, National Security Adviser Nuhu Ribadu said nine suspects had been arrested over the attacks.\n\"They got the ringleaders and they're going to charge to court – nine of them,\" he said, without specifying which community they were from.\nFor those who have lost relatives, homes and livelihoods, however, the prospect of returning remains uncertain.\nGaius is still haunted by the night she fled with her newborn. James does not know how she will rebuild her life or pay for her children's education.\nAliyu is mourning his brother and sleeping outside with his family, while Muhammad is grieving his son and questioning whether his family can remain in the place it has called home for generations.\nGovernment promises of security and support offer some hope, but for many survivors, feeling safe in their homes again may take much longer.\nMore about Nigeria from the BBC:\n- Nigeria is world's second-deadliest conflict nation after Ukraine - report \n  - Published3 days ago\n- Are Christians being persecuted in Nigeria as Trump claims? \n  - Published26 December 2025\n- The kidnap gangs, jihadists and separatists wreaking havoc in Nigeria \n  - Published28 November 2025\nGo to BBCAfrica.com, external for more news from the African continent.\nFollow us on Twitter @BBCAfrica, external, on Facebook at BBC Africa, external or on Instagram at bbcafrica, external",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Republicans defy Trump and override veto to release Epstein files",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files?traffic_source=rss",
+   "publicada": "2026-12-18T01:01+00:00",
+   "vista": "2026-12-18T01:15+00:00",
+   "resumen": "Republican lawmakers have joined Democrats to override Trump's veto of a law forcing the release of more Epstein files.",
+   "texto": "Republicans defy Trump and override veto to release Epstein files\nNewsFeed\nRepublicans defy Trump and override veto to release Epstein files\nRepublican lawmakers have joined Democrats to override Donald Trump’s veto of a law forcing the release of more files on the late convicted sex offender, Jeffrey Epstein. The 415-5 House vote and 98-1 Senate vote mark a rare rebellion against Trump by members of his own party.\nPublished On 18 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Panel refers Andy Ogles to US Justice Department over ‘inflated’ funds",
+   "enlace": "https://www.aljazeera.com/news/2026/12/18/panel-refers-andy-ogles-to-us-justice-department-over-inflated-funds?traffic_source=rss",
+   "publicada": "2026-12-18T00:21+00:00",
+   "vista": "2026-12-18T01:15+00:00",
+   "resumen": "The US House Ethics Committee has accused the outgoing Republican lawmaker of violating campaign finance law.",
+   "texto": "Panel refers Andy Ogles to US Justice Department over ‘inflated’ funds\nThe US House Ethics Committee has accused the outgoing Republican lawmaker of violating campaign finance law.\nThe United States House Ethics Committee has referred outgoing Republican Representative Andy Ogles to the Department of Justice after a two-year investigation revealed “substantial evidence” that he violated federal criminal law to finance his 2022 congressional bid.\nIn a 31-page report on Thursday, the bipartisan panel accused Ogles of fabricating a $320,000 personal loan to boost his primary standing, then having “engaged in elaborate attempts to conceal that misreporting over the following two years”.\nInvestigators later determined that the Tennessee Republican only loaned his campaign $20,000, while filing false reports with federal regulators to project fundraising strength in a crowded primary.\nOgles is also accused of steering contributors towards an unregistered campaign committee and subsequently funnelling $15,000 of those contributions into his personal account.\n“Representative Ogles’ actions did not reflect creditably on the House and resulted in a failure by Representative Ogles to uphold laws and regulations of the United States,” the committee said in its findings.\nThe decision to refer his case to the Justice Department came as the result of the “serious nature of the allegations in this matter, including some which potentially implicate serious criminal violations”.\nOgles faces potential prosecution. The referral caps years of scrutiny of the Tennessee Republican’s campaign finances.\nIn May 2024, Ogles acknowledged the discrepancy by amending nearly a dozen federal filings and claiming the $320,000 figure was merely a “pledge” that he did not necessarily need to fulfil.\nInvestigators later discovered that he also lacked the personal assets to cover the sum.\nIn August 2024, federal agents seized the lawmaker’s cellphone during a criminal investigation into his filings – a probe Ogles decried as politically motivated.\nThe Justice Department ultimately dropped the case and returned his phone in May 2026. At the time, however, the House committee pressed ahead with its own investigation.\nOgles had been subpoenaed to testify before the committee on November 10, but he declined to appear.\nThe Tennessee Republican has repeatedly denied any wrongdoing, calling the findings “old allegations” and attributing any reporting issues to errors made by his team or a third-party vendor.\nAn embattled tenure\nOgles, a staunch Israel supporter and ally of President Donald Trump, is among the lawmakers leaving office in early January. He lost his party’s primary in August, despite receiving the president’s endorsement.\nHis tenure has been marked by an embrace of far-right politics and statements that critics have denounced as Islamophobic.\nIn March, for instance, the Republican declared that “Muslims don’t belong in American society”, and he dismissed pluralism as “a lie”. Ogles has also pushed for a blanket ban on Muslim immigration into the US.\nThe outgoing representative has also faced questions about whether he fabricated his credentials by presenting himself as an “economist” with an international relations degree. He later apologised, saying he “incorrectly stated” what he had studied as part of a mix-up.\nOn Thursday, Ogles was one of only five Republicans to vote against the effort to override Trump’s veto of the Epstein Files Transparency Act II, a bill designed to provide states and sexual assault survivors greater access to government files about convicted sex offender Jeffrey Epstein.\nThe committee’s referral is only a recommendation and does not necessarily mean Ogles will be prosecuted. It is also unlikely to yield any immediate consequences.\nThe Justice Department will conduct its own review of the evidence to determine whether a formal investigation or criminal charges are warranted.\nThe process includes a confidential review with no guarantee of public updates.\nIn the conclusion of Thursday’s report, the committee acknowledged that Ogles is not the first lawmaker to win office by overstating fundraising numbers, though it “hopes he will be the last”.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Egypt signs agreement with Board of Peace, Gaza body for police training",
+   "enlace": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss",
+   "publicada": "2026-12-18T00:07+00:00",
+   "vista": "2026-12-18T01:15+00:00",
+   "resumen": "Nearly 400 Palestinians are expected to participate in a training programme in Egypt, The New York Times reports.",
+   "texto": "Egypt signs agreement with Board of Peace, Gaza body for police training\nNearly 400 Palestinians are expected to participate in a training programme in Egypt, The New York Times reports.\nThe US-backed Board of Peace announced that it and the National Committee for the Administration of Gaza (NCAG) have signed an agreement with Egypt to train a new police force for the Palestinian enclave.\nThe Board of Peace said in a statement on Thursday the agreement is part of a broader effort under US President Donald Trump’s Gaza peace plan, which includes the so-called International Stabilization Force.\nEgypt’s Ministry of Interior will host the training programme for the police force.\n“Building a professional and accountable Palestinian police force is … essential,” Nickolay Mladenov, the Board of Peace’s high representative for Gaza, said in a statement. Today’s agreement is an important step in that direction, and I am grateful to Egypt for its partnership.”\nThe board did not say when the force would be deployed. Egypt trained a class of Palestinian recruits in March, but a second round planned for October was postponed for reasons related to Israel, two Egyptian security sources told the Reuters news agency. They did not provide details.\nNearly 400 Palestinians are expected to participate in a 10-week training programme scheduled to start in January, two Board of Peace officials told The New York Times, which first reported on the agreement.\n‘Impartial police force’\nSenior Egyptian, US, Board of Peace and NCAG officials attended a signing ceremony for the agreement in Cairo, according to Egyptian state media.\nThe NCAG, established to take over Gaza’s administration from Hamas, opened recruitment for the new police force in February, with about 2,000 Palestinians applying within hours, according to Reuters.\n“This agreement will help establish the foundations for a professional, vetted, impartial police force that serves the community, protects individual rights, responds to local needs, and follows established legal standards,” NCAG’s Chief Commissioner Ali Shaath said on Thursday.\nQuestions over the force’s composition and security arrangements have complicated ‌‌efforts to establish a new administration in the territory.\nThe newly formed Israeli government, led by Prime Minister Gadi Eisenkot, had reportedly approved Palestinian police force recruits to leave Gaza for training in Egypt, with assurances that they will be allowed to return, the Israeli Haaretz newspaper reported on Monday, citing unnamed sources.\nHowever, Eisenkot’s Yashar party said on Monday it was former Prime Minister Benjamin Netanyahu’s decision to approve the new arrangement, in response to Netanyahu’s Likud party claim that the new government made the decision.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "France 24",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Zelensky accuses Trump of 'taking Russia's side' after meeting EU chiefs",
+   "enlace": "https://www.france24.com/en/europe/20261218-zelensky-accuses-trump-of-taking-russia-side-after-meeting-eu-chiefs",
+   "publicada": "2026-12-18T01:12+00:00",
+   "vista": "2026-12-18T01:15+00:00",
+   "resumen": "Ukrainian President Volodymyr Zelensky said Thursday he hoped to end Russia's war next year, as European leaders rallied behind Kyiv following a public clash with Donald Trump. The US president questioned Zelensky's commitment to a deal, prompting the Ukrainian leader to accuse Washington of siding with Moscow.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/europe/20261218-zelensky-accuses-trump-of-taking-russia-side-after-meeting-eu-chiefs"
+  },
+  {
+   "fuente": "RTVE",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "El tiempo, hoy, 18 de diciembre en España: Lluvias generalizadas y descenso de la cota de nieve, antesala de la borrasca Diane",
+   "enlace": "https://www.rtve.es/noticias/20261218/tiempo-espana-fin-semana-19-diciembre/17365096.shtml",
+   "publicada": "2026-12-18T00:15+00:00",
+   "vista": "2026-12-18T01:15+00:00",
+   "resumen": "",
+   "texto": "El tiempo, hoy, 18 de diciembre en España: Lluvias generalizadas y descenso de la cota de nieve, antesala de la borrasca Diane\n- Se prevén lluvias abundantes en el Cantábrico, Estrecho, Grazalema (Cádiz) y otras zonas montañosas del interior\n- Consulta el tiempo y toda la información meteorológica en RTVE.es\nJornada inestable la que se espera este viernes, con cielos nubosos o cubiertos y precipitaciones generalizadas. La Agencia Estatal de Meteorología (Aemet) ha avisado de que un frente recorrerá la península de oeste a este y dejará lluvias en general moderadas, que podrán llegar acompañadas de tormentas. Se espera sean más abundantes en el Cantábrico, el estrecho, Grazalema (Cádiz) y otros sistemas montañosos del interior y Baleares.\nEsta es la antesala de la borrasca Diane, que llegará el sábado y se prevé que se extienda al menos hasta el domingo, dejando un temporal de viento, lluvia, nieve y temporal marítimo.\nLa cota de nieve se situará en torno a los 1.100-1.400 metros en el norte peninsular, 1.200-1.400 en el centro y 1.700-2.000 en el sureste, con \"acumulados significativos\" en montañas del norte y del centro durante la primera mitad del día.\nVariación de temperaturas\nEn general, las temperaturas máximas aumentarán en la península aunque bajarán puntualmente en el Cantábrico, la fachada oriental y Canarias. En cuanto a las mínimas, se esperan ascensos en el tercio oeste peninsular, descensos en el nordeste y pocos cambios en el resto, con heladas débiles en los principales entornos de montaña y moderadas en los Pirineos.\nViento moderado soplará en península y Baleares, con intensidad fuerte y probables rachas muy fuertes en el archipiélago balear, Galicia, el Cantábrico, Alborán y el estrecho. También podrán afectar a zonas de interior, meseta norte y a las montañas del este y centro peninsular.\nPor su parte, en Canarias, donde se espera un predominio de cielos nubosos y precipitaciones débiles en el norte de las islas montañosas, e intervalos nubosos en el resto, el viento del norte será moderado.\nEl sábado llega Diane\nEl sábado, se mantendrá la inestabilidad en la península por la presencia de la borrasca Diane sobre Reino Unido, que mandará sus frentes sobre España y dejará un temporal en los litorales del norte.\nLa Aemet ya ha alertado para esa jornada de un aviso rojo con fenómenos costeros de \"intensidad extraordinaria\" en Galicia, Asturias y Cantabria. Las olas podrán superar los 10 metros, con posibles daños en espigones o paseos marítimos. Advierte de que será muy peligroso acercarse a primera línea de costa.\nContinuarán las precipitaciones prácticamente generalizadas, aunque serán poco probables en los litorales mediterráneos donde, al igual que en Baleares, predominarán los intervalos nubosos.\nLa cota de nieve se situará en el entorno de los 1.000-1.400 metros en el norte peninsular, de los 1.300-1.700 en el centro y por encima de 1.800 m en el sureste, con probables acumulados significativos en las montañas del norte. En Canarias, se prevén cielos nubosos con precipitaciones en la vertiente norte y de forma aislada en el resto, donde predominarán los intervalos nubosos.\nEl viento será intenso bajo la influencia de la borrasca, en general moderado en el interior peninsular y fuerte en los litorales y Baleares. Y se esperan rachas muy fuertes en amplias zonas de Galicia, el Cantábrico, el interior y el sureste peninsular, Ceuta y Melilla.\nEl domingo, los cielos de la mitad sur empezarán a despejar\nDiane continuará dejando el domingo un tiempo inestable y ventoso, así como temporal costero. Por la tarde, los cielos de la mitad sur empezarán a despejar. Se prevén precipitaciones fuertes, persistentes y abundantes en los Pirineos, Galicia y el Cantábrico, y, menor medida, en los sistemas montañosos del interior. En forma de nieve a partir de los 1.000-1.200 metros y con acumulados importantes en la cordillera Cantábrica y los Pirineos.\nLas temperaturas máximas bajarán en la Península y Baleares, de forma notable en el Cantábrico, el valle del Ebro y los sistemas Béticos. Las mínimas subirán en el nordeste peninsular y bajarán en el resto. En Canarias, subirán las mínimas. Se darán heladas débiles en las montañas de la mitad norte y del sureste.\n*Sigue las últimas noticias sobre el tiempo y la previsión meteorológica en RTVE.es",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Blanca Romero y cómo el meme engulló a la tele",
+   "enlace": "https://www.20minutos.es/television/blanca-romero-como-meme-engullo-tele_7075075_3.html",
+   "publicada": "2026-12-18T00:24+00:00",
+   "vista": "2026-12-18T01:15+00:00",
+   "resumen": "Adictos al histrionismo.",
+   "texto": "El boom de Blanca Romero define cómo la conversación social de las redes influye más de lo que debería en el proceso creativo de la televisión. También en la dinámica de Gran Hermano , cada vez menos desconectada del mundo exterior. Antes, las tramas del reality se creaban desde dentro de la casa . Ahora, la casa tira de reclamos exteriores para movilizar el interés del público. Empezó con Belén Esteban. Y, esta noche, lo han vuelto a provocar con la aparición de Blanca Romero en la convivencia. Tras los predicamentos mirando fuerte a cámara en De Viernes , la actriz se ha sentido ovacionada de nuevo y está dispuesta a dar a sus followers la sobreactuación que demandan. La impaciencia de la civilización hiperconectada nos invita a preferir memes que atender a los vínculos que van surgiendo durante las 24 horas de su encierro en Gran Hermano . Así que el programa tampoco necesita resumir lo que ha sucedido en la coexistencia durante la gala de Jorge Javier Vázquez . Mejor echar unas risas. Aunque no sepas cuál es exactamente el drama por el que fue Blanca Romero a desahogar las penas a De Viernes . Da igual, la tele se ha percatado de que ya tiene un nuevo personaje a influir. Blanca da más memes por minuto que Belén Esteban en sus buenos tiempos. Y Romero se va a dejar memerizar . Después de sus apariciones en De Viernes , ya ha pasado este miércoles por La Mesa de Antena 3 y, un día después, por GHVIP . Las risas han sido unánimes en X. También en el plató. Blanca juega, se ríe de sí misma y esta disfrutando de su retorno sin guion memorizado pero como la actriz más impostada . El problema es que para GH será pan para hoy y hambre para mañana, pues es más difícil fidelizar público si no se traza la historia de la casa en las galas. El meme está fagocitando a la tele. El medio de masas se está dejando dominar por la caza del reel viral que se puede ver en cachitos en redes sociales y emborrona la emoción del relato que solo se puede seguir delante del televisor. Porque requiere tiempo. Porque es una historia de personajes con sus motivaciones, con sus emociones, con sus giros inesperados. Una historia que es todo lo que no cabe en un meme . Incluso siembra información comunicándose entre líneas como el público. La propia Blanca Romero también es mucho más que el trazo grueso del histrionismo que nos deja extasiados. Un estado compulsivo que nos invita a elegir meme por encima de (casi) todas las cosas.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "SIC Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Presidente da Câmara de Setúbal constituída arguida por suspeita de irregularidades em ajudas de custo",
+   "enlace": "https://sicnoticias.pt/pais/2026-12-18-presidente-da-camara-de-setubal-constituida-arguida-por-suspeita-de-irregularidades-em-ajudas-de-custo-73a0a1b9",
+   "publicada": "2026-12-18T00:40+00:00",
+   "vista": "2026-12-18T01:15+00:00",
+   "resumen": "A PJ realizou buscas na Câmara Municipal de Setúbal no âmbito da investigação. A auditoria financeira revelou potenciais violações dos princípios da legalidade e do interesse público.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: HTTP Forbidden for url: https://sicnoticias.pt/pais/2026-12-18-presidente-da-camara-de-setubal-constituida-arguida-por-suspeita-de-i"
+  },
+  {
+   "fuente": "SIC Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Autocarro consumido totalmente pelas chamas na A3 em Paredes de Coura",
+   "enlace": "https://sicnoticias.pt/pais/2026-12-18-autocarro-consumido-totalmente-pelas-chamas-na-a3-em-paredes-de-coura-733242cc",
+   "publicada": "2026-12-18T00:26+00:00",
+   "vista": "2026-12-18T01:15+00:00",
+   "resumen": "Alerta foi dado às 22:44 e o incêndio dominado às 23:45. Estiveram presentes no local os bombeiros de Ponte de Lima, Ponte da Barca e Paredes de Coura, GNR e Brisa.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: HTTP Forbidden for url: https://sicnoticias.pt/pais/2026-12-18-autocarro-consumido-totalmente-pelas-chamas-na-a3-em-paredes-de-coura"
+  },
+  {
+   "fuente": "SIC Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Funeral dos três portugueses que morreram na queda de avioneta na Galiza realiza-se esta sexta-feira",
+   "enlace": "https://sicnoticias.pt/pais/2026-12-18-funeral-dos-tres-portugueses-que-morreram-na-queda-de-avioneta-na-galiza-realiza-se-esta-sexta-feira-71f5d6a2",
+   "publicada": "2026-12-18T00:23+00:00",
+   "vista": "2026-12-18T01:15+00:00",
+   "resumen": "O acidente ocorreu a 6 de dezembro, durante um voo privado de recreio que descolou do aeródromo da Maia com destino a Vigo. A avioneta, um bimotor ligeiro Tecnam P2006T da escola de aviação Nortávia, despenhou-se no mar perto de Oia, Pontevedra.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: HTTP Forbidden for url: https://sicnoticias.pt/pais/2026-12-18-funeral-dos-tres-portugueses-que-morreram-na-queda-de-avioneta-na-gal"
+  },
+  {
+   "fuente": "SIC Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Duas enfermeiras condenadas na Feira por cederem dados pessoais de centenas de grávidas",
+   "enlace": "https://sicnoticias.pt/pais/2026-12-18-duas-enfermeiras-condenadas-na-feira-por-cederem-dados-pessoais-de-centenas-de-gravidas-89d33ff1",
+   "publicada": "2026-12-18T00:16+00:00",
+   "vista": "2026-12-18T01:15+00:00",
+   "resumen": "As enfermeiras foram condenadas por corrupção passiva e violação de sigilo, enquanto a delegada foi condenada por corrupção ativa. Os dados foram utilizados para promover serviços de uma empresa de análise de células estaminais.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: HTTP Forbidden for url: https://sicnoticias.pt/pais/2026-12-18-duas-enfermeiras-condenadas-na-feira-por-cederem-dados-pessoais-de-ce"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Marco Silva: \"Eu confio em todos os jogadores que temos\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/marco-silva-eu-confio-em-todos-os-jogadores-que-temos/6b2475ee0cf294b9345ee4bc",
+   "publicada": "2026-12-17T23:53+00:00",
+   "vista": "2026-12-18T01:15+00:00",
+   "resumen": "&lt;p&gt;Marco Silva, treinador do Benfica, em declara&#xe7;&#xf5;es na confer&#xea;ncia de imprensa ap&#xf3;s o triunfo por 3-1 frente ao Tondela, na Ta&#xe7;a de Portugal, garantiu que tem confian&#xe7;a em todo o plantel e que necessita que os jogadores menos utilizados joguem tendo em conta as diversas competi&#xe7;&#xf5;es em que os encarnados est&#xe3;o inseridos.&lt;/p&gt;",
+   "texto": "Marco Silva: \"Eu confio em todos os jogadores que temos\"\n\t                Há 1h e 19min\n\t            \nMarco Silva, treinador do Benfica, em declarações na conferência de imprensa após o triunfo por 3-1 frente ao Tondela, na Taça de Portugal, garantiu que tem confiança em todo o plantel e que necessita que os jogadores menos utilizados joguem tendo em conta as diversas competições em que os encarnados estão inseridos.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"Prestianni? Num clube desta dimensão as individualidades têm de fazer a diferença\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/prestianni-num-clube-desta-dimensao-as-individualidades-tem-de-fazer-a-diferenca/6b2475e90cf294b9345ee4bb",
+   "publicada": "2026-12-17T23:52+00:00",
+   "vista": "2026-12-18T01:15+00:00",
+   "resumen": "&lt;p&gt;Marco Silva, treinador do Benfica, em declara&#xe7;&#xf5;es na confer&#xea;ncia de imprensa ap&#xf3;s o triunfo por 3-1 frente ao Tondela, na Ta&#xe7;a de Portugal, comentou a &quot;depend&#xea;ncia&quot; dos encarnados de Prestianni e Pavlidis, que entraram apenas na segunda parte para resolver o encontro.&lt;/p&gt;",
+   "texto": "\"Prestianni? Num clube desta dimensão as individualidades têm de fazer a diferença\"\n\t                Há 1h e 16min\n\t            \nMarco Silva, treinador do Benfica, em declarações na conferência de imprensa após o triunfo por 3-1 frente ao Tondela, na Taça de Portugal, comentou a \"dependência\" dos encarnados de Prestianni e Pavlidis, que entraram apenas na segunda parte para resolver o encontro.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Marco Silva e os planos: \"Não estava à espera de colocar Prestianni ao intervalo...\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/marco-silva-e-os-planos-nao-estava-a-espera-de-colocar-prestianni-ao-intervalo/6b2475ea0cf29f111c0f73d9",
+   "publicada": "2026-12-17T23:52+00:00",
+   "vista": "2026-12-18T01:15+00:00",
+   "resumen": "&lt;p&gt;Marco Silva, treinador do Benfica, em declara&#xe7;&#xf5;es na confer&#xea;ncia de imprensa ap&#xf3;s o triunfo por 3-1 frente ao Tondela, na Ta&#xe7;a de Portugal, abordou a utiliza&#xe7;&#xe3;o dos habituais titulares apenas na segunda parte, quando as &#xe1;guias ainda perdiam frente aos beir&#xf5;es.&lt;/p&gt;",
+   "texto": "Marco Silva e os planos: \"Não estava à espera de colocar Prestianni ao intervalo...\"\n\t                Há 1h e 19min\n\t            \nMarco Silva, treinador do Benfica, em declarações na conferência de imprensa após o triunfo por 3-1 frente ao Tondela, na Taça de Portugal, abordou a utilização dos habituais titulares apenas na segunda parte, quando as águias ainda perdiam frente aos beirões.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Varandas: \"Centralização não é tema para o Sporting\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/varandas-centralizacao-nao-e-tema-para-o-sporting/6b2474a70cf29f111c0f73d8",
+   "publicada": "2026-12-17T23:47+00:00",
+   "vista": "2026-12-18T01:15+00:00",
+   "resumen": "&lt;p&gt;Frederico Varandas, presidente do Sporting, em declara&#xe7;&#xf5;es no &#xe2;mbito da Gala dos Pr&#xe9;mio Stromp, afirma respeitar a posi&#xe7;&#xe3;o do Benfica, mas diz que a Liga &#xe9; que tem de avan&#xe7;ar com o processo&lt;/p&gt;",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"O grupo jovem do Sporting vai ser a base de um novo ciclo de vitórias\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/o-grupo-jovem-do-sporting-vai-ser-a-base-de-um-novo-ciclo-de-vitorias/6b2470a60cf22114c912b7bd",
+   "publicada": "2026-12-17T23:30+00:00",
+   "vista": "2026-12-18T01:15+00:00",
+   "resumen": "&lt;p&gt;Frederico Varandas, presidente do Sporting, em declara&#xe7;&#xf5;es no &#xe2;mbito da Gala dos Pr&#xe9;mio Stromp, deixou muitos elogios ao plantel dos le&#xf5;es bem como ao treinador Paulo Fonseca.&lt;/p&gt;",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Varandas: \"Deixou de se falar no «manto verde» porque o Sporting está em terceiro\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/varandas-deixou-de-se-falar-no-manto-verde-porque-o-sporting-esta-em-terceiro/6b246fa70cf22114c912b7bb",
+   "publicada": "2026-12-17T23:26+00:00",
+   "vista": "2026-12-18T01:15+00:00",
+   "resumen": "&lt;p&gt;Frederico Varandas, presidente do Sporting, em declara&#xe7;&#xf5;es no &#xe2;mbito da Gala dos Pr&#xe9;mio Stromp, deixou algumas cr&#xed;ticas para quem acusava os le&#xf5;es de possu&#xed;rem um &quot;manto verde&quot; nas competi&#xe7;&#xf5;es nacionais.&lt;/p&gt;",
+   "texto": "Varandas: \"Deixou de se falar no «manto verde» porque o Sporting está em terceiro\"\n\t                Há 1h e 43min\n\t            \nFrederico Varandas, presidente do Sporting, em declarações no âmbito da Gala dos Prémio Stromp, deixou algumas críticas para quem acusava os leões de possuírem um \"manto verde\" nas competições nacionais.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Frederico Varandas assume: \"Campeonato não é difícil, é muito difícil\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/frederico-varandas-assume-campeonato-nao-e-dificil-e-muito-dificil/6b246f790cf2c0fc744ba252",
+   "publicada": "2026-12-17T23:25+00:00",
+   "vista": "2026-12-18T01:15+00:00",
+   "resumen": "&lt;p&gt;Frederico Varandas, presidente do Sporting, em declara&#xe7;&#xf5;es no &#xe2;mbito da Gala dos Pr&#xe9;mio Stromp, assumiu que conquista do campeonato ficou mais dif&#xed;cil depois de nove pontos perdidos at&#xe9; dezembro.&lt;/p&gt;",
+   "texto": "Frederico Varandas assume: \"Campeonato não é difícil, é muito difícil\"\n\t                Há 1h e 43min\n\t            \nFrederico Varandas, presidente do Sporting, em declarações no âmbito da Gala dos Prémio Stromp, assumiu que conquista do campeonato ficou mais difícil depois de nove pontos perdidos até dezembro.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Varandas critica FC Porto: \"Ser Sporting é não colocar rufias a insultar o treinador\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/varandas-critica-fc-porto-ser-sporting-e-nao-colocar-rufias-a-insultar-o-treinador/6b246f250cf29f111c0f73d5",
+   "publicada": "2026-12-17T23:24+00:00",
+   "vista": "2026-12-18T01:15+00:00",
+   "resumen": "&lt;p&gt;Frederico Varandas, presidente do Sporting, em declara&#xe7;&#xf5;es no &#xe2;mbito da Gala dos Pr&#xe9;mio Stromp, lembrou os incidentes no Drag&#xe3;o durante o Cl&#xe1;ssico frente ao FC Porto.&lt;/p&gt;",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Melanie Santos deixa Benfica",
+   "enlace": "https://rr.pt/bola-branca/noticia/modalidades/2026/12/18/melanie-santos-deixa-benfica/498017/?utm_medium=rss",
+   "publicada": "2026-12-18T00:28+00:00",
+   "vista": "2026-12-18T01:15+00:00",
+   "resumen": "Atleta esteve em dois Jogos Olímpicos.",
+   "texto": "Triatlo\nMelanie Santos deixa Benfica\n18 dez, 2026 - 00:28\nAtleta esteve em dois Jogos Olímpicos.\nA triatleta Melanie Santos oficializou a saída do Benfica, clube onde chegou em 2016.\nA atleta olímpica em Tóquio'2020 e Paris'2024 deixou mensagem nas redes sociais para lembrar a sua história.\n\"De mini benfiquista a atleta olímpica de águia ao peito”, escreveu.\n“Fecho este capítulo de coração cheio, grata por tudo o que vivi e entusiasmada pelo que aí vem. Once a Benfica girl, always a Benfica girl Obrigada por tudo Sport Lisboa e Benfica\", acrescentou.\nMelanie Santos, de 31 anos, fez parte de uma equipa de triatlo dos encarnados que chegou a ter João Pereira, João Silva ou Vanessa Fernandes, entre outros.\nDe águia ao peito sobra Vasco Vilaça, recente campeão do mundo de triatlo.\n- Bola Branca 18h15\n- 17 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Meo, NOS e Vodafone vão subir preços em 2027. Para quanto?",
+   "enlace": "https://rr.pt/artigo/explicador-renascenca/2026/12/18/meo-nos-e-vodafone-vao-subir-precos-em-2027-para-quanto/498010/?utm_medium=rss",
+   "publicada": "2026-12-18T00:20+00:00",
+   "vista": "2026-12-18T01:15+00:00",
+   "resumen": "No Explicador Renascença, esclarecemos que aumentos já foram anunciados nos serviços de telecomunicações, se quem tem contrato com período de fidelização também vai pagar mais, se os consumidores são avisados desses aumentos, até que ponto não se pode rescindir o contrato e o parecer da DECO.",
+   "texto": "Explicador Renascença\nMeo, NOS e Vodafone vão subir preços em 2027. Para quanto?\n18 dez, 2026 • Fátima Casanova\nNo Explicador Renascença, esclarecemos que aumentos já foram anunciados nos serviços de telecomunicações, se quem tem contrato com período de fidelização também vai pagar mais, se os consumidores são avisados desses aumentos, até que ponto não se pode rescindir o contrato e o parecer da DECO.\nAs telecomunicações vão subir em 2027 e já foram publicadas as perspetivas sobre o valor das próximas faturas.\nOs consumidores têm de ser avisados? E se estiverem no período de fidelização, também podem passar a pagar mais?\nO Explicador Renascença esclarece.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\nQue aumentos já foram anunciados?\nOs três maiores operadores – MEO, NOS e a Vodafone – já anunciaram aumentos de preço, que vão acontecer entre janeiro e fevereiro de 2027.\nA MEO é a primeira a avançar com os aumentos logo a partir do dia de Ano Novo. As mensalidades dos tarifários móveis pós-pagos sobem 50 cêntimos. O mesmo valor aplica-se a cada cartão de telemóvel.\nJá o preço dos pacotes sobe a 1 de fevereiro, em função do índice de preços no consumidor, que o INE publica no próximo mês, mas que nesta altura ronda os 3%.\nEconomia\nMeo, NOS e Vodafone vão subir preços em 2027, mas Digi mantém tarifas\nAtualização das mensalidades de serviços fixos e c(...)\nTambém será uma subida que ronda os 3% nas outras operadoras?\nEsta percentagem também é válida para a NOS, que anunciou aumentos a partir de 9 de fevereiro.\nJá a Vodafone vai ter como base o valor da inflação prevista para este ano, em novembro estava nos 3,4%.\nSó a Digi disse que não iria aumentar os preços no próximo ano.\nQuem tem contrato com período de fidelização também vai pagar mais?\nDe acordo com a Autoridade Reguladora de Comunicações (ANACOM), uma atualização de preços não significa uma alteração do contrato. Por isso, quem está fidelizado pode também ser alvo de um agravamento de preços.\nE não pode rescindir o contrato?\nPara rescindir um contrato, terá de pagar uma compensação pelo fim antecipado da fidelização, que é o que está previsto.\nEsse valor, que terá de pagar, está inscrito nas faturas.\nAnacom propõe compensação até 5.750 euros por falhas na mudança de operador de Internet\nDe acordo com a proposta, \"o pedido de mudança de (...)\nE o que diz a DECO sobre esta questão?\nA DECO discorda e diz que a fidelização implica que o consumidor se compromete a manter o contrato, normalmente durante 24 meses, em troca de um conjunto de vantagens dadas pelo operador.\nA defesa do consumidor entende que esse equilíbrio perde-se se o serviço aumenta de preço, mas o consumidor não é livre de rescindir.\nÀ Renascença, a DECO fala em situação injusta e, por isso, já pediu à ANACOM , ao Governo e aos grupos parlamentares que a corrijam.\nOs consumidores são avisados desses aumentos?\nA lei das telecomunicações diz que o aviso tem de ser feito, pelo menos, com um mês de antecedência.\nO consumidor deve confirmar se recebeu essa comunicação e verificar se o contrato tem uma clausula de atualização de preços.\nE se o contrato não tiver essa clausula sobre a possibilidade de aumentos?\nSe no contrato não estiver previsto um aumento de preços, o consumidor pode rescindir sem custos, porque houve violação do que estava contratado.\nQuando um consumidor se atrasa no pagamento da fatura do telemóvel, é penalizado?\nÉ penalizado. As quatro principias operadoras preveem um valor fixo por cada fatura paga fora do prazo, que pode chegar aos cinco euros.\nO valor é sempre o mesmo, quer o atraso seja de um dia ou de um mês, independentemente do valor da fatura.\nPara a DECO, isto não faz sentido e a penalização soma-se a pagamento de juros. Em alguns casos, ainda é preciso pagar a taxa de reativação do serviço. A Associação para a Defesa do Consumidor já propôs mudanças.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Varandas. “Centralização sem respeitar os três grandes, vai aspirar à Liga Conferência”",
+   "enlace": "https://rr.pt/bola-branca/noticia/sporting/2026/12/18/varandas-centralizacao-sem-respeitar-os-tres-grandes-vai-aspirar-a-liga-conferencia/498015/?utm_medium=rss",
+   "publicada": "2026-12-18T00:12+00:00",
+   "vista": "2026-12-18T01:15+00:00",
+   "resumen": "Líder leonino falou na atribuição dos Prémios Stromp.",
+   "texto": "Varandas. “Centralização sem respeitar os três grandes, vai aspirar à Liga Conferência”\n18 dez, 2026 - 00:12\nLíder leonino falou na atribuição dos Prémios Stromp.\nO presidente do Sporting lembra que os leões foram o primeiro grande a apoiar a centralização. Frederico Varandas acrescenta, no entanto, que se deve respeitar a importância do que são os três grandes.\nLíder dos leões falou na cerimónia de atribuição dos Prémios Stromp e admitiu que o Sporting vai perder dinheiro com o atual modelo proposto.\nA centralização:\n“As pessoas questionam-se sobre o porquê de o Sporting não falar. A centralização não é tema para o Sporting. O Sporting foi o primeiro grande a apoiar publicamente a centralização. Com uma ressalva. Centralização respeitando o que é o futebol português. Respeitando a importância do que são os três grandes. Se fizermos uma centralização sem respeitar os três grandes, o futebol português vai aspirar qualificações para a Conference League. Mas o Sporting defende uma centralização adaptada ao modelo do futebol português. Onde haja maior equidade, maior distribuição. E o Sporting vai perder.”\n“Neste modelo que apoia, o Sporting vai perder. Mas nós assumimos essa perda. Porque acho que é o correto e o melhor para o futebol português. O Sporting foi o primeiro clube a assumir. Outro rival fê-lo publicamente, e outro mais tarde. Mais tarde é formada a Liga Centralização, com nove clubes, onde discutiram os moldes, a chave de distribuição. E aqui quero dar uma palavra de grande competência ao trabalho da Liga Portugal, com grande profissionalismo e um grande exemplo\".\n\"Por fim, o Sporting não tem de dizer nada mais. Quem tem de dizer e efetuar é a Liga. A Liga tem o apoio de praticamente todos os clubes. Nunca vi uma centralização noutro país com unanimidade. Nunca existiu. E temos de respeitar isso. Respeitar um rival que seja contra. Eu respeito. Vivemos num regime democrático, onde há uma maioria. O Sporting, todos os anos, propõe alterações ao futebol português. E perde. E o Sporting não abandona as AG. Vou com as mesmas ideias no próximo ano. Queremos maiores punições para dirigentes que falem de arbitragem e condicionem os árbitros? Queremos. Punições que se dá na Premier League, como quando o Rodri disse que o árbitro prejudicou propositadamente uma equipa. 90 mil euros, meus senhores. O treinador Marco Silva, com quem tenho uma excelente relação, foi castigado com 90 mil euros. O Sporting propõe e, infelizmente, os clubes pequenos vetam. Mas fazem mal. Sabem porquê? Porque são os mais prejudicados desta comunicação tóxica. Querem também falar. Mas quando um clube pequeno fala disso, ninguém ouve, ninguém fala. Mas quando um grande fala, é sempre tema. O Sporting aceita essas derrotas, mas para o ano vai voltar com a mesma medida\".\n- Bola Branca 18h15\n- 17 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Autocarro consumido totalmente pelas chamas na A3 em Paredes de Coura",
+   "enlace": "https://rr.pt/noticia/pais/2026/12/18/autocarro-consumido-totalmente-pelas-chamas-na-a3-em-paredes-de-coura/498013/?utm_medium=rss",
+   "publicada": "2026-12-18T00:10+00:00",
+   "vista": "2026-12-18T01:15+00:00",
+   "resumen": "Seguiam 30 passageiros na viatura, com o motorista.",
+   "texto": "Viana do Castelo\nAutocarro consumido totalmente pelas chamas na A3 em Paredes de Coura\n18 dez, 2026 - 00:10 • Lusa\nSeguiam 30 passageiros na viatura, com o motorista.\nUm autocarro foi na quinta-feira à noite consumido pelas chamas enquanto circulava na Autoestrada 3 (A3) em Paredes de Coura (Viana do Castelo), sem registo de feridos entre os 30 passageiros que seguiam viagem, adiantou fonte da Proteção Civil.\nFonte do Comando Sub-regional do Alto Minho referiu à Lusa que na viatura seguiam 30 passageiros e o motorista, que não sofreram ferimentos na sequência da ocorrência.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\nO alerta foi dado pelas 22h44 de quinta-feira, para um incêndio num autocarro no sentido sul-norte na A3, que esteve cortada ao trânsito para as operações de combate às chamas.\nPelas 23h45, a mesma fonte da Proteção Civil indicou que já se circulava na faixa da esquerda e que o incêndio já estava dominado.\nPara o local foram destacados elementos dos bombeiros de Ponte de Lima, Ponte da Barca e Paredes de Coura, bem como da GNR e da concessionaria Brisa.\nPelas 23h45 mantinham-se no local 21 operacionais, apoiados por seis viaturas.\n- Noticiário das 1h\n- 18 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Tralhão. “Não parece ter havido falta”",
+   "enlace": "https://rr.pt/bola-branca/noticia/futebol-nacional/2026/12/17/tralhao-nao-parece-ter-havido-falta/498014/?utm_medium=rss",
+   "publicada": "2026-12-17T23:54+00:00",
+   "vista": "2026-12-18T01:15+00:00",
+   "resumen": "União Leiria perdeu 2-0 diante do FC Porto e está fora da Taça de Portugal.",
+   "texto": "Taça de Portugal\nTralhão. “Não parece ter havido falta”\n17 dez, 2026 - 23:54\nUnião Leiria perdeu 2-0 diante do FC Porto e está fora da Taça de Portugal.\nO treinador da União Leiria, Luís Tralhão, reconhece o ascendente do FC Porto, mas considera que a partida foi equilibrada e tem dúvidas em relação à arbitragem.\nGolo anulado ao Leiria\n\"Tivemos boas ocasiões nas transições. Foi um jogo equilibrado, obviamente o Porto teve ascendente do jogo, mas creio que na primeira parte, se tivéssemos marcado primeiro, não seria absolutamente injusto. Tivemos boas ocasiões, há ali um lance… Não gosto muito de falar de arbitragem, mas parece-me que, eu não vi o lance com muita atenção, mas não parece ter havido qualquer tipo de falta. Portanto, eu acho que esse lance podia ter sido determinante para, pelo menos, chegarmos ao intervalo a vencer. Obviamente que seria sempre uma segunda parte muito difícil para nós.\"\nSegunda parte\n\"Na segunda parte, a toada do jogo estava equilibrada. Eu creio que quando o Porto coloca os três jogadores que são pedras fundamentais no onze habitual, acaba por trazer uma intensidade diferente, não ao estilo de jogo, que não muda. E nós temos acabado por mexer na equipa também para igualar um bocadinho ali a frescura física, por assim dizer. E acabamos por sofrer um golo. Tentámos e conseguimos ainda na maior parte do jogo suster os ataques do Porto muito bem, quer por fora quer por dentro, mas lá está, contra estas equipas, por vezes uma distração, especialmente aqui no corredor central, como foi aquele primeiro golo, acabamos por ser penalizados.\"\nSalários em atraso\n\"A única coisa que eu digo é: eu encontrei um grupo super unido, super coeso e toda a gente à volta de nós, da equipa técnica que chegou, com um ótimo espírito, muito positivo e com vontade de ultrapassar esses momentos. Eu acho que o que ficou demonstrado no campo é essa união e essa vontade de querer fazer sempre mais e melhor.\"\nDupla de ataque foi aposta ganha?\n\"O facto de termos um jogador como o Juan [Muñoz], um jogador que eu diria diferenciadíssimo no nosso contexto de Segunda Liga, um jogador com números fantásticos e que tem não só uma qualidade, mas uma maturidade para fazer aquele segundo avançado. Esteve muitíssimo bem e depois, uma palavra para o nosso Samuel [Ntanda] fez um jogo muito, muito, muito bom, porque teve muitas vezes num contra um contra os centrais e ganhou muitas bolas, conseguiu alimentar tanto o Juan como os médios. E a estratégia passa um bocadinho por isso, por ter aqueles dois jogadores e depois também ter os nossos extremos bastante rápidos, que nos colocassem algumas dificuldades naqueles emparelhamentos que o Porto faz muitas vezes no homem a homem. Portanto, diria que fiquei muito satisfeito com esta fórmula, no futuro se calhar vamos repetir mais vezes.\"\nO FC Porto derrotou a União Leiria, por 2-0, e segue em frente na Taça de Portugal graças a um bis de Samu.\n- Bola Branca 18h15\n- 17 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias Ahora",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "El Cabildo de Tenerife y la Fundación Moeve crean un humedal artificial para la conservación de la biodiversidad en Fasnia",
+   "enlace": "https://www.eldiario.es/canariasahora/ciencia_y_medio_ambiente/cabildo-tenerife-fundacion-moeve-crean-humedal-artificial-conservacion-biodiversidad-fasnia_1_13745346.html",
+   "publicada": "2026-12-17T20:21+00:00",
+   "vista": "2026-12-18T01:15+00:00",
+   "resumen": "El proyecto recrea un hábitat esencial para aves residentes y migratorias El Cabildo de Tenerife, a través del área de Medio Natural, Sostenibilidad, Seguridad y Emergencias, y la Fundación Moeve, han culminado la construcción de la charca y primera fase de revegetación del proyecto de creación de un humedal artificial en el Centro Ambiental Los Eres , situado en el municipio de Fasnia , destinado a favorecer la avifauna, la investigación y la educación y sensibilización ambiental en la Isla. La infraestructura recrea una zona húmeda de 890 m², con lámina de agua de 682 m², ampliable en futura",
+   "texto": "El Cabildo de Tenerife y la Fundación Moeve crean un humedal artificial para la conservación de la biodiversidad en Fasnia\n0\nEl Cabildo de Tenerife, a través del área de Medio Natural, Sostenibilidad, Seguridad y Emergencias, y la Fundación Moeve, han culminado la construcción de la charca y primera fase de revegetación del proyecto de creación de un humedal artificial en el Centro Ambiental Los Eres, situado en el municipio de Fasnia, destinado a favorecer la avifauna, la investigación y la educación y sensibilización ambiental en la Isla.\nLa infraestructura recrea una zona húmeda de 890 m², con lámina de agua de 682 m², ampliable en futuras actuaciones según los resultados del seguimiento de la avifauna y las necesidades detectadas, y con una zona de playa para aves limícolas de 175 m². Además, el espacio lleva aparejado la ejecución de un ‘Ere’, una construcción tradicional en piedra y tierra que aprovecha la orografía para canalizar el agua por gravedad.\nAsimismo, se han llevado a cabo actuaciones de acondicionamiento y revegetación de los terrenos aledaños a la charca, sobre una superficie de unos 2.730 m², con la plantación de 850 ejemplares de especies vegetales autóctonas, como sauces canarios, palmeras, tarajales, cardones, tabaibas, cornicales, verodes y especies de bosque termófilo (como dragos, acebuches, almácigos, lentiscos y sabinas), junto a vegetación acuática en la zona de agua.\nY todo ello con el objetivo fundamental de mejorar el hábitat de la avifauna, que sirva de alimento, refugio, descanso y nidificación de aves tanto residentes como migratorias, así como para otros grupos de fauna, fomentando la conservación de la biodiversidad. Así, se favorecerá a especies ya presentes en la zona, como el alcaraván, el herrerillo, la lavandera, la perdiz moruna y la abubilla, y se atraerá progresivamente aves acuáticas y migratorias. Un estudio científico ornitológico asociado al proyecto permitirá evaluar la evolución de la avifauna y su respuesta y adaptación al nuevo humedal.\nLa consejera de Medio Natural, Sostenibilidad, Seguridad y Emergencias, Blanca Pérez, destaca que “el cambio climático ha contribuido a la desaparición progresiva de muchos de los puntos de agua naturales del sur de Tenerife, por lo que la creación de este humedal resulta fundamental para favorecer la conservación tanto de las aves residentes como de las especies migratorias que encuentran en nuestra isla un lugar de descanso y refugio. Queremos que Los Eres se convierta en una gran aula de la naturaleza, donde las nuevas generaciones puedan conocer la riqueza de nuestra biodiversidad y comprender la importancia de protegerla, porque lo que no se conoce no se cuida”.\nPor su parte, el director insular de Medio Natural, Pedro Millán, señala que “la escasez de zonas húmedas en Tenerife otorga a este proyecto un enorme valor ecológico. No se trata únicamente de crear una lámina de agua, sino de recuperar un ecosistema completo mediante la incorporación de 850 ejemplares de flora autóctona, generando espacios de alimentación, refugio y nidificación para numerosas especies de aves. Además, el seguimiento científico nos permitirá evaluar la evolución de este nuevo hábitat y obtener conocimiento para orientar futuras actuaciones de conservación y restauración ecológica en la isla”.\nPor su parte, la directora de Fundación Moeve, Teresa Mañueco, señala que “la creación de este humedal abre una nueva etapa en un proyecto que combina conservación de la biodiversidad, seguimiento científico y educación ambiental. En fundación Moeve queremos que el humedal de Los Eres sea mucho más que un refugio para las aves. Queremos que se convierta en un lugar donde generar conocimiento, proteger la biodiversidad y sensibilizar a las nuevas generaciones. Porque para cuidar la naturaleza, tenemos que conocerla y unir esfuerzos”.\nLa colaboración entre el Cabildo de Tenerife y fundación Moeve contempla, asimismo, una propuesta de ordenación integral del Centro Ambiental Los Eres, que incluirá la creación de taludes, barreras vegetales y observatorios de aves integrados en el paisaje, y la habilitación de espacios de interpretación ambiental, con recorridos peatonales, paneles informativos y zonas de descanso para visitantes.\nTambién se desarrollará en detalle un programa de educación y sensibilización ambiental para fomentar la visita de colectivos diversos, compatibilizando así las actividades de conservación con las divulgativas, favoreciendo el contacto directo con la naturaleza y el aprendizaje sobre biodiversidad, geología, historia y otros ámbitos relacionados con el medio natural.\nAsimismo, se estudiará la viabilidad de construir un aula ambiental destinada a la recepción de visitantes, que refuerce el papel del Centro Ambiental Los Eres, que ya desempeña una labor fundamental en la reproducción de flora autóctona de la Isla, en una superficie que supera las 12 hectáreas, como referente medioambiental de la isla.\nCon este proyecto, el Cabildo y Fundación Moeve buscan convertir el nuevo humedal de Los Eres en un laboratorio vivo donde la restauración ecológica y la educación ambiental se den la mano, consolidando un espacio de referencia para el conocimiento de los ecosistemas de humedal.\nEsta actuación se enmarca en la Estrategia de Biodiversidad de Tenerife 2020-2030, que prioriza la protección y el estudio de hábitats vinculados a sistemas hídricos, como maretas y charcos.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Desmadre en la granja",
+   "enlace": "https://www.eldia.es/ocio/cine/desmadre-granja-137621022.html",
+   "publicada": "2026-12-18T00:21+00:00",
+   "vista": "2026-12-18T01:15+00:00",
+   "resumen": "",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Talento para matar",
+   "enlace": "https://www.eldia.es/ocio/cine/talento-matar-137621015.html",
+   "publicada": "2026-12-18T00:21+00:00",
+   "vista": "2026-12-18T01:15+00:00",
+   "resumen": "",
    "texto": null,
    "texto_estado": "no_pedido (solo titulares)"
   }
