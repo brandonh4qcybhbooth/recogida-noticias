@@ -969,6 +969,327 @@
     }
    },
    "noticias_nuevas": 40
+  },
+  {
+   "hora": "2026-12-18T03:14+00:00",
+   "por_fuente": {
+    "Europa Press": 0,
+    "RTP": 0,
+    "Diário de Notícias": 0,
+    "BBC": 0,
+    "Al Jazeera": 2,
+    "DW": 0,
+    "NPR": 0,
+    "Euronews": 0,
+    "Politico Europe": 5,
+    "France 24": 0,
+    "EUobserver": 0,
+    "RTVE": 0,
+    "elDiario.es": 0,
+    "20minutos": 0,
+    "El Confidencial": 1,
+    "The Objective": 0,
+    "SIC Notícias": 0,
+    "CNN Portugal": 0,
+    "Notícias ao Minuto": 0,
+    "Renascença": 2,
+    "Canarias Ahora": 0,
+    "RTVC": 0,
+    "Diario de Avisos": 0,
+    "Canarias7": 0,
+    "La Provincia": 20,
+    "El Día": 20,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "Europa Press",
+     "error": "HTTPError: 403 Client Error: Forbidden!!! for url: https://www.europapress.es/rss/rss.aspx"
+    },
+    {
+     "fuente": "RTP",
+     "error": "ValueError: no se encontraron noticias en la portada"
+    },
+    {
+     "fuente": "Diário de Notícias",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.dn.pt/"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 29,
+     "repetidas": 29,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T02:38+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 23,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T02:37+00:00"
+    },
+    "DW": {
+     "leidas": 139,
+     "repetidas": 28,
+     "antiguas": 111,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T01:52+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-17T22:09+00:00"
+    },
+    "Euronews": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-17T21:29+00:00"
+    },
+    "Politico Europe": {
+     "leidas": 10,
+     "repetidas": 5,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T03:05+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T01:12+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-17T19:00+00:00"
+    },
+    "RTVE": {
+     "leidas": 60,
+     "repetidas": 43,
+     "antiguas": 14,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-17T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 109,
+     "repetidas": 98,
+     "antiguas": 11,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-17T21:11+00:00"
+    },
+    "20minutos": {
+     "leidas": 198,
+     "repetidas": 178,
+     "antiguas": 19,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T00:24+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 15,
+     "repetidas": 10,
+     "antiguas": 4,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T03:00+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2026-12-17T22:35+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T00:40+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-17T23:56+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 700,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T00:05+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 23,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 98,
+     "repetidas": 66,
+     "antiguas": 32,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-17T20:46+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 39,
+     "antiguas": 11,
+     "descartadas": 0,
+     "no_noticias": 10,
+     "sobran": 0,
+     "mas_reciente": "2026-12-17T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Diario de Avisos": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T00:00+00:00"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 96,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 4,
+     "sobran": 0,
+     "mas_reciente": "2026-12-17T23:05+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 0,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T03:09+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 0,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T03:10+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 60,
+     "repetidas": 21,
+     "antiguas": 39,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 55,
+     "repetidas": 19,
+     "antiguas": 35,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 1,
+     "antiguas": 19,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-16T18:13+00:00"
+    }
+   },
+   "noticias_nuevas": 50
   }
  ],
  "noticias": [
@@ -2733,6 +3054,606 @@
    "publicada": "2026-12-18T02:06+00:00",
    "vista": "2026-12-18T02:16+00:00",
    "resumen": "Tazacorte afrontará hoy, viernes 18 de diciembre de 2026, una jornada de temperaturas suaves, viento del norte y una elevada probabilidad de precipitaciones débiles, aunque los registros previstos apuntan a cantidades muy escasas. El cielo alternará claros y nubes a lo largo del día, con algunos episodios de mayor nubosidad durante las horas centrales.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "How do New York’s juvenile justice laws apply to the case of Jacky Liang?",
+   "enlace": "https://www.aljazeera.com/news/2026/12/18/how-do-new-yorks-juvenile-justice-laws-apply-to-the-case-of-jacky-liang?traffic_source=rss",
+   "publicada": "2026-12-18T02:37+00:00",
+   "vista": "2026-12-18T03:14+00:00",
+   "resumen": "Here is what to know about New York's juvenile justice laws and how they shape the cases of the three suspects.",
+   "texto": "How do New York’s juvenile justice laws apply to the case of Jacky Liang?\nHere is what to know about New York’s juvenile justice laws and how they shape the cases of the three suspects.\nWhy can a 17-year-old be prosecuted for murder in adult court in New York, while a 13-year-old accused of the same crime is tried in Family Court?\nThat question has become a flashpoint in the debate over the state’s juvenile justice laws after the death of Liang Jiecai, also known as Jacky, a 42-year-old Chinese man attacked on a New York City subway in November.\nThe youngest suspect was 12 at the time and cannot be prosecuted as an adult. By contrast, the 17-year-old, Naizaya Gaddist, will have his trial heard in adult criminal court. Both have been charged with second-degree murder in connection with the fatal beating of Liang on a subway platform.\nA 15-year-old girl, meanwhile, faces misdemeanour charges in Family Court over an earlier confrontation on the subway train where Liang first encountered the three teenagers.\nHere is a look at how New York’s juvenile justice system works and what it means for each of the three suspects.\nWhat are New York’s juvenile justice laws?\nBefore 1978, children under 16 were generally handled in Family Court. That changed after a series of widely publicised killings by teenagers, including two by 15-year-old Willie Bosket Jr.\nNew York’s governor at the time, Hugh Carey, called a special legislative session in response and pushed to pass the Juvenile Offender Act of 1978. The expectation was that harsher punishment would deter young offenders.\nFor decades, New York stuck with that approach while other states moved away from it. It was one of only two states that automatically prosecuted all 16- and 17-year-olds as adults. In 2017, the Raise the Age law ended that automatic prosecution.\nInsha Rahman, the president of the Vera Institute of Justice, a policy nonprofit organisation, said advocates pushed for the change because research showed that prosecuting children as adults is not the most effective way to prevent crime.\n“The idea behind Family Court is not simply punishment but also rehabilitation, investment in a young person’s capacity to change,” Rahman told Al Jazeera.\nWhy are the teenagers being prosecuted differently?\nThe suspect’s age and the charges determine which court hears the case.\nThe Juvenile Offender Law that New York passed in 1978 allows children as young as 13 to be tried as adults for second-degree murder. The youngest suspect in the Liang murder was 12 when the attack happened, so that route is closed, even though he has since turned 13.\nNew York’s minimum age for prosecuting a child as an adult for murder is lower than in most states.\n“New York’s in a minority of states to even do under 14,” said Cynthia Godsoe, a professor at Brooklyn Law School and former juvenile defence lawyer who worked on the state’s Raise the Age reforms.\nA different provision determines which court hears the 17-year-old’s case.\nSince Raise the Age took effect, 16- and 17-year-olds are generally treated as juveniles in the court system. But an “adolescent offender” provision lets a case stay in adult court in extraordinary circumstances.\nOn Monday, a Brooklyn judge refused to move Gaddist’s case to Family Court, citing the severity of Liang’s injuries. Gaddist has pleaded not guilty to murder and manslaughter charges.\nThe 15-year-old girl’s case is in Family Court. She was released into her mother’s custody on Thursday while proceedings continue.\nWhat could each suspect face?\nIf convicted of second-degree murder, the oldest suspect, Gaddist, could be sentenced to life in prison.\nThe 15-year-old girl, who faces charges of menacing and attempted assault, could receive an initial placement of up to 12 months in a juvenile facility if found responsible for those crimes.\nThe 13-year-old can initially be held for up to 18 months if found responsible for the killing, a period of detention that has fuelled public anger. But that is not the maximum.\nUnder the Family Court Act, the court can seek to keep him detained until he turns 21. Godsoe also said the court can extend his placement without lengthy legal proceedings.\n“They can extend it with minimal process. He doesn’t need a new trial or anything,” Godsoe said. “And frankly, in a case like this, I would be shocked if they didn’t.”\nWill New York change its laws?\nSince Liang’s death, there has been public pressure to adjust the laws surrounding young murder suspects.\nRepublican State Senator Andrew Lanza has proposed “Jacky’s Law”, which would require children aged 12 and older accused of homicide and certain other violent crimes to be prosecuted in adult court.\nState Senator Shelley Mayer, a Democrat, said the current system is not equipped for a child accused of such a serious crime, and that any changes should be “thoughtful” and “responsible”.\nGodsoe and Rahman believe history argues for caution. The 1978 law followed a few killings that galvanised public outrage, and Raise the Age was passed to undo its effects.\n“One high-profile case changes policy in a way that would never happen in another field,” Godsoe said.\nJuvenile arrests in New York City fell 77 percent between 2015 and mid-2025, according to data from the New York Police Department. The city is also on pace for its fewest murders since 1944. Youth arrests have risen since 2021 but remain below 2019 levels, the state comptroller found.\nRahman said the real gap is investment. Raise the Age legislation was passed with $1.7bn to fund programmes meant to keep young people out of trouble, such as mentoring, counselling and job programmes. Much of that total, she said, remains unspent.\n“If you blame the wrong causes, you miss the right solutions,” Rahman said.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Rescue teams search for survivors after deadly landslide in Peru",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/18/rescue-teams-search-for-survivors-after-deadly-landslide-in-peru?traffic_source=rss",
+   "publicada": "2026-12-18T02:33+00:00",
+   "vista": "2026-12-18T03:14+00:00",
+   "resumen": "Emergency crews and volunteers are digging through the rubble after a landslide of mud and rocks.",
+   "texto": "Rescue teams search for survivors after deadly landslide in Peru\nNewsFeed\nRescue teams search for survivors after deadly landslide in Peru\nEmergency crews and volunteers are digging through the rubble after a landslide of mud and rocks buried a hillside neighbourhood in Peru’s Huancavelica region late Wednesday night. At least 13 people were killed, and several more are believed to be trapped under the slide.\nPublished On 18 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "Politico Europe",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "POLITICO’s festive roundtable: Europe’s budget baubles and New Year’s resolutions",
+   "enlace": "https://www.politico.eu/podcast/brussels-playbook-podcast/politicos-festive-roundtable-europes-budget-baubles-and-new-years-resolutions/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "publicada": "2026-12-18T03:05+00:00",
+   "vista": "2026-12-18T03:14+00:00",
+   "resumen": "It’s not the Christmas present that EU leaders had hoped for. A canceled summit meant to agree on a new long-term budget has left Brussels and the capitals in limbo. As crucial elections in France, Italy and Poland come into view, will the New Year deliver a breakthrough? Host Anne McElvoy looks at how things […]",
+   "texto": "Listen on Spotify Apple Music Amazon Music It’s not the Christmas present that EU leaders had hoped for. A canceled summit meant to agree on a new long-term budget has left Brussels and the capitals in limbo. As crucial elections in France, Italy and Poland come into view, will the New Year deliver a breakthrough? Host Anne McElvoy looks at how things unraveled at the end of an eventful year in the EU’s fraught, seemingly interminable budget negotiations and the uncertainty over the bloc’s continued financial support for Ukraine. How will Europe navigate the first few months of 2027 with the threat from the Kremlin looming ever larger over the continent? Joining Anne to survey the landscape and look ahead are Carrie Budoff Brown, POLITICO’s executive editor and executive vice president in Brussels, Nick Vinocur, POLITICO’s chief foreign affairs correspondent in Europe, and from Berlin, Gordon Repinski, chief political analyst for POLITICO, WELT and Business Insider. The Senior Producer is Peter Snowdon. Questions? Comments? Let us know on WhatsApp here or at +32 491 05 06 29.",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Politico Europe",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "2027: The year ahead in 45 minutes",
+   "enlace": "https://www.politico.eu/podcast/westminster-insider/2027-the-year-ahead-in-45-minutes/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "publicada": "2026-12-18T03:01+00:00",
+   "vista": "2026-12-18T03:14+00:00",
+   "resumen": "With Andy Burnham’s 10-year plan safely delivered and MPs getting ready for Christmas, Westminster Insider host Patrick Baker looks ahead to the political battles, big elections and potential breakthroughs in store for 2027. POLITICO’s Dan Bloom picks through Burnham’s Plan for Britain, including his controversial proposals to scrap the House of Lords, and explores how […]",
+   "texto": "Listen on Spotify Apple Music Amazon Music With Andy Burnham’s 10-year plan safely delivered and MPs getting ready for Christmas, Westminster Insider host Patrick Baker looks ahead to the political battles, big elections and potential breakthroughs in store for 2027. POLITICO’s Dan Bloom picks through Burnham’s Plan for Britain, including his controversial proposals to scrap the House of Lords, and explores how the local elections could shape the fortunes of Nigel Farage, Kemi Badenoch and the prime minister himself. POLITICO’s U.K.-EU reporter Jon Stone fleshes out the Brexit battles awaiting Westminster next year, while senior France correspondent Clea Caulcutt guides us through a potentially seismic French presidential election. Could Marine Le Pen’s National Rally finally make it into the Élysée Palace? Jack Blanchard explains how the Democrats could use their newfound congressional power to take Donald Trump to task — and what a year of investigations might mean for his presidency. And POLITICO’s tech editor Isobel Hamilton explains why AI-fueled cyberattacks could be on the horizon, amid mounting concerns about the speed at which the technology is advancing. But it’s not all doom and gloom. Patrick looks ahead to some of the more uplifting things 2027 could have in store — not least the prospect of the Lionesses bringing football home from the Women’s World Cup in Brazil.",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Politico Europe",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Poland’s former prime minister: How to save the EU from itself",
+   "enlace": "https://www.politico.eu/article/poland-former-prime-minister-jaroslaw-kaczynski-how-to-save-the-eu-from-itself/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "publicada": "2026-12-18T03:00+00:00",
+   "vista": "2026-12-18T03:14+00:00",
+   "resumen": "Rescuing the EU's future requires stepping back from relentless centralization and returning to a union of sovereign countries.",
+   "texto": "Jarosław Kaczyński is the leader of Poland’s Law and Justice (PiS) party and a former prime minister. We Europeans face a choice that can no longer be postponed: Fundamentally reforming the EU, or resigning ourselves to its gradual decline. For too long, Brussels has framed the debate over our continent’s future as a binary choice between blind obedience to centralization or an exit. But this is a false dichotomy. I do not want Poland to leave the EU. I want Poland to help build a bloc capable of surviving — one that actually guarantees the security and prosperity of its citizens. Today, Europe’s crisis is, first and foremost, economic. High energy prices, suffocating regulatory burdens and a widening technological gap are hollowing out the industrial base that sustained our standard of living for decades. Even former Italian Prime Minister Mario Draghi’s landmark 2024 competitiveness report acknowledged that slowing productivity and energy costs threaten Europe’s long-term survival. Yet, the stakes go far beyond GDP rankings. Without a competitive industrial economy, Europe cannot fund its welfare state. Every shuttered factory means lost tax revenues for hospitals, schools and pensions, eroding the foundational postwar promise that each generation would live better than the one before. To protect that achievement, we must stop treating every critique of Brussels as an attack on Europe itself. Saving the EU’s future requires stepping back from relentless centralization and returning to a union of sovereign countries. Although the principles of conferral and subsidiarity are theoretically enshrined in the current treaties, in practice, EU institutions are constantly expanding their powers through extralegal treaty interpretation and an ever-growing ill-defined acquis — all without explicit consent from voters. Therefore, reform must restore clarity and democratic accountability. Citizens deserve to know who is making decisions and whom to punish at the ballot box. National governments must no longer be allowed to hide behind Brussels, and EU bureaucrats must no longer dictate policies without bearing responsibility for their social fallout. Restoring this balance will require three structural shifts: First, stripping the European Commission of its political ambitions and transforming it into a purely executive secretariat subordinate to the European Council. The Commission’s job is to implement the agreed will of member countries — not to engineer the next stage of political integration. And this administrative streamlining must also include fair representation for Central and Eastern Europe in the senior ranks of civil service, where policies are drafted. Second, re-anchoring European democracy in national parliaments, where real political communities exist. And in order to do this, we need to debate replacing the directly elected European Parliament with an assembly of national parliamentary delegates, reflecting the political balance of domestic elections. Third, reining in judicial activism. The Court of Justice of the EU needs a strict hierarchy of legal sources so it cannot invent competences that member countries never granted. Furthermore, we need to abolish the opaque vetting panels for CJEU judges, allowing member countries to appoint seasoned jurists — with at least a decade of judicial experience — to a single non-renewable term, thus eliminating political dependence. Simultaneously, national responsibility for defense, security and border protection must be explicitly guaranteed, while freeing countries to cooperate practically on priorities like nuclear power and artificial intelligence. How do we achieve such sweeping change? Not through wishful thinking but through hard-nosed political coalition-building. Upcoming electoral cycles across Europe could align reform-minded governments in France, Spain, Poland, Germany and Italy. Together, this “European Big Five” would possess the political and economic weight to trigger formal treaty revisions under Article 48 of the Treaty on European Union — which explicitly allows for not just expanding but also reducing EU competences. Before opening such negotiations, however, an international working group of legal experts would draft concrete treaty amendments and audit past institutional overreach, offering voters a tangible blueprint rather than a list of grievances. To force defenders of the status quo to the negotiating table, this coalition could then deploy a blocking minority in the Council of the EU — at least four countries representing over 35% of the population — to halt further centralizing legislation while preserving cooperation on security and trade. And what if the Brussels establishment refused to yield, even when faced with a majority of Europe’s largest nations? Then reformers must be prepared for a radical reset: Negotiating a new treaty among the “willing countries,” while initiating formal withdrawal procedures from the old bloc, and timing the new treaty to take effect immediately upon exit. This would be an extreme measure, certainly — one that could even create an opening to renew ties with the U.K. — but saving European cooperation demands nothing less. Europe does not have to choose between bureaucratic centralization and disintegration. By returning agency to sovereign nations, setting strict boundaries for EU institutions and restoring democratic trust, we can build an EU that works — one that is worth fighting for. POLITICO occasionally publishes opinion pieces from guest authors to offer our readers a range of perspectives on the intersection of power and politics. The views expressed are those of the authors and do not reflect the views of POLITICO.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Politico Europe",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Naked MEPs and Italian cocktails: What really should be on the new euro banknotes",
+   "enlace": "https://www.politico.eu/article/naked-meps-and-italian-cocktails-what-really-should-be-on-the-new-euro-banknotes/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "publicada": "2026-12-18T03:00+00:00",
+   "vista": "2026-12-18T03:14+00:00",
+   "resumen": "The ECB is putting birds and buildings on its notes. People are unhappy, but should they be?",
+   "texto": "Welcome to Declassified, a weekly humor column . This is the final Declassified of 2026, but Brussels Playbook (or THE BIG NEWSLETTER, as it’s known around these parts) is featuring the 12 Days of Declassified Christmas , starting today and featuring the best of the year from this column. On one of the rare occasions I have actually written Brussels Playbook, an MEP emailed to say, “I don’t read POLITICO for this kind of thing.” So I’m sure it’ll go down well. Merry Christmas and see you in 2027, when everything will be fine and nothing bad will happen! Which is worse, birds or buildings? The answer is both, if you look at the reaction to the European Central Bank’s new banknotes, which will feature avians and architecture rather than famous Europeans, following a public consultation that large parts of that very same public seem to disagree with. Thank goodness the ECB didn’t pick Gereja Ayam , a (sadly) abandoned church in Indonesia that looks like a giant chicken, or Christine Lagarde would have been hounded out of Europe by social media users with burning pitchforks. The main bugbear seems to be that the notes won’t feature people and it’s an understandable complaint as the list of suggestions for who would adorn the new banknotes was almost perfect: Nicolas Sarkozy in his prison jumpsuit (€5), Melania Trump (€10), József Szájer, the Hungarian MEP who was caught fleeing a gay orgy with a backpack of narcotics (€20), late-period Gerard Depardieu (€50), Silvio Berlusconi before and after a Bunga Bunga party (€100), and a random Qatari official leaving a briefcase full of cash in the Sofitel near the European Parliament (€200). The opposite side of all the notes was to have featured an Aperol Spritz. Alas, this was rejected in favor of images of birds such as the wallcreeper (also the name for middle-aged men hanging around far too late on Thursdays at Place du Luxembourg) and the northern gannet (presumably a German conservative MEP). If you don’t like the idea of birds on your money, then you’ll be able to flip the notes over and enjoy some of Europe’s most famous buildings, such as the ECB tower, the Berlaymon, and the European Court of Auditors. Never mind the Eiffel Tower and Colosseum; the image that sums up the continent best is surely the HQ of the ECA — a magical place where they check if EU funds are properly accounted for (although I, like millions of other Europeans, had my childhood ruined when I found out that it does not have any legal powers of its own). The ECA building was famously designed by the Dutchman Willem van Overspend on what was the site of the 1988 World’s Fair. It’s most famous for its gift shop, where you can buy a range of EU-themed items but can never throw away the receipt, as well as bottles of Luxembourg’s national drink, Gin-Claude Juncker. CAPTION COMPETITION “Be careful where you’re putting that chainsaw.” Can you do better? Email us at pdallison@politico.eu or get in touch on X @POLITICOEurope . Last time, we gave you this photo: Thanks for all the entries. Here’s the best one from our mailbag — there’s no prize except the gift of laughter, which I think we can all agree is far preferable to cash or booze. “ Is that what they call the Burnham Bounce ?” by Tom Morgn",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Politico Europe",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Europe’s drugs agency will be ‘predictable’ and ‘agile,’ says incoming chief",
+   "enlace": "https://www.politico.eu/article/eu-europe-next-drugs-agency-chief-wants-science-to-do-the-talking/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "publicada": "2026-12-17T14:14+00:00",
+   "vista": "2026-12-18T03:14+00:00",
+   "resumen": "María Lamas discusses geopolitics, the U.S., China and disinformation a day after she was nominated to lead the European Medicines Agency.",
+   "texto": "The EU drugs agency’s next chief sees the regulator’s scientific rigor as a global competitive advantage, making Europe a predictable market for pharma companies to do business in. In her first media interview after her nomination Wednesday, María Lamas said the European Medicines Agency would stay in its lane as a medicines regulator first and foremost — with its role being to ensure that all medicines in Europe are safe and effective — but by being “predictable” and “agile,” the agency could help strengthen Europe as a place to do pharmaceutical development. “I’m very conscious of the moment we are going through,” she said. “I know what is at stake, and I know the expectations. We are a public health agency, but we can contribute to the competitiveness of Europe.” Her nomination to the top job comes as the U.S. is taking a more political approach to medicines and vaccine safety under President Donald Trump. He has linked autism both to vaccines and to pregnant women’s use of a common painkiller. Once the management board formally appoints her, Lamas will take over the executive director role from May 1 next year, leading the agency and deciding its priorities at a time when Europe faces growing challenges in access to medicines and life sciences investment. Lamas said that she’s not blind to the pressures facing Europe — from Washington’s drug pricing policies to China’s biotech boom and spreading disinformation — but that the EU regulator can gain ground globally by focusing on what it does best: science. The agency’s board nominated Lamas — an insider with years of first-hand experience at Spain’s national medicines agency — by a “clear majority,” according to one person with knowledge of the result and granted anonymity to share it. The board opted for an experienced regulator over the German candidate, Thomas Müller, who for the past two decades has worked for the health ministry and in added-value assessments, the results of which feed into drug pricing talks. Lamas will steer the agency through the EU’s raft of new pharmaceutical rules that will soon take effect, including faster marketing authorization timelines with fewer assessment committees. “The message is not you have to do the same, but twice as fast,” she said, but that the agency must rethink how it works, such as embracing digital tools. Lamas also sees the EU’s proposed Biotech Act, aimed at making Europe’s biotechnology sector a world leader, as a “golden opportunity.” The law, which lawmakers and the capitals are still negotiating, would grant certain perks for companies manufacturing in Europe. “For the first time the regulatory framework for medicines widens their scope, and they include industrial and funding policy,” Lamas said — indicating her support not only for incentives tied to patient benefits but also those aimed at bolstering European industry. A steady ship Lamas said the EMA’s role is to be a predictable partner for companies and to stick to its scientific role — in contrast to her counterpart in the leadership race, who had pitched a more forceful position on the U.S. and China. Müller previously told POLITICO that the EMA’s approach was “too narrow.” He came from a background in medicines value assessments — a review that rates newly approved drugs against what is already available to patients. He argued Europe should leverage the size of its market to be more competitive globally, warning that “Europe is at risk of losing its standing between China and the U.S.” The exterior of the European Medicines Agency offices in London on May 2, 2017. | Daniel Leal/AFP via Getty Images Lamas did not rule out the EMA having the expertise to assume a broader role, noting that “many of us have experience in the wider scope of the agency,” including medicines’ added-value assessments. However, she emphasized that “for the moment, the EMA is a scientific body in charge of protecting public health.” Meanwhile, Lamas acknowledged that trust in science — and institutions — was waning, a nod to vaccine skepticism. Her approach is, first, to understand “what’s behind this concern” around vaccines, for example. And second, to use trusted local health professionals to help people overcome these concerns. These “authoritative figures … can be a bridge between institutions and society,” she said, naming “physicians, nurses, pharmacists, the immediate health care providers.” “Trust is local,” she added. Geopolitical concerns Lamas will also have to navigate the rapid acceleration of drug discovery and development in China. This year, China signed up to international scientific guidelines, but Europe still has an eye on clinical trial transparency and ethics, and whether scientific findings translate to European patients. Emer Cooke, the current head of the EMA, said she was “country agnostic” on whether potential medicine blockbusters are tested exclusively in China, so long as they meet international standards. The EMA’s newly nominated chief also endorsed this view. Still, she acknowledged that “precisely because we are scientists, we know that the population included in clinical trials (in China) has to represent the population (in Europe).” “That makes it tricky to accept that a fully Chinese development applied to a European population — but only based on scientific reasons.” This stands in contrast to Müller, who argued that industry should test Chinese discoveries in Europe to ensure continued investment in the bloc. Meanwhile, although China has overtaken Europe in the volume of early-stage clinical trials, Lamas argued that the most innovative research remains concentrated in Europe and the U.S. EU lawmakers have also asked the EMA to take up a bigger role in response to U.S. drug pricing policies, which are adding pressure on European countries to raise medicine prices — or face delayed market launches. “Don’t forget that we have a political arm in pharma policy in the European Union,” aka the European Commission’s health department, DG SANTE, Lamas said. “The EMA’s main role is to provide information to the political part of this partnership,” she explained. Lamas will face questions from EU lawmakers in the European Parliament’s health committee in mid-January. This, however, is mostly symbolic — MEPs will not hold an official vote.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "El Confidencial",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Antonio Canales, 64 años, sobre su nueva vida en el campo zamorano: “Llegué con un saco de heridas y de silencio”",
+   "enlace": "https://www.elconfidencial.com/espana/castilla-y-leon/2026-12-18/antonio-canales-campo-zamorano-benavente_4485463/",
+   "publicada": "2026-12-18T03:00+00:00",
+   "vista": "2026-12-18T03:14+00:00",
+   "resumen": "El municipio forma parte de la Ruta Arqueológica de los Valles de Benavente y conserva uno de los enclaves históricos más singulares de la zona: el conjunto de La Corona-El Pesadero",
+   "texto": "Antonio Canales ha encontrado lejos de los escenarios una forma distinta de recuperar la calma . El bailaor sevillano lleva nueve meses instalado en una vivienda que compró en la provincia de Zamora después de su paso por Supervivientes . Allí, entre tareas domésticas y una rutina mucho más pausada, ha comenzado una etapa que, según ha contado, le ha permitido tomar distancia de los episodios más difíciles de los últimos años. La casa, que ha ido reformando poco a poco, se ha convertido en el escenario de ese cambio. \"Llegué con un saco de heridas y de silencio, mi almohada fue el silencio mucho tiempo\", confesó en octubre de 2026 durante un encuentro con la prensa. Canales se refería al desgaste personal que arrastraba tras la polémica por la vivienda en la que había residido durante más de una década en El Álamo , cuyo conflicto con la propietaria saltó a los medios . \"Creo que lo necesitaba para depurarme, para reformar\", añadió. También recordó que se trasladó al campo poco después de la muerte de su hermano pequeño . El pueblo de Zamora ideal para el puente de diciembre que enciende este sábado su alumbrado navideño Marina VelascoHuellas de la Edad del Hierro El cambio se aprecia, sobre todo, en los pequeños hábitos . El artista tiene gallinas y describe una convivencia vecinal muy distinta a la de la capital: un vecino le lleva tomates, otro pimientos y los residentes se reúnen para jugar al dominó . \"Saben quién soy y soy uno más\", explicó. También ha tenido que acostumbrarse al frío de la meseta, a las sábanas de felpa y a unos horarios más tempranos: se levanta antes y se acuesta cuando cae la noche. Una cotidianidad sencilla que contrasta con décadas de viajes, ensayos y actuaciones. La comarca en la que ha establecido su hogar es Benavente . El municipio forma parte de la Ruta Arqueológica de los Valles de Benavente y conserva uno de los enclaves históricos más singulares de la zona: el conjunto de La Corona-El Pesadero . Declarado bien de interés cultural, alberga los restos de un poblado de la Primera Edad del Hierro, cuya ocupación inicial se sitúa entre los siglos VII y V antes de Cristo, además de vestigios de un alfar romano. El aula arqueológica permite acercarse a la vida de quienes habitaron este asentamiento hace más de dos milenios. El pueblo de Zamora que está entre los más bonitos de España, según 'Time Out': conocido como el de las mil bodegas Sara Castellanos El entorno también explica parte de la identidad de esta zona del norte zamorano. La comarca combina pequeños núcleos rurales, paisaje agrícola y un patrimonio que va más allá de sus localidades más conocidas. La Diputación de Zamora incluye Manganeses en el itinerario arqueológico de los Valles de Benavente, una propuesta para descubrir yacimientos y formas de vida de distintas épocas. El lugar ofrece así un contrapunto a la trayectoria de un artista acostumbrado a los grandes teatros y a los circuitos internacionales. Porque, aunque Canales haya encontrado en el campo un espacio para serenarse, no ha anunciado una retirada definitiva de la danza. Nacido en Sevilla en 1961, fue bailarín solista del Ballet Nacional de España y desarrolló después una carrera internacional como intérprete y coreógrafo. Obras como Torero, Gitano y La Cenicienta forman parte de su trayectoria, reconocida con el Premio Nacional de Danza en 1995 y la Medalla de Oro al Mérito en las Bellas Artes. A sus 64 años, mantiene su interés por la docencia y por transmitir a las nuevas generaciones un conocimiento del flamenco que, como él mismo ha defendido, no se aprende únicamente en los libros.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Mariana Vieira da Silva acusa ministro da Educação de lançar medidas sem revelar estudos e especialistas consultados",
+   "enlace": "https://rr.pt/especial/politica/2026/12/18/mariana-vieira-da-silva-acusa-ministro-da-educacao-de-lancar-medidas-sem-revelar-estudos-e-especialistas-consultados/498016/?utm_medium=rss",
+   "publicada": "2026-12-18T02:30+00:00",
+   "vista": "2026-12-18T03:14+00:00",
+   "resumen": "A ex-ministra socialista diz que o pacote de reformas na Educação segue uma lógica de \"choque e pavor\" que \"cheira\" ao processo polémico da digitalização dos exames. Já Duarte Pacheco aplaude a metodologia de Fernando Alexandre, mas pede respeito pelos projetos piloto e pela auscultação de especialistas e dos partidos da oposição.",
+   "texto": "Casa Comum\nMariana Vieira da Silva acusa ministro da Educação de lançar medidas sem revelar estudos e especialistas consultados\n18 dez, 2026 - 02:30 • José Pedro Frazão\nA ex-ministra socialista diz que o pacote de reformas na Educação segue uma lógica de \"choque e pavor\" que \"cheira\" ao processo polémico da digitalização dos exames. Já Duarte Pacheco aplaude a metodologia de Fernando Alexandre, mas pede respeito pelos projetos piloto e pela auscultação de especialistas e dos partidos da oposição.\nA socialista Mariana Vieira da Silva critica o ministro da Educação, Fernando Alexandre, por desenhar uma reforma apenas no seu gabinete, sem estudos de base e especialistas que tenham sido ouvidos.\nNo programa Renascença \"Casa Comum\", a ex-governante afirma que o método de Fernando Alexandre para fazer reformas curriculares \"não faz sentido\".\n“O Ministro da Educação podia ter aprendido alguma coisa com o seu passado recente. A apresentação de reformas profundas sempre com a palavrinha ‘revolução’ lá colocada e com a ideia de que é o único que tem coragem, tudo sempre um tom quase épico que dá a si próprio, tem tido resultados muito negativos”, afirma à Renascença a ex-ministra socialista.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\nA dirigente do PS diz que não há nenhum tema onde a estratégia do Ministro da Educação “não seja uma espécie de ‘choque e pavor’ para lançar as suas medidas”, considerando que as medidas curriculares não merecem este tipo de atitude.\n\"Ficar parado não é opção\"\nMais Português, mais Matemática. As prioridades do novo modelo de ensino\nPortuguês e Matemática terão especial incidência n(...)\nA deputada do PS defende que Fernando Alexandre não é especialista em currículos escolares – “as minhas opiniões valem tanto como as do Ministro” –, sublinhando que não existem fontes técnicas para as medidas apresentadas.\n“Já procurei em todos os documentos disponíveis e ainda não consegui perceber quais foram os especialistas que foram ouvidos. Há documentos que estão citados no 'powerpoint' do ministro da Educação que não estão nos sites e que não existem publicamente. Isto ‘cheira tudo’ demasiado parecido com o processo dos exames”, denuncia a deputada do PS.\nA ex-ministra defende ainda que, além dos partidos, as reformas na educação devem ter consensos sociais e socorre-se da sua experiência no Governo para criticar a colocação em discussão pública de uma reforma com demasiadas certezas.\n“Sei por experiência própria que quando um Governo apresenta coisas ‘já com o ar muito fechado e com as tabelas das horas de cada disciplina, depois não tem muita facilidade em recuar, caso seja esse o resultado da discussão pública. Quando queremos fazer uma discussão publica, devemos deixá-la bastante aberta no início”, afirma a ex-governante.\nEm concreto, Mariana Vieira da Silva coloca dúvidas sobre as medidas para a Matemática, tendo também em conta a falta de professores da disciplina, e defende que a junção entre primeiro e segundo ciclos parte de um ponto de partida que já não corresponde à realidade.\nCasa Comum\nJogo online, reforma da Educação, Israel e o G20\nA socialista Mariana Vieira da Silva e o social-de(...)\nA deputada socialista dá ainda o exemplo do ensino profissional \"que tem hoje mais de 40% do total dos alunos do secundário, nem sequer é referido naquela reforma curricular e objetivamente tem impacto nas disciplinas de tronco comum\".\nJá o social-democrata Duarte Pacheco concorda com a metodologia adotada nestas reformas pelo ministro da Educação, mas sublinha a necessidade de o Governo estar aberto a recuar nalgumas medidas.\n\"Espero que esteja, porque nada é perfeito\", sustenta o ex-deputado do PSD que saúda o recurso a projetos-piloto, mas espera que não se repita o processo da digitalização de exames nacionais.\n\"Tivemos essa má experiência e não se deve agora fazer só por fazer. É preciso que os resultados sejam conhecidos e que o próprio Ministério da Educação os tenha em conta quando quiserem alargar a todo o país\", afirma o ex-deputado do PSD.\nPara além dos projeto-piloto, Duarte Pacheco espera que o Governo escute também \"outras forças vivas da sociedade, esquecendo a FENPROF porque está sempre contra tudo e portanto não contam para nada\".\nEntre as instituições a ouvir pelo Ministro, Pacheco espera que sejam escutados os partidos da oposição \"porque queremos que isto não seja para vigorar durante uns meses e depois terminar\".",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Greve geral na CP arranca esta sexta-feira. Mais de 200 comboios já foram cancelados",
+   "enlace": "https://rr.pt/noticia/pais/2026/12/18/greve-geral-na-cp-arranca-esta-sexta-feira-mais-de-200-comboios-ja-foram-cancelados/498024/?utm_medium=rss",
+   "publicada": "2026-12-18T02:00+00:00",
+   "vista": "2026-12-18T03:14+00:00",
+   "resumen": "Comboios de longo curso, urbanos de Coimbra e os regionais foram os mais afetados por esta paralisação dos maquinistas que se vai arrastar até dia 1 de janeiro de 2027.",
+   "texto": "Comboios de Portugal\nGreve geral na CP arranca esta sexta-feira. Mais de 200 comboios já foram cancelados\n18 dez, 2026 - 02:00 • Catarina Magalhães\nComboios de longo curso, urbanos de Coimbra e os regionais foram os mais afetados por esta paralisação dos maquinistas que se vai arrastar até dia 1 de janeiro de 2027.\nApesar da greve geral na CP estar marcada para esta sexta-feira, as paralisações dos maquinistas começaram na quinta-feira e atrapalharam as deslocações e planos de milhares de passageiros.\nAté às 19h00 de quinta-feira, 227 dos 1.071 serviços previstos foram cancelados, tendo sido os comboios de longo curso os mais afetados (65,7%), segundo os dados avançados pela CP - Comboios de Portugal.\nOs urbanos de Coimbra e os regionais também atingiram mais de 30% de taxa de supressão.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\nJá no início da semana, a CP alertou que as perturbações vão durar até 1 de janeiro de 2027.\nGreve na CP\nTem viagem de comboio marcada? Os constrangimentos começam esta quinta-feira\nParalisações na CP começam esta quinta-feira e inc(...)\nDe acordo com os mesmos dados, os urbanos do Porto levaram com uma taxa de cancelamento de 28% (67 dos 237 programados).\nOs serviços urbanos de Lisboa foram os menos afetados com apenas 5,2% cancelados. Isto é, apenas 26 foram suprimidos dos 500 previstos.\nA greve foi convocada pelo Sindicato Nacional dos Maquinistas dos Caminhos de Ferro (SMAQ).\nA paralisação inclui ainda uma interrupção total do trabalho entre as 20h00 de 31 de dezembro e as 6h00 de 1 de janeiro, abrangendo a noite de passagem de ano.\nMultimédia\nRadiografia 2026: acontecimentos e personalidades do ano\nDa revolução da IA como possível ameaça existencia(...)\n- Noticiário das 3h\n- 18 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El tiempo en Yaiza: previsión meteorológica para hoy, viernes 18 de diciembre",
+   "enlace": "https://www.laprovincia.es/tiempo/2026/12/18/tiempo-yaiza-prevision-meteorologica-hoy-137622203.html",
+   "publicada": "2026-12-18T03:09+00:00",
+   "vista": "2026-12-18T03:14+00:00",
+   "resumen": "Yaiza afrontará hoy, viernes 18 de diciembre de 2026, una jornada de tiempo variable, con lluvias débiles durante la madrugada y una progresiva mejoría a lo largo de la mañana. El cielo permanecerá cubierto entre la medianoche y las primeras horas del día, con lluvia escasa prevista de forma intermitente. La probabilidad de precipitación será del 70% en el periodo comprendido entre las 00:00 y las 06:00 horas, aunque los registros horarios apuntan a cantidades reducidas, en torno a 0,1 litros por metro cuadrado.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El tiempo en Telde: previsión meteorológica para hoy, viernes 18 de diciembre",
+   "enlace": "https://www.laprovincia.es/tiempo/2026/12/18/tiempo-telde-prevision-meteorologica-hoy-137622174.html",
+   "publicada": "2026-12-18T03:07+00:00",
+   "vista": "2026-12-18T03:14+00:00",
+   "resumen": "Telde afronta hoy, viernes 18 de diciembre de 2026, una jornada de ambiente variable, con lluvias débiles durante la madrugada y las primeras horas de la mañana, antes de una progresiva apertura de claros. La previsión apunta a precipitaciones escasas, con registros estimados de 0,1 litros por metro cuadrado entre las 00:00 y las 11:00 horas. La probabilidad de lluvia será del 50 % durante la madrugada y entre las 06:00 y las 12:00, mientras que descenderá al 20 % entre el mediodía y las 18:00. A partir de esa hora no se esperan precipitaciones.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El tiempo en Tinajo: previsión meteorológica para hoy, viernes 18 de diciembre",
+   "enlace": "https://www.laprovincia.es/tiempo/2026/12/18/tiempo-tinajo-prevision-meteorologica-hoy-137622144.html",
+   "publicada": "2026-12-18T03:05+00:00",
+   "vista": "2026-12-18T03:14+00:00",
+   "resumen": "Tinajo afrontará hoy, viernes 18 de diciembre de 2026, una jornada de transición meteorológica, con cielos muy nubosos durante la madrugada y una progresiva mejora a medida que avance la mañana. El ambiente comenzará cubierto y con abundante nubosidad, aunque la posibilidad de precipitaciones será reducida. La predicción contempla un 60 % de probabilidad de lluvia entre la medianoche y las 06:00 horas, si bien los registros previstos apuntan únicamente a una lluvia escasa, concentrada en torno al inicio del día, con apenas 0,1 litros por metro cuadrado.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El tiempo en Las Palmas de Gran Canaria: previsión meteorológica para hoy, viernes 18 de diciembre",
+   "enlace": "https://www.laprovincia.es/tiempo/2026/12/18/tiempo-palmas-gran-canaria-prevision-137622140.html",
+   "publicada": "2026-12-18T03:05+00:00",
+   "vista": "2026-12-18T03:14+00:00",
+   "resumen": "Las Palmas de Gran Canaria afrontará hoy, viernes 18 de diciembre de 2026, una jornada de cambios marcados en el estado del cielo. La madrugada y buena parte de la mañana estarán condicionadas por la nubosidad y la posibilidad de lluvias débiles, especialmente entre las 00:00 y las 11:00 horas. Los cielos se presentarán nubosos, muy nubosos o cubiertos, con lluvia escasa, aunque los registros previstos son reducidos, en torno a 0,1 litros por metro cuadrado cada hora.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El tiempo en Haría: previsión meteorológica para hoy, viernes 18 de diciembre",
+   "enlace": "https://www.laprovincia.es/tiempo/2026/12/18/tiempo-haria-prevision-meteorologica-hoy-137622128.html",
+   "publicada": "2026-12-18T03:04+00:00",
+   "vista": "2026-12-18T03:14+00:00",
+   "resumen": "Haría vivirá hoy, viernes 18 de diciembre de 2026, una jornada marcada por el ambiente fresco, la nubosidad variable y el viento del norte, que soplará con intensidad moderada durante buena parte del día. Las temperaturas oscilarán entre los 14 grados de mínima, previstos durante la madrugada y primeras horas, y los 19 grados de máxima, que se alcanzarán aproximadamente entre el mediodía y las tres de la tarde.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El tiempo en Santa María de Guía de Gran Canaria: previsión meteorológica para hoy, viernes 18 de diciembre",
+   "enlace": "https://www.laprovincia.es/tiempo/2026/12/18/tiempo-santa-maria-guia-gran-137621974.html",
+   "publicada": "2026-12-18T02:53+00:00",
+   "vista": "2026-12-18T03:14+00:00",
+   "resumen": "Santa María de Guía de Gran Canaria afronta hoy, viernes 18 de diciembre de 2026, una jornada de transición meteorológica, con cielos cubiertos durante la madrugada y primeras horas de la mañana, antes de una progresiva mejoría a partir del mediodía. Las temperaturas se moverán entre los 17 grados de mínima, previstos durante la noche y el amanecer, y los 20 grados de máxima, que se alcanzarán aproximadamente entre las 12:00 y las 16:00 horas.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El tiempo en Firgas: previsión meteorológica para hoy, viernes 18 de diciembre",
+   "enlace": "https://www.laprovincia.es/tiempo/2026/12/18/tiempo-firgas-prevision-meteorologica-hoy-137621972.html",
+   "publicada": "2026-12-18T02:53+00:00",
+   "vista": "2026-12-18T03:14+00:00",
+   "resumen": "Firgas afrontará hoy, viernes 18 de diciembre de 2026, una jornada de ambiente variable, con abundante nubosidad durante la madrugada y primeras horas y una progresiva mejoría a medida que avance el día. Las temperaturas oscilarán entre los 14 grados de mínima y los 19 de máxima, en una jornada térmicamente suave para la localidad.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El tiempo en Moya: previsión meteorológica para hoy, viernes 18 de diciembre",
+   "enlace": "https://www.laprovincia.es/tiempo/2026/12/18/tiempo-moya-prevision-meteorologica-hoy-137621970.html",
+   "publicada": "2026-12-18T02:53+00:00",
+   "vista": "2026-12-18T03:14+00:00",
+   "resumen": "Moya afronta hoy, viernes 18 de diciembre de 2026, una jornada de ambiente inicialmente cubierto, con una progresiva mejoría de la nubosidad a medida que avance el día. Las temperaturas se mantendrán suaves para esta época, con valores estables durante la madrugada y un ligero ascenso a partir de media mañana.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El tiempo en Arucas: previsión meteorológica para hoy, viernes 18 de diciembre",
+   "enlace": "https://www.laprovincia.es/tiempo/2026/12/18/tiempo-arucas-prevision-meteorologica-hoy-137621968.html",
+   "publicada": "2026-12-18T02:53+00:00",
+   "vista": "2026-12-18T03:14+00:00",
+   "resumen": "Arucas afrontará hoy, viernes 18 de diciembre de 2026, una jornada de ambiente inicialmente cubierto, con una progresiva mejoría de la nubosidad a medida que avance el día. Las temperaturas oscilarán entre los 16 grados durante la madrugada y los 20 grados previstos en las horas centrales, antes de descender suavemente por la tarde y situarse en torno a los 17-18 grados durante la noche.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El tiempo en Teguise: previsión meteorológica para hoy, viernes 18 de diciembre",
+   "enlace": "https://www.laprovincia.es/tiempo/2026/12/18/tiempo-teguise-prevision-meteorologica-hoy-137621958.html",
+   "publicada": "2026-12-18T02:52+00:00",
+   "vista": "2026-12-18T03:14+00:00",
+   "resumen": "Teguise afrontará hoy, viernes 18 de diciembre de 2026, una jornada de contrastes meteorológicos, con nubosidad abundante durante la madrugada y la mañana, una mejoría progresiva a partir del mediodía y cielos más despejados durante la tarde. Las temperaturas se moverán entre los 14 grados de mínima y los 19 de máxima, en un ambiente suave para esta época del año.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El tiempo en Tías: previsión meteorológica para hoy, viernes 18 de diciembre",
+   "enlace": "https://www.laprovincia.es/tiempo/2026/12/18/tiempo-tias-prevision-meteorologica-hoy-137621951.html",
+   "publicada": "2026-12-18T02:52+00:00",
+   "vista": "2026-12-18T03:14+00:00",
+   "resumen": "Tías afrontará hoy, viernes 18 de diciembre de 2026, una jornada marcada por el viento del norte, temperaturas suaves y una evolución de la nubosidad hacia cielos más despejados durante las horas centrales. El ambiente será fresco de madrugada, aunque la sensación térmica se mantendrá moderada durante el día gracias a unas máximas próximas a los 20 grados.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El tiempo en Santa Brígida: previsión meteorológica para hoy, viernes 18 de diciembre",
+   "enlace": "https://www.laprovincia.es/tiempo/2026/12/18/tiempo-santa-brigida-prevision-meteorologica-137621831.html",
+   "publicada": "2026-12-18T02:42+00:00",
+   "vista": "2026-12-18T03:14+00:00",
+   "resumen": "Santa Brígida afrontará hoy, viernes 18 de diciembre de 2026, una jornada de predominio nuboso, temperaturas suaves y viento del norte, con posibilidad de lluvias débiles durante la madrugada y la primera mitad de la mañana. El cielo permanecerá cubierto desde primeras horas, con una probabilidad de precipitación del 75 % entre la medianoche y las seis de la mañana y del 60 % entre las seis y las doce del mediodía.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El tiempo en Gáldar: previsión meteorológica para hoy, viernes 18 de diciembre",
+   "enlace": "https://www.laprovincia.es/tiempo/2026/12/18/tiempo-galdar-prevision-meteorologica-hoy-137621794.html",
+   "publicada": "2026-12-18T02:40+00:00",
+   "vista": "2026-12-18T03:14+00:00",
+   "resumen": "Gáldar afrontará hoy, viernes 18 de diciembre de 2026, una jornada marcada por la nubosidad durante las primeras horas, aunque con una evolución más luminosa a medida que avance el día. El cielo permanecerá cubierto desde la madrugada hasta media mañana, con temperaturas de 19 grados entre las 00:00 y las 05:00 horas y un ligero descenso hasta los 18 grados alrededor de las seis.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El tiempo en Agaete: previsión meteorológica para hoy, viernes 18 de diciembre",
+   "enlace": "https://www.laprovincia.es/tiempo/2026/12/18/tiempo-agaete-prevision-meteorologica-hoy-137621792.html",
+   "publicada": "2026-12-18T02:40+00:00",
+   "vista": "2026-12-18T03:14+00:00",
+   "resumen": "Agaete afrontará hoy, viernes 18 de diciembre de 2026, una jornada estable y sin lluvias, aunque con abundante nubosidad durante las primeras horas. El cielo permanecerá cubierto durante la madrugada y el inicio de la mañana, entre las 00:00 y las 09:00 horas, con temperaturas de 19 grados. A partir de media mañana se espera una progresiva mejoría de las condiciones, aunque todavía podrían quedar intervalos de nubes.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El tiempo en San Bartolomé: previsión meteorológica para hoy, viernes 18 de diciembre",
+   "enlace": "https://www.laprovincia.es/tiempo/2026/12/18/tiempo-san-bartolome-prevision-meteorologica-137621726.html",
+   "publicada": "2026-12-18T02:35+00:00",
+   "vista": "2026-12-18T03:14+00:00",
+   "resumen": "San Bartolomé afronta hoy, viernes 18 de diciembre de 2026, una jornada estable y con temperaturas suaves para esta época del año. El cielo permanecerá cubierto durante la madrugada, con posibilidad de alguna precipitación débil y ocasional en las primeras horas. La probabilidad de lluvia será del 25% entre la medianoche y las seis de la mañana, aunque los registros previstos apuntan a cantidades inapreciables. A partir del amanecer, la probabilidad de precipitaciones descenderá al 0% y se mantendrá así durante el resto del día.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El tiempo en Arrecife: previsión meteorológica para hoy, viernes 18 de diciembre",
+   "enlace": "https://www.laprovincia.es/tiempo/2026/12/18/tiempo-arrecife-prevision-meteorologica-hoy-137621634.html",
+   "publicada": "2026-12-18T02:28+00:00",
+   "vista": "2026-12-18T03:14+00:00",
+   "resumen": "Arrecife afrontará hoy, viernes 18 de diciembre de 2026, una jornada estable y templada, aunque con abundante nubosidad durante buena parte del día. La predicción apunta a temperaturas suaves para estas fechas, con una mínima de 16 grados prevista de madrugada y una máxima de 21 grados en las horas centrales. El ambiente será más fresco al amanecer, cuando los termómetros se moverán entre 16 y 17 grados, y alcanzará sus valores más altos entre el mediodía y las cuatro de la tarde.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El tiempo en La Oliva: previsión meteorológica para hoy, viernes 18 de diciembre",
+   "enlace": "https://www.laprovincia.es/tiempo/2026/12/18/tiempo-oliva-prevision-meteorologica-hoy-137621588.html",
+   "publicada": "2026-12-18T02:25+00:00",
+   "vista": "2026-12-18T03:14+00:00",
+   "resumen": "La Oliva afrontará hoy, viernes 18 de diciembre de 2026, una jornada sin precipitaciones previstas y con temperaturas suaves para esta época del año. El ambiente será predominantemente nuboso durante buena parte de la mañana, aunque la cobertura de nubes tenderá a disminuir a medida que avance la tarde.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El tiempo en Ingenio: previsión meteorológica para hoy, viernes 18 de diciembre",
+   "enlace": "https://www.laprovincia.es/tiempo/2026/12/18/tiempo-ingenio-prevision-meteorologica-hoy-137621546.html",
+   "publicada": "2026-12-18T02:22+00:00",
+   "vista": "2026-12-18T03:14+00:00",
+   "resumen": "Ingenio afrontará hoy, viernes 18 de diciembre de 2026, una jornada templada, con temperaturas suaves para esta época del año y una evolución variable de la nubosidad. El cielo permanecerá muy nuboso o cubierto durante buena parte de la madrugada y las primeras horas de la mañana, aunque se esperan algunos claros a medida que avance el día.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El tiempo en Betancuria: previsión meteorológica para hoy, viernes 18 de diciembre",
+   "enlace": "https://www.laprovincia.es/tiempo/2026/12/18/tiempo-betancuria-prevision-meteorologica-hoy-137621522.html",
+   "publicada": "2026-12-18T02:20+00:00",
+   "vista": "2026-12-18T03:14+00:00",
+   "resumen": "Betancuria afrontará hoy, viernes 18 de diciembre de 2026, una jornada seca, con temperaturas suaves y un viento que ganará fuerza durante las horas centrales del día. El cielo permanecerá mayormente nuboso en la madrugada y la mañana, aunque tenderá a abrirse progresivamente por la tarde, antes de volver a cubrirse parcialmente durante la noche.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El tiempo en Antigua: previsión meteorológica para hoy, viernes 18 de diciembre",
+   "enlace": "https://www.laprovincia.es/tiempo/2026/12/18/tiempo-antigua-prevision-meteorologica-hoy-137621520.html",
+   "publicada": "2026-12-18T02:20+00:00",
+   "vista": "2026-12-18T03:14+00:00",
+   "resumen": "Antigua afrontará hoy, viernes 18 de diciembre de 2026, una jornada estable, seca y con temperaturas suaves, aunque marcada por la nubosidad durante buena parte de la mañana y las primeras horas de la tarde. Los termómetros se moverán entre los 14 grados de mínima, previstos durante la madrugada y al amanecer, y los 21 grados de máxima, que se alcanzarán aproximadamente a primera hora de la tarde.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El tiempo en Villa de Mazo: previsión meteorológica para hoy, viernes 18 de diciembre",
+   "enlace": "https://www.eldia.es/tiempo/2026/12/18/tiempo-villa-mazo-prevision-meteorologica-137622212.html",
+   "publicada": "2026-12-18T03:10+00:00",
+   "vista": "2026-12-18T03:14+00:00",
+   "resumen": "Villa de Mazo afrontará hoy, viernes 18 de diciembre de 2026, una jornada mayoritariamente nubosa, con lluvias débiles y temperaturas suaves para esta época del año. El cielo permanecerá cubierto durante la madrugada, cuando se esperan precipitaciones escasas y persistentes entre las 00:00 y las 05:00 horas. La probabilidad de lluvia en ese primer tramo alcanzará el 95%, aunque los registros previstos serán reducidos, en torno a 0,1 milímetros por hora.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El tiempo en San Andrés y Sauces: previsión meteorológica para hoy, viernes 18 de diciembre",
+   "enlace": "https://www.eldia.es/tiempo/2026/12/18/tiempo-san-andres-sauces-prevision-137622210.html",
+   "publicada": "2026-12-18T03:09+00:00",
+   "vista": "2026-12-18T03:14+00:00",
+   "resumen": "San Andrés y Sauces vivirá hoy, viernes 18 de diciembre de 2026, una jornada marcada por la nubosidad y la lluvia débil durante buena parte del día. El cielo permanecerá cubierto o muy nuboso durante la madrugada y la mañana, con precipitaciones escasas que dejarán alrededor de 0,1 litros por metro cuadrado cada hora, según la predicción meteorológica.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El tiempo en Breña Baja: previsión meteorológica para hoy, viernes 18 de diciembre",
+   "enlace": "https://www.eldia.es/tiempo/2026/12/18/tiempo-brena-baja-prevision-meteorologica-137622208.html",
+   "publicada": "2026-12-18T03:09+00:00",
+   "vista": "2026-12-18T03:14+00:00",
+   "resumen": "Breña Baja afrontará hoy, viernes 18 de diciembre de 2026, una jornada marcada por la nubosidad y la lluvia débil, especialmente durante la madrugada y buena parte de la mañana. La predicción apunta a cielos cubiertos o muy nubosos al comienzo del día, con precipitaciones escasas y persistentes. La probabilidad de lluvia será del 95 % entre la medianoche y las 6:00 horas, y se mantendrá elevada, en el 90 %, durante la franja de 6:00 a 12:00.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El tiempo en El Tanque: previsión meteorológica para hoy, viernes 18 de diciembre",
+   "enlace": "https://www.eldia.es/tiempo/2026/12/18/tiempo-tanque-prevision-meteorologica-hoy-137622155.html",
+   "publicada": "2026-12-18T03:06+00:00",
+   "vista": "2026-12-18T03:14+00:00",
+   "resumen": "El Tanque afronta hoy, viernes 18 de diciembre de 2026, una jornada variable, con abundante nubosidad durante la madrugada y cambios progresivos en el estado del cielo a medida que avance el día. Las primeras horas estarán marcadas por cielos muy nubosos o cubiertos y posibilidad de lluvias débiles, especialmente entre la medianoche y las 06:00. La precipitación prevista es escasa, con registros horarios en torno a 0,1 litros por metro cuadrado, aunque la probabilidad de que llueva durante este primer tramo alcanza el 90%.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El tiempo en Garafía: previsión meteorológica para hoy, viernes 18 de diciembre",
+   "enlace": "https://www.eldia.es/tiempo/2026/12/18/tiempo-garafia-prevision-meteorologica-hoy-137622153.html",
+   "publicada": "2026-12-18T03:06+00:00",
+   "vista": "2026-12-18T03:14+00:00",
+   "resumen": "Garafía afrontará hoy, viernes 18 de diciembre de 2026, una jornada de transición meteorológica, con cielos variables, lluvias débiles durante la madrugada y una progresiva mejoría a partir del mediodía. La temperatura se moverá entre los 14 grados de mínima, prevista en las primeras horas, y los 19 de máxima, que se alcanzarán aproximadamente a las cuatro de la tarde.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El tiempo en Breña Alta: previsión meteorológica para hoy, viernes 18 de diciembre",
+   "enlace": "https://www.eldia.es/tiempo/2026/12/18/tiempo-brena-alta-prevision-meteorologica-137622151.html",
+   "publicada": "2026-12-18T03:06+00:00",
+   "vista": "2026-12-18T03:14+00:00",
+   "resumen": "Breña Alta afrontará hoy, viernes 18 de diciembre de 2026, una jornada marcada por la nubosidad abundante y la presencia de lluvias débiles, especialmente durante la madrugada, la mañana y las primeras horas de la tarde. El cielo se presentará muy nuboso entre la medianoche y la primera hora, con intervalos nubosos después y nuevos periodos de mayor cobertura entre las 10:00 y las 14:00. La precipitación prevista será escasa, en torno a 0,1 milímetros por hora, aunque la probabilidad de que se produzca alcanzará el 95 % durante la madrugada y entre el mediodía y las 18:00. Entre las 6:00 y las",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El tiempo en Puntallana: previsión meteorológica para hoy, viernes 18 de diciembre",
+   "enlace": "https://www.eldia.es/tiempo/2026/12/18/tiempo-puntallana-prevision-meteorologica-hoy-137622149.html",
+   "publicada": "2026-12-18T03:06+00:00",
+   "vista": "2026-12-18T03:14+00:00",
+   "resumen": "Puntallana afrontará hoy, viernes 18 de diciembre de 2026, una jornada de ambiente variable, con predominio de las nubes durante buena parte del día y lluvias débiles o escasas en distintos momentos. La predicción apunta a una madrugada muy nubosa, acompañada de precipitaciones ligeras, especialmente entre la medianoche y las primeras horas de la mañana. Entre las 00:00 y las 05:00 se esperan registros de alrededor de 0,1 litros por metro cuadrado cada hora, con una probabilidad de precipitación del 95 % para el intervalo comprendido entre las 00:00 y las 06:00.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El tiempo en Santiago del Teide: previsión meteorológica para hoy, viernes 18 de diciembre",
+   "enlace": "https://www.eldia.es/tiempo/2026/12/18/tiempo-santiago-teide-prevision-meteorologica-137622138.html",
+   "publicada": "2026-12-18T03:05+00:00",
+   "vista": "2026-12-18T03:14+00:00",
+   "resumen": "Santiago del Teide vivirá hoy, viernes 18 de diciembre de 2026, una jornada marcada por la humedad, la presencia de brumas y algunos intervalos nubosos, aunque sin precipitaciones importantes previstas. El ambiente será fresco durante la madrugada y la mañana, con temperaturas que oscilarán entre los 11 grados de mínima y los 16 de máxima.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El tiempo en Santa Cruz de la Palma: previsión meteorológica para hoy, viernes 18 de diciembre",
+   "enlace": "https://www.eldia.es/tiempo/2026/12/18/tiempo-santa-cruz-palma-prevision-137622136.html",
+   "publicada": "2026-12-18T03:05+00:00",
+   "vista": "2026-12-18T03:14+00:00",
+   "resumen": "Santa Cruz de La Palma afronta hoy, viernes 18 de diciembre de 2026, una jornada marcada por la presencia de nubes y la posibilidad de lluvias débiles, en general escasas. El cielo permanecerá con intervalos nubosos durante buena parte de la madrugada y la mañana, aunque también se esperan periodos más cubiertos entre el final de la mañana y las primeras horas de la tarde. La previsión apunta a precipitaciones de apenas 0,1 milímetros por hora, por lo que, de producirse, serán débiles y poco cuantiosas.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El tiempo en Los Llanos de Aridane: previsión meteorológica para hoy, viernes 18 de diciembre",
+   "enlace": "https://www.eldia.es/tiempo/2026/12/18/tiempo-llanos-aridane-prevision-meteorologica-137622134.html",
+   "publicada": "2026-12-18T03:05+00:00",
+   "vista": "2026-12-18T03:14+00:00",
+   "resumen": "Los Llanos de Aridane afronta hoy, viernes 18 de diciembre de 2026, una jornada marcada por la nubosidad variable y una elevada probabilidad de precipitaciones débiles, especialmente durante la primera mitad del día y las primeras horas de la tarde. El escenario previsto apunta a lluvias escasas e intermitentes, sin indicios de episodios intensos ni de tormentas.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El tiempo en Puntagorda: previsión meteorológica para hoy, viernes 18 de diciembre",
+   "enlace": "https://www.eldia.es/tiempo/2026/12/18/tiempo-puntagorda-prevision-meteorologica-hoy-137622132.html",
+   "publicada": "2026-12-18T03:04+00:00",
+   "vista": "2026-12-18T03:14+00:00",
+   "resumen": "Puntagorda afronta hoy, viernes 18 de diciembre de 2026, una jornada de tiempo variable, con temperaturas suaves para la época y viento que ganará intensidad durante las horas centrales. El cielo presentará intervalos nubosos con lluvia escasa durante la madrugada, especialmente entre la medianoche y las 2:00 horas, aunque los registros previstos son muy débiles, de apenas 0,1 milímetros por hora.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El tiempo en Tijarafe: previsión meteorológica para hoy, viernes 18 de diciembre",
+   "enlace": "https://www.eldia.es/tiempo/2026/12/18/tiempo-tijarafe-prevision-meteorologica-hoy-137622126.html",
+   "publicada": "2026-12-18T03:04+00:00",
+   "vista": "2026-12-18T03:14+00:00",
+   "resumen": "Tijarafe afrontará hoy, viernes 18 de diciembre de 2026, una jornada de tiempo variable, con temperaturas suaves para la época y una presencia destacada de nubosidad, brumas y nieblas a medida que avance el día. El amanecer está previsto a las 07:58 horas y la puesta de sol se producirá a las 18:18.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El tiempo en Frontera: previsión meteorológica para hoy, viernes 18 de diciembre",
+   "enlace": "https://www.eldia.es/tiempo/2026/12/18/tiempo-frontera-prevision-meteorologica-hoy-137622008.html",
+   "publicada": "2026-12-18T02:56+00:00",
+   "vista": "2026-12-18T03:14+00:00",
+   "resumen": "Frontera afrontará hoy, viernes 18 de diciembre de 2026, una jornada estable y fresca, marcada por la presencia de nieblas durante la madrugada y por una evolución de la nubosidad a lo largo del día. Las temperaturas oscilarán entre los 14 grados de mínima, que se alcanzarán aproximadamente al amanecer, y los 19 de máxima, previstos durante las horas centrales.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El tiempo en Santa Úrsula: previsión meteorológica para hoy, viernes 18 de diciembre",
+   "enlace": "https://www.eldia.es/tiempo/2026/12/18/tiempo-santa-ursula-prevision-meteorologica-137622006.html",
+   "publicada": "2026-12-18T02:56+00:00",
+   "vista": "2026-12-18T03:14+00:00",
+   "resumen": "Santa Úrsula afronta hoy, viernes 18 de diciembre de 2026, una jornada de ambiente variable, temperaturas suaves y posibilidad de lluvias débiles, especialmente durante la mañana y las primeras horas de la tarde. El cielo permanecerá cubierto o nuboso durante la madrugada, con presencia de niebla a la una, aunque se esperan algunos claros a partir del amanecer.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El tiempo en Barlovento: previsión meteorológica para hoy, viernes 18 de diciembre",
+   "enlace": "https://www.eldia.es/tiempo/2026/12/18/tiempo-barlovento-prevision-meteorologica-hoy-137621966.html",
+   "publicada": "2026-12-18T02:53+00:00",
+   "vista": "2026-12-18T03:14+00:00",
+   "resumen": "Barlovento afrontará hoy, viernes 18 de diciembre de 2026, una jornada marcada por la nubosidad abundante, temperaturas suaves y viento del norte. El cielo permanecerá cubierto o muy nuboso durante buena parte de la mañana, con posibilidad de lluvias débiles y escasas en momentos puntuales. La situación tenderá a mejorar a partir de primeras horas de la tarde, cuando se abrirán claros y predominarán los intervalos de poco nuboso.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El tiempo en Los Silos: previsión meteorológica para hoy, viernes 18 de diciembre",
+   "enlace": "https://www.eldia.es/tiempo/2026/12/18/tiempo-silos-prevision-meteorologica-hoy-137621857.html",
+   "publicada": "2026-12-18T02:44+00:00",
+   "vista": "2026-12-18T03:14+00:00",
+   "resumen": "Los Silos vivirá hoy, viernes 18 de diciembre de 2026, una jornada de tiempo cambiante, marcada por la abundante nubosidad y la posibilidad de lluvias débiles, especialmente durante la primera mitad del día. Las temperaturas se moverán entre los 15 grados de mínima y los 20 de máxima, en un ambiente relativamente suave para esta época del año.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El tiempo en Buenavista del Norte: previsión meteorológica para hoy, viernes 18 de diciembre",
+   "enlace": "https://www.eldia.es/tiempo/2026/12/18/tiempo-buenavista-norte-prevision-meteorologica-137621746.html",
+   "publicada": "2026-12-18T02:36+00:00",
+   "vista": "2026-12-18T03:14+00:00",
+   "resumen": "Buenavista del Norte afronta hoy, viernes 18 de diciembre de 2026, una jornada de ambiente templado, cielos variables y alta probabilidad de precipitaciones débiles, especialmente durante la madrugada y las primeras horas de la tarde. La previsión apunta a un día marcado por la nubosidad, aunque con algunos claros intermitentes y una mejoría progresiva hacia la tarde.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El tiempo en Puerto de la Cruz: previsión meteorológica para hoy, viernes 18 de diciembre",
+   "enlace": "https://www.eldia.es/tiempo/2026/12/18/tiempo-puerto-cruz-prevision-meteorologica-137621702.html",
+   "publicada": "2026-12-18T02:33+00:00",
+   "vista": "2026-12-18T03:14+00:00",
+   "resumen": "Puerto de la Cruz afrontará hoy, viernes 18 de diciembre de 2026, una jornada de ambiente variable, con predominio de las nubes y temperaturas suaves para esta época del año. El termómetro se moverá entre los 16 grados de mínima, prevista durante la madrugada y primeras horas, y los 21 de máxima, que se alcanzarán aproximadamente entre el mediodía y primeras horas de la tarde.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El tiempo en Arona: previsión meteorológica para hoy, viernes 18 de diciembre",
+   "enlace": "https://www.eldia.es/tiempo/2026/12/18/tiempo-arona-prevision-meteorologica-hoy-137621666.html",
+   "publicada": "2026-12-18T02:30+00:00",
+   "vista": "2026-12-18T03:14+00:00",
+   "resumen": "Arona afronta hoy, viernes 18 de diciembre de 2026, una jornada marcada por los cielos cubiertos y la lluvia débil, especialmente durante las horas centrales del día. La madrugada comenzará con abundante nubosidad, alternando periodos cubiertos y nubosos. Entre las 5:00 y las 8:00 horas se esperan intervalos de cielos poco nubosos, aunque la mejoría será temporal. A partir de media mañana, las nubes volverán a ganar protagonismo y el ambiente se tornará más gris.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El tiempo en Tegueste: previsión meteorológica para hoy, viernes 18 de diciembre",
+   "enlace": "https://www.eldia.es/tiempo/2026/12/18/tiempo-tegueste-prevision-meteorologica-hoy-137621662.html",
+   "publicada": "2026-12-18T02:30+00:00",
+   "vista": "2026-12-18T03:14+00:00",
+   "resumen": "Tegueste afrontará hoy, viernes 18 de diciembre de 2026, una jornada marcada por la nubosidad durante las primeras horas, la presencia puntual de niebla y una progresiva apertura de claros a medida que avance el día. El ambiente será fresco, aunque las temperaturas se mantendrán relativamente suaves para esta época del año.",
    "texto": null,
    "texto_estado": "no_pedido (solo titulares)"
   }
