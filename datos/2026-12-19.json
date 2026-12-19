@@ -6416,6 +6416,322 @@
     }
    },
    "noticias_nuevas": 117
+  },
+  {
+   "hora": "2026-12-19T20:47+00:00",
+   "por_fuente": {
+    "Europa Press": 0,
+    "RTP": 0,
+    "Diário de Notícias": 0,
+    "Renascença": 0,
+    "BBC": 1,
+    "Al Jazeera": 5,
+    "DW": 0,
+    "NPR": 0,
+    "Euronews": 0,
+    "Politico Europe": 0,
+    "France 24": 1,
+    "EUobserver": 0,
+    "RTVE": 0,
+    "elDiario.es": 0,
+    "20minutos": 11,
+    "El Confidencial": 0,
+    "The Objective": 2,
+    "SIC Notícias": 1,
+    "CNN Portugal": 7,
+    "Notícias ao Minuto": 11,
+    "Canarias Ahora": 0,
+    "RTVC": 1,
+    "Diario de Avisos": 1,
+    "Canarias7": 5,
+    "La Provincia": 8,
+    "El Día": 6,
+    "Diario de Fuerteventura": 1,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "Europa Press",
+     "error": "HTTPError: 403 Client Error: Forbidden!!! for url: https://www.europapress.es/rss/rss.aspx"
+    },
+    {
+     "fuente": "RTP",
+     "error": "ValueError: no se encontraron noticias en la portada"
+    },
+    {
+     "fuente": "Diário de Notícias",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.dn.pt/"
+    },
+    {
+     "fuente": "Renascença",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://rr.pt/rssfeed-ultimas"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 22,
+     "repetidas": 21,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T20:38+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T20:24+00:00"
+    },
+    "DW": {
+     "leidas": 139,
+     "repetidas": 33,
+     "antiguas": 106,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T18:57+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T11:58+00:00"
+    },
+    "Euronews": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T18:35+00:00"
+    },
+    "Politico Europe": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T10:05+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 23,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T18:57+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T15:50+00:00"
+    },
+    "RTVE": {
+     "leidas": 56,
+     "repetidas": 38,
+     "antiguas": 15,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 110,
+     "repetidas": 96,
+     "antiguas": 14,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T19:41+00:00"
+    },
+    "20minutos": {
+     "leidas": 190,
+     "repetidas": 158,
+     "antiguas": 20,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T20:33+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 15,
+     "repetidas": 14,
+     "antiguas": 1,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T17:42+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T20:33+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 9,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T20:40+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 43,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T20:39+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 689,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T20:43+00:00"
+    },
+    "Canarias Ahora": {
+     "leidas": 88,
+     "repetidas": 58,
+     "antiguas": 30,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T19:12+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 27,
+     "antiguas": 15,
+     "descartadas": 0,
+     "no_noticias": 17,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Diario de Avisos": {
+     "leidas": 20,
+     "repetidas": 19,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T20:16+00:00"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 88,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 7,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T19:27+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 12,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T20:45+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 14,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T20:31+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 58,
+     "repetidas": 21,
+     "antiguas": 36,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 53,
+     "repetidas": 17,
+     "antiguas": 35,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 0,
+     "antiguas": 20,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-16T18:13+00:00"
+    }
+   },
+   "noticias_nuevas": 61
   }
  ],
  "noticias": [
@@ -23182,6 +23498,738 @@
    "resumen": "Las aerolíneas que operan en la red canaria de Aena han programado un total de 32.423 vuelos durante el actual periodo navideño, entre el pasado viernes, 18 de diciembre, y el próximo 10 de enero de 2027, un total de 24 días, según ha informado el operador aeroportuario. Por aeropuertos, Gran Canaria será el de mayor actividad en el Archipiélago con 9.951 operaciones, por delante de Tenerife Sur (6.725), Tenerife Norte (5.319), Lanzarote (4.644) y Fuerteventura (3.676).",
    "texto": null,
    "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+   "enlace": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-19T20:38+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
+   "texto": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'\n- Published\nFirst Lady Melania Trump said a US lawmaker who has long bucked the president was spreading \"lies\" after he speculated that Donald Trump did not want the release of additional files on Jeffrey Epstein to protect his wife.\nThomas Massie, a Kentucky Republican, had said Donald Trump was resisting allowing files relating to the late sex offender to become public because they contained embarrassing information about the first lady.\n\"Your accusations and innuendo are lies,\" she wrote in a rare social media post, addressing Massie directly.\nThis week, both chambers of Congress overrode a veto from the president to force the justice department to release more files related to Epstein.\n\"My statement regarding this issue has been public for months. Read it. Learn to tell the truth,\" Melania Trump's post went on to say. \"You have millions of pages at your disposal. Quote a single passage that proves your point about me if you actually stand behind your baseless lies.\"\nShe asked Massie to \"correct the record\" and apologise.\nThe BBC contacted the White House for comment.\nMassie, who is leaving Congress in January, made the comments while he was speaking on American comedian Theo Von's podcast this week.\n\"I think there's something really embarrassing to Melania in there, and Trump doesn't want that out,\" he said.\nWhen Von asked him to explain, he suggested that Melania Trump \"worked for some of these people\" connected to Epstein.\nThe BBC contacted Massie for further comment.\nThe Kentucky congressman sponsored the bill that Congress overwhelmingly backed and Trump vetoed this week; it forces the release of Epstein-related documents.\nThe president vetoed the bill just before it would have become law and argued that the bill put the privacy of Epstein's victims at risk and would open US officials to the possibility of a legal \"attack\".\nThe day after he vetoed it, both chambers of Congress voted to override his veto in a rare moment of bipartisan consensus on Capitol Hill.\nThese are not the first comments Melania Trump has made about speculation over her purported ties to Epstein.\nIn April, in a surprise announcement, Melania Trump gave prepared remarks denying any connection to Epstein. She told reporters at the White House that any claims linking the two \"need to end today.\"\nThe first lady called for congressional hearings for survivors of Epstein's sex trafficking and denied online rumours that Epstein introduced her to her husband, calling them \"mean-spirited attempts to defame my reputation\".\nMelania Trump said she had not been a victim of Epstein, with whom she only briefly \"crossed paths\" in 2000.\nWhile Donald Trump has acknowledged that he knew Epstein for a time, he later claimed he expelled him from his Mar-a-Lago club in Palm Beach, Florida for being a \"creep\".\nDonald Trump is one of numerous high-profile figures whose names appear in the files that were released in late 2025. Simply appearing in the files does not indicate any wrongdoing.\nRelated topics\n  - Published14 August 2025",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Spain’s rail operator hit by cyberattack, compromising personal data",
+   "enlace": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss",
+   "publicada": "2026-12-19T20:24+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "Renfe hasn't confirmed how many customers have been affected but has asked website users to take precautions.",
+   "texto": "Spain’s rail operator hit by cyberattack, compromising personal data\nRenfe hasn’t confirmed how many people have been affected but has asked users to take precautionary measures.\nSpanish rail operator Renfe says it has been hit by a cyberattack that has compromised the personal information of users registered on its website.\nThe state-owned company confirmed on Saturday that it had detected what it described as “unauthorised access to certain corporate systems by a third party” at the start of the week. The cyberattack is believed to have begun on December 11.\n“From the moment of its detection, the planned response and containment procedures were immediately activated, limiting the detected access and deploying additional security measures,” Renfe said in a statement on its website.\nIt added that an “investigation is ongoing to determine the full extent of the incident”.\nRenfe has not confirmed how many people were affected by the cyberattack but has asked users to take precautionary measures, including changing the password they use to log in to the site. It also recommended they change their passwords for other services if they use the same one.\nRenfe said there was no evidence that credit card data was accessed during the cyberattack.\nThere has been a sharp rise in cyberattacks in Europe. Last month, refrigerators and freezers were targeted in hundreds of supermarkets across the continent, destroying large quantities of food.\nAn investigation by French officials concluded that Iran was behind the attack. Tehran denies responsibility.\nEarlier this week, the European Union imposed sanctions on an Iranian military cyberunit and its leaders over the attacks.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Houthis claim strikes on Saudi power stations, urge port evacuations",
+   "enlace": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
+   "publicada": "2026-12-19T20:02+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "Houthi-run media blames Saudi Arabia for deadly strikes on Yemen’s capital as fighting intensifies.",
+   "texto": "Houthis claim strikes on Saudi power stations, urge port evacuations\nHouthi-run media blames Saudi Arabia for deadly strikes on Yemen’s capital as fighting intensifies.\nYemen’s Houthis say they have struck three power stations in neighbouring Saudi Arabia’s southwestern Jazan region and called for the evacuation of all Saudi ports along the Red Sea coast amid escalating hostilities between the two sides.\nHouthi military spokesperson Brigadier-General Yahya Saree said on Saturday that the group had struck a power station in al-Madaya for a second time, a day after Saudi authorities confirmed an attack on the facility.\nSaree claimed Saturday’s strikes had caused extensive damage and power outages. Hours later, the Iran-backed group, which controls much of northwestern Yemen, called for the evacuation of Saudi ports along the Red Sea coast.\nMeanwhile, the Saudi-led military coalition fighting the Houthis said it had taken action against three vessels it accused of smuggling supplies into the Houthi-controlled port of Ras Isa in western Yemen.\nThe coalition accused the Houthis of using floating storage tanks and vessels to stockpile smuggled supplies for their military operations. It said the three ships had violated the United Nations Verification and Inspection Mechanism and entered Yemeni territorial waters without authorisation.\nThe latest escalation comes amid months of fighting between the Houthis and Saudi Arabia, which backs Yemen’s internationally recognised government.\nIn Yemen, the Houthi-run Saba news agency on Saturday accused Saudi Arabia of carrying out strikes in the capital, Sanaa, that killed seven people, including two women, and wounded 20.\nHouthi-affiliated media also reported strikes on communications infrastructure in the northern province of Saada, while Yemeni government forces said they had attacked Houthi fighters in the provinces of Marib and Taiz and repelled assaults elsewhere in northern Yemen.\nSaudi Arabia’s Energy Ministry said a small number of customers temporarily lost power after Friday’s attack set a transformer on fire. No injuries were reported.\nThe Houthis also claimed on Friday to have attacked oil, gas and electricity facilities elsewhere in the kingdom, including in the capital, Riyadh.\nKuwait and Bahrain condemned Friday’s attacks on Saudi Arabia, with Manama urging the United Nations Security Council, currently deadlocked over the appointment of a new UN chief, to take action.\nHumanitarian concerns\nThe renewed hostilities have also deepened concerns about the humanitarian situation in Taiz, a city in southwestern Yemen where the Houthis have restricted access for years.\nYemen’s Foreign Minister Afrah al-Zouba warned in letters reported by the government-run Saba news agency on Saturday that the closure of the city’s remaining access routes amid an escalation in fighting that began on December 10 threatened more than 1.6 million people, including about 250,000 displaced residents.\nAl-Zouba appealed to three international humanitarian organisations — the Red Cross, Doctors Without Borders and the International Organization for Migration — to press the Houthis to reopen roads for relief supplies, restore communications and allow fuel deliveries to hospitals and water facilities.\nMore than a decade of hostilities\nThe Houthis seized Sanaa in 2014, forcing Yemen’s internationally recognised government to relocate to the southern port city of Aden.\nSaudi Arabia led a military coalition that intervened the following year in support of the government.\nA truce in 2022 brought a period of relative calm to a conflict that had devastated Yemen, but fighting resumed in July, accompanied by increasingly frequent cross-border attacks.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Spotify Wrapped: How much does it know about you?",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/19/spotify-wrapped-how-much-does-it-know-about-you?traffic_source=rss",
+   "publicada": "2026-12-19T20:00+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "How Spotify Wrapped turned personal listening data into a global marketing phenomenon.",
+   "texto": "Spotify Wrapped: How much does it know about you?\nNewsFeed\nSpotify Wrapped: How much does it know about you?\nEvery December, millions of people share their Spotify Wrapped. How did a music streaming platform turn personal data into one of the world’s most successful marketing campaigns? And what else can our listening habits reveal about us?\nPublished On 19 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Liverpool edge Tottenham Hotspur 2-1 thanks to Gakpo brace",
+   "enlace": "https://www.aljazeera.com/sports/2026/12/19/liverpool-edge-tottenham-hotspur-2-1-thanks-to-gakpo-brace?traffic_source=rss",
+   "publicada": "2026-12-19T19:53+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "Gakpo scores two goal either side of a James Maddison strike for Tottenham, as Spurs let down by wasteful finishing.",
+   "texto": "Liverpool edge Tottenham Hotspur 2-1 thanks to Gakpo brace\nGakpo scores two goal either side of a James Maddison strike for Tottenham, as Spurs let down by wasteful finishing.\nCody Gakpo made Tottenham pay for failing to secure his signing with both Liverpool goals in a 2-1 win that lifted Andoni Iraola’s men to third in the Premier League.\nGakpo was the source of persistent speculation over a move to Spurs in the last transfer window and showed why with two predatory finishes late in each half on Saturday.\nJames Maddison had brought Spurs level early in the second half, but another promising performance from Roberto De Zerbi’s men was undone by wasteful finishing.\nAny aspirations of Liverpool rivalling Arsenal for the title had faded in recent weeks, but they remain on course to be the best of the rest behind the Gunners.\nThe Reds closed the gap on Arsenal, who host struggling Manchester United on Sunday, at the top of the table to five points.\nManchester City sit second but are likely to face a severe points penalty unless they can overturn a guilty verdict on widespread breaches of Premier League financial rules between 2009 and 2018.\nDominic Solanke’s struggles in front of goal have played a large part in Tottenham’s failure to get the points that some of their performances this season have deserved.\nSolanke had a glorious chance to open the scoring against his former club just two minutes in.\nThe striker was sent clear by Sandro Tonali’s pass but stroked wide with only Alisson Becker to beat.\nSpurs spent much of the transfer window chasing Gakpo, with the Dutchman pushed down the pecking order at Anfield by the arrival of Bradley Barcola.\nGakpo showed why Tottenham were so intent on his services with his first league goals since the opening weekend of the season.\nGakpo skipped around Tonali and Jan Paul van Hecke before prodding past Antonin Kinsky to open the scoring from Florian Wirtz’s pass on 37 minutes.\nTottenham rallied with a dominant start to the second half and were rewarded when Maddison took advantage of a kind bounce off Jeremy Jacquet to dink the ball over Alisson.\nMathys Tel’s deflected effort also forced Alisson into a stunning save high to his left.\nBut the Spurs equaliser sparked a frantic final 30 minutes with chances flowing at either end.\nLiverpool substitute Jeremie Frimpong crashed an effort off the bar, seconds after Tottenham wanted a penalty when Destiny Udogie went down under minimal contact from Barcola.\nThe Frenchman instead played a pivotal role in the winner as Barcola’s cross to the back post was powered home by Gakpo’s header.\nThere was still time for another costly miss from Solanke, when he skied over with the goal gaping.\nDe Zerbi showed his exasperation by promptly removing Solanke for Dejan Kulusevski.\nIt was another case of what might have been for Tottenham as back-to-back defeats have damaged their quest for a return to the Champions League with De Zerbi’s men now down in 12th.\nGakpo told Sky Sports after the match that he thinks Liverpool are on the right track.\n“Obviously, today everything went in the right direction. Good goals from our side,” he said.\n“[Although] I think we had some very good moments where maybe we could have done better.”",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Why does London say Wallahi?",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/19/why-does-london-say-wallahi?traffic_source=rss",
+   "publicada": "2026-12-19T19:52+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "Arabic has made its way into London’s everyday language. Walk down the street and you’d expect to hear wallahi.",
+   "texto": null,
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "France 24",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Small crowds in France defy bans on cost of living protests amid high police presence",
+   "enlace": "https://www.france24.com/en/france/20261219-small-crowds-in-france-defy-bans-on-cost-of-living-protests-amid-high-police-presence",
+   "publicada": "2026-12-19T15:17+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "Some 70,000 police officers were deployed across France on Saturday and used tear gas to disperse small crowds of protesters, as authorities banned demonstrations in several cities. The country has seen successive weeks of mass street protests over the rising cost of living, which built on demonstrations by high school students from September.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/france/20261219-small-crowds-in-france-defy-bans-on-cost-of-living-protests-amid-high"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Putin ordena un incremento de tropas: es el quinto en 2026 y supera el millón y medio de soldados",
+   "enlace": "https://www.20minutos.es/internacional/putin-ordena-nuevo-incremento-tropas-quinta-vez-este-ano-supera-millon-medio-soldados_7075755_0.html",
+   "publicada": "2026-12-19T19:59+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "El régimen intenta compensar las inagotables pérdidas en el frente de Ucrania: sólo en noviembre, Rusia perdió 68.104 soldados entre muertos, heridos y desaparecidos.",
+   "texto": "El presidente ruso, Vladimir Putin , ha aumentado el número de efectivos autorizados de las Fuerzas Armadas de Rusia a 2.443.830 personas, de los que 1.552.700 militares, según un decreto presidencial publicado este viernes 18 de diciembre. Según el diario ucraniano Kyiv Independent , la nueva cifra supone 2.200 efectivos más que la plantilla autorizada establecida en septiembre. El decreto atiende a los esfuerzos de Rusia por reponer sus fuerzas ante las crecientes pérdidas en el campo de batalla de Ucrania . Tal y como recoge este medio ucraniano, las bajas rusas en el campo de batalla han sido especialmente elevadas en los últimos meses. Estas continuaron aumentando en noviembre, mes en el que Rusia perdió 2.980 soldados en un solo día, el 8 de noviembre, la cifra diaria más alta registrada desde febrero de 2022, según informó el propio Estado Mayor el 9 de noviembre. El 1 de diciembre, el Estado Mayor informó de un nuevo récord mensual desde el inicio de la invasión rusa de Ucrania. Rusia perdió 68.104 soldados entre muertos, heridos y desaparecidos en noviembre, un 25% más que el récord anterior, establecido en octubre. De media, esto representa un regimiento completo al día, según indicó el Estado Mayor. Además, Rusia también se enfrenta crecientes dificultades para reclutar nuevos soldados mercenarios. Reclutó aproximadamente 327.000 soldados entre enero y noviembre de 2026, un 12% menos que el año anterior. Este es el quinto decreto de Putin en 2026 para aumentar su fuerza militar. Los anteriores fueron firmados por el presidente ruso en los meses de marzo, junio, julio y septiembre.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "José Elías: \"No me siento querido en España, si pudiera pirarme del país\"",
+   "enlace": "https://www.20minutos.es/gente/jose-elias-empresario-no-me-siento-querid-espana-pudiera-pirarme-este-pais-haria_7075746_0.html",
+   "publicada": "2026-12-19T19:20+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "El fundador del grupo La Sirena lamenta la falta de reconocimiento social que tienen los emprendedores en nuestro país.",
+   "texto": "José Elías, empresario: \"No me siento querido en España, si pudiera pirarme de este país, lo haría\"\nBasado en hechos observados y verificados directamente por nuestros periodistas o por fuentes informadas.\nElígenos como tu fuente preferida en Google.\nEl fundador del grupo La Sirena lamenta la falta de reconocimiento social que tienen los emprendedores en nuestro país.\nEl empresario José Elías, el millonario fundador del grupo La Sirena y conocido por sus consejos y reflexiones sobre economía y empleo en distintos canales, ha confesado que la fama que ha recibido le está empezando a pasar factura.\n\"Últimamente me dan mucha cera y creo que mi exposición pública me está empezando a agobiar\", declaró el empresario catalán en una intervención en su podcast Búscate la Vida.\n\"España es un país diferente. Yo creo que he nacido en el país equivocado\", dice el empresario, que aunque admite que \"me gusta este país para vivir, pero cada vez tengo más ganas de irme. Si pudiera hacerlo, me piraría ya\".\nSegún el emprendedor catalán, puede \"entender el punto de vista de muchos empresarios, que al final están aquí hincando los cuernos y todo el día te ponen palos en la rueda\".\n\"Y cada vez los palos son más grandes\", explica José Elías, de 50 años de edad. \"Se te quitan las ganas de hacer cosas\", prosigue quejándose el empresario badalonés.\nPor eso, insiste en que su fama tiene contrapartidas: \"A nivel empresarial, pasa factura. No voy a entrar en detalles, pero pasa factura\", concluye José Elías en su intervención en el podcast.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Puigdemont regresa al palco del Camp Nou: la afición y Laporta lo recibieron con 'El Cant de la Senyera'",
+   "enlace": "https://www.20minutos.es/deportes/futbol/carles-puigdemont-regresa-palco-camp-nou-nueve-anos-despues-aficion-laporta-recibieron-con-cant-senyera_7075766_0.html",
+   "publicada": "2026-12-19T20:30+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "El expresidente de la Generalitat visitó por primera vez el Camp Nou después de regresar a Cataluña el pasado 12 de diciembre, con la amnistía aplicada.",
+   "texto": "Carles Puigdemont regresa al palco del Camp Nou nueve años después: la afición y Laporta lo recibieron con 'El Cant de la Senyera'\nBasado en hechos observados y verificados directamente por nuestros periodistas o por fuentes informadas.\nElígenos como tu fuente preferida en Google.\nEl expresidente de la Generalitat visitó por primera vez el Camp Nou después de regresar a Cataluña el pasado 12 de diciembre, con la amnistía aplicada.\nEl Camp Nou recibió con 'El Cant de la Senyera' al expresidente de la Generalitat Carles Puigdemont, que este sábado, coincidiendo con el Barcelona-Real Sociedad de LaLiga EA Sports, visitó por primera vez el estadio azulgrana desde su regreso a Cataluña el pasado 12 de diciembre, con la amnistía ya aplicada de forma definitiva, tras nueve años instalado en Bélgica.\nLa presencia de Puigdemont en el palco de autoridades fue anunciada por megafonía nueve minutos antes del inicio del Barcelona-Real Sociedad, correspondiente a la decimoséptima jornada de LaLiga EA Sports. La grada respondió con aplausos antes de que sonara la composición musical.\nEl expresidente catalán ocupó su asiento acompañado por el presidente de la entidad, Joan Laporta, antes de que Pau Cubarsí ofreciera a la afición el premio Golden Boy, que lo acredita como mejor futbolista menor de 21 años de Europa.\nJusto antes del pitido inicial, los espectadores guardaron un minuto de silencio en memoria de Pasqual Maragall, expresidente de la Generalitat y exalcalde de Barcelona, fallecido el pasado 13 de diciembre a los 85 años.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "La joven que atentó contra la cantante Rihanna y disparó en su mansión consultó a ChatGPT cómo llevar a cabo el ataque",
+   "enlace": "https://www.20minutos.es/gente/joven-atento-contra-cantante-rihanna-disparon-mansion-consulto-chatgpt-como-llevar-cabo-ataque_7075764_0.html",
+   "publicada": "2026-12-19T20:33+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "Ivanna Ortiz, una logopeda de 35 años, había desarrollado una obsesión con la estrella del pop y estaba convencida de que formaba parte de una \"conspiración satánica\".",
+   "texto": "La mujer acusada de abrir fuego en la mansión de Rihanna con un rifle de asalto preguntó a ChatGPT cómo llevar a cabo el ataque, e intentó que el chatbot le dijera la ubicación exacta de la casa de la cantante. Ivanna Ortiz, de 35 años, había desarrollado una obsesión con la estrella del pop y estaba convencida de que la artista de Barbados formaba parte de una \"conspiración satánica\" , según ha revelado la prensa este sábado. Según los investigadores, Ortiz, logopeda de profesión, solicitó consejo a ChatGPT, preguntando dónde vivía la ganadora Rihanna, y también le preguntó cómo sobrevivir a un tiroteo. Los investigadores también descubrieron una anotación en la aplicación de notas del iPhone de Ortiz pocos días antes del ataque. En ella, la muejr había escrito \"tenemos que matarla\". Según el diario Los Angeles Times , este jueves se revelaron nuevos detalles sobre este caso en las transcripciones del gran jurado que se hicieron públicas. El juez del caso ordenó la publicación de los documentos de una audiencia del gran jurado que duró cuatro días el pasado mes de junio , y que incluyeron el testimonio de la propia Rihanna . La artista declaró: \"Sentí como si mi alma se hubiera desprendido de mi cuerpo\". La artista explicó que, en el momento del ataque, se encontraba junto a su pareja, A$AP Rocky, en una caravana situada en el exterior de su casa, mientras sus tres hijos pequeños y su madre permanecían dentro de la vivienda principal. \"Estaba aterrorizada, sin duda\", afirmó.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "La escalofriante lesión de rodilla de un exmadridista con el Milan: salió en camilla y con gestos de mucho dolor",
+   "enlace": "https://www.20minutos.es/deportes/futbol/escalofriante-lesion-rodilla-un-exmadridista-con-milan-tuvo-que-salir-camilla-con-preocupantes-gestos-dolor_7075757_0.html",
+   "publicada": "2026-12-19T19:49+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "Mario Gila se lesionó este sábado en el choque entre su equipo, el Milan, y el Como de Cesc Fábregas.",
+   "texto": "Mario Gila sufrió este sábado 19 de diciembre una importante lesión en la rodilla izquierda durante el encuentro entre su equipo, el Milan, y el Como, disputado en el Estadio Giuseppe Meazza (San Siro), y tuvo que abandonar el terreno de juego en camilla. El central, que militó en las categorías inferiores del Real Madrid, quedó tendido sobre el césped en el minuto 25 de partido tras un choque con el francés Maxence Caqueret , en una acción que encendió las alarmas en el conjunto milanista. Gila mostró evidentes gestos de dolor y necesitó la asistencia de los servicios médicos antes de ser retirado del campo en camilla. El español, que no pudo continuar en el encuentro, fue sustituido finalmente por Fikayo Tomori. La preocupación fue evidente tanto en el banquillo del Milan como entre sus compañeros, ante la posibilidad de que se trate de una lesión grave. Por el momento, no hay parte oficial del conjunto italiano, pero dejó un mensaje de apoyo a su futbolista: \"E staremos contigo en todo el camino, Mario\".",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Los fans están odiando a 'Narnia: El sobrino del mago' y piden a Netflix que cambie a Meryl Streep como voz de Aslan",
+   "enlace": "https://www.20minutos.es/cinemania/noticias/los-fans-estan-odiando-narnia-sobrino-mago-piden-netflix-que-cambie-meryl-streep-como-voz-aslan_7075249_0.html",
+   "publicada": "2026-12-19T14:00+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "El lanzamiento del segundo tráiler ha desatado las iras de una legión de lectores de C.S. Lewis sorprendentemente numerosa, y muy preocupada por las esencias de la saga.",
+   "texto": "Esta semana Netflix publicó el segundo tráiler de Narnia: El sobrino del mago . Se trata, como bien sabemos, de una de las superproducciones más ambiciosas de la plataforma de streaming en toda su historia: no solo porque ha fichado para ella a la directora de un taquillazo categórico como lo fue Barbie en 2023, Greta Gerwig , sino porque de cara a su exhibición va a probar con una estrategia novedosa. Una presencia inusualmente prolongada en cines, para lo que acostumbra Netflix, y con las pantallas IMAX de rigor. Narnia: El sobrino del mago llegará a cines por tanto el 12 de febrero de 2027, y contará con siete semanas de exclusividad en salas. Netflix ha hecho una inversión colosal en ella, y el problema es que las primeras sensaciones al respecto… no son buenas . En concreto si nos centramos en los fans de las novelas originales de C.S. Lewis , que son más numerosos de lo que esperábamos, y que se han ido poniendo en pie de guerra durante las últimas semanas, según la compañía iba lanzando avances. El último de ellos, junto a un pequeño making of , ha terminado del todo por hacer aflorar las hostilidades. Y, como resultado, han vuelto las peticiones a Change.org , teniendo como principal queja la voz que Gerwig ha escogido para Aslan, el dios-león de Narnia. Esta voz no es otra que la de Meryl Streep , actriz unánimemente respetada cuyo vínculo a la película, sin embargo, no está gustando demasiado. En redes se ha llegado a hablar de que han hecho “queer” a Aslan, pero mejor ciñámonos a las mencionadas recogidas de firmas. Una afrenta a Narnia, al parecer El pasado miércoles Erik Kain lanzó una petición oficial para que Netflix le cambiara la voz a Aslan, la cual ha conseguido hasta ahora 500 firmas. Lo que no es tanto, pero el problema es que a su alrededor han aparecido nueve peticiones más, con un acumulado de 21.000 firmas. “El último tráiler de Narnia: El sobrino del mago, de Netflix, publicado el 15 de diciembre de 2026, ha agravado nuestras preocupaciones sobre la dirección creativa de esta adaptación, en particular su interpretación de Aslan”, podemos leer en la petición de Kain. “Las señales de alarma anteriores se han confirmado y la revelación de la voz de Aslan ha hecho saltar las alarmas. Greta Gerwig y Netflix cometieron un grave error al elegir a Meryl Streep para interpretar a Aslan, y este nuevo tráiler es peor de lo que podríamos haber imaginado”. El post aclara que esta exigencia no tiene que ver con el talento de Streep o de Gerwig, sino de si simplemente “el reparto, la voz y la dirección artística hacen justicia al personaje de Lewis”. “Creemos que no es así” . Las otras peticiones son más beligerantes, llenas de súplicas apasionadas de los lectores. “Netflix: respeta a C.S. Lewis, cambia al actor que interpreta a Aslan y salva a Narnia ”, “Exigimos: que Netflix sustituya al director de las películas de Narnia, salvad el legado de Narnia”. También habría que mencionar una petición de septiembre, que acumula 15.000 firmas y exige que Gerwig sea apartada de la saga cuanto antes. “Exigimos que, para los seis libros restantes , Netflix designe a un director que comprenda la importancia de mantenerse fiel a la visión de Lewis, preservando así la serie como el faro de esperanza que siempre ha sido. Este es un llamamiento a la acción para proteger el legado de Narnia y garantizar que siga siendo una fuente de inspiración para las generaciones futuras”, escribió Chaz Migiliacci . Todos coinciden en que Aslan debería ser interpretado por un actor masculino, mientras en las redes sociales el aspecto visual y los colores lisérgicos que muestra el film en sus primeros avances tampoco termina de cuajar. El sobrino del mago adapta la cuarta novela de Lewis, publicada en 1955, y la primera a nivel cronológico. En el reparto, además de la tan criticada Streep, también encontramos a Emma Mackey o a Daniel Craig .",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "El lío de 'Dune: Parte Tres' en China: los comentarios de la diseñadora de vestuario que provocan su suspensión",
+   "enlace": "https://www.20minutos.es/cinemania/noticias/lio-dune-parte-tres-china-los-comentarios-disenadora-vestuario-que-han-provocado-suspension-estreno_7075652_0.html",
+   "publicada": "2026-12-19T14:00+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "Jennifer West dijo haberse inspirado en el Dalai Lama para el aspecto que luce Paul Atreides (Timothée Chalamet) en la última película de Denis Villeneuve.",
+   "texto": "Denis Villeneuve habló hace poco en una entrevista de la mala suerte que se había abatido contra todo su proyecto de Dune , desde el principio. La primera entrega tuvo que estrenarse en tiempos pospandémicos con aquel infausto modelo de exhibición que combinaba cines con HBO Max , mientras la segunda lidió con la huelga de guionistas. Y esta Dune: Parte Tres tiene que combatir ahora con Vengadores: Doomsday , estrenándose el mismo día en lo que ha convenido a llamarse Dunesday sin que a Villeneuve le haga mucha gracia. La sensación es que Doomsday va a dejar muy atrás los números que pueda hacer Dune: Parte Tres , y que incluso su propia taquilla saldría mal parada. Algo a lo que hay que unir ahora un rocambolesco giro de acontecimientos en China. Warner prevé estrenar la entrega final de la trilogía de Villeneuve el 31 de diciembre en la China continental, de forma que no tenga por qué sufrir la presión de competir con Doomsday . El problema es que ahora dicha fecha de estreno bien podría tambalearse, según las últimas noticias. Dune: Parte Tres tenía por delante, este fin de semana, numerosos preestrenos y eventos de prensa. El mismo Villeneuve iba a haberse desplazado al país para dar varias entrevistas, pero ahora todo ha quedado en suspenso, según Variety , tras unas enigmáticas decisiones de los organismos censores de China. El estado ha suspendido la gira promocional de Dune: Parte Tres al tiempo de cancelar las proyecciones previstas para este fin de semana, en lo que podría haber sido una respuesta a unos comentarios de la diseñadora de vestuario. Jacqueline West , durante una entrevista , afirmó que para el vestuario de Timothée Chalamet se habían inspirado en la figura del Dalai Lama . “Quería dotarle de una cierta tristeza y convertirlo casi en una especie de Dalai Lama, alguien muy contemplativo y que, sin embargo, lleva el peso del mundo sobre sus hombros . Estas túnicas le agobian y simbolizan la carga que soporta mentalmente”. En esas túnicas que lleva Chalamet estaría el centro del conflicto. El líder espiritual del Tíbet es considerada una figura separatista en China, y que Dune: Parte Tres haya buscado un vínculo con ella no habría sentado bien a las altas instancias del Partido Comunista. Aunque por ahora todo es especulación, ya que nadie ha dado una razón concreta para la cancelación de las proyecciones de Dune: Parte Tres , y para su gira promocional en China. La idea inicial era que Dune: Parte Tres se proyectara el 19 y el 20 de diciembre en las salas IMAX de Pekín, Shanghai, Guangzhou y Shenzhen. También en el Museo de Ciencia y Tecnología de Liaoning en Shenyang, que cuenta con la pantalla IMAX más grande de China. Todas estas salas, sin embargo, han suprimido el estreno de su programación de la noche a la mañana, y las plataformas de venta de entradas Maoyan y Taopiaopiao han empezado a reembolsar el dinero .",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "ChatGPT llega al Apple Watch en España y ya puedes pedirle a la IA que haga tareas por ti sin llevar el móvil encima",
+   "enlace": "https://www.20minutos.es/tecnologia/inteligencia-artificial/chatgpt-apple-watch-espana-dots-asistente-inteligencia-artificial_7075602_0.html",
+   "publicada": "2026-12-19T17:00+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "ChatGPT llega al Apple Watch en España y permite hablar con sus agentes Dots y encargarles tareas sin llevar el iPhone encima. Estos son los requisitos.",
+   "texto": "Hasta ahora, si levantabas la muñeca para hablar con tu Apple Watch, podías pedirle algo a Siri. Desde hoy, tienes en tu reloj un agente de IA. Hace apenas dos semanas te contábamos en 20bits que OpenAI había lanzado en España Dots , sus agentes de inteligencia artificial capaces de seguir trabajando incluso cuando cierras ChatGPT. Estos pequeños asistentes ya se conectan con el smartwatch de Cupertino. OpenAI ha estrenado su primera aplicación oficial de ChatGPT para el Apple Watch aunque, de momento, solo permite interactuar con los Dots . Las conversaciones convencionales con el chatbot se quedan fuera. Desde el reloj puedes leer los mensajes que te envía tu Dot , escribirle, dictarle instrucciones o directamente llamarlo para mantener una conversación de voz. También puedes añadir accesos directos a la esfera del Apple Watch para tener cualquiera de estas funciones a un toque de distancia. Lo interesante es que ni siquiera necesitas llevar el móvil encima . Una vez que hayas iniciado sesión desde el iPhone, basta con que el reloj tenga conexión wifi o disponga de su propia conexión de datos móviles para comunicarte con el asistente. Esto es posible porque el agente tiene su propio ordenador en la nube, por lo que seguirá haciendo las gestiones que le hayas encargado independientemente del dispositivo desde el que se las hayas pedido. Eso sí, hay un pequeño matiz. Aunque el reloj tenga conexión a internet propia, para recibir las notificaciones de ChatGPT en la muñeca necesitarás que el iPhone que has dejado en casa siga conectado a la red. La nueva aplicación ya está disponible en España para los usuarios de ChatGPT Plus, Pro y Business que tengan al menos 18 años y dispongan de un Dot activo. Para utilizarla necesitarás un Apple Watch con watchOS 26 o posterior y tener instalada la última versión de ChatGPT en el iPhone vinculado al reloj. OpenAI se mete en el terreno de Siri La llegada de ChatGPT al Apple Watch viene acompañada de otras novedades que dan buena cuenta de hasta qué punto OpenAI quiere hacerse un hueco en el ecosistema de Apple. Los usuarios de ChatGPT Plus y Pro ya pueden conectar la inteligencia artificial con Contactos, Recordatorios y Casa en el iPhone , además de configurar alarmas. Así, puedes pedirle que busque el teléfono de una persona y te recuerde llamarla mañana o que apague las luces del salón. Son tareas que muchos usuarios de Apple llevan años encomendando a Siri y que ahora OpenAI también quiere que le pidamos a su inteligencia artificial.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Postura del oso en equilibrio: el ejercicio de yoga que fortalece el abdomen y mejora la estabilidad a partir de los 40",
+   "enlace": "https://www.20minutos.es/mujer/estar-bien/postura-oso-equilibrio-ejercicio-yoga-que-fortalece-abdomen-mejora-estabilidad-partir-los-40_7055840_0.html",
+   "publicada": "2026-12-19T17:00+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "Esta postura de yoga es todo un reto, pero también una buena forma de fortalecer el abdomen, trabajar el equilibrio y mejorar la flexibilidad.",
+   "texto": "¿Practicas yoga habitualmente? Entonces ya sabrás que hay posturas más fáciles que otras, pero todas tienen su encanto. Algunas asanas requieren un mayor esfuerzo, concentración y control corporal , pero si no te rindes y sigues practicándolas, podrás disfrutar de todos sus beneficios. Un buen ejemplo es la postura del oso en equilibrio, también conocida como Merudandasana . Un ejercicio que consiste en mantener el equilibrio sentada, con las piernas elevadas y abiertas en forma de V. Aunque te parezca complicado, merece la pena ponerlo en práctica porque fortalece el abdomen y mejora la flexibilidad y el equilibrio. Así que deja a un lado la pereza y ¡a por ello! Qué es la postura del oso en equilibrio La postura del oso en equilibrio es una asana de yoga que se realiza sentada sobre el suelo. Para ejecutarla hay que elevar las piernas, separarlas hacia los lados y mantenerlas sujetas con las manos, mientras el cuerpo permanece en equilibrio sobre los isquiones. Uno de sus principales beneficios es que ayuda trabajar los músculos del abdomen , que deben permanecer activos durante el ejercicio para estabilizar el tronco y evitar que el cuerpo se vaya hacia atrás. También interviene la musculatura de la espalda , necesaria para mantener la columna recta. Por otra parte, al tener que sostener las piernas en el aire sin perder la posición, ayuda a mejorar el equilibrio y coordinación. Además, favorece la movilidad de las caderas y estira los músculos de la parte posterior de los muslos. Esto es muy importante sobre todo a partir de los 40 años , una etapa en la que combinar ejercicios que trabajen la fuerza, la flexibilidad y el equilibrio es una buena forma de cuidar la condición física. Cómo hacerla paso a paso Para realizar este ejercicio solo necesitas una esterilla y espacio suficiente para moverte con comodidad . Estos son los pasos a seguir para ejecutar la postura correctamente: Siéntate sobre la esterilla, con la espalda recta y las piernas estiradas hacia delante. Flexiona las rodillas, apoya los pies en el suelo y sujeta los dedos de los pies con las manos. Extiende las piernas poco a poco y sepáralas hasta formar una V , sin forzar la apertura. Mantén la mirada fija en un punto frente a ti y respira despacio mientras intentas conservar el equilibrio. Para terminar, flexiona las rodillas y baja los pies lentamente hasta apoyarlos en el suelo. Puedes intentar mantener la posición unos segundos y aumentar el tiempo a medida que te resulte más cómoda. Si estás empezando, no necesitas estirar completamente las piernas. Prueba a hacerlo con las rodillas flexionadas o elevando una sola pierna cada vez , hasta que tengas suficiente fuerza y estabilidad para realizar la postura completa.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "De la coleta baja al efecto ‘sleek’: los peinados que triunfarán esta Navidad y que puedes hacerte tú misma en casa",
+   "enlace": "https://www.20minutos.es/mujer/belleza/coleta-baja-efecto-sleek-los-peinados-que-triunfaran-esta-navidad-que-puedes-hacerte-tu-misma-casa_7062294_0.html",
+   "publicada": "2026-12-19T17:00+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "Los expertos de Batiste nos dan las claves para deslumbrar estas fiestas con peinados fáciles y muy elegantes.",
+   "texto": "Se acerca la Navidad y, si ya estás pensando en lo que te vas a poner o en el maquillaje, ¿por qué no hacer lo mismo con el pelo? Que nos conocemos y luego vienen las prisas. Lo bueno es que no hace falta pasar horas frente al espejo ni ser una experta para conseguir un peinado bonito y elegante . Los expertos capilares de Batiste han seleccionado cinco peinados para estas fiestas que puedes recrear en casa. Desde recogidos con un aire sofisticado hasta melenas con volumen y mucho movimiento , hay opciones para todos los gustos y también para diferentes largos de cabello. ¡Allá vamos! Recogido alto con mechones delanteros Si te gustan los recogidos, pero no quieres llevar todo el cabello completamente retirado del rostro, esta propuesta puede ser para ti. Se trata de un moño alto con dos mechones delanteros sueltos que enmarcan la cara y aportan un aire desenfadado sin perder elegancia. Para conseguirlo, comienza desenredando el cabello y marcando la raya en medio. Después, separa dos mechones finos a ambos lados del rostro y recoge el resto de la melena en un moño alto , sujetándolo con una goma y varias horquillas. Puedes dar una ligera forma ondulada a los mechones delanteros para terminar. Coleta baja con ondas suaves La coleta baja es uno de esos peinados sencillos que también pueden resultar muy elegantes. Las ondas aportan movimiento a la melena y le dan un aire romántico, ideal para una cena de Navidad o una ocasión especial. \"Es un peinado cómodo a la par que elegante\" , señalan. Los expertos de Batiste recomiendan marcar primero la raya en medio y recoger el cabello a la altura de la nuca. Para disimular la goma, puedes cubrirla con un mechón de pelo y sujetarlo con una horquilla. Después, utiliza una plancha o unas tenacillas para crear ondas amplias y naturales. Si quieres un acabado menos pulido, deja algunos mechones sueltos alrededor del rostro. Efecto wet para pelo corto ¿Tienes el pelo corto? También puedes conseguir un peinado sofisticado sin necesidad de recurrir a extensiones ni recogidos imposibles. El efecto mojado o wet look es un estilo que permite despejar el rostro y dar protagonismo al maquillaje y los accesorios. Para recrearlo, desenreda el cabello seco y marca la raya donde prefieras. A continuación, aplica un gel o una crema de peinado con efecto húmedo desde las raíces hacia los largos. Distribuye el producto con un peine de púas finas y peina el cabello siguiendo la dirección de la raya, procurando que quede pegado a la cabeza y sin demasiado volumen en la raíz. Coleta alta efecto sleek Si prefieres llevar el cabello completamente retirado del rostro , la coleta alta con efecto sleek es otra de las propuestas de Batiste para esta Navidad. Su acabado pulido resulta muy elegante y permite lucir pendientes llamativos , ya que deja despejada toda la zona del rostro. Para hacerla, desenreda bien el cabello y aplica un protector térmico antes de utilizar la plancha para alisarlo. Después, peina toda la melena hacia atrás y recógela en una coleta alta , asegurándote de que la parte superior quede lisa y sin mechones sueltos. Ondas con recogido lateral y horquilla joya Si te gusta llevar el pelo suelto, puedes darle un aire diferente con unas ondas suaves y una horquilla joya. Una propuesta sencilla combina el movimiento de la melena con un accesorio que aporta elegancia. Como explican, primero se trabaja primero el cabello con un producto texturizador para aportarle cuerpo. Después, crea ondas de medios a puntas con una plancha o unas tenacillas , alternando la dirección de los mechones para conseguir un resultado más natural. Por último, lleva hacia atrás uno de los laterales , a la altura de la sien, y sujétalo con una horquilla joya.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Comprobar Bonoloto: resultados del sábado 19 de diciembre de 2026",
+   "enlace": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-sabado-19-diciembre-2026_7075748_0.html",
+   "publicada": "2026-12-19T19:00+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "Comprueba los resultados de la Bonoloto del sábado 19 de diciembre de 2026.",
+   "texto": "Comprobar Bonoloto: resultados de hoy, sábado 19 de diciembre de 2026\nBasado en hechos observados y verificados directamente por nuestros periodistas o por fuentes informadas.\nElígenos como tu fuente preferida en Google.\nLa combinación ganadora de la Bonoloto del sábado 19 de diciembre de 2026 ha sido la formada por los números 5, 8, 10, 14, 17 y 37. El número complementario ha sido el 47 y el reintegro ha correspondido al 6. Puedes consultar todos los resultados en la web de 20minutos.es.\nEl sorteo de la Bonoloto se celebra de lunes a domingo y está regulado por Loterías y Apuestas del Estado. Las apuestas tienen un precio de 0,50 euros, lo que le convierte en el sorteo más económico de los organizados por LAE.\nPara jugar es necesario realizar como mínimo dos apuestas. En la modalidad simple, el jugador podrá escoger entre 1 y 8 apuestas por boleto, de las que deberá escoger 6 números en cada apuesta. En la modalidad múltiple se puede llegar hasta los 11 números por apuesta.\nEn la sección de Loterías de 20minutos.es se pueden comprobar los números premiados en loterías de toda la semana.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "The Objective",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Irán avisa a EEUU de «un riesgo mayor» si inicia una nueva guerra",
+   "enlace": "https://theobjective.com/internacional/2026-12-19/iran-avisa-a-eeuu-de-un-riesgo-mayor-si-inicia-una-nueva-guerra/",
+   "publicada": "2026-12-19T20:33+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "El jefe del Estado Mayor de las Fuerzas Armadas de Irán, Ali Abdolahi, ha advertido este sábado a Estados Unidos de que corre un «riesgo mayor» […]",
+   "texto": "El jefe del Estado Mayor de las Fuerzas Armadas de Irán , Ali Abdolahi, ha advertido este sábado a Estados Unidos de que corre un «riesgo mayor» si inicia una nueva guerra contra la República Islámica, ya que cuenta con unas reservas mermadas y unos aliados más débiles en la región del Golfo. «El pueblo estadounidense debe saber que, en caso de que se produzca otro posible conflicto, la vida de sus hijos correrá un riesgo mayor que durante las anteriores guerras impuestas contra Irán» , ha afirmado en una carta recogida por la agencia Tasnim, tras señalar que la guerra iniciada por Estados Unidos e Israel además de causar bajas humanas entre sus filas, «ha provocado graves problemas y daños considerables en sus reservas estratégicas de municiones y equipos esenciales». Otro de los efectos que ha tenido el conflicto y que dejan en peor situación a Washington de cara a un nuevo conflicto es la debilidad «de la seguridad de los aliados y socios de Estados Unidos en Asia Occidental y Oriental», ha añadido. Irán endurece sus condiciones para negociar con EEUU y descarta un diálogo inmediato THE OBJECTIVE De esta forma, Abdolahi ha hecho referencia también al «enorme gasto militar» estadounidense que tiene consecuencias como «una fuerte presión económica» y «un aumento sin precedentes del coste de la vida» , en referencia a las consecuencias económicas del conflicto. Washington y Teherán se encuentran en pleno impasse de la guerra en el Golfo, sin que hayan avanzado tampoco las negociaciones para ponerle fin al conflicto. Ante este escenario la tensión se ha trasladado al estrecho de Ormuz, clausurado por Irán desde hace meses y donde se producen ataques a buques que tratan de cruzarlo sin autorización, mientras Estados Unidos mantiene importante presencia militar para imponer un bloqueo a los buques y puertos iraníes.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "The Objective",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Siete militares muertos en un incendio en un hospital de Volgogrado (Rusia)",
+   "enlace": "https://theobjective.com/internacional/2026-12-19/siete-militares-mueren-incendio-rusia/",
+   "publicada": "2026-12-19T20:14+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "Al menos siete militares han fallecido este sábado en un incendio registrado en un hospital militar de Volgogrado, según ha informado el servicio de prensa del […]",
+   "texto": "Siete militares muertos en un incendio en un hospital de Volgogrado (Rusia)\nEl fuego arrasó una planta de madera dedicada al aislamiento de pacientes con tuberculosis\nAl menos siete militares han fallecido este sábado en un incendio registrado en un hospital militar de Volgogrado, según ha informado el servicio de prensa del Distrito Militar del Sur de Rusia, como recoge Europa Press.\nInformes preliminares apuntan a que el fuego se habría originado como consecuencia de un cortocircuito eléctrico. Las víctimas eran todas soldados profesionales, contratados por las Fuerzas Armadas rusas, que se encontraban ingresados en el área de aislamiento del centro sanitario, según información de las autoridades militares recogida por la agencia de noticias rusa Interfax.\nEl fuego ha afectado a un edificio de madera de una sola planta destinado al aislamiento de pacientes con tuberculosis. Los equipos de emergencia ya han conseguido extinguir las llamas, de acuerdo con la información oficial.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "SIC Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Chuva e vento forte provocam mais de 360 ocorrências em todo o país",
+   "enlace": "https://sicnoticias.pt/meteorologia/2026-12-19-chuva-e-vento-forte-provocam-mais-de-360-ocorrencias-em-todo-o-pais-f17a917a",
+   "publicada": "2026-12-19T20:40+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "A maioria pertence à região Norte , nomeadamente 73 na Área Metropolitana do Porto e 33 na sub-região de Viseu e Dão Lafões, mas houve ainda 27 na área da Grande Lisboa.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: HTTP Forbidden for url: https://sicnoticias.pt/meteorologia/2026-12-19-chuva-e-vento-forte-provocam-mais-de-360-ocorrencias-em-todo-"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Explosões na Sérvia podem ter a mão de espiões russos? \"Não me parece que seja uma enorme surpresa\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/explosoes-na-servia-podem-ter-a-mao-de-espioes-russos-nao-me-parece-que-seja-uma-enorme-surpresa/6b26d9270cf22114c912bab6",
+   "publicada": "2026-12-19T20:39+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "&lt;p&gt;Tiago Vasconcelos, analista de estrat&#xe9;gia e pol&#xed;tica internacional, analisa a mais recente suspeita de que a R&#xfa;ssia tenha sido respons&#xe1;vel pela explos&#xe3;o na f&#xe1;brica de explosivos Prva Iskra, em Baric, na S&#xe9;rvia.&lt;/p&gt;",
+   "texto": "Explosões na Sérvia podem ter a mão de espiões russos? \"Não me parece que seja uma enorme surpresa\"\n\t                Há 5 min\n\t            \nTiago Vasconcelos, analista de estratégia e política internacional, analisa a mais recente suspeita de que a Rússia tenha sido responsável pela explosão na fábrica de explosivos Prva Iskra, em Baric, na Sérvia.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Do alargamento da NATO ao \"hard power\" da Europa. O que é que Putin realmente teme?",
+   "enlace": "https://cnnportugal.iol.pt/videos/do-alargamento-da-nato-ao-hard-power-da-europa-o-que-e-que-putin-realmente-teme/6b26da200cf294b9345ee7d9",
+   "publicada": "2026-12-19T20:34+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "&lt;p&gt;S&#xf3;nia S&#xe9;nica, analista de Internacional da CNN Portugal, faz o balan&#xe7;o dos &#xfa;ltimos desenvolvimentos na guerra da Ucr&#xe2;nia.&lt;/p&gt;",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Luís Montenegro está \"mais confortável\" e já reflete \"uma certa sobranceria\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/luis-montenegro-esta-mais-confortavel-e-ja-reflete-uma-certa-sobranceria/6b26de180cf22114c912babb",
+   "publicada": "2026-12-19T20:33+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "&lt;p&gt;Anabela Neves, analista de pol&#xed;tica, considera que a ideia de oferecer um taco de golfe ao chefe de Governo, por parte do l&#xed;der parlamentar do PSD, foi &quot;quase de mau gosto&quot;.&lt;/p&gt;",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"O Governo tem demonstrado um ímpeto reformista\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/o-governo-tem-demonstrado-um-impeto-reformista/6b26df410cf294b9345ee7de",
+   "publicada": "2026-12-19T20:33+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "&lt;p&gt;Lu&#xed;s Rosa, analista de pol&#xed;tica e justi&#xe7;a, comenta as reformas em curso na Justi&#xe7;a e na Educa&#xe7;&#xe3;o.&lt;/p&gt;",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"Pior do que não fazer uma subida de juros agora é deixar que a inflação contagie toda a economia\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/pior-do-que-nao-fazer-uma-subida-de-juros-agora-e-deixar-que-a-inflacao-contagie-toda-a-economia/6b26dea20cf22114c912babc",
+   "publicada": "2026-12-19T20:33+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "&lt;p&gt;O comentador da CNN Portugal Ant&#xf3;nio Costa diz que &#xe9; &quot;desej&#xe1;vel&quot; que o BCE adote uma pol&#xed;tica de taxas de juro &quot;mais restritiva&quot; face &#xe0;s previs&#xf5;es de que a infla&#xe7;&#xe3;o vai ser superior ao que se esperava em 2027 e 2028.&lt;/p&gt;",
+   "texto": "\"Pior do que não fazer uma subida de juros agora é deixar que a inflação contagie toda a economia\"\n\t                Há 6 min\n\t            \nO comentador da CNN Portugal António Costa diz que é \"desejável\" que o BCE adote uma política de taxas de juro \"mais restritiva\" face às previsões de que a inflação vai ser superior ao que se esperava em 2027 e 2028.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Centenas de manifestantes pró-Netanyahu cercaram o presidente do parlamento israelita durante horas",
+   "enlace": "https://cnnportugal.iol.pt/matan-kahana/knesset/centenas-de-manifestantes-pro-netanyahu-cercaram-o-presidente-do-parlamento-israelita-durante-horas/20261219/6b26e69f0cf294b9345ee7e4",
+   "publicada": "2026-12-19T20:18+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "O novo ministro israelita da Seguran&#xe7;a P&#xfa;blica, Yair Golan, confirmou na rede social X que falou com Kahana e voltou a responsabilizar Netanyahu por &quot;fomentar o &#xf3;dio, a viol&#xea;ncia e o caos&quot;",
+   "texto": "O novo ministro israelita da Segurança Pública, Yair Golan, confirmou na rede social X que falou com Kahana e voltou a responsabilizar Netanyahu por \"fomentar o ódio, a violência e o caos\"\nCentenas de manifestantes contra o novo governo do primeiro-ministro israelita, Gadi Eisenkot, cercaram durante horas a casa do presidente da Knesset (parlamento), Matan Kahana, na cidade de Bnei Dekalim, no sul de Israel, enquanto milhares de pessoas se concentraram em Telavive.\nA polícia israelita confirmou, num comunicado, que uma das manifestações teve lugar em frente à residência familiar de Kahana, \"bloqueando-lhe a passagem e cercando o seu veículo\", segundo os meios de comunicação locais, durante quase quatro horas.\nO novo ministro israelita da Segurança Pública, Yair Golan, confirmou na rede social X que falou com Kahana e voltou a responsabilizar Netanyahu por \"fomentar o ódio, a violência e o caos\".\n\"Não permitiremos que arraste Israel para uma guerra civil só porque não consegue aceitar a sua derrota e a perda do poder\", acrescentou Golan.\nNuma mensagem em vídeo transmitida em direto, alegadamente por motivos de segurança a partir de um edifício próximo da manifestação antigovernamental em Telavive, Netanyahu voltou a argumentar que a existência de Israel \"está em perigo\" devido ao \"governo de esquerdistas e apoiantes do terrorismo\", classificando a sua causa como \"sagrada\".\nNa cidade de Herzliya, a cerca de dez minutos a norte de Telavive, a polícia deteve dois menores, de 15 e 16 anos, suspeitos de agredir um motorista de autocarro árabe, \"proferindo insultos racistas e atingindo-o com gás-pimenta\", num novo ataque contra a população palestiniana de Israel.\nApós o incidente, o motorista foi transportado para o hospital com ferimentos ligeiros, segundo fontes médicas.\nEm paralelo, dezenas de pessoas manifestaram-se também esta noite em frente à residência do deputado árabe Mansour Abbas, presidente da Lista Árabe Unida. Segundo fontes locais, foram os seus vizinhos que intervieram para tentar afastar os manifestantes.\nTal como no sábado passado, em Jerusalém, os manifestantes bloquearam a entrada da cidade e, em Telavive, interromperam o trânsito na autoestrada Ayalon, em ambos os sentidos, levando à intervenção das forças policiais.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Governo transferiu gestão de 115 imóveis do Estado para municípios desde 2024",
+   "enlace": "https://cnnportugal.iol.pt/transferencia-de-imoveis/imoveis-do-estado/governo-transferiu-gestao-de-115-imoveis-do-estado-para-municipios-desde-2024/20261219/6b26dd660cf29f111c0f76ea",
+   "publicada": "2026-12-19T19:39+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "Miguel Pinto Luz considerou que a transfer&#xea;ncia de gest&#xe3;o de cerca de uma centena de im&#xf3;veis do Estado para os munic&#xed;pios &#xe9; ainda &quot;uma gota de &#xe1;gua&quot;",
+   "texto": "Miguel Pinto Luz considerou que a transferência de gestão de cerca de uma centena de imóveis do Estado para os municípios é ainda \"uma gota de água\"\nO Governo contabilizou este sábado a transferência de gestão de 115 imóveis do Estado para os municípios desde 2024, após terem sido assinados na sexta-feira, e pela quinta vez, acordos com autarquias, neste caso relativamente a 21 imóveis do património público.\n\"Os acordos agora assinados abrangem 21 imóveis, incluindo 29 fogos para habitação, e representam um investimento de mais de 10 milhões de euros em reabilitação e requalificação de património imobiliário do Estado\", informaram o Ministério das Finanças e o Ministério da Economia e Coesão Territorial, num comunicado conjunto relativo à transferência da gestão, para os municípios, de património imobiliário público sem utilização.\nArouca, Gouveia, Anadia, Faro, Coimbra, Sintra, Carrazeda de Ansiães, Oliveira de Frades, Évora e Gondomar são os municípios que firmaram, na sexta-feira, os novos 12 acordos de transferência, com o Governo de PSD/CDS-PP a reforçar o compromisso com \"uma gestão mais próxima e eficiente do património do Estado\".\n\"Um exemplo dos efeitos positivos desta transferência das competências de gestão está em Anadia, onde este acordo vai permitir a reconversão da antiga Escola Básica de Anadia para a instalação de um equipamento multifuncional de utilização pública com valências diversas em prol da comunidade local, num investimento superior a seis milhões de euros\", lê-se no comunicado.\nAfirmando que o Governo \"continua a avançar\" neste processo, promovendo a valorização e a reutilização dos imóveis do Estado sem utilização, em resposta às necessidades das populações, os dois ministérios revelaram que, desde 2024, foram celebrados 83 acordos, \"abrangendo 74 municípios e 115 imóveis, com um investimento global superior a 90 milhões de euros\".\nEm 21 de julho, numa cerimónia de assinatura de protocolos de transferência de 21 imóveis, que decorreu no Porto, o ministro das Infraestruturas e Habitação, Miguel Pinto Luz, disse que a Estamo (empresa pública responsável pela gestão do património imobiliário do Estado) fez o levantamento do património imóvel da administração central sem utilização e contabilizou \"perto de 70 mil imóveis\", ressalvando que esse trabalho de inventariação ainda não acabou.\nPor isso, Miguel Pinto Luz considerou que a transferência de gestão de cerca de uma centena de imóveis do Estado para os municípios é ainda \"uma gota de água\".",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Arguido por furto e apreendidos 28 artigos de equitação em Serpa",
+   "enlace": "https://www.noticiasaominuto.com/pais/3102525/arguido-por-furto-e-apreendidos-28-artigos-de-equitacao-em-serpa#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-19T20:43+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "",
+   "texto": "Um homem de 21 anos foi constituído arguido pela Guarda Nacional Republicana (GNR), na passada quarta-feira, dia 16 de dezembro, por furto qualificado no concelho de Serpa. Os militares apreenderam 28 artigos de equitação . \"Na sequência de uma denúncia por furto numa propriedade rural , os militares da Guarda desenvolveram diligências de investigação que permitiram identificar o suspeito\", explica a Guarda Nacional Republicana num comunicado emitido na sexta-feira, dia 18. Os factos, prossegue a nota, \"ocorreram entre os dias 22 e 23 de agosto, tendo sido arrombados o portão de acesso à propriedade e a porta do espaço onde se encontrava armazenado o material de equitação .\" Do local foram furtadas \"duas selas, uma cabeçada e um par de estribos, num valor estimado de 5.500 euros.\" Durante a investigação, a GNR deu cumprimento a dois mandados de busca, \"um domiciliário e outro não domiciliário, tendo este último sido realizado em instalações de apoio a equídeos utilizadas pelo suspeito\". A ação culminou na \"recuperação de uma das selas furtadas e na apreensão de 28 artigos de equitação, nomeadamente selas, um arreio, cabeçadas, rédeas, estribos, peitorais e cilhas.\" O suspeito foi constituído arguido e sujeito a Termo de Identidade e Residência (TIR), prosseguindo a investigação sob a direção do Ministério Público de Serpa. A ação contou com o apoio do Núcleo de Investigação Criminal (NIC) de Moura. No mesmo comunicado, a Guarda Nacional Republicana aconselha os proprietários de explorações agrícolas e equestres a adotarem as medidas preventivas. São elas: \"Reforçar os sistemas de segurança dos portões, armazéns e selarias; Fotografar os equipamentos de valor e manter um registo atualizado das respetivas características identificativas; Adotar especial cautela na aquisição de material de equitação usado, cuja proveniência não seja comprovada; Comunicar prontamente à GNR quaisquer situações suspeitas ou ocorrências criminais.\" Leia Também: Federação equestre \"preocupada, mas confiante\" na manutenção olímpica",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Galiza regista 331 ocorrências a maioria devido a queda de árvores",
+   "enlace": "https://www.noticiasaominuto.com/pais/3102518/mau-tempo-galiza-regista-331-ocorrencias-a-maioria-devido-a-queda-de-arvores-amp#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-19T20:21+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "",
+   "texto": "A Galiza, no noroeste de Espanha, registou até ao meio da tarde de hoje um total de 331 ocorrências, devido ao mau tempo, na maioria provoocada por quedas de árvores e ramos, segundo a Advanced Management Program Galicia (AMP). A região da Galiza está com alerta vermelho ativado devido às condições meteorológicas adversas na costa daquela Comunidade. No total, entre as 00:00 e as 18:00, o 112 Galiza atendeu 1.673 chamadas telefónicas, das quais 331 obrigaram à intervenção de equipas de emergência devido a ocorrências provocadas pelos fenómenos meteorológicos registados, indicou a AMP, citada pela agência de notícias Europa Press. Entre os incidentes mais graves destaca-se um veículo que saiu da estrada na A-52, em Melón, devido a uma forte queda de granizo, tendo uma pessoa recebido assistência médica, indicou o 112 Galiza. Da parte da manhã, cerca das 11:00, uma jovem ficou ferida depois de ser atingida por uma árvore, enquanto circulava de trotinete na Avenida de Vigo, em Cangas. Uma outra mulher foi surpreendida pela queda de vegetação enquanto conduzia o seu veículo em A Estrada. Ao longo deste sábado, a central de emergências também recebeu vários alertas relativos à localização de golfinhos encalhados em várias praias de municípios como Vigo, Cangas e Sanxenxo. A coordenadora para o Estudo dos Mamíferos Marinhos (Cemma) atendeu seis casos notificados entre Vigo e Cangas. A indicação é que se tratavam de animais mortos por captura, que a tempestade arrastou até às areias. Em Portugal, a Proteção Civil registou hoje, até às 18:00, 366 ocorrências relacionadas com o mau tempo no continente, na maioria quedas de árvores e de estruturas que ocorreram na região Norte do país. Hoje, o IPMA prolongou, até às 15:00 de domingo, o aviso vermelho de agitação marítima para toda a costa de Portugal continental, prevendo ondas até 18 metros de altura. Leia Também: Agitação marítima na costa enquanto neve cai em várias zonas. Há vídeos",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Caso Epstein: Melania Trump tem algo a esconder? \"Mentira\"",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3102497/caso-epstein-melania-trump-tem-algo-a-esconder-mentira#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-19T20:18+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "",
+   "texto": "Um deputado norte-americano alegou que a resistência do presidente dos Estados Unidos, Donald Trump, quanto à divulgação dos restantes ficheiros de Jeffrey Epstein prende-se com o facto de existirem informações embaraçosas sobre a primeira-dama. Melania Trump, no entanto, já afirmou que as acusações são \"mentiras\". Thomas Massie esteve no programa \"This Past Weekend w/ Theo Von\", gravado na passada quinta-feira. Um dos temas discutidos foi a oposição de Donald Trump à Lei da Transparência Epstein II. \"Acho que há algo realmente constrangedor sobre a Melania e Trump não quer que isso venha à tona\", afirmou, citado pelo Mediaite explicando que, por exemplo, a primeira-dama poderia ter trabalhado para algumas das pessoas envolvidas. Apesar da afirmação, Massie e Theo Von sublinharam tratar-se de apenas suposições. O deputado referiu ainda que alguma coisa estaria para vir à tona quando Melania, em abril, fez uma conferência de imprensa onde afirmou não ser amiga do predador sexual. \"Seria muito constrangedor porque acho que alguma coisa estaria para vir à tona e ela [Melania] fez aquela conferência de imprensa na Casa Branca, que pode até ter surpreendido Trump\", disse, notando que acredita que Melania estaria a tentar antecipar-se a alguma história que nunca foi conhecida. Já este sábado, Melania Trump reagiu às especulações, apontando que são \"mentiras\". \"As acusações e insinuações são mentira. A minha declaração tem sido pública há meses. Leia-a. Aprenda a dizer a verdade\", disse numa publicação na rede social X. E acrescentou: \"Vocês têm milhões de páginas à disposição. Cite uma única passagem que prove o seu ponto\". De salientar que, na quarta-feira, Donald Trump vetou uma lei destinada a obrigar o Departamento de Justiça a divulgar mais documentos sobre o caso Epstein, poucos minutos antes da promulgação, na quarta-feira. O texto tinha sido aprovado quase por unanimidade pelo Congresso no início de dezembro e, segundo a Constituição, o chefe de Estado dispunha de 10 dias úteis para promulgar a lei ou exercer o direito de veto. Caso contrário, o diploma entraria automaticamente em vigor. Posteriormente, o Senado norte-americano votou a favor, quase por unanimidade, para reverter o veto do presidente. A Câmara dos Representantes votou esmagadoramente para anular a decisão do autoproclamado \"senhor veto\", tendo sido a primeira vez neste segundo mandato presidencial de Trump que a câmara baixa do Congresso se opôs a um veto do chefe de Estado. Após a votação na Câmara dos Representantes – com 415 votos a favor e 5 contra –, o Senado votou por 98 a 1, confirmando a anulação do veto presidencial. Senado anula decisão do \"senhor veto\" na lei de Epstein. Que aconteceu? O Senado norte-americano votou, quase por unanimidade, para anular o veto do presidente Donald Trump a uma lei que exige maior transparência no caso Jeffrey Epstein. Com esta decisão, o texto, que o chefe de Estado considerou inconstitucional, entra agora em vigor. Notícias ao Minuto com Lusa | 09:15 - 18/12/2026",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Gil Vicente volta aos triunfos com golo tardio na visita ao Alverca",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3102514/i-liga-gil-vicente-volta-aos-triunfos-com-golo-nos-descontos-na-visita-ao-alverca#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-19T20:13+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "",
+   "texto": "O Gil Vicente voltou hoje aos triunfos na I Liga portuguesa de futebol, ao impor-se por 1-0 na visita ao Alverca, nos descontos, no jogo inaugural da 15.ª jornada da prova. No encontro que marcou o regresso do treinador Luís Pinto ao banco dos minhotos, depois de cumprir dois jogos de suspensão, o golo da formação de Barcelos, que vinha de duas derrotas, foi marcado por Andreas Lausen, aos 90+2 minutos. O Gil Vicente subiu, à condição, ao quinto lugar, com 24 pontos, mais dois do que o Arouca, sexto, que ainda hoje recebe o Casa Pia, enquanto o Alverca segue em nono, com 18.",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Seis detidos e 42 mortos em explosão em mina de carvão na Índia",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3102510/seis-detidos-e-42-mortos-em-explosao-em-mina-de-carvao-na-india#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-19T20:02+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "",
+   "texto": "Três pessoas entregaram-se hoje ao tribunal de Asansol, na sequência da explosão numa mina de carvão em Chinakuri, nordeste da Índia, elevando para seis os detidos no caso, enquanto o número de mortos sobe para 42. O incidente resultou na morte de 42 mineiros, enquanto prosseguem os trabalhos de resgate daqueles que ainda permanecem presos no interior da mina. A notícia surge no momento em que mais 11 corpos foram trazidos à superfície, depois de terem sido recuperados pelas equipas de resgate. Ao todo, foram retirados 34 cadáveres da mina, embora tenha sido confirmado um total de 42 mortos. O diretor de Operações Técnicas da empresa estatal Eastern Coalfields, Chitranjan Kumar, detalhou que foram mobilizadas 130 equipas no interior da mina para realizar as operações de resgate e recuperação. \"Atualmente, quatro das nossas equipas estão dentro da mina, enquanto outras quatro permanecem à superfície, aguardando novas instruções\", afirmou. Estima-se que cerca de 20 outros trabalhadores continuem retidos na mina, com poucas esperanças de encontrar alguém com vida, seis dias após o acidente. Entretanto, o chefe do Governo de Bengala Ocidental, Suvendu Adhikari, informou que a entrega dos corpos dos mineiros aos seus familiares está prevista começar na segunda-feira, 21 de dezembro, após a conclusão dos procedimentos necessários e a confirmação das suas identidades através de testes de ADN. Além disso, informou que os três mineiros feridos não correm risco de vida, enquanto outros dois sofreram fraturas e necessitam de tratamento médico adicional. Adhikari explicou que foram localizados os registos originais de presença dos trabalhadores que entraram na mina no dia do desastre, e que estas informações serão entregues aos investigadores. Segundo a companhia mineira indiana Eastern Coalfields, que opera a mina de carvão de Chinakuri na cidade de Asansol, a explosão a 13 de dezembro deixou mais de meia centena de mineiros encurralados. Leia Também: Cidadãos brasileiros no topo das autorizações de residência em 2025",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Após cirurgia, Ventura \"em recuperação\". \"Não teve ainda alta hospitalar\"",
+   "enlace": "https://www.noticiasaominuto.com/politica/3102506/apos-cirurgia-ventura-em-recuperacao-ficara-internado-esta-noite#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-19T20:02+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "",
+   "texto": "O presidente do Chega, André Ventura, encontra-se em recuperação depois de ter sido submetido a uma intervenção cirúrgica de urgência na noite de sexta-feira, dia 19 de dezembro. \"O presidente do Chega foi operado na noite passada. A intervenção cirúrgica decorreu dentro dos parâmetros previstos e o presidente encontra-se, neste momento, em recuperação\" , pode ler-se num comunicado da direção nacional do Chega enviado aos jornalistas. \"Dado que a situação não está totalmente estabilizada\" , André Ventura \"não teve ainda alta hospitalar\" e, por isso, continuará internado esta noite. A direção do partido \"agradece vivamente todas as mensagens de preocupação e carinho\" e deseja ao presidente do partido \"rápidas melhoras e um célere regresso à atividade\". \"Serão prestadas novas informações logo que se justifique\", lê-se ainda. Ao que tudo indica, André Ventura terá tido uma apendicite aguda. Recorde-se que Pedro Pinto partilhou, durante o discurso que fez no jantar de Natal do Grupo Parlamentar do Chega, que a intervenção de André Ventura, apesar de ser urgência ,\"não é nada de muita gravidade\" e disse ter falado com o líder do partido já depois da intervenção - e que \"está estável e vai voltar muito em breve\". Ainda no dia de ontem, já no hospital, Ventura partilhou um vídeo nas redes sociais para esclarecer o que se tinha passado, afirmando que se tratava \"só de um pequeno percalço\", garantindo que \"brevemente estarei em grande forma para vos acompanhar e fazer o que tem de ser feito\". \"Espero que seja uma coisa rápida, sem complicações e queria só deixar-vos uma mensagem de agradecimento por todas as mensagens, todo o carinho, pela preocupação, pelas orações\", disse. [Notícia atualizada às 20h11] Ventura grava vídeo no hospital: \"Brevemente estarei em grande forma\" Líder do Chega foi operado de urgência esta noite a uma apendicite aguda. André Ventura gravou um vídeo a agradecer o apoio e a garantir que estará de volta em breve. Notícias ao Minuto | 07:26 - 19/12/2026",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Borussia Dortmund perde em Leipzig e Bayer Leverkusen é o novo líder",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3102507/borussia-dortmund-perde-em-leipzig-e-bayer-leverkusen-e-o-novo-lider#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-19T20:02+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "",
+   "texto": "O Borussia Dortmund perdeu hoje na visita ao Leipzig por 2-0, deixando escapar a liderança da Liga alemã de futebol para o Bayer Leverkusen, que venceu horas antes o Eintracht Frankfurt (4-1). A formação da casa adiantou-se no marcador aos 10 minutos, através do atacante francês Christopher Nkunku, que 'bisou' no desafio da 14.ª jornada aos 81, num jogo de sentido único, sobretudo, após a expulsão (por cotovelada num adversário) do defesa Waldemar Anton aos 34 minutos. Com o avançado português Fábio Silva na equipa inicial, o Borussia Dortmund nunca conseguiu criar ocasiões de perigo junto da baliza do Leipzig, e ainda ficou reduzido a nove jogadores, depois de o norueguês Julian Ryerson também ser expulso, aos 79, por duplo cartão amarelo. Os comandados do argentino Martin Demichelis seguem no quinto posto da Bundesliga, com 25 pontos, enquanto o Dortmund desceu para o segundo lugar, com 30, sendo ultrapassado pelo Bayer Leverkusen, que bateu hoje o Eintracht Frankfurt por 4-1, com o internacional sub-21 português Afonso Moreira a 'bisar'. A jogar em casa, o extremo luso abriu a contagem aos 11 minutos, no único golo do primeiro tempo, e os restantes só apareceram na reta final do desafio. O avançado checo Patrik Schick fez o segundo aos 83, de penálti, com Afonso Moreira a ampliar aos 88 e o médio nigeriano Nathan Tella a apontar o quarto, aos 90+3, pouco depois de os visitantes terem feito o seu golo de 'honra', aos 90, por intermédio do atacante dinamarquês Malik Pimpong. Com a vitória, a sexta consecutiva na Bundesliga, o Bayer Leverkusen ascendeu ao primeiro posto, com 31 pontos, um a mais do que o Borussia Dortmund, e mais dois do que o bicampeão Bayern Munique, que venceu na sexta-feira o Werder Bremen (2-0) e ocupa o terceiro lugar. Já o Eintracht Frankfurt segue na oitava posição com 20 pontos. O Augsburgo (sexto com 21 pontos) ganhou ao Paderborn (15.º com 13) por 3-2, tendo contado com o atacante português Rodrigo Ribeiro na condição de suplente utilizado, lançado em campo para os último minutos do desafio (entrou aos 86). Nos outros encontros hoje disputados na Alemanha, o Mainz (12.º com 17) e o Colónia (10.º com 17) empataram 2-2, enquanto Elversberg (sétimo com 20) e Hamburgo (13.º com 17) também empataram, mas a uma 'bola' (1-1). Afonso Moreira brilha com dois golos na vitória do Bayer Leverkusen O Bayer Leverkusen venceu o Eintracht Frankfurt por 4-1, com o internacional sub-21 português Afonso Moreira a \"bisar\". Este triunfo coloca os \"farmacêuticos\" provisoriamente na liderança da Liga alemã de futebol. Lusa | 17:38 - 19/12/2026",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Megan Fox namora com Michele Morrone? \"Estou celibatária há dois anos\"",
+   "enlace": "https://www.noticiasaominuto.com/fama/3100001/megan-fox-namora-com-michele-morrone-estou-celibataria-ha-dois-anos#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-19T20:00+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "",
+   "texto": "Megan Fox usou recentemente as redes sociais para reagir e negar os rumores que falam de uma alegada relação amorosa com Michele Morrone, o seu colega de elenco numa nova curta-metragem. No passado dia 11 de dezembro, a atriz e o colega, de 36 anos, publicaram, separadamente, uma fotografia e um vídeo sensuais da curta-metragem \"odium et amor - a short film\", de de Cibelle Levi. Na fotografia, o ator italiano surge com pouca roupa junto de Megan, posando para a câmara num sofá. E no vídeo, um excerto da curta-metragem, aparecem a dar um beijo e num clima muito sensual. Um internauta atirou que os artistas estariam a \"namorar\", na caixa de comentários da publicação, e Megan Fox fez questão de colocar tudo em pratos limpos. \"Ele tem namorada e eu estou celibatária há dois anos... por isso, não\", disse, como mostra uma captura de ecrã divulgada pela Complex, cita a People. Ver esta publicação no Instagram Uma publicação partilhada por Michele Morrone (@michelemorrone) Leia Também: \"Enquanto todos pensam que tomo drogas para ficar ativo, é o contrário\"",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Presidente de Cuba promete \"inferno na Terra\" a qualquer agressor",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3102511/presidente-de-cuba-promete-inferno-na-terra-a-qualquer-agressor#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-19T19:58+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "",
+   "texto": "O Presidente cubano, Miguel Díaz-Canel, avisou hoje que quem atacar Cuba encontrará \"o inferno na Terra\", um dia depois do seu homólogo norte-americano, Donald Trump, ter previsto uma mudança \"muito dramática\" na ilha até 2029. \"Cuba não quer o confronto com os Estados Unidos\", mas \"preparámos o teatro de operações\" para que se torne \"o inferno na Terra para qualquer invasor\", declarou o chefe de Estado no final da última sessão anual do Parlamento cubano. Díaz-Canel acrescentou que Cuba mantém, no entanto, \"uma vontade genuína de tentar encontrar, através de um diálogo sério e responsável, soluções para algumas das diferenças\" entre os dois países. Na sexta-feira, o Presidente norte-americano previu uma mudança \"muito dramática\" em Cuba até 2029, enquanto o seu governo reforçou as sanções ao regime comunista. \"Algo de muito dramático e positivo acontecerá a Cuba em menos de dois anos; pode ser que ocorra até mais depressa\", declarou Trump à imprensa na sua residência em Mar-a-Lago, na Florida. Haverá autoridades cubanas \"sem outra opção senão cair\", adiantou. No mesmo dia, o secretário de Estado, Marco Rubio, anunciou novas sanções dos Estados Unidos contra cinco pessoas e 11 entidades ligadas aos setores dos serviços financeiros, industriais e da energia de Cuba. Os Estados Unidos aumentaram a pressão sobre Cuba no início de 2026, após a captura do Presidente venezuelano, Nicolás Maduro, um aliado fundamental do governo da ilha. Desde essa altura, Washington intensificou as suas sanções económicas e impôs um bloqueio ao fornecimento de petróleo a Cuba, que paralisou setores vitais da economia, como o turismo e a mineração. Como resultado, o Produto Interno Bruto (PIB) de Cuba deverá cair cerca de 12% em 2026, revelou o ministro da Economia na sexta-feira. Vários órgãos de comunicação social norte-americanos sugeriram que a administração Trump está a pressionar os líderes cubanos para se exilarem, com um deles a prever mesmo uma possível intervenção dos Estados Unidos antes do final do ano. Leia Também: Juíza dos EUA proíbe Trump de deter migrantes em Guantanamo",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Ex-Benfica brilha na Serie A: \"Não estou habituado a viver fases bonitas\"",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3102508/ex-benfica-brilha-na-serie-a-nao-estou-habituado-a-viver-fases-bonitas#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-19T19:58+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "",
+   "texto": "Gustavo Varela é o nome do momento no futebol italiano e logo na primeira temporada em solo transalpino. Em entrevista concedida este sábado ao programa Remember The Name, da estação de televisão DAZN Italia, o avançado do Monza revelou as primeiras sensações deste arranque de sonho na Serie A ao serviço do Monza. \"Estou a desfrutar de cada momento, porque não estou habituado a viver fases tão bonitas. Quero continuar assim, para que as pessoas possam estar satisfeitas comigo. É um momento verdadeiramente especial, marquei 12 golos. Poder ajudar a equipa a conquistar pontos é algo único\", começou por dizer o antigo jogador do Benfica, que também deixou elogios à equipa orientada por Ivan Juric \"Temos um grupo fantástico. Gostamos de estar aqui e divertimo-nos tanto dentro como fora do campo. A equipa tem bases sólidas para crescer e estamos a merecer estes resultados. Somos um grupo muito jovem e isso é exigente para todos dentro do clube. A vitória frente à Juventus foi um bom sinal. Mostrámos a todos que somos uma boa equipa. Daremos tudo para manter este nível\", prosseguiu Gustavo Varela, que falou da relação com o técnico croata. \"No primeiro encontro disse-me logo em que era bom e em que tinha de melhorar. Comigo é muito direto e exigente. Estas palavras descrevem-no na perfeição. Sem dúvida que recebo mais mensagens dos treinadores de fantasy do que dele. Acontece todos os dias. Querem sempre mais de mim. É bom receber estas mensagens, porque significa que estou a fazer um bom trabalho e espero ajudar os meus treinadores de fantasy\", recordou. Questionado sobre um jogador que o inspire na posição de ponta de lança, o jogador português apontou o nome de Francesco Pio Esposito, do Inter de Milão. \"Penso que todos os avançados devem inspirar-se em Pio. Não o conhecia antes de vir para aqui. No primeiro jogo que disputámos contra o Inter, observei-o. Fazia tudo, jogava para a equipa e recuava. Pensei logo que era fantástico. Procurei o nome dele e fiquei surpreendido por termos a mesma idade. A partir daí, comecei a admirá-lo. É um grande jogador e gosto do facto de ser capaz de fazer tudo. Espero que um dia os outros possam admirar-me como eu admiro o Pio\", adimitiu. Gustavo Varela abordou ainda a concorrência com Gonçalo Ramos no ataque da seleção de Portugal. \"Na seleção não penso estar a competir com Gonçalo Ramos. Ambos queremos ajudar a equipa. Na primeira vez, procurei aprender com ele e ele ajudou-me. Quando um jogador te dá conselhos, tudo se torna mais fácil. Ele é 'Il Pistolero' [o pistoleiro, em português], enquanto aqui todos me chamam 'Bomber'. Gosto, combina bem com a minha celebração\", finalizou. Gustavo Varela marcou 12 golos em 15 jornadas da Serie A ao serviço do Monza. Diretor de futebol do Atlético de Madrid em Itália por Gustavo Varela Imprensa desportiva espanhola adianta que Mateu Alemany, diretor de futebol do Atlético de Madrid, viajou, esta semana, para Itália, na tentativa de acelerar alguns dossiês, entre eles, o da contratação de Gustavo Varela ao Monza. Carlos Pereira Fernandes | 08:57 - 16/12/2026",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Henrique Silva: Cooperativa Árvore recorda \"artista consagrado\"",
+   "enlace": "https://www.noticiasaominuto.com/pais/3102504/obitohenrique-silva-cooperativa-arvore-recorda-artista-consagrado-importante-para-institucao#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-19T19:57+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "",
+   "texto": "A Cooperativa Árvore, no Porto, lamentou hoje a morte do artista plástico e professor Henrique Silva, sócio fundador da Bienal Internacional de Arte de Cerveira, destacando o seu papel como \"artista consagrado e figura incontornável da história\" da instituição. Numa mensagem assinada pelo presidente do conselho de administração da Árvore, Edgar Secca, publicada na rede social Facebook, é recordado que Henrique Silva, antigo diretor executivo da cooperativa, criou, na década de 1980, as Oficinas Artísticas de Gravura, Litografia, Serigrafia e Cerâmica. Edgar Secca sublinha o \"inestimável contributo\" de Henrique Silva para a vida da cooperativa cultural e lembra que as suas oficinas ostentam hoje o nome do artista, em reconhecimento pela importância do seu papel. \"Henrique Silva deixou-nos, mas a sua memória permanecerá viva na obra que nos legou e no trabalho de todos os que continuam a criar nas oficinas da Árvore\", conclui Edgar Secca. Henrique Silva morreu aos 93 anos, anunciou hoje a Fundação Bienal de Arte de Cerveira, em comunicado. \"A Fundação Bienal de Arte de Cerveira (FBAC) manifesta o seu profundo pesar pelo falecimento do mestre Henrique Silva, artista plástico, professor, sócio fundador da instituição e uma das figuras incontornáveis da história da Bienal Internacional de Arte de Cerveira\", pode ler-se numa nota hoje divulgada. Depois das mortes de Jaime Isidoro (2009) e José Rodrigues (2016), morre o último dos três precursores da Bienal, que foi fundada em 1978 pelo primeiro. Além do papel na Bienal de Arte de Cerveira, Henrique Silva foi diretor executivo da Cooperativa Árvore, entre 1978 e 1995/1996. Henrique Silva nasceu em Paredes, distrito do Porto, em 1933, e foi bolseiro da Fundação Calouste Gulbenkian, em Paris, onde se licenciou em Artes Plásticas para o Ensino pela Universidade Paris VIII, em 1977. Concluiu o doutoramento em Média-Arte Digital, em 2016, na Universidade Aberta, já na reta final de uma carreira em que assinou mais de 50 exposições em nome próprio e participou em centenas de exposições coletivas. As cerimónias fúnebres do artista estão marcadas para domingo, entre as 14:30 e as 19:30, na Mortuária de Vila Nova de Cerveira, distrito de Viana do Castelo. Henrique Silva. Seguro recorda percurso artístico e \"legado que inspirou\" O Presidente da República lamentou hoje a morte do artista plástico e professor Henrique Silva, sócio fundador da Bienal Internacional de Arte de Cerveira, destacando o seu \"multifacetado percurso artístico\" e o \"legado que inspirou diversas gerações\". Lusa | 17:38 - 19/12/2026",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "RTVC",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "12 - 11 | El Chimbesque resiste ante el Rosario",
+   "enlace": "https://rtvc.es/chimbesque-rosario-lucha-canaria-18-diciembre-2026/",
+   "publicada": "2026-12-19T19:58+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "",
+   "texto": "Los dos equipos que marcaban el ritmo de la Liga Cabildos a principios de diciembre se miden este viernes en San Miguel de Abona, con directo en Canarias Play, YouTube Deportes y rtvc.es\nEl terrero Tomás González de San Miguel de Abona registró un lleno absoluto para vivir uno de los grandes encuentros de la temporada. El líder invicto, el Chimbesque, recibía al Rosario de Valle de Guerra, segundo clasificado, en una luchada con mucho más que dos puntos en juego.\nDesde las primeras agarradas quedó patente la igualdad entre ambos conjuntos. Cristian Rosa y Lamin Dien destacaron por el bando local, mientras que el Rosario encontró en sus hombres más experimentados la respuesta para mantenerse en la pelea. La igualdad fue creciendo hasta llegar a un emocionante empate a nueve.\nMarcador favorable\nEl conjunto vallero llegó incluso a ponerse por delante gracias a la aportación de Fabián Rocha, pero el Chimbesque reaccionó con Víctor Pimienta, que volvió a demostrar su calidad y consiguió situar el marcador en un favorable 11-10.\nTodo quedaba pendiente del esperado enfrentamiento entre los dos puntales, Eusebio Ledesma y Fabián Rocha. Ambos protagonizaron dos agarradas de enorme intensidad, con mucha igualdad, esfuerzo y tensión. Ninguno consiguió derribar a su rival y las amonestaciones terminaron siendo decisivas. Fabián necesitaba la victoria para forzar el empate, pero Eusebio supo administrar su ventaja y resistir hasta el final.\nLamin Dien\nCon las dos agarradas separadas, el triunfo se quedó en San Miguel por 12-11.\nUno de los grandes protagonistas de la noche fue Lamin Dien, que sumó cinco puntos para el Chimbesque y volvió a demostrar su enorme proyección.\nCon esta victoria, el conjunto chasnero mantiene su condición de invicto, alcanza los 30 puntos y amplía a seis su ventaja sobre el Rosario, consolidándose como líder de la competición.\nUna gran noche de lucha canaria, con el terrero lleno, emoción hasta el último segundo y dos equipos que demostraron por qué son los grandes protagonistas de la competición.\nPrevia al encuentro\nEl Chimbesque – Rosario de lucha canaria llegó este viernes 18 de diciembre con la cabeza de la Liga Cabildos en juego. La luchada comenzó a las 20:30 horas (hora canaria) en el Terrero Municipal de Lucha Tomás J. González Martín, en San Miguel de Abona (Tenerife), y la retransmisión arrancó a las 20:15.\nEs uno de los clásicos de los terreros tinerfeños. Chimbesque y Rosario Valle de Guerra coincidieron en tres finales consecutivas de la Liga CaixaBank. La pasada temporada se vieron las caras seis veces: el equipo chasnero ganó cinco y el Rosario una, la única derrota que sufrió el Chimbesque en todo el curso, en la ida de los cuartos del Torneo DISA Gobierno de Canarias.\nEsta temporada ya se han cruzado una vez. El 3 de octubre, en el terrero de Tasagaya (Güímar), la Supercopa de Tenerife terminó con empate a 12 y se decidió en la muerte súbita, donde se impuso el Chimbesque.\nCómo llegan Chimbesque y Rosario a esta luchada\nSegún la clasificación comentada en la retransmisión de RTVC del 4 de diciembre, el Chimbesque sumaba 24 puntos y el Rosario 21. Los dos se habían destacado en cabeza, con Campitos y Maxorata con 10 puntos y Antigua con 9.\nEl Rosario llegó a aquella cita tras ganar 12-8 al Antigua y se impuso después 9-12 en el Pancho Suárez ante el Campitos, en una remontada decidida en el último agarre entre Cristian Arbelo y Bamba. En esa luchada contó con el puntal Fabián Rocha, con el fichaje de Cristian Hernández y con el regreso de Mario Trujillo tras cerca de nueve meses de recuperación. Domingo Sánchez dirige al equipo de Valle de Guerra.\nEl Chimbesque defendía una temporada casi perfecta: conquistó el Campeonato de Canarias de Primera, la Liga, la Copa y la Supercopa de Tenerife. Su luchador Eusebio Ledesma fue distinguido en octubre como mejor deportista del año.\nLa Liga Cabildos reúne a siete equipos de Tenerife y Fuerteventura y se juega a doble vuelta, con 14 jornadas hasta el 15 y 16 de enero de 2027. Los cuatro primeros disputarán las semifinales (ida el 22 y 23 de enero, vuelta el 29 y 30) y la final de Primera Categoría está prevista el 19 y el 26 de febrero.\nDónde ver en directo la luchada Chimbesque – Rosario en directo\nLa luchada se pudo seguir en directo en Canarias Play, en el canal de YouTube Deportes de Televisión Canaria y en rtvc.es. La emisión comenzó a las 20:15 horas y la narración corrió a cargo de Willy Rodríguez.\nQuien prefiera la televisión podrá ver la lucha canaria en diferido el domingo 20 de diciembre, a las 18:00 horas, en el programa «Terrero y Gloria» de Televisión Canaria.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "L0rna dará un concierto gratis en Tenerife tras cancelar su show: “Estoy harta de que no me paguen”",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/l0rna-concierto-gratis-en-tenerife/",
+   "publicada": "2026-12-19T20:16+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "La cantante actuará este sábado tras pronunciarse sobre las críticas recibidas por su espectáculo en Gran Canaria",
+   "texto": "La cantante L0rna ofrecerá finalmente un concierto gratuito este sábado, 19 de diciembre, a las 23.00 horas, en la plaza del Cristo de La Laguna , según acaba de anunciar a través de sus redes sociales. La artista ha comunicado el cambio de ubicación después de anunciar la cancelación del espectáculo que tenía inicialmente previsto ofrecer en Tenerife por motivos que, según aseguró, eran completamente ajenos a su equipo. L0rna había lamentado verse obligada a tomar esta decisión y había expresado su malestar por determinadas situaciones profesionales. “Estoy harta de que no me paguen”, manifestó a través de sus redes sociales. Las críticas por su actuación en Gran Canaria El anuncio llega después de la polémica generada por su actuación de este viernes, 18 de diciembre, en Gran Canaria, donde ofreció un espectáculo de 30 minutos que algunos asistentes consideraron demasiado breve. Ante las quejas recibidas, la cantante explicó que había sido contratada para actuar durante ese tiempo y defendió haber cumplido con sus compromisos profesionales. “Yo no intento estafar a nadie porque son cosas que son completamente ajenas a mi equipo”, señaló la artista, quien aseguró que “cumplí mi trabajo”. Pese a la controversia, L0rna agradeció el cariño recibido por parte del público grancanario: “Me fui con el corazón lleno, Gran Canaria, ojalá nos veamos pronto”. Ver esta publicación en Instagram Una publicación compartida de MISS-UNDERST00D® (@l0rnasf) Finalmente, la cantante ofrecerá un concierto gratito para sus fans, a las 23.00 horas, en la plaza del Cristo de La Laguna.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Directo | Raphinha, de falta, amplía la distancia del Barça",
+   "enlace": "https://www.canarias7.es/deportes/futbol/liga-primera/directo-barcelona-real-sociedad-20261219204240-dirc.html",
+   "publicada": "2026-12-19T19:27+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "",
+   "texto": "En directo Jornada 17\nDirecto | Manda el Barça con doblete de Raphinha pero en inferioridad por la roja a Gerard Martín\nC. P. S.\nSe reanuda el partido.\nGerard Martín (Barcelona) ha visto tarjeta roja.\nDecisión del VAR: Se revoca la Tarjeta Roja Gerard Martín (Barcelona).\nGerard Martín (Barcelona) ha visto tarjeta amarilla por juego peligroso.\nEl juego está detenido debido a una lesión Jon Gorrotxategi (Real Sociedad).\nFalta de Gerard Martín (Barcelona).\nJon Gorrotxategi (Real Sociedad) ha recibido una falta en la zona defensiva.\nRemate rechazado de Fermín López (Barcelona) remate con la derecha desde fuera del área. Asistencia de Raphinha.\nCorner,Barcelona. Corner cometido por Takefusa Kubo.\nFalta de Pau Cubarsí (Barcelona).\nBeñat Turrientes (Real Sociedad) ha recibido una falta en la banda izquierda.\nRemate fallado por Karim Adeyemi (Barcelona) remate con la izquierda desde el centro del área.\nFalta de Jules Koundé (Barcelona).\nGonçalo Guedes (Real Sociedad) ha recibido una falta en la zona defensiva.\nRemate rechazado de Raphinha (Barcelona) remate con la derecha desde el centro del área. Asistencia de Gerard Martín.\nDani Olmo (Barcelona) ha recibido una falta en campo contrario.\nFalta de Jon Gorrotxategi (Real Sociedad).\nRemate fallado por Karim Adeyemi (Barcelona) remate con la derecha desde el centro del área.\nCorner,Barcelona. Corner cometido por Takefusa Kubo.\nRemate rechazado de Anthony Gordon (Barcelona) remate con la derecha desde el lado izquierdo del interior del área.\nRemate parado bajo palos a rás de suelo. Karim Adeyemi (Barcelona) remate con la derecha desde el centro del área. Asistencia de Raphinha.\nRemate fallado por Gonçalo Guedes (Real Sociedad) remate con la derecha desde la banda derecha.\nFalta de Karim Adeyemi (Barcelona).\nSe reanuda el partido.\nJon Gorrotxategi (Real Sociedad) ha recibido una falta en la zona defensiva.\nEl juego está detenido debido a una lesión Fermín López (Barcelona).\nFalta de Sergio Gómez (Real Sociedad).\nKarim Adeyemi (Barcelona) ha recibido una falta en la zona defensiva.\nRemate parado bajo palos a rás de suelo. Luka Sučić (Real Sociedad) remate con la izquierda desde el centro del área.\nFuera de juego, Real Sociedad. Sergio Gómez intentó un pase en profundidad pero Gonçalo Guedes estaba en posición de fuera de juego.\nMano de Dani Olmo (Barcelona).\nFalta de Pau Cubarsí (Barcelona).\nSergio Gómez (Real Sociedad) ha recibido una falta en la banda izquierda.\nFalta de Eric García (Barcelona).\nBeñat Turrientes (Real Sociedad) ha recibido una falta en la zona defensiva.\nRemate rechazado de Dani Olmo (Barcelona) remate con la derecha desde fuera del área.\nRodri (Barcelona) ha recibido una falta en la zona defensiva.\nFalta de Gonçalo Guedes (Real Sociedad).\nRemate fallado por Luka Sučić (Real Sociedad) remate con la izquierda desde fuera del área que se le va demasiado alto. Asistencia de Gonçalo Guedes.\nRemate fallado por Anthony Gordon (Barcelona) remate con la izquierda desde el lado izquierdo del interior del área.\nRemate fallado por Luka Sučić (Real Sociedad) remate con la izquierda desde fuera del área el balón se pierde por el lado derecho de la portería. Asistencia de Beñat Turrientes.\n¡Gooooool! Barcelona 2, Real Sociedad 0. Raphinha (Barcelona) marca de libre directo, remate con la izquierda.\nRaphinha (Barcelona) ha recibido una falta en la banda izquierda.\nFalta de Luka Sučić (Real Sociedad).\nRemate fallado por Karim Adeyemi (Barcelona) remate con la izquierda desde el lado derecho del interior del área que sale rozando el larguero. Asistencia de Pau Cubarsí.\n¡Gooooool! Barcelona 1, Real Sociedad 0. Raphinha (Barcelona) remate con la izquierda desde muy cerca.\nEmpieza primera parte.\nAlineaciones confirmadas por parte de ambos equipos, que saltan al campo para iniciar los ejercicios de calentamiento",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Alemania recuerda el atentado que en 2016 cambió la seguridad en Europa",
+   "enlace": "https://www.canarias7.es/internacional/europa/alemania-recuerda-atentado-2016-cambio-seguridad-europa-20261219212610-ntrc.html",
+   "publicada": "2026-12-19T19:26+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "Berlín recuerda diez años después la masacre causada por el conductor de un camión que arrolló y mató a 12 personas en un mercado navideño",
+   "texto": "Alemania recuerda el atentado que en 2016 cambió la seguridad en Europa\nBerlín recuerda diez años después la masacre causada por el conductor de un camión que arrolló y mató a 12 personas en un mercado navideño\nSobre el pasado del mercado navideño de Berlín sigue la cicatriz de Breitscheidplatz diez años después de aquel atentado. Eran las 20:02 horas del ... 19 de diciembre de 2016. El sonido de un camión articulado de 40 toneladas rompió la calma festiva en el corazón de esta ciudad alemana. A pocos metros de la Iglesia Memorial del Emperador Guillermo, en la plaza Breitscheidplatz, cientos de vecinos y turistas brindaban con vino caliente entre puestos de madera iluminados. De repente, el vehículo pesado irrumpió en la zona peatonal a unos 65 kilómetros por hora y recorrió cerca de 80 metros a través de la multitud y las casetas. Aquel atentado yihadista dejó un balance inicial de doce víctimas mortales: once personas arrolladas en el mercadillo y el conductor original del camión, el transportista polaco Lukasz Urban, que había sido asesinado previamente a tiros en la cabina.\nEl autor de la matanza, que fue abatido días después, figuraba en la lista de personas peligrosas\nEl suceso puso de relieve la falta de seguridad ante este tipo de violencia. Este sábado, Berlín se ha unido en un acto de de recuerdo. Antes, el canciller alemán, Friedrich Merz, aseguró que el Gobierno ha tomado medidas para impedir este tipo de acciones. La policía de la ciudad detuvo, precisamente durante esta jornada, a un joven de 23 años al que mantenía vigilado por su relaciones con el entorno islamista. «Los mercados navideños forman parte de nuestra cultura. Hacemos todo lo posible para que sigan siendo seguros», insistió Merz. «Diez años después, recordamos a todos aquellos que no regresaron a casa y a todos los que tienen que vivir con las consecuencias», añadió. Las campanas de la Gedächtniskirche repicaron ayer a las 20:02 para honrar la memoria de las víctimas mortales y para recordar a los casi 70 heridos. Uno de ellos falleció en 2021 y elevó la cifra de muertos a trece.\nAl volante de aquel camión se encontraba Anis Amri, un ciudadano tunecino de 24 años simpatizante del grupo terrorista Estado Islámico, organización que reivindicó la autoría del ataque. Amri había llegado a Alemania en julio de 2015 como solicitante de asilo tras permanecer cuatro años en una prisión italiana, donde, según relataron sus hermanos, experimentó un profundo proceso de radicalización. Después del atropello masivo, el terrorista aprovechó el caos inicial para abandonar el camión robado y huir a pie hacia un parque cercano.\nDurante cuatro días, las fuerzas de seguridad europeas desplegaron una operación de búsqueda a escala continental dentro del espacio Schengen tras hallar sus documentos y huellas dactilares en la cabina del vehículo. Fue detectado por las cámaras de una estación de Lyon, en Francia. La fuga concluyó durante la madrugada del 23 de diciembre en Sesto San Giovanni, un suburbio de Milán. Allí, Amri resultó abatido por dos agentes de la policía italiana en un control rutinario de identificación y tras un intercambio de disparos.\nLa investigación posterior destapó una cadena de negligencias institucionales que sacudió los cimientos de la seguridad interior alemana. Una comisión parlamentaria concluyó en 2021 que tanto la policía como los servicios de Inteligencia habían cometido errores críticos que facilitaron el atentado. Amri figuraba en los radares del Centro Conjunto de Lucha contra el Terrorismo y había estado bajo vigilancia de la Oficina de Investigación Criminal de Berlín como islamista peligroso. Sin embargo, las autoridades regionales decidieron suspender su seguimiento pocos meses antes del ataque, por lo que perdieron su rastro pese a sus conocidos vínculos con redes salafistas.\nBolardos y barreras físicas\nUna década después, los efectos del ataque de Breitscheidplatz se dejan ver en la arquitectura urbana y en las estrategias antiterroristas de muchas ciudades del continente europeo. Los mercadillos navideños y las plazas públicas se han protegido mediante la instalación permanente de bolardos de hormigón y barreras físicas contra la irrupción de vehículos. Como consecuencia de aquella masacre, Alemania endureció la vigilancia sobre individuos que son considerados amenazas activas, reforzó la cooperación entre estados federados y prohibió el acceso de perfiles radicalizados a eventos multitudinarios.\nLos familiares de los fallecidos criticaron con dureza en una carta abierta la frialdad institucional y la falta de apoyo inicial del Gobierno de la entonces canciller Angela Merkel. En las horas previas al acto conmemorativo de este décimo aniversario, Friedrich Merz y el presidente germano, Frank-Walter Steinmeier, subrayaron que la herida de 2016 sigue abierta en la memoria colectiva del país.\nEsa plaza de Berlín es la prueba. Una grieta de bronce rellena de una aleación dorada, como si fuera una cicatriz, atraviesa el pavimento de Breitscheidplatz con los nombres de las víctimas grabados en los escalones.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "La Fiscalía brasileña denuncia a Antony por supuestas agresiones a su exnovia",
+   "enlace": "https://www.canarias7.es/deportes/futbol/liga-primera/fiscalia-brasilena-denuncia-antony-supuestas-agresiones-exnovia-20261219211949-ntrc.html",
+   "publicada": "2026-12-19T19:19+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "La acusación incluye violencia física y psicológica contra la que fue su pareja entre 2021 y 2023, cuando era futbolista del Manchester United",
+   "texto": "La Fiscalía brasileña denuncia a Antony por supuestas agresiones a su exnovia\nLa acusación incluye violencia física y psicológica contra la que fue su pareja entre 2021 y 2023, cuando era futbolista del Manchester United\nAntony ha sido denunciado por la Fiscalía brasileña por supuestamente haber cometido violencia psicológica y dos agresiones contra la que fue su pareja entre 2021 ... y 2023, Gabriela Cavallin, según informaron este sábado algunos medios de Brasil.\nLa denuncia fue presentada por el Ministerio Público y, por el momento, está pendiente de análisis por parte de la sala de Violencia Doméstica y Familiar contra la Mujer del Tribunal de Justicia de Sao Paulo. La acusación exige al extremo del Betis el pago de una indemnización de 50.000 reales -unos 8.200 euros- a la víctima, según informó el medio de comunicación 'G1'.\nSegún expone la denuncia, la primera agresión ocurrió en enero de 2023 en un hotel de Manchester, Reino Unido, donde el entonces jugador del United agredió a su pareja con patadas, mordiscos y un cabezazo. Cavallin presentó fotografías que mostraban «heridas en el cabello y hematomas en el brazo» como resultado de esas supuestas agresiones.\nAsimismo, el 8 de mayo del mismo año, según la denuncia, durante una discusión en su casa de Manchester, el jugador brasileño arrancó por la fuerza una copa de las manos de su expareja, rompiendo el vidrio y causando lesiones a la mujer en una mano que, presuntamente, derivaron en una pérdida de movilidad en los dedos. Además, el documento de la Fiscalía relata episodios de violencia psicológica continuada entre 2021 y 2023.\nIndicios suficientes\nEn ese momento, el jugador brasileño quedó suspendido de sueldo y apartado tanto del United -su equipo por aquel entonces- como de la selección brasileña mientras se llevaba a cabo la investigación policial. Tras un primer análisis, las autoridades brasileñas cerraron la investigación un año más tarde, en 2024, sin presentar denuncia por la falta de pruebas contra Antony, que en todo momento defendió su inocencia ante las acusaciones.\nSin embargo, ahora la Fiscalía brasileña considera que hay indicios suficientes que apoyan la versión de la mujer, incluyendo «fotografías, informes médicos y declaraciones de testigos».",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Las protestas en Francia pierden fuerza aunque dejan 370 detenidos",
+   "enlace": "https://www.canarias7.es/internacional/europa/protestas-francia-pierden-fuerza-dejan-370-detenidos-20261219211457-ntrc.html",
+   "publicada": "2026-12-19T19:14+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "El despliegue de 70.000 policías y las prohibiciones de manifestarse en numerosas localidades marcan una jornada que confirma el declive de las manifestaciones por el coste de la vida",
+   "texto": "Las protestas en Francia pierden fuerza aunque dejan 370 detenidos\nEl despliegue de 70.000 policías y las prohibiciones de manifestarse en numerosas localidades marcan una jornada que confirma el declive de las manifestaciones por el coste de la vida\nEnric Bonet\nCorresponsal. París\nGrupos de internautas vinculados a las protestas de los últimos meses en Francia lo habían bautizado como «la Navidad del pueblo». Algunos de ellos se ... habían organizado en grupos secretos en Telegram o Signal para llevar a cabo numerosos destrozos como los que se habían producido el 17 de octubre. Finalmente, esas proclamas en las redes no se convirtieron en una realidad este sábado, bastante más tranquilo de lo esperado y en el que la mayoría de los franceses se dedicaron a sus compras navideñas.\nNoticias relacionadas\nHa sido un día de protestas marcado por el despliegue de 70.000 agentes de Policía, así como la prohibición de manifestarse en el centro de numerosas ciudades. Unas 73.000 personas (5.500 de ellas en París) se manifestaron en contra de la carestía de la vida y la precarización de los servicios públicos, según datos del Ministerio del Interior. De hecho, este nuevo sábado de manifestaciones —se trata del décimo consecutivo desde el 17 de octubre— confirmó el declive de las protestas juveniles que animaron (e incendiaron) las calles del país vecino a lo largo del otoño.\nAunque las últimas semanas ya se habían caracterizado por un claro retroceso en la movilización, las autoridades desplegaron un imponente dispositivo policial ante el miedo de que se produjeran destrozos de comercios durante el último fin de semana antes de Navidad. Pese a algunos intentos de pillajes en Marsella, los incidentes de este tipo fueron mucho menos numerosos que hace dos meses. Un total de 3.000 comercios se vieron afectados entonces por saqueos o escaparates rotos.\nMenos arrestos\nLa jornada se caracterizó por concentraciones de pocos miles de jóvenes en zonas donde las autoridades habían declarado ilegal cualquier tipo de manifestación. El Ministerio del Interior informó de 370 detenidos en el conjunto del territorio, 44 de ellos en París, según datos provisionales comunicados durante la tarde. Se trata de una cifra claramente inferior a los 2.400 del 17 de octubre. También indicó que los agentes habían realizado 7.000 controles en la capital. Algunos de los arrestos se debieron a la participación en protestas espontáneas, mientras que otros se produjeron por llevar objetos peligrosos, como martillos, fuegos artificiales o puños americanos.\nEn París, hubo algunos momentos de tensión en el barrio de Montmartre. De manera espontánea, y a través de las redes sociales, centenares de personas se habían reunido delante de la basílica del Sagrado Corazón. Primero, predominó un ambiente festivo con los manifestantes cantando al ritmo de la música de la Orquesta del Nuevo Mundo, cuya canción «Fanfarria y la revolución» se ha vuelto muy viral y ha sobrepasado las fronteras de Francia. Pero cuando esos manifestantes intentaron avanzar por las calles de ese barrio lleno de turistas, los antidisturbios cargaron contra ellos golpeándolos con porras. Una situación parecida se reprodujo cerca del canal de Saint-Martin o en la céntrica calle Rivoli.\nManifestaciones espontáneas\n«Las fuerzas de seguridad me detuvieron, me pusieron una multa de 135 euros y rompieron mi pancarta en la que denunciaba la elevada cifra de manifestantes que se han quedado tuertos —hasta 12, según un recuento del cirujano Laurent Thines— en los últimos meses», se quejaba Olivier Garret, de 56 años y funcionario del Ayuntamiento de París. Después de no haber podido concentrarse en la plaza de la República, este sindicalista de la CGT participó en una concentración estática en la única zona autorizada en la capital. Era una pequeña avenida, acordonada por numerosos furgones de antidisturbios y situada en la frontera entre París y Saint-Mandé. Los agentes controlaron las mochilas y bolsos de los pocos miles de manifestantes.\nComo sucedió en varias zonas de la capital, el clásico juego ratón y el gato se reprodujo en otras localidades, como Marsella, Lyon, Burdeos o Toulouse. Al igual que durante la segunda quincena de octubre, las autoridades habían prohibido las protestas en amplias zonas en el centro de las grandes ciudades. Miles de jóvenes, sin embargo, desafiaron esas prohibiciones. Los agentes lanzaron gases lacrimógenos e intervinieron rápidamente para evitar cualquier concentración.\nEn la localidad bretona de Rennes —reputada por ser una de las más contestatarias—, hubo un coche incendiado, varias vitrinas rotas y algunos enfrentamientos entre jóvenes y antidisturbios. Algunos manifestantes encapuchados se enfrentaron con los agentes y les devolvieron las granadas lacrimógenas en Marsella. El alcalde marsellés, el socialista Benoît Payan, denunció que «algunos individuos intentaron aprovecharse de la movilización para saquear algunos comercios». Existe el temor de que la situación empeore durante la noche en la segunda ciudad del país.\nPese al intento en las redes de reactivarlas, este sábado confirma el declive de las protestas. El Gobierno de Sébastien Lecornu respira aliviado y aún más teniendo en cuenta que esta jornada coincidió prácticamente con la aprobación definitiva el viernes de los presupuestos de 2027. Ese texto, adoptado gracias a la abstención de la ultraderechista Agrupación Nacional de Marine Le Pen, comporta unos recortes de 47.000 millones de euros, entre tijeretazos de partidas ministeriales y subidas de impuestos. A partir de ahora, todas las miradas están puestas en la campaña de las elecciones presidenciales francesas de la próxima primavera",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Muere un hombre en La Isleta tras sufrir una parada cardiorrespiratoria en la vía pública",
+   "enlace": "https://www.canarias7.es/sucesos/muere-hombre-isleta-tras-sufrir-parada-cardiorrespiratoria-20261219200145-nt.html",
+   "publicada": "2026-12-19T19:01+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "El 112 recibió la alerta sobre las 16.56 horas en la zona de Los Nidillos y los servicios sanitarios no pudieron reanimarlo",
+   "texto": "Muere un hombre en La Isleta tras sufrir una parada cardiorrespiratoria en la vía pública\nEl 112 recibió la alerta sobre las 16.56 horas en la zona de Los Nidillos y los servicios sanitarios no pudieron reanimarlo\nLas Palmas de Gran Canaria\nUn hombre de unos 70 años ha muerto este sábado en la zona de Los Nidillos, en La Isleta, en Las Palmas de Gran Canaria, ... después de sufrir una parada cardiorrespiratoria en la vía pública.\nEl 112 recibió la alerta sobre las 16.56 horas y trasladó inicialmente a este periódico que, aparentemente, se trataba de una muerte natural. Del mismo modo, fuentes de la Policía Nacional han confirmado a este periódico que el hombre sufrió una parada y que no pudo ser reanimado por los efectivos sanitarios que se desplazaron al lugar.\nUna ambulancia medicalizada del Servicio de Urgencias Canario (SUC) se desplazó hasta el lugar, donde también acudieron agentes de la Policía Nacional, que custodiaron el cuerpo.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Sorteo Bonoloto del sábado 19 de diciembre de 2026",
+   "enlace": "https://www.laprovincia.es/sociedad/2026/12/19/sorteo-bonoloto-sabado-19-diciembre-137677227.html",
+   "publicada": "2026-12-19T20:45+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "El resultado de la Bonoloto del sábado 19 de diciembre de 2026 es: 5, 8, 10, 14, 17 y 37, siendo el número complementario el 47 y el reintegro el 6. Si después de comprobar tu boleto no has tenido suerte, puedes volver a intentarlo el domingo 20 de diciembre, ya que Loterías y Apuestas del Estado también celebra el sorteo de la Bonoloto.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El partido Granca - Alega Cantabria en imágenes",
+   "enlace": "https://www.laprovincia.es/fotos/deportes/cbgrancanaria/2026/12/19/partido-granca-alega-cantabria-imagenes-137677146.html",
+   "publicada": "2026-12-19T20:42+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "Los claretianos juegan contra el quinto clasificado, liderado por el poderío ofensivo de Jenkins y Wintering. Su kriptonita está en el rebote: son el equipo que menos capturas promedia en el campeonato",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "La borrasca Diane interrumpe el tráfico ferroviario entre Madrid y Andalucía dos días después de reanudarse el servicio",
+   "enlace": "https://www.laprovincia.es/videos/economia/2026/12/19/borrasca-diane-interrumpe-trafico-ferroviario-madrid-andalucia-137676993.html",
+   "publicada": "2026-12-19T20:31+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "El mal tiempo y el viento no sólo está soplando con fuerza en la costa cantábrica, también en el interior, este y sur peninsular. La borrasca Diana ha interrumpido el tráfico entre Madrid y Andalucía dos días después de que se reanudara la conexión tras el accidente de Urda que obligó a suspenderla durante casi dos meses. Según han informado Adif y Renfe se debe a una avería en una catenaria en la provincia de Toledo causada por el fuerte viento. El servicio ferroviario en esa línea ha estado interrumpido durante varias horas esta tarde de sábado, pero ya se ha resuelto la incidencia y los tre",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Moya corre por Daida y recauda cerca de 2.500 euros para ayudar a su familia",
+   "enlace": "https://www.laprovincia.es/deportes-canarias/2026/12/19/moya-corre-daida-recauda-cerca-137676447.html",
+   "publicada": "2026-12-19T20:11+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "Las calles de la Villa de Moya se llenaron de corredores por una causa común: ayudar a Daida. La XIII Carrera Dulce Solidaria reunió a vecinos de todas las edades en una jornada que combinó deporte, convivencia y compromiso social. La tradicional cita navideña agotó todas sus plazas y logró recaudar 2.491 euros, que se destinarán íntegramente a la pequeña y a su familia.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El Villarreal gana a Osasuna y da un paso en la lucha por Europa",
+   "enlace": "https://www.laprovincia.es/deportes/2026/12/19/villarreal-gana-osasuna-sadar-137676562.html",
+   "publicada": "2026-12-19T20:08+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "El Villarreal venció a Osasuna en El Sadar (1-3) en un encuentro marcado por la eficacia visitante y la expulsión de Boyomo antes del descanso, y logró tres puntos que le permiten afianzarse en la lucha por los puestos europeos contra un rival que encajó la segunda derrota del curso en su estadio.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El Senado: ¿un 'echadero' de cargos políticos y puerta giratoria de los partidos?",
+   "enlace": "https://www.laprovincia.es/canarias/2026/12/19/senado-echadero-cargos-politicos-puerta-137676403.html",
+   "publicada": "2026-12-19T20:00+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "Ángel Víctor Torres pasará por el Senado durante apenas cinco meses antes de volver a la política canaria. El ministro en funciones de Política Territorial y Memoria Democrática ocupará el escaño autonómico de José Antonio Valbuena, que ha obtenido acta en el Congreso, hasta las elecciones canarias de mayo de 2027, a las que concurrirá como candidato socialista a la Presidencia del Gobierno regional. Su paso por la Cámara Alta vuelve a poner el foco en el uso que hacen los partidos de esta institución para dar continuidad a sus dirigentes cuando dejan otros cargos, pierden el poder o buscan un",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Un nuevo suresnes para el PSOE",
+   "enlace": "https://www.laprovincia.es/opinion/2026/12/19/nuevo-suresnes-psoe-137676368.html",
+   "publicada": "2026-12-19T19:59+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "En las elecciones de 29 de noviembre, una de las más participativas celebradas desde la Transición, el PP y Vox han obtenido una mayoría absoluta holgada. No nos engañemos, en gran medida, han sido un voto de castigo a Pedro Sánchez, un narcisista patológico con una ambición sin límites, a pesar de que ha utilizado masivamente a los poderes públicos, para realizar una campaña propagandística electoral fraudulenta sin precedentes en nuestra joven democracia. No ha guardado la neutralidad debida en el período electoral al aprobar en varios Consejos de Ministros decretos concediendo subvenciones ",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "¿Para cuándo el Museo Arqueológico de Gran Canaria?",
+   "enlace": "https://www.laprovincia.es/opinion/2026/12/19/museo-arqueologico-gran-canaria-137676209.html",
+   "publicada": "2026-12-19T19:56+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "El pasado jueves 17 de diciembre abría sus puertas a la curiosidad y al escrutinio ciudadanos el nuevo Museo de Bellas Artes de Gran Canaria (MUBEA). La víspera, con ocasión de su presentación previa a las instituciones y a los medios, la consejera de Cultura del Cabildo de Gran Canaria, Guacimara Medina Pérez, declaraba que con la inauguración de este espléndido equipamiento la isla saldaba “una deuda histórica” (LA PROVINCIA, 16-XII-2026). Y no puedo estar más de acuerdo con ella. Buena y larga vida, pues, al Mubea.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "La borrasca Diane interrumpe el tráfico ferroviario entre Madrid y Andalucía dos días después de reanudarse el servicio",
+   "enlace": "https://www.eldia.es/videos/economia/2026/12/19/borrasca-diane-interrumpe-trafico-ferroviario-madrid-andalucia-137676968.html",
+   "publicada": "2026-12-19T20:31+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "El mal tiempo y el viento no sólo está soplando con fuerza en la costa cantábrica, también en el interior, este y sur peninsular. La borrasca Diana ha interrumpido el tráfico entre Madrid y Andalucía dos días después de que se reanudara la conexión tras el accidente de Urda que obligó a suspenderla durante casi dos meses. Según han informado Adif y Renfe se debe a una avería en una catenaria en la provincia de Toledo causada por el fuerte viento. El servicio ferroviario en esa línea ha estado interrumpido durante varias horas esta tarde de sábado, pero ya se ha resuelto la incidencia y los tre",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Quevedo cierra su gira de conciertos improvisados por las islas no capitalinas con un show en El Hierro: \"Hoy se termina esta locura de los balcones\"",
+   "enlace": "https://www.eldia.es/el-hierro/2026/12/19/quevedo-cierra-gira-conciertos-improvisados-137671951.html",
+   "publicada": "2026-12-19T20:10+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "Horas antes de que Quevedo anunciara la localización de su concierto en El Hierro, decenas de seguidores ya se agolpaban delante de la oficina de Correos de Valverde, llamados por los movimientos inusuales de los trabajadores que hacían pensar que sería la ubicación elegida para su show improvisado, aunque no fue hasta media tarde cuando el artista canario confirmó su cita en la isla.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Quevedo durante su actuación en El Hierro",
+   "enlace": "https://www.eldia.es/videos/cultura/2026/12/19/quevedo-durante-actuacion-hierro-137676427.html",
+   "publicada": "2026-12-19T20:10+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "Quevedo durante su actuación en El Hierro con motivo de los conciertos gratuitos que ha ido ofreciendo en balcones de las islas no capitalinas.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El Villarreal gana a Osasuna y da un paso en la lucha por Europa",
+   "enlace": "https://www.eldia.es/deportes/2026/12/19/villarreal-gana-osasuna-sadar-137676546.html",
+   "publicada": "2026-12-19T20:08+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "El Villarreal venció a Osasuna en El Sadar (1-3) en un encuentro marcado por la eficacia visitante y la expulsión de Boyomo antes del descanso, y logró tres puntos que le permiten afianzarse en la lucha por los puestos europeos contra un rival que encajó la segunda derrota del curso en su estadio.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El Senado: ¿un 'echadero' de cargos políticos y puerta giratoria de los partidos?",
+   "enlace": "https://www.eldia.es/canarias/2026/12/19/senado-echadero-cargos-politicos-puerta-137676404.html",
+   "publicada": "2026-12-19T20:00+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "Ángel Víctor Torres pasará por el Senado durante apenas cinco meses antes de volver a la política canaria. El ministro en funciones de Política Territorial y Memoria Democrática ocupará el escaño autonómico de José Antonio Valbuena, que ha obtenido acta en el Congreso, hasta las elecciones canarias de mayo de 2027, a las que concurrirá como candidato socialista a la Presidencia del Gobierno regional. Su paso por la Cámara Alta vuelve a poner el foco en el uso que hacen los partidos de esta institución para dar continuidad a sus dirigentes cuando dejan otros cargos, pierden el poder o buscan un",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Ipurúa, primera parada del sueño copero del Costa Adeje",
+   "enlace": "https://www.eldia.es/deportes/ud-tenerife/2026/12/19/costa-adeje-tenerife-copa-de-la-reina-sd-eibar-octavos-de-final-137675377.html",
+   "publicada": "2026-12-19T20:00+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "Última cita de 2026 y primera batalla copera. El Costa Adeje Tenerife Egatesa se juega este domingo el billete para los cuartos de final de la Copa de la Reina en su visita al Eibar (12:00 horas), decimotercer clasificado de Liga F Moeve con 13 puntos, ocho menos que el conjunto blanquiazul, que suma 21.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "Diario de Fuerteventura",
+   "bloque": "Fuerteventura",
+   "bloque_principal": "Fuerteventura",
+   "titulo": "Rescatada en helicóptero una persona en apuros en el mar en la playa de Esquinzo",
+   "enlace": "https://www.diariodefuerteventura.com/noticia/rescatada-en-helic%C3%B3ptero-una-persona-en-apuros-en-el-mar-en-la-playa-de-esquinzo",
+   "publicada": "2026-12-19T19:16+00:00",
+   "vista": "2026-12-19T20:47+00:00",
+   "resumen": "",
+   "texto": "Rescatada en helicóptero una persona en apuros en el mar en la playa de Esquinzo\nOtra persona logró salir del agua por sus propios medios y ninguna de las dos precisó asistencia sanitaria\nEl helicóptero del Grupo de Emergencias y Salvamento (GES) del Gobierno de Canarias ha rescatado este sábado a una persona que se encontraba en apuros en el mar en la playa de Esquinzo, en el municipio majorero de La Oliva, mientras que otra ha conseguido salir del agua por sus propios medios.\nEl Centro Coordinador de Emergencias y Seguridad (CECOES) 112 recibió a las 16.34 horas de este sábado una alerta en la que se informaba de que dos personas se encontraban en dificultades en el mar, por lo que activó a los recursos de emergencia.\nLa dotación del helicóptero del GES rescató a uno de los afectados y lo evacuó hasta la orilla, mientras que el segundo logró salir del agua por sus propios medios, según ha informado el 112.\nBomberos municipales y socorristas del servicio de salvamento en playas SOS La Oliva atendieron en el lugar a las dos personas, ambas de nacionalidad alemana, que se encontraban en buen estado de salud y no precisaron asistencia sanitaria.\nEn el dispositivo también participaron agentes de la Policía Local de La Oliva, que se desplazaron hasta la playa y colaboraron en las labores de emergencia.\nLa Policía Local ha recordado la importancia de extremar las precauciones en el mar, respetar la señalización de las playas y evitar el baño cuando las condiciones marítimas sean adversas.",
+   "texto_estado": "descargado"
   }
  ]
 }
