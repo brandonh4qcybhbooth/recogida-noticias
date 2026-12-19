@@ -969,6 +969,327 @@
     }
    },
    "noticias_nuevas": 14
+  },
+  {
+   "hora": "2026-12-19T03:39+00:00",
+   "por_fuente": {
+    "Europa Press": 0,
+    "RTP": 0,
+    "Diário de Notícias": 0,
+    "BBC": 1,
+    "Al Jazeera": 4,
+    "DW": 1,
+    "NPR": 0,
+    "Euronews": 0,
+    "Politico Europe": 0,
+    "France 24": 0,
+    "EUobserver": 0,
+    "RTVE": 0,
+    "elDiario.es": 0,
+    "20minutos": 0,
+    "El Confidencial": 0,
+    "The Objective": 0,
+    "SIC Notícias": 0,
+    "CNN Portugal": 0,
+    "Notícias ao Minuto": 2,
+    "Renascença": 1,
+    "Canarias Ahora": 0,
+    "RTVC": 0,
+    "Diario de Avisos": 0,
+    "Canarias7": 0,
+    "La Provincia": 0,
+    "El Día": 0,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "Europa Press",
+     "error": "HTTPError: 403 Client Error: Forbidden!!! for url: https://www.europapress.es/rss/rss.aspx"
+    },
+    {
+     "fuente": "RTP",
+     "error": "ValueError: no se encontraron noticias en la portada"
+    },
+    {
+     "fuente": "Diário de Notícias",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.dn.pt/"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 22,
+     "repetidas": 21,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T01:58+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 21,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T03:28+00:00"
+    },
+    "DW": {
+     "leidas": 139,
+     "repetidas": 29,
+     "antiguas": 109,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T03:22+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T23:47+00:00"
+    },
+    "Euronews": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T20:35+00:00"
+    },
+    "Politico Europe": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T20:29+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T23:00+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 19,
+     "antiguas": 1,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T14:14+00:00"
+    },
+    "RTVE": {
+     "leidas": 58,
+     "repetidas": 40,
+     "antiguas": 15,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 109,
+     "repetidas": 98,
+     "antiguas": 11,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T21:27+00:00"
+    },
+    "20minutos": {
+     "leidas": 193,
+     "repetidas": 169,
+     "antiguas": 23,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T22:51+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 15,
+     "repetidas": 11,
+     "antiguas": 4,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T02:00+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T00:12+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T01:01+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T23:49+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 698,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T03:24+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 91,
+     "repetidas": 52,
+     "antiguas": 39,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T16:49+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 34,
+     "antiguas": 16,
+     "descartadas": 0,
+     "no_noticias": 10,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Diario de Avisos": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T00:01+00:00"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 93,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 7,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T23:06+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T23:53+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T01:23+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 55,
+     "repetidas": 19,
+     "antiguas": 36,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 54,
+     "repetidas": 17,
+     "antiguas": 36,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 0,
+     "antiguas": 20,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-16T18:13+00:00"
+    }
+   },
+   "noticias_nuevas": 9
   }
  ],
  "noticias": [
@@ -1666,6 +1987,114 @@
    "vista": "2026-12-19T02:38+00:00",
    "resumen": "\"A intervenção pretende criar zonas de maior precaução na circulação rodoviária, contribuindo para a redução da sinistralidade, do ruído e das emissões de gases com efeito de estufa associadas aos transportes\", diz a autarquia.",
    "texto": "Mobilidade\nPorto alarga rede de velocidade máxima de 30 quilómetros por hora a três zonas da cidade\n19 dez, 2026 - 01:23 • Lusa\n\"A intervenção pretende criar zonas de maior precaução na circulação rodoviária, contribuindo para a redução da sinistralidade, do ruído e das emissões de gases com efeito de estufa associadas aos transportes\", diz a autarquia.\nA Câmara do Porto anunciou na sexta-feira o alargamento da Rede 30, que limita a velocidade máxima de circulação a 30 quilómetros por hora, às zonas de Contumil, Costa Cabral e Outeiro, arrancando a sua implementação no sábado.\n\"A Rede 30, que estabelece o limite máximo de velocidade de 30 km/h nas zonas determinadas, volta a ser alargada. Este sábado, dia 19 de dezembro, a autarquia dá início à implementação de uma nova Zona 30 em Contumil, Costa Cabral e Outeiro, a poente e nascente do troço norte da Avenida Fernão Magalhães\", pode ler-se num comunicado enviado na sexta-feira às redações.\nAssim, a nova zona 30 \"ficará delimitada a sul pela VCI [Via de Cintura Interna], a norte pelas ruas Nau Vitória, Santa Justa, Igreja da Areosa e Henrique Sousa Reis, a poente pela [autoestrada] A3 e a nascente pelas ruas Conde de Castelo Melhor, Avelino Ribeiro, Amorim de Carvalho e Dr. Corino de Andrade\".\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\n\"A generalidade dos eixos viários classificados existentes no interior desta zona não serão abrangidos pela medida, mantendo os atuais limites de velocidade\", assegura ainda a autarquia liderada por Pedro Duarte (eleito pela coligação PSD/CDS-PP/IL).\nExplicador Renascença\nMultas vão deixar de ser em papel. Como vai funcionar o novo sistema?\nNo Explicador Renascença, esclarecemos o que é o n(...)\nOs trabalhos previstos nas artérias \"incluem alterações à sinalização vertical e horizontal, bem como a implementação de medidas de acalmia de tráfego\", entre as quais \"a colocação de almofadas redutoras de velocidade na Rua da Ajuda\".\n\"A intervenção pretende criar zonas de maior precaução na circulação rodoviária, contribuindo para a redução da sinistralidade, do ruído e das emissões de gases com efeito de estufa associadas aos transportes. O objetivo passa também por melhorar a qualidade da via pública e as condições de utilização do espaço urbano por residentes e visitantes\", justifica a autarquia.\nA expansão da Rede 30 está prevista no Plano de Mobilidade Urbana Sustentável (PMUS) e deverá inspirar a \"mudança de comportamentos, promovendo uma efetiva e generalizada acalmia de tráfego, maior segurança rodoviária e melhor fruição do espaço público pelos residentes e visitantes\", refere o vereador da Mobilidade e Transportes, Hugo Beirão Rodrigues, citado no comunicado da Câmara.\nO PMUS prevê a expansão da Rede 30 em 10 zonas diferentes da cidade, sendo esta a quarta a ser executada.\nAinda este mês foi criada uma Zona 30 em São Roque, abrangendo as ruas de Gama Barros, São Roque da Lameira, Chaves de Oliveira, Dâmaso Carreiro, Linha de Torres e a Estrada da Circunvalação.\nJá tinham sido implementadas zonas idênticas no Campo Alegre e na zona a norte da Avenida da Boavista.\nMultimédia\nRadiografia 2026: acontecimentos e personalidades do ano\nDa revolução da IA como possível ameaça existencia(...)\n- Noticiário das 2h\n- 19 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "How Tulum's 'barefoot-luxury' tourism boom went bust",
+   "enlace": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-19T01:58+00:00",
+   "vista": "2026-12-19T03:39+00:00",
+   "resumen": "Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.",
+   "texto": "How Tulum's 'barefoot-luxury' tourism boom went bust\n- Published\nThere have been no major hurricanes in Tulum lately, yet the phrase \"perfect storm\" comes up again and again when locals talk about the economic crisis gripping this resort town on Mexico's Caribbean coast.\nDuring the pandemic, tourism to the region exploded, driven by millennials looking for a different, more authentic Mexican vacation than the bright lights of Cancun. With its aqua-blue beaches and proximity to Maya ruins, the region provided the perfect Instagram backdrop.\nBut travel to Tulum has since plummeted, with air traffic being cut by nearly half after several airlines cancelled routes.\nResidents and travel experts blame the strong peso, a growing concern about organised crime and the prolific Sargassum - a seaweed that seasonally washes up on shores, turning the white sandy beaches into brown sludge. Environmentalists say that warming seas and ocean pollution has made the seaweed more abundant, and the season last longer, which has discouraged visitors.\nYet despite their financial worries, many locals seem hopeful about the soul-searching the economic downturn has forced on them.\n\"The crisis has been like a hurricane that came to sweep away the bad,\" says Miggie Nerey, an activist and estate agent.\nThe free-for-all of those boom years - encouraged in part by the local government's light-touch approach to restrictions during the pandemic - drew spending and private investors, with restaurants and luxury hotels in abundance.\nWhen tourism was at its peak, Tulum even developed its own style of architecture, featuring curved walls and roofs woven from vines. It was the physical expression of a movement that called itself \"primitive sophistication\" or \"barefoot luxury\". That kind of commodification of the area's rich natural and cultural resources has drawn much criticism from locals, who say the area became a haven for snobs.\n\"Two of the words most used to sell tourism in Tulum are 'eco' and 'Maya',\" Manuel Rodríguez, a veteran tour guide of Maya descent, told the BBC.\n\"But look closely and it's neither eco nor Maya.\"\nNow, many of those buildings are abandoned or for sale. Passenger numbers at Tulum's airport fell by a third in the first half of 2026 compared with the same period in 2025, according to Mexico's Federal Civil Aviation Agency. In June, the airport handled 45% fewer passengers than in June 2025.\nVisitors can still be seen in the run-up to the winter high season, but in smaller numbers.\nKarla Medel, who heads the Tulum branch of Mexico's national restaurant chamber, Canirac, estimates that the town now has around 800 restaurants, down from roughly 1,800 last year.\n\"I opened two or three other restaurants that have since closed,\" she says.\n\"If I had been smarter and known it was a bubble, I would have something much more stable now. We had the chance to save and be more cautious.\"\nThe twilight of the 'Tuluminati'\nFifty years ago, Tulum was a fishing village beside a walled Maya city on the seafront surrounded by rainforest. Vietnam War veterans arrived first, followed by European backpackers looking for an alternative kind of travel.\nAs the number of tourists increased, so did the number of the area's residents, who moved there to open businesses, wait tables and run hotels. Tulum became a municipality 18 years ago, and has grown at dizzying speed since. Between 2008 and 2023 the number of registered businesses tripled, and between 2020 and 2025 its population rose from 47,000 to almost 80,000, official figures show.\nRodríguez says Tulum's recent history is divided into \"BC and AC: before Covid and after Covid, because we went from eco-tourism to ego-tourism\".\nTo a destination known for rest, spiritual searching and nature - the pandemic added a culture of partying, luxury and exclusivity driven by social media and digital nomads which pushed up prices and gave Tulum an elitist image that many residents regret.\nMost hotels, particularly those on the beach, have to provide their own electricity, security, water and drainage, despite paying some of the highest property, sanitation and tourism taxes in the country. Rooms cost between $150 and $600 (£110-£450) a night, rising to $15,000 in private complexes.\nEmilio Heredia owns Papaya Playa Project, one of Tulum's pioneering hotels, and is seen by many as a forerunner of the movement known as the \"Tuluminati\". A computer specialist from Mexico City, he arrived in the 1990s, drawn by the Maya philosophy of natural, productive and spiritual balance.\n\"Anything that is successful and in limited supply will carry the stigma of being elitist,\" he said.\n\"There have been excesses and rather than being defensive, we have to correct course and accept that Tulum's capacity is limited.\"\nBut others say the tourism industry has exploited the area's culture, not honoured it.\nThe \"Tuluminati\" identity \"packages spirituality as something a person can attain by embodying a certain look and lifestyle\", says Sofia Vicente-Vidal, an anthropologist at the University of Oregon in the US. She published her doctoral thesis on nomadic work and spiritual seeking in Tulum this year.\nSome examples are the Maya Train, which runs around the Yucatan Peninsula connecting cities and archeological sites, and Jaguar Park, formerly Tulum National Park. Created by Andrés Manuel López Obrador's government in 2022, the then-president said it would, \"halt unchecked urban growth\" and protect the environment.\nBut the park's museum on the Maya contributed to deforestation, locals say.\n\"It stole our nature,\" says Pedro Carbajal, who is Maya. \"It was built on dunes, on mangroves. They poured concrete where there was none.\"\nRun by the armed forces, the park began charging an entry fee of 350 pesos (£13, $19) for Mexicans and 515 pesos for foreigners (£20, $28). The fee went viral as a symbol of how expensive Tulum had become. Many Mexicans concluded that the park had, in effect, been privatised.\nFour months ago, President of Mexico Claudia Sheinbaum visited the area, launched a campaign called Tulum Renace (Tulum Reborn) and cut the fees to 80 pesos (£3, $4) for Mexicans and 265 pesos (£10, $13) for foreigners.\n\"We are going to promote this marvellous place in a very big way,\" she said.\nAround the same time, Grupo Mundo Maya, the military-run company in charge of tourism in the region, announced 60 job cuts at the park. Its former director, Adolfo Héctor Tonatiuh Velasco Bernal, has defended the park's conservation role and denies that it is driven by profit.\nThose interviewed broadly agree that the tourism boom was not matched by public investment, leaving serious shortfalls in sewerage, water treatment and basic services.\nTulum stayed open during the pandemic because Mexico never closed its borders or required tests on entry, and Quintana Roo state declared tourism an essential industry just two months into the health emergency.\nAllegations of corruption followed, and in 2021 the federal health regulator stripped the Quintana Roo government of its health inspection powers. Federal prosecutors opened criminal investigations, but complaints of corruption have continued.\nBBC Mundo asked the municipal government for its response to these allegations and to the crisis, but received no reply.\n'Nature is cleansing itself'\nTulum is still, by any measure, a paradise: turquoise sea, white sand and a jungle so dense that at dusk the trees roar with the cries of thousands of grackle birds. Scattered through the jungle are cenotes: limestone sinkholes of startlingly clear water.\nSitting at the edge of a vast underground cenote, Carbajal explains that for the Maya like himself, these pools are sacred places, marking the entrance to the underworld.\nFor him, the economic downturn in Tulum is \"nature's revenge\".\n\"We overbuilt, we exploited the place to the limit and it reached a point where it was no longer sustainable. Nature is cleansing itself.\"\nTourists are gradually returning, and expectations for the peak season are huge. Some restaurants – eight of them recommended by the Michelin Guide – are starting to fill up. Electronic music parties are planned for New Year, though forecasts suggest sargassum could return in December, well outside its usual mid-year season.\nNerey, who leads the citizens' group Tulum Unido, is optimistic. \"I have hope that if we organise as citizens and get more actively involved, we can put enough pressure on, together with the authorities, to rescue this place,\" she says.\nCarbajal calls for a return to the roots. \"We have to start looking after our surroundings and be stricter about how we develop as a community – in construction, in hotels – and put safeguards in place so this doesn't keep happening,\" he says.\n\"Our ancestors handed this land down to us. They looked after it, and our duty is to keep protecting it.\"",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "UN to appoint caretaker leader after failing to pick new secretary-general",
+   "enlace": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general?traffic_source=rss",
+   "publicada": "2026-12-19T03:28+00:00",
+   "vista": "2026-12-19T03:39+00:00",
+   "resumen": "Diplomats say Catherine Pollard has been put forward as interim UN chief as Antonio Guterres's term ends on December 31.",
+   "texto": "UN to appoint caretaker leader after failing to pick new secretary-general\nDiplomats say Catherine Pollard has been put forward as interim UN chief as Antonio Guterres’s term ends on December 31.\nThe United Nations Security Council has resolved to name a caretaker to lead the organisation after failing to agree on a new secretary-general, according to diplomats.\nPanama’s ambassador, Eloy Alfaro de Alba, told reporters after a closed meeting that the 15 council members would consult their capitals over the weekend and meet again on Monday to try to formalise the choice. The 193-member General Assembly would then make the final decision.\nCatherine Pollard, a senior UN official from Guyana, has been put forward for the job, according to diplomats who spoke to The Associated Press and Reuters news agencies on condition of anonymity.\nThe caretaker would initially serve for two months, and the term could be extended while the search for a permanent leader continues, Alfaro de Alba said, without mentioning any names.\nThe interim leader would oversee the UN bureaucracy but would not be expected to make appointments or take diplomatic initiatives.\nAntonio Guterres’s 10-year term as secretary-general ends on December 31.\nPollard, 66, joined the UN in 1989. She is a trained accountant and currently serves as under-secretary-general for management strategy, policy and compliance, a post Guterres gave her in 2019.\nHer career has focused on budgets and finance rather than peace and security. UN insiders describe her as a straight-talking administrator who has helped the organisation cope with a severe cash shortage.\nUnprecedented deadlock\nThe council has failed in 11 votes since July to pick a successor to Guterres. None of the seven candidates won the backing of all five permanent members – the United Kingdom, China, France, Russia and the United States – each of which holds a veto.\nCosta Rica’s Rebeca Grynspan, who leads the UN trade agency, topped almost every informal poll. The US and Russia could veto her bid. Lana Nusseibeh of the United Arab Emirates came second in Wednesday’s final poll.\nBy tradition, the job rotates by region, and Latin America is next. There is also pressure to choose a woman.\nIt is the first time the council has failed to choose a secretary-general since 1961. After Dag Hammarskjold died in a plane crash that year, the General Assembly named U Thant as acting secretary-general for the rest of the term and later appointed him as secretary-general.\nThe UN Charter does not detail the process for filling a vacancy.\nThe appointment would cap a difficult year for the UN, which has been sidelined from peacemaking efforts in Iran and Ukraine and faces severe budget cuts from major donors, including the US.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Bolivian teachers clash with police at rally against education reforms",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bolivian-teachers-clash-with-police-at-rally-against-education-reforms?traffic_source=rss",
+   "publicada": "2026-12-19T03:16+00:00",
+   "vista": "2026-12-19T03:39+00:00",
+   "resumen": "Rural and urban teachers faced tear gas as they protested against reforms to decentralise education in Bolivia.",
+   "texto": "Bolivian teachers clash with police at rally against education reforms\nNewsFeed\nBolivian teachers clash with police at rally against education reforms\nRural and urban teachers faced tear gas as they protested against reforms that would weaken controls over Bolivia’s technical and professional training schools. A 6-month state of emergency had ended one day earlier, first implemented after mass protests led to fuel shortages.\nPublished On 19 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Secret burial sites found in Mexico amid outcry over missing",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/19/secret-burial-sites-found-in-mexico-amid-outcry-over-missing?traffic_source=rss",
+   "publicada": "2026-12-19T03:06+00:00",
+   "vista": "2026-12-19T03:39+00:00",
+   "resumen": "Mexican authorities and relatives of missing people have located at least 10 burial sites in northern Mexico.",
+   "texto": "Secret burial sites found in Mexico amid outcry over missing\nNewsFeed\nSecret burial sites found in Mexico amid outcry over missing\nMexican authorities and relatives of missing people have located at least 10 burial sites in northern Mexico. The discoveries come amid a nationwide crisis in which around 130,000 people have disappeared over the past 20 years, according to advocates.\nPublished On 19 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Philippines’ ex-VP Duterte accepts removal, asks followers not to protest",
+   "enlace": "https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest?traffic_source=rss",
+   "publicada": "2026-12-19T02:44+00:00",
+   "vista": "2026-12-19T03:39+00:00",
+   "resumen": "Sara Duterte also claims her impeachment trial was rigged and says she will wait until next year to decide what to do.",
+   "texto": "Philippines’ ex-VP Duterte accepts removal, asks followers not to protest\nSara Duterte also claims her impeachment trial was rigged and says she will wait until next year to decide what to do.\nFormer Philippine Vice President Sara Duterte has vowed to comply with a court’s impeachment ruling that removed her from office and asked her followers not to stage protests.\nShe also claimed, however, that the vice presidency was stolen from her as part of a political campaign against her and would wait until the new year for her lawyers’ recommendations on what to do next.\nDuterte spoke for the first time to reporters in her southern home city of Davao on Friday, a day after the Philippine Senate, acting as an impeachment court, found her guilty of amassing unexplained wealth.\nShe was removed from office and permanently banned from any government position, becoming the most senior official to lose her post by impeachment in Philippine history.\nAsked what her plans were, the 48-year-old lawyer and daughter of former President Rodrigo Duterte said she would focus on fighting political corruption.\n“I’m like all of you now. I am a private citizen fighting politicians,” Duterte told reporters after attending Mass in a Catholic church in Davao, a political stronghold of her family.\nIn response to a reporter’s question, she said she would not “encourage the people to protest … because it will be damaging to the country if trouble erupts just because of the impeachment verdict”.\nDuterte has also “not closed the door” on challenging the ruling before the Supreme Court, said Al Jazeera’s Barnaby Lo, reporting from Manila.\nThe fact that she was removed with votes from 15 senators, Duterte claimed, was proof that the trial was rigged.\n“Senators changed the threshold for conviction from 16 to 14, or two-thirds of participating senators, midway through the proceedings,” said Lo.\nThe verdict dashes Duterte’s announced plan to run for president in 2028, when incumbent Ferdinand Marcos Jr’s term ends. She had been considered a frontrunner to replace Marcos, her running mate in the 2022 election, before their alliance fell apart and turned into a bitter rivalry between two of the country’s most influential political clans.\nThe House of Representatives, which is dominated by Marcos’s allies, impeached Duterte in May on charges of unexplained wealth, misuse of confidential state funds, bribery and a public threat to have the president, his wife and a former House speaker assassinated if she herself were killed.\nProsecutors dropped three of the four impeachment charges in October, saying the remaining allegation of unexplained wealth was enough to convict her.\nDuterte has denied any wrongdoing.\nShe and her father still command formidable public support despite Rodrigo Duterte’s arrest last year and handover to the International Criminal Court, which has put him on trial in The Hague for alleged crimes against humanity over his deadly anti-drug crackdown while in office.\nPolitical veterans say the Dutertes could even return to power unless their opponents unite behind a single candidate.\nSara Duterte’s conviction has shifted attention to her younger brother, Sebastian “Baste” Duterte, the current mayor of Davao, as a potential presidential contender.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "DW",
+   "bloque": "Internacional / Europa",
+   "bloque_principal": "Internacional",
+   "titulo": "NYC subway killing: Jacky Liang's family demands tougher juvenile laws",
+   "enlace": "https://www.dw.com/en/nyc-subway-killing-jacky-liang-s-family-demands-tougher-juvenile-laws/a-80265465?maca=en-rss-en-all-1573-rdf",
+   "publicada": "2026-12-19T03:22+00:00",
+   "vista": "2026-12-19T03:39+00:00",
+   "resumen": "Hundreds of mourners, including New York Mayor Zohran Mamdani, attended the funeral of Chinese immigrant Jacky Liang, who died from injuries sustained during a brutal attack by teenagers on a subway platform.",
+   "texto": "NYC subway killing: Jacky Liang's family demands tougher juvenile laws\nDecember 19, 2026\nHundreds of mourners gathered on Friday for the funeral of Liang Jiecai, known as \"Jacky,\" who died after being fatally beaten by teenagers on a subway platform in New York City.\nAmong those present were New York City Mayor Zohran Mamdani and New York Governor Kathy Hochul.\nLiang, a 42-year-old cook, was involved in an altercation instigated by a trio of teenagers on a Brooklyn subway train on the evening of November 25 while returning home from work. Video footage showed him being punched and kicked on a subway platform.\nHe died on December 4.\nThe Chinese citizen, who came to the United States in 2022, is survived by his wife and an 11-year-old son.\nCalls to change juvenile violence laws\nThe killing triggered protests and renewed calls for tougher juvenile sentencing laws, improved public safety and greater protection against anti-Asian violence.\nAt the funeral, Liang's family called for legal reforms, stressing they were seeking justice rather than revenge.\n\"Today we are standing right here not because of hatred but because of love,\" said Liang's cousin Jiming Wu, as lines of mourners gathered at the funeral home near Liang's home in Brooklyn.\n\"We're going to ask that the laws regarding juvenile violence must be changed,\" Liang family lawyer Hugh Mo said, as mourners chanted \"Change the law.\"\nMamdani paid tribute to Liang's dedication to New York, lamenting that his \"devotion to New York was repaid with such cruelty.\"\nHochul pledged measures to improve subway safety, including increased police presence and surveillance cameras on trains.\nOne suspect pleads not guilty\nA 17-year-old suspect, charged with second-degree murder and manslaughter, has pleaded not guilty and is being tried as an adult. Two other suspects, aged 13 and 15, are being prosecuted in family court.\nThe 15-year-old girl was released by a judge in Brooklyn on Thursday pending trial.\nThe girl's mother told reporters: \"She isn't a murderer. She didn't touch nobody.\"\nThe younger boy, who was 12 at the time of the attack, could initially face 18 months in detention if convicted, although authorities can seek an extension.\nUS President Donald Trump has condemned the suspects, particularly the younger boy.\nLiang's killing has drawn widespread condemnation, with rallies held in several cities, including Los Angeles and London.\nMembers of New York's Asian American community have also called for sustained action against violence and discrimination.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Roménia condena ataques e menciona \"ameaça russa\" a navios",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3102303/romenia-condena-ataques-e-menciona-ameaca-russa-a-navios#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-19T03:24+00:00",
+   "vista": "2026-12-19T03:39+00:00",
+   "resumen": "",
+   "texto": "O Ministério dos Negócios Estrangeiros da Roménia condenou na sexta-feira os ataques com drones contra três navios comerciais nas suas águas territoriais e afirmou que as ações desestabilizadoras da Federação Russa têm \"consequências diretas para a segurança da Roménia\". \"Os ataques de hoje, os incidentes prévios com drones e as tentativas de sabotagem frustradas pelas autoridades romenas mostram a dimensão dos riscos que enfrentamos\", segundo um comunicado do Ministério. \"Estamos em contacto permanente com os nossos aliados da NATO e os nossos parceiros europeus\", acrescentou-se no texto. O secretário de Estado do Interior, Raed Arafat, confirmou em conferência de imprensa que drones atacaram o petroleiro Oris Sofi, com bandeira do Panamá, e os navios GMA Sultan, com bandeira do Togo, e Queen B II, com bandeira do Chipre, nas proximidades de Sulina, um porto romeno, onde um dos canais navegáveis do Danúbio desagua no Mar Negro. A Roménia mobilizou seis aviões de combate para \"proteger o espaço aéreo romeno\" durante o dia, especificou o Ministério. Nos últimos dois meses, drones aéreos e navais atingiram 15 navios mercantes frente às costas da Roménia e Bulgária, nos quais pelo menos 40 marinheiros morreram ou desapareceram. Leia Também: Roménia e Bulgária reforçam cooperação militar após ataques no mar Negro",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Tribunal impede Trump de usar Guantánamo para detenção de migrantes",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3102302/tribunal-impede-trump-de-usar-guantanamo-para-detencao-de-migrantes#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-19T03:19+00:00",
+   "vista": "2026-12-19T03:39+00:00",
+   "resumen": "",
+   "texto": "Uma juíza norte-americana considerou na sexta-feira que o Governo de Donald Trump não pode deter migrantes a aguardar expulsão na base militar de Guantánamo. A juíza Sparkle Sooknanan considerou que a legislação federal não confere ao Departamento de Segurança Interna autoridade para utilizar instalações no estrangeiro como centros de detenção de imigrantes. \"No que diz respeito à criação de locais de detenção de caráter geral, o Congresso conferiu uma autoridade que termina na fronteira dos Estados Unidos\", escreveu a magistrada. Os Estados Unidos começaram a utilizar parte da base de Guantánamo para deter suspeitos de terrorismo após os atentados de 11 de setembro de 2001. Desde então, organizações de defesa dos direitos humanos têm exigido o encerramento do centro de detenção, devido a denúncias de tortura e outras violações dos direitos humanos. No âmbito do endurecimento da política de imigração, Donald Trump anunciou, em janeiro de 2025, que pretendia utilizar um centro de detenção em Guantánamo para acolher dezenas de milhares dos \"piores estrangeiros criminosos\". No entanto, o projeto não atingiu a dimensão pretendida. Desde então, centenas de estrangeiros foram detidos na base, frequentemente designada por \"Gitmo\", antes de serem transferidos para centros de detenção nos Estados Unidos ou enviados para outros países. A juíza salientou que, entre 04 de junho de 2025 e 02 de fevereiro de 2026, o Governo norte-americano enviou 227 estrangeiros para detenção em Guantánamo. O processo judicial foi apresentado por dois cidadãos nicaraguenses que foram detidos na base depois de terem recebido ordens de expulsão dos Estados Unidos. No entanto, o tribunal autorizou que o processo avançasse como uma ação coletiva, permitindo que os dois queixosos representassem outros migrantes inicialmente detidos em território norte-americano que estejam ou venham a estar detidos em Guantánamo. A União Americana pelas Liberdades Civis (ACLU) e outras organizações de defesa dos direitos humanos têm argumentado que a transferência de migrantes para Guantánamo é ilegal. Por seu lado, o Governo de Trump sustenta que dispõe de amplos poderes para manter na base estrangeiros com ordens definitivas de expulsão. O executivo argumentou que a Lei de Imigração e Nacionalidade concede ao poder executivo autoridade para administrar centros de detenção em qualquer local fora dos Estados Unidos destinados a pessoas que receberam ordens de expulsão. \"Os réus estão errados\", afirmou a juíza, acrescentando que \"o tribunal deve declarar ilegal e anular a nova política dos réus de utilizar Guantánamo para deter estrangeiros que receberam ordens de expulsão\". Sooknanan reconheceu que o Congresso concedeu ao poder executivo uma margem de discricionariedade ao abrigo da legislação sobre imigração. \"Mas essa discricionariedade não é ilimitada e o tribunal deve cumprir a sua obrigação constitucional, quando necessário, para garantir o respeito pela lei\", sublinhou. O conselheiro jurídico do Departamento de Segurança Interna, James Percival, acusou a magistrada de ativismo judicial. \"Na primeira página da sua decisão, que procura pôr fim à detenção de imigrantes pelo ICE em Guantánamo, a juíza Sparkle Sooknanan acusa o Governo dos Estados Unidos, sem apresentar quaisquer provas, de 'tortura e outras violações dos direitos humanos'\", escreveu Percival na rede social X. \"Para quem tiver dúvidas sobre se as restantes 79 páginas refletem uma análise judicial cuidadosa ou um ativismo irresponsável\", acrescentou. Entretanto My Khanh Ngo, advogada principal da ACLU, indicou que a \"decisão de hoje representa uma grande vitória para os direitos dos imigrantes e para o Estado de direito\". \"O Governo de Trump não tem autoridade para deter pessoas fora dos Estados Unidos, muito menos numa prisão de má reputação, onde ficam praticamente isoladas do resto do mundo e privadas de contacto com assistência jurídica\", acrescentou. Na base de Guantánamo permanecem também detidas 15 pessoas relacionadas com acusações de terrorismo, incluindo o alegado principal responsável pelo planeamento dos atentados de 11 de setembro de 2001. Leia Também: Supremo Tribunal dos EUA analisa proibição por Trump de pedidos de asilo",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Militar condenado por fraude após ganhar 400 mil dólares ao apostar na queda de Maduro",
+   "enlace": "https://rr.pt/noticia/mundo/2026/12/19/militar-condenado-por-fraude-apos-ganhar-400-mil-dolares-ao-apostar-na-queda-de-maduro/498186/?utm_medium=rss",
+   "publicada": "2026-12-19T02:31+00:00",
+   "vista": "2026-12-19T03:39+00:00",
+   "resumen": "Apesar de ter sido absolvido de outras quatro acusações, Van Dyke pode enfrentar uma pena de até 20 anos de prisão por utilização indevida de informação privilegiada.",
+   "texto": "Estados Unidos\nMilitar condenado por fraude após ganhar 400 mil dólares ao apostar na queda de Maduro\n19 dez, 2026 - 02:31\nApesar de ter sido absolvido de outras quatro acusações, Van Dyke pode enfrentar uma pena de até 20 anos de prisão por utilização indevida de informação privilegiada.\nPouco mais de uma semana depois do início do julgamento, um militar norte-americano foi condenado por fraude eletrónica na sexta-feira após ganhar uma aposta sobre quando iria cair o regime do antigo Presidente da Venezuela, Nicolás Maduro.\nEnquanto participava no planeamento e execução da operação de janeiro deste ano em Caracas, Gannon Ken Van Dyke utilizou, a seu favor, informação privilegiada para lucrar mais de 400 mil dólares (cerca de 360 mil dólares) no Polymarket.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\nO militar, de 38 anos, voltou a insistir na sexta-feira que é inocente de todas as acusações, já que pensava estar a \"apostar dentro da lei\" como defendeu no início da semana, avançou a CNN Internacional.\nPorém, foi absolvido de outras quatro acusações: apropriação de informação governamental não pública, utilização ilegal de informação confidencial do Governo para benefício pessoal, fraude no mercado de matérias-primas e realização de uma transação monetária com bens provenientes de atividades ilícitas.\nMultimédia\nRadiografia 2026: acontecimentos e personalidades do ano\nDa revolução da IA como possível ameaça existencia(...)\n\"A decisão do júri de hoje deixa claro que os funcionários públicos que utilizem indevidamente informações sensíveis e classificadas para benefício pessoal serão responsabilizados criminalmente\", afirmou o procurador-adjunto Sean Buckley após o veredicto.\nJá o procurador Nicholas Chiuchiolo sabia que este era mais um \"segredo da nação\": \"O arguido sabia que a informação em causa neste processo era classificada e que não podia utilizar informação classificada para qualquer finalidade que não fosse a missão.\"\nEm reação, o próprio mercado de previsões Polymarket condenou a ação do militar.\n\"A Polymarket está totalmente empenhada em proteger a integridade dos seus mercados. Esta conduta violou os nossos termos de utilização e continuaremos a fazer cumprir as nossas regras, remetendo transações suspeitas para o Departamento de Justiça, sempre que tal se justifique\", alertou.\nSegundo os procuradores do Ministério Público Federal de Manhattan, Van Dyke fez apostas no valor de 33 mil dólares (cerca de 30 mil dólares) na plataforma de mercados de previsão Polymarket, entre 27 de Dezembro de 2025 e 2 de Janeiro de 2026.\nO militar apostou que Maduro deixaria em breve o poder e que as forças norte-americanas entrariam brevemente na Venezuela.\nDezenas de milhares de milhões de dólares circulam anualmente em plataformas como a Polymarket ou a Kalshi, e as suspeitas de manipulação e uso de informação privilegiada têm-se multiplicado.\nNo caso do militar processado em Nova Iorque, a própria Polymarket acionou a justiça após identificar o apostador.\n- Noticiário das 3h\n- 19 dez, 2026",
    "texto_estado": "descargado"
   }
  ]
