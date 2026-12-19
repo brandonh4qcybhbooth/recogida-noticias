@@ -322,6 +322,327 @@
     }
    },
    "noticias_nuevas": 33
+  },
+  {
+   "hora": "2026-12-19T01:37+00:00",
+   "por_fuente": {
+    "Europa Press": 0,
+    "RTP": 0,
+    "Diário de Notícias": 0,
+    "BBC": 0,
+    "Al Jazeera": 5,
+    "DW": 0,
+    "NPR": 0,
+    "Euronews": 0,
+    "Politico Europe": 0,
+    "France 24": 1,
+    "EUobserver": 0,
+    "RTVE": 0,
+    "elDiario.es": 0,
+    "20minutos": 0,
+    "El Confidencial": 0,
+    "The Objective": 0,
+    "SIC Notícias": 1,
+    "CNN Portugal": 0,
+    "Notícias ao Minuto": 0,
+    "Renascença": 3,
+    "Canarias Ahora": 0,
+    "RTVC": 0,
+    "Diario de Avisos": 0,
+    "Canarias7": 0,
+    "La Provincia": 0,
+    "El Día": 1,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "Europa Press",
+     "error": "HTTPError: 403 Client Error: Forbidden!!! for url: https://www.europapress.es/rss/rss.aspx"
+    },
+    {
+     "fuente": "RTP",
+     "error": "ValueError: no se encontraron noticias en la portada"
+    },
+    {
+     "fuente": "Diário de Notícias",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.dn.pt/"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 22,
+     "repetidas": 22,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T00:33+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T01:34+00:00"
+    },
+    "DW": {
+     "leidas": 139,
+     "repetidas": 30,
+     "antiguas": 109,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T00:08+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T23:47+00:00"
+    },
+    "Euronews": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T20:35+00:00"
+    },
+    "Politico Europe": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T20:29+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 23,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T23:00+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 19,
+     "antiguas": 1,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T14:14+00:00"
+    },
+    "RTVE": {
+     "leidas": 58,
+     "repetidas": 40,
+     "antiguas": 15,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 109,
+     "repetidas": 98,
+     "antiguas": 11,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T21:27+00:00"
+    },
+    "20minutos": {
+     "leidas": 193,
+     "repetidas": 169,
+     "antiguas": 23,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T22:51+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 15,
+     "repetidas": 11,
+     "antiguas": 4,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T21:01+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T00:12+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 9,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T01:01+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T23:49+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 700,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T22:30+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 22,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 91,
+     "repetidas": 52,
+     "antiguas": 39,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T16:49+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 34,
+     "antiguas": 16,
+     "descartadas": 0,
+     "no_noticias": 10,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Diario de Avisos": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T00:01+00:00"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 93,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 7,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T23:06+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T23:53+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 17,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T01:23+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 55,
+     "repetidas": 19,
+     "antiguas": 36,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 54,
+     "repetidas": 17,
+     "antiguas": 36,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 0,
+     "antiguas": 20,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-16T18:13+00:00"
+    }
+   },
+   "noticias_nuevas": 11
   }
  ],
  "noticias": [
@@ -718,6 +1039,138 @@
    "publicada": "2026-12-18T23:53+00:00",
    "vista": "2026-12-19T00:36+00:00",
    "resumen": "Un varón de 19 años y una joven de 18 años han fallecido después de que el coche en el que viajaban haya chocado contra un árbol. Ambos, conductor y copiloto respectivamente, han fallecido en el momento de la colisión, que se ha producido en el kilómetro 4 de la carretera MA-5040 que une Porreres con Campos en la isla de Mallorca.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Belgian inmates stage prison break worthy of cinema",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/19/belgian-inmates-stage-prison-break-worthy-of-cinema?traffic_source=rss",
+   "publicada": "2026-12-19T01:34+00:00",
+   "vista": "2026-12-19T01:37+00:00",
+   "resumen": "Two prisoners escaped from Mons prison in Belgium after cutting through their cell bars.",
+   "texto": "Belgian inmates stage prison break worthy of cinema\nNewsFeed\nBelgian inmates stage prison break worthy of cinema\nTwo prisoners escaped from Mons prison in Belgium after cutting through their cell bars and using bedsheets to climb over the prison wall. Police have launched a search for the fugitives, an Albanian national and a French national.\nPublished On 19 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Death toll from mudslide in Peruvian Andes rises to 21",
+   "enlace": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss",
+   "publicada": "2026-12-19T01:08+00:00",
+   "vista": "2026-12-19T01:37+00:00",
+   "resumen": "Rescue teams are searching for 11 people still missing after a torrent of mud and rock swept through Huancavelica.",
+   "texto": "Death toll from mudslide in Peruvian Andes rises to 21\nRescue teams are searching for 11 people still missing after a torrent of mud and rock swept through Huancavelica.\nThe death toll from a mudslide in the Peruvian Andes has climbed to 21, according to local authorities.\n“The number of bodies recovered is now 21,” Deputy Defence Minister Edwin Zegarra said on Friday, adding that 11 people remained listed as missing.\n“We will keep searching until we find all the bodies,” he told reporters.\nAbout 40 houses were destroyed, and 48 more were damaged in the torrent of mud and rocks that swept through the city of Huancavelica in the Ascension district on Wednesday night, officials said.\nThe mudslide occurred after a water channel, fed by a small stream, broke following several days of heavy rains and hailstorms.\nRescue efforts were hampered by unstable terrain and poor visibility.\nSome 350 people have been relocated to shelters set up inside schools in Huancavelica, Zegarra said.\nPolice officers, firefighters and civil defence workers used shovels, pickaxes, tractors and excavators to clear debris, and dogs to search for the missing, images shared by the local government on Facebook showed.\nPresident Keiko Fujimori expressed her condolences to the relatives of the victims in a post on X on Thursday.\nShe said emergency teams had been mobilised to help the affected families, care for the injured and search for the missing. More than 300 police officers took part, and an armed forces urban search and rescue team gave assistance, she added.\nA 2018 technical report from the Geological, Mining and Metallurgical Institute had warned of a very high risk of landslides and ground movements in the area where the mudslide occurred.\n“It appears to have been caused by the accumulation of rainwater in springs at higher elevations, which caused erosion and then saturated the ground,” Huancavelica’s regional governor, Leoncio Huayllani, told the state-run Andina news agency.\nPeru is under a nationwide state of emergency to address the effects of the El Nino weather phenomenon.\nHeavy rains have also been causing flooding recently in Peru’s north, blamed in part on El Nino.\nAuthorities have not said whether El Nino contributed to the recent rains in Huancavelica, where the rainy season usually runs from November to April.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Trump threatens to pull US troops in meeting with South Korean leader",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
+   "publicada": "2026-12-19T00:52+00:00",
+   "vista": "2026-12-19T01:37+00:00",
+   "resumen": "Trump threatens to pull US troops in meeting with South Korean leader",
+   "texto": "Trump threatens to pull US troops in meeting with South Korean leader\nNewsFeed\nTrump threatens to pull US troops in meeting with South Korean leader\nAt Mar-a-Lago on Friday, President Donald Trump told visiting South Korean leader Lee Jae Myung the US would withdraw its troops unless Seoul cuts the trade deficit. There are nearly 30,000 American troops stationed in South Korea bolstering its security against the North.\nPublished On 19 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Chile firefighters, forestry workers get long jail terms for fatal arson",
+   "enlace": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss",
+   "publicada": "2026-12-19T00:43+00:00",
+   "vista": "2026-12-19T01:37+00:00",
+   "resumen": "Defendants receive 21 to 38 years in prison for starting wildfires that killed 138 people in 2024.",
+   "texto": "Chile firefighters, forestry workers get long jail terms for fatal arson\nDefendants receive 21 to 38 years in prison for starting wildfires that killed 138 people in 2024.\nA Chilean court has sentenced seven firefighters and forestry workers to between 21 and 38 years in prison for starting wildfires that killed 138 people near the coastal city of Vina del Mar in 2024.\nThe group was sentenced on Friday after being convicted last month of deadly arson, starting forest fires and participating in a criminal conspiracy. Two other defendants were cleared of the charges.\nAmong the seven defendants, Franco Pinto received the longest sentence, 38 years. Francisco Mondaca, described as another key figure in the scheme, was given 34 years.\nThe court also ordered the seven to pay nearly $200,000 to the state for property damage. Prosecutors had asked for life sentences, which the court rejected.\nInvestigators found that the group began meeting in October 2023 to plan fires in several locations to earn more overtime pay.\nPinto told investigators he set one fire out of “sheer adrenalin”, the AFP news agency reported.\nJaime Mella, who lost his home in the fires, told Chile’s Radio Biobio the sentences were not harsh enough.\n“To be honest, we are sad,” he said, adding that he had wanted Pinto and Mondaca to spend the rest of their lives in prison.\nSeveral fires broke out on February 2, 2024, around Vina del Mar, located 110km northwest of the capital, Santiago.\nTemperatures of about 40C and strong winds fanned the flames, which destroyed thousands of homes.\nPresident Gabriel Boric, who was in office at the time, declared a state of emergency and two days of national mourning. It was Chile’s deadliest disaster since the 2010 earthquake.\nIn May 2024, police arrested a firefighter and a forestry official on suspicion of starting the blaze, which was then reported to have killed 137 people.\nProsecutors said that Mondaca, then a 22-year-old volunteer firefighter, started the fire and that Pinto, a former forestry service employee, planned it.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss",
+   "publicada": "2026-12-19T00:22+00:00",
+   "vista": "2026-12-19T01:37+00:00",
+   "resumen": "Luigi Mangione has been sentenced to more than 35 years in federal prison for stalking and killing UnitedHealthcare CEO.",
+   "texto": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO\nNewsFeed\nMangione sentenced to 35 years in killing of UnitedHealthcare CEO\nLuigi Mangione has been sentenced to more than 35 years in federal prison for stalking and killing UnitedHealthcare CEO Brian Thompson in Manhattan in 2024. The case tapped into public anger against health insurance companies over the rising costs of healthcare in the US.\nPublished On 19 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "France 24",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "UK PM wants to replace the unelected chamber with an elected Senate",
+   "enlace": "https://www.france24.com/en/tv-shows/spotlight/20261218-uk-pm-wants-to-replace-the-unelected-chamber-with-an-elected-senate",
+   "publicada": "2026-12-18T23:00+00:00",
+   "vista": "2026-12-19T01:37+00:00",
+   "resumen": "Britain cannot be a museum state. Prime minister Andy Burnham defends his plan to scrap one the country's oldest institutions, the House of Lords in a ten year plan. The King has intervened, with Buckingham Palace issuing a rare statement on the issue, discussing how the Lords will be safeguarded. The Conservatives say the proposal is an ill thought deliberate distration from the real problems facing the UK. France 24's Gavin Lee speaks with Don Foster, Baron Foster of Bath.",
+   "texto": null,
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "SIC Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Militar que participou na captura de Maduro condenado por ganhar 347 mil euros em apostas sobre ex-líder venezuelano",
+   "enlace": "https://sicnoticias.pt/mundo/eua/2026-12-19-militar-que-participou-na-captura-de-maduro-condenado-por-ganhar-347-mil-euros-em-apostas-sobre-ex-lider-venezuelano-d1443d00",
+   "publicada": "2026-12-19T01:01+00:00",
+   "vista": "2026-12-19T01:37+00:00",
+   "resumen": "O militar terá usado informações privilegiadas sobre a operação para capturar o ex-Presidente da Venezuela para ganhar mais de milhares de euros em apostas.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: HTTP Forbidden for url: https://sicnoticias.pt/mundo/eua/2026-12-19-militar-que-participou-na-captura-de-maduro-condenado-por-ganhar"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Assalto ao Novo Banco: suspeitos pertencem à rede criminosa PCC e estavam em liberdade há dois meses",
+   "enlace": "https://rr.pt/noticia/pais/2026/12/19/assalto-ao-novo-banco-suspeitos-pertencem-a-rede-criminosa-pcc-e-estavam-em-liberdade-ha-dois-meses/498182/?utm_medium=rss",
+   "publicada": "2026-12-19T01:08+00:00",
+   "vista": "2026-12-19T01:37+00:00",
+   "resumen": "Depois do Tribunal de Santarém não ter conseguido proferir uma decisão dentro do prazo legal para os assaltos que cometeram num grupo de seis pessoas, os dois suspeitos deste assalto foram libertados há pouco mais de dois meses por excesso de prisão preventiva.",
+   "texto": "Crime\nAssalto ao Novo Banco: suspeitos pertencem à rede criminosa PCC e estavam em liberdade há dois meses\n19 dez, 2026 - 01:08 • Catarina Magalhães\nDepois do Tribunal de Santarém não ter conseguido proferir uma decisão dentro do prazo legal para os assaltos que cometeram num grupo de seis pessoas, os dois suspeitos deste assalto foram libertados há pouco mais de dois meses por excesso de prisão preventiva.\nOs dois suspeitos do assalto de quinta-feira ao Novo Banco na Praça de Londres, em Lisboa, pertencem à rede criminosa brasileira Primeiro Comando da Capital (PCC), avançou o jornal \"Público\".\nInicialmente, as autoridades disseram ter apreendido uma arma de fogo a um dos suspeitos. O outro assaltante esteve em fuga depois de ter conseguido escapar pelas traseiras do edifício.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\nOs dois homens integraram um grupo de seis acusados de uma vaga de assaltos a bancos, que renderam cerca de um milhão de euros.\nUm papel manuscrito com dez instruções dirigidas aos elementos do grupo com ameaças de morte se revelassem a identidade o líder às autoridades foram a pista para as autoridades perceberam a relação dos suspeitos com o PCC.\nCriminalidade\nBanco assaltado em Lisboa. Um ladrão detido e outro em fuga\nO assalto foi perpetrado por dois homens. Um deles(...)\nOs suspeitos teriam cometido os crimes entre 20 de agosto de 2024 e 6 de junho de 2025, em várias localidades do país.\nDepois do Tribunal de Santarém não ter conseguido proferir uma decisão dentro do prazo legal, os dois suspeitos foram libertados há pouco mais de dois meses por excesso de prisão preventiva.\nÀ hora do assalto, encontravam-se no interior da agência 12 funcionários e nove clientes, que foram retirados do edifício em segurança. Uma das clientes sofreu ferimentos ligeiros e recebeu assistência do INEM.\nA PSP foi chamada ao local por volta das 11h30 e mobilizou um forte dispositivo policial, tendo cortado o trânsito nas ruas circundantes e impedido a circulação de viaturas.\nA investigação continua a decorrer.\nBrasil - EUA\nPCC e Comando Vermelho vistos como \"organizações terroristas\" pelos EUA, diz Rubio\nLula da Silva tem procurado evitar este tipo de cl(...)\n- Noticiário das 1h\n- 19 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "D. Américo Aguiar critica fim dos Governos Civis e pede \"avaliação séria\"",
+   "enlace": "https://rr.pt/noticia/religiao/2026/12/19/d-americo-aguiar-critica-fim-dos-governos-civis-e-pede-avaliacao-seria/498179/?utm_medium=rss",
+   "publicada": "2026-12-19T00:45+00:00",
+   "vista": "2026-12-19T01:37+00:00",
+   "resumen": "Bispo de Setúbal continua \"sem perceber que problemas se resolveram com a extinção dos Governos Civis, estando pessoalmente convencido de que essa decisão criou vários outros\".",
+   "texto": "Bispo de Setúbal\nD. Américo Aguiar critica fim dos Governos Civis e pede \"avaliação séria\"\n19 dez, 2026 - 00:45 • Ricardo Vieira\nBispo de Setúbal continua \"sem perceber que problemas se resolveram com a extinção dos Governos Civis, estando pessoalmente convencido de que essa decisão criou vários outros\".\nO bispo de Setúbal, D. Américo Aguiar, critica a extinção dos Governos Civis e desafia o Governo e a Assembleia da República a reavaliarem a decisão tomada há 15 anos.\nNuma mensagem por ocasião do centenário do distrito de Setúbal, o cardeal admite que continua \"sem perceber que problemas se resolveram com a extinção dos Governos Civis, estando pessoalmente convencido de que essa decisão criou vários outros\" e deixou um vazio.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\nD. Américo Aguiar defende que seria oportuno fazer, agora, uma \"avaliação séria, objetiva e despartidarizada dessa decisão\".\n\"Gostaria de deixar um desafio à Assembleia da República, ao Governo, às forças políticas e à comunidade académica: que se promova uma avaliação das consequências da desativação dos Governos Civis, identificando os ganhos, as perdas, as dificuldades e as necessidades que subsistem\", escreve o bispo de Setúbal.\nMultimédia\nRadiografia 2026: acontecimentos e personalidades do ano\nDa revolução da IA como possível ameaça existencia(...)\nNum processo de avaliação abrangente, poderiam ser ouvidos vários responsáveis e entidades, nomeadamente \"antigos governadores civis, autarcas, responsáveis pela proteção civil, forças de segurança, dirigentes associativos, Misericórdias, IPSS, instituições religiosas, os agentes económicos e sociais e as próprias populações\".\nD. Américo Aguiar sublinha que não propõe \"necessariamente o regresso ao passado\", mas que haja a \"coragem de avaliar o passado para melhor preparar o futuro\" e, se necessário, \"também a humildade de corrigir decisões tomadas\".\nSetor social não é um mero prestador de serviços\nO cardeal aproveitou também para defende o reconhecimento da importância do trabalho desenvolvido pelo setor social e solidário em prol da coesão social do país.\n\"As instituições do setor social e solidário não são meras prestadoras de serviços do Estado. São expressão da capacidade de organização, de responsabilidade e de solidariedade da própria sociedade. São um património da nossa democracia\", sublinha.\nO bispo de Setúbal também aproveita para elogiar os exemplos de solidariedade, \"de homens e mulheres que, tantas vezes de forma discreta e silenciosa, entregam o seu tempo, as suas capacidades e as suas vidas ao serviço dos outros\".\n- Noticiário das 1h\n- 19 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Cidadãos estrangeiros já podem aceder ao título de residência digital no Gov.pt",
+   "enlace": "https://rr.pt/noticia/pais/2026/12/19/cidadaos-estrangeiros-ja-podem-aceder-ao-titulo-de-residencia-digital-no-govpt/498181/?utm_medium=rss",
+   "publicada": "2026-12-19T00:27+00:00",
+   "vista": "2026-12-19T01:37+00:00",
+   "resumen": "\"Permite aos cidadãos estrangeiros aceder e apresentar o título de residência através do telemóvel, de forma simples, rápida e segura\", diz AIMA.",
+   "texto": "Imigração\nCidadãos estrangeiros já podem aceder ao título de residência digital no Gov.pt\n19 dez, 2026 - 00:27 • Lusa\n\"Permite aos cidadãos estrangeiros aceder e apresentar o título de residência através do telemóvel, de forma simples, rápida e segura\", diz AIMA.\nOs cidadãos estrangeiros em Portugal podem aceder ao título de residência digital através da aplicação Gov.pt, adiantou na sexta-feira a Agência para a Integração, Migrações e Asilo (AIMA).\n\"Esta nova funcionalidade, já disponível, permite aos cidadãos estrangeiros aceder e apresentar o título de residência através do telemóvel, de forma simples, rápida e segura, sempre que necessitem de comprovar a sua situação de residência em Portugal\", referiu a agência em comunicado.\nA iniciativa resulta de uma articulação com a Agência para a Reforma Tecnológica do Estado (ARTE), para \"desenvolver um conjunto de soluções digitais destinadas a simplificar o acesso dos cidadãos estrangeiros aos serviços públicos, reduzir a necessidade de deslocações presenciais e tornar os procedimentos administrativos mais rápidos, acessíveis e eficientes\".\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\n\"O novo serviço permite ainda que o título de residência em formato digital esteja disponível a partir do momento da decisão de concessão da autorização de residência, enquanto decorre a emissão do respetivo cartão físico\", detalhou a AIMA.\nA agência detalhou que a disponibilização do título de residência digital integra o Programa de Reforma do Ciclo de Vida do Cidadão Estrangeiro, desenvolvido em articulação entre a AIMA e a Agência para a Reforma Tecnológica do Estado (ARTE), sob o princípio \"Simplificar. Digitalizar. Humanizar.\".\n\"O programa contempla um conjunto de soluções tecnológicas destinadas a facilitar a relação dos cidadãos estrangeiros com a Administração Pública, promover a desmaterialização dos procedimentos e melhorar a eficiência dos serviços\", pode ler-se na nota de imprensa.\nDe acordo com a AIMA, entre as funcionalidades previstas para a aplicação Gov.pt destacam-se a disponibilização de conteúdos em língua inglesa, a criação de guias de apoio e a integração de um assistente virtual, que permitirá aos cidadãos obter informação e orientação sobre os procedimentos administrativos.\n\"Está igualmente previsto o desenvolvimento de uma funcionalidade que permitirá consultar o estado dos pedidos de autorização de residência através da aplicação Gov.pt, facilitando o acompanhamento dos processos e reforçando a transparência da informação disponibilizada aos cidadãos\", frisou ainda.\nAfinal, o que é o Plano de Integração dos imigrantes?\nAntónio Leitão Amaro citou Jorge Sampaio para subl(...)\nO programa prevê ainda o alargamento do serviço de atribuição dos números de identificação fiscal (NIF), de identificação da Segurança Social (NISS) e de utente do Serviço Nacional de Saúde (NNU) aos cidadãos estrangeiros titulares de vistos de longa duração válidos, segundo o comunicado da AIMA. .\nOutra das medidas em desenvolvimento é a possibilidade de ativação remota da Chave Móvel Digital, através de mecanismos de identificação biométrica, mediante as necessárias alterações legislativas, acrescentou.\n\"A implementação destas funcionalidades decorrerá de forma faseada, de acordo com os respetivos calendários de desenvolvimento e os requisitos legais aplicáveis\", detalhou ainda.\nA AIMA sublinhou que, com estas iniciativas, a agência \"reforça o seu compromisso com a modernização, a transformação digital e a melhoria contínua dos serviços, promovendo uma Administração Pública mais eficiente, acessível e próxima dos cidadãos\".\n- Noticiário das 1h\n- 19 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Pedro A. Gómez, jefe de Unidad de Gestión de Aqualia Tenerife Sur y gerente de Entemanser: «Que el vecino no note nada es señal del trabajo bien hecho»",
+   "enlace": "https://www.eldia.es/canarias/2026/12/19/pedro-gomez-jefe-unidad-gestion-137659124.html",
+   "publicada": "2026-12-19T01:23+00:00",
+   "vista": "2026-12-19T01:37+00:00",
+   "resumen": "El jefe de Unidad de Gestión de Aqualia Tenerife Sur y gerente de Entemanser explica cómo la empresa gestiona el agua en tiempo real gracias a la telelectura, la inteligencia artificial y el big data, con el objetivo de reducir pérdidas y anticiparse a cualquier incidencia. En una isla donde el agua escasea y es un recurso tan valioso, perderla no es una opción. Desde su Centro de Operaciones Integrado (COI) en Adeje, Entemanser, filial de Aqualia, vigila día y noche las redes de abastecimiento y saneamiento con la plataforma Aqualia Live. Su gerente, Pedro Antonio Gómez, repasa el trabajo sil",
    "texto": null,
    "texto_estado": "no_pedido (solo titulares)"
   }
