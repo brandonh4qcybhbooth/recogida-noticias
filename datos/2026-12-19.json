@@ -1,0 +1,725 @@
+{
+ "fecha": "2026-12-19",
+ "zona_horaria": "Atlantic/Canary",
+ "recogidas": [
+  {
+   "hora": "2026-12-19T00:36+00:00",
+   "por_fuente": {
+    "Europa Press": 0,
+    "RTP": 0,
+    "Diário de Notícias": 0,
+    "BBC": 3,
+    "Al Jazeera": 3,
+    "DW": 1,
+    "NPR": 1,
+    "Euronews": 0,
+    "Politico Europe": 0,
+    "France 24": 0,
+    "EUobserver": 0,
+    "RTVE": 2,
+    "elDiario.es": 0,
+    "20minutos": 0,
+    "El Confidencial": 0,
+    "The Objective": 1,
+    "SIC Notícias": 3,
+    "CNN Portugal": 4,
+    "Notícias ao Minuto": 1,
+    "Renascença": 3,
+    "Canarias Ahora": 0,
+    "RTVC": 1,
+    "Diario de Avisos": 7,
+    "Canarias7": 1,
+    "La Provincia": 1,
+    "El Día": 1,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "Europa Press",
+     "error": "HTTPError: 403 Client Error: Forbidden!!! for url: https://www.europapress.es/rss/rss.aspx"
+    },
+    {
+     "fuente": "RTP",
+     "error": "ValueError: no se encontraron noticias en la portada"
+    },
+    {
+     "fuente": "Diário de Notícias",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.dn.pt/"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 22,
+     "repetidas": 19,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T00:33+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 22,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T00:00+00:00"
+    },
+    "DW": {
+     "leidas": 139,
+     "repetidas": 29,
+     "antiguas": 109,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T00:08+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 9,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T23:47+00:00"
+    },
+    "Euronews": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T20:35+00:00"
+    },
+    "Politico Europe": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T20:29+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T21:37+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 19,
+     "antiguas": 1,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T14:14+00:00"
+    },
+    "RTVE": {
+     "leidas": 58,
+     "repetidas": 38,
+     "antiguas": 15,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 109,
+     "repetidas": 98,
+     "antiguas": 11,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T21:27+00:00"
+    },
+    "20minutos": {
+     "leidas": 193,
+     "repetidas": 169,
+     "antiguas": 23,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T22:51+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 15,
+     "repetidas": 11,
+     "antiguas": 4,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T21:01+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 19,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T00:12+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 7,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T00:26+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 46,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T23:49+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 699,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T22:30+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 22,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 91,
+     "repetidas": 52,
+     "antiguas": 39,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T16:49+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 33,
+     "antiguas": 16,
+     "descartadas": 0,
+     "no_noticias": 10,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Diario de Avisos": {
+     "leidas": 20,
+     "repetidas": 13,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T00:01+00:00"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 92,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 7,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T23:06+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 17,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T23:53+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 17,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2026-12-18T23:53+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 55,
+     "repetidas": 19,
+     "antiguas": 36,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 54,
+     "repetidas": 17,
+     "antiguas": 36,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 0,
+     "antiguas": 20,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-16T18:13+00:00"
+    }
+   },
+   "noticias_nuevas": 33
+  }
+ ],
+ "noticias": [
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+   "enlace": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-19T00:16+00:00",
+   "vista": "2026-12-19T00:36+00:00",
+   "resumen": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
+   "texto": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing\nLuigi Mangione has been sentenced to more than 35 years in prison after admitting to stalking and shooting healthcare chief executive Brian Thompson outside a Manhattan hotel in 2024.\nThe court heard statements from Thompson's closest family, including his widow, children and mother, who described how she hoped \"the thought of a mother's broken heart\" will haunt Mangione.\nThe BBC's North America correspondent Nada Tawfik breaks down what it was like inside the sentencing hearing.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
+   "enlace": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-19T00:28+00:00",
+   "vista": "2026-12-19T00:36+00:00",
+   "resumen": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
+   "texto": "'I feel like a beggar' - the financial burden cancer patients face in Kenya\n- Published\nCancer patients in Kenya can sometimes feel they have entered a lottery when it comes to their treatment, determined by how long it takes to get a diagnosis, the cost of drugs and the availability of therapies.\n\"I have become a beggar,\" Selpheranne Omukami tells the BBC, saying she now relies on relatives to support her and her son.\nThe 41-year-old was diagnosed with breast cancer last year - and while the government medical insurance scheme has paid for some of her treatment, it does not cover it all, including drugs she needs to take following her mastectomy in March.\n\"That hurts so bad,\" she tells the BBC. \"Knowing you cannot be able to take care of even your child alone, yourself, even the treatment. It's gotten quiet and lonely.\"\nShe had worked as a chef in the capital, Nairobi, until losing her job because she was sick.\nBut she was lucky to get an early diagnosis thanks to a scan she had at Nairobi's Kenyatta University Teaching Hospital.\nIt is the only public hospital in the country to have a positron emission tomography (Pet) scanner - which takes 3D images of the inside of someone's body and can be vital in identifying different kinds of cancer.\nA few private hospitals in Nairobi also have these scanners but Kenya is one of only a handful of sub-Saharan African countries, including Nigeria, Tanzania and South Africa, to have them.\nLast year, the monarch of Uganda's Tooro kingdom, Oyo Nyimba Kabamba Iguru Rukidi IV, was treated in a Nairobi hospital after investigations back home were unable to identify his cancer. A Pet scan detected his rare and aggressive type of cancer, and he went on to have treatment in the US, where he died in August aged 34.\nCancer patients in Nairobi tell the BBC they often meet patients from across the continent seeking treatment, making Kenya a regional hub for oncological care.\nDespite Kenya's efforts to tackle cancer in recent years, including training and the expansion of screening facilities, the disease is one of the East African nation's leading causes of death.\nMost patients' top concern is the high cost of treatment, as well as the availability of drugs, timely intervention and emotional support.\nThe authorities have acknowledged this, and President William Ruto signed a deal with global drugmaker Pfizer in August that intends to reduce the cost of some cancer treatments by a factor of more than 20.\nWith this deal, the president said national health insurance, known as the Social Health Authority (SHA) scheme, would allow many cancer patients to be fully covered up to its annual cap of $6,165 per person.\nBut Dr Andrew Odhiambo, an oncologist and lecturer at the University of Nairobi, says such measures are a \"drop in the ocean\" - not nearly enough to address the costs and other issues associated with cancer care management, which can last for months if not years.\nHe says improved capacity to diagnose the disease, increased awareness and more facilities and equipment have made it possible to identify more cases.\nPopulation growth and lifestyle changes associated with higher cancer risks have also contributed to more cases, he adds.\nCancer accounts for more than 80 deaths a day, or more than 30,000 fatalities per year, according to the government-run Kenya's National Cancer Institute, external.\nPhilip Ondiyo, head of the Kenya Network of Cancer Organisations (Kenco), an umbrella group representing more than 70 cancer groups, says cases have increased markedly during the nearly two decades he has worked in the field.\nMiddle-aged and older people are worst affected, although the number of children has been on the rise, he says.\nAttitudes towards cancer have also shifted significantly in that time, according to Elo Mapelu, who heads a community-based organisation that focuses on myeloid leukaemia, a rare type of blood cancer.\nIt used to be spoken about in hushed tones – but evidence of successful treatments has led to a change, he says.\nCommunity fundraisers these days are more often held to raise money to cover the cost of paying for treatment, rather than to pay for funeral costs as used to be the case.\nWith government interventions, he agrees the cost of cancer is becoming more manageable and there are also some organisations that help cover treatment costs but he says the financial strain for most families remains overwhelming.\nAnd the burden is more than just money.\nThis should have been caught early enough so that I would not have had to go through the kind of aggressive treatment that I have had to go through\"\nFor Evelyne Wambui, 39, who works at a company that sells prosthetics, it started with her misdiagnosis after she first had symptoms.\nShe visited hospitals repeatedly between 2021 and 2024, but doctors always told her there was nothing wrong, and ultrasound scans did not detect anything. Only last year was it discovered that her breast cancer had reached an advanced stage.\nShe, like Omukami, underwent a mastectomy to remove the affected breast.\nDespite years of government campaigns urging people to undergo cancer screening, she feels the system failed her when she sought help.\n\"This should have been caught early enough so that I would not have had to go through the kind of aggressive treatment that I have had to go through,\" Wambui tells the BBC, her frustration unmistakable.\nHer doctors assured her she did not have cancer, partly because of how active she was as a member of a running and hiking group.\nNow her cancer medication limits how much she can do physically, while the financial burden of the disease is increasingly difficult to bear.\n\"It felt like I was going insane,\" she says about all the decisions she has had to make.\n\"Chemotherapy, radiotherapy, surgery - you need to decide. 'Which doctor am I going to go with? Which hospital am I going to afford?'\"\nSo far, she has spent more than $46,000 on her treatment. After surgery she was told she needed to take the drug Herceptin every three weeks for 11 sessions - at a cost of $1,570 each time.\nShe has only done two sessions - raising money through friends and relatives - but says it is delusional to think she can continue.\nCelestina Ndunda Mwadeghu, 53, has been covered by both a private and government medical insurance scheme for much of her treatment for oesophageal cancer for which she got an early diagnosis last year.\nWhile she has been able to get and pay for several rounds of tests and treatment, she has had to contend with long queues and lengthy waiting times.\nAt the cancer clinic she attends, many patients have travelled from remote parts of the country without proper cancer care facilities to seek care in the capital.\nThe single mother of three, who works as an administrator at a private company, tells the BBC it is not right that people must travel so far to get treatment, with some having to seek accommodation in Nairobi for months.\nShe says in her own case, she tries not to dwell on the costs of everything, but she knows that as she exhausted the limits of both her insurance schemes, she must now raise $7,700 as doctors have recommended surgery for her tumour to be removed.\nGituma Nturibi, who was diagnosed in March with nasopharyngeal cancer that affects the throat, has been impressed with his early treatment in Kenya - and says he has met patients from countries such as Eritrea and Ghana in the last eight months.\nBut the 44-year-old pilot needed more specialised and advanced treatment and had to go to India for a specific immunotherapy drug. The kind of radiotherapy he needed was also not available in Kenya.\nHe told the BBC that part of his treatment in Kenya was covered under the government scheme, but the bulk of the costs were met through private insurance - and he had to foot the entire bill in India.\nLike many other Kenyan cancer patients, contributions by family and well-wishers helped. He set up a mobile money account to receive donations.\nFor the experts like Mapelu and his community-based group, the way to address these affordability issues and expand access would be to raise insurance cover limits and negotiate more agreements, like the recent one with Pfizer.\nDr Odhiambo advocates for a more centralised cancer approach that could help streamline services across the country.\nHealthcare in Kenya is largely devolved, with each of the 44 counties responsible for delivering health services.\nThis, he says, creates an \"inequity\" of cancer control efforts at the grassroots level.\nFor patients, a system that would offer support throughout their journey, from pre-diagnosis to after-care, would be the best outcome.\nOmukami is determined to help others navigate the system - and is now writing about her experiences with breast cancer and that of others diagnosed with the disease in Kenya.\nIf she can get it published, she hopes it will offer Kenyans an extra pillar of support that is sorely lacking.\nYou may also be interested in:\n- Cancer is 'national disaster' - Kenyan survivors \n  - Published1 August 2019\n- Watch: 'Why I travelled to India for cancer treatment' Video, 00:01:47 \n  - Published25 November 2019\n- Childhood cancer symptoms can be easily missed - here's what to look out for \n  - Published12 October\nGo to BBCAfrica.com, external for more news from the African continent.\nFollow us on Twitter @BBCAfrica, external, on Facebook at BBC Africa, external or on Instagram at bbcafrica, external",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "A little boy's thank you letter takes this Indian film to Oscars",
+   "enlace": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-19T00:01+00:00",
+   "vista": "2026-12-19T00:36+00:00",
+   "resumen": "The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors.",
+   "texto": "A little boy's thank you letter takes this Indian film to Oscars\n- Published\nA short film that tells the heartwarming story of a 10-year-old Indian schoolboy struggling to write a thank you letter to his Spanish sponsor has been shortlisted for the Oscars.\nThe 14-minute film - The Dragon Letter - set in a strict boarding school in a remote Himalayan village of Ladakh is one of 15 titles shortlisted in the Live Action Short Film category for 2027 Oscars.\nIf it clears the next hurdle In January, it will be among five of the 15 films that will be finally nominated for the 99th Academy Awards to be held in March.\n\"It's a dream come true,\" the film's writer and director Stanzin Jigmet told the BBC after the shortlist was announced earlier this week.\nIt's \"a big achievement\" for the entire region because this is the first film from Ladhak to reach the cinema's biggest stage, he said.\nThe Dragon Letter unfolds with the children lined up against the high mountains that provide the backdrop for their school.\nSome of the students here are from poor families who are getting an education only because of the generosity of a foreign tourist who happened to pass through their village school and decided to sponsor them.\nEvery year, these sponsored children have to thank their patrons by writing them a letter.\nTheir principal tells them that the letters have to be in English, the handwriting has to be neat and it must have a perfectly drawn dragon, the spiritual and cultural symbol of Ladakh.\nThe children are given two days to complete the assignment.\nThe film's young protagonist – a bespectacled shy boy called Skarma – is intimidated by the blank sheet of paper he's been handed.\nBut not doing the assignment is not an option because it has consequences.\n\"He is not getting help from the older students, and he's struggling to write that letter,\" Jigmet said.\nThe film is rooted in the childhood memory of Jigmet who - like the fictional Skarma - grew up in a small Ladakhi village.\n\"The core of the story is inspired from my own childhood experiences in a boarding school in Ladakh,\" he says.\n\"Many of my friends used to have sponsors from Western countries who used to pay their school fees or hostel fees because their families couldn't afford their education. And I used to draw the dragon for many of my friends.\n\"So, The Dragon Letter is about friendship, about helping each other, about being honest,\" he adds.\nAs a young boy, Jigmet says he didn't have a sponsor and he didn't understand about sponsorship and where his drawings were going.\n\"But I was curious about how this works, because the sponsors would send letters and some gifts for the children. A few of my friends used to receive some beautiful gifts from foreign countries. And that made me wonder where these letters are going.\"\nThe story of The Dragon Letter was born out of that curiosity.\nThe 31-year-old filmmaker, who dropped out of formal education after finishing school, says his journey \"didn't start by falling in love with cinema. I started by being curious about the technology\".\nHe learnt about cameras and filmmaking mostly by watching YouTube videos in cyber cafes.\nHe began by making narrative commercials for Ladakh administration, cultural organisations and brands and assisted some foreign crews visiting the region.\nHis work caught the attention of Barcelona-based film school ESCAC (Escola Superior de Cinema i Audiovisuals de Catalunya) which offered him a scholarship to study film directing.\nIt was there that he wrote The Dragon Letter, his debut feature, and pitched it to ESCAC.\nDuring his pitch to the four-member jury - which included Joseph Mawle, a British actor known for roles in Game of Thrones, Lord of the Rings and many Hollywood movies - Stanzin had 10 minutes to get a buy-in.\n\"In the middle, Jpseph Mawle stopped me and said to ESCAC, 'Are you going to produce the film? If not, I will produce it.',\" he says.\nStanzin first shot the Spanish portions in Barcelona with professional actors, then returned to Ladakh to film the remaining 70%, he says.\nIt took him time to find the perfect school he was looking for since newer more modern buildings have replaced the sort of school he went to.\n\"Over the past years, almost all of the schools in Ladakh have been reconstructed and they now don't look like a Ladakhi school. Luckily, I found this school in a village with around 75 children, which was perfect for my short film.\"\nAll the children in the film are students at the school, while the principal is a local villager. None had any acting experience.\n\"During our masters, one of our professors told us, 'Never do films with children and dogs. You are going to struggle a lot.'\n\"But I chose to do this film not only with one or two children, but the whole school. And it was at times difficult,\" he says, laughing.\nAll his hard work paid off when The Dragon Letter won Gold at the Student Academy Award, external in Toronto in September, making it eligible for Oscars.\nHis feature is now among 15 films, including two others from India - We Were Here and Getar Hero - that will be competing for five slots which will go to the final award ceremony in mid-March.\nFor Stanzin, even reaching this stage is a big deal.\n\"Growing up so far from the world of cinema, so far from the industry and, reaching a stage like Oscars with my debut short film, is a dream come true. And still really hard to believe,\" he says.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
+   "enlace": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
+   "publicada": "2026-12-19T00:00+00:00",
+   "vista": "2026-12-19T00:36+00:00",
+   "resumen": "Iran claims the US continues to arm dissidents, saying nearly 500 smuggled weapons have been seized in a month.",
+   "texto": "Live updatesLive updates, \nIran war live: Tehran accuses US of arming dissidents, seizes weapons\nPublished On 19 Dec 2026\n- Iran claims the US continues to arm dissidents, saying nearly 500 smuggled weapons have been seized by intelligence forces over the past month, according to state-run media.\n- US President Donald Trump says he needs Congress to pass a defence bill that allows his administration to complete its war on Iran, telling reporters, “We need a defence bill that allows us to finish the job with, as you know, with Iran.”",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Canada’s commitment to international law stops at Palestine",
+   "enlace": "https://www.aljazeera.com/opinions/2026/12/18/canadas-commitment-to-international-law-stops-at-palestine?traffic_source=rss",
+   "publicada": "2026-12-18T23:55+00:00",
+   "vista": "2026-12-19T00:36+00:00",
+   "resumen": "A new tribunal report lays bare the extent of Canadian complicity in Israel's crimes, past and present.",
+   "texto": "Canada’s commitment to international law stops at Palestine\nA new tribunal report lays bare the extent of Canadian complicity in Israel’s crimes, past and present.\nAt least 18 winter-related deaths have now been reported across Gaza— including four Palestinians killed in a single night earlier this month when heavy rain brought down a wall onto a displacement tent and collapsed a war-damaged building in Gaza City. Hundreds of thousands more are shivering under makeshift shelters, and the images emerging from Gaza — including those sent to me by my family — are horrifying.\nIsrael bears the primary responsibility as the occupying power. But it is not acting in a vacuum, and other states must answer for what they have enabled and sustained.\nOn December 3 , we released the final report of the Palestine Tribunal on Canadian Responsibility following two days of testimony at hearings hosted by Senator Yuen Pau Woo at the Senate of Canada in November 2025. Palestinian survivors, legal scholars, doctors, journalists, researchers and former United Nations and international experts all testified.\nThe tribunal’s report concluded that “the Government of Canada and Canadian corporations, charities and university, media and cultural institutions have enabled Israel’s severe, longstanding, and ongoing violations of international law against the Palestinian people – including genocide, apartheid, territorial conquest, and denial of the jus cogens right to self-determination”.\nThe tribunal shows that Canada’s responsibility is both historical and ongoing. Canada advocated partition at the UN at the expense of the majority Indigenous population. In 1948, Canada voted against seeking an International Court of Justice (ICJ) advisory opinion on partition, and in 1949 co-sponsored the resolution admitting Israel to the UN. Meanwhile, Canadian funds and fighters contributed directly to the Nakba – the Palestinian catastrophe of forced expulsion following the 1948 war. Ottawa helped shape the foundations of this ongoing catastrophe.\nCanada continues to play a critical role today. Its recorded military exports to Israel reached an all-time high of 30.6 million Canadian dollars ($21m) in 2023. In 2025, despite the government’s suspension of some export permits, military exports to Israel still totalled 14.7 million Canadian dollars ($10m). Indirect transfers also continued through the “US loophole”, which the tribunal argues violates Canada’s obligations under the Arms Trade Treaty.\nAccording to the tribunal, Canadian charities sent at least 276 million Canadian dollars ($190.7m) to Israel in 2024 and almost 220 million Canadian dollars ($152m) in 2023. In 2023 alone, at least 27 million Canadian dollars ($18.6m) went to Israeli organisations linked to the military and potentially 100 million Canadian dollars ($69m) to universities implicated in Israel’s occupation and genocide in Gaza. Yet the Canada Revenue Agency had, as of September 2026, revoked the charitable status of fewer than 10 of the approximately 200 Israel-linked Canadian charities.\nCanada’s immigration policy has also not been immune to this hypocrisy. Under Canada’s special visa programme for people in Gaza with family members in Canada, Palestinians have been subjected to unprecedented restrictions not imposed under other special visa programmes—most starkly the Canada–Ukraine Authorization for Emergency Travel, which carried no numerical cap, saw more than 950,000 applications approved, and brought over 300,000 Ukrainians and their family members to Canada. By contrast, the Gaza measure closed to new applications in March 2025 after hitting an arbitrary cap of 5,000 applications. The predictable result is that many Palestinians with relatives in Canada have been left to die in Gaza, while others who reached Egypt remain stranded without legal status, safety, or reliable access to healthcare and education.\nIn imposing such restrictions, the Canadian government appears to have embraced the logic of collective punishment espoused by politicians from across Israel’s political spectrum, including President Isaac Herzog, who claimed that “it’s an entire nation out there that is responsible”, and the numerous Knesset members who claim there are “no innocent civilians” in Gaza. This collective-punishment mindset has helped build a bureaucratic wall around Canada for Gazans seeking safety here. Notably, the tribunal found not a single case of an Israeli soldier being denied a visa to Canada.\nCarney’s government has also allowed former Israeli Prime Minister Benjamin Netanyahu, wanted by the International Criminal Court (ICC) for alleged war crimes and crimes against humanity, to fly through Canadian airspace without taking any action to enforce the warrant for his arrest.\nThe tribunal’s findings are unequivocal about the obligations of states: nonrecognition, non-complicity, prevention and punishment. Canada’s failure to fulfil these obligations is a political choice with lethal consequences.\nFor Palestinians, Canada’s complicity in the genocide in Gaza is particularly devastating given the values Ottawa claims to espouse. That contradiction comes into sharp focus when we revisit Prime Minister Mark Carney’s January 2026 address in Davos, titled “Principled and pragmatic: Canada’s path”.\nCarney seemed to speak directly to the genocide unfolding in Palestine, diagnosing the very dynamic destroying international norms. Quoting the ancient Greek historian Thucydides, he said: “The strong do what they can, and the weak must suffer what they must”. Carney acknowledged that “international law applied with varying rigour depending on the identity of the accused or the victim”.\nCarney even invoked the great Czech intellectual Vaclav Havel and his famous analogy of a shopkeeper who displays a communist slogan in his window, not because he believes in it but because it is easier to conform than to challenge the system. Carney urged middle powers to take down their own signs, name reality plainly and apply “the same standards to allies and rivals”.\nBut measured against the Palestine Tribunal’s findings, Carney has not lived up to his own test. His government continues to enable the very injustices he condemned in Davos.\nMore than a year into the so-called ceasefire, Gaza remains in darkness. Children are growing up without electricity, a permanent home or functioning classrooms. Many have never known the ordinary comforts of childhood: a television, a refrigerator or even the simple act of switching on a light. They are still deprived of their basic rights, including the right to live in safety.\nIn October 2025, my six-year-old niece, Shahd, started school in a tent. Sitting on the cold ground, she told me: “Auntie, it is too cold and dark in the tent.”\nThose were almost exactly the words my father – a survivor of the 1948 Nakba – spoke to his own mother, my grandmother, Khadija, when he began his schooling in tents following the destruction of Palestine. Seventy-eight years later, the tents remain. The cold remains. The darkness remains. Across Gaza and the occupied West Bank, including occupied East Jerusalem, generations of Palestinians continue to live with the consequences of a displacement and dispossession that have never ended.\nShahd’s father – my youngest brother – died last July after fighting for his life for three weeks in what remained of Nasser Hospital. An oxygen cylinder and antibiotics that could have saved his life sat just kilometres away across the border, yet both were barred from reaching Gaza under Israel’s so-called “dual-use” restrictions.\nWhen I asked Shahd what she wanted for her birthday, her answer broke my heart: “Auntie, I only wish my father would come back to pick me up from school.” She is among an estimated 71,846 children orphaned in Gaza during the genocide.\nBehind each of those orphaned children are concrete policy choices. By treating international law as optional whenever Palestinian lives are at stake, Canada is keeping the sign firmly in the window.\nThe tribunal’s final report lays out 10 concrete steps, including imposing a comprehensive arms embargo on Israel, lifting visa restrictions imposed on Palestinians in Gaza with family in Canada, launching investigations into Canadians who served in the Israeli military during the genocide and dramatically shifting Canada’s aid policy towards Gaza.\nHow many more people, like my brother, will die because they are denied an oxygen cylinder, medical treatment or shelter?\nThe people of Gaza need these policy changes immediately, not more empty rhetoric. For Carney and the middle powers he champions, Gaza is the test of whether their professed commitment to international law means anything at all.\nThe views expressed in this article are the author’s own and do not necessarily reflect Al Jazeera’s editorial stance.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Sara Duterte’s impeachment is no victory for Philippine democracy",
+   "enlace": "https://www.aljazeera.com/opinions/2026/12/18/sara-dutertes-impeachment-is-no-victory-for-philippine-democracy?traffic_source=rss",
+   "publicada": "2026-12-18T23:54+00:00",
+   "vista": "2026-12-19T00:36+00:00",
+   "resumen": "The battle for the presidency in 2028 has taken precedence over the fight against corruption.",
+   "texto": "Sara Duterte’s impeachment is no victory for Philippine democracy\nThe battle for the presidency in 2028 has taken precedence over the fight against corruption.\nOn December 17, for the first time in Philippine history, a sitting vice president was convicted in an impeachment trial and removed from office. Sara Duterte, the daughter of former President Rodrigo Duterte, who is facing charges of crimes against humanity at the International Criminal Court (ICC), was found guilty by the senator-judges, with 15 voting to convict, four to acquit and one abstaining. This was the second time she had been impeached by the House of Representatives, after the Supreme Court declared her first impeachment unconstitutional in 2025. This time, the Senate, sitting as an impeachment court, convicted her on a charge involving unexplained wealth, removing her from office and disqualifying her from holding public office in the future.\nThe Philippines has been gripped by political and economic turmoil throughout her impeachment proceedings. President Ferdinand Marcos Jr and Duterte came to power as allies in 2022, but the collapse of their alliance has turned them into bitter political rivals. The impeachment has deepened divisions among Filipinos, while the current administration has resorted to an iron-fist approach in its face-off with political foes.\nIn the middle of this political noise and manoeuvring, the real political stakes of the impeachment trial have been overshadowed: the 2028 presidential election. Until her removal from office, Sara Duterte was the frontrunner to succeed President Marcos, leading in presidential preference surveys.\nA political tsunami swept through the Senate in May, when Senator Ronald ‘Bato’ dela Rosa, who headed the national police during Rodrigo Duterte’s war on drugs, evaded arrest on an ICC warrant. Dela Rosa cast a crucial vote in the Senate leadership shake-up on May 11, which saw Senator Alan Peter Cayetano elected Senate president and a pro-Duterte majority bloc formed. The confrontation over his arrest subsequently led to a shooting incident on Senate premises.\nSenator Jinggoy Estrada, another member of the pro-Duterte camp, was arrested on June 1, following a warrant issued by the country’s anticorruption court, the Sandiganbayan, on a non-bailable charge of plunder related to the flood control project scandal.\nThese developments raised serious questions about whether legal actions against Sara Duterte’s allies were being used as a political weapon. They weakened the pro-Duterte majority bloc in the Senate, eventually altering who would control the impeachment proceedings. On June 17, Senator Sherwin Gatchalian replaced Cayetano as Senate president, amid defections from the pro-Duterte bloc.\nOn July 6, hours before the start of the impeachment trial, Senator Rodante Marcoleta was arrested on a non-bailable charge of plunder involving alleged undeclared campaign donations totalling 75 million Philippine pesos ($1.2m). Despite the new make-up of the majority, concerns about political intimidation persisted. The perception of political persecution created a climate of intimidation and fear.\nSenator-judge Loren Legarda, a Duterte ally, has been absent from the impeachment proceedings since August, having travelled abroad for medical reasons. She also faces charges of plunder and graft. In a letter to the impeachment court dated December 14, she expressed concern about political interference in the proceedings. She pointed out that at least half of the senator-judges had faced legal proceedings or the threat of them, and that the timing and nature of these cases had led many to believe they were tied to the impeachment. She emphasised that “a verdict is seen as legitimate only if its judges are free from legal pressure … no senator-judge should be able to show that cases were used to influence how they vote, or whether they vote at all”.\nThe Marcos administration has denied using legal proceedings to influence the impeachment vote, maintaining that the charges against the senators are based on evidence.\nWith Dela Rosa, Estrada, Marcoleta and Legarda unable to participate in the vote, the Senate impeachment court reduced the threshold for conviction from 16 votes to 14. With 15 senators voting to convict her, this change proved decisive. The Supreme Court had dismissed a challenge to the revised voting threshold earlier in December.\nAmid this political saga, the Philippine economy has deteriorated significantly. According to economist and financial market analyst Jonathan Ravelas, the Philippines is already experiencing stagflation, a combination of high inflation, weak economic growth and high unemployment. Economic growth slowed to 2.1 percent in the third quarter of 2026, while inflation reached 7.8 percent in October. The Philippine peso has also fallen to a historic low against the US dollar. In addition, credit rating agency Moody’s identified domestic political instability as the biggest threat to the Philippines’ credit standing. If political tensions persist in the run-up to the 2028 presidential election, the implementation of reforms and government policies could be delayed, further weakening investor confidence.\nFilipinos remain deeply divided over Duterte’s impeachment. On the day of the verdict, both sides staged rallies outside the Senate in Pasay City. There were also demonstrations in Mindanao. In Iligan City, Muslim supporters of Duterte, including members of the Balik Islam (Muslim Reverts) Society, participated in a prayer rally calling for her acquittal. In Marawi City, supporters staged a motorcade with the same demand. But there is also significant opposition to the Dutertes in Marawi, rooted in grievances over the 2017 siege of the city.\nRealpolitik is at work, as illustrated by the convergence of political interests between the Marcos camp and opposition figures, such as former Vice President Leni Robredo, Senator Risa Hontiveros and former Senator Antonio Trillanes IV following the rupture of the Marcos-Duterte alliance.\nWhen realpolitik defines political processes, what political actors rhetorically stand for can easily be overshadowed by common political ambitions and objectives. The camps of Leni Robredo and Risa Hontiveros, which have been associated with good governance, institutional integrity and democratic accountability, risk compromising the very democratic principles they champion in the pursuit of a common political objective: removing the vice president from office and influencing the next presidential election.\nThe stakes of the next presidential election extend beyond the Philippines. Whoever becomes the next president will not only inherit the political and economic problems of the Marcos era but will also help shape the geopolitics of Southeast Asia. The elder Duterte’s pivot to China was a departure from the Philippines’ traditional foreign policy orientation, making this political angle even more significant. Sara’s brother, Davao City Mayor Sebastian Duterte, is a potential presidential contender, although there is no guarantee that another Duterte would pursue the same foreign policy as Rodrigo Duterte.\nThis makes the question of who will become the next Philippine president all the more significant, given the country’s longstanding alliance with the United States and intensifying US-China competition.\nThe regional implications of increased defence cooperation between the United States and the Philippines are already apparent. Malaysia has expressed concern about the potential spillover of regional conflicts resulting from the military buildup on Balabac Island, near the Malaysian state of Sabah.\nNow that Sara Duterte has been removed from office, will the economic problems in the Philippines be resolved? Will rampant corruption vanish? Will politicians from other political camps facing corruption charges be held to the same standard? And will Duterte’s removal weaken her family’s political network, or pave the way for another Duterte to rise to the highest office in the land?\nThe Philippine political crisis goes far beyond individual political personalities. It is rooted in deep-seated corruption that perpetuates the very political structures and practices that are currently pushing the country into a downward spiral. It is a politics of greed and power, in which the pursuit of political ambitions takes precedence over the best interests of the people.\nWhat is needed is an overhaul of the political system that sustains corruption and the establishment of one that serves the people rather than the political elites.\nThe views expressed in this article are the author’s own and do not necessarily reflect Al Jazeera’s editorial stance.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "DW",
+   "bloque": "Internacional / Europa",
+   "bloque_principal": "Internacional",
+   "titulo": "Trump calls Taiwan-made chips 'made in China'",
+   "enlace": "https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398?maca=en-rss-en-all-1573-rdf",
+   "publicada": "2026-12-19T00:08+00:00",
+   "vista": "2026-12-19T00:36+00:00",
+   "resumen": "In a surprising departure from the long-standing US position of supporting Taiwan, President Donald Trump referred to Taiwan-made chips as \"made in China.\"",
+   "texto": "Trump calls Taiwan-made chips 'made in China'\nDecember 19, 2026\nUS President Donald Trump unexpectedly referred to Taiwan-made chips as \"made in China\" on Friday, while speaking with reporters at the beginning of a meeting with South Korean President Lee Jae Myung.\n\"The chips are made in the country that everyone's talking about. They're made in Taiwan, to be exact — they're made in China,\" Trump said, addressing concerns about US export controls on advanced semiconductors.\nThe US president's surprising statement seemed to suggest that products made on the democratic, self-ruled island were the same as products made in communist-ruled mainland China.\nWhat is US policy on Taiwan?\nChina claims Taiwan is part of its territory. Although Beijing says it would prefer to achieve a \"one country, two systems\" model peacefully, it has not renounced using force to bring Taiwan under its control.\nTaiwan President Lai Ching-te rejects Beijing's sovereignty claims, saying that only Taiwan's people can decide their future. China refuses to talk to Lai, whom it calls a \"separatist.\"\nAlthough US policy acknowledges Beijing's position that Taiwan is part of China, it does not endorse this stance.\nThe United States does not have formal diplomatic relations with Taiwan, but it has strong unofficial ties with Taipei and remains its most important security backer and biggest arms provider.\nThe Taiwan Relations Act, passed by Congress in 1979, requires the United States to provide Taiwan with weapons for its defense.\nRecently, however, Taiwan has been waiting months for Trump to approve the sale of $14 billion (€13.1 billion) worth of weapons and equipment. This comes after Washington earlier approved a $11.1 billion package.\nUS says China misquoted Trump on Taiwan\nEarlier on Friday, the US State Department stated that a quote regarding Taiwan's president that China's Foreign Ministry attributed to Trump during a meeting with his Chinese counterpart, Xi Jinping, was inaccurate.\nAfter Trump and Xi had dinner in Florida on Tuesday following the G20 summit, China's Foreign Ministry cited Trump as saying that the US \"does not support the views and actions of the leader of the Taiwan region.\"\n\"We do not intend to disclose the president's private conversations, but that is an inaccurate quote from China's Foreign ‌Ministry,\" a US State Department official said in a statement.\n\"Our policy on Taiwan has not changed,\" the official said. \"We continue standing with friends and allies across the Indo-Pacific to advance our shared prosperity, security, ‌and values — that includes Taiwan,\" the State Department statement added.\nTrump and Xi have met four times this year as the leaders of the world's two largest economies seek to maintain stable relations.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "NPR",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Rep. Cory Mills referred to DOJ over cash payments, alleged misconduct",
+   "enlace": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
+   "publicada": "2026-12-18T23:47+00:00",
+   "vista": "2026-12-19T00:36+00:00",
+   "resumen": "The House Ethics Committee has referred Mills for a criminal investigation after a wide-ranging probe of his finances, travel and conduct with women.",
+   "texto": "Rep. Cory Mills referred to DOJ over cash payments, alleged misconduct\nThe House Ethics Committee on Friday referred Rep. Cory Mills, R-Fla., to the Justice Department to investigate \"potential criminal activity\" related to more than $450,000 in cash that Mills obtained from an unknown source.\nIn addition, the committee voted to compel Mills to pay just over $11,000 to the Treasury Department for accepting improper gifts while in office, and to correct discrepancies in his financial disclosures. Lawmakers said they decided to refer Mills to the Justice Department because he will soon be leaving Congress. An Army veteran who first took office in 2023, Mills lost the primary for his seat in November.\nA woman who moved in with Mills in 2024 testified to the committee that Mills kept \"money bags\" from different banks in their shared closet that amounted to \"tens of thousands of dollars of cash,\" according to an investigative report by the committee.\nAccording to the report, the unidentified woman told investigators that \"every time he was coming home, he had cash\" and that other people came to their house with cash. Over time, the woman said, Mills instructed her to use cash for all household expenses.\nBank records obtained by investigators indicate that Mills' personal checking account received frequent cash ATM deposits of under $10,000 throughout his time in Congress. At least nine times since 2023, the amount of cash deposited into Mills' account at different ATMs in a single day amounted to more than $10,000, \"suggesting an intent to evade federal money laundering safeguards\" according to the report. Deposits often happened within days of each other and sometimes happened on the same day.\nBut the committee indicated that the total amount of cash Mills received is still unknown.\nThe report also found that Mills may have omitted or misrepresented information from his financial disclosure statements, which all candidates for Congress are required to publish.\nThe committee's conclusions were informed by more than 4,800 documents obtained by the committee and thirty witness testimonies. The inquiry spanned Mills' life before office, as well as during his campaign for Congress and his time in the House.\nA spokesperson for Mills did not immediately reply to requests for comment.\nBut Mills' rejected the report's findings in a post on social media, claiming investigators never asked him about the source of his cash deposits. He called the committee \"a joke\" and \"a kangaroo court\" and said that he pulled money from bank accounts \"monthly, sometimes weekly,\" citing concerns \"since COVID when we thought banks would freeze money and withdrawals.\"\n\"I advise everyone to always keep cash in an emergency. Also, I am an avid watch and gun collector, many members can attest, since 2015 and it's not uncommon as a collector to buy, sell, and trade up or down,\" Mills wrote online.\nIn another post, referring to the source of the nearly half a million dollars, he added: \"It's unknown because House Ethics not ONCE asked my attorneys or myself for response, provide explanation, or provide proof of funds during an almost 2 hour interview. They never even mentioned this as an issue. It could easily have been provided but that's not what they wanted.\"\nThe report said that there was \"clear evidence\" that Mills' three trips to Syria during the current session violated Congress' ban on accepting gifts from lobbyists and foreign agents. His first trip, in April 2025, was privately sponsored by a non-profit group that promotes U.S.-Syria relations.\nThe report concludes that the organization, Syrian American Alliance for Peace and Prosperity, \"failed to properly disclose its use of federal lobbyists when seeking approval for the trip\" and found that some of the group's members \"hosted a fundraiser for Representative Mills while in Syria.\" Investigators also determined that Mills \"improperly linked his official activity with campaign support.\" During that visit, Mills also took a trip to Turkey that was not part of his planned itinerary.\nMills returned to Syria in September 2025 and April 2026 in visits he purportedly made in his personal capacity, though both times he met with Syrian government officials, according to the report.\nThe report also found that Mills \"engaged in a disturbing pattern of behavior towards women that was exacerbated by his status as a Member of Congress.\"\nThat behavior included harassing one woman after their break-up to the point that she obtained a court order of protection against him, and shortly thereafter dating another woman who called the police following an argument with him. Mills also did not disclose during his interview with investigators that he had a relationship with the daughter of one of his staffers.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "RTVE",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "El soldado que apostó en Polymarket por la captura de Maduro es declarado culpable de fraude electrónico",
+   "enlace": "https://www.rtve.es/noticias/20261219/soldado-aposto-polymarket-por-captura-maduro-declarado-culpable-fraude-electronico/17367065.shtml",
+   "publicada": "2026-12-19T00:24+00:00",
+   "vista": "2026-12-19T00:36+00:00",
+   "resumen": "",
+   "texto": "El soldado que apostó en Polymarket por la captura de Maduro es declarado culpable de fraude electrónico\n- Gannon Ken Van Dyke, de 38 años, podría enfrentar una pena máxima de 20 años de prisión\n- Su caso es el primero conocido de tráfico de información relacionado con los mercados de predicciones\nEl soldado Gannon Ken Van Dyke, que apostó en Polymarket por la captura del depuesto presidente venezolano Nicolás Maduro, en la que estuvo implicado, ha sido declarado culpable de fraude electrónico, mientras que el jurado lo ha absuelto de los otros cuatro cargos que enfrentaba.\nVan Dyke, de 38 años, podría enfrentar una pena máxima de 20 años de prisión por el cargo por el que ha sido hallado culpable.\nEl jurado lo ha absuelto de uso indebido de información gubernamental confidencial para obtener beneficios personales, robo de información gubernamental no pública, fraude en el mercado de materias primas y la realización de una transacción monetaria con bienes derivados de una actividad ilícita específica.\nSu caso es el primero conocido de insider trading (tráfico de información) relacionado con los mercados de predicciones, que permiten apostar dinero a un sí o un no en acontecimientos reales de todo tipo.\nVan Dyke, que participó en la planificación y ejecución de la Operación Resolución Absoluta, que desembocó en la captura de Maduro el 3 de enero, creó una cuenta en Polymarket el 26 de diciembre de 2025 e hizo 13 apuestas entre el 27 de diciembre y el 2 de enero de 2026 por valor de 33.000 dólares, respondiendo \"sí\" a posiciones sobre si el líder chavista estaría \"fuera\" antes del 31 de diciembre de 2026, entre otras. Ganó más de 400.000 dólares.\nConfesó que recibió información clasificada\nEsta semana, confesó ante el tribunal que recibió información clasificada pero que esta no influyó en sus apuestas, algunas de las cuales llevó a cabo a bordo del buque USS Iwo Jima, que posteriormente trasladaría a Maduro hasta EE.UU.\nAdemás, indicó que no sabía que lo que estaba haciendo era ilegal ni que sus actos podrían llevarle a perder la pensión a la que habría podido optar en un año y medio.\nA lo largo del juicio, han acudido a la corte otros soldados que testificaron sobre la operación estadounidense para capturar a Maduro, y uno de ellos aseguró que era \"sentido común\" que toda la información que recibían era clasificada y no podía usarse con fines personales. Van Dyke había firmado un acuerdo de confidencialidad el 8 de diciembre de 2025.\nPolymarket, en entredicho por otras causas\nLas páginas web de predicción como Polymarket o Kalshi, que permiten apostar a que un acontecimiento se va a producir, ya han sido cuestionadas por el conflicto en Oriente Medio. Varias cuentas de Polymarket ganaron 1,2 millones de dólares tras apostar por un ataque estadounidense a Irán el 28 de febrero, cuando empezó la guerra.\nA finales de marzo, una ola de ventas en el mercado de petróleo minutos antes de un anuncio del presidente estadounidense, Donald Trump, sobre las negociaciones con Irán, desencadenaron la sospecha del uso de información privilegiada.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "RTVE",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Muere a los 84 años la actriz canadiense Geneviève Bujold, una de las grandes figuras del cine de Quebec",
+   "enlace": "https://www.rtve.es/noticias/20261219/muere-a-84-anos-actriz-canadiense-genevieve-bujold-grandes-figuras-del-cine-quebec/17367053.shtml",
+   "publicada": "2026-12-18T23:47+00:00",
+   "vista": "2026-12-19T00:36+00:00",
+   "resumen": "",
+   "texto": "Muere a los 84 años la actriz canadiense Geneviève Bujold, una de las grandes figuras del cine de Quebec\n- Su proyección internacional comenzó en Francia, con La guerra ha terminado (1966), de Alain Resnais\n- Alcanzó el reconocimiento internacional con su interpretación de Ana Bolena en Ana de los mil días (1969)\nLa actriz canadiense Geneviève Bujold ha fallecido este viernes en Los Ángeles a los 84 años, ha informado su hijo Emmanuel.\nLa familia, que no ha revelado la causa del deceso, ha pedido privacidad en estos momentos y ha agradecido \"a los cuidadores que la atendieron con tanta dedicación\".\nEn un comunicado, sus dos hijos, Matthew Almond y Emmanuel Bujold, han destacado que su madre amaba por encima de todo a su familia y al cine. \"Nos enseñó a ser fieles a nosotros mismos y a seguir nuestro propio camino\", han señalado.\nFue una de las grandes figuras del cine de Quebec y una de las primeras intérpretes francófonas de Canadá que lograron abrirse camino en Hollywood, donde alcanzó el reconocimiento internacional con su interpretación de Ana Bolena en Ana de los mil días (1969), papel que le valió un Globo de Oro y una nominación al Óscar, con Richard Burton como Enrique VIII de Inglaterra.\n\"Su talento la llevó a las salas de cine de todo el mundo\", ha dicho el jefe de Gobierno de Quebec, Paul St-Pierre Plamondon, quien ha destacado especialmente su interpretación en Esposa y adúltera (1973). En un mensaje en redes sociales ha recordado que Bujold fue una de las figuras más importantes para dar a conocer internacionalmente el cine quebequés.\nEsposa y adúltera, dirigida por Claude Jutra y basada en la novela de Anne Hébert, es considerada una obra fundamental del cine francocanadiense.\n\"Ya no vivo en Quebec, pero Quebec sigue dentro de mí\", declaró Bujold al Le Journal de Montreal en 2015.\nGlobo de Oro por su interpretación de Ana Bolena\nNacida en Montreal el 1 de julio de 1942, Bujold desarrolló una carrera de más de cinco décadas y participó en más de 70 películas, alternando las grandes producciones estadounidenses con el cine de autor europeo y canadiense.\nEstudió interpretación en el Conservatorio de Arte Dramático de Montreal y comenzó su carrera profesional en el teatro de esa ciudad, antes de dar el salto internacional durante una gira en París.\nSu trayectoria estuvo marcada por una independencia artística que la llevó a trabajar con algunos de los directores más destacados de su generación sin abandonar sus raíces quebequesas.\nSu proyección internacional comenzó en Francia, donde trabajó junto a Yves Montand en La guerra ha terminado (1966), dirigida por Alain Resnais y escrita por Jorge Semprún. La película, centrada en un militante comunista español que lucha contra la dictadura franquista desde el exilio, abrió a Bujold las puertas del cine europeo y la situó en el radar de Hollywood.\nEn la meca del cine protagonizó películas como Terremoto (1974), junto a Charlton Heston; Obsesión (1976), de Brian de Palma; Coma (1978), de Michael Crichton, junto a Michael Douglas; y En la cuerda floja (1984), con Clint Eastwood.\nTambién destacó su colaboración con el director canadiense David Cronenberg en Inseparables (1988), donde compartió protagonismo con Jeremy Irons.\nBujold continuó trabajando en producciones independientes y canadienses, entre ellas Siempre estaré contigo (2012), en la que interpretó a una mujer con demencia, y Chorus (2015), dirigida por el quebequés François Delisle.\nEn Canadá, ganó tres premios del cine canadiense a la mejor actriz, un Premio Genie y un Premio Gémeaux. En 2018, recibió el Premio del Gobernador General a la Artes Escénicas por su trayectoria, uno de los máximos galardones del país para un artista.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "The Objective",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Trump señala al Gobierno cubano: «Algo sucederá en menos de dos años»",
+   "enlace": "https://theobjective.com/internacional/2026-12-19/trump-gobierno-sucedera/",
+   "publicada": "2026-12-19T00:12+00:00",
+   "vista": "2026-12-19T00:36+00:00",
+   "resumen": "El presidente de Estados Unidos, Donald Trump, ha advertido este viernes al Gobierno cubano de que «algo pasará en menos de dos años», aunque ha sugerido […]",
+   "texto": "El presidente de Estados Unidos , Donald Trump , ha advertido este viernes al Gobierno cubano de que «algo pasará en menos de dos años », aunque ha sugerido que podría producirse incluso antes, sin querer referirse a una posible intervención en la isla. «Creo que en los próximos dos años ocurrirá algo muy trascendental y positivo en relación con Cuba , aunque quizá suceda antes», ha señalado el mandatario durante una rueda de prensa conjunta con su homólogo surcoreano en su residencia de Mar-a-Lago, en Florida. Asimismo, ha añadido que el Gobierno liderado por el presidente cubano, Miguel Díaz-Canel , «no tendrá más remedio que caer ». «No quiero seguir hablando ahora mismo de derrocar un régimen ni a nadie más, pero hay algunos que van a caer. No tendrán más remedio que caer», ha apuntado. Trump: \"I think something very dramatic and positive will happen with Cuba before two years, but it may go faster than that\" — Aaron Rupar (@atrupar.com) 2026-12-18T21:36:20.525Z El inquilino de la Casa Blanca ha manifestado varias veces sus intenciones de lanzar incluso una breve campaña militar contra Cuba antes de abandonar su cargo. Trump ha sostenido en distintas ocasiones que la isla «caerá» y ha apuntado a que podría convertirse en el próximo objetivo de Washington una vez concluyan las operaciones contra Irán . Las tensiones han aumentado desde principios de año, cuando Washington impuso en enero un bloqueo petrolero a la isla, amenazando con sanciones y aranceles a cualquier país que entregue energía a Cuba, que ha denunciado la inacción internacional ante estas acciones de Estados Unidos. Esta situación ha ahondado la crisis de abastecimiento, especialmente después de que La Habana perdiera el suministro desde Venezuela tras la operación militar estadounidense del 3 de enero en Caracas, que se saldó con más de cien muertos y la captura del presidente venezolano, Nicolás Maduro, y su esposa, Cilia Flores.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "SIC Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Embaixador ucraniano no Reino Unido apresenta demissão a Zelensky",
+   "enlace": "https://sicnoticias.pt/especiais/guerra-russia-ucrania/2026-12-19-embaixador-ucraniano-no-reino-unido-apresenta-demissao-a-zelensky-bf7b7aeb",
+   "publicada": "2026-12-19T00:26+00:00",
+   "vista": "2026-12-19T00:36+00:00",
+   "resumen": "Valeri Zaluzhni é uma figura de grande relevância, dado o seu historial como chefe das Forças Armadas, cargo do qual foi substituído por ordem do próprio Zelensky.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: HTTP Forbidden for url: https://sicnoticias.pt/especiais/guerra-russia-ucrania/2026-12-19-embaixador-ucraniano-no-reino-unido-aprese"
+  },
+  {
+   "fuente": "SIC Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Codiretor de \"Vingadores: Doomsday\" apela aos fãs para ignorarem as críticas e \"formarem as próprias opiniões\"",
+   "enlace": "https://sicnoticias.pt/cultura/cinema/2026-12-18-codiretor-de-vingadores-doomsday-apela-aos-fas-para-ignorarem-as-criticas-e-formarem-as-proprias-opinioes-d2523881",
+   "publicada": "2026-12-18T23:55+00:00",
+   "vista": "2026-12-19T00:36+00:00",
+   "resumen": "O filme recebeu 41% de aprovação no site Rotten Tomatoes, uma percentagem baixa para um filme dos \"Vingadores\". Vários críticos internacionais descreveram o filme como inacabado e com uma narrativa apressada.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: HTTP Forbidden for url: https://sicnoticias.pt/cultura/cinema/2026-12-18-codiretor-de-vingadores-doomsday-apela-aos-fas-para-ignorar"
+  },
+  {
+   "fuente": "SIC Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "“Tenho de estar aos gritos dentro de algumas lojas, é inacreditável. Nem sei se vou pedir um tamanho diferente um ou vodka laranja”",
+   "enlace": "https://sicnoticias.pt/podcasts/irritacoes/2026-12-18-tenho-de-estar-aos-gritos-dentro-de-algumas-lojas-e-inacreditavel.-nem-sei-se-vou-pedir-um-tamanho-diferente-um-ou-vodka-laranja-d7a4ebed",
+   "publicada": "2026-12-18T23:35+00:00",
+   "vista": "2026-12-19T00:36+00:00",
+   "resumen": "Luana do Bem diz não conseguir entender a política em torno da escolha das playlists musicais de algumas lojas de roupa.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: HTTP Forbidden for url: https://sicnoticias.pt/podcasts/irritacoes/2026-12-18-tenho-de-estar-aos-gritos-dentro-de-algumas-lojas-e-in"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"A oposição cometeu erros e o primeiro-ministro beneficiou disso. Agora, acaba o ano muito melhor politicamente\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/a-oposicao-cometeu-erros-e-o-primeiro-ministro-beneficiou-disso-agora-acaba-o-ano-muito-melhor-politicamente/6b25bf6c0cf2c0fc744ba4ad",
+   "publicada": "2026-12-18T23:49+00:00",
+   "vista": "2026-12-19T00:36+00:00",
+   "resumen": "&lt;p&gt;Jo&#xe3;o Marques de Almeida, comentador da CNN Portugal, sublinha, no entanto, que o Governo, sendo minorit&#xe1;rio, &quot;n&#xe3;o pode deslumbrar-se e ficar absolutamente convencido de que virou a p&#xe1;gina pol&#xed;tica e n&#xe3;o enfrenta problemas&quot;.&lt;/p&gt;",
+   "texto": "\"A oposição cometeu erros e o primeiro-ministro beneficiou disso. Agora, acaba o ano muito melhor politicamente\"\n\t                Há 45 min\n\t            \nJoão Marques de Almeida, comentador da CNN Portugal, sublinha, no entanto, que o Governo, sendo minoritário, \"não pode deslumbrar-se e ficar absolutamente convencido de que virou a página política e não enfrenta problemas\".",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"Criou-se um espaço de respiração até ao próximo OE que dá algum conforto para o Governo dar mais visibilidade ao que está a fazer\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/criou-se-um-espaco-de-respiracao-ate-ao-proximo-oe-que-da-algum-conforto-para-o-governo-dar-mais-visibilidade-ao-que-esta-a-fazer/6b25bfa40cf294b9345ee707",
+   "publicada": "2026-12-18T23:49+00:00",
+   "vista": "2026-12-19T00:36+00:00",
+   "resumen": "&lt;p&gt;Assun&#xe7;&#xe3;o Cristas, comentadora da CNN Portugal, analisa as reformas em curso na Justi&#xe7;a.&lt;/p&gt;",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"Donald Trump amadureceu. Neste momento, já dá um período temporal de dois anos para resolver situações\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/donald-trump-amadureceu-neste-momento-ja-da-um-periodo-temporal-de-dois-anos-para-resolver-situacoes/6b25b8650cf22114c912b9ef",
+   "publicada": "2026-12-18T23:48+00:00",
+   "vista": "2026-12-19T00:36+00:00",
+   "resumen": "&lt;p&gt;Rui Henrique Santos, comentador de Internacional da CNN Portugal, analisa os contornos de uma eventual interven&#xe7;&#xe3;o militar norte-americana em Cuba.&lt;/p&gt;",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Despiste de pesado corta A1 em Vila Franca de Xira. Condutor acusou taxa de álcool de 2,76 g/l",
+   "enlace": "https://cnnportugal.iol.pt/despiste-de-pesado/a1/despiste-de-pesado-corta-a1-em-vila-franca-de-xira-condutor-acusou-taxa-de-alcool-de-2-76-g-l/20261218/6b25c0ef0cf2c0fc744ba4ae",
+   "publicada": "2026-12-18T23:25+00:00",
+   "vista": "2026-12-19T00:36+00:00",
+   "resumen": "Como alternativa, os automobilistas devem sair no n&#xf3; imediatamente anterior, o da Plataforma Log&#xed;stica de Lisboa Norte / Castanheira do Ribatejo (sa&#xed;da 3A)",
+   "texto": "Como alternativa, os automobilistas devem sair no nó imediatamente anterior, o da Plataforma Logística de Lisboa Norte / Castanheira do Ribatejo (saída 3A)\nUm veículo pesado despistou-se na Autoestrada 1 (A1), ao quilómetro 25, no sentido Norte-Sul, na zona de Carregado, em Vila Franca de Xira.\nO acidente obrigou ao corte total da circulação naquele sentido.\nSubmetido ao teste de alcoolemia, o condutor do pesado acusou uma taxa de álcool no sangue de 2,76 gramas por litro.\nComo alternativa, os automobilistas devem sair no nó imediatamente anterior, o da Plataforma Logística de Lisboa Norte / Castanheira do Ribatejo (saída 3A).",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "EM DIRETO: Banco rende apuramento a Benfica e FC Porto. Faltam 3 jogos",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3100428/em-direto-vianense-mafra-abre-os-oitavos-da-taca-de-portugal#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-17T22:51+00:00",
+   "vista": "2026-12-19T00:36+00:00",
+   "resumen": "",
+   "texto": "Parece que a temporada desportiva de 2026/27 começou ainda ontem, mas a verdade é que já vai quase a meio, de tal maneira que chegou a hora de dar o 'tiro de partida' para os oitavos de final da Taça de Portugal, numa eliminatória que promete ser recheada de grandes emoções, um pouco por todo o país.\nA bola começará a rolar na quarta-feira, às 14h00 (hora de Portugal Continental), com o Vianense-Mafra, e prosseguirá às 18h00, com o Marítimo-Lusitânia de Lourosa, e às 20h45, com o Sporting-Atlético CP. Para quinta-feira, ficam reservados o União de Leiria-FC Porto, às 19h00, e o Benfica-Tondela, às 20h45.\nSeguir-se-á uma pausa, regressando a prova-rainha às 11h00 de 31 de dezembro, com o Felgueiras-Estrela da Amadora. A ronda só irá terminar, no entanto, a 3 de janeiro do próximo ano de 2027, com o Farense-Académica, às 15h30, e o Gil Vicente-Sporting de Braga, às 18h00.\nFique com o Desporto ao Minuto e acompanhe, a par e passo, as principais incidências dois oitavos de final da Taça de Portugal.\nDestaques\n- Solução estava no banco. Benfica sobrevive ao susto e elimina o Tondela há 1 dia\n- Samu vale bilhete para os quartos em vitória com polémica do FC Porto há 1 dia\n- Humilhação em Alvalade. Sporting esmaga Atlético rumo aos quartos da Taça há 2 dias\n- Início de terror acabou em festa. Marítimo bate Lourosa rumo aos quartos há 2 dias\n- Mafra trava Vianense nos penáltis e chega aos quartos da Taça de Portugal há 2 dias\nEm direto\nSolução estava no banco. Benfica sobrevive ao susto e elimina o Tondela\nDavide Rodrigues Araújo há 1 dia\nO Benfica recebeu a equipa do Tondela na eliminatória dos oitavos de final da Taça de Portugal e venceu depois do susto causado pelos beirões para seguir em frente na prova rainha, com golos dos homens vindos do banco.\nBenfica-Tondela: Há bis e não há dúvidas no resultado\nDavide Rodrigues Araújo há 1 dia\nPavlidis foi assistido por Echeverri e coloca o Benfica a caminhar para os 'quartos'. (3-1)\nBenfica-Tondela: Remontada à moda... do banco\nDavide Rodrigues Araújo há 1 dia\nPrestianni foi por ali fora na ala esquerda para encontrar Pavlidis na pequena área e o grego fazer a remontada no Estádio da Luz. (2-1)\nBenfica-Tondela: Foi entrar... e marcar!\nDavide Rodrigues Araújo há 1 dia\nGianluca Prestianni faz o golo do empate menos de cinco minutos após entrar, ao intervalo. (1-1)\nBenfica-Tondela: Marco Silva lança Prestianni\nDavide Rodrigues Araújo há 1 dia\nMarco Silva não perde tempo e coloca Prestianni em campo para o início da segunda parte. (0-1)\nBenfica-Tondela: Tempo de intervalo\nDavide Rodrigues Araújo há 1 dia\nHá surpresa no Estádio da Luz ao intervalo, com o Tondela a vencer pela margem mínima. (0-1)\nBenfica-Tondela: Jhon Durán falha o penálti!\nDavide Rodrigues Araújo há 1 dia\nJhon Durán falha o penálti com sucesso e não consegue empatar o jogo, aos 33 minutos. (0-1)\nBenfica-Tondela: Há grande penalidade!\nDavide Rodrigues Araújo há 1 dia\nJhon Durán derrubado na grande área pelo guardião do Tondela para uma grande penalidade, aos 31 minutos. (0-1)\nSamu vale bilhete para os quartos em vitória com polémica do FC Porto\nRodrigo Querido há 1 dia\nDragões venceram por 2-0 em Leiria.\nBenfica-Tondela: Surpresa na Luz\nDavide Rodrigues Araújo há 1 dia\nGolo do Tondela e há uma grande surpresa no Estádio da Luz, com um remate colocado de Huarte. (0-1)\nBenfica-Tondela: Começa a partida na Luz\nDavide Rodrigues Araújo há 1 dia\nJá rola a bola no encontro dos oitavos de final da Taça de Portugal. (0-0)\nUnião de Leiria-FC Porto: Novo golo no encontro\nRodrigo Querido há 1 dia\nVolta a marcar Samu no encontro!\nUnião de Leiria-FC Porto: Entrar e marcar para os dragões\nRodrigo Querido há 1 dia\nSamu quebra o nulo! Há menos de dez minutos em campo, o espanhol respondeu de cabeça a um cruzamento de Inbeom para inaugurar a contenda (1-0).\nUnião de Leiria-FC Porto: Intervalo no encontro\nRodrigo Querido há 1 dia\nNulo ao intervalo atira resolução do encontro para o segundo tempo.\nMarco Silva muda 10 na Taça. Os onzes iniciais para o Benfica-Tondela\nDavide Rodrigues Araújo há 1 dia\nPontapé de saída do duelo entre Benfica e Tondela está agendado para as 20h45 (horário de Portugal Continental) desta quinta-feira, no Estádio da Luz, a contar para a eliminatória dos oitavos de final da Taça de Portugal.\nUnião de Leiria-FC Porto: Golo anulado à equipa da casa\nRodrigo Querido há 1 dia\nNabil Ondó colocou a bola no fundo das redes de Cláudio Ramos, mas terá cometido falta sobre um oponente. Lance foi anulado.\nUnião de Leiria-FC Porto: Arranca a partida\nRodrigo Querido há 1 dia\nJá se joga na cidade do Lis por um lugar nos quartos de final da Taça de Portugal.\nHumilhação em Alvalade. Sporting esmaga Atlético rumo aos quartos da Taça\nRodrigo Querido há 2 dias\nTurma de Alvalade venceu por 7-1.\nSporting-Atlético CP: Novo minuto, novo golo\nDavide Rodrigues Araújo há 2 dias\nRafael Nel faz o sétimo dos leões e coloca o resultado em números avultados. (7-1)\nSporting-Atlético CP: Sexto golo dos leões no encontro\nRodrigo Querido há 2 dias\nPedro Lima fecha, provavelmente, o resultado em Alvalade.\nSporting-Atlético CP: Mão cheia de golos em Alvalade\nRodrigo Querido há 2 dias\nIssa Doumbia marca o quinto golo dos leões no encontro!\nSporting-Atlético CP: Mais um grande golo em Alvalade e temos goleada\nRodrigo Querido há 2 dias\nGrande golo de Irankunda faz delirar os adeptos em Alvalade! Australiano dispara de longe e temos goleada para os leões (4-1).\nSporting-Atlético CP: Grande golo em Alvalade\nRodrigo Querido há 2 dias\nMarca Luís Guilherme! Brasileiro surge à entrada da área e marca o 3-1\nSporting-Atlético CP: Intervalo em Alvalade\nRodrigo Querido há 2 dias\nLeões em vantagem por 2-1 no regresso aos balneários.\nSporting-Atlético CP: Leões recuperam vantagem perto do intervalo\nRodrigo Querido há 2 dias\nMarca Zalazar! Após um erro na saída de bola do Atlético, o uruguaio recuperou o esférico e, já dentro da área, atirou cruzado para o fundo das redes (2-1).\nSporting-Atlético CP: Empatam os visitantes\nRodrigo Querido há 2 dias\nAí está o golo dos alcantarenses e é da autoria de Caio Santana! Diego Callai defendeu para a frente o remate de Gabriel Costa e, na recarga, o brasileiro surge a atirar para o fundo das redes leoninas (1-1).\nSporting-Atlético CP: Vai haver substituição... do árbitro\nRodrigo Querido há 2 dias\nO árbitro Anzhony Rodrigues vai ter de deixar o terreno de jogo devido a uma lesão. O madeirense assume a função de quarto árbitro e Ricardo Baixinho assume a função de árbitro principal.\nSporting-Atlético CP: Temos golo em Alvalade\nRodrigo Querido há 2 dias\nIoannidis quebra o nulo! Luís Guilherme tirou o cruzamento e o grego apareceu na área a cabecear (1-0).\nSporting-Atlético CP: Início do jogo\nDavide Rodrigues Araújo há 2 dias\nRola a bola no Estádio de Alvalade. (0-0)\nInício de terror acabou em festa. Marítimo bate Lourosa rumo aos quartos\nDavide Rodrigues Araújo há 2 dias\nO Marítimo começou a partida logo a perder, aos sete segundos, frente ao Lusitânia de Lourosa, mas acabou por dar a volta e seguir em frente com alguma tranquilidade para os quartos de final da Taça de Portugal.\nPaulo Fonseca confirma surpresas. Os onzes para o Sporting-Atlético CP\nRodrigo Querido há 2 dias\nEncontro arranca às 20h45.\nMarítimo-Lourosa: Hattrick consumado\nDavide Rodrigues Araújo há 2 dias\nAdrián Butzke faz um grande golo para completar o seu hattrick, aos 65 minutos, para consolidar a vitória do Marítimo. (4-1)\nMarítimo-Lourosa: Mais um golo madrugador!\nDavide Rodrigues Araújo há 2 dias\nNo início da segunda parte, houve golo de Martín Tejón aos 50 segundos após o recomeço. (3-1)\nMarítimo-Lourosa: Tempo para intervalo\nDavide Rodrigues Araújo há 2 dias\nO encontro chega ao intervalo depois de uma reviravolta no marcador. (2-1)\nMarítimo-Lourosa: Insulares dão a volta ao encontro\nRodrigo Querido há 2 dias\nButzke bisa na partida e assina a remontada do Marítimo (2-1).\nMarítimo-Lourosa: Está reposta a igualdade\nDavide Rodrigues Araújo há 2 dias\nAdrián Butzke faz o golo do empate, aos 37 minutos, ao responder da melhor forma a uma bola parada, aproveitando um ressalto para atirar a contar para o fundo das redes. (1-1)\nMarítimo-Lourosa: E já há golo (digno dos apanhados)\nDavide Rodrigues Araújo há 2 dias\nO Lourosa chega à vantagem aos oito segundos (!) de jogo, com um erro fatal de Francisco Vieites a falhar o remate diretamente da bola de saída do Marítimo, deixando João Silva com a baliza escancarada para inaugurar o marcador! (0-1)\nMarítimo-Lourosa: Início do jogo\nDavide Rodrigues Araújo há 2 dias\nJá se joga nos Barreiros. (0-0)\nMarítimo-Lourosa: Já há onzes iniciais nos Barreiros\nDavide Rodrigues Araújo há 2 dias\nOnze do Marítimo: Vieites, Igor Julião, Fernandes, Nilton, Domínguez, Martín Tejón, Simo, Adrián Butzke, Danilovic, Samy Bamba e Romain Correia.\nOnze do Lusitânia de Lourosa: Gabriel, Dylan, Silvério, Montez, Mika Borges, João Silva, Paulité, Fabinho, Guilherme, Machado e Teixeira.\nMafra trava Vianense nos penáltis e chega aos quartos da Taça de Portugal\nRodrigo Querido há 2 dias\nDepois de um empate sem golos ao final de 120 minutos de jogo, com tempo extra à mistura, o Mafra eliminou o Vianense e qualificou-se para a próxima ronda da Taça de Portugal.\nVianense-Mafra: O desempate nos penáltis\nDavide Rodrigues Araújo há 2 dias\nA ordem das grandes penalidades decide-se com o Mafra a bater primeiro:\n0-1, marca Niang, pelo Mafra;\n1-1, marca Reko, pelo Vianense;\n1-2, marca João Silva;\n2-2, Bruno Silva não treme;\n2-3, Leandro Alves supera Vítor São Bento;\n3-3, Nsonga atira rasteiro;\n3-4, Lenio Neves bate para a direita, sem muito balanço;\n3-4, Pedro Silva defende o remate de Pedro Soares;\n3-5, marca Celso Raposo bate à panenka e o Mafra segue em frente.\nVianense-Mafra: Vamos para grandes penalidades\nDavide Rodrigues Araújo há 2 dias\nO nulo não se desfez em 120 minutos, com as grandes penalidades a serem a decisão da eliminatória. (0-0)\nVianense-Mafra: Golo anulado!\nDavide Rodrigues Araújo há 2 dias\nO Mafra chegou à vantagem no marcador, aos 76 minutos, com um cabeceamento certeiro de Maiga, mas o VAR entrou em ação e anulou o lance por fora de jogo.. (0-1)\nVianense-Mafra: Tudo empatado ao intervalo\nCarlos Pereira Fernandes há 2 dias\nOs primeiros 45 minutos chegam ao fim com um empate sem golos a subsistir no marcador do Estádio Dr. José de Matos.\nVianense-Mafra: Arrancam os 'oitavos' da Taça de Portugal\nCarlos Pereira Fernandes há 2 dias\nFique com o Desporto ao Minuto e acompanhe, a par e passo, as principais incidências do jogo inaugural desta eliminatória da prova rainha do futebol nacional.\nVianense-Mafra: Já há onzes em Viana do Castelo\nCarlos Pereira Fernandes há 2 dias\nVianense: Vítor São Bento; Dionísio Mendonça, Yuri Pierre, Laércio, Rashid; Maga, Hamed Doukouré, Reko Silva; Rodrigo Melro, Moisés Conceição e Khalid Hachadi.\nMafra: Pedro Silva; Francisco Ferreira, Moussa Camara, Kauê Alves; João Silva, Rodrigo Matos, Lénio Neves, Yacouba Maiga; Braíma Sambú, Goba Zakpa e Mamor Niang.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Funicular dos Guindais no Porto reabre em janeiro após paragem de cinco meses",
+   "enlace": "https://rr.pt/noticia/pais/2026/12/19/funicular-dos-guindais-no-porto-reabre-em-janeiro-apos-paragem-de-cinco-meses/498180/?utm_medium=rss",
+   "publicada": "2026-12-19T00:09+00:00",
+   "vista": "2026-12-19T00:36+00:00",
+   "resumen": "\"O encerramento, há cinco meses, ficou a dever-se à necessidade de substituição de alguns componentes do Funicular\", diz a empresa.",
+   "texto": "Transportes\nFunicular dos Guindais no Porto reabre em janeiro após paragem de cinco meses\n19 dez, 2026 - 00:09 • Lusa\n\"O encerramento, há cinco meses, ficou a dever-se à necessidade de substituição de alguns componentes do Funicular\", diz a empresa.\nO Funicular dos Guindais, no Porto, que está encerrado há cinco meses, vai reabrir em janeiro após a substituição de alguns componentes, disse na sexta-feira à Lusa fonte oficial da Mobt Porto, empresa que assegura a gestão do equipamento.\n\"A reabertura do Funicular dos Guindais está prevista para o início do ano de 2027, já no próximo mês de janeiro\", pode ler-se numa resposta da Mobt Porto (nova designação da STCP Serviços) a questões da Lusa sobre o equipamento encerrado há cinco meses, precisamente desde 18 de julho.\nDe acordo com a empresa, \"o encerramento, há cinco meses, ficou a dever-se à necessidade de substituição de alguns componentes do Funicular, cuja produção é assegurada por uma empresa internacional especializada\" e \"a entrega dos componentes está prevista ainda para dezembro, seguindo-se a respetiva instalação e posterior certificação pelo Instituto da Mobilidade e dos Transportes (IMT)\".\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\n\"A pronúncia do IMT só terá lugar em 2027, após a instalação dos componentes que permitirá realizar a certificação\", referiu a mesma fonte à questão da Lusa sobre a certificação pelo instituto.\nA Mobt Porto assegura que \"o equipamento não apresenta qualquer anomalia\" e que \"este período de encerramento deve-se exclusivamente ao prazo de entrega dos materiais\".\nPorto\nFunicular dos Guindais suspenso por prudência e por tempo indeterminado\nA suspensão acontece desde sábado e foi uma \"medid(...)\nEm 23 de julho, fonte oficial da mesma empresa, então designada STCP Serviços, tinha referido à Lusa que o funicular tinha parado por tempo indeterminado numa \"medida preventiva\" tomada \"por uma questão de prudência\" e \"enquadrada num procedimento normal de certificação\".\nÀ data, a STCP Serviços atribuiu o encerramento ao \"processo de renovação da sua certificação pelo Instituto da Mobilidade e dos Transportes (IMT), processo que está a ser acompanhado pela STCP Serviços e pela Liftech, entidade responsável pela operação e manutenção do equipamento\".\n\"No decurso do respetivo processo de renovação e apesar de a grande maioria das ações identificadas na auditoria extraordinária promovida pela STCP Serviços no final de 2025 já se encontrar implementada foi entendido, por uma questão de prudência e em articulação com as entidades envolvidas, suspender temporariamente a atividade\", disse então à Lusa.\nEm setembro de 2025, na sequência do acidente no Elevador da Glória, em Lisboa, a então STCP Serviços \"promoveu, por iniciativa própria, uma auditoria extraordinária ao Funicular dos Guindais, numa lógica de prevenção e reforço das boas práticas de segurança\".\nA empresa salienta que as conclusões do relatório \"não colocam em causa a segurança do equipamento, nem identificam qualquer situação que impedisse a sua atividade\", mas incluiu \"um conjunto de recomendações de melhoria, como é habitual neste tipo de avaliações, tendo sido definido posteriormente uma calendarização para a implementação faseada dessas medidas\", tendo a maioria, em julho, já sido concretizada.\nNo dia 17 de julho, a empresa anunciou o encerramento do funicular, por tempo indeterminado, para trabalhos de manutenção.\nO Funicular dos Guindais já tinha estado encerrado entre novembro de 2023 e abril de 2024 para trabalhos de manutenção que incluíram a renovação das cabines.\nNa sua configuração mais recente, o Funicular dos Guindais está aberto ao público desde 2004, mas as suas origens remetem a um veículo inaugurado em 1891, que deixou de circular dois anos depois, na sequência de um acidente.\n- Noticiário das 0h\n- 19 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Seis livros novos para oferecer no Natal",
+   "enlace": "https://rr.pt/artigo/ensaio-geral/2026/12/18/seis-livros-novos-para-oferecer-no-natal/498178/?utm_medium=rss",
+   "publicada": "2026-12-18T23:50+00:00",
+   "vista": "2026-12-19T00:36+00:00",
+   "resumen": "Se ainda anda à procura de um presente de Natal, no Ensaio Geral sugerimos seis livros novos. Do romance aos contos, dos livros de música aos infantis, temos neste Ensaio Geral várias propostas. Ouça o que dizem autores como José Eduardo Águaluza, Juan Gabriel Vazquez, Joana Bértolo, José Mário Silva, Mafalda Veiga ou Maria João Figueiredo sobre os seus livros. Contamos ainda com as sugestões semanais de Guilherme D’Oliveira Martins, do Centro Nacional de Cultura.",
+   "texto": "Ensaio Geral\nSeis livros novos para oferecer no Natal\n18 dez, 2026 • Maria João Costa\nSe ainda anda à procura de um presente de Natal, no Ensaio Geral sugerimos seis livros novos. Do romance aos contos, dos livros de música aos infantis, temos neste Ensaio Geral várias propostas. Ouça o que dizem autores como José Eduardo Águaluza, Juan Gabriel Vazquez, Joana Bértolo, José Mário Silva, Mafalda Veiga ou Maria João Figueiredo sobre os seus livros. Contamos ainda com as sugestões semanais de Guilherme D’Oliveira Martins, do Centro Nacional de Cultura.\nComentários",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Multas por falta de inspeção automóvel sobem 21% e ultrapassam as 22 mil",
+   "enlace": "https://rr.pt/noticia/pais/2026/12/18/multas-por-falta-de-inspecao-automovel-sobem-21-e-ultrapassam-as-22-mil/498177/?utm_medium=rss",
+   "publicada": "2026-12-18T23:39+00:00",
+   "vista": "2026-12-19T00:36+00:00",
+   "resumen": "Em média, 67 condutores foram fiscalizados por infrações por falta de Inspeção Periódica Obrigatória.",
+   "texto": "Rodovia\nMultas por falta de inspeção automóvel sobem 21% e ultrapassam as 22 mil\n18 dez, 2026 - 23:39 • Lusa\nEm média, 67 condutores foram fiscalizados por infrações por falta de Inspeção Periódica Obrigatória.\nAs multas por falta de inspeção automóvel aumentaram 21% nos primeiros 11 meses do ano, face ao mesmo período do ano passado, levando a PSP a autuar mais de 22 mil condutores, revelou esta sexta-feira a força de segurança.\nEntre 1 de janeiro e 30 de novembro, a Polícia de Segurança Pública (PSP) detetou 22.250 infrações por falta de Inspeção Periódica Obrigatória (IPO), correspondentes a uma média de 67 condutores fiscalizados diariamente por esta infração, anunciou em comunicado.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\nComparando com igual período de 2025, quando foram registadas 18.380 infrações, houve um aumento de cerca de 21%, correspondente a mais 3.870 infrações por falta de IPO, números que, segundo a PSP, reforçam a necessidade de sensibilizar os condutores para a importância do cumprimento dos prazos legais de inspeção dos veículos.\nMultimédia\nRadiografia 2026: acontecimentos e personalidades do ano\nDa revolução da IA como possível ameaça existencia(...)\n\"A falta de IPO válida constitui uma infração rodoviária e pode representar um risco acrescido para a segurança rodoviária, sobretudo quando os veículos não reúnem as condições técnicas necessárias para circular\", salienta.\nEsta inspeção permite verificar o estado de funcionamento de componentes essenciais à segurança dos veículos, nomeadamente os pneus, os sistemas de travagem, a direção, a suspensão e os sistemas de iluminação e sinalização, particularmente importantes perante condições meteorológicas adversas, como as previstas para os próximos dias.\nNeste contexto, a PSP apela aos condutores para verificarem a data limite da inspeção, lembrando que a segurança rodoviária constitui um dos pilares da operação \"Festas em Segurança 2026/2027\" que hoje iniciou, reforçando as ações de prevenção, sensibilização e fiscalização rodoviária até 3 de janeiro em todo o país.\nExplicador Renascença\nMultas vão deixar de ser em papel. Como vai funcionar o novo sistema?\nNo Explicador Renascença, esclarecemos o que é o n(...)\n- Noticiário das 0h\n- 19 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "RTVC",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "El tiempo en Canarias: fotos y vídeos de diciembre 2026",
+   "enlace": "https://rtvc.es/el-tiempo-canarias-fotos-videos-diciembre-2026/",
+   "publicada": "2026-12-18T19:24+00:00",
+   "vista": "2026-12-19T00:36+00:00",
+   "resumen": "",
+   "texto": "Así se ve el tiempo en Canarias a través de los ojos de nuestra audiencia. El departamento de Meteorología de Televisión Canaria emite cada día las mejores imágenes que recibe por WhatsApp y correo electrónico. En esta galería recopilamos las mejores fotos y vídeos de diciembre en las islas. Podremos tener lluvia, nieve, calima, oleaje, amaneceres y mucho más.\nFotos y vídeos del tiempo en Canarias en diciembre\n18 diciembre\n17 diciembre\n16 diciembre\n15 diciembre\n13 diciembre\n12 de diciembre\n11 de diciembre\n10 de diciembre\n9 de diciembre\n8 de diciembre\n7 de diciembre\n4 de diciembre\n3 de diciembre\n2 de diciembre\n1 de diciembre\nCómo enviar tus fotos y vídeos a El Tiempo\nSi quieres participar en nuestra sección de Televisión Canaria de El Tiempo puedes enviar tus fotos y vídeos:\n- Tenemos habilitado un whatsapp para recibirlas en el 637 344 344\n- También se pueden enviar por correo electrónico a grupometeo@tvcanaria.tv\nConsejos para tus imágenes\n- Graba y fotografía en horizontal.\n- Indica la isla, el municipio y la fecha.\n- Añade tu nombre para poder citarte.\n- No te pongas en riesgo para conseguir una imagen.\nRecuerda que al enviar tus fotos y vídeos, estás dando el consentimiento para el uso de las mismas en los espacios del tiempo y canales digitales de RTVC.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "La pedagogía del cine de animación",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/la-pedagogia-del-cine-de-animacion/",
+   "publicada": "2026-12-19T00:01+00:00",
+   "vista": "2026-12-19T00:36+00:00",
+   "resumen": "Del cuento tradicional a las pantallas",
+   "texto": "Antes de entrar en materia, nos gustaría ofrecer primero un contradiscurso. Citando a Guillermo del Toro, “la animación no es un género, es un medio”. Es decir, es una herramienta para contar todo tipo de historias y para todas las edades. Que hayamos decidido usarla para obras dirigidas a un público familiar o infantil es coyuntural. También es importante apuntar que las pantallas no deben ser un sustituto de otros recursos pedagógicos o de entretenimiento, sino un instrumento más para ayudar a desarrollar las capacidades de niños y niñas, evitando caer en el abuso. Sin embargo, no podemos negar que nos encontramos en una sociedad audiovisual y que las nuevas generaciones cada vez más se relacionan con el medio a través de imágenes y sonidos que nos llegan a través de toda una variedad de dispositivos. Si hace un siglo la alfabetización era un objetivo ineludible para el desarrollo social, a día de hoy es cada vez más imperante desarrollar nuestras habilidades de comprensión audiovisual. Y en esto, sí, la animación ofrece una serie de características que facilitan esta labor en las primeras etapas de desarrollo. Érase una vez Érase una vez una sociedad en la que el conocimiento pasaba de generación en generación de manera oral, con pequeñas historias que transmitían enseñanzas y preparaban a los más pequeños para enfrentarse al mundo. Estudiosos del folclore y la tradición cuentística como Vladimir Propp o Bruno Bettelheim ayudaron a generar una morfología y clasificación fundamental para comprender no sólo la evolución, sino cómo determinadas narrativas recurrentes han servido para transmitir valores y enseñanzas, más allá de los contextos específicos que las crearon, y ayudar a niños y niñas a dar sentido a sus emociones, miedos y conflictos internos. En el frenético mundo de las autopistas virtuales de información en el que nos encontramos, aquella cuentística tradicional ha quedado sustituida por nuevos formatos y medios, pero mantiene un flujo generacional (¿qué progenitor no ha querido iniciar a su hijo o hija con aquellas películas que le marcaron en su infancia?). La primera infancia o el campo de la experimentación Los primeros años son los más complicados. Hay una barrera lingüística que separa a progenitores de infantes, especialmente a bebés que aún están en una etapa prelingüística. Aquí formas y colores, al igual que sonidos y música se convierten en los principales instrumentos comunicativos. La animación hace uso de formas simples y colores básicos para llamar la atención e ir moldeando la comprensión del medio del espectador. Normalmente se utilizan piezas de corta duración para ir construyendo también la capacidad de atención del bebé. Ejemplos recientes de esto los podemos encontrar en producciones como Pocoyo, Momonsters o Jasmine & Jambo. Lamentablemente, encontramos un importante abismo a la hora de dar el salto a la sala de cine. La mayor parte del cine de animación va más dirigido a espectadores que superan la franja de 4 años; sin embargo, en ese periodo de los 2-3 años, que es cuando los progenitores se aventuran a esa primera experiencia en el cine, faltan películas que ayuden en esa transición. Es en temporadas como la navideña o los meses de verano donde podemos encontrar algún estreno, pero la mayor parte del año es terreno yermo. Descubriendo el mundo El cine de animación ha recogido el testigo de la cuentística tradicional. Es cierto que los cuentos infantiles siguen teniendo un valor cultural, aunque por lo general hablamos de relatos que datan de los siglos XVII y XVIII, y, si bien hay valores universales, los modelos de sociedad han cambiado y es importante educar, entre otras cosas, en igualdad, diversidad, con modelos de familias que se ajusten a nuestra realidad, que ayuden a expresar y gestionar las emociones. El cine de animación reciente nos habla de sororidad (“Frozen”), de relacionarse en diversidad (“Luca”), los cambios físicos (“Red”), gestionar las emociones (“Del Revés”), aceptar procesos de cambio (“Toy Story 3”), el distanciamiento de las personas queridas por diferentes factores de la vida (“Dream Robots”) o enfrentarnos a procesos dolorosos como la muerte de seres cercanos (“Coco”). Tendemos a querer evitar procesos traumáticos a nuestros hijos e hijas, sin embargo, hay un valor necesario en los momentos más dramáticos que experimentamos a través del cine. La muerte de Bambi o de Mufasa, el encierro de la madre de Dumbo, el prólogo de “Up” o el epílogo de “Toy Story 3” son momentos muy emocionales, que nos marcan de por vida, pero, al mismo tiempo, suponen experiencias pilotos, que nos permiten familiarizarnos desde el espacio seguro del cine, con situaciones que nos va a deparar la vida en un momento u otro, y que gracias a estas películas no llegaran emocionalmente preparados para ellos. El cine como lección de vida El cine es, por lo tanto, una herramienta pedagógica fundamental, que nos forja como seres humanos y nos prepara para el mundo. Una sana educación cinematográfica nos ayuda a aspirar a ser la mejor versión de nosotros mismos, al mismo tiempo que nos proporciona aprendizaje, empatía y cultura. Manuel E. Díaz Noda Divulgador cinematográfico. Miembro de Charlas de Cine .",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Juan Carlos Batista diseña los Bombones de Autor de El Aderno",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/juan-carlos-batista-disena-bombones-autor-el-aderno/",
+   "publicada": "2026-12-19T00:00+00:00",
+   "vista": "2026-12-19T00:36+00:00",
+   "resumen": "La caja refleja edificios históricos de Buenavista con manchas de color que evocan el chocolate cuando se derrite o cuando a uno se le hace la boca agua",
+   "texto": "El obrador El Aderno ha presentado una nueva edición, la decimoquinta, de sus Bombones de Autor, que este año ha diseñado el artista tinerfeño Juan Carlos Batista , a quien José Luis Conde, periodista gastronómico de DIARIO DE AVISOS definió como “autodidacta, escultor, pintor, dibujante, impresor digital, en definitiva un referente sólido del arte canario y español”. Batista, según el presentador, “ha sido definido como un luchador de trincheras que combate la indolencia y la injusticia con la razón, la ética, la estética pero también con el humor”. Juan Carlos Batista ha diseñado una caja que, en blanco y negro, refleja la iglesia y otros edificios históricos de Buenavista sobre los que superpone machas de color “como manchas de agua porque, dijo, se te hace la boca agua al ver los bombones; o cremas derretidas, como el chocolate. En definitiva, un relato de la apuesta de El Aderno a la cultura”. Batista admitió que “yo no soy realmente pintor, así que me he enfrentado a cosas que no había hecho”. Añadió que “me pareció fácil dibujar con chocolates de colores, hasta que llegó Alejandra Hernández -jefa de partida de chocolate de El Aderno- y realizó unos dibujos fantásticos”. Los sabores elegidos este año para los bombones son sabores clásicos del obrador aunque, según Alejandra Hernández, “antes de decidirse Batista los probó todos”. Y el artista corroboró lo dicho poniendo cara de pillo, de no me pude resistir. “Me gustaron todos los sabores. Y los rosquetes también”, dijo para que no quedara ninguna duda de que “me ha encantado” la experiencia. Finalmente, la caja, de 12 bombones, incluye los sabores de lavanda, coco y limón, pasión, frambuesa y jengibre, albaricoque y canela y naranja. La concejala del Ayuntamiento de Buenavista, Ingrid Regalado Álvarez, destacó la iniciativa de El Aderno de “vincular algo tan rico con el patrimonio del municipio”, que además “contribuye a llevar el nombre de Buenavista más allá de los límites de la localidad”. Por último, Teobaldo Méndez, propietario de El Aderno, anunció que el próximo año volvería a sacar una nueva caja de Bombones de Autor. a presentación se llevó a cabo en la casona propiedad de Teobaldo Méndez donde se ha habilitado un espacio en el que se exponen todos los trabajos realizados hasta ahora por artistas de la talla de Gonzalo González, Luis Kersch, Fernando Álamo, Adassa Santana, Sergio Gil, Ernesto Valcárcel, Idaira del Castillo, Carlos Matallana, Karina Beltrán, Maribel Nazco, Santiago Palenzuela, Juan Gopar, Luis Palmero, Martín y Sicilia, algunos Premio Canarias de Bellas Artes.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "El tranvía de Tenerife dejará de prestar servicio este fin de semana durante más de 17 horas por falta de personal",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/tranvia-de-tenerife-nueva-suspension-falta-personal/",
+   "publicada": "2026-12-19T00:00+00:00",
+   "vista": "2026-12-19T00:36+00:00",
+   "resumen": "Se suspenden las rutas entre las 13.00 y las 18.00 de hoy y mañana, así como en la madrugada del domingo. Titsa reforzará las líneas 014 y 015",
+   "texto": "El tranvía de Tenerife dejará de estar operativo durante un total de diecisiete horas y media a lo largo de este fin de semana, de nuevo, por falta de personal para prestar el servicio. En concreto, las líneas 1 y 2 pararán por completo hoy , sábado, entre las 13.00 y las 18.00 horas; durante la madrugada del sábado al domingo, de 00.00 a 07.00 horas; y mañana domingo, de 13.00 a 18.30 horas. Meterotenerife informó ayer con un comunicado de la suspensión de viajes, motivada por “causas operativas derivadas de la disponibilidad de personal imprescindible para la prestación del servicio. Al ser insuficiente el margen de maniobra para la reasignación de turnos, y con el objetivo prioritario de garantizar la seguridad de los viajeros y de la circulación de tranvías”. Para paliar en lo posible la falta de este servicio, Titsa ha diseñado un dispositivo especial para este fin de semana que contempla la incorporación de casi 300 viajes adicionales en las líneas 014 y 015, con el objetivo de reforzar el servicio y facilitar la movilidad de los usuarios en el área metropolitana, informó la empresa pública. En concreto, Titsa incorporará 146 viajes adicionales cada día, tanto hoy como mañana domingo, que se sumarán a la oferta habitual de ambas líneas. Los refuerzos estarán operativos entre las 12.00 y las 21.00 horas. Esta es la segunda suspensión del servicio en los casi veinte años que lleva funcionando el tranvía de Tenerife. La primera tuvo lugar el primer fin de semana de este mismo mes y entonces la consejera de Movilidad del Cabildo, Eulalia García, achacó a “imprevistos de última hora” por la “falta de personal” la causa que llevó a la suspensión del servicio. La secretaria general del PSOE de Tenerife, Tamara Raya, considera que esta nueva suspensión pone en cuestión la credibilidad de los anuncios realizados por la presidenta del Cabildo el pasado lunes, cuando presentó inversiones multimillonarias en materia de movilidad mientras seguían sin resolverse los problemas del transporte público existente. “Apenas cuatro días después de presentar un pacto por la movilidad y anunciar una lluvia de millones, Rosa Dávila sigue sin garantizar el funcionamiento del tranvía. ¿Qué credibilidad pueden tener sus compromisos sobre los trenes del norte y del sur cuando ni siquiera es capaz de garantizar el servicio de una infraestructura que lleva casi veinte años funcionando?”, señala Raya. El PSOE reitera su exigencia de cese inmediato de la consejera de Movilidad, Eulalia García, y recuerda que hace apenas una semana solicitó la celebración de un pleno extraordinario para abordar la situación del tranvía. Precisamente, Eulalia García atribuyó “imprevistos de última hora” por la “falta de personal” la causa que llevó a la anterior suspensión del servicio y defendió que el tranvía cuenta con personal suficiente para mantener las frecuencias habituales, rechazando incluso que exista un déficit estructural de plantilla que esté afectando a la prestación habitual del servicio e insistiendo en que las frecuencias se mantienen desde hace años y que el personal se ha incrementado a lo largo del ejercicio. Los representantes sindicales de los trabajadores rechazaron estas afirmaciones y aseguraron que la falta de personal en el tranvía no es una situación sobrevenida. “Ya se sabía que esto iba a pasar” porque falta personal y no se ha cubierto el déficit de plantilla que arrastra la empresa. “Levantamos la huelga en enero y a día de hoy sigue sin salir la bolsa de trabajo”, explicó entonces Javier López Pérez, representante de Comisiones Obreras (CC.OO.) en el comité de empresa de Metrotenerife. En la misma línea se pronunció Francisco Padrón, representante de UGT en el comité de empresa de la compañía, que detalló que muchos compañeros ya han cubierto las 80 horas de servicios extraordinarios y que esa cifra no se puede superar. Padrón dijo en ese momento que en un “70% de posibilidades” el servicio podía volver a suspenderse antes de fin de año, algo que ya se ha confirmado que volverá a suceder. El Cabildo ha indicado que trabaja en una lista de reserva temporal de conductores, que permitirá cubrir bajas y ausencias “con mayor agilidad”. Esta medida tendrá carácter provisional e irá acompañada de una nueva oferta pública de empleo prevista para 2027.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "El Cabildo de Tenerife inicia el camino para nombrar Hijo Adoptivo a Jesús de Miguel",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/jesus-de-miguel-propuesto-como-hijo-adoptivo-de-tenerife/",
+   "publicada": "2026-12-19T00:00+00:00",
+   "vista": "2026-12-19T00:36+00:00",
+   "resumen": "La corporación aprueba por unanimidad iniciar el expediente para conceder a título póstumo una de las mayores distinciones de la Isla",
+   "texto": "El Pleno del Cabildo de Tenerife aprobó ayer, por unanimidad, iniciar los trámites para conceder a Jesús de Miguel , fallecido el pasado 3 de noviembre, el título de Hijo Adoptivo de la Isla a título póstumo . El atacante madrileño sufrió un traumatismo torácico que le provocó una parada cardiorrespiratoria tras una entrada criminal de Jesús Owono. La distinción pretende reconocer la aportación del delantero a la recuperación deportiva del conjunto blanquiazul y su papel determinante en el ascenso a Segunda División logrado durante la temporada 25/26. Un reconocimiento institucional que trasciende sus méritos deportivos y pone de manifiesto el vínculo que consiguió construir con Tenerife en el breve tiempo que vistió la camiseta blanquiazul. Jesús de Miguel necesitó apenas unos meses para convertirse en uno de los jugadores más queridos por el tinerfeñismo. Su rendimiento, su entrega y su identificación con el escudo le permitieron conectar rápidamente con una afición que encontró en el delantero a uno de los protagonistas del regreso del equipo al fútbol profesional. Su muerte, el 3 de noviembre de 2026, causó una profunda conmoción en el fútbol español y desató numerosas muestras de cariño y reconocimiento. El impacto de su pérdida superó las fronteras del deporte y evidenció el afecto que había despertado entre los seguidores blanquiazules y en la sociedad tinerfeña. El acuerdo aprobado por unanimidad constituye el primer paso de un procedimiento que continuará con la creación de una comisión especial. Este órgano será el encargado de instruir el expediente y analizar los méritos que justifican la concesión del título, siguiendo los criterios establecidos en el Reglamento de Distinciones Honoríficas de la Corporación insular. Owono volverá a jugar en enero El portero del FC Andorra Jesús Owono ya tiene fecha para regresar a la competición tras cumplir los 12 partidos de sanción impuestos por la entrada que protagonizó en el encuentro ante el CD Tenerife. El guardameta de Guinea Ecuatorial tiene previsto reaparecer el próximo 24 de enero, en el duelo frente al Mallorca, según confirmó el club andorrano ayer.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Semáforos inteligentes regulan el tráfico en tiempo real en Santa Cruz",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/semaforos-inteligentes-santa-cruz-tenerife/",
+   "publicada": "2026-12-19T00:00+00:00",
+   "vista": "2026-12-19T00:36+00:00",
+   "resumen": "El proyecto piloto contempla 25 cámaras en tres intersecciones del entorno del Meridiano para adaptar automáticamente los tiempos de luz verde a la intensidad de la circulación",
+   "texto": "Santa Cruz de Tenerife apuesta por una nueva red de sistemas inteligentes de gestión del tráfico en las principales arterias y accesos de la capital tinerfeña con el objetivo de optimizar la fluidez viaria y reducir las habituales retenciones en hora punta. Mediante sensores en tiempo real y semáforos con cámaras integradas, capaces de regular los ciclos según el volumen de vehículos, la tecnología busca agilizar la movilidad urbana, disminuir los tiempos de espera y contribuir a una circulación más eficiente y sostenible en la ciudad. Para ello, el Ayuntamiento capitalino , a través del área de Movilidad, ha puesto en marcha un proyecto piloto de semáforos inteligentes en el entorno del Centro Comercial Meridiano, los cuales se regulan de forma automática, en función de la intensidad de la circulación, adaptando los tiempos de los ciclos semafóricos en tiempo real para reducir las retenciones y mejorar la fluidez del tráfico en una de las zonas con mayor actividad viaria de la capital. La iniciativa se encuentra actualmente en fase de pruebas y contempla la instalación de un total de 25 cámaras en los semáforos del entorno, distribuidas en tres intersecciones clave. Estos dispositivos permitirán analizar distintos parámetros de la circulación, como las colas de vehículos, los tiempos de espera y la ocupación de la vía, para ajustar la regulación semafórica actual a las necesidades reales del tráfico. Autorregulación La concejala del área, Evelyn Alonso, ha explicado que este nuevo sistema permitirá que los semáforos puedan “autorregularse en tiempo real”, mediante un mecanismo de control adaptativo que modificará automáticamente la duración de la luz verde en función del volumen de vehículos que circulen por cada punto. “Este entorno se va a regular automáticamente, dando prioridad al verde para evitar colas, atascos y, sobre todo, para que fluya el tráfico en una zona tan importante de la ciudad”, señaló Alonso. La edil destacó que el proyecto piloto se encuentra todavía en fase de prueba y ha avanzado que el Ayuntamiento irá informando sobre su evolución y los beneficios que pueda aportar esta actuación a la movilidad de Santa Cruz. Con esta iniciativa, el Consistorio pretende avanzar hacia un modelo de gestión del tráfico más eficiente, en el que la regulación semafórica deje de depender exclusivamente de ciclos de tiempo previamente establecidos y pueda responder a las condiciones de circulación en cada momento. La experiencia permitirá, asimismo, evaluar el funcionamiento de esta tecnología y su capacidad para reducir los tiempos de espera de los conductores y peatones, además de evitar acumulaciones de coches y favorecer una circulación más fluida y segura. La intención es expandir estos sistemas semafóricos a otras áreas del municipio.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Hasta noviembre 594 personas fallecieron esperando por la dependencia en Canarias",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/dependencia-canarias-fallecidos-lista-espera-2026/",
+   "publicada": "2026-12-19T00:00+00:00",
+   "vista": "2026-12-19T00:36+00:00",
+   "resumen": "Pese a reducir la lista de espera y los plazos de tramitación, un 13,5% está pendiente de valoración o de recibir una prestación",
+   "texto": "Canarias es la comunidad que más ha reducido la lista de espera de la dependencia en los 11 primeros meses de 2026, un 42%, pese a lo cual sigue siendo la segunda con mayor proporción de solicitantes pendientes de valoración o de recibir una prestación, con un 13,5%. Así se extrae de un informe del Observatorio Estatal de la Dependencia publicado ayer por la Asociación de Directoras y Gerentes de Servicios Sociales. Canarias encabeza el aumento de personas beneficiarias de una prestación o servicio al registrar un incremento del 47,8% entre los meses de enero y noviembre, más del triple que Cantabria (15,5 %), la segunda, y casi cinco veces más que la media española (9,7%). En cuanto a la lista de espera, Canarias registró la mayor disminución con una caída del 42% hasta noviembre, lo que se traduce en 9.258 personas menos. Desde comienzos de año, la lista de espera se ha reducido en Canarias en 9.258 personas, al pasar de 22.023 a 12.765, según el informe del Observatorio, elaborado con datos oficiales hasta el 30 de noviembre. Las islas también lideran el incremento de personas a las que se les ha reconocido el derecho a recibir prestaciones, con un 21,3%, frente al 8,6% de media. Sin embargo, las islas presentan el segundo mayor porcentaje de personas que, pese a tener reconocido el derecho a una prestación o servicio, no la reciben, un 13,1% en el limbo, solo por detrás del País Vasco (14,6%). Canarias es la comunidad que más ha acortado los plazos de tramitación de los expedientes de dependencia, 273 días (nueve meses menos), al pasar de una media de 430 días a finales de 2025 a 157 días en noviembre de 2026. Se sitúa como la quinta comunidad con menor tiempo medio de tramitación, por detrás de Aragón (105 días), Castilla y León (122), La Rioja (124) y País Vasco (129), mientras que la media es de 268 días. Pese a los avances, después de Murcia (15,5%), Canarias tiene el mayor porcentaje de solicitantes pendientes de valoración o de recibir prestación, un 13,5%, frente al 8,8% nacional. Casi 600 fallecidos Entre enero y noviembre fallecieron en Canarias 594 personas mientras estaban en lista de espera de la dependencia (casi dos personas al día), de las cuales 485 estaban pendientes de valoración y 109 aguardaban por una prestación que ya tenían derecho a recibir. El informe revela que, en lo que va de 2026, 25.096 personas han fallecido en las listas de espera de la dependencia (más de 75 personas al día), lo que supone 5.449 fallecimientos menos que en 2025. De ellas, 12.338 esperaban ser valoradas y 12.758 esperaban recibir la prestación a la que tenían derecho. Analizando la evolución del sistema antes y después de la reforma de junio y del aumento de la financiación estatal, Canarias ralentizó el ritmo de reducción de la lista de espera al pasar del 25,8% entre febrero y junio al 20,4% entre julio y noviembre. El informe señala que 152.594 personas más han sido atendidas respecto a 2025, con un aumento de 269.531 en la suma de prestaciones y servicios y un aumento del 8,6% de las personas con derecho. El crecimiento consolida servicios de “bajo coste” como la Prestación por Cuidados en el Entorno Familiar o la Teleasistencia. “Es un espejismo estadístico”: no encuentran quien preste el servicio El presidente del Observatorio de la Dependencia, José Manuel Ramírez, matizó en RNE que ese repunte de prestaciones aprobadas no se corresponde con personas que reciban un servicio, gran parte no encuentra quién le preste la ayuda. “Se produce un espejismo estadístico, los datos van mejor pero el abuso de la prestación vinculada al servicio es terriblemente perjudicial para la mayoría de los dependientes”. El número de fallecidos esperando por la ayuda es de 594 en lo que va de año y es la segunda con mayor porcentaje de personas desatendidas (13,5%), con prestación aprobada pero no la reciben.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "El sur de Tenerife tendrá una ambulancia avanzada y tres sujetas a ofertas",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/ambulancias-sur-tenerife-nuevo-contrato-sanitario/",
+   "publicada": "2026-12-19T00:00+00:00",
+   "vista": "2026-12-19T00:36+00:00",
+   "resumen": "El contrato del transporte sanitario, en licitación, exige una unidad de emergencias graves. Con las mejoras voluntarias se mantendrían las cuatro actuales y sumarían 12 horas diarias",
+   "texto": "El nuevo contrato del transporte sanitario terrestre , licitado por el Gobierno de Canarias por 462 millones de euros hasta el 31 de diciembre de 2031, establece una sola ambulancia de soporte vital avanzado obligatoria en el Sur de Tenerife, donde hoy funcionan cuatro. Las otras tres figuran en el pliego como mejoras que las empresas pueden incluir en sus ofertas para sumar puntos en el concurso. La continuidad de esas tres unidades depende, por tanto, de lo que propongan los licitadores. El número total de ambulancias se mantiene. La comarca contará con catorce vehículos, los mismos que en la actualidad. Lo que varía según las ofertas es cuántos de ellos serán avanzados, es decir, cuántos tendrán el equipamiento y el personal necesarios para atender las emergencias más graves. El servicio cubre once municipios, Güímar, Arafo, Fasnia, Arico, Granadilla de Abona, San Miguel de Abona, Arona, Vilaflor, Adeje, Guía de Isora y Santiago del Teide, que suman unos 300.000 residentes, sin tener en cuenta a la población turística. 14 ambulancias actuales Hoy el sur cuenta con 14 ambulancias. Cuatro son avanzadas, preparadas para las emergencias más graves, y diez son básicas. Casi todas funcionan las 24 horas. Solo hay dos que trabajan medio día, una avanzada y una básica. De las cuatro avanzadas, una es medicalizada y lleva médico a bordo. El contrato de 2019, que sigue en vigor, solo exigía dos de esta tipología. Las otras dos llegaron dado que la empresa que ganó el concurso se ofreció a convertir dos básicas en avanzadas para sumar puntos. El nuevo contrato repite la misma fórmula. Mantiene las 14 ambulancias, pero solo obliga a que una sea avanzada. Las otras tres se recuperan solo si la empresa ofrece convertirlas, como ocurrió en 2019. Si la adjudicataria ofrece todas las mejoras, el sur quedará como está hoy, con cuatro avanzadas y diez básicas, y con una novedad. La ambulancia básica que ahora trabaja medio día pasará a funcionar las 24 horas. La comarca ganaría así 12 horas diarias de servicio de ambulancia. Sin las mejoras, la comarca sureña contaría con una ambulancia avanzada y trece básicas. Las tres unidades avanzadas restantes seguirían en servicio, pero como ambulancias de soporte vital básico. El reparto definitivo se conocerá tras la apertura de las ofertas, prevista para el 25 de enero, y la adjudicación del servicio. Las empresas tienen hasta el 5 de enero de 2027 para presentarse. El presupuesto del contrato sube un 15,59% respecto al concurso anulado en octubre, y el lote del sur crece un 16,37%, unos cuatro millones de euros. Según Sanidad, ese incremento se destina, en su mayor parte, a las subidas salariales pactadas entre sindicatos y patronal en el IV Convenio Colectivo del sector. El Sindicato del Transporte de Emergencias Sanitarias (Sites) calculó que la flota prevista pasa de 454 a 437 vehículos entre los pliegos de octubre y los de diciembre y consideró que, sin más unidades avanzadas garantizadas, “pueden aumentar los tiempos de respuesta, la dificultad para atender emergencias que surjan de forma simultánea y la presión sobre los profesionales”. “Más presupuesto y una mejor asistencia” El sindicato incidió en reclamar una planificación que tenga en cuenta el crecimiento de la población, su envejecimiento y la actividad turística. “Más presupuesto debe traducirse en una mejor asistencia sanitaria, no en menos capacidad para salvar vidas”, sostiene. Ante ello, la Consejería explicó que en la comarca “siempre ha existido una única ambulancia medicalizada” y que el diseño del servicio “busca llegar a la mayor población posible”. La mayoría de los avisos los atienden ambulancias de soporte vital básico, con más actividad y de mayor versatilidad, ya que pueden medicalizarse en aquellos casos que las circunstancias lo requieran.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Los GAL, la Kitchen,... ¿y?",
+   "enlace": "https://www.canarias7.es/opinion/firmas/gaumet-florido-gal-kitchen-20261216070000-nt.html",
+   "publicada": "2026-12-18T17:44+00:00",
+   "vista": "2026-12-19T00:36+00:00",
+   "resumen": "",
+   "texto": "Los GAL, la Kitchen,... ¿y?\nLas Palmas de Gran Canaria\nNo hay manera. La actualidad política y judicial española sigue especialmente rabiosa. Ahora, justo ahora, en que parecía que Feijóo había entendido que había que ... bajar un poquito el diapasón (eso sí, se dio cuenta una vez que tiene La Moncloa en sus manos), el carrusel de acontecimientos no le da tregua y nos empaqueta, a él y a todos, dos supuestas bombas.\nUna, la posible confirmación, no judicial, de que la famosa X de los GAL era Felipe González. Sus continuos desplantes al PSOE de Pedro Sánchez parece que han abierto la llave de los presuntos blindajes que lo protegían y han sacado la patita en forma de archivos franceses que podrían probar, 30 años después, que el expresidente socialista sabía y manejaba aquel terrorismo de Estado.\nLa otra confirmación sí es judicial: la sentencia, recurrible, por la que le caen 12 años de cárcel al exministro de Interior del PP, Jorge Fernández, por haber puesto en marcha la Operación Kitchen para sabotear la investigación del caso Gürtel, que afectaba a su partido, recurriendo a aparatos y recursos del Estado.\nEn los dos casos, como ven, lo que hay de fondo es un uso corrupto y muy grave de instituciones clave de la estructura de poder del país, las fuerzas y cuerpos de seguridad del Estado. Ahí es nada. El escándalo, a mi juicio, no puede ser más mayúsculo, pero me pregunto si esta sensación de estupor es mayoritaria entre los españoles. No lo tengo claro.\nNo creo que fueran los GAL la clave de la derrota de González en el 96, como tampoco la investigación de la Kitchen, que concluyó en 2021, pareció restarle demasiados votos a un PP que también ganó las elecciones en 2023. Tengo la impresión de que al español medio le preocupa más un grupo de migrantes en patera que un mal uso de las fuerzas policiales.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Mueren dos jóvenes de 19 y 18 años y tres menores resultan heridas en un accidente de tráfico en Mallorca",
+   "enlace": "https://www.laprovincia.es/sociedad/2026/12/19/mueren-jovenes-19-18-anos-tres-menores-heridas-accidente-trafico-mallorca-137658803.html",
+   "publicada": "2026-12-18T23:53+00:00",
+   "vista": "2026-12-19T00:36+00:00",
+   "resumen": "Un varón de 19 años y una joven de 18 años han fallecido después de que el coche en el que viajaban haya chocado contra un árbol. Ambos, conductor y copiloto respectivamente, han fallecido en el momento de la colisión, que se ha producido en el kilómetro 4 de la carretera MA-5040 que une Porreres con Campos en la isla de Mallorca.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Mueren dos jóvenes de 19 y 18 años y tres menores resultan heridas en un accidente de tráfico en Mallorca",
+   "enlace": "https://www.eldia.es/sociedad/2026/12/19/mueren-jovenes-19-18-anos-tres-menores-heridas-accidente-trafico-mallorca-137658816.html",
+   "publicada": "2026-12-18T23:53+00:00",
+   "vista": "2026-12-19T00:36+00:00",
+   "resumen": "Un varón de 19 años y una joven de 18 años han fallecido después de que el coche en el que viajaban haya chocado contra un árbol. Ambos, conductor y copiloto respectivamente, han fallecido en el momento de la colisión, que se ha producido en el kilómetro 4 de la carretera MA-5040 que une Porreres con Campos en la isla de Mallorca.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  }
+ ]
+}
