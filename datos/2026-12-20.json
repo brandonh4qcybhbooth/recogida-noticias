@@ -955,6 +955,322 @@
     }
    },
    "noticias_nuevas": 4
+  },
+  {
+   "hora": "2026-12-20T03:54+00:00",
+   "por_fuente": {
+    "Euronews": 0,
+    "Europa Press": 0,
+    "RTP": 0,
+    "Diário de Notícias": 0,
+    "BBC": 0,
+    "Al Jazeera": 2,
+    "DW": 1,
+    "NPR": 0,
+    "Politico Europe": 0,
+    "France 24": 0,
+    "EUobserver": 0,
+    "RTVE": 0,
+    "elDiario.es": 0,
+    "20minutos": 0,
+    "El Confidencial": 0,
+    "The Objective": 0,
+    "SIC Notícias": 0,
+    "CNN Portugal": 0,
+    "Notícias ao Minuto": 1,
+    "Renascença": 2,
+    "Canarias Ahora": 0,
+    "RTVC": 0,
+    "Diario de Avisos": 0,
+    "Canarias7": 0,
+    "La Provincia": 0,
+    "El Día": 0,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "Euronews",
+     "error": "HTTPError: 406 Client Error: Not Acceptable for url: https://www.euronews.com/rss"
+    },
+    {
+     "fuente": "Europa Press",
+     "error": "HTTPError: 403 Client Error: Forbidden!!! for url: https://www.europapress.es/rss/rss.aspx"
+    },
+    {
+     "fuente": "RTP",
+     "error": "ValueError: no se encontraron noticias en la portada"
+    },
+    {
+     "fuente": "Diário de Notícias",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.dn.pt/"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 22,
+     "repetidas": 20,
+     "antiguas": 2,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T01:15+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 23,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T03:14+00:00"
+    },
+    "DW": {
+     "leidas": 135,
+     "repetidas": 24,
+     "antiguas": 110,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T03:30+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T00:38+00:00"
+    },
+    "Politico Europe": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T10:05+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T22:59+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 8,
+     "antiguas": 12,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T15:50+00:00"
+    },
+    "RTVE": {
+     "leidas": 58,
+     "repetidas": 37,
+     "antiguas": 18,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 110,
+     "repetidas": 93,
+     "antiguas": 17,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T20:41+00:00"
+    },
+    "20minutos": {
+     "leidas": 190,
+     "repetidas": 164,
+     "antiguas": 25,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T23:01+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 15,
+     "repetidas": 14,
+     "antiguas": 1,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T02:00+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T23:30+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T20:40+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T01:00+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 636,
+     "antiguas": 63,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T03:47+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 23,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 88,
+     "repetidas": 36,
+     "antiguas": 52,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T19:12+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 23,
+     "antiguas": 20,
+     "descartadas": 0,
+     "no_noticias": 17,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Diario de Avisos": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T01:20+00:00"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 91,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 9,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T23:41+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 17,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T00:26+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 17,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T00:26+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 58,
+     "repetidas": 12,
+     "antiguas": 46,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 53,
+     "repetidas": 9,
+     "antiguas": 43,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 0,
+     "antiguas": 20,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-16T18:13+00:00"
+    }
+   },
+   "noticias_nuevas": 6
   }
  ],
  "noticias": [
@@ -1689,6 +2005,78 @@
    "resumen": "La saga familiar ha mantenido vivo un espacio en el que el barro sigue pasando por el torno y por un horno hispanoárabe de leña, uno de los pocos que continúan en funcionamiento en España",
    "texto": "En una época en la que la tecnología gana terreno en prácticamente todos los oficios, Pablo Tito reivindica el valor de las manos . El maestro alfarero de Úbeda , cuyo nombre real es Juan Pablo Martínez Sánchez , acaba de recibir el Premio Nacional de Artesanía 2026 , el máximo reconocimiento de estos galardones promovidos por el Ministerio de Industria y Turismo a través de Fundesarte. El jurado ha distinguido su trayectoria profesional y su capacidad para conservar una tradición centenaria sin renunciar a nuevas formas de expresión. El premio, dotado con 7.000 euros, se entregó el 10 de diciembre en el Teatro Principal de Zamora . El reconocimiento tuvo también un marcado carácter familiar . Al recoger el galardón de manos del ministro Jordi Hereu, Pablo Tito invitó a subir al escenario a su padre, Paco Tito, y a su hijo, Tito Martínez , en una imagen que resumía la transmisión del oficio entre generaciones . En su intervención lanzó un mensaje que resume su manera de entender el trabajo: \"Menos Inteligencia Artificial y más Inteligencia Artesanal\" . Una reivindicación de la experiencia, el conocimiento de los materiales y la destreza manual frente a la producción en serie. El refugio de Vicente Vallés en Arjona, Jaén: el pueblo de sus raíces familiares al que volvía durante su infancia S.A. Un horno de más de cinco siglos La historia de este taller de la calle Valencia se remonta a varias generaciones de alfareros . Pablo aprendió el oficio junto a su padre y su abuelo , y hoy trabaja con Paco y con su hijo Tito, que representa el relevo familiar. La saga ha mantenido vivo un espacio en el que el barro sigue pasando por el torno y por un horno hispanoárabe de leña, uno de los pocos que continúan en funcionamiento en España . La familia conserva así una forma de producción que combina el aprendizaje heredado con la experimentación de nuevas piezas y diseños . El horno es uno de los elementos más singulares del Alfar Pablo Tito . Levantado sobre el solar que ocupaba otro de origen andalusí , tiene más de 500 años de antigüedad y permite alcanzar temperaturas cercanas a los 1.000 grados . La cocción, conocida en el oficio como cochura, supera las 24 horas y exige después varios días para que la estructura recupere la temperatura ambiente. En su interior se cuecen piezas de distintos tamaños y acabados, entre ellas algunas de las características cerámicas verdes de Úbeda. El pueblo de Jaén que está entre los más bonitos de España y es parte de un parque natural que es hogar del emblemático lince ibérico Sara Castellanos El taller alberga además el Museo de Alfarería Paco Tito, Memoria de lo Cotidiano , que recorre la evolución de este oficio a través de objetos tradicionales como aceiteras, cazuelas y botijas, junto a esculturas y obras ornamentales de gran formato. Entre sus piezas destacan los enormes platos, los vasos inspirados en la Alhambra y una colección de figuras de Don Quijote . El espacio funciona como una ventana a la historia de la cerámica ubetense y conserva también palabras y expresiones propias del vocabulario de los alfareros, transmitidas durante generaciones. La trayectoria de Pablo Tito no se limita a reproducir modelos antiguos. Junto a su hijo ha desarrollado nuevas creaciones que han llevado el nombre de Úbeda a citas internacionales, como Luz de Andalucía, una reinterpretación del Vaso de la Alhambra reconocida con el Homo Faber Award 2026 en la categoría Press Choice. La ciudad, declarada Patrimonio Mundial por la Unesco junto a Baeza por su legado renacentista , cuenta con una Zona de Interés Artesanal que reúne once talleres de distintas disciplinas, desde la alfarería y la forja hasta la joyería y la espartería . El premio nacional tendrá además continuidad en el municipio: Úbeda será la sede de la próxima edición de estos galardones en 2027 .",
    "texto_estado": "rss"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Brazilian justice reduces sentences for dozens of Bolsonaro’s supporters",
+   "enlace": "https://www.aljazeera.com/news/2026/12/20/brazilian-justice-reduces-sentences-for-dozens-of-bolsonaros-supporters?traffic_source=rss",
+   "publicada": "2026-12-20T03:14+00:00",
+   "vista": "2026-12-20T03:54+00:00",
+   "resumen": "Supreme Court justice reduces penalties for 100 cases related to the January 2023 storming of Brasilia.",
+   "texto": "Brazilian justice reduces sentences for dozens of Bolsonaro’s supporters\nSupreme Court justice reduces penalties for 100 cases related to the January 2023 storming of Brasilia.\nA Brazilian Supreme Court justice has reduced the sentences for dozens of people convicted in connection with a coup attempt in 2023 by former President Jair Bolsonaro.\nJustice Alexandre de Moraes has signed more than 100 decisions reducing penalties in dozens of convictions since Thursday, including 40 on Saturday.\nDe Moraes spearheaded the original cases against Bolsonaro’s supporters for the January 2023 storming of key government buildings following Bolsonaro’s defeat, including the presidential palace, Congress, and the Supreme Court in the capital, Brasilia.\nMore than 400 people were originally given custodial sentences.\nOn December 16, the Supreme Court upheld the Dosimetry Law, which reduces penalties and allows individuals to progress more quickly to less restrictive prison regimes.\nApart from affecting hundreds convicted of the 2023 attacks, the law could also significantly reduce Bolsonaro’s jail sentence.\nBolsonaro, 71, was sentenced to 27 years and three months in prison in September 2025 for plotting a coup to stay in power despite losing the 2022 elections to President Luiz Inacio Lula da Silva.\nBolsonaro is currently under house arrest due to health problems.\nDe Moraes has been a target of US President Donald Trump’s administration and Brazil’s far right due to his involvement in Bolsonaro’s case.\nThe Dosimetry Law was passed in reaction to the prosecutions of those accused of involvement in the January 8, 2023, attack on the Brazilian capital. Right-wing supporters have long argued that the prosecutions were politically motivated.\nThis week, Bolsonaro’s lawyers filed a request to reduce his sentence. Legal analysts have said the ex-leader’s stay in prison full-time could drop from seven years to roughly two years and three months. After that, he may be allowed to leave his home during the day.\nBolsonaro was convicted on five counts, including attempting to stage a coup, plotting the assassination of current leftist President Lula and a Supreme Court justice, and being involved in an armed criminal organisation.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Can a US military aircraft sale to Libya unite its rival forces?",
+   "enlace": "https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces?traffic_source=rss",
+   "publicada": "2026-12-20T02:47+00:00",
+   "vista": "2026-12-20T03:54+00:00",
+   "resumen": "Washington’s proposed $6bn package faces deep political divisions and competing foreign interests.",
+   "texto": "Can a US military aircraft sale to Libya unite its rival forces?\nWashington’s proposed $6bn package faces deep political divisions and competing foreign interests.\nThe United States is considering a $6bn military package for Libya as part of efforts to bring the country’s rival armed forces under a joint military command, CNN reported on December 16 , citing sources familiar with the proposal.\nThe plan seeks to bring together forces aligned with the internationally recognised Government of National Unity (GNU) in Tripoli, led by Prime Minister Abdul Hamid Dbeibah, and those commanded by military leader Khalifa Haftar in eastern Libya.\nLibya has experienced years of political instability and armed conflict since the 2011 uprising that toppled longtime ruler Muammar Gaddafi following military intervention by NATO. Rival administrations emerged in the east and west in 2014.\nIn October 2020, the warring sides signed a United Nations-mediated ceasefire agreement in Geneva after Haftar’s attempt to capture Tripoli failed. The agreement largely halted fighting between eastern and western forces, but efforts to reunify the country’s political and military institutions have stalled.\nWashington is now seeking to use military cooperation to advance that process.\nWhat is Washington proposing?\nThe package, negotiated by US President Donald Trump’s Africa envoy, Massad Boulos, includes up to 12 C-130J military transport aircraft, 12 turboprop engines and training for Libyan personnel, according to CNN.\nOne source familiar with the proposal told the broadcaster that the aircraft sale would proceed only if Libya’s rival forces unified.\nThe proposal is undergoing preliminary congressional review and has not been formally approved. Training could begin before the sale is finalised, while aircraft deliveries would take years.\nCongressional sources raised concerns about how the rival forces would be integrated and whether the aircraft could be misused, given Libya’s instability and Russia’s military presence in the country.\nAmong their concerns is Haftar’s relationship with Sudan’s paramilitary Rapid Support Forces (RSF), which have been fighting the Sudanese army since April 2023. Haftar’s forces have denied supporting the RSF.\nIn its March 2026 report, the UN Panel of Experts on Libya documented the involvement of Haftar’s forces in facilitating cross-border movements of fighters and military supplies, including in support of the RSF.\nA US State Department spokesperson declined to comment on the proposed sale before Congress was formally notified but told CNN that US security cooperation with Libya complied with UN arms embargo requirements and exemption procedures.\nBoulos has also been promoting US investment in Libya, including in the oil sector, alongside his efforts to negotiate a power-sharing agreement.\nHow are Libya’s rival forces armed?\nHaftar’s eastern-based Libyan National Army (LNA) controls much of eastern and southern Libya, while several armed groups operate in areas controlled by the Tripoli-based government.\nThe UN Panel of Experts documented how armed groups have gained influence over state institutions through violence, political interference and economic pressure. Fighting in Tripoli in May 2025 significantly altered the balance of power among armed groups in the capital, the panel said.\nMilitary reunification, therefore, would require more than an agreement between Dbeibah and Haftar.\nHaftar has established military relationships with several foreign powers, including Russia, which uses Libya as a foothold for its wider operations in Africa.\nPakistan has also emerged as a potential supplier of military equipment.\nIn December 2025, the Reuters news agency reported that Pakistan had finalised a military equipment deal worth more than $4bn with Haftar’s forces, citing Pakistani officials.\nA draft agreement reviewed by Reuters listed 16 JF-17 fighter jets, jointly developed by Pakistan and China, and 12 Super Mushshak trainer aircraft.\nThe broader agreement covers equipment for land, sea and air forces over two-and-a-half years, alongside training and possible military manufacturing, according to the officials.\nWhether the listed aircraft have been delivered remains unclear.\nIn April 2026, Reuters reported that satellite imagery and weapons experts had identified at least three apparent combat drones at Al-Khadim airbase in eastern Libya: one believed to be a Chinese Feilong-1 and two likely to be Turkish Bayraktar TB2s.\nReuters could not establish who supplied or operated the drones or whether the necessary UN exemptions had been obtained.\nHaftar’s access to alternative sources of military equipment and training could limit Washington’s leverage in negotiations over a joint command.\nWhat about the UN arms embargo?\nThe UN Security Council imposed an arms embargo on Libya in February 2011 as Gaddafi’s government sought to suppress the uprising against his rule.\nDespite the restrictions, foreign military equipment has continued to reach Libya’s rival armed forces, with UN experts documenting repeated violations.\nUN Security Council Resolution 2819, adopted in 2026, provides a possible route for military assistance aimed at reunifying Libya’s armed forces.\nUnder the resolution, training and technical assistance intended solely to support military reunification are exempt from the embargo, subject to a request from the president of Libya’s Presidential Council and advance notification to the UN sanctions committee.\nThe Security Council also expressed its readiness to consider equipment transfers to joint military units once their formation is complete, under the auspices of the 5+5 Joint Military Commission and the two chiefs of staff.\nThe commission, comprising five military representatives from each side, was established as part of UN-led efforts to end the fighting.\nThe resolution does not, however, grant automatic approval for the proposed US aircraft sale.\nWashington would still have to comply with the embargo’s requirements while securing agreement between Libya’s rival military leaderships.\nWhere do other foreign powers stand?\nLibya’s vast oil reserves, Mediterranean coastline and proximity to the Sahel, a region south of the Sahara where Russia has expanded its military presence, have made it strategically important to several foreign powers.\nRussia, Egypt and the United Arab Emirates backed Haftar during his offensive against Tripoli, while Turkiye intervened militarily in support of the internationally recognised government at the time, helping repel his forces in 2020.\nAnkara has since expanded its contacts with the eastern leadership while maintaining its ties with Tripoli.\nOn October 23 , Turkiye hosted talks between Abdulsalam al-Zoubi, deputy defence minister in the Tripoli-based government, and Saddam Haftar, Khalifa Haftar’s son and deputy commander of the LNA.\nThe discussions included proposals to establish a joint military command in the central coastal city of Sirte, according to the Turkish newspaper Hurriyet Daily News.\nHowever, the negotiations ended without an agreement amid differences over whether military reunification should precede a political settlement or whether the two should be negotiated together, The Libya Observer reported, citing sources familiar with the talks.\nOn November 25 , Khalifa Haftar met Turkish President Recep Tayyip Erdogan in Ankara during his first official visit to Turkiye, the AFP news agency reported.\nErdogan’s office released photographs of the meeting but did not disclose details of the talks.\nThe visit came less than two weeks after Erdogan met Dbeibah on the sidelines of the UN climate summit in the southern Turkish city of Antalya.\nAnkara’s engagement with both sides marks a shift from the years when Turkiye and Russia backed opposing forces in the battle for Tripoli.\nCan military cooperation overcome Libya’s political divisions?\nFollowing the 2020 ceasefire, a UN-backed political process led to the formation of the Government of National Unity in 2021, with a mandate to oversee the transition towards national elections.\nBut elections scheduled for December that year were postponed amid disputes over electoral rules and the eligibility of candidates. Libya subsequently returned to having rival administrations.\nJoint military training under the proposed US package could bring more officers from eastern and western Libya together. But it would not necessarily resolve disputes over military appointments, budgets and control of armed units.\nFor Washington, the challenge is not simply securing an agreement between the two military leaderships but ensuring that such an agreement translates into a unified institution with an agreed chain of command.\nA US government official familiar with the proposed sale told CNN that aircraft deliveries would take several years, during which Libya’s rival factions would need to demonstrate “genuine progress on political and security reunification”.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "DW",
+   "bloque": "Internacional / Europa",
+   "bloque_principal": "Internacional",
+   "titulo": "Israel protests turn violent as Netanyahu seeks Eisenkot ouster",
+   "enlace": "https://www.dw.com/en/israel-protests-turn-violent-as-netanyahu-seeks-eisenkot-ouster/a-80267265?maca=en-rss-en-all-1573-rdf",
+   "publicada": "2026-12-20T03:30+00:00",
+   "vista": "2026-12-20T03:54+00:00",
+   "resumen": "Thousands of supporters of former Prime Minister Benjamin Netanyahu took to the streets of Tel Aviv, demanding the removal of Prime Minister Gadi Eisenkot.",
+   "texto": "Israel protests turn violent as Netanyahu seeks Eisenkot ouster\nDecember 20, 2026\nThousands of supporters of former Prime Minister Benjamin Netanyahu protested against Israel's new government in Tel Aviv on Saturday, as demonstrations turned violent, leaving 29 police officers injured and more than 20 people arrested, police said.\nThe protesters demanded the removal of Prime Minister Gadi Eisenkot, whose government relies on parliamentary support from parties representing Israel's Arab minority.\nThe Times of Israel described it as the largest and most violent protest against Eisenkot's government, which quickly escalated into a riot.\nProtesters attack police\nEarlier, the police said it was \"working to disperse hundreds of rioters on the Ayalon Highway, who are throwing rocks at officers, firing pyrotechnic devices and setting fires along the highway.\"\nAuthorities deployed water cannons to disperse the crowds.\nSimilar protests were held in other cities with arrests reported from Jerusalem, Eilat and Herzliya, where several teenagers were detained for allegedly assaulting an Arab bus driver, the Times of Israel reported.\nEisenkot called for calm saying that \"attacking citizens, striking and injuring them, whether they are Jews or Arabs, is totally unacceptable.\"\nNetanyahu says Eisenkot's government lacks legitimacy\nThe nationwide demonstrations were called by Netanyahu, who accused Eisenkot's government of lacking legitimacy because it relied on Arab lawmakers.\n\"We need a solid Jewish majority. They formed a government without a Jewish majority and without a Zionist majority. This is a government that projects weakness abroad,\" he said.\n\"We will fight in the Knesset, in the streets, and everywhere for our identity and our very existence,\" Netanyahu said to the crowd by video.\nHe urged supporters to continue protesting until the government \"of lies, deceit, and broken trust\" was brought down, while also calling on demonstrators to respect the law and refrain from violence.\nGolan denounces 'lynchings of innocent Arab citizens'\nOn Saturday, demonstrators prevented Knesset Speaker Matan Kahana from leaving a building where he was staying. Eisenkot labelled it a \"serious incident.\"\nRight-wing protesters also gathered outside the home of Mansour Abbas, a leader of one of the major Arab parties, Raam.\nYair Golan, the new minister for internal security, urged protesters to refrain from violence. \"Lynchings of innocent Arab citizens are not protest,\" Golan said.\nIsrael's Arab minority make up 20% of the population.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Marco Rubio: Mudança política em Cuba \"levará tempo\" e não será imediata",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3102576/marco-rubio-mudanca-politica-em-cuba-levara-tempo-e-nao-sera-imediata#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-20T03:47+00:00",
+   "vista": "2026-12-20T03:54+00:00",
+   "resumen": "",
+   "texto": "O secretário de Estado norte-americano, Marco Rubio, afirmou que uma mudança em Cuba \"levará tempo\" e não acontecerá de uma só vez, num contexto de crescentes notícias sobre uma possível intervenção militar dos Estados Unidos na ilha. \"Ao contrário da Venezuela, isto já dura há 60 ou 70 anos. Não vai acontecer de um dia para o outro. Vai levar algum tempo. Será um processo, não um acontecimento isolado\", declarou o governante numa entrevista transmitida no sábado pela emissora Fox News. Rubio, filho de pais cubanos, afirmou que \"o desafio\" para os Estados Unidos consiste em encontrar uma forma de romper com o modelo em que o Governo controla a economia e \"convencer\" ou \"pressionar\" as autoridades cubanas a aceitar que a população possa criar os seus próprios negócios e garantir o seu sustento, sem depender do Estado. \"É um Estado falhado e tem de mudar. E a questão é: muda agora ou sofre mais cinco anos antes de decidir que precisa de mudar? A nossa esperança é que o faça agora. Vamos fazer tudo o que estiver ao nosso alcance para acelerar esse processo\", acrescentou o secretário de Estado, sem especificar as medidas previstas por Washington. As declarações de Rubio surgem numa altura em que se multiplicam as notícias na imprensa sobre possíveis opções militares que Washington estará a considerar em relação a Cuba. A CNN noticiou, nomeadamente, que altos responsáveis das Forças Armadas norte-americanas se reuniram esta semana para planear uma eventual operação militar na ilha. O Presidente dos Estados Unidos, Donald Trump, afirmou na sexta-feira que algo \"muito dramático\" acontecerá em Cuba dentro de dois anos ou menos e que haverá responsáveis cubanos que \"não terão outra opção senão cair\", embora não tenha confirmado qualquer operação militar. Por sua vez, o embaixador dos Estados Unidos junto das Nações Unidas e futuro porta-voz da Casa Branca, Mike Waltz, afirmou que \"não é apenas uma ação militar\" que está entre as possibilidades para Cuba. Numa entrevista publicada no sábado pela CBS, Waltz referiu-se à captura do deposto líder venezuelano Nicolás Maduro, em janeiro, como exemplo das opções de Washington. Entretanto, o Presidente cubano, Miguel Díaz-Canel, afirmou no sábado que os Estados Unidos não têm \"qualquer fundamento de natureza militar, de segurança ou de qualquer outro tipo\" que justifique uma intervenção militar contra a ilha. \"Cuba não quer o confronto com os Estados Unidos\", mas \"preparámos o teatro de operações\" para que se torne \"o inferno na Terra para qualquer invasor\", declarou o chefe de Estado no final da última sessão anual do Parlamento cubano. No mesmo dia, o secretário de Estado, Marco Rubio, anunciou novas sanções dos Estados Unidos contra cinco pessoas e 11 entidades ligadas aos setores dos serviços financeiros, industriais e da energia de Cuba. Os Estados Unidos aumentaram a pressão sobre Cuba no início de 2026, após a captura do Presidente venezuelano, Nicolás Maduro, um aliado fundamental do governo da ilha. Desde essa altura, Washington intensificou as suas sanções económicas e impôs um bloqueio ao fornecimento de petróleo a Cuba, que paralisou setores vitais da economia, como o turismo e a mineração. Como resultado, o Produto Interno Bruto (PIB) de Cuba deverá cair cerca de 12% em 2026, revelou o ministro da Economia na sexta-feira. Leia Também: Trump afirma não estar a considerar uma ação militar iminente em Cuba",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "EUA suspeitam que secretas da Rússia sejam responsáveis pela explosão mortal na Sérvia",
+   "enlace": "https://rr.pt/noticia/mundo/2026/12/20/eua-suspeitam-que-secretas-da-russia-sejam-responsaveis-pela-explosao-mortal-na-servia/498292/?utm_medium=rss",
+   "publicada": "2026-12-20T02:03+00:00",
+   "vista": "2026-12-20T03:54+00:00",
+   "resumen": "Explosão numa fábrica provocaram 16 mortos, feriram mais 1.700 e destruíram mais de cinco mil edifícios. A Sérvia está à procura de ajuda internacional para investigar o episódio.",
+   "texto": "Investigação\nEUA suspeitam que secretas da Rússia sejam responsáveis pela explosão mortal na Sérvia\n20 dez, 2026 - 02:03 • Catarina Magalhães\nExplosão numa fábrica provocaram 16 mortos, feriram mais 1.700 e destruíram mais de cinco mil edifícios. A Sérvia está à procura de ajuda internacional para investigar o episódio.\nApós passar uma semana da tragédia, os serviços de informações dos Estados Unidos da América (EUA) alegam ter concluído que uma secreta militar russa, GRU, esteve por detrás da explosão numa fábrica de explosivos na Sérvia.\nO jornal \"The New York Times\" avançou no sábado com a notícia que cita responsáveis norte-americanos não identificados e um responsável dos serviços de informações de um país aliado, familiarizado com a investigação.\nAs explosões de 12 de dezembro, numa fábrica explorada pela Prva Iskra-Namenska Proizvodnja, uma empresa estatal sérvia dos setores da defesa e da indústria química, provocaram 16 mortos, feriram mais 1.700 e destruíram mais de cinco mil edifícios.\nO impacto foi de tal ordem que provocou um sismo de magnitude 2,8, sentido a vários quilómetros de distância.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\nNos últimos meses, as agências de segurança têm alertado para ameaças contra empresas europeias que fornecem armas e munições à Ucrânia, embora a Sérvia negue estar a enviar armamento diretamente para os ucranianos.\nA CIA e o Gabinete do Diretor dos Serviços de Informações Nacionais dos EUA não responderam de imediato a um pedido de comentário da agência Reuters.\nTambém o porta-voz do Kremlin, Dmitry Peskov, mostrou-se incontactável, tal como gabinete do Presidente da Sérvia também não respondeu de imediato a um pedido de comentário enviado por correio eletrónico.\nSérvia procura ajuda internacional para investigar explosões em fábrica\nA Sérvia está a procurar ajuda internacional para investigar a série de explosões na fábrica de explosivos.\nA decisão foi tomada numa sessão do mais alto órgão de segurança da Sérvia, que inclui os mais altos responsáveis governamentais e de segurança.\nAs autoridades não descartaram a hipótese de sabotagem e o Presidente interino, Aleksandar Cupic, disse aos jornalistas, após a reunião, que as autoridades querem determinar \"a verdade sobre o que realmente aconteceu\".\nOs procuradores para o crime organizado, que estão a cargo do inquérito, entraram na quinta-feira, pela primeira vez após as explosões, no recinto carbonizado da fábrica Prva Iskra, nos arredores de Belgrado. A unidade é uma rara produtora de TNT na Europa.\nConstruída em 1938, a fábrica Prva Iskra era descrita como uma das poucas no mundo com tecnologia própria para a produção de altos explosivos.\nEspera-se que a destruição da fábrica afete o abastecimento de defesa noutras partes da Europa, onde a procura disparou desde que a Rússia lançou a invasão em grande escala da Ucrânia, em 2022.\n- Noticiário das 3h\n- 20 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Pelo menos 29 polícias feridos durante protestos em Telavive encomendados por Netanyahu",
+   "enlace": "https://rr.pt/especial/mundo/2026/12/20/pelo-menos-29-policias-feridos-durante-protestos-em-telavive-encomendados-por-netanyahu/498290/?utm_medium=rss",
+   "publicada": "2026-12-20T01:30+00:00",
+   "vista": "2026-12-20T03:54+00:00",
+   "resumen": "Objetivo é, segundo Netanyahu, combater o \"governo de fraude e traição\" do \"líder do campo sionista\" Gadi Eisenkot, que apoia \"o terrorismo\" e não dispõe de uma \"maioria judaica\" no Knesset (Parlamento israelita).",
+   "texto": "Israel\nPelo menos 29 polícias feridos durante protestos em Telavive encomendados por Netanyahu\n20 dez, 2026 - 01:30 • Catarina Magalhães, com agências , Henry Galsky (correspondente da Renascença em Israel)\nObjetivo é, segundo Netanyahu, combater o \"governo de fraude e traição\" do \"líder do campo sionista\" Gadi Eisenkot, que apoia \"o terrorismo\" e não dispõe de uma \"maioria judaica\" no Knesset (Parlamento israelita).\nO antigo primeiro-ministro israelita e líder da oposição, Benjamin Netanyahu, convocou no sábado uma manifestação de direita em Telavive, para pedir a saída do novo governo israelita liderado por Gadi Eisenkot.\nDas milhares de pessoas nas ruas, pelo menos 29 polícias ficaram feridos e 20 manifestantes foram detidos após atirarem pedras, lançarem engenhos pirotécnicos e provocarem vários focos de incêndio, noticiou o jornal britânico \"The Guardian\" citando um comunicado da polícia israelita.\nAs autoridades tentaram dispersar a multidão com canhões de água, mas sem sucesso.\nDurante mais de três horas, até chegaram a cercar a casa do presidente do Parlamento do país, Matan Kahana, mas a polícia conseguiu dispersar o povo da residência, segundo o \"The Jerusalem Post\".\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\nEsta é a segunda semana consecutiva que os apoiantes de Netanyahu saem à rua e causam confrontos entre as autoridades e manifestantes.\nO objetivo é, segundo Netanyahu, combater o \"governo de fraude e traição\" do \"líder do campo sionista\", que apoia \"o terrorismo\" e não dispõe de uma \"maioria judaica\" no Knesset (Parlamento israelita).\n\"Defenderemos a verdade do nosso povo\"\nNetanyahu não apareceu, mas enviou uma mensagem vídeo que passou num ecrã gigante, na qual voltou a convocar manifestações \"em todo o lado\" para derrubar Eisenkot, que o destituiu há uma semana.\nSegundo a agência noticiosa France-Presse (AFP), o número de manifestantes foi estimado entre sete mil a oito mil – algo que se traduz, segundo a AFP, na \"maior manifestação\" desde a tomada de posse do novo Governo.\n\"Lutaremos no Knesset [o parlamento israelita], nas ruas e em todo o lado pela nossa identidade e pela nossa existência. Defenderemos a verdade do nosso povo\", disse Netanyahu, que contesta a legitimidade do novo Governo devido ao apoio que lhe foi dado pelos partidos árabe.\n\"Nenhum governo com terroristas!\", gritaram no sábado os seus apoiantes, tendo Netanyahu declarado: \"Continuaremos a sair à rua e a protestar até derrubarmos o governo da mentira\", incentivando a multidão a voltar a manifestar-se no próximo sábado.\nIsrael\nProtesto contra Eisenkot bloqueia Jerusalém ao som de palavras racistas contra árabes\nNetanyahu apelou a uma nova manifestação na noite (...)\nPara vencer nas eleições de outubro, o antigo chefe de Governo precisaria dos votos dos parlamentares da minoria árabe do país, que representam 20% da população, e pôs-se fim a quase duas décadas de administrações lideradas pelo chefe do Likud.\nO ex-primeiro-ministro israelita acusa os deputados árabes de apoiarem o movimento islamista palestiniano Hamas, responsável pelo ataque de 7 de outubro de 2023, o mais mortífero da história do país, que desencadeou uma guerra devastadora na Faixa de Gaza.\nPerante a onda de violência, Eisenkot já deixou claro que apoio o direito de manifestação, mas pediu calma após os confrontos contra a minoria árabe.\n“Sou a favor dos protestos. É um direito fundamental numa democracia. Atacar os cidadãos, agredi-los e feri-los, sejam eles judeus ou árabes, é totalmente inaceitável e eu condeno isso”, avisou na sexta-feira.\nJá na madrugada de sexta-feira, cerca de duas centenas de manifestantes bloquearam esta sexta-feira um dos principais acessos a Jerusalém ao som de palavras racistas contra árabes.",
+   "texto_estado": "descargado"
   }
  ]
 }
