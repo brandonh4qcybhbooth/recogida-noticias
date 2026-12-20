@@ -6078,6 +6078,322 @@
     }
    },
    "noticias_nuevas": 87
+  },
+  {
+   "hora": "2026-12-20T20:05+00:00",
+   "por_fuente": {
+    "Euronews": 0,
+    "Europa Press": 0,
+    "RTP": 0,
+    "Diário de Notícias": 0,
+    "BBC": 0,
+    "Al Jazeera": 1,
+    "DW": 2,
+    "NPR": 0,
+    "Politico Europe": 0,
+    "France 24": 0,
+    "EUobserver": 0,
+    "RTVE": 0,
+    "elDiario.es": 1,
+    "20minutos": 6,
+    "El Confidencial": 0,
+    "The Objective": 4,
+    "SIC Notícias": 1,
+    "CNN Portugal": 3,
+    "Notícias ao Minuto": 7,
+    "Renascença": 5,
+    "Canarias Ahora": 1,
+    "RTVC": 2,
+    "Diario de Avisos": 0,
+    "Canarias7": 7,
+    "La Provincia": 9,
+    "El Día": 8,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "Euronews",
+     "error": "HTTPError: 406 Client Error: Not Acceptable for url: https://www.euronews.com/rss"
+    },
+    {
+     "fuente": "Europa Press",
+     "error": "HTTPError: 403 Client Error: Forbidden!!! for url: https://www.europapress.es/rss/rss.aspx"
+    },
+    {
+     "fuente": "RTP",
+     "error": "ValueError: no se encontraron noticias en la portada"
+    },
+    {
+     "fuente": "Diário de Notícias",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.dn.pt/"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 22,
+     "repetidas": 21,
+     "antiguas": 1,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T17:57+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T19:32+00:00"
+    },
+    "DW": {
+     "leidas": 135,
+     "repetidas": 24,
+     "antiguas": 109,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T19:05+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T17:02+00:00"
+    },
+    "Politico Europe": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T14:37+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T17:53+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 9,
+     "antiguas": 11,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T08:44+00:00"
+    },
+    "RTVE": {
+     "leidas": 54,
+     "repetidas": 33,
+     "antiguas": 18,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 105,
+     "repetidas": 90,
+     "antiguas": 14,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T19:00+00:00"
+    },
+    "20minutos": {
+     "leidas": 191,
+     "repetidas": 169,
+     "antiguas": 15,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T19:50+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 15,
+     "repetidas": 10,
+     "antiguas": 5,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T17:45+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 16,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T20:04+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 9,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T20:00+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 47,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T19:43+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 490,
+     "repetidas": 483,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T20:01+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 88,
+     "repetidas": 48,
+     "antiguas": 39,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T19:18+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 22,
+     "antiguas": 18,
+     "descartadas": 0,
+     "no_noticias": 18,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Diario de Avisos": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T18:38+00:00"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 90,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T18:50+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 11,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T20:02+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 12,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T20:02+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 60,
+     "repetidas": 16,
+     "antiguas": 44,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 53,
+     "repetidas": 16,
+     "antiguas": 36,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 3,
+     "antiguas": 17,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T18:21+00:00"
+    }
+   },
+   "noticias_nuevas": 57
   }
  ],
  "noticias": [
@@ -21308,6 +21624,690 @@
    "resumen": "",
    "texto": "Denuncian actos vandálicos en las luces de Navidad de Antigua\n“Todos los días hemos encontrado luces rotas, unos hechos que hemos denunciado y que se están investigando para detener a los autores\"\nEl Ayuntamiento de Antigua ha denunciado, este domingo el vandalismo registrado en los últimos días con las luces de Navidad, especialmente en la zona turística de Caleta de Fuste.\nTras su inauguración aparecieron cables arrancados y luces rotas, y en la madrugada del pasado viernes rompieron el tendido eléctrico de la estrella grande que se halla junto a la estación de guaguas de El Castillo, ha informado el Ayuntamiento en un comunicado.\nEl vandalismo se ha trasladado a otros puntos del municipio, pues el sábado se produjeran destrozos en la iluminación navideña instalada en el pueblo de Las Pocetas, refiere.\nEl alcalde de Antigua, Juan Cabrera, ha asegurado que “todos los días hemos encontrado luces rotas, unos hechos que hemos denunciado y que se están investigando para detener a los autores, porque las luces son un patrimonio público para el disfrute de todos y, si las rompen, hacen daño a toda la población de Antigua”.\nPor su parte, el concejal de Comercio, Giuseppe Signorino, ha señalado que estos actos vandálicos suponen “un gasto de dinero público, al tener que repararlas cada día”.\n“Esta violencia daña también la imagen del municipio turístico, y repercute negativamente en la convivencia y el buen ambiente de la zona”, ha añadido.",
    "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Beirut shooting leaves one person dead after Hezbollah rally",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
+   "publicada": "2026-12-20T19:32+00:00",
+   "vista": "2026-12-20T20:05+00:00",
+   "resumen": "Gunfire erupted in Beirut after a mass rally by Hezbollah supporters, leaving one person dead and many others wounded.",
+   "texto": "Beirut shooting leaves one person dead after Hezbollah rally\nNewsFeed\nBeirut shooting leaves one person dead after Hezbollah rally\nGunfire erupted in Beirut after a mass rally by Hezbollah supporters, leaving one person dead and several others wounded. Al Jazeera’s Ali Hashem reports on the shooting and the tensions behind the protests.\nPublished On 20 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "DW",
+   "bloque": "Internacional / Europa",
+   "bloque_principal": "Internacional",
+   "titulo": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
+   "enlace": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-all-1573-rdf",
+   "publicada": "2026-12-20T19:05+00:00",
+   "vista": "2026-12-20T20:05+00:00",
+   "resumen": "It's been more than 90 years since the Holodomor in Ukraine, a famine that killed almost 4 million people. Mykhailo Rudenko, 102, can still recall the hunger and death, and how his family only just survived.",
+   "texto": "Ukrainian Holodomor survivor, 102, remembers losing family to famine\nDecember 20, 2026\nMykhailo Rudenko is 102 years old, and these days he can't walk that well without his cane. But he's still able to look after his bees, and during our talk he brings out a 3-liter jar of honey. \"I couldn't let you leave without a gift,\" he says.\nRudenko was born October 7, 1924, in the village of Novooleksandrivka, in the Poltava region in eastern Ukraine. He has spent almost his entire life here but memories of his childhood remain traumatic to this day.\nHis youth coincided with one of the most difficult periods in Ukrainian history, a famine in 1932 and 1933 known as the Holodomor. Rudenko was just 8 years old at the time and survived, but he lost many family members to starvation.\nHolodomor recognized as a genocide\nMany countries and international organizations have since recognized the famine, which arose as a result of Soviet economic policies under dictator Joseph Stalin, as a genocide against the Ukrainian people.\nBefore the famine, the Rudenko family owned a farm, with a cow, a horse, two oxen and a donkey, and had enough to eat. Rudenko lived there with his parents and his sister, who was two years younger.\nBut with the start of Soviet collectivization, everything changed. Many farmers were forced into large-scale collective farms; at first, Rudenko's father resisted.\nRudenko's village was subjected to searches during which special Soviet requisition brigades stripped the town of its food supplies. \"They went around with pickaxes, searching for grain stores,\" Rudenko recounts. \"They took everything they found.\"\nOnly the farmers who had agreed to work on the collective farms were provided with food. People like the Rudenkos were left with nothing over the winter.\nOne night, the requisitioning brigades arrived at the Rudenko house. His mother tried to save at least a few belongings, dressing the children in as many layers of clothing as she could.\nBut the Russians took everything, Rudenko says: \"They even scooped the beans out of the cast-iron pot on the stove. We had nothing left to eat!\"\nMass graves, constant pain\nTo save them from starvation, his mother took Rudenko and his sister to her parents' home, where her four brothers and sister also lived. But the situation there ended up being even worse.\nRudenko remembers how people grew increasingly weak, eventually losing their ability to work. \"There were people who could no longer walk,\" he says. \"And if you can no longer work, you don't get anything to eat.\"\nRudenko remembers being hungry all the time. \"My stomach hurt, it became swollen. I was hungry so I begged my mother for something to eat. But she would just cry: 'There is nothing',\" he remembers.\nTo survive, people ate whatever they could find. \"We ate weeds of all kinds,\" he says.\nOne of his most harrowing childhood memories involves his family eating beetroot seeds. He doesn't remember how they cooked the seeds, but does recall the harrowing consequences of eating them.\n\"I went to the outhouse by the barn but I couldn't go. I was so severely constipated,\" Rudenko says, with tears in his eyes. \"I crawled around the barn on all fours screaming because my stomach was so swollen and I simply couldn't relieve myself.\"\nThe famine wiped out entire families. \"Special carts would go through the village, collecting the dead,\" Rudenko says. The bodies would then be buried in mass graves.\nSaved by his uncle\nRudenko says almost his entire family on his mother's side died of hunger, including his grandparents and other relatives. \"They all starved to death,\" he says, weeping.\nHe's convinced that he, his sister and his mother only lived through the famine thanks to his uncle, Hnat Yakymovych. Seeing how emaciated the family had become, he urged Rudenko's mother to return to Novooleksandrivka with the children.\nRudenko still remembers the journey back. They were so exhausted that they could barely walk, and his mother had to take turns carrying her children on her shoulders. \"I cried because my legs hurt,\" he says.\nTheir uncle worked as a stablehand on a collective farm and was able to bring them food. Rudenko can't remember exactly what they ate, but he's certain they all would have died without his uncle's help.\nAccording to Ukrainian historians, nearly 4 million people died during the famine. In 2006, the Ukrainian parliament classified it as a genocide against the Ukrainian people.\nRudenko recalls that later, when he started school, it was said that Stalin was responsible for the famine. At that time, it was extremely dangerous to openly criticize the ruling Soviet leadership.\nOn Rudenko's table today there's a newspaper. The front page features a report on the current famine in Russian-occupied Oleshky, in the Kherson region. Having survived the Holodomor, Rudenko feels he is now being forced to witness yet another similar tragedy, brought about by Russia's invasion of Ukraine.\n\"This Putin is simply destroying everything,\" he says. \"Even back then, they wanted to annihilate Ukraine. And now he [Putin] makes no secret of the fact that he wants to do the same.\"\nThis article was originally written in Ukrainian.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "DW",
+   "bloque": "Internacional / Europa",
+   "bloque_principal": "Internacional",
+   "titulo": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
+   "enlace": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-rdf",
+   "publicada": "2026-12-20T19:04+00:00",
+   "vista": "2026-12-20T20:05+00:00",
+   "resumen": "Ukraine says its latest attacks have helped fully cut transport links between Russia and Russian-occupied Crimea.",
+   "texto": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport\nDecember 20, 2026\nUkraine's fresh strikes on Sunday on the strategic bridge that connects Russia with Russian-occupied Crimea have cut all transport links between the two, the Ukrainian military said.\nKyiv's forces have repeatedly struck the Crimean Bridge, also known as the Kerch Bridge, to strangle Russian war logistics in the south.\nWhat do we know about Ukraine's attacks on the Crimea bridge?\nIn ‌a statement, Kyiv's General Staff said its forces carried out more ‌than 20 strikes on the railway portion of the bridge, causing substantial damage.\n\"Currently, all transport links to temporarily occupied Crimea have been completely halted,\" it said.\nThe railway attacks come just a few weeks after Ukrainian strikes severed parts of the road bridge.\nSergei Aksyonov, Russia's official in Crimea, confirmed the attack on the Max messenger: \"The enemy has once again attacked the Crimean Bridge,\" noting that Ukraine had used more than 200 drones and missiles on the already-damaged bridge.\nUkrainian minister threatens more damage\nIn a statement after the attack, Ukrainian Defense Minister Yevhenii Khmara said, \"The only place where the Kerch Bridge truly belongs is at the bottom of the Black Sea ... and we are steadily moving toward that goal.\"\nIn recent weeks, Ukrainian forces have stepped up attacks on the 19-kilometer (12-mile) bridge to sever Russia's southern war supply of weapons, energy and food.\nTheir most recent attacks last month destroyed the road portion, prompting Russian President Vladimir Putin to vow a \"much more painful\" response.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "elDiario.es",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Dos familiares alemanes de Trump fueron miembros del partido nazi, según 'Bild'",
+   "enlace": "https://www.eldiario.es/internacional/familiares-alemanes-trump-miembros-partido-nazi-bild_1_13749860.html",
+   "publicada": "2026-12-20T19:00+00:00",
+   "vista": "2026-12-20T20:05+00:00",
+   "resumen": "La información está relacionada con el proceso de digitalización de los antiguos registros de afiliación al NSDAP La Administración Trump tiene un problema nazi Dos familiares alemanes del presidente estadounidense, Donald Trump, fueron miembros del Partido Nacionalsocialista Obrero Alemán (NSDAP), el partido nazi, según informa este domingo el diario 'Bild' en base a documentos históricos. El medio recuerda que la familia Trump procede de Kallstadt, en el estado federado de Renania-Palatinado y que durante su visita a la Casa Blanca en junio de 2025, el canciller alemán, Friedrich Merz, entre",
+   "texto": "Dos familiares alemanes de Trump fueron miembros del partido nazi, según 'Bild'\n2\nDos familiares alemanes del presidente estadounidense, Donald Trump, fueron miembros del Partido Nacionalsocialista Obrero Alemán (NSDAP), el partido nazi, según informa este domingo el diario 'Bild' en base a documentos históricos.\nEl medio recuerda que la familia Trump procede de Kallstadt, en el estado federado de Renania-Palatinado y que durante su visita a la Casa Blanca en junio de 2025, el canciller alemán, Friedrich Merz, entregó al presidente estadounidense una copia del certificado de nacimiento de su abuelo alemán, Friedrich Trump (1869-1918).\nDe acuerdo con 'Bild', uno de los dos miembros del NSDAP era Johannes Trump (1900-1975). Su padre era Jakob Trump (1863-1938), hermano mayor del abuelo de Donald Trump.\nEl viticultor de Kallstadt solicitó su ingreso en el NSDAP el 18 de enero de 1940 y fue admitido en abril de ese mismo año, según 'Bild', que afirma que su ficha de afiliación se conserva en el Archivo Federal alemán.\nOtro tío abuelo afiliado al NSDAP fue Philipp Christ. Nacido en 1893 en Kallstadt, era el hermano menor de la abuela de Trump, Elisabetha Trump, de soltera Christ (1880-1966).\nChrist ingresó en el NSDAP el 1 de mayo de 1929. En junio de 1930 abandonó el partido y volvió a afiliarse el 17 de noviembre de 1931.\nLa información de 'Bild' está relacionada con el proceso de digitalización de los antiguos registros de afiliación al NSDAP, después de que los Archivos Nacionales de EEUU digitalizaran alrededor de 12,7 millones de fichas de afiliados que pueden consultarse a través de los sistemas de búsqueda en línea de distintos medios de comunicación.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Muere un joven de 27 años en La Pedriza al caer varios metros por el fuerte viento",
+   "enlace": "https://www.20minutos.es/madrid/muere-un-montanero-27-anos-pedriza-caer-varios-metros-por-fuerte-viento_7075933_0.html",
+   "publicada": "2026-12-20T19:26+00:00",
+   "vista": "2026-12-20T20:05+00:00",
+   "resumen": "El accidente ha ocurrido en la zona de El Yelmo, y las malas condiciones meteorológicashan impedido el acceso al lugar con helicóptero.",
+   "texto": "Un montañero de 27 años ha fallecido este domingo en el municipio de La Pedriza (Madrid) tras caer varios metros previsiblemente empujado por el fuerte viento. Emergencias 112 ha comunicado que el accidente se ha producido en la zona de El Yelmo y que las malas condiciones meteorológicas han impedido el acceso al lugar con helicóptero. El Grupo Especial de Rescate en Altura (GERA) de la Comunidad de Madrid ha sido el primer servicio en poder acceder al lugar, facilitando la subida del médico del SUMMA112, que solo ha podido confirmar el fallecimiento , sin posibilidad de reanimación. El GERA ha acompañado al grupo de la víctima hasta el aparcamiento de Cantocochinos y posteriormente, con la colaboración de la Guardia Civil, ha descendido con el cuerpo hasta el mismo lugar. Aviso amarillo en la Sierra Para este domingo, la Agencia Estatal de Meteorología (Aemet) había activado la alerta amarilla en la Sierra ante la previsión de acumulaciones de nieve de hasta 5 centímetros de espesor y rachas de viento de hasta 80 kilómetros por hora. Ante estas condiciones meteorológicas adversas, desde Emergencias 112 Comunidad de Madrid se había insistido en la importancia de extremar la precaución en los desplazamientos por carretera, especialmente en los adelantamientos o rebasamientos de vehículos pesados por los bandazos que puede dar el vehículo o la entrada y salida de túneles por el mismo motivo. \"No es el mejor domingo para ir la sierra\", indicaron en un mensaje en redes sociales. Igualmente, se aconsejaba a los peatones no transitar por debajo de árboles o ramas con peligro a caer y no refugiarse debajo de muros de escasa consistencia que puedan representar inseguridad.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Un cráneo de 7.000 años revela que los humanos arrancaban cabelleras y guardaban las cabezas de sus enemigos como trofeos",
+   "enlace": "https://www.20minutos.es/ciencia/craneo-anos-revela-humanos-arrancaban-cabelleras-guardaban-cabezas-enemigos-trofeos_7075925_0.html",
+   "publicada": "2026-12-20T19:02+00:00",
+   "vista": "2026-12-20T20:05+00:00",
+   "resumen": "El cuero cabelludo fue desprendido cuidadosamente, posiblemente de una sola pieza.",
+   "texto": "Un grupo de científicos han descubierto pruebas de que los humanos que vivían en Europa hace 7.000 años arrancaban la cabellera a sus enemigos y conservaban sus cabezas como trofeos. Este descubrimiento proviene de un cráneo antiguo desenterrado en Drigge, Alemania , que presenta signos de una muerte violenta seguida de la cuidadosa extracción de su cuero cabelludo. \"No solo la presencia de marcas de corte nos permite interpretar cómo se manipuló este cráneo, sino también su ubicación, orientación y distribución en la superficie del hueso\", afirma Francesc Marginedas , del Instituto Catalán de Paleoecología Humana y Evolución Social, y autor del estudio, publicado en la revista Journal of Archaeological Science: Reports . \"En Drigge, todas las pruebas apuntan a una intervención muy específica , centrada principalmente en la extirpación del cuero cabelludo\", prosigue explicando Marginedas. El análisis de los restos revela que el individuo, probablemente un hombre, sufrió varias lesiones en la cabeza en el momento de su muerte. El cráneo presenta una serie de cortes distintivos que se extienden desde la frente hasta la parte posterior de la cabeza , lo que sugiere que alguien extrajo deliberadamente el cuero cabelludo utilizando herramientas de piedra. Al examinar las marcas bajo un microscopio y compararlas con evidencias de canibalismo antiguo y copas de cráneo , los investigadores descubrieron que los cortes seguían un patrón inusualmente preciso. Esto sugiere que el cuero cabelludo fue desprendido cuidadosamente, posiblemente de una sola pieza. \"El estudio de las fracturas y las marcas de cortes nos permite reconstruir parte de lo que le sucedió a este individuo hace unos 7.000 años\", dice Marginedas. \"Encontramos evidencia no solo de una probable muerte violenta, sino también de una manipulación posterior de la cabeza llevada a cabo con cuidado y de manera deliberada\", agrega el autor español. El equipo comparó las marcas de corte con las encontradas en otros cráneos antiguos que habían sido utilizados para el canibalismo o convertidos en \"copas de cráneo\". El análisis reveló diferencias significativas, lo que indica que el cuero cabelludo se estaba extrayendo con algún otro propósito. Curiosamente, no se observan marcas de corte que se extiendan hasta la parte inferior del hueso frontal, lo que podría sugerir un esfuerzo intencional por preservar esta zona , en consonancia con la cuidadosa extracción del cuero cabelludo y la piel suprayacente como una sola unidad. El equipo de investigadores afirma que todas las pruebas apuntan a que los cráneos fueron obtenidos como trofeo , posiblemente durante un enfrentamiento entre antiguos grupos rivales. El descubrimiento arroja nueva luz sobre los complejos comportamientos sociales de las antiguas comunidades de cazadores-recolectores , añaden. También sugieren que la violencia, los rituales y la importancia simbólica de las cabezas humanas pueden haber estado estrechamente relacionados antes de que la agricultura se extendiera por el norte de Europa.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Supersubmarina traslada su dolor por \"insultos\" y \"odio\" recibidos: \"Nada justifica esa crueldad\"",
+   "enlace": "https://www.20minutos.es/musica/supersubmarina-traslada-su-dolor-por-los-insultos-mensajes-odio-recibidos-nada-justifica-esa-crueldad_7075923_0.html",
+   "publicada": "2026-12-20T18:44+00:00",
+   "vista": "2026-12-20T20:05+00:00",
+   "resumen": "La banda rompe su silencio en un comunicado que busca aclarar la polémica sobre la venta de entradas y por la que pide \"disculpas\".",
+   "texto": "El grupo musical Supersubmarina ha roto su silencio tras la polémica generada en los últimos días por el sistema de venta de entradas para el concierto que la banda de Baeza ofrecerá a sus seguidores el próximo 2 de marzo de 2027 en el Movistar Arena de Madrid. Lo que tenía que ser na celebración por su vuelta a los escenarios tras diez años de ausencia por el accidente de trágico que sufrieron sus integrantes en 2016, se ha convertido en poco menos que una pesadilla para el grupo debido al colapso por la venta masiva de entradas . Así lo traslada el grupo en un comunicado lanzado a través de sus redes sociales, donde reconoce que han sido unos días \"tremendamente difíciles\" para ellos. \"Lo primero que queremos hacer es pediros disculpas a quienes sufrísteis las incidencias durante el proceso de compra\", empieza diciendo la banda, antes de explicar cómo fue dicho proceso, en el que, debido al colapso de la web destinada a ello, tuvo que cambiar de plataforma. \"No pretendemos justificar lo sucedido, sino ayudaros a entender su verdadera dimensión\", indica. Asegurando que son conscientes de las circunstancias tan particulares que rodean el concierto, reconocen que la ausencia de alternativas -ampliar las fechas o trasladarlo a otro recinto con mayor capacidad- \"hace aún más doloroso para muchos de vosotros no haber conseguido entradas\". Además, aclara que \" la práctica totalidad del aforo disponible se puso a la venta al público, sin favoritismos y sin destinar entradas a empresas de reventa \". \"Nos duele que se pueda llegar a pensar que seríamos capaces de anteponer otros intereses a los de quienes tanto cariño nos habéis demostrado durante todos estos años\", indican los artistas. También abordan el tema de las críticas, agradeciendo a quienes, pese a su enfado, han hablado desde \"el respeto y la educación\": \" Vuestra frustración en absolutamente legítima y estáis en todo vuestro derecho de expresarla \". \"Del mismo modo, no podemos ocultar lo doloroso que ha sido recibir determinados mensajes, insultos y comentarios cargados de odio \", reconocen. En ese sentido, aseguran, entienden el enfado, aceptan las críticas y lamentan lo ocurrido, \"pero nada de eso justifica la crueldad con la que algunas personas se han dirigido\" a ellos.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "El comentado despiste de Javier Bardem con Penélope Cruz y sus hijos en los Forqué: \"Soy inaguantable en muchas ocasiones\"",
+   "enlace": "https://www.20minutos.es/gente/comentado-despiste-javier-bardem-con-penelope-cruz-sus-hijos-los-forque-soy-inaguantable-muchas-ocasiones_7075910_0.html",
+   "publicada": "2026-12-20T19:18+00:00",
+   "vista": "2026-12-20T20:05+00:00",
+   "resumen": "El actor protagonizó ante los medios un divertido y espontáneo momento.",
+   "texto": "Los Premios Forqué otorgaron este sábado el premio a mejor largometraje a La bola negra , mientras los de mejor interpretación fueron a parar a los protagonistas de El ser querido , Javier Bardem y Victoria Luengo, en tanto que El castillo se llevó el de mejor serie de ficción. Presentada por Gorka Otxoa y Rocío Muñoz, la gala de los premios de Egeda, entidad de gestión de derechos de los productores audiovisuales presidida por Enrique Cerezo, se celebró en el Palacio Municipal Ifema Madrid, y entregó su medalla de oro al productor César Benítez. El premio Forqué en el apartado de interpretación masculina fue para Javier Bardem . El actor quiso las gracias a Rodrigo Sorogoyen por darle \"un personaje tan hermoso y tan bien construido\". \"Has tenido la generosidad de darnos el espacio para probar, investigar, equivocarnos, hacerlo mal, de vez en cuando acertar, y el buen ojo para poder montarlo con esa claridad, ese gusto y esa delicadeza y hacer de El ser querido una película importante\". Un discurso que, poco después, iba a generar muchos comentarios, ya que el propio Bardem se encargó de revelar un curioso despiste por el que quiso entonar el mea culpa . Cuando el actor atendió a la prensa junto a Victoria Luengo tras la entrega de premios, reveló que \"había olvidado dedicárselo\" a su mujer - Penélope Cruz - y a sus hijos . \"A los que amo y a los que agradezco tanto el esfuerzo que ponen en tener la paciencia de aguantar los viajes y la ausencia y recibir su apoyo y cariño incondicional , sabiendo que la pasión de su padre o de su marido es importante también\". \" Soy difícil, soy inaguantable en muchas ocasiones \", reconocía con total naturalidad y entre risas el actor, antes de zanjar esta divertida anécdota y con la vista ya puesta en los Goya.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "La pulla de Pedroche a sus rivales de las Campanadas: \"Me critican, pero todas se tapan con la capa y no se la quitan hasta...\"",
+   "enlace": "https://www.20minutos.es/television/pulla-cristina-pedroche-sus-rivales-las-campanadas-me-critican-pero-todas-se-tapan-con-capa-no-se-quitan-hasta_7075885_0.html",
+   "publicada": "2026-12-20T19:50+00:00",
+   "vista": "2026-12-20T20:05+00:00",
+   "resumen": "La presentadora da nuevas pistas sobre su vestido, revelando que se basa en un \"concepto fuerte\", aunque no tiene claro que \"la gente lo vaya a entender\".",
+   "texto": "Cristina Pedroche y Alberto Chicote volverán a despedir el año desde la Puerta del Sol de Madrid en Atresmedia con un evento \"a lo grande\", como ha prometido la presentadora. \" Este año las Campanadas de Atresmedia serán históricas … Y hasta aquí podemos leer\", escribió hace unos días la colaboradora de Zapeando en una publicación en redes, en la que compartió sus posados oficiales. Con su vestido como reclama, tal y como lleva pasando ya más de una década, la presentadora ha dado nuevos detalles sobre el mismo, asegurando que se basa en un \"concepto fuerte\", aunque no tiene claro que \"la gente lo vaya a entender\". Haciendo hincapié en que \" la ilusión sigue intacta \", porque cada año es \"otra persona\", Pedroche asegura sobre su vestido: \"El vestido, la propuesta y el discurso siempre son distintos, y yo soy la primera que es distinta. Han pasado muchas cosas por mí estos años. Aunque sea el 1 o 2 de enero, me ven, y criticarme también\". En declaraciones al pódcast de Atresplayer Una vuelta más , que presenta Maya Pixelskaya, la vallecana ha hablado también de su estrategia a la hora de mostrar el traje. \" Cuando empecé con el rollo de la capa pensé que la gente no iba a entender que yo estuviera tapada y luego me la quitara\", ha confesado, a la vez que Pixelskaya ha añadido que \"ahora lo hacen todas\". \" Todas y todos me critican, pero todas se ponen su capa para taparse y hasta el último minuto no se quitan la capa \", ha comentado al respecto la vallecana. A lo mejor me tengo que inventar otra cosa, o a lo mejor me lo invento este año\", ha zanjado entre risas.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Punch no tuvo ninguna oportunidad: los científicos dicen que su muerte era \"previsible\" desde que su madre lo rechazó",
+   "enlace": "https://www.20minutos.es/internacional/mono-punch-no-tuvo-ninguna-oportunidad-cientificos-dicen-muerte-previsible-desde-madre-rechazo_7075930_0.html",
+   "publicada": "2026-12-20T19:31+00:00",
+   "vista": "2026-12-20T20:05+00:00",
+   "resumen": "Existen pruebas de que el llamado estrés en las primeras etapas de la vida, incluida la separación materna, está relacionado con la muerte prematura en los primates.",
+   "texto": "La reciente muerte de Punch , el mono macaco bebé que se hizo famoso tras ser abandonado por su madre en un zoológico en Japón ha conmocionado a todo el mundo. Sin embargo, los expertos en primates afirman que el entrañable simio podría haber estado condenado a tan triste suerte desde el principio. Emily Bethell, profesora asociada de Ciencias Biológicas y Ambientales en la Universidad John Moores de Liverpool, declaró al Daily Mail : \"Es triste que Punch haya fallecido, pero no es necesariamente sorprendente dados los múltiples desafíos a los que se enfrentó en su juventud\". Bethell señala que existen pruebas de que el llamado estrés en las primeras etapas de la vida (ELS, por sus siglas en inglés), incluida la separación materna, está relacionado con la muerte prematura en los primates. \"Estudios de campo a largo plazo realizados con babuinos y macacos rhesus han demostrado que el estrés temprano en la vida está asociado con una mayor mortalidad \", añade la profesora Bethell. Por su parte, la profesora Jo Setchell, primatóloga y antropóloga biológica de la Universidad de Durham, afirma que aún no está claro si el difícil comienzo de Punch tuvo algún impacto en su muerte 16 meses después. Sin embargo, al ser abandonada por su madre, sin la intervención de los veterinarios del zoo su muerte habría sido segura . \"Un macaco recién nacido depende de su madre para obtener leche, calor y transporte\", dice Setchell. \"En estado salvaje, es poco probable que las crías de macaco recién nacidas que pierden a su madre sobrevivan a menos que otra hembra las adopte y las amamante \", agrega la profesora. Sin embargo, algunos investigadores también creen que las posibilidades de supervivencia de Punch eran aún peores en cautiverio , ya que es extremadamente raro que los macacos abandonen a sus crías en entornos naturales. Sarah Turner, primatóloga de la Universidad Concordia, declaró al Daily Mail : \"Al igual que muchos primates no humanos, los macacos tienen largos intervalos entre partos y una estrategia de historia de vida lenta, lo que significa que invierten mucha energía en criar a cada cría y sus bebés crecen relativamente despacio\". \"Las madres invierten mucho en sus hijos e incluso llegan a cargar a bebés inconscientes o fallecidos durante ciertos periodos de tiempo\", dice Turner, que añade que los macacos abandonan a sus crías con mayor frecuencia en cautiverio, especialmente cuando existen factores de estrés externo. En el momento en que nació Punch, Japón se enfrentaba a una intensa ola de calor que elevó las temperaturas por encima de los 40 °C y causó la muerte de más de 120 personas. Esto provocó un estrés intenso en los animales del zoológico de Ichikawa, lo que se cree que es la razón por la que Punch fue abandonado por su madre.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "The Objective",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "El temporal derriba parte de la pasarela de La Maruca en Santander",
+   "enlace": "https://theobjective.com/sociedad/suceso/2026-12-20/temporal-derribo-pasarela-santander/",
+   "publicada": "2026-12-20T20:04+00:00",
+   "vista": "2026-12-20T20:05+00:00",
+   "resumen": "El temporal que azota Cantabria durante este fin de semana ha derribado parte de la pasarela de madera situada junto al molino de mareas de La […]",
+   "texto": "El temporal que azota Cantabria durante este fin de semana ha derribado parte de la pasarela de madera situada junto al molino de mareas de La Maruca, en Santander –una infraestructura que el Ayuntamiento había precintado el pasado once de diciembre ante su avanzado estado de deterioro y la falta de respuesta de la Demarcación de Costas a «las reiteradas peticiones municipales para que acometiera su reparación»–, según recoge Europa Press. Además, la borrasca Diane ha dejado varias incidencias menores en la capital cántabra . En un comunicado, el Consistorio ha incidido en que los servicios municipales ya habían advertido el trece de marzo y el veintinueve de junio del deficiente estado de conservación de la pasarela y de la necesidad de que el organismo dependiente del Gobierno de España procediera a su revisión y mantenimiento. Asimismo, ha recalcado que en una nueva inspección realizada el nueve de diciembre, los bomberos constataron la existencia de tablas rotas en distintos puntos del pavimento, otras que presentaban riesgo de rotura y deficiencias en la sujeción del pasamanos, por lo que concluyeron que la pasarela «no reunía las condiciones necesarias para garantizar un tránsito seguro». El temporal deja 320 vehículos eléctricos dañados en el puerto de Gijón THE OBJECTIVE Según ha afirmado el Ayuntamiento, ante la ausencia de respuesta por parte de Costas, optó por balizar y precintar ambos accesos a la infraestructura, reforzando esta medida con la instalación de señales de prohibición de paso por parte de la Policía Local con el único objetivo de preservar la seguridad de vecinos y visitantes. Ha aseverado que el derrumbe de parte de la pasarela como consecuencia del temporal « viene a confirmar la gravedad de las deficiencias advertidas por los técnicos municipales y la necesidad de la intervención que el Ayuntamiento venía reclamando desde hace meses ». La borrasca Diane deja 119 incidencias en Andalucía sin causar daños personales THE OBJECTIVE El Consistorio ha lamentado que se haya llegado a esta situación «pese a las sucesivas advertencias y requerimientos municipales», e insta nuevamente a la Demarcación de Costas a que «asuma sus responsabilidades y adopte las medidas necesarias para recuperar esta infraestructura». Incidencias Por otra parte, el temporal ha provocado hasta el momento diversas incidencias de carácter menor en la ciudad, fundamentalmente relacionadas con las fuertes rachas de viento . Durante la jornada de este sábado los bomberos municipales han atendido cuatro servicios relacionados con una chapa con riesgo de caída en el número ochenta y nueve de la calle Castilla , un tendedero en el Grupo Pronillo, un toldo en la calle Donantes de Sangre y un árbol en la calle José María de Cossío . Canarias desactiva las alertas por la borrasca Charles y recupera la normalidad en las aulas THE OBJECTIVE En lo que va de jornada de este domingo –además del derrumbe de parte de la pasarela del molino de Aldama , en la calle Corbanera–, los efectivos han intervenido por la caída de un árbol a la altura del número doscientos sesenta y seis del paseo de Altamira, un tendedero en el número ochenta y ocho de la calle San Fernando, chapas en el colegio Miguel Bravo, la cubierta de un local en la calle Eduardo García del Río y una incidencia en la fachada del número seis de la calle Cádiz. Suspensión actividades al aire libre y navilia park Además, y como medida preventiva ante las adversas condiciones meteorológicas, el Ayuntamiento ha suspendido las actividades programadas al aire libre con motivo de las fiestas navideñas, así como la actividad del parque Navilia Light Park , ubicado en los Jardines de Pereda. El Ayuntamiento ha reiterado su llamamiento a la prudencia y a la responsabilidad ciudadan a, recomienda evitar el tránsito por parques y zonas arboladas ante el riesgo de caída de ramas , asegurar los elementos situados en balcones y terrazas, mantenerse alejado del litoral y respetar en todo momento los precintos y las indicaciones de los servicios de emergencia.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "The Objective",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Irán prohíbe la venta del GTA VI por «desnudos, drogas y relaciones no convencionales»",
+   "enlace": "https://theobjective.com/tecnologia/videojuegos/2026-12-20/iran-prohibe-venta-gta-vi/",
+   "publicada": "2026-12-20T19:49+00:00",
+   "vista": "2026-12-20T20:05+00:00",
+   "resumen": "La Fundación Nacional para los Videojuegos de Irán (FNV) ha prohibido la venta y distribución en comercios iraníes del videojuego estadounidense Grand Theft Auto VI por […]",
+   "texto": "La Fundación Nacional para los Videojuegos de Irán (FNV) ha prohibido la venta y distribución en comercios iraníes del videojuego estadounidense Grand Theft Auto VI por su contenido de «desnudos», «drogas» y «contenido sexual». «Dada la naturaleza del contenido de este trabajo y tras su revisión, el Comité (para la Determinación de Contenido Delictivo) ha declarado la prohibición del lanzamiento y la publicación de este juego en webs y en comercios minoristas» , ha explicado el subdirector de la FNV, Reza Ahmadi, según recogen medios iraníes. Ahmadi ha argumentado que hay temáticas de «violencia intensa y realista, chistes y literatura para adultos, desnudez, contenido sexual, relaciones no convencionales, uso de drogas y alcohol y representación de actividades criminales». El Comité para la Determinación de Contenido Delictivo es un organismo que depende de la Fiscalía General iraní y es responsable de gran parte de la censura en Internet. ‘Grand Theft Auto VI’ y el precio de una filtración Enrique Cánovas Ahmadi ha recordado que en otros países existen restricciones de edad en vigor para este título y ha prometido que colaborarán con los minoristas para reducir el impacto económico de la medida. La decisión pone fin a varios días de incertidumbre en los que se ha bloqueado el acceso a varias páginas de venta de videojuegos y después de que otras retiraran el título de sus portales. La franquicia GTA es una de las más populares de Irán, solo por detrás de los simuladores de fútbol y de la franquicia de simulación militar Call of Duty, según el portal de investigación iraní Namafar. Además, los vídeos sobre estos videojuegos tienen millones de visitas en plataformas como la iraní Aparat, donde acumulan una cuarta parte del tráfico. No es la primera vez que se censura un videojuego en Irán. Ya pasó en 2011, cuando se vetó el Battlefield 3, un simulador militar en el que se recogía una invasión estadounidense de Teherán. La prohibición del GTA VI está vigente en al menos otros trece países, incluidos Irán, Rusia, China, Arabia Saudí o Emiratos Árabes Unidos.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "The Objective",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "El PSOE denuncia un ataque a su sede de Aguilar de Campoo (Palencia)",
+   "enlace": "https://theobjective.com/espana/politica/2026-12-20/psoe-denuncia-ataque-sede-aguilar-campoo/",
+   "publicada": "2026-12-20T19:40+00:00",
+   "vista": "2026-12-20T20:05+00:00",
+   "resumen": "El PSOE de Castilla y León ha denunciado este domingo, 20 de diciembre, un ataque a su sede en Aguilar de Campoo (Palencia), un suceso ante […]",
+   "texto": "El PSOE de Castilla y León ha denunciado este domingo, 20 de diciembre, un ataque a su sede en Aguilar de Campoo ( Palencia ), un suceso ante el que ha avisado que la formación «no se va a doblegar» frente a aquellos que intenten «amedrentar». El partido ha condenado los hechos en una publicación en su perfil de la red social X, donde, por otro lado, el secretario general ha criticado también este «nuevo ataque a una sede socialista». El PSOE ha condenado el ataque ocurrido en su sede de Aguilar de Campoo, afirmando que la violencia no tiene cabida en democracia Los socialistas expresan su deseo de que actos de este tipo no se vuelvan a repetir y de que se restablezca lo antes posible la normalidad política pic.twitter.com/FIrsBy8fdc — PSOE de Palencia (@psoepalencia) December 20, 2026 «No podemos normalizar la intolerancia. La violencia y el odio no tienen cabida en una democracia» , ha aseverado, para trasladar su apoyo a los compañeros de la formación en Aguilar de Campoo, especialmente a la portavoz, Cristina Párbole.",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "The Objective",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "El Atlético de Madrid supera y deja tocado al Celta en Balaídos",
+   "enlace": "https://theobjective.com/deportes/futbol/laliga/2026-12-20/atletico-supera-deja-tocado-celta-en-balaidos/",
+   "publicada": "2026-12-20T19:06+00:00",
+   "vista": "2026-12-20T20:05+00:00",
+   "resumen": "El Atlético de Madrid ha superado este domingo al RC Celta en ABANCA Balaídos (0-2) en la decimoséptima jornada de LaLiga EA Sports, en un partido […]",
+   "texto": "El Atlético de Madrid ha superado este domingo al RC Celta en ABANCA Balaídos (0-2) en la decimoséptima jornada de LaLiga EA Sports , en un partido en el que los goles de Marcos Llorente, al filo del descanso, y de Dávid Hancko, en el tramo final de la segunda parte , permite a los de Diego Pablo Simeone cortar su mala racha liguera y prolongar la de los gallegos. El internacional español abrió la lata en el descuento de la primera mitad, y, aunque los de Claudio Giráldez tuvieron ocasiones para empatar, el defensa eslovaco se encargó de anotar el segundo en el minuto 84 para certificar el triunfo de los del ‘Cholo’, que rompen una serie de tres encuentros sin ganar en la competición -dos derrotas y un empate- y que despiden el año con 38 unidades, a 13 del líder FC Barcelona. El cuadro celeste, en cambio, prolonga su mal momento, que se extiende ya a ocho encuentros de LaLiga EA Sports sin ganar y que le deja con solo un punto (14) de renta sobre la zona de descenso a falta de que finalice la jornada. En total, solo ha conseguido una victoria en sus últimos 13 compromisos entre todas las competiciones. El Atlético continúa su mala racha y empata ante el Valencia en el Metropolitano Hugo Gonzalo En ABANCA Balaídos, a pocos kilómetros de donde hace cuatro días le endosaba un ‘póquer’ al Arosa, Arnau Ortiz recibió el premio a su actuación copera partiendo como principal referencia ofensiva de los rojiblancos, con el canadiense Jonathan David, el único delantero sano de la plantilla, partiendo desde el banquillo. El extremo catalán fue, precisamente, uno de los primeros en avisar con un remate flojo en el minuto 7 que acabó atrapando el portero Ionut Radu. Antes, Alejandro Grimaldo había tratado de sorprender con un disparo desviado, y Yoel Lago respondió con un cabezazo que obligó a actuar a Jan Oblak. Johnny Cardoso también se animó al aprovechar un pase en carrera de Giuliano Simeone, pero no consiguió supera al guardameta celeste. El Atlético de Madrid se complica su futuro en la Champions tras empatar contra el PSV Adrián Ortega Hugo Gonzalo Aún así, el cuadro gallego encontró los huecos y estuvo a punto de inaugurar el marcador con un chut de Pablo Durán desde fuera del área que detuvo Oblak , y antes de que se cumpliese la primera media hora solicitó penalti por una posible mano de Marcos Llorente, pero el colegiado Martínez Munuera mandó seguir. La igualdad era total en Vigo, donde Grimaldo, en un saque de esquina que desvió muy justo Ilaix Moriba, y Ortiz, que se encontró con Radu en el mano a mano, intentaron desequilibrar el choque, aunque fue un minuto de pesadilla para el Celta el que cambió el guion, justo después de otra atajada del portero rumano a un centro peligrosísimo de Kang-in Lee. En el tiempo extra, el sueco Carl Starfelt pidió el campo y abandonó el campo mientras Marcos Alonso calentaba en la banda de Balaídos. En superioridad, ese mismo minuto, Marcos Llorente cazó un rechace en la frontal y empalmó un buen remate que acabó en el fondo de las mallas (min.45+1). El Atlético de Madrid sobrevive en Elche para seguir en la pelea por LaLiga THE OBJECTIVE En la reanudación, Kang-in Lee inauguró las ocasiones con un zurdazo que desbarató Marcos Alonso. Para entonces, el cuadro de Claudio Giráldez empezaba a controlar más, aunque sin conseguir pisar el área colchonera. Aún así, Durán inquietó con un disparo desde la frontal que no halló portería. La más clara de los celestes se hizo esperar a un cuarto de hora del final, cuando una mano de Oblak privó a Alonso, en una falta directa, de colar el balón en la escuadra. Y en el cuarto remate a puerta de los rojiblancos, llegó el segundo gol, tras otro disparo de Jonathan David que paró Radu. En un saque de esquina que no consiguió despejar la zaga local, el delantero canadiense puso un balón atrás para Dávid Hancko, que con sangre fría remató pegado al palo para certificar la sentencia de los de Diego Pablo Simeone (min.84), que despedirán 2026 a 13 puntos del líder.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "SIC Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Ceia de Natal: como gastar menos sem abdicar da tradição?",
+   "enlace": "https://sicnoticias.pt/economia/2026-12-20-video-ceia-de-natal-como-gastar-menos-sem-abdicar-da-tradicao--71952759",
+   "publicada": "2026-12-20T20:00+00:00",
+   "vista": "2026-12-20T20:05+00:00",
+   "resumen": "A preparação da ceia de Natal chega numa altura em que os preços dos alimentos continuam acima dos registados há um ano. Entre produtos tradicionais, promoções e compras de última hora, planear e comparar pode ajudar a controlar a despesa. Neste episódio do Minuto Consumidor, explicamos que cuidados podem fazer diferença no orçamento",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: HTTP Forbidden for url: https://sicnoticias.pt/economia/2026-12-20-video-ceia-de-natal-como-gastar-menos-sem-abdicar-da-tradicao--71"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"Um ataque no mar territorial da Roménia é um ataque à Roménia\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/um-ataque-no-mar-territorial-da-romenia-e-um-ataque-a-romenia/6b282af90cf294b9345ee8b8",
+   "publicada": "2026-12-20T19:43+00:00",
+   "vista": "2026-12-20T20:05+00:00",
+   "resumen": "&lt;p&gt;O coronel Carlos Mendes Dias, comentador da CNN Portugal, analisa os recentes desenvolvimentos da guerra na Ucr&#xe2;nia.&lt;/p&gt;",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Está a fazer as últimas compras de Natal? Saiba como escapar às burlas online",
+   "enlace": "https://cnnportugal.iol.pt/videos/esta-a-fazer-as-ultimas-compras-de-natal-saiba-como-escapar-as-burlas-online/6b2825650cf294b9345ee8b2",
+   "publicada": "2026-12-20T19:43+00:00",
+   "vista": "2026-12-20T20:05+00:00",
+   "resumen": "&lt;p&gt;&quot;Tudo aquilo que nos &#xe9; colocado como um excelente neg&#xf3;cio&quot; &#xe9; de suspeitar, avisa Nuno Mateus Coelho, especialista em ciberseguran&#xe7;a.&lt;/p&gt;",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Lisboa parou de construir há 18 anos. Por isso, não estava preparada para o surto de imigração. E continua a não estar",
+   "enlace": "https://cnnportugal.iol.pt/licenciamento-camarario/alvara-camarario/lisboa-parou-de-construir-ha-18-anos-por-isso-nao-estava-preparada-para-o-surto-de-imigracao-e-continua-a-nao-estar/20261220/6b2825c20cf2c0fc744ba633",
+   "publicada": "2026-12-20T19:09+00:00",
+   "vista": "2026-12-20T20:05+00:00",
+   "resumen": "Estudo de Abel Mateus denuncia tr&#xea;s anos de espera para um alvar&#xe1; camar&#xe1;rio",
+   "texto": "Lisboa parou de construir há 18 anos. Por isso, não estava preparada para o surto de imigração. E continua a não estar\nEstudo de Abel Mateus denuncia três anos de espera para um alvará camarário\nEm 2013, quem pedia licença para construir uma casa nova em Lisboa tinha o alvará na mão ao fim de 390 dias. Em 2025, esperou três anos: 1.088 dias. Em 2026, até outubro, 1.035. As contas são do economista Abel Mateus, no estudo \"Turismo, imigração e habitação em Lisboa e no Porto\", feitas com os dados abertos da própria Câmara. \"É a burocracia, que se verifica em tantos setores da economia portuguesa. Mesmo depois de 'simplexes' e de várias iniciativas, não melhora\", lamenta o economista que fez carreira no Banco Mundial.\n\"O indicador citado não mede o tempo de apreciação pela CML\", reage Carlos Moedas. O presidente da Câmara de Lisboa argumenta que os três anos incluem etapas que cabem aos promotores, como os projetos de especialidades e o pagamento de taxas. Na tramitação camarária, garante o autarca, a decisão final demora em média 167 dias úteis, cerca de oito meses. Já os processos à espera de decisão desceram de 3.070, em outubro de 2021, para 1.980, em novembro de 2026. Acrescenta ele que os pedidos entrados no primeiro semestre de 2025 demoraram metade do tempo dos de 2021.\n\"Os números da Câmara não contradizem os do estudo. Medem uma coisa mais estreita\", responde Abel Mateus. Pelas suas contas, se a Câmara gasta oito meses, sobram mais de dois anos entre a decisão e o alvará. O economista defende que a Câmara publique a decomposição dos prazos. E nota que a comparação de Moedas só conta processos já decididos: os mais lentos de 2025 ainda estão pendentes - e ficam de fora das contas.\nA burocracia é um dos adamastores da crise da habitação. \"Gostaria que se publicasse a informação relativa a quanto tempo demora obter um licenciamento por município\", pediu em dezembro de 2025 o governador do Banco de Portugal, Álvaro Santos Pereira.\nNúmeros com lacunas\nO Instituto Nacional de Estatística (INE) recolhe junto das câmaras os dados do licenciamento e das obras concluídas, mas não mede os prazos. E a informação tem lacunas. Por exemplo, entre 2002 e 2005, a Câmara de Lisboa não enviou àquele organismo os dados do licenciamento. E nunca os chegou a enviar, explicou o INE à CNN Portugal. Ainda assim, o pico de construção ocorreu nessa época, era Santana Lopes (2002–2004) presidente: 1.998 casas a entrar no mercado por ano, em média, número que estará abaixo do real porque só contabiliza o que os donos das obras declararam.\nA evolução da construção na capital parece ter muito a ver com os ciclos económicos, de crise ou de expansão. Nos anos a seguir ao 25 de Abril, com a Câmara entregue a comissões administrativas (1975–1976), Lisboa concluía 1.206 casas novas por ano. Com Aquilino Ribeiro Machado (1977–1979), o primeiro presidente eleito, 592. Nos dois primeiros anos de Nuno Krus Abecasis (1980–1981), cerca de mil.\nNo longo período entre 1982 e 1994, nova lacuna: o INE não tem dados por concelho. Voltou a tê-los no tempo de João Soares (1996–2001): 1.851 casas novas por ano, em média: foi o início da última época dourada da construção em Lisboa. Depois, veio a crise, que em boa verdade dura até hoje. António Costa (2008–2014): 429 casas por ano; Fernando Medina (2015–2021): 182; e agora Carlos Moedas (2022–2025): 324.\nImigração: um detonador dos custos\nO problema é que a procura de casa na capital disparou. Entre 2011 e 2025, a cidade ganhou 140.713 imigrantes. Nesse período, acabaram-se 3.337 casas novas: uma por cada 42 imigrantes. O preço real das casas subiu 126% entre 2013 e 2025. No cálculo de Abel Mateus, a imigração provocou 41% da subida dos preços da habitação na cidade de Lisboa, desde 2011. O turismo, tantas vezes apontado como principal fator, só justifica 14% desse agravamento.\nEntão, e a burocracia camarária? O estudo da Lisbon Economics não consegue medir o seu peso na quebra da construção. Mas estima outros fatores. A restrição do crédito à habitação explica entre metade e três quartos dessa quebra. Os empresários do setor colocam a mão de obra à frente das licenças: 25% das empresas de construção apontam a falta de trabalhadores como travão, contra 9% em 2008–2019. O custo da mão de obra na habitação nova subiu 45% entre 2019 e 2025. Os custos de construção repercutem-se nos preços. O imobiliário perdeu interesse para os investidores. Há alternativas com muito menos risco. \"Comprar uma casa para arrendar tem uma rentabilidade que não chega a 3%, que é inferior a investir num título de dívida pública \", sublinhou Abel Mateus.\nAs grandes obras públicas, como o aeroporto, as linhas de alta velocidade e duas novas travessias do Tejo, são incompatíveis com a superação da crise. \"Não há dúvida nenhuma que a construção em infraestruturas vai concorrer, em termos de mão de obra, de materiais e de máquinas, com a construção de habitação\", avisa o antigo presidente da Autoridade da Concorrência.\nA CNN Portugal perguntou ao ministro das Infraestruturas e da Habitação se \"admite rever o calendário das grandes obras para libertar operários para a habitação\". Miguel Pinto Luz não respondeu.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Silas Andersen recusa ser 'novo Hjulmand' no Sporting: \"Quero criar...\"",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3102787/silas-andersen-recusa-ser-novo-hjulmand-no-sporting-quero-criar#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-20T20:01+00:00",
+   "vista": "2026-12-20T20:05+00:00",
+   "resumen": "",
+   "texto": "Silas Andersen chegou no mercado de transferências do último verão ao Sporting, isto num ano em que os verde e brancos viram partir o antigo capitão de equipa Morten Hjulmand. Recrutado aos suecos do BK Hacken, o médio dinamarquês reconheceu que a equipa verde e branca passou por algumas dificuldades no arranque da temporada.\n\"Tivemos alguns pequenos problemas no início da época, empatámos demasiados jogos. Mas com o novo treinador acho que conseguimos corrigir um pouco isso, ele tem boas ideias\", começou por dizer o internacional sub-21 pela Dinamarca, numa longa reportagem lançada no canal de Youtube 'Cutback', ele que se tem fixado como titular indiscutível desde a chegada do novo treinador Paulo Fonseca: \"Um jogador adora o treinador quando joga. É assim que as coisas funcionam.\"\nSendo dinamarquês de origem, muitas foram as comparações com o compatriota Morten Hjulmand, que deixou uma imagem muito positiva junto dos adeptos dos verde e brancos. Além de desvalorizar essas situações, Silas Andersen admitiu que gostaria de deixar o mesmo sentimento caso um dia deixe Alvalade.\n\"Muitas pessoas já vieram ter comigo e disseram 'Hjulmand, Hjulmand, Hjulmand! Dinamarquês e tal, mas estou apenas apenas a tentar criar a minha própria reputação aqui. Espero que, se um dia tiver de sair em algum momento, que aconteça o mesmo comigo\", frisou o jogador nórdico.\nQuestionado sobre uma possível chamada à seleção nacional da Dinamarca, Silas Andersen salientou que o facto de jogar num clube grande como o Sporting o deixa mais perto dessa convocatório, mas remeteu a decisão para o selecionador Brian Riemer.\n\"Quando jogas num grande clube estás sempre por perto e fala-se sempre nisso. Mas não cabe a mim convocar-me para a seleção A. Cabe inteiramente ao Brian (Riemer) convocar a equipa. Espero que ele veja os jogos. O meu papel é continuar a evoluir no clube e a somar minutos; o resto virá na altura certa. Pode ser que em algum momento no futuro ele queira ligar\", ressalvou o jogador leonino.\nA experiência em Itália e a adaptação em Portugal\nAos 17 anos, Andersen rumou a Itália para jogar pela formação do Inter. O dinamarquês reconheceu que não foi um período fácil.\n\"Tinha acabado de fazer 17 anos e vivia num colégio, era um pouco como se tivesse sozinho no mundo. Teria dado jeito ter uma figura de referência para cuidar de nós. Continuo a achar que foi giro, aprendi muito em todos os aspetos, tanto na vida como no futebol\", frisou o nórdico.\nAgora a morar em Portugal, Silas Andersen só tem elogios para a capital portuguesa, admitindo que fala pouco português.\n\"Aqui temos imensa gente a ajudar-nos em tudo. Quase não precisas de mover um dedo, basta pedir ajuda e resolvem. Sente-se muito a diferença entre estar numa equipa sénior e numa equipa jovem. É uma cidade muito gira. Fiquei surpreendido pela positiva com as pessoas e com alguns tesouros escondidos, como o LX Factory. Depois de se jogar um pouco, as pessoas começam a reconhecer-nos mais. Às vezes vêm ter connosco e pedem fotografias, mas acho muito simpático. São super queridos, por isso é ótimo\", destacou.\n\"Português? Só sei o básico. É difícil, mas felizmente tenho aulas. Achei que já tinha terminado a escola, mas afinal parece que não, agora até tenho trabalhos de casa que o meu professor me dá\", finalizou.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Mia Farrow recorda ex-marido Frank Sinatra. \"A sorte de amar e ser amada\"",
+   "enlace": "https://www.noticiasaominuto.com/fama/3100503/mia-farrow-recorda-ex-marido-frank-sinatra-a-sorte-de-amar-e-ser-amada#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-20T20:00+00:00",
+   "vista": "2026-12-20T20:05+00:00",
+   "resumen": "",
+   "texto": "Mia Farrow lembrou carinhosamente o falecido ex-marido, Frank Sinatra, com quem esteve casada entre 1966 e 1968.\nNa sua página de Instagram, no passado dia 12 de dezembro, a atriz publicou duas imagens de ambos, incluindo uma fotografia do dia em que deram o nó, e prestou uma homenagem ao antigo companheiro.\n\"Se existe um céu, o Frank — (ou Charlie, como eu lhe chamava) — estará certamente lá. Feliz aniversário no céu, querido Charlie. Tive a sorte de te amar e de ser amada por ti\", escreveu.\nO ex-casal, como lembra a People, conheceu-se nos estúdios da 20th Century Fox, em 1964, quando Mia Farrow tinha 19 anos. Frank Sinatra tinha quase 50. Casaram-se depois em Las Vegas, em 1966.\nNuma outra publicação, juntou uma fotografia do cantor sozinha e outra em que aparece com a família. \"Ele ofereceu-me uma câmara, ensinou-me a usá-la - e esta foi a minha primeira fotografia. A outra fotografia é da família dele. Qualquer descrição de Frank Sinatra ficaria incompleta se não se referisse ao pai dedicado que ele foi — e, mais tarde, um avô orgulhoso e encantado —, além de um bom ex-marido\n(Nancy Barbato Sinatra era uma pessoa absolutamente maravilhosa em todos os aspetos — gentil, perspicaz, espirituosa e divertida). Ele também era um filho dedicado. Amava profundamente os seus pais. Sempre que íamos a Nova Iorque, íamos visitá-los a Fort Lee. A mãe dele era uma excelente cozinheira. Comida italiana deliciosa. Agora ele está com eles e com os seus amigos no Céu.\"\nMas não ficou por aqui e fez outras publicações em homenagem ao ex-marido. Ao juntar outras fotografias de ambos, a atriz desabafou: \"Só a olhar para fotografias, sinto falta dele. Muito.\"\nApesar de se terem separado em 1968, o ex-casal manteve uma amizade próxima até à morte do cantor, em 1998.\nFrank Sinatra casou-se quatro vezes. De 1939 a 1951, o artista esteve casado com Nancy Barbato, com quem teve os filhos Nancy, Frank Jr. e Tina. A People recorda que 72 horas após a finalização do divórcio de Nancy, o cantor casou-se com a atriz Ava Gardner. Três anos mais tarde, anunciaram a separação. O processo de divórcio foi finalizado em 1957.\nApós a separação de Mia Farrow, Frank Sinatra voltou a dar o nó, desta vez com Barbara Marx, em 1976, e mantiveram-se juntos até à sua morte.\nBarbara Marx, entretanto, também morreu, em 2017, aos 90 anos. Nancy morreu em 2018, aos 101 anos, e Ava Gardner partiu em 1990, aos 67.\nLeia Também: Baterista dos Journey morre aos 62 anos e após desmaiar em atuação",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Lula nomeia conselheiro de longa data para chefe da diplomacia",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3102784/lula-nomeia-conselheiro-proximo-para-chefe-da-diplomacia#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-20T19:36+00:00",
+   "vista": "2026-12-20T20:05+00:00",
+   "resumen": "",
+   "texto": "O Presidente do Brasil, Luiz Inácio Lula da Silva, vai nomear o diplomata Audo Faleiro, um dos seus conselheiros mais próximos, para o cargo de ministro dos Negócios Estrangeiros, anunciou hoje o chefe de Estado.\n\"O Audo trabalha há muitos anos, desde o meu primeiro mandato, […] e só será ministro num Governo como o meu, pois um Presidente conservador não o chamaria\", declarou Lula na residência presidencial, em Brasília.\nO diplomata Audo Faleiro, de 61 anos, é atualmente adjunto do ex-ministro dos Negócios Estrangeiros Celso Amorim no conselho especial de Lula para os assuntos internacionais.\nConselheiro próximo e de longa data em matéria de política externa de Lula da Silva, o diplomata foi o interlocutor com os Estados Unidos nas negociações destinadas a levantar os direitos aduaneiros impostos por Washington ao Brasil em 2025.\nAudo Faleiro vai substituir Mauro Vieira, que ocupa o cargo de chefe da diplomacia desde o início do mandato de Lula da Silva, em 2023.\nO Presidente brasileiro reeleito vai iniciar o seu quarto mandato não consecutivo a 05 de janeiro de 2027, após uma vitória frente ao conservador Flávio Bolsonaro na segunda volta das eleições presidenciais, em outubro.\nO chefe de Estado anunciou ainda a manutenção de três ministros: Luiz Marinho permanecerá com a pasta do Trabalho, Esther Dweck na Função Pública e Margareth Menezes na Cultura.\nLula da Silva já tinha anunciado a nomeação de Luiz Trabuco, presidente do Bradesco, um dos maiores bancos do país, para o Ministério da Economia, num gesto dirigido aos mercados face às preocupações relativas à orientação orçamental.\nLeia Também: Lula acusa Congresso de \"quase roubo\" após aprovação do Orçamento 2027",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Líbano. Presidente rejeita acusações do Hezbollah e defende independência",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3102785/libano-presidente-rejeita-acusacoes-do-hezbollah-e-defende-a-sua-independencia#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-20T19:36+00:00",
+   "vista": "2026-12-20T20:05+00:00",
+   "resumen": "",
+   "texto": "O Presidente do Líbano, Joseph Aoun, rejeitou hoje as acusações do secretário-geral do Hezbollah, Naim Qassem, e garantiu que as suas decisões respondem exclusivamente à Constituição e ao interesse nacional, não estando sujeitas a pressões ou imposições estrangeiras.\nEm comunicado, a Presidência libanesa considerou que as declarações de Qassem contêm acusações e alegações que \"carecem de rigor\" e não refletem as posições do chefe de Estado nem os princípios que orientam o exercício das suas responsabilidades nacionais e constitucionais.\n\"A Presidência da República nunca agiu a pedido de qualquer entidade externa, não recebeu ordens de ninguém, nem necessita de justificar as suas decisões nacionais perante qualquer parte\", lê-se no comunicado, no qual se assegura que a única referência de Aoun é a Constituição libanesa e o interesse do país e dos seus cidadãos.\nNo seu discurso, Qassem acusou o Governo do Líbano de \"criminalizar a resistência, enquanto viola a Constituição\", e afirmou que \"todo o mundo sabe que a decisão de 2026 de criminalizar a resistência surgiu para cumprir uma ordem norte-americana ao serviço de Israel\".\n\"O envio do processo para o Conselho Judicial, com base na criminalização da resistência e dos resistentes no caso dos dois irmãos de Abbar, ocorreu por ordem do responsável da embaixada norte-americana, Michel Issa\", e da Arábia Saudita, acusou o líder do partido-milícia xiita libanês Hezbollah.\nNeste sentido, o gabinete presidencial classificou como infundadas as afirmações relativas a alegadas pressões norte-americanas ou sauditas sobre as posições do Presidente, considerando que não têm qualquer fundamento factual.\nRelativamente a Israel, a Presidência assegurou que Aoun nunca deixou de trabalhar para pôr fim às agressões israelitas, conseguir a retirada das tropas israelitas do território libanês, recuperar os detidos, facilitar o regresso dos deslocados às suas localidades e reconstruir as zonas danificadas, preservando a soberania nacional e os direitos da população.\nA Presidência rejeitou também as suspeitas sobre a independência das instituições judiciais quando estas não são sustentadas por procedimentos legais ou provas claras, posição que surge depois de Qassem ter criticado o poder judicial, afirmando que foram os seus representantes que executaram esta tarefa \"sob orientação das autoridades\" e que \"estas pessoas trabalham em política e não na justiça\".\nNo âmbito da manifestação de hoje no centro de Beirute, que juntou cerca de 200 mil apoiantes do Hezbollah, o dirigente xiita Qassem prometeu levar a questão até às últimas consequências para defender o grupo e anunciou que as manifestações de protesto contra as autoridades vão continuar.\nJá o primeiro-ministro libanês, Nawaf Salam, apelou hoje à união, após a morte de um apoiante do Hezbollah, na sequência de disparos ocorridos no âmbito da grande manifestação organizada junto à sede do Governo, em Beirute.\n\"Nada pode justificar o recurso às armas entre filhos do mesmo povo\", afirmou o chefe do Governo, num discurso televisivo, em tom conciliador.\n\"Unamo-nos para impedir tudo o que possa provocar a discórdia […] e qualquer derramamento de sangue\", acrescentou Salam.\nPelo menos uma pessoa morreu hoje quando foram disparados tiros contra apoiantes do Hezbollah que regressavam da grande manifestação contra as autoridades no centro de Beirute, segundo fonte do exército libanês, citado pela agência de notícias AFP.\nEm comunicado, o exército libanês anunciou que deteve o autor dos disparos, sem especificar a sua identidade nem precisar o número de vítimas.\nEsta é a primeira morte desde o início dos protestos promovidos pelo grupo xiita libanês e pró-iraniano contra o Governo do Líbano, que está determinado a desarmar o Hezbollah.\nLeia Também: Pelo menos um morto após disparos contra apoiantes do Hezbollah em Beirute",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Bruno Fernandes afasta descida do United: \"Não vai acontecer connosco\"",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3102780/bruno-fernandes-afasta-descida-do-united-nao-vai-acontecer-connosco#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-20T19:35+00:00",
+   "vista": "2026-12-20T20:05+00:00",
+   "resumen": "",
+   "texto": "O campeão em título inglês Arsenal manteve, na tarde deste domingo, as distâncias na liderança isolada da Premier League, ao vencer na receção ao Manchester United (3-2),\nA vitória dos gunners no Emirates Stadium, em Londres, confirmou que o eterno rival vai mesmo passar o Natal no último lugar da Premier League, o que faz tornar o cenário de descida de divisão ao Championship cada vez mais provável.\nQuestionado sobre o facto de as equipas que passam o Natal no fundo da tabela classificativa da Premier League terem tendência para descerem de divisão, Bruno Fernandes, que até bisou na visita ao terreno do Arsenal, mostrou confiança na mudança do rumo dos recentes acontecimentos e na permanência no escalão máximo do futebol inglês.\n\"Descida de divisão? Isso não vai acontecer ao Manchester United. Aconteceu a outras equipas, mas não vai acontecer connosco. Não voltaremos a estar nessa situação. Tenho a certeza disso. Acredito na minha equipa\", atirou o capitão de equipa dos red devils, em declarações que foram prestadas aos microfones da estação de televisão britânica Sky Sports.\nApesar do resultado negativo, Bruno Fernandes destacou as melhorias na exibição da equipa em comparação com o duelo anterior, lamentando, no entanto, a falta de eficácia na hora de atirar a bola para dentro da baliza do Arsenal.\n\"Em termos de exibição, cometemos alguns erros em momentos cruciais. Estivemos sempre dentro do jogo, mas esses momentos mudam completamente uma partida. Trata-se de competir. Hoje competimos. Não se pode dizer que não tentámos e que não fizemos muitas coisas bem. Para conseguirmos resultados, precisamos de boas exibições. Hoje, a exibição esteve lá\", prosseguiu o internacional por Portugal.\n\"Tivemos muitas oportunidades. Não fomos suficientemente eficazes para marcar mais um golo. Em termos exibicionais, há algo em que podemos construir. Mas precisamos de pontos no campeonato\", prosseguiu o médio português.\nA fechar a análise a este encontro, Bruno Fernandes destacou o domínio que o Manchester United teve na primeira parte, pese embora tenha sofrido dois golos em Londres.\n\"Tivemos muito controlo do jogo durante a primeira parte. Quando começámos a jogar pelo meio, eles [Arsenal] tiveram mais dificuldades em pressionar-nos e em recuperar a bola. Estou muito mais orgulhoso daquilo que fizemos hoje do que na semana passada. O resultado é o mesmo, mas a exibição foi muito melhor\", finalizou.\nO Manchester United vai passar o Natal na cauda da tabela da Premier League pela primeira vez desde a fundação da Premier League, em 1992. De resto, os red devils não se encontravam nesta posição desde 1936, ou seja há 90 anos, na extinta First Division. Por esta altura, somam apenas 11 pontos em 16 jornadas realizadas. Até ao fecho do ano civil de 2026, há duelos contra Nottingham Forest e Sunderland, ambos em Old Trafford.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "França domina Alemanha e conquista título europeu feminino de andebol",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3102782/franca-domina-alemanha-e-conquista-titulo-europeu-feminino-de-andebol#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-20T19:21+00:00",
+   "vista": "2026-12-20T20:05+00:00",
+   "resumen": "",
+   "texto": "A França conquistou hoje o seu segundo título de campeã da Europa de andebol feminino, ao bater na final a Alemanha por concludente 28-18, em Katowice, na Polónia.\nA França, que tinha somente um título, em 2018, ganhando 24-21 à Rússia, exerceu um domínio avassalador, sobretudo na primeira parte, com uma eficácia defensiva que teve como principal responsável a guarda-redes Laura Glauser, com 16 defesas em 31 remates em todo o jogo.\nTirando a igualdade nos instantes iniciais a 1-1, a França esteve sempre na frente, superiorizando-se fortemente sobretudo no primeiro tempo, no qual um parcial de 7-1 lhe permitiu passar de 8-4 para 14-5, com as germânicas a fazer somente mais um tento até ao descanso (14-6), oito golos de diferença.\nNo segundo tempo, vantagem máxima de nove tentos aos 17-8, que se replicou aos 23-15, uma fase da partida mais equilibrada, ainda assim com as gaulesas a controlar tranquilamente uma final decidida na primeira parte, quando a Alemanha teve uma eficácia paupérrima, não conseguindo ultrapassar a melhor jogadora da final.\nA vantagem de 10 golos verificou-se somente no fim, destacando-se nas gaulesas Sarah Bouktit, com seis golos, seguida de Chloé Valentini e Laura Schneier, ambas com cinco.\nEste foi o segundo pódio da Alemanha, depois do segundo lugar em 1994, na primeira edição, que organizou em casa, tendo perdido para a Dinamarca.\nNo jogo de apuramento do terceiro classificação, a Hungria bateu a Noruega, que iniciou o torneio como tricampeã da Europa, por 41-38.\nA Noruega continua a liderar folgadamente o ranking com 10 títulos europeus, seguida da Dinamarca, com três, França, com dois, Hungria e Montenegro, com um.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Jornalista é assaltada durante direto no Brasil. Ladrão gravou-se na fuga",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3102777/jornalista-e-assaltada-durante-direto-no-brasil-ladrao-gravou-se-na-fuga#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-20T19:09+00:00",
+   "vista": "2026-12-20T20:05+00:00",
+   "resumen": "",
+   "texto": "Uma jornalista foi assaltada enquanto fazia um direto na cidade do Rio de Janeiro, no Brasil.\nBruna Carvalho, que trabalha para o canal SBT, estava a fazer uma reportagem sozinha, quando um motociclista se aproximou e roubou o telemóvel da repórter.\n\"Galera, infelizmente, nós, jornalistas, somos obrigados, muitas vezes, a ficar sozinhos na rua por determinação de alguns chefes que não conhecem a realidade do Rio de Janeiro. Graças a Deus, a Bruna está bem, mas isso está se tornando algo “normal”\", escreveu nas redes sociais um colega de Bruna, juntamente com um vídeo do momento, que pode ver na galeria acima.\nO telefone da jornalista estava a gravar no momento do roubo e assim continuou à medida que o ladrão se afastava do local, tendo o mesmo filmado o próprio rosto, em imagens que foram depois guardadas pela emissora televisiva e partilhadas nas redes sociais.\n\"Estou bem, foi tudo muito rápido, até tentei esboçar alguma reação, mas ele estava de moto, já tinha sido roubado algumas vezes, infelizmente é difícil alguém morar no Rio e nunca ter sido roubado\", lamentou a jornalista, citada pelo portal Terra.\nEm nota divulgada pelo SBT News, a Secretaria de Estado de Polícia Militar informou que o comando do 5.º BPM, responsável pelo policiamento na região da Praça da Harmonia, teve conhecimento do caso e determinou o reforço das equipas na rua.\nNão há, até ao momento, registo de detenções relacionadas com o caso.\nLeia Também: Mulher desaparecida há 20 anos é encontrada graças a sonho de pastor",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Bombeiros voluntários vão passar a ter comando próprio nacional e distrital",
+   "enlace": "https://rr.pt/noticia/pais/2026/12/20/bombeiros-voluntarios-vao-passar-a-ter-comando-proprio-nacional-e-distrital/498355/?utm_medium=rss",
+   "publicada": "2026-12-20T19:43+00:00",
+   "vista": "2026-12-20T20:05+00:00",
+   "resumen": "Segundo Luís Neves, esta mudança permitirá uma \"aproximação\" dos bombeiros aos municípios e freguesias.",
+   "texto": "MAI\nBombeiros voluntários vão passar a ter comando próprio nacional e distrital\n20 dez, 2026 - 19:43 • Lusa\nSegundo Luís Neves, esta mudança permitirá uma \"aproximação\" dos bombeiros aos municípios e freguesias.\nOs bombeiros voluntários vão passar a ter um comando próprio nacional e distrital com a nova lei orgânica da Proteção Civil, anunciou este domingo o ministro da Administração Interna, Luís Neves, avançando que esta mudança permitirá uma aproximação aos municípios e freguesias.\n\"Os bombeiros voltam a ter comando próprio, a nível nacional e distrital, com autonomia técnica e operacional\", disse o governante na cerimónia que assinalou os 93 anos da Associação Humanitária dos Bombeiros Voluntários de Anadia, no distrito de Aveiro.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\nNo discurso, o ministro deu a conhecer algumas das alterações prevista na lei orgânica da Autoridade Nacional de Emergência e Proteção Civil (ANEPC), que está finalizada, mas não indicou quando será aprovada pelo Governo, nem para quando está prevista a sua entrada em vigor.\nO governante frisou que o comando próprio \"dará aos bombeiros melhores condições para preparar os dispositivos, mobilizar meios, treinar em conjunto e assegurar a unidade de comando nas operações\".\nDireitos laborais\nBombeiros preocupados com falta de pagamentos que põem em causa ordenados e subsídios\n\"A estes valores acrescem ainda os montantes em dí(...)\nSegundo o ministro, vão passar a existir cinco direções regionais de emergência e proteção civil que vão agrupar os distritos, permitindo dar \"acesso a uma capacidade de reforço mais ampla\".\nPor sua vez, avançou, o distrito terá um coordenador distrital de proteção civil, integrado na direção regional.\n\"É uma mudança que aproxima a Proteção Civil dos municípios e das freguesias. A primeira resposta é local\", destacou, salientando que \"a organização regional permite mobilizar meios adicionais à escala que a ocorrência exigir\".\nO ministro adiantou também que a nova lei da ANEPC terá \"de forma permanente\" no apoio à decisão um grupo de peritos de análise de risco, \"que reunirá, por exemplo, competências em meteorologia, hidrologia, geologia, engenharia e comportamento do fogo, entre outras áreas, e trabalhará com universidades e laboratórios do Estado\".\nA nova lei orgânica da ANEPC, prevista no programa do Governo e prometida para depois da época dos fogos de 2026, prevê também o regresso dos Comandos Distritais de Operações de Socorro (CDOS), extintos em 2023 e substituídos por 24 Comandos Sub-regionais de Emergência e Proteção Civil, alinhados com as Comunidades Intermunicipais (CIM).\nA atual lei orgânica da ANEPC foi aprovada pelo anterior Governo socialista em 2019 e entrou em vigor na sua plenitude em 2023.\nNa cerimónia, o ministro anunciou também que \"está pronto\" o diploma que prevê a criação de uma carreira para os bombeiros contratados pelas associações humanitárias.\n\"Posso hoje assumir que, depois de um longo processo de concertação com a Liga dos Bombeiros Portugueses, a Associação Nacional de Bombeiros Profissionais e a Associação Portuguesa dos Bombeiros Voluntários, da parte do Ministério da Administração Interna o diploma das carreiras está pronto. É histórico. Nunca tinha sido feito\", frisou.\n\"Quem escolhe o socorro como profissão deve poder planear a sua vida profissional\", acrescentou, sobre o impacto do diploma.\n- Noticiário das 19h\n- 20 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Rui Pinto e Mariana Machado conquistam São Silvestre do Porto",
+   "enlace": "https://rr.pt/bola-branca/noticia/modalidades/2026/12/20/rui-pinto-e-mariana-machado-conquistam-sao-silvestre-do-porto/498354/?utm_medium=rss",
+   "publicada": "2026-12-20T19:33+00:00",
+   "vista": "2026-12-20T20:05+00:00",
+   "resumen": "Prova realizou-se este domingo nos Aliados.",
+   "texto": "Atletismo\nRui Pinto e Mariana Machado conquistam São Silvestre do Porto\n20 dez, 2026 - 19:33\nProva realizou-se este domingo nos Aliados.\nOs atletas Rui Pinto (Santa Tecla) e Mariana Machado (Sp. Braga) venceram a 32ª edição da São Silvestre do Porto.\nA prova decorreu este domingo, com partida e meta na Avenida dos Aliados.\nO fundista de Santa Tecla cumpriu os 10 quilómetros em 29m07s e chegou ao tri nesta prova.\nPedro Amaro (29m30s) e Miguel Borges (30m01s) completaram o pódio masculino.\nJá no feminino, houve \"tetra\" para Mariana Machado, do Sp. Braga, com 33m08s, à frente de Susana Godinho Santos do Beira-Mar (33m57s) e Maria Vinagre do Jardim da Serra (34m35s).\n- Bola Branca 18h15\n- 18 dez, 2026\nComentários",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Greve parcial: Apenas comboios urbanos de Lisboa foram suprimidos até às 18h00",
+   "enlace": "https://rr.pt/noticia/pais/2026/12/20/greve-parcial-apenas-comboios-urbanos-de-lisboa-foram-suprimidos-ate-as-18h00/498353/?utm_medium=rss",
+   "publicada": "2026-12-20T19:19+00:00",
+   "vista": "2026-12-20T20:05+00:00",
+   "resumen": "Só 80 das 261 ligações foram realizadas este domingo devido à greve dos maquinistas.",
+   "texto": "Ferrovia\nGreve parcial: Apenas comboios urbanos de Lisboa foram suprimidos até às 18h00\n20 dez, 2026 - 19:19 • Catarina Magalhães\nSó 80 das 261 ligações foram realizadas este domingo devido à greve dos maquinistas.\nApenas os comboios urbanos de Lisboa foram suprimidos até às 18h00 deste domingo, avançou a CP - Comboios de Portugal.\nEm particular, 181 dos 261 comboios previstos foram cancelados, o que equivale a 69,3% das ligações não realizadas devido à greve dos maquinistas que arrancou na sexta-feira.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\nOu seja, só 80 ligações foram efetivamente realizadas.\nEste segundo dia de greve parcial acontece após a sexta-feira de greve geral, que resultou em mais de 70% das viagens afetadas.\nA greve é do Sindicato Nacional dos Maquinistas dos Caminhos de Ferro Portugueses (SMAQ).\nO objetivo é conseguir a valorização salarial e profissional, a melhoria das condições de trabalho, a organização dos tempos de trabalho e de descanso e a garantia de adequadas condições de segurança ferroviária reivindicações que já tinham sido evocadas numa greve realizada em novembro.\nEm reação à paralisação, o porta-voz da CP, Bruno Martins, rejeitou à Renascença, na sexta-feira, qualquer responsabilidade e atirou a culpa ao sindicato pelos efeitos negativos da greve.\n\"Não existem condições objetivas para fazer essa alteração estrutural e, mesmo que se conseguisse alterar alguma coisa, seria quase impossível ter um impacto na realização da greve\", afirmou.\nEsta paralisação inclui ainda uma interrupção total do trabalho entre as 20h00 de 31 de dezembro e as 6h00 de 1 de janeiro, abrangendo a noite de passagem de ano.\n- Noticiário das 19h\n- 20 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Benfica renova títulos masculino e feminino de natação",
+   "enlace": "https://rr.pt/bola-branca/noticia/modalidades/2026/12/20/benfica-renova-titulos-masculino-e-feminino-de-natacao/498351/?utm_medium=rss",
+   "publicada": "2026-12-20T19:08+00:00",
+   "vista": "2026-12-20T20:05+00:00",
+   "resumen": "As provas foram disputadas, este fim de semana, em Albufeira.",
+   "texto": "Natação\nBenfica renova títulos masculino e feminino de natação\n20 dez, 2026 - 19:08\nAs provas foram disputadas, este fim de semana, em Albufeira.\nO Benfica é campeão nacional de natação, quer em masculinos quer em femininos.\nNas Piscinas Municipais de Albufeira, os encarnados defenderam os dois títulos conquistados.\nA equipa da Luz é agora tricampeão nos homens e bicampeão nas senhoras.\nNo masculino as águias fizeram 292 pontos, mais 29 pontos que o FC Porto. O Algés terminou em terceiro.\nDestaque para o olímpico Diogo Ribeiro, que venceu todas as provas que disputou e ainda ajudou a bater o recorde de Portugal na estafeta de 4x100 estilos em piscina curta.\nJá nos femininos, a formação da Luz totalizou 295 pontos, à frente de Sporting (258) e Sp. Braga.\nCamila Rebelo, olímpica agora no Benfica, foi a nadadora em destaque.\n- Bola Branca 18h15\n- 18 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Movimento Reconquista diz ter reunido 7.500 assinaturas para criar partido político",
+   "enlace": "https://rr.pt/noticia/politica/2026/12/20/movimento-reconquista-diz-ter-reunido-7500-assinaturas-para-criar-partido-politico/498352/?utm_medium=rss",
+   "publicada": "2026-12-20T18:52+00:00",
+   "vista": "2026-12-20T20:05+00:00",
+   "resumen": "Movimento de Afonso Gonçalves prevê entregar o pedido no Tribunal Constitucional em janeiro de 2027.",
+   "texto": "Política\nMovimento Reconquista diz ter reunido 7.500 assinaturas para criar partido político\n20 dez, 2026 - 18:52 • Lusa\nMovimento de Afonso Gonçalves prevê entregar o pedido no Tribunal Constitucional em janeiro de 2027.\nO movimento de extrema-direita Reconquista anunciou este domingo ter reunido as necessárias 7.500 assinaturas para formar um partido político e prevê entregar o pedido no Tribunal Constitucional (TC) em janeiro de 2027.\n\"O Partido Reconquista anuncia que alcançou as 7.500 assinaturas legalmente exigidas para a sua constituição formal em apenas 20 dias, contados desde o início do processo de recolha, estabelecendo assim um novo recorde nacional absoluto de rapidez na obtenção das assinaturas necessárias à constituição de um partido político em Portugal\", lê-se num comunicado enviado à comunicação social pelo movimento liderado por Afonso Gonçalves.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\nNo comunicado, o movimento adianta que \"prevê dar entrada do processo formal de constituição junto do Tribunal Constitucional durante o mês de janeiro de 2027, iniciando assim o novo ano com a submissão formal do projeto partidário às instituições competentes\".\nDe acordo com o Diário de Notícias, Afonso Gonçalves anunciou, a 28 de novembro, no encerramento do IV Congresso do movimento, o início da recolha de assinaturas para a constituição do partido, esperando concluir essa etapa em sete dias.\nA Lei dos Partidos Políticos estipula que a inscrição de um partido político no TC tem de ser requerida por pelo menos 7.500 cidadãos eleitores e que todas as informações de identificação dos subscritores estejam corretas e atualizadas, incluindo nome completo, número de identificação civil e número do cartão de eleitor.\nO Reconquista considera que \"este resultado representa um marco inédito no panorama político nacional e demonstra a capacidade de mobilização e adesão\" do movimento.\n\"Estes resultados representam um sinal inequívoco da vontade de uma parte crescente dos portugueses em encontrar uma nova alternativa política para o futuro do país\", lê-se ainda.\n- Noticiário das 19h\n- 20 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias Ahora",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "USO Canarias exige a Rosa Dávila una rectificación por llamar \"rehenes\" a las personas usuarias del tranvía de Tenerife",
+   "enlace": "https://www.eldiario.es/canariasahora/sociedad/rosa-davila-rectificar-palabras-llamar-rehenes-personas-usuarias-tranvia-tenerife_1_13749861.html",
+   "publicada": "2026-12-20T19:18+00:00",
+   "vista": "2026-12-20T20:05+00:00",
+   "resumen": "El sindicato reprocha al Cabildo insular atribuirse el éxito de la gratuidad y trasladar a la plantilla la responsabilidad por las deficiencias del servicio, al mismo tiempo que critica que \"anunciar empleo no equivale a incrementar la plantilla\" Dávila crea un mando único para la crisis del tranvía de Tenerife y critica que se utilice a los usuarios como ''rehenes'' El sindicato USO Canarias ha exigido a la presidenta del Cabildo de Tenerife, Rosa Dávila , que rectifique sus declaraciones, en las que vinculó las interrupciones del tranvía con la negociación laboral , llegando a utilizar la ex",
+   "texto": "USO Canarias exige a Rosa Dávila una rectificación por llamar “rehenes” a las personas usuarias del tranvía de Tenerife\n0\nEl sindicato USO Canarias ha exigido a la presidenta del Cabildo de Tenerife, Rosa Dávila, que rectifique sus declaraciones, en las que vinculó las interrupciones del tranvía con la negociación laboral, llegando a utilizar la expresión \"rehenes\" para referirse a las personas usuarias del servicio.\nEn concreto, la presidenta del Cabildo de Tenerife, tras situar este pasado sábado al vicepresidente segundo, José Miguel Ruano, al frente de la respuesta a la crisis del tranvía por los nuevos parones del servicio, advirtió, que los ciudadanos no pueden convertirse en “rehenes de un servicio público durante una negociación laboral”.\nEn un comunicado difundido este domingo, USO defiende “incondicionalmente” los servicios públicos y la gratuidad del transporte público. Sin embargo, considera que su implantación debía ir acompañada de una “adecuada planificación” de los recursos humanos y materiales.\nSegún datos “esclarecedores” aportados por Metropolitano de Tenerife, entre 2022 y 2025 se pasó de 15 a casi 25 millones de viajes anuales, mientras que la plantilla pasó de 207 a 236 personas. Sin embargo, el pasado 3 de diciembre, el Cabildo anunció que en 2026 ya se habían superado los 25,7 millones de viajes.\nEl sindicato reprocha al Cabildo atribuirse el éxito de la gratuidad y trasladar a la plantilla la responsabilidad por las deficiencias del servicio, al mismo tiempo que critica que “anunciar empleo no equivale a incrementar la plantilla”.\nLa presidenta insular anunció el pasado 9 de diciembre, en rueda de prensa, la apertura de una nueva oferta pública de empleo que estará operativa a partir de 2027, si bien, y según la organización, de las 40 plazas ofertadas en 2026, 35 están vinculadas a la reducción de la temporalidad, tres a la reposición de efectivos y dos a la promoción interna. Sin embargo, aseguran que las 15 plazas de nueva creación previstas para 2027 siguen siendo una previsión presupuestaria.\nPara el sindicado, la “insuficiencia” de personal no afecta exclusivamente a la conducción, sino al conjunto de la organización: regulación, mantenimiento, revisión, atención a las personas usuarias, administración y restantes servicios de apoyo.\nEl Cabildo conocía el problema, según el sindicato\nLa huelga del tranvía finalizó el pasado 29 de enero. Ahora bien, según comenta USO Canarias, en agosto, el sindicato denunció la “insuficiencia de personal y la sobrecarga laboral” ante la Inspección de Trabajo, que constató suspensiones del servicio por falta de personal y requirió medidas relacionadas con los descansos y la evaluación de los riesgos psicosociales.\nEl 4 de diciembre, Metropolitano de Tenerife anunció suspensiones del servicio por causas operativas. El 18 de diciembre, la propia empresa atribuyó expresamente las nuevas interrupciones del servicio a la “insuficiente disponibilidad de personal”.\n    \n    Una cosa es el estancamiento de la negociación colectiva, cuya falta de avances atribuimos a la posición empresarial, y otra muy distinta es la insuficiencia estructural de personal que está provocando las suspensiones del servicio.\nPor ello, desde USO Canarias aseguran que no encuentra justificación objetiva alguna para vincular ambas cuestiones, y consideran que “hacerlo supone desviar la atención de las responsabilidades de gestión del Cabildo y trasladar injustamente a la plantilla las consecuencias de su falta de planificación”, aseveran.\nLa ciudadanía y la plantilla “merecen respuestas, no enfrentamientos”\nUSO Canarias comparte el malestar de las personas usuarias y rechaza que se pretenda convertir un problema de gestión en un enfrentamiento entre la ciudadanía y la clase trabajadora.\nDesde el sindicato exigen la rectificación de la presidenta, un incremento efectivo de la plantilla en los departamentos que lo precisen, listas de reserva operativas, el cumplimiento de los requerimientos de la Inspección de Trabajo y el desbloqueo de la negociación colectiva.\nPor último, el sindicado consisdera que “la gratuidad debe ser un éxito colectivo, no una política sostenida a costa de la salud de la plantilla”, concluye la nota.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "RTVC",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "La administración de lotería de Gran Canaria que se ha convertido en un referente de la suerte",
+   "enlace": "https://rtvc.es/la-administracion-de-loteria-de-gran-canaria-que-se-ha-convertido-en-un-referente-de-la-suerte-20-diciembre-2026/",
+   "publicada": "2026-12-20T19:31+00:00",
+   "vista": "2026-12-20T20:05+00:00",
+   "resumen": "",
+   "texto": "El establecimiento del Centro Comercial El Mirador, en Jinámar, se ha ganado el sobrenombre de la «Doña Manolita canaria» tras repartir algunos de los premios más importantes de la Lotería Nacional\nGran Canaria cuenta con una administración de lotería que se ha convertido en uno de los puntos de venta más populares de la isla. Se trata de la Administración número 54, situada en el Centro Comercial El Mirador, entre Las Palmas de Gran Canaria y Telde, un establecimiento que ha conseguido hacerse un nombre entre los aficionados a la Lotería de Navidad.\nSu popularidad no es casualidad. Uno de sus grandes hitos llegó en 2021, cuando vendió 400 décimos del número 86.148, agraciado con el Gordo de Navidad. El premio dejó nada menos que 160 millones de euros entre los compradores.\nPero su historia de suerte no termina ahí. El establecimiento también consiguió repartir un importante premio de Euromillones en 2017, cuando un boleto sellado en sus instalaciones resultó agraciado con un bote de 190 millones de euros.\nGrandes sorteos\nCon estos antecedentes, la administración se ha ganado el apodo de la «Doña Manolita canaria», convirtiéndose en un lugar de referencia para quienes buscan su décimo de Navidad o quieren probar suerte en alguno de los grandes sorteos.\nLa afluencia de compradores aumenta especialmente durante la campaña navideña, cuando muchos clientes se acercan hasta el establecimiento con la esperanza de que la fortuna vuelva a sonreír a Gran Canaria.\nAunque no existen cifras oficiales públicas que permitan asegurar que sea la administración que más décimos vende de toda la isla, su historial de grandes premios y su popularidad la sitúan entre las más conocidas del archipiélago.\nPorque, cuando se habla de lotería en Gran Canaria, el nombre de El Mirador ya forma parte de la historia de la suerte en las islas.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "RTVC",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Heridas tres personas, entre ellas un niño de dos años en Tenerife",
+   "enlace": "https://rtvc.es/heridas-tres-personas-entre-ellas-un-nino-de-dos-anos-tras-el-choque-de-dos-turismos-en-tenerife-20-diciembre-2026/",
+   "publicada": "2026-12-20T19:12+00:00",
+   "vista": "2026-12-20T20:05+00:00",
+   "resumen": "",
+   "texto": "Hasta el lugar acudió el SUC, cuyo personal asistió a las personas heridas, entre ellas una mujer que sufrió un traumatismo y contusiones de pronóstico moderado\nUn total de tres personas, entre ellas un niño de dos años, resultaron heridas tras el choque de dos turismos con el vuelco de uno de ellos que tuvo lugar sobre las 15.00 horas de este domingo en las conexiones de las autopistas TF-4 y TF-1, dentro del municipio de Santa Cruz de Tenerife.\nHasta el lugar acudió el Servicio de Urgencias Canario (SUC), cuyo personal asistió a los afectados, entre ellas una mujer que sufrió un traumatismo y contusiones de pronóstico moderado, trasladada en ambulancia medicalizada al Hospital Universitario Nuestra Señora de Candelaria, según ha informado el Centro Coordinador de Emergencias y Seguridad (Cecoes) 112.\nCentro hospitalario\nAdemás, un niño de dos años tuvo diversas contusiones de carácter leve y un hombre presentó un problema de salud de carácter leve, mientras que tanto la familia del menos como el varón rechazaron el traslado a un centro hospitalario.\nPor su parte, efectivos del Consorcio de Bomberos de Tenerife aseguraron los vehículos y colaboraron en el dispositivo desplegado.\nFinalmente, agentes de la Policía Local regularon el tráfico e instruyeron el atestado; y personal del Servicio de Carreteras señalizó el incidente y despejó la vía.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Vance recibe un abucheo desde las filas republicanas",
+   "enlace": "https://www.canarias7.es/internacional/eeuu/vance-recibe-abucheo-filas-republicanas-20261220205011-ntrc.html",
+   "publicada": "2026-12-20T18:50+00:00",
+   "vista": "2026-12-20T20:05+00:00",
+   "resumen": "El vicepresidente de EE UU, criticado por la guerra de Irán, comprueba en un festival conservador que el camino para suceder a Trump será tortuoso",
+   "texto": "Vance recibe un abucheo desde las filas republicanas\nEl vicepresidente de EE UU, criticado por la guerra de Irán, comprueba en un festival conservador que el camino para suceder a Trump será tortuoso\nJavier Ansorena\nCorresponsal. Nueva York\nEl vicepresidente de EE UU, JD Vance, ha podido comprobar este fin de semana que su anticipada candidatura a la presidencia para 2028 no va ... a ser un camino de rosas: fue abucheado por jóvenes republicanos durante un discurso en Phoenix, en una muestra de las divisiones que pueden recorrer a su partido y de la oposición feroz que va a encontrar en su búsqueda de la nominación.\nVance acudió a AmericaFest, el festival anual de Turning Point USA, una organización conservadora muy decisiva en la movilización del voto joven. Debería haber sido un escenario favorable para el vicepresidente, que era amigo íntimo de Charlie Kirk, el fundador de Turning Point, asesinado durante un evento universitario hace algo más de un año.\nLlegó a enfrentarse a uno de los que protestaban, le llamó «cobarde» y le retó a subir al escenario\nPero su discurso fue interrumpido por gritos y cánticos de algunos de los jóvenes que asistieron al evento. «Sé que hay gente ahí que está frustrada», reconoció Vance entre las recriminaciones. También habló de una «decepción acumulada» en parte del electorado republicano, en un momento en el que Donald Trump y su Administración empiezan a dar signos de debilidad.\nSe especula que la protesta, que arrancó en cuanto Vance tomó el micrófono en Phoenix, pudo ser organizada, al menos en parte. Algunos apuntan a Nick Fuentes, un activista y supremacista de extrema derecha que es un enemigo declarado del vicepresidente, como agitador.\nLos jóvenes alborotadores gritaban 'Nunca Vance' o 'McEntee', en referencia a John McEntee, un exalto cargo de la Administración de Donald Trump que ha ganado relevancia como opinador y vinculado también a la extrema derecha. Algunos le ven con posibilidad de presentarse a las primarias de 2028.\nGrupos de jóvenes\nLos que proferían los gritos eran pequeños grupos de chicos jóvenes, pero la protesta evidenció las grietas que hay entre los republicanos y entre las bases de Trump sobre quién debe tomar el testigo del multimillonario neoyorquino.\nEn la víspera, McEntee habló en el mismo foro, fue muy crítico con la guerra de Irán y señaló a los líderes, como Vance. «Si los republicanos quieren volver a ganar, tenemos que decir la verdad y eso puede ser difícil, en especial en un lugar como este», dijo McEntee en su discurso. «Pero la verdad es que la guerra de Irán fue un gran error».\nEl conflicto en Oriente Medio es muy impopular, también entre los votantes republicanos, muchos de los cuales se sienten traicionados por una intervención que está en contra de la ideología trumpista original de 'América primero'. Y ha colocado a Vance, que en el pasado tuvo una posición muy contraria a la entrada de EE UU en nuevas guerras, en una posición muy difícil de cara a 2028. Como vicepresidente, debe lealtad a Trump y no puede contrariar sus decisiones. Pero, al mismo tiempo, necesita colocarse para las primarias republicanas.\nTras la debacle en las pasadas 'midterms', Vance admitió que la guerra de Irán había sido un factor decisivo en la derrota. Eso le debió parecer algo muy pobre a McEntee, que le echó en cara en uno de sus vídeos en redes sociales que no reconociera que fue un error. «El vicepresidente dice que no sabe si la guerra de Irán fue un error o no», dijo. «¿Cuál es el objetivo? ¿Que hasta Oklahoma se pase a los demócratas?».\nCuando el vicepresidente subió al escenario, el ambiente estaba muy caliente y pareció sorprendido y turbado por los gritos en su contra. En un momento, Vance se enfrentó a uno de los que protestaban, le exigió que subiera al atril y le llamó «cobarde». Se espera que anuncie su candidatura a la presidencia a comienzos de 2027 y el episodio en Phoenix muestra que puede tener un camino tortuoso a la nominación republicana.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Directo | Deportivo - Real Madrid",
+   "enlace": "https://www.canarias7.es/deportes/futbol/liga-primera/directo-deportivo-real-madrid-20261220204151-dirc.html",
+   "publicada": "2026-12-20T18:41+00:00",
+   "vista": "2026-12-20T20:05+00:00",
+   "resumen": "",
+   "texto": "En directo Jornada 17 Directo | Deportivo - Real Madrid Añádenos en Google C. P. S. 20/12/2026 a las 19:41h. Alineaciones confirmadas por parte de ambos equipos, que saltan al campo para iniciar los ejercicios de calentamiento Ver narración completa Actualizar narración Temas R.C. Deportivo de La Coruña Real Madrid Reportar un error",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Muere la actriz Genevieve Bujold, un derroche de clase y coraje en el cine de los 70 y 80",
+   "enlace": "https://www.canarias7.es/cultura/muere-actriz-genevieve-bujold-derroche-clase-coraje-20261220203841-ntrc.html",
+   "publicada": "2026-12-20T18:38+00:00",
+   "vista": "2026-12-20T20:05+00:00",
+   "resumen": "Fallece a los 84 años la intérprete canadiense de títulos como 'Coma', 'En la cuerda floja' e 'Inseparables', que estuvo nominada al Oscar por 'Ana de los mil días'",
+   "texto": "Muere la actriz Genevieve Bujold, un derroche de clase y coraje en el cine de los 70 y 80\nFallece a los 84 años la intérprete canadiense de títulos como 'Coma', 'En la cuerda floja' e 'Inseparables', que estuvo nominada al Oscar por 'Ana de los mil días'\n«Soy como las olas, tengo mi propio ritmo», defendía Genevieve Bujold. «Llego, me encuentro con gente y comparto. Y después me retiro mar adentro». ... Su momento de gloria fueron los años 70 y 80, cuando encarnó a mujeres decididas e inteligentes en películas muy distintas. Su belleza nunca la encasilló en roles de mera comparsa. La protagonista de 'Ana de los mil días', 'Terremoto', 'Coma', 'Elígeme', 'En la cuerda floja' e 'Inseparables', entre otras, falleció el pasado viernes en Los Ángeles a los 84 años. «Amó dos cosas por encima de todo: a su familia y al cine. Esa devoción jamás flaqueó», precisan los suyos en un comunicado.\nNacida en Montreal en 1942, Bujold creció en una familia de estrictas creencias católicas, que la enviaron a un internado regido por monjas. No aprendió inglés hasta los 18 años. Su amor por el ballet y Elvis Presley la ayudó a atravesar aquel «túnel largo y oscuro», del que salió cuando la expulsaron al ser sorprendida leyendo una novela prohibida. Se matriculó en el Conservatorio de Arte Dramático de Montreal y antes de graduarse ya trabajaba en los escenarios y platós televisivos.\nDurante una gira teatral en París traba contacto con Alain Resnais y aparece en 'La guerra ha terminado', con guion de Jorge Semprún. El cine francés se enamora de ella y enlaza dos éxitos de la época: 'Rey de corazones', de Philippe de Broca, y 'El ladrón de París', de Louis Malle, al lado de Jean-Paul Belmondo. Su salto a Hollywood se producirá junto a Richard Burton en 'Ana de los mil días', que toma su nombre del periodo transcurrido desde que Ana Bolena conoce a Enrique VIII, cabeza visible de Inglaterra, hasta que pierde la suya propia. Fue su primera y última nominación al Oscar.\nDe Eastwood a De Palma\nA pesar de estar bajo contrato con la Universal, Genevieve Bujold rehusó hacer 'María, reina de Escocia' por no repetirse y se fue a Grecia a rodar 'Las Troyanas' con Katharine Hepburn, Irene Papas y Vanessa Redgrave. Calmaría al estudio con 'Terremoto' y después participaría en títulos tan populares como 'Fascinación', de Brian de Palma, 'Coma', de Michael Crichton, 'Monseñor', junto a Christopher Reeve, y 'En la cuerda floja', con Clint Eastwood. Otro canadiense, David Cronenberg, la quiso para 'Inseparables', y el hoy olvidado Alan Rudolph la convirtió en su actriz favorita en 'Elígeme', 'Inquietudes' y 'Los modernos'.\nBujold estuvo casada con el director Paul Almond, con quien tuvo un hijo, y después reconstruyó su vida junto a Dennis Hastings, padre de su segundo hijo y con quien vivía en Malibú desde 1974. Otra anécdota representativa de su clase y coraje es el único día que duró en la serie 'Star Trek: Voyager'. Cuando vio que la embutían en un uniforme sexy para dar vida a la capitana del Enterprise, no dudó en marcharse y enfrentarse a una demanda millonaria de Paramount.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Ahorra en tu factura de luz en Canarias: descubre los momentos clave el lunes",
+   "enlace": "https://www.canarias7.es/economia/sna-precio-luz-canarias-horas-mas-baratas-lunes-21-diciembre-20261220192502-nt.html",
+   "publicada": "2026-12-20T18:25+00:00",
+   "vista": "2026-12-20T20:05+00:00",
+   "resumen": "",
+   "texto": "Ahorra en tu factura de luz en Canarias: descubre los momentos clave el lunes\nLas Palmas de Gran Canaria\nDescubre cómo puedes reducir tu factura de la luz en Canarias al máximo aprovechando los momentos de menor coste. Según datos del Ministerio de Transición ... Ecológica, entre las 2.00 y las 3.00 horas, el precio de la electricidad es de 140,79€/MWh, siendo este el tramo más económico del día.\nEntre las 1.00 y las 4.00 horas se registra el tramo de tres horas más bajo, donde el costo energético es favorable para optimizar tus consumos.\nEn contraste, entre las 19.00 y las 20.00 horas, se presenta el precio más alto del día, llegando a 297,85€/MWh. La media del día se sitúa en 219,12€/MWh (sufre una subida del 103,89% con respecto al día anterior), ofreciendo una guía útil para tomar decisiones informadas sobre el uso eficiente de la energía.\nEstas cifras reflejan la importancia de ajustar tus hábitos de consumo eléctrico para ahorrar y promover la sostenibilidad en Canarias. Únete a esta iniciativa para marcar la diferencia en tu factura y en el medio ambiente.\nSegún informa la Red Eléctrica de España, el precio medio del día se establece mediante una media aritmética de los precios diarios, considerando el tipo de tarifa y expresándose en euros por megavatio hora. Esta información se actualizó el 20 de diciembre de 2026 a las 19.16, ofreciendo así una instantánea reciente de los costos energéticos que afectan a hogares y empresas en nuestro país.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Miles de personas disfrutan en Santa Lucía de la romería de Los Labradores, la última del año",
+   "enlace": "https://www.canarias7.es/canarias/gran-canaria/miles-personas-disfrutan-santa-lucia-romeria-labradores-20261220192425-nt.html",
+   "publicada": "2026-12-20T18:24+00:00",
+   "vista": "2026-12-20T20:05+00:00",
+   "resumen": "Una quincena de carretas reparten comida y bebida entre los romeros y romeras",
+   "texto": "Miles de personas disfrutan en Santa Lucía de la romería de Los Labradores, la última del año\nUna quincena de carretas reparten comida y bebida entre los romeros y romeras\nLas Palmas de Gran Canaria\nMiles de personas disfrutaron este domingo de la Romería de Los Labradores, la última del año que se celebra en Gran Canaria. Catorce carretas y ... una veintena de parrandas pusieron música, comida y bebidas a la Romería.\nEl mejunje, popular licor santaluceño, se repartía a los romeros junto a queso, papas arrugadas, aceitunas, pan y chicharrones.\nDesde las 10 de la mañana ya estaban las parrandas por diferentes calles del pueblo cantando isas, folías, boleros y canciones latinoamericanas. Los bares también se llenaron pronto y las asociaciones de vecinos, comisiones de fiestas y colectivos comenzaban a preparar las comidas en las carretas en la zona de El Mirador en la calle del maestro José Enrique Hernández. El buen tiempo, con nubes, algo de fresquito y sol de vez en cuando, acompañó la fiesta.\nEl alcalde de Santa Lucía de Tirajana Francisco García también repartía mejunje junto a la carreta de la comisión de Fiestas. García manifestó que «La Romería de Los Labradores se vive el fin de semana completo, empezamos el viernes con un baile de taifas en el Centro Cultural donde no cabía la gente, hoy es el final de las fiestas patronales de nuestro pueblo y viene mucha gente de nuestra islas porque es la última romería del año y se celebra en este hermoso paisaje». «Estos días tenemos muchos visitantes, todas las casas rurales están llenas-añadió el alcalde- aquí en el pueblo las familias guardan de un año para otro la vestimenta canaria en el ropero, y desde unos meses antes preparamos el mejunje de forma artesanal».\nLa carreta El Cubataso abrió la romería, seguida de la Carreta de Franco, la de Los Amigos de Juancito, la tercera fue la de la Asociación de Caserío de La Sorrueda, después El Paradero, luego la carreta de la Comisión de Fiestas, seguida de la carreta Silencio Casa Flora, de El Labrador, Amigos de Pepe, La Quesera, la de la Asociación de Vecinos Los Tabucos, la carreta La Revoltosa, Qué bueno Santa Lucía y terminaba la romería con la carreta El Lagar.\nDespués de finalizar la romería en el Parque Municipal se celebró la verbena del Labrador con las actuaciones de «Dúo Purpurina y Luz de Luna». A partir de las 15 horas en la cancha del polideportivo actuaron DJ Alejo Sánchez y Antonio Boada.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "El Open Villa de Santa Brígida ya tiene ganadores: Adriana Calvo y Jorge Cámara",
+   "enlace": "https://www.canarias7.es/deportes/open-villa-santa-brigida-ganadores-adriana-calvo-20261220191415-nt.html",
+   "publicada": "2026-12-20T18:14+00:00",
+   "vista": "2026-12-20T20:05+00:00",
+   "resumen": "El certamen contó con la participación de cerca de unos 80 tenistas de las islas, atraídos por los sustanciosos premios | La entrega de trofeos y premios en metálico estuvo presidida por el Carlos Carrión, concejal de Deportes de Santa Brígida, acompañado del director del torneo, Julián Fresno",
+   "texto": "El Open Villa de Santa Brígida ya tiene ganadores: Adriana Calvo y Jorge Cámara\nEl certamen contó con la participación de cerca de unos 80 tenistas de las islas, atraídos por los sustanciosos premios | La entrega de trofeos y premios en metálico estuvo presidida por el Carlos Carrión, concejal de Deportes de Santa Brígida, acompañado del director del torneo, Julián Fresno\nSanta Brígida\nEl tinerfeño Jorge Carlos Cámara y la grancanaria Adriana Calvo se proclamaron vencedores absolutos del V Open Villa de Santa Brígida que finalizó este domingo ... en el Club de Tenis Tafira. El torneo, organizado por el Club de Tenis Tafira con el apoyo del Ayuntamiento de Santa Brígida y de la Sociedad Municipal de Deportes, y la colaboración de Fonteide y Mahou 0,0, contó con la participación de cerca de unos 80 tenistas de las islas, atraídos por los sustanciosos premios en metálico.\nEl torneo se celebró a lo largo de la semana. Por suerte, el tiempo que amenazaba lluvia, respetó el desarrollo de los partidos.\nA las 13. 00 horas comenzó la final femenina con Adriana Calvo .frente a Silvia Bosch. Una final que estuvo controlada por la primera sin muchas fisuras en su juego y nada pudo hacer su rival. Lo demuestra el resultado final con un contundente 6/0 y 6/1.\nLa final masculina también tuvo un dominador claro de Cámara ante su rival el tinerfeño zurdo, Alessandro del Francia, con resultado final de 6/2 y 6/1, tambñen muy claro para el vencedor.\nEn las finales de dobles celebradas anteriormente, primero la de mujeres, se decantó del lado del dúo Sofía Monzo-Victoria Vidal por 6/1, 6/7, 11/9, y la de hombres a favor de Jorge Cámara-Aitor Ortega por 6/3 y 6/4.\nPremios\nLos campeones se adjudicaron cada uno 800 euros en premios, mientras que los subcampeones ganaron 400 cada uno y los semifinalistas 200 euros.\nTambién fueron premiados económicamente los finalistas de dobles y los perdedores de 1ª ronda con 200 y 100, para los finalistas respectivamente.\nLa entrega de trofeos y premios en metálico estuvo presidida por el Carlos Carrión, concejal de Deportes de Santa Brígida, acompañado del director del torneo, Julián Fresno.\nTodos acabaron sumamente satisfechos del desarrollo del evento, del nivel de los participantes y el bagaje general que dejó esta edición. Y, como no podía ser menos, quedaron emplazados para reencontrarse en próximas ediciones.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Gran gala de Ciclismo en Teror",
+   "enlace": "https://www.canarias7.es/deportes/gran-gala-ciclismo-teror-20261220190736-nt.html",
+   "publicada": "2026-12-20T18:07+00:00",
+   "vista": "2026-12-20T20:05+00:00",
+   "resumen": "El acto, organizado por la Federación Insular de Ciclismo de Gran Canaria, contó con alrededor de quinientas personas entre autoridades, deportistas, familiares e invitados, llenaron el aforo",
+   "texto": "Gran gala de Ciclismo en Teror\nEl acto, organizado por la Federación Insular de Ciclismo de Gran Canaria, contó con alrededor de quinientas personas entre autoridades, deportistas, familiares e invitados, llenaron el aforo\nTeror\nEste fin de semana se celebró, en el Auditorio de Teror, la Gala de Ciclismo de Gran Canaria 2026, que homenajeó a los deportistas más ... destacados en este año.\nEl acto estuvo organizado por la Federación Insular de Ciclismo de Gran Canaria. Alrededor de quinientas personas, entre autoridades, deportistas, familiares e invitados, llenaron el aforo.\nEl evento contó con la presencia de los nuevos cargos federativos al frente de la Federación Canaria, Ángel Pedro García, y en la Insular de Gran Canaria, Iulia María Bocea.\nTambién estuvo presente José Agustín Arencibia, alcalde de Teror, y el concejal de Deportes de dicha, Moisés Rodríguez, quien recogió una placa de la Federación Insular al Ayuntamiento de Teror por su gran colaboración con este deporte.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El Alavés somete a un Elche que se hunde",
+   "enlace": "https://www.laprovincia.es/deportes/2026/12/20/alaves-gana-elche-goles-martinez-boye-137695408.html",
+   "publicada": "2026-12-20T20:02+00:00",
+   "vista": "2026-12-20T20:05+00:00",
+   "resumen": "Los delanteros del Deportivo Alavés, Toni Martínez y Lucas Boyé, sometieron este domingo al Elche al que se impusieron con un 2-0 que se quedó corto en un partido en el que los locales fueron muy superiores, pero no pudieron adelantarse hasta la segunda parte. Matías Dituro fue el mejor de los visitantes y apareció en varias ocasiones para sostener a su equipo hasta el descanso.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Ünal rompe la angustia del Coliseum",
+   "enlace": "https://www.laprovincia.es/deportes/2026/12/20/getafe-gana-levante-gol-unal-137695172.html",
+   "publicada": "2026-12-20T19:52+00:00",
+   "vista": "2026-12-20T20:05+00:00",
+   "resumen": "Enes Ünal, con un gol de penalti señalado por el árbitro José Luis Munuera Montero tras revisar en el VAR una mano de Iván Romero dentro del área en los últimos compases del encuentro, rescató al Getafe frente al Levante (1-0) y sacó del descenso al equipo de José Bordalás, que trasladó a la Liga la alegría europea del pasado jueves en Ámsterdam.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Dos récords mundiales para Rosana",
+   "enlace": "https://www.laprovincia.es/lanzarote/2026/12/20/records-mundiales-rosana-137694602.html",
+   "publicada": "2026-12-20T19:45+00:00",
+   "vista": "2026-12-20T20:05+00:00",
+   "resumen": "El evento se desarrolló con la organización de OMOW, el proyecto impulsado por la artista, y gracias a la colaboración de la Fundación Starlite. El sábado por la noche, a las 20.30 horas, desde el escenario de Starlite Occident Madrid, en Ifema, Rosana lideró una convocatoria internacional en la que voces de distintos rincones del planeta entonaron al unísono su popular villancico. El acontecimiento internacional, conectando desde su recinto con participantes de decenas de países, entre ellos España, México, Estados Unidos, Argentina, Colombia o Chile, y ha contado con puntos de encuentro pres",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Rafa Cruz, el gran olvidado de Albert Sánchez en la UD Las Palmas",
+   "enlace": "https://www.laprovincia.es/ud-las-palmas/2026/12/20/rafa-cruz-gran-olvidado-albert-137693360.html",
+   "publicada": "2026-12-20T19:39+00:00",
+   "vista": "2026-12-20T20:05+00:00",
+   "resumen": "De gran olvidado a reaparecido por sorpresa. Tras un gran Mundial sub 17 y dos banquillazos, llega su primera oportunidad, aunque con matices. Con el marcador ya en contra y una nula capacidad para generar peligro ante el Sabadell, Albert Sánchez tiró de la última bala ofensiva que le quedaba en el banquillo de la UD Las Palmas, y esa no era otra que la del canterano Rafa Cruz, uno de los grandes nombres de este último mes en la actualidad insular.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "LaLiga: Deportivo de A Coruña - Real Madrid, en directo",
+   "enlace": "https://www.laprovincia.es/deportes/futbol/primera-division/2026-2027/deportivo-de-la-coruna-real-madrid-232026_01_17_2026180_2026186.html",
+   "publicada": "2026-12-20T19:30+00:00",
+   "vista": "2026-12-20T20:05+00:00",
+   "resumen": "LaLiga: Deportivo de A Coruña - Real Madrid, en directo.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Segio Santana habla de su participación en el mudial de billar",
+   "enlace": "https://www.laprovincia.es/videos/deportes/2026/12/20/segio-santana-habla-participacion-mudial-137694276.html",
+   "publicada": "2026-12-20T19:29+00:00",
+   "vista": "2026-12-20T20:05+00:00",
+   "resumen": "El veterano jugador Sergio Santana se entrena diariamente en su domicilio y en la sala Pool Fiction para competir en la próxima cita mundialista en Estados Unidos. entre el 15 y el 20 de mayo",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El crecimiento económico y social de Gran Canaria a principios del siglo XX impulsó instituciones clave",
+   "enlace": "https://www.laprovincia.es/canarias/2026/12/20/crecimiento-economico-social-gran-canaria-137673922.html",
+   "publicada": "2026-12-20T19:27+00:00",
+   "vista": "2026-12-20T20:05+00:00",
+   "resumen": "El 1 de mayo de 1911 salió a la calle el primer número de LA PROVINCIA. La aparición del periódico coincidió con un momento especialmente significativo para Gran Canaria. Las Palmas de Gran Canaria crecía al calor de la actividad portuaria, el comercio internacional y las exportaciones agrícolas, mientras la sociedad comenzaba a organizarse en torno a nuevas entidades económicas, culturales, educativas y deportivas. La ciudad buscaba su propio espacio en el Archipiélago y aspiraba a reforzar su influencia política y económica.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Muere César Melián, profesor del Colegio Teresiano y entrenador de baloncesto",
+   "enlace": "https://www.laprovincia.es/las-palmas/2026/12/20/muere-cesar-melian-profesor-colegio-137694158.html",
+   "publicada": "2026-12-20T19:20+00:00",
+   "vista": "2026-12-20T20:05+00:00",
+   "resumen": "La comunidad teresiana lloró este domingo la muerte de César Melián, reputado profesor del Colegio Teresiano de Las Palmas de Gran Canaria durante las décadas de 1970, 1980 y 1990. El docente, ya retirado de su profesión, falleció en la capital a los 75 años de edad. Quienes lo recuerdan, destacan la gran labor docente que impartió junto a su esposa, Petra Hernández, ya fallecida.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Un Barça ofuscado sucumbe en un final espantoso",
+   "enlace": "https://www.laprovincia.es/deportes/2026/12/20/barca-ofuscado-sucumbe-final-espantoso-137694483.html",
+   "publicada": "2026-12-20T19:13+00:00",
+   "vista": "2026-12-20T20:05+00:00",
+   "resumen": "En las malas rachas, la moneda siempre sale cruz. Generalmente por decisiones erróneas. Y una garrafal de Killian Hayes ayudó a que el Barça sucumbiera en la visita al Surne Bilbao. En realidad, el base francés no tomó ninguna decisión: no hizo nada. Tardó más de cinco segundos en sacar de banda en el ataque que podía brindar la victoria a 12.5 segundos del final (90-89), y el cuadro local aprovechó el regalo para ampliar a tres puntos la renta (92-89). En la siguiente jugada, Hayes volvió a sacar de banda y esta vez pasó a Punter, a quien le hicieron una falta para que no enchufara un triple ",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El Alavés somete a un Elche que se hunde",
+   "enlace": "https://www.eldia.es/deportes/2026/12/20/alaves-gana-elche-goles-martinez-boye-137695405.html",
+   "publicada": "2026-12-20T20:02+00:00",
+   "vista": "2026-12-20T20:05+00:00",
+   "resumen": "Los delanteros del Deportivo Alavés, Toni Martínez y Lucas Boyé, sometieron este domingo al Elche al que se impusieron con un 2-0 que se quedó corto en un partido en el que los locales fueron muy superiores, pero no pudieron adelantarse hasta la segunda parte. Matías Dituro fue el mejor de los visitantes y apareció en varias ocasiones para sostener a su equipo hasta el descanso.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Tenerife tiene su propio Polo Norte: la casa más navideña de Canarias vuelve a iluminar Valle de Guerra",
+   "enlace": "https://www.eldia.es/la-laguna/2026/12/20/tenerife-propio-polo-norte-casa-137556456.html",
+   "publicada": "2026-12-20T20:00+00:00",
+   "vista": "2026-12-20T20:05+00:00",
+   "resumen": "Una estrella polar se divisa desde la autopista norte de Tenerife. Su luz guía a los más fanáticos de la Navidad hasta el número 189 de la carretera El Boquerón, en Valle de Guerra. Allí, miles de bombillas iluminan la vivienda y dejan al descubierto un cascanueces de dos metros, figuras de Papá Noel y bastones de caramelo gigantes, que se distinguen en la fachada una vez la distancia se acorta. 'La casa más navideña de Canarias' ha vuelto a encender su decoración de la mano de Lorenzo Barroso, que, tras más de 30 años de tradición familiar, mantiene viva la ilusión de una de las épocas más es",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Iluminación de la casa más navideña de Canarias",
+   "enlace": "https://www.eldia.es/fotos/tenerife/la-laguna/2026/12/20/iluminacion-casa-navidena-canarias-137693952.html",
+   "publicada": "2026-12-20T19:59+00:00",
+   "vista": "2026-12-20T20:05+00:00",
+   "resumen": "Una estrella polar se divisa desde la autopista norte de Tenerife. Su luz guía a los más fanáticos de la Navidad hasta el número 189 de la carretera El Boquerón, en Valle de Guerra. Allí, miles de bombillas iluminan la vivienda y dejan al descubierto un cascanueces de dos metros, figuras de Papá Noel y bastones de caramelo gigantes, que se distinguen en la fachada una vez la distancia se acorta. 'La casa más navideña de Canarias' ha vuelto a encender su decoración de la mano de Lorenzo Barroso, que, tras más de 30 años de tradición familiar, mantiene viva la ilusión de una de las épocas más es",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Guadalupe González Taño rinde homenaje a las mujeres palmeras de la posguerra en su novela ‘La Casa de Los Cojines’",
+   "enlace": "https://www.eldia.es/la-palma/2026/12/20/guadalupe-gonzalez-tano-rinde-homenaje-137695194.html",
+   "publicada": "2026-12-20T19:56+00:00",
+   "vista": "2026-12-20T20:05+00:00",
+   "resumen": "La autora palmera Guadalupe González Taño ha presentado en el Palacio Salazar del Cabildo de La Palma su segunda novela La Casa de Los Cojines, una obra que recorre la historia de su familia y, a través de ella, la de muchas familias palmeras desde la posguerra hasta la década de los setenta. En el acto también participaron el presidente insular, Sergio Rodríguez, y el padre de la autora, Silvano González, además de contar con la asistencia del vicepresidente del Cabildo de La Palma, Juan Ramón Felipe, y las consejeras de Cultura y Educación, Miriam Perestelo y Susa Armas, respectivamente.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El Cabildo de La Palma incentiva el consumo de artesanía local con la tradicional muestra navideña",
+   "enlace": "https://www.eldia.es/la-palma/2026/12/20/cabildo-palma-incentiva-consumo-artesania-137695146.html",
+   "publicada": "2026-12-20T19:53+00:00",
+   "vista": "2026-12-20T20:05+00:00",
+   "resumen": "El Cabildo de La Palma, a través del área de Artesanía, organiza una nueva edición de la Muestra de Artesanía de Navidad, que tendrá lugar en la Casa Salazar, del 22 de diciembre al 7 de enero.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Ünal rompe la angustia del Coliseum",
+   "enlace": "https://www.eldia.es/deportes/2026/12/20/getafe-gana-levante-gol-unal-137695165.html",
+   "publicada": "2026-12-20T19:52+00:00",
+   "vista": "2026-12-20T20:05+00:00",
+   "resumen": "Enes Ünal, con un gol de penalti señalado por el árbitro José Luis Munuera Montero tras revisar en el VAR una mano de Iván Romero dentro del área en los últimos compases del encuentro, rescató al Getafe frente al Levante (1-0) y sacó del descenso al equipo de José Bordalás, que trasladó a la Liga la alegría europea del pasado jueves en Ámsterdam.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "LaLiga: Deportivo de A Coruña - Real Madrid, en directo",
+   "enlace": "https://www.eldia.es/deportes/futbol/primera-division/2026-2027/deportivo-de-la-coruna-real-madrid-232026_01_17_2026180_2026186.html",
+   "publicada": "2026-12-20T19:30+00:00",
+   "vista": "2026-12-20T20:05+00:00",
+   "resumen": "LaLiga: Deportivo de A Coruña - Real Madrid, en directo.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Un Barça ofuscado sucumbe en un final espantoso",
+   "enlace": "https://www.eldia.es/deportes/2026/12/20/barca-ofuscado-sucumbe-final-espantoso-137694479.html",
+   "publicada": "2026-12-20T19:13+00:00",
+   "vista": "2026-12-20T20:05+00:00",
+   "resumen": "En las malas rachas, la moneda siempre sale cruz. Generalmente por decisiones erróneas. Y una garrafal de Killian Hayes ayudó a que el Barça sucumbiera en la visita al Surne Bilbao. En realidad, el base francés no tomó ninguna decisión: no hizo nada. Tardó más de cinco segundos en sacar de banda en el ataque que podía brindar la victoria a 12.5 segundos del final (90-89), y el cuadro local aprovechó el regalo para ampliar a tres puntos la renta (92-89). En la siguiente jugada, Hayes volvió a sacar de banda y esta vez pasó a Punter, a quien le hicieron una falta para que no enchufara un triple ",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
   }
  ]
 }
