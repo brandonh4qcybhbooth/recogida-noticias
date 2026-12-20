@@ -1,0 +1,816 @@
+{
+ "fecha": "2026-12-20",
+ "zona_horaria": "Atlantic/Canary",
+ "recogidas": [
+  {
+   "hora": "2026-12-20T00:50+00:00",
+   "por_fuente": {
+    "Euronews": 0,
+    "Europa Press": 0,
+    "RTP": 0,
+    "Diário de Notícias": 0,
+    "BBC": 0,
+    "Al Jazeera": 6,
+    "DW": 1,
+    "NPR": 1,
+    "Politico Europe": 0,
+    "France 24": 0,
+    "EUobserver": 0,
+    "RTVE": 1,
+    "elDiario.es": 0,
+    "20minutos": 0,
+    "El Confidencial": 0,
+    "The Objective": 0,
+    "SIC Notícias": 0,
+    "CNN Portugal": 2,
+    "Notícias ao Minuto": 5,
+    "Renascença": 1,
+    "Canarias Ahora": 0,
+    "RTVC": 0,
+    "Diario de Avisos": 9,
+    "Canarias7": 3,
+    "La Provincia": 5,
+    "El Día": 7,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "Euronews",
+     "error": "HTTPError: 406 Client Error: Not Acceptable for url: https://www.euronews.com/rss"
+    },
+    {
+     "fuente": "Europa Press",
+     "error": "HTTPError: 403 Client Error: Forbidden!!! for url: https://www.europapress.es/rss/rss.aspx"
+    },
+    {
+     "fuente": "RTP",
+     "error": "ValueError: no se encontraron noticias en la portada"
+    },
+    {
+     "fuente": "Diário de Notícias",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.dn.pt/"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 22,
+     "repetidas": 20,
+     "antiguas": 2,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T23:05+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 19,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T00:05+00:00"
+    },
+    "DW": {
+     "leidas": 135,
+     "repetidas": 24,
+     "antiguas": 110,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T00:26+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 9,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T00:38+00:00"
+    },
+    "Politico Europe": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T10:05+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T21:17+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 8,
+     "antiguas": 12,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T15:50+00:00"
+    },
+    "RTVE": {
+     "leidas": 58,
+     "repetidas": 36,
+     "antiguas": 18,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 110,
+     "repetidas": 93,
+     "antiguas": 17,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T20:41+00:00"
+    },
+    "20minutos": {
+     "leidas": 190,
+     "repetidas": 164,
+     "antiguas": 25,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T23:01+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 15,
+     "repetidas": 14,
+     "antiguas": 1,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T17:44+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T23:30+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T20:40+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 48,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T23:51+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 631,
+     "antiguas": 64,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T00:13+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 88,
+     "repetidas": 36,
+     "antiguas": 52,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T19:12+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 23,
+     "antiguas": 20,
+     "descartadas": 0,
+     "no_noticias": 17,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Diario de Avisos": {
+     "leidas": 20,
+     "repetidas": 11,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T00:45+00:00"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 88,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 9,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T23:31+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 12,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T00:26+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T00:26+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 58,
+     "repetidas": 12,
+     "antiguas": 46,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 53,
+     "repetidas": 9,
+     "antiguas": 43,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 0,
+     "antiguas": 20,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-16T18:13+00:00"
+    }
+   },
+   "noticias_nuevas": 41
+  }
+ ],
+ "noticias": [
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Cuban president warns of ‘Hell on Earth’ if US invades",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
+   "publicada": "2026-12-20T00:05+00:00",
+   "vista": "2026-12-20T00:50+00:00",
+   "resumen": "Cuban President Miguel Diaz-Canel says warns that there will be ‘Hell on Earth’ if anyone attacks the island nation.",
+   "texto": "Cuban president warns of ‘Hell on Earth’ if US invades\nNewsFeed\nCuban president warns of ‘Hell on Earth’ if US invades\nCuban President Miguel Diaz-Canel says he does not want a military confrontation with the US, but warns there will be ‘Hell on Earth’ if anyone attacks. President Donald Trump has repeatedly bragged that the US could ‘take’ Cuba, ending more than six decades of communist rule.\nPublished On 20 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Anti-govt protests erupt in Israel",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss",
+   "publicada": "2026-12-20T00:04+00:00",
+   "vista": "2026-12-20T00:50+00:00",
+   "resumen": "Former Israeli prime minister Benjamin Netanyahu addressed thousands of anti-government protesters in Tel Aviv.",
+   "texto": "Anti-govt protests erupt in Israel\nNewsFeed\nAnti-govt protests erupt in Israel\nFormer Israeli prime minister Benjamin Netanyahu addressed thousands of anti-government protesters in Tel Aviv by livestream, as protests erupted calling for the downfall of the new Eisenkot government. An eight year old was among those caught up in the violence.\nPublished On 20 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
+   "enlace": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
+   "publicada": "2026-12-20T00:00+00:00",
+   "vista": "2026-12-20T00:50+00:00",
+   "resumen": "Warning comes as Syria and Nepal demand accountability for an Israeli strike that killed four Nepali peacekeepers.",
+   "texto": "Live updatesLive updates, \nIran war live: Tehran warns US of ‘greater’ risks if fighting resumes\nWarning comes as Syria and Nepal demand accountability for an Israeli strike that killed four Nepali peacekeepers in the occupied Golan Heights.\nPublished On 20 Dec 2026\n- Iran’s top military commander, Ali Abdollahi, warns of “greater risk” to US troops if war resumes, as Iranian security forces say four oil tankers have hit mines and caught fire in the Strait of Hormuz.\n- Nepal and Syria call for an independent investigation into an Israeli air strike that killed four Nepali United Nations peacekeepers in the occupied Golan Heights.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Why has Nigeria’s national power grid crashed again?",
+   "enlace": "https://www.aljazeera.com/video/inside-story/2026/12/19/why-has-nigerias-national-power-grid-crashed?traffic_source=rss",
+   "publicada": "2026-12-19T23:48+00:00",
+   "vista": "2026-12-20T00:50+00:00",
+   "resumen": "Electricity cuts hit Africa's most populous nation and largest oil producer.",
+   "texto": "Inside Story\nWhy has Nigeria’s national power grid crashed again?\nElectricity cuts hit Africa’s most populous nation and largest oil producer.\nNigeria has experienced nationwide power cuts. Its electricity grid crashed twice this week.\nPresident Bola Tinubu, who had promised to fix the problem, is running for another term in next month’s elections.\nSo, what has gone wrong – and what are the implications?\nPresenter: James Bays\nGuests:\nJibrin Ibrahim – senior fellow at the Centre for Democracy and Development, in Abuja\nOdion Omonfoman – CEO of financial advisory firm New Hampshire Capital, energy and power sector specialist in Lagos\nPublished On 19 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
+   "enlace": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss",
+   "publicada": "2026-12-19T23:46+00:00",
+   "vista": "2026-12-20T00:50+00:00",
+   "resumen": "More than 60 injured after security forces open fire to disperse protesters blocking highways in central Bangladesh.",
+   "texto": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces\nMore than 70 also injured after security forces open fire to disperse protesters blocking highways in central Bangladesh.\nAt least seven people have been killed and more than 60 injured, many reportedly with gunshot wounds, after Bangladeshi security ‌forces clashed with supporters of ousted Prime Minister Sheikh Hasina ‌on Saturday, according to local media.\nThe clashes broke out in two locations in the central districts of Gopalganj, Hasina’s ancestral home, and neighbouring Madaripur, where protesters of her party, the Bangladeshi Awami League, blocked highways while expressing support for Hasina’s plan to return from India.\nThe country’s leading Bengali-language daily Prothom Alo reported that security forces opened fire to disperse the protesters, killing at least seven people – three in Gopalganj and four in Madaripur – and injuring 61 others.\nHasina, 79, fled to India after a student-led uprising ended her 15-year rule in August 2024.\nLast year, Bangladesh’s International Crimes Tribunal sentenced her to death in absentia for ordering a deadly crackdown on student protests. According to United Nations estimates, up to 1,400 people were killed and thousands injured in her desperate bid to cling to power.\nHasina has rejected the verdict, saying she is ready to fight the case once she is back.\nViolent protests have erupted since Hasina declared in November that she would return from exile, leaving nearly 20 people dead.\nHasina postponed her previous plan to return on December 16, the anniversary of the end of her country’s 1971 liberation war with Pakistan.\nAccording to an audio clip shared by a leader of her party on Facebook, she announced that she decided to return to Bangladesh by December 31. “Whatever fate may hold, I will return to stand by Bangladeshi people,” she said.\nAfter Hasina’s fall, Bangladeshi Nobel Peace Prize laureate Muhammad Yunus took over as interim leader and ran the country for 18 months before handing over power to an elected government in February this year.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Iran claims the US is arming dissidents. Is it true?",
+   "enlace": "https://www.aljazeera.com/news/2026/12/19/iran-claims-the-us-is-arming-dissidents-is-it-true?traffic_source=rss",
+   "publicada": "2026-12-19T23:44+00:00",
+   "vista": "2026-12-20T00:50+00:00",
+   "resumen": "Iran said nearly 500 smuggled weapons have been discovered and seized by the Ministry of Intelligence in the past month.",
+   "texto": "Iran claims the US is arming dissidents. Is it true?\nIran said nearly 500 smuggled weapons have been discovered and seized by the Ministry of Intelligence in the past month.\nIran has claimed the United States is arming dissidents as the conflict between the two countries persists with no end in sight.\nIran’s state broadcaster IRIB said on Friday that nearly 500 smuggled weapons have been discovered and seized by the Ministry of Intelligence in the past month alone.\n“The United States continues to arm insurgents in Iran,” the broadcaster said.\nWashington has not responded to these most recent accusations, but US President Donald Trump has muddied the waters in the past with comments about sending weapons to anti-regime protesters, who took to the streets in cities across Iran earlier this year before a brutal crackdown.\nExperts say the US does provide weapons to various armed groups, but they are split on what, if any, support might have been provided to civilian protesters, even as the regime in Tehran uses any level of encouragement or assistance as justification to arrest, torture and kill its own citizens.\nThe situation is complex and nuanced, but here’s what we know.\nWhat are the Iranian claims?\nSince the US and Israel launched the war against Iran on February 28, Tehran has continued to charge Washington with instigating an internal uprising against the Iranian government.\nA day before the latest accusation, local authorities in Hormozgan province said they seized 42 US-made weapons after arresting members of an “arms and ammunition smuggling network” in the coastal city of Bandar Abbas, overlooking the Strait of Hormuz.\nIranian authorities have made several similar statements. For example, on April 15, the Ministry of Intelligence said it had arrested 35 “terrorists, separatists, and arms smugglers, as well as operatives linked to US-Zionist intelligence services” across six provinces.\nCritics of the Iranian government say Tehran does not provide evidence for its claims.\nWhat does the US say?\nThe Trump administration has been sending mixed messages about whether it provided weapons to opposition groups in Iran.\nIn early April, during an event at the White House, Trump said the US had sent weapons to Iran because protesters were being “shot in the streets”.\n“They don’t have guns. You know, we sent some guns,” he said, but then claimed that the weapons that were “supposed to go to the people so they could fight back against these thugs” had been kept by a third party.\nA few days later, a Fox News reporter said Trump told him that “we sent guns to the protesters, a lot of them”, via Kurdish groups, who kept the weapons for themselves.\nSeveral Iranian Kurdish opposition groups denied Trump’s claim that they had received US weapons, Rudaw, a broadcaster based in the semi-autonomous Kurdish region of northern Iraq, reported.\nMohammed Nazif Qaderi, a senior official from the opposition Kurdistan Democratic Party of Iran (KDPI), told Rudaw: “Those statements made are baseless, and we haven’t received any weapons.”\nCould the US be arming anti-regime fighters?\nSeveral experts interviewed by Al Jazeera agreed that the US is probably supporting armed groups militarily inside Iran.\nSina Azodi, assistant professor of Middle East Politics at George Washington University, said Tehran’s claims that Washington continues to “arm insurgents” are “quite likely” credible.\n“Based on the public reporting that we have seen, the CIA has provided arms and training to some of the Kurdish militia in Iraq with the hope of opening a second war front and possibly inciting regime change through a ground offensive,” Azodi said.\nMeanwhile, Negar Mortazavi, a senior fellow at the Center for International Policy in Washington, DC, says that reporting on US operations to arm Iranian Kurdish groups is “concrete evidence of foreign efforts to encourage armed rebellion inside Iran”.\n“Iran has genuine domestic grievances and legitimate political opposition, but the lines between peaceful dissent, violent unrest, and foreign-backed armed activity can become blurred, especially during war,” she said.\nAnd Roxane Farmanfarmaian from the Royal United Services Institute (RUSI) in London said the US has “attempted several different avenues since before last February to topple the Iranian government”, including arming and funding Kurdish fighters in Iraq, and arming Balochi Sunnis in the southeast of Iran, who receive arms “across the Pakistani border”.\nFarmanfarmaian also said that the US aligned with Israel’s Mossad intelligence service “to foment unrest, which has major effects on the violent nature of the January protests, which were nothing like previous Iranian protests”.\nWhat about the protesters?\nWhile experts seem to agree the US probably provides money, training and weapons to various fighter groups, it is a far cry from Trump’s claims in April that the US “sent guns to the protesters, a lot of them”.\nThe Iranian government has used its accusations against the US to justify cracking down on civilian protesters and political opposition, according to Negar Mortazavi, and Tehran would use them again to do the same, according to Sina Azodi.\nProfessor Ali Ansari, from the Institute of Iranian Studies at the University of St Andrews in Scotland, described Tehran’s comments as “disinformation”.\n“They’ve made this claim before, but they never provide any evidence, and the Iranian state is not known for transparency and truthfulness. All they’re doing is signalling that there might be protests against the regime, and this would be their justification to oppress the demonstrators,” he told Al Jazeera.\nBefore the outbreak of war, Iran was embroiled in major protests. In December and January, tens of thousands protested against an economic collapse they blamed on the government.\nAn Iranian official told the Reuters news agency in January that authorities had verified that at least 5,000 people had been killed in the protests, including about 500 security personnel, blaming “terrorists and armed rioters” for killing “innocent Iranians”.\nEleven months later, scores of the Iranians who took to the streets have been charged with treason for allegedly cooperating with Iran’s enemies, and thousands have been jailed. There are countless well-documented accusations of security forces torturing civilian prisoners. In a September 2026 report, Amnesty International said that Tehran’s actions were “consistent with long-standing patterns of denial and cover-up”.\nAt least 34 people have been executed for taking part in the January protests, according to Amnesty, while Iran Human Rights puts the figure slightly higher at 39 – with a total of 747 people executed during the first 11 months of this year.\n“Last January, the Iranian government engaged in one of the most severe acts of oppression against their own people, and their justification is that these are foreign dissidents, and that’s how they justify mass murder, but they don’t provide any evidence,” Ansari said.\nIran analyst Neil Quilliam from Chatham House, a think tank in the UK, previously told Al Jazeera that he would not be surprised if it were later revealed the US had lent support to protesters to try to encourage a revolt.\n“In fact, I would expect them to do so,” he said.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "DW",
+   "bloque": "Internacional / Europa",
+   "bloque_principal": "Internacional",
+   "titulo": "Melania Trump accuses lawmaker of 'lies' about Epstein files",
+   "enlace": "https://www.dw.com/en/melania-trump-accuses-lawmaker-of-lies-about-epstein-files/a-80267201?maca=en-rss-en-all-1573-rdf",
+   "publicada": "2026-12-20T00:26+00:00",
+   "vista": "2026-12-20T00:50+00:00",
+   "resumen": "The US First Lady's rebuke comes days after Congress voted to override President Donald Trump's veto of legislation concerning the release of additional files related to the late sex offender Jeffrey Epstein.",
+   "texto": "Melania Trump accuses lawmaker of 'lies' about Epstein files\nDecember 20, 2026\nUS First Lady Melania Trump on Saturday demanded an apology from a Republican ‌lawmaker for suggesting, without evidence, that files related to late financier and convicted sex offender Jeffrey Epstein could contain damaging information about her.\n\"Your accusations and innuendo are lies, Massie. My statement regarding this issue has been public for months,\" Melania Trump wrote in a post on X after comments made by US Representative Thomas Massie of Kentucky.\n\"Have the dignity to correct the record and apologize for using me as a pawn in your sophomoric political game,\" she added.\nUS President Donald Trump's reluctance to release additional documents concerning Epstein has fuelled speculation about the information in the files that have yet to become public.\nMassie makes unsubstantiated claims about Melania Trump\nOn Thursday, both chambers of Congress voted to override Trump's veto of a bill that aims to force the release of more files related to Epstein.\nMassie, who supports the legislation and is due to leave Congress next month, suggested during an interview recorded Thursday that the unreleased documents might contain information embarrassing to the first lady.\n\"There's something really embarrassing to Melania in there, and Trump doesn't want that out,\" Massie told conservative podcaster Theo Von, without offering any evidence to support the allegation.\nWhen Von pressed him to explain, Massie said that Melania Trump might have \"worked for some of these people\" connected to Epstein.\nMelania denies any connection to Epstein\nMassie also mentioned Melania Trump's unexpected press appearance at the White House in April when she publicly denied any connections to Epstein.\nIn a surprise announcement, she said that she \"never had any knowledge of Epstein abuse of his victims,\" and that she herself had not been a victim.\nPresident Trump, who has acknowledged knowing Epstein, said he cut all ties with him in the early 2000s and that he was unaware of any wrongdoing.\nEpstein died in a Manhattan jail cell in 2019 while awaiting trial on sex trafficking charges.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "NPR",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
+   "enlace": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket",
+   "publicada": "2026-12-20T00:38+00:00",
+   "vista": "2026-12-20T00:50+00:00",
+   "resumen": "Gannon Van Dyke faces up to 20 years in federal prison for a single count of wire fraud after using classified information to profit from bets on a prediction market platform.",
+   "texto": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know\nA U.S. Army soldier involved in the capture of former Venezuelan President Nicolás Maduro was convicted on Friday of wire fraud after placing bets on a prediction market.\nGannon Van Dyke profited from wagers he made based on his foreknowledge that the capture was planned to take place, federal prosecutors said.\nVan Dyke's conviction is the latest in a series of high-profile incidents that raise questions about the role of public officials and government workers in the increasingly popular prediction betting markets, such as Polymarket and Kalshi.\nA prediction market allows users to buy and sell contracts on anything ranging from an election outcome to a color a person could wear to a public event.\nVan Dyke, 38, is the first person to face criminal charges brought by the federal government for allegedly using inside information to make bets on a prediction market.\nHis conviction comes as Congress seeks to restrict prediction market usage among elected officials and staff.\nHere's a look at other recent incidents involving these markets.\nWhat Van Dyke did\nBetween December 2025 and January, federal prosecutors said Van Dyke used classified information about the Maduro raid to place 13 bets on the prediction market Polymarket to earn more than $400,000 in profits. Van Dyke, while stationed at Fort Bragg in North Carolina, was part of the planning and execution team involved in the covert military operation that led to Maduro's capture in January.\nEarlier this year, the Commodity Futures Trading Commission (CFTC), a regulatory agency, filed civil charges against Van Dyke, separate from the criminal charges brought by the Justice Department.\nOn Friday, Van Dyke was found guilty of one count of wire fraud, and acquitted of four other charges.\nDuring the trial, Van Dyke said he thought he was simply gambling, and insisted he did not know that what he was doing was illegal, according to the Associated Press.\nHis sentencing is set for June and he faces up to 20 years in federal prison for the single wire fraud count.\nOther prediction market cases draw scrutiny\nPublic officials and government workers have also faced repercussions for using prediction markets.\nIn August, regulators ordered Gabriel Perez, a former White House teleprompter operator, to pay $172,000 for insider trading on Kalshi's \"mention markets.\" Users of those markets wager on words they think an individual, such as President Trump, will say in public. Perez used his knowledge of Trump's speeches when placing his bets, the CFTC found.\nFormer Republican Congressman Rep. George Santos was fined more than $35,000 in July for placing bets on his own attendance at this year's State of The Union address. Santos, who in 2024 also pleaded guilty to wire fraud and identity theft, was permanently banned from Kalshi in August.\nThree political candidates, Mark Moran, Ezekiel Enriquez and Matt Klein, were suspended from Kalshi and fined by the platform for placing bets on their own congressional races.\nLegislative action in Congress\nEarlier this year, the Senate introduced a ban to prevent its members and their staff from betting on prediction markets. The House of Representatives has not yet adopted a similar restriction.\nBut on Friday, Rep. Jim McGovern (D-Mass.), the incoming chairman of the House Rules Committee, unveiled a proposal to ban all congressional members and staff from wagering on prediction markets. It's part of broader rule changes that will go to a House vote when a new Congress starts next month.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "RTVE",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "EE.UU. mira más allá de una posible \"acción militar\" en Cuba y pone el ejemplo de Maduro: \"Veremos qué decide Trump\"",
+   "enlace": "https://www.rtve.es/noticias/20261220/eeuu-mira-mas-alla-posible-accion-militar-cuba-ejemplo-maduro/17367738.shtml",
+   "publicada": "2026-12-20T00:12+00:00",
+   "vista": "2026-12-20T00:50+00:00",
+   "resumen": "",
+   "texto": "EE.UU. mira más allá de una posible \"acción militar\" en Cuba y pone el ejemplo de Maduro: \"Veremos qué decide Trump\"\n- Afirma que una operación como la de Venezuela estáría \"completamente dentro\" de la ley\n- El presidente de Cuba asegura que Estados Unidos \"no tiene fundamento\" para una invasión\nEstados Unidos sigue con el foco puesto en Cuba y considera que en la isla \"no solo una acción militar es posible\", sino que ha ido más allá poniendo el ejemplo del depuesto presidente de Venezuela, Nicolás Maduro, a raíz de un operativo derivado de una acusación criminal de Washington, como existe también en Cuba.\nAsí se ha expresado el embajador de EE.UU. ante la ONU y próximo portavoz de la Casa Blanca, Mike Waltz, que ha explicadio en una entrevista con CBS que su país puede actuar en Cuba por la acusación criminal que presentó el Departamento de Justicia (DOJ) contra el expresidente cubano Raúl Castro en mayo pasado por la muerte de cuatro aviadores de la organización Hermanos al Rescate en 1996.\n\"No se trata solo de una acción militar, ¿verdad? También es que el DOJ ha imputado a Raúl Castro por el asesinato de los cuatro 'hermanos'. Así que, quiero decir, esto está completamente dentro de nuestra ley y del derecho internacional, y ya veremos qué decide el presidente (Donald Trump)\", ha expuesto Waltz.\nEl funcionario, que en enero asumirá el cargo de secretario de Prensa de la Casa Blanca, ha justificado una posible acción de Estados Unidos al citar el operativo de enero pasado en el que fuerzas estadounidenses entraron a Caracas para llevarse a Maduro, quien afronta un proceso penal por narcoterrorismo desde una cárcel en Nueva York.\n\"¿Saben quién no se molestó cuando sacaron a Maduro de Caracas y lo metieron en la cárcel aquí mismo, a la vuelta de la esquina en Brooklyn? Los venezolano-estadounidenses en todo el país y el pueblo venezolano. Así que estamos completamente dentro de las normas internacionales\", ha indicado Waltz.\nSus declaraciones se producen tras informaciones en la prensa estadounidense sobre posibles opciones militares que Washington contempla en Cuba, como un artículo de la revista The Atlantic con seis fuentes familiarizadas con la planificación sobre una operación militar destinada a cambiar la cúpula dirigente de La Habana.\nTrump avisa de que \"algo muy dramático\" ocurrirá en Cuba en dos años\nEl presidente Trump aseguró este viernes que algo \"muy dramático\" ocurrirá en Cuba en dos años o antes y que habrá funcionarios cubanos \"sin más opción que caer\", aunque no confirmó algún operativo militar.\nWaltz ha avisado ahora que Washington va a \"seguir ejerciendo esa presión económica y diplomática, y a empujar al régimen en la dirección correcta que el pueblo cubano ha estado esperando con desesperación\", además de prometer que \"los cubanos estarán mucho mejor\" tras la acción estadounidense.\nPero ha matizado que depende de Trump definir qué tipo de operación habrá en Cuba y sus posibles implicaciones.\n\"Esas decisiones operativas y tácticas se las dejaremos a nuestro gran Departamento de Guerra, si eso es lo que decide el presidente. Pero, en última instancia, es su decisión. Y, en última instancia, el régimen tiene que decidir: si va a evolucionar o si va a seguir hundiéndose en la oscuridad como un Estado fallido\", ha sentenciado.\nDíaz-Canel dice que EE.UU. no tiene \"fundamento\" para una invasión\nPor su parte, el presidente de Cuba, Miguel Díaz-Canel, ha afirmado este sábado que EE.UU. no posee \"ningún fundamento de tipo militar, de seguridad o de ninguna índole\" que justifique una intervención militar contra la isla, en un contexto de elevada tensión bilateral.\n\"Cuba no es una amenaza para nadie. Cualquier acción de este tipo se cometería desde la más absoluta ilegalidad y deberá considerarse un crimen de lesa humanidad\", ha aseverado el mandatario en su discurso de clausura del octavo período de sesiones de la Asamblea Nacional del Poder Popular (ANPP, parlamento unicameral).\nPara el presidente cubano, las amenazas de invasión contra la isla \"solo buscan satisfacer los intereses de un grupo mafioso asentado en el sur de la Florida que tiene secuestrada la política hacia Cuba y que no representa los intereses del pueblo cubano\".\nHa insistido en que \"Cuba no desea la confrontación con Estados Unidos\" y ha recalcado que \"este año hubo comunicación directa con el Gobierno estadounidense para intentar encontrar por la vía del diálogo serio y responsable solución a algunas diferencias\" bilaterales.\n\"Estamos convencidos de que es posible llegar a un entendimiento sobre la base del diálogo y que muchos temas de interés para ambos pueblos y países podrían encontrar acuerdo\", ha proclamado. Y ha condicionado este diálogo a \"la peligrosa e indigna expectativa de que Cuba vaya a renunciar a sus prerrogativas soberanas, a la Revolución y al socialismo\".\nAdemás, ha afirmado que el país caribeño no aceptará \"tutelajes\" ni tampoco la \"supuesta libertad de las colonias\".\nDíaz-Canel también ha subrayado que en las últimas semanas se ha hecho más visible el despliegue de una \"potente guerra comunicacional\" desatada por medios estadounidenses, con numerosas informaciones que apuntan a una \"inminente\" intervención de EE.UU. contra Cuba.\nEl presidente cubano ha remarcado que la preparación de la isla para su defensa durante este año ha sido \"intensiva\" y que han trabajado para convertir cualquier \"teatro de operaciones militares en un espacio que termine siendo el infierno de la tierra para cualquier invasor\".\nCuba y EE.UU. han vivido este 2026 su momento de mayor tensión política en décadas con la presión de Washington para generar cambios gubernamentales y económicos en la isla, primero con un bloqueo petrolero impuesto en enero y sanciones secundarias contra empresas que hagan negocios en la isla.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Guterres garante que a China \"é o país que mais beneficiou do envolvimento da Rússia e dos EUA em conflitos\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/guterres-garante-que-a-china-e-o-pais-que-mais-beneficiou-do-envolvimento-da-russia-e-dos-eua-em-conflitos/6b270fb80cf22114c912badc",
+   "publicada": "2026-12-19T23:51+00:00",
+   "vista": "2026-12-20T00:50+00:00",
+   "resumen": "&lt;p&gt;A dias de terminar o seu segundo e &#xfa;ltimo mandato &#xe0; frente das Na&#xe7;&#xf5;es Unidas, Ant&#xf3;nio Guterres diz que a China foi a grande beneficiada com o envolvimento da R&#xfa;ssia e dos EUA nas guerras na Ucr&#xe2;nia e no M&#xe9;dio Oriente. Um excerto da entrevista exclusiva do secret&#xe1;rio-geral da ONU &#xe0; CNN Internacional.&lt;/p&gt;",
+   "texto": "Guterres garante que a China \"é o país que mais beneficiou do envolvimento da Rússia e dos EUA em conflitos\"\n\t                Há 57 min\n\t            \nA dias de terminar o seu segundo e último mandato à frente das Nações Unidas, António Guterres diz que a China foi a grande beneficiada com o envolvimento da Rússia e dos EUA nas guerras na Ucrânia e no Médio Oriente. Um excerto da entrevista exclusiva do secretário-geral da ONU à CNN Internacional.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Paulo Fonseca e capitães do Sporting fazem as delícias dos mais novos",
+   "enlace": "https://cnnportugal.iol.pt/videos/paulo-fonseca-e-capitaes-do-sporting-fazem-as-delicias-dos-mais-novos/6b2716000cf2c0fc744ba5a4",
+   "publicada": "2026-12-19T23:40+00:00",
+   "vista": "2026-12-20T00:50+00:00",
+   "resumen": "&lt;p&gt;De visita-surpresa ao Hospital Professor Dr. Fernando da Fonseca, o t&#xe9;cnico e o lote de capit&#xe3;es -&amp;#xa0;Luis Su&#xe1;rez, Sergi Altimira, Maxi Ara&#xfa;jo, Gon&#xe7;alo In&#xe1;cio, Eduardo Quaresma e Nuno Santos - distribu&#xed;ram presentes &#xe0;s crian&#xe7;as da ala de pediatria e aproveitaram ainda para assinalar o momento com fotografias.&lt;/p&gt;",
+   "texto": "Paulo Fonseca e capitães do Sporting fazem as delícias dos mais novos\n\t                Há 1h e 9min\n\t            \nDe visita-surpresa ao Hospital Professor Dr. Fernando da Fonseca, o técnico e o lote de capitães - Luis Suárez, Sergi Altimira, Maxi Araújo, Gonçalo Inácio, Eduardo Quaresma e Nuno Santos - distribuíram presentes às crianças da ala de pediatria e aproveitaram ainda para assinalar o momento com fotografias.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Sérvia procura ajuda internacional para investigar explosões em fábrica",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3102564/servia-procura-ajuda-internacional-para-investigar-explosoes-em-fabrica#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-20T00:13+00:00",
+   "vista": "2026-12-20T00:50+00:00",
+   "resumen": "",
+   "texto": "A decisão foi tomada numa sessão do mais alto órgão de segurança da Sérvia, que inclui os mais altos responsáveis governamentais e de segurança. As autoridades não descartaram a hipótese de sabotagem e o Presidente interino, Aleksandar Cupic, disse aos jornalistas, após a reunião, que as autoridades querem determinar \"a verdade sobre o que realmente aconteceu\". Os procuradores para o crime organizado, que estão a cargo do inquérito, entraram na quinta-feira, pela primeira vez após as explosões, no recinto carbonizado da fábrica Prva Iskra, nos arredores de Belgrado. A unidade é uma rara produtora de TNT na Europa. Uma série de explosões sucessivas, na manhã de sábado - há exatamente uma semana -, arrasou por completo o vasto complexo fabril e devastou a localidade vizinha de Baric, com cerca de 6.000 habitantes. O impacto foi de tal ordem que provocou um sismo de magnitude 2,8, sentido a vários quilómetros de distância. As autoridades locais do município de Obrenovac afirmaram que partes de Baric continuam a ser uma \"zona vermelha\", interdita aos residentes, que estão estritamente proibidos de entrar, aceder às suas casas ou realizar nelas quaisquer trabalhos. \"Chegámos à conclusão de internacionalizar esta investigação e de pedir ajuda de peritos internacionais, a pedido dos procuradores\", declarou Cupic. O governante adiantou que serão os procuradores a decidir de quem querem ajuda. \"Já chegaram algumas ofertas\", acrescentou, sem especificar. Construída em 1938, a fábrica Prva Iskra era descrita como uma das poucas no mundo com tecnologia própria para a produção de altos explosivos, incluindo TNT. Espera-se que a destruição da fábrica afete o abastecimento de defesa noutras partes da Europa, onde a procura disparou desde que a Rússia lançou a invasão em grande escala da Ucrânia, em 2022. Leia Também: Moscovo rejeita \"ligação\" na explosão em fábrica de armamento na Sérvia",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"Mais de 20 manifestantes detidos e 29 polícias feridos\" em Telavive",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3102567/israel-mais-de-20-manifestantes-detidos-e-29-policias-feridos-em-protesto-em-telavive#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-20T00:12+00:00",
+   "vista": "2026-12-20T00:50+00:00",
+   "resumen": "",
+   "texto": "A polícia de Israel disse ter detido no sábado mais de 20 manifestantes e que 29 polícias ficaram feridos em confrontos violentos durante um protesto dos apoiantes de Benjamin Netanyahu contra o novo Governo. \"Mais de 20 manifestantes foram detidos e 29 polícias ficaram feridos, com gravidade variável\", disse a polícia em comunicado, acrescentando que continua os seus esforços para repelir \"indivíduos que estão a envolver-se em tumultos violentos\". Os confrontos entre manifestantes e a polícia atingiram uma intensidade invulgar em Israel, segundo os jornalistas da agência noticiosa France-Presse presentes no local, que relataram cenas de caos enquanto as forças de segurança lutavam para controlar a situação. Antes, a polícia tinha indicado estar \"a tentar dispersar centenas de manifestantes violentos na autoestrada Ayalon [uma das principais vias da área metropolitana de Telavive] que atiram pedras contra os polícias, lançam engenhos pirotécnicos e provocam incêndios ao longo da autoestrada\". Vários milhares de apoiantes de Netanyahu reuniram-se no sábado em Telavive, a pedido do ex-primeiro-ministro israelita, para protestar contra o Governo de Gadi Eisenkot, há uma semana em funções. Netanyahu, deposto após 19 anos no poder, dirigiu-se aos manifestantes através de uma mensagem vídeo, declarando:\"Lutaremos no Knesset [o parlamento israelita], nas ruas e em todo o lado pela nossa identidade e pela nossa existência. Defenderemos a verdade do nosso povo\". \"Continuaremos a sair à rua e a protestar até derrubarmos o governo da mentira\", disse, incentivando a multidão a voltar a manifestar-se no próximo sábado. Várias manifestações organizadas nos últimos dias, convocadas pela oposição, foram marcadas pela violência em Telavive e Jerusalém, visando sobretudo a minoria árabe israelita, que representa cerca de 20% da população e inclui os descendentes de palestinianos que permaneceram nas suas terras após a criação do Estado de Israel em 1948. Eisenkot já deixou claro que apoia o direito de manifestação, mas pediu que se atue dentro das regras democráticas e que não se caia na violência. Leia Também: Milhares de apoiantes de Netanyahu manifestam-se contra governo de Israel",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "EUA quer deportar 4.000 somalis depois de lhes retirar estatuto de refugiado",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3102560/eua-quer-deportar-mais-de-4000-somalis-depois-de-lhes-retirar-estatuto-de-refugiado#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-20T00:09+00:00",
+   "vista": "2026-12-20T00:50+00:00",
+   "resumen": "",
+   "texto": "Os Estados Unidos pretendem deportar mais de 4.000 somalis depois de revogarem o seu estatuto de refugiados, sob a alegação de que representam um \"risco\" para a segurança nacional, anunciou hoje a Casa Branca. O Presidente norte-americano, Donald Trump, e o secretário de Estado, Marco Rubio, solicitaram ao Departamento de Segurança Interna (DHS) que inicie os processos de deportação de todos os somalis que se encontrem nos Estados Unidos com o estatuto de refugiado expirado, informou a Casa Branca em comunicado. O governo norte-americano justificou a decisão alegando que \"a Somália continua a ser um refúgio seguro para o terrorismo, com organizações terroristas que operam em todo o país e o utilizam para recrutar, planear e facilitar operações\". \"Estas ameaças, combinadas com graves deficiências na capacidade da Somália de verificar identidades e emitir documentos oficiais fiáveis, como passaportes, geram desafios significativos para os controlos e verificações de segurança dos Estados Unidos\", apontou a nota oficial. A Administração Trump reiterou as suas acusações de que os somalis, segundo o governo, se aproveitam de programas financiados pelos contribuintes, aplicam burlas aos norte-americanos e desviam o dinheiro dos contribuintes \"para esquemas fraudulentos\". A Casa Branca citou a polémica no Minnesota, onde os procuradores federais acusam organizações sem fins lucrativos ligadas à comunidade somali de terem fornecido alimentos a dezenas de milhares de crianças famintas inexistentes e de terem prestado serviços a pessoas sem-abrigo que também não existem. \"Foram pagas propinas, financiaram-se estilos de vida luxuosos e enviou-se dinheiro para o estrangeiro, parte desses fundos terá, inclusive, sido alegadamente desviado para um grupo terrorista\", referiu. Durante o seu segundo mandato, Trump atacou a comunidade somali em diversas ocasiões, acusando-a de se aproveitar dos Estados Unidos. Neste contexto, o Departamento de Justiça, durante o segundo mandato de Trump, investigou a congressista democrata de origem somali Ilhan Omar, uma das maiores críticas do presidente. Leia Também: EUA preparam deportação de mais de 4.400 refugiados da Somália",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Jordânia executa três homens por ataque a igreja que matou 10",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3102559/jordania-executa-tres-homens-por-ataque-a-igreja-que-matou-10#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-19T23:57+00:00",
+   "vista": "2026-12-20T00:50+00:00",
+   "resumen": "",
+   "texto": "As autoridades jordanas executaram hoje os três homens condenados à morte pelo ataque em outubro a uma igreja, que causou pelo menos dez mortos e cerca de 40 feridos, informou a televisão pública jordana Al Mamlaka. A emissora indicou que a administração do Centro Correcional e de Reabilitação de Swaqa, a cerca de 70 quilómetros a sul da capital, Amã, começou a \"executar as sentenças de morte\" contra nove pessoas condenadas por crimes de terrorismo, entre as quais se encontravam os três autores do ataque à igreja ortodoxa grega, localizada na província ocidental de Karak. A televisão identificou e recordou o envolvimento dos três executados, que eram familiares, no ataque à Igreja de São Jorge, na aldeia de Hamud, quando os homens armados invadiram o pátio da igreja durante uma cerimónia fúnebre e começaram a disparar indiscriminadamente. Pouco antes da execução, o porta-voz do Governo jordano, Mohamed al-Momani, anunciou que \"as sentenças de morte contra os terroristas\" seriam executadas \"nas próximas horas\", após a transferência dos condenados para a prisão designada. Afirmou ainda que a Jordânia \"está empenhada na aplicação da lei e da justiça contra todos os envolvidos em atos terroristas que ameaçam a segurança do reino e dos seus cidadãos\" e reiterou que os ataques contra a monarquia haxemita \"não ficarão impunes\". Al-Momani declarou igualmente que \"a justiça não se limita à sentença de um juiz\", mas também \"envia uma mensagem clara\" a \"qualquer pessoa que cometa um crime contra jordanos, de que será responsabilizada perante a lei sem clemência ou exceção\". As autoridades jordanas atribuíram o ataque ao grupo 'jihadista' Estado Islâmico e, em retaliação, a Jordânia bombardeou várias posições ligadas à organização terrorista no sul da Síria, uma operação que gerou tensões diplomáticas com Damasco. Na sequência do ataque, o governo jordano também endureceu as penas para crimes de terrorismo, elevando as penas mínimas de cinco para dez anos de prisão e incluindo a pena de morte em certos casos. Leia Também: Jordânia bloqueia Telegram por medo de extremismo e segurança digital",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Dois jovens portugueses morrem em acidente de carro na Hungria",
+   "enlace": "https://www.noticiasaominuto.com/pais/3102563/dois-jovens-portugueses-morrem-em-acidente-de-carro-na-hungria#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-19T23:56+00:00",
+   "vista": "2026-12-20T00:50+00:00",
+   "resumen": "",
+   "texto": "Dois jovens portugueses, de 23 anos, morreram, na tarde de sábado, dia 19 de dezembro, na sequência de um acidente de viação que envolveu o carro em que seguiam e um camião, na autoestrada M1, perto de Károlyháza, na Hungria, avança o Jornal de Notícias (JN) . Seriam naturais de Mirandela. Ao Notícias ao Minuto , fonte da secretaria de Estado das Comunidades confirmou \"a morte de dois cidadãos de nacionalidade portuguesa\" . Já de acordo com informações da polícia húngara, em comunicado , o acidente ocorreu cerca das 16h30 locais, menos uma hora em Portugal continental. \"Até ao momento, por motivos ainda por esclarecer, no dia 19 de dezembro, cerca das 16h30, um veículo ligeiro de passageiros, de matrícula romena, embateu na traseira de um pesado que circulava à sua frente\", pode ler-se na mesma nota. A polícia húngara acrescenta que, \"na sequência do acidente, o condutor do automóvel ligeiro e o passageiro que seguia ao seu lado perderam a vida\" . No carro seguiam também outros dois jovens, que sofreram ferimentos ligeiros, sendo que os quatro estariam de férias na Hungria e terão alugado uma viatura para se deslocarem no país, revela ainda o JN. Leia Também: Rui Borges entrega 2500 euros à APPACDM de Mirandela: \"Coração cheio\"",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Professores de Geografia pedem debate sobre carga semanal do 7.º ao 9.º ano",
+   "enlace": "https://rr.pt/noticia/pais/2026/12/19/professores-de-geografia-pedem-debate-sobre-carga-semanal-do-7-ao-9-ano/498291/?utm_medium=rss",
+   "publicada": "2026-12-19T23:58+00:00",
+   "vista": "2026-12-20T00:50+00:00",
+   "resumen": "\"Propomos que se discuta uma carga horária nacional comum de 150 minutos semanais de Geografia em cada ano de escolaridade\", diz associação.",
+   "texto": "Reforma na Educação\nProfessores de Geografia pedem debate sobre carga semanal do 7.º ao 9.º ano\n19 dez, 2026 - 23:58 • Lusa\n\"Propomos que se discuta uma carga horária nacional comum de 150 minutos semanais de Geografia em cada ano de escolaridade\", diz associação.\nA Associação de Professores de Geografia (APROFGEO) apelou este sábado a que se discuta a atribuição à disciplina de 150 minutos semanais em cada ano do 7.º ao 9.º anos, no âmbito da reforma da escolaridade obrigatória.\n\"Propomos que se discuta uma carga horária nacional comum de 150 minutos semanais de Geografia em cada ano de escolaridade, do 7.º ao 9.º ano, cabendo às escolas a autonomia de organizar os respetivos tempos letivos\", lê-se na tomada de posição da APROFGEO.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\nPara a associação, atualmente a \"a equidade na preparação dos alunos\" está posta em causa por uma organização letiva que permite que, no final do ano, um estudante com três aulas semanais de 45 minutos tenha tido menos 22 horas e 30 minutos de aprendizagem da disciplina do que os colegas com três aulas semanais de 50 minutos.\n\"Ficar parado não é opção\"\nMais Português, mais Matemática. As prioridades do novo modelo de ensino\nPortuguês e Matemática terão especial incidência n(...)\nO Ministério da Educação, Ciência e Inovação (MECI) apresentou, em 11 de dezembro, uma reforma da escolaridade obrigatória que, entre as principais mudanças, elimina os atuais quatro cursos científico-humanísticos do ensino secundário.\nO novo ensino secundário avançado (designação proposta para os 10.º, 11.º e 12.º anos) passa a organizar-se em torno de um tronco comum de cinco disciplinas obrigatórias: Português, Matemática, Filosofia, Educação Física e uma língua estrangeira.\nAlém dessas, os alunos podem escolher outras disciplinas específicas consoante os seus interesses, sendo possível mudar de opções ao longo do percurso, desde que frequentem um mínimo de dois anos de, pelo menos, duas unidades curriculares.\nDos exemplos apresentados, não consta a disciplina de Geografia, algo que, sublinha a APROFGEO, \"não significa\" que a disciplina \"tenha sido excluída\".\n\"Pedimos a divulgação urgente da lista completa das opções com continuidade, por ordem alfabética e com indicação dos respetivos níveis\", apela a associação.\nA APROFGEO solicita igualmente ao MECI \"que explicite em que anos, com que tempo letivo e em que componentes do currículo se assegurará\" o aprofundamento da aprendizagem da geografia de Portugal a quem não escolher a disciplina de Geografia.\n\"Num mundo em rápida mudança, a Geografia ajuda os jovens a relacionar o que acontece no lugar onde vivem com as alterações climáticas, os contrastes demográficos, as migrações e as tensões geopolíticas à escala mundial. Conhecer o território é uma condição para participar nas decisões sobre o seu futuro\", alerta a associação.\nMultimédia\nRadiografia 2026: acontecimentos e personalidades do ano\nDa revolução da IA como possível ameaça existencia(...)\n- Noticiário das 0h\n- 20 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Dávila ve a los usuarios del tranvía como “rehenes” de la presión del personal",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/davila-tranvia-de-tenerife/",
+   "publicada": "2026-12-20T00:45+00:00",
+   "vista": "2026-12-20T00:50+00:00",
+   "resumen": "La presidenta del Cabildo pone a José Miguel Ruano al frente de la dirección que va a coordinar la respuesta a la crisis; hoy mismo se abre un proceso para contratar conductores",
+   "texto": "La creación de una dirección única para “coordinar la respuesta a la situación del servicio”, encabezada por el vicepresidente segundo, José Miguel Ruano, quien, junto con la consejera de Movilidad, Eulalia García, abordará las actuaciones de Metropolitano de Tenerife y Titsa. Lo que llama la atención del comunicado enviado por el Cabildo es el hecho de que la presidenta sugiere que los trabajadores están utilizando este servicio público como “instrumento de presión” para mejorar sus condiciones, a lo que añade que “los ciudadanos no pueden convertirse en rehenes de un servicio público durante una negociación laboral”. Durante la primera suspensión del primer fin de semana de diciembre, inédita en 20 años de funcionamiento del tranvía en Tenerife, la consejera Eulalia García afirmó que los motivos fueron “imprevistos de última hora por falta de personal”. La propia empresa pública reconoció ayer que el cese de actividad de este fin de semana se debe a “causas operativas derivadas de la disponibilidad de personal imprescindible para la prestación del servicio”. Ahora, Rosa Dávila señala a los trabajadores como responsables de la situación al afirmar que “el Cabildo respeta profundamente el derecho de los trabajadores a negociar y mejorar sus condiciones laborales”, pero “ningún servicio público esencial puede utilizarse como instrumento de presión, especialmente cuando existe voluntad de diálogo y negociación”. La presidenta recordó que el Cabildo tiene la responsabilidad de garantizar el interés general y defender a los ciudadanos que necesitan el tranvía para trabajar, estudiar o cumplir con sus obligaciones. En este sentido, consideró “inaceptable” el perjuicio que están sufriendo miles de tinerfeños y tinerfeñas, apenas dos semanas después de las incidencias registradas durante el puente de diciembre. Así, defendió “la buena fe negociadora de la Corporación insular durante los últimos dos años, periodo en el que se han adoptado medidas como la estabilización de la plantilla, la retirada de la arena de sílice, la reducción de la jornada efectiva a 35 horas, así como un incremento de personal para prestar los mismos servicios”. Añadió que, pese al refuerzo de la plantilla, persisten las suspensiones y los retrasos, por lo que reclamó responsabilidad a los representantes sindicales, a los que dijo que “negociar implica asumir responsabilidades”. Los sindicatos, por su parte, han reiterado en varias ocasiones que la empresa arrastra un déficit de plantilla del que se ha advertido al Cabildo y que no se ha cubierto. A este respecto, han asegurado que se levantó la huelga el pasado mes de enero y, casi un año después, sigue sin salir la bolsa de trabajo. Hoy mismo se ha abierto un proceso selectivo para constituir una lista de reserva de conductores que presten servicios de carácter temporal. El plazo estará abierto hasta el próximo 20 de enero. A los aspirantes se les pide, además del carné de conducir C o D con una antigüedad mínima de cinco años, tener como mínimo 12 puntos del permiso de conducir y disponibilidad para trabajar en régimen de turnos de mañana, tarde, noche y guardias.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Casi 900 gatos callejeros de Santa Cruz han sido esterilizados a lo largo de este año",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/gatos-callejeros-santa-cruz-2/",
+   "publicada": "2026-12-20T00:39+00:00",
+   "vista": "2026-12-20T00:50+00:00",
+   "resumen": "El Ayuntamiento chicharrero refuerza las actuaciones entre las 194 colonias felinas, de las que 100 recibirán casetas en 2027",
+   "texto": "Casi tres de cada diez gatos callejeros (874 en total) en el municipio han sido esterilizados a lo largo de este año por el área de Bienestar Animal del Ayuntamiento de Santa Cruz , una cifra que representa el 27,27% de población felina contabilizada en la capital, que asciende a 3.310. Las cirugías, llevadas a cabo entre enero y noviembre de este año, han sido practicadas en 501 hembras y 457 machos, según se desprende del resumen de actuaciones llevado a cabo por la empresa Gesplan, encargada de la gestión de las colonias felinas. El concejal de Bienestar Animal, Carlos Tarife, ha realizado un balance positivo del trabajo desarrollado durante este año para el control de las 194 colonias felinas del municipio. “Ha sido un buen año para la gestión de los gatos y así lo reflejan los datos de esterilizaciones y el conjunto de medidas impulsadas, a las que se sumarán en 2027 el reparto de material específico, con la entrega de las primeras 100 casetas destinadas a las colonias”, afirmó el edil. Según el balance de actuaciones, al que ha tenido acceso DIARIO DE AVISOS, Santa Cruz cuenta con 194 zonas o colonias felinas inventariadas, aunque tres de ellas todavía no disponen de una estimación de animales. En este sentido, el documento hace hincapié en que en la playa de las Gaviotas se producen accesos semanales para alimentación, seguimiento y capturas bajo restricciones de acceso, mientras que las situaciones de Anaga e Igueste de San Andrés requieren delimitación y comprobación específica. En cuanto a esterilización, este año se realizaron 894 intervenciones a cargo de tres veterinarios, frente a las 64 de 2025. De esta manera, el registro acumulado de ambos ejercicios alcanza las 958 cirugías. Las intervenciones realizadas en 2026 representan el 93,3% del acumulado entre 2025 y 2026. A estas actuaciones se suman 318 asistencias veterinarias entre enero y noviembre, frente a las siete registradas durante 2025, Además, 144 gatos fueron sometidos a pruebas para detectar leucemia e inmunodeficiencia felina. Tarife avanzó que el próximo año estará marcado por la continuidad de las intervenciones y la dotación de recursos para las colonias. “De cara a 2027 vamos a empezar a entregar ya ese material por colonia con las primeras 100 casetas”, señaló el concejal, que también incidió en la intención de seguir mejorando los resultados en materia de esterilizaciones. El edil aseguró que el objetivo es ampliar la cobertura de las intervenciones y llegar, si es posible, a completar el 100% de las actuaciones previstas en las colonias. No obstante, el documento técnico advierte de que el listado territorial de colonias inventariadas necesita una actualización. En concreto, identifica 123 colonias en las que todavía no se habría iniciado el método CER (captura, esterilización y retorno), con una población estimada de 1.861 gatos. El informe también plantea como prioridades para el próximo año depurar el inventario, identificar las capturas pendientes, realizar un seguimiento de los resultados sanitarios y coordinar las intervenciones en las áreas ambientalmente sensibles. De cara al próximo año se contempla un escenario orientativo de 1.341 cirugías, según la disponibilidad de medios.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Trump estrecha el cerco sobre Cuba e insinúa una operación militar",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/trump-operacion-militar-cuba/",
+   "publicada": "2026-12-20T00:34+00:00",
+   "vista": "2026-12-20T00:50+00:00",
+   "resumen": "El mandatario asegura que el régimen castrista \"no tendrá más remedio que caer\"",
+   "texto": "El presidente de Estados Unidos, el ultraconservador Donald Trump, advirtió ayer al Gobierno cubano de que “algo pasará en menos de dos años”, aunque sugirió que podría producirse incluso antes, sin querer referirse a una posible intervención en la isla. “Creo que en los próximos dos años ocurrirá algo muy trascendental y positivo en relación con Cuba, aunque quizá suceda antes”, señaló el magnate durante una rueda de prensa conjunta con su homólogo surcoreano en su residencia de Mar a Lago, en Florida. Trump añadió que el Gobierno liderado por el presidente cubano, Miguel Díaz-Canel, “no tendrá más remedio que caer”. “No quiero seguir hablando ahora mismo de derrocar un régimen ni a nadie más, pero hay algunos que van a caer. No tendrán más remedio que caer”, apuntó. “Somos hijos orgullosos de un pueblo de patria o muerte”, respondió ayer el mandatario cubano tras conocer las nuevas amenazas de Trump. Mientras, la numerosa comunidad de descendientes canarios, que sufre en propias carnes la crisis económica que se extiende por todo el país, ve cada vez con mayor inquietud la situación. NUEVAS SANCIONES El pasado jueves, el secretario de Estado Marco Rubio anunció nuevas sanciones de Estados Unidos contra cinco personas y once entidades vinculadas a los sectores de servicios financieros, manufactura industrial y energía de Cuba. Entre las nuevas designaciones destaca el banco Havin, con sede en Reino Unido, controlado mayoritariamente por el Banco Central de Cuba, miembros de su cúpula directiva, así como empresas cubanas y extranjeras que prestan servicios de asesoría financiera. Los directivos sancionados son Gustavo Renan Roca Sánchez, Yuri Corona Chávez y Roy Luis Recio Carbajal. También incluyen dos entidades estatales del sector manufacturero industrial cubano y tres entidades del sector energético, una de las cuales ha facilitado durante mucho tiempo la inversión rusa en dicho sector. “La Administración Trump no tolerará un régimen ilegítimo y deshonesto a menos de cien millas del territorio estadounidense que alberga instalaciones militares y de inteligencia extranjeras hostiles”. Trump ha manifestado varias veces sus intenciones de lanzar una breve campaña militar contra Cuba antes de abandonar su cargo, sosteniendo que la isla “caerá” y que podría convertirse en su próximo objetivo una vez que concluyan las operaciones contra Irán.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Los misterios de Canarias: de la Villa Winter al código secreto de la Virgen de Candelaria",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/misterios-de-canarias-libro/",
+   "publicada": "2026-12-20T00:24+00:00",
+   "vista": "2026-12-20T00:50+00:00",
+   "resumen": "El Archipiélago es un territorio bendecido por lo misterioso, por lo insólito, con una cantidad y diversidad abrumadora desde la antigüedad hasta nuestros días",
+   "texto": "Han transcurrido ya varias décadas desde que acuñe la etiqueta Canarias, territorio del misterio. Lo hice con la finalidad, y ante la necesidad, de s intetizar y trasladar al público en pocas palabras una certeza personal que comenzó a forjarse desde que me asomé a esa parcela de la realidad histórica y social de nuestras islas. Canarias es un terreno bendecido por lo misterioso, por lo insólito. Las creencias en lo anómalo y en fenómenos en los que se apuntalan, están presentes de forma transversal, cuando no directa, en el definir canario. La diversidad y cantidad es abrumadora, desde la antigüedad a nuestros días. Los ejemplos son innumerables, y aunque en buena parte de mis libros he intentado inventariarlos con la máxima precisión y amplitud, aún quedan muchas cosas por contar, por compartir. Yo soy el primer sorprendido del torrente de temas de este tipo que confluyen en Canarias. Ahora, cuando estoy embarcado en el proceso de un nuevo libro, se ha cruzado la necesidad de recuperar y ampliar con nuevos contenidos complementarios y capítulos el que publiqué, precisamente bajo el título Canarias Territorio del Misterio, hace ahora 15 años. Una obra que cuenta desde sus inicios con un cariñoso prólogo de Iker Jiménez, y que en su nueva edición alcanza los 26 capítulos. Este libro, al igual que otros que he podido escribir, han sido fuente de inspiración para otros autores y creadores de contenido, que, en ocasiones, sin piedad alguna, no han dudado en fusilarlo sin mención alguna. A estas alturas de la vida y de un mundo donde conviven casi de forma indistinguibles la realidad con las realidades ficcionadas, reivindicar la decencia es algo casi para consumo propio. Sea como fuere, Canarias Territorio del Misterio ha regresado y me brinda la oportunidad, en tiempos de lectura rápida, de destacar algunos de los misterios canarios que aborda. Apenas cinco actos de los muchos que aglutino en sus páginas. 1.DESMONTANDO LA VILLA WINTER NAZI Un capítulo muy amplio está dedicado a explorar el interés y la presencia nazi en Canarias, especialmente desde su visión ocultista de la historia. Creyeron desde la Ahnenerbe que los arios procedían de la mítica Atlántida, y que los guanches eran atlantes, de tal manera que buscaron esa conexión racial y cultural entre arios y guanches. Junto al análisis de todo ello, explicamos cómo se desmonta el mito moderno de la filiación nacionalsocialista de Gustav Winter y del uso de la sugerente Villa Winter, en Fuerteventura, como refugio y base de los nazis. Anticipo al lector que las pruebas en contra de esa idea son abrumadoras, y desde hace unos meses, incontestables: la Villa Winter no fue construida por los nazis, no se usó como refugio o lugar de experimentación y Hitler nunca estuvo allí. 2.EL CÓDIGO SECRETO DE LA VIRGEN DE CANDELARIA Otro gran enigma que nos acompaña desde tiempos de la Conquista de Canarias es el de la Virgen de Candelaria. Un enigma con interesantes derivadas, como el de la hipótesis de que la auténtica no fue arrastrada por el mar en el famoso temporal de hace 200 años. No hay duda de que se hicieron copias, varias, otra cosa es demostrar que la verdadera se conserva. Sin embargo, el mayor misterio es el secreto de sus letras, aquellas que la decoraban o decoran. Místicos, teólogos, ingenieros o filólogos han aportado sus interpretaciones. ¿Simples adornos? ¿Oraciones? ¿Una ruta marítima? Hoy, las nuevas herramientas de análisis y la IA nos pueden ofrecer lecturas complementarias. 3.LEVITACIONES, PROFECÍAS, BILOCACIONES… Me fascinan las biografías, más bien hagiografías, de aquellas mujeres y hombres de fe de Canarias que obraron prodigios, acumulando méritos para que el pueblo los considerara santos. Todos los personajes de este tipo que conozco ya están reunidos en Canarias Territorio del Misterio. Los levitadores Ana Cibo y fray Juan de Jesús; Petronila de San Esteban y sus luchas contra el demonio; el majorero fray Andresito, cuyas curaciones, bilocaciones y sangre licuada fascinaron en Chile. Sor Justa sufría en sus carnes los pecados de las almas del Purgatorio; sor Antonina leía las almas, y la Santa Azucena fue bendecida con múltiples prodigios; por Garachico dicen que se sigue apareciendo sor Martina, mientras que la impronta de Catalina de San Mateo, posiblemente la más milagrera de todas, siguen viva de forma especial en Gran Canaria. La Siervita, el hermano Pedro o Anchieta, que documentó fenómenos extraños que ocurrían en Brasil, también se dejan caer por el libro. 4. FOTOGRAFÍAS DE ENERGÍAS INVISIBLES La revolución tecnológica ha cambiado la manera en la que investigamos lo misterioso. Antes, ante el testimonio de un avistamiento o encuentro cercano con un ovni, exigíamos el apoyo de material gráfico, fotos o filmaciones que sirvieran de prueba a lo descrito. Hoy, con tanta foto y filmación falsa creada en un plis-plas, lo que exigimos son testimonios sólidos, sin fisuras, que resistan un marco de coherencia. Hace unas décadas, en Canarias vivimos un episodio misterioso muy particular, que fue seguido de forma muy intensa por Paco Padrón en las páginas de DIARIO DE AVISOS. Él lo bautizó como las energías lumínicas, y en esencia se formalizaba en abundantes fotografías tomadas por un grupo muy concreto de personas, en las que aparecían, aparentemente sin trampa ni cartón, extraños trazos luminosos. También nosotros vivimos de cerca este fenómeno e interrogamos a sus protagonistas, que atribuían inteligencia e intención a aquellas anomalías. Incluso, logramos localizar un potente precedente décadas atrás en EE.UU., vinculado a un psíquico que provocaba efectos muy similares. A ese misterio también prestamos atención en este libro. 5. LOS RODEOS, ESPACIO DE ESPECTROS Y PREMONICIONES En 2027 se cumplirán 50 años del accidente de los jumbos en Los Rodeos. Se ha escrito y se ha dicho de todo, no siempre la verdad, tanto desde la visión convencional como desde la mirada del misterio. Mi interés por el tema se puede rastrear durante décadas, no es de hace dos tardes. Más que las apariciones espectrales asociadas a la tragedia, algunas apuntaladas en testimonios fiables, me fascinaron las presuntas premoniciones, al ser rastreables documentalmente, al menos de forma potencial. Las busqué, las encontré, las investigué, y, en algunos casos, alimentaron mi extrañeza. Norman Williams, superviviente del avión americano, se sintió avisado y salvado por la divinidad, consagrando su vida a la difusión de su experiencia. Le seguí la pista a Lee Fried, indagando con universidades y expertos estadounidenses en su historia: Fried había predicho con pasmosa exactitud una semana antes el accidente. ¿Truco?, tal vez. Los Rodeos va y viene a mi vida cada cierto tiempo. En la última, lo hizo con una historia extraña, de premoniciones, espíritus y potenciales atentados, que narro bajo el título Clave 28, y que describe los dilemas a los que a veces nos enfrentamos quienes queremos hacer divulgación seria de estas cuestiones.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "El relevo generacional, la innovación y la rentabilidad, claves para garantizar el futuro del campo canario",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/futuro-campo-canario/",
+   "publicada": "2026-12-20T00:06+00:00",
+   "vista": "2026-12-20T00:50+00:00",
+   "resumen": "El Punto de Encuentro ‘Jóvenes y relevo generacional en el sector primario de Canarias’, emitido en Atlántico Televisión, ha puesto de manifiesto la importancia de las ayudas a la primera instalación para emprender en el sector, cuyas explotaciones “se mantienen vivas en el 98% de los casos”",
+   "texto": "El futuro del sector primario canario pasa por conseguir que los jóvenes encuentren en el campo una oportunidad real de emprendimiento, innovación y rentabilidad. Esta fue una de las principales conclusiones de la primera parte del Punto de Encuentro celebrado en Atlántico Televisión, denominado Jóvenes y relevo generacional en el sector primario de Canarias, que contó con la participación del consejero de Agricultura, Ganadería, Pesca y Soberanía Alimentaria del Gobierno de Canarias, Narvay Quintero, y de Laura Morales, jefa del Servicio de Estructuras Agrarias y Desarrollo Rural, y responsable de la gestión de las ayudas a la primera instalación del Plan Estratégico de la Política Agraria Común (PEPAC) en las Islas. El debate, moderado por el periodista económico Antonio Salazar, permitió analizar los principales instrumentos de apoyo al sector, los obstáculos que encuentran quienes desean incorporarse a la actividad agraria y la necesidad de garantizar un relevo generacional que permita mantener vivo el campo en el Archipiélago. Uno de los primeros asuntos abordados fue el presupuesto de la Consejería para este próximo curso 2027. Según avanzó Narvay Quintero, su departamento “destinará alrededor de 490 millones de euros” para el próximo ejercicio, de los que “gran parte son cofinanciados por los fondos europeos y la PEPAC”. Una parte importante de estos recursos estará destinada a la modernización de las explotaciones, la transformación de los productos agrarios y la incorporación de nuevos profesionales al sector. A este respecto, Laura Morales explicó el papel del PEPAC, un instrumento de financiación europea que concentra buena parte de sus esfuerzos en modernizar las explotaciones, facilitar el relevo generacional, apoyar la transformación agroalimentaria y compensar los compromisos agroambientales y climáticos. “Su financiación procede en el 80% de la Unión Europea, el 14% de la comunidad autónoma y el 6% del Ministerio de Agricultura, Pesca y Alimentación”, puntualizó la responsable durante el Punto de Encuentro. Envejecimiento del campo El envejecimiento de la población agraria constituye uno de los grandes desafíos del sector, tanto en Canarias como en el conjunto de Europa. La dificultad para acceder a financiación, la falta de recursos económicos iniciales y los costes asociados a la puesta en marcha de una explotación son algunos de los obstáculos que frenan la llegada de nuevos emprendedores. En este contexto, el consejero destacó que el Ejecutivo autonómico ha querido dar estabilidad a las convocatorias de primera instalación “fijando la fecha en febrero para que los jóvenes empresarios y empresarias del Archipiélago que quieran emprender en el sector sepan cuándo se abre exactamente la convocatoria”. La responsable de estas subvenciones, por su parte, explicó que las ayudas contemplan incentivos adicionales para quienes creen empleo: “En caso de contratar a una persona durante 20 meses, los beneficiarios cuentan con 20.000 euros más”. Ambos participantes coincidieron también en la necesidad de reforzar la comercialización y el reconocimiento de los productos locales. Y es que comprar alimentos cultivados y elaborados en Canarias significa apoyar a sus productores, mantener la actividad económica y contribuir a conservar el paisaje y el territorio. Como dato positivo, Morales señaló que “el 98% de los jóvenes que reciben las ayudas de primera instalación mantienen vivas las explotaciones”. La rentabilidad fue, finalmente, el mensaje con el que el consejero resumió el principal desafío del campo canario: “Quiero que tanto los jóvenes como todo el sector primario sea rentable y ganen dinero, es decir, un campo verde con los números también en verde”. Emprender en el sector primario Durante la segunda parte de este Punto de Encuentro de Atlántico Televisión, Jóvenes y relevo generacional en el sector primario de Canarias, dos jóvenes emprendedores compartieron sus experiencias y reivindicaron la profesionalización del sector primario, la apuesta por la calidad y la conexión con el turismo como vías para garantizar su futuro. El debate, también presentado por Antonio Salazar, puso de manifiesto dos vivencias que demuestran cómo la agricultura y la ganadería ofrecen posibilidades más allá de los modelos tradicionales, que a su vez exigen innovación y una apuesta decidida por la diferenciación en el sector. Por un lado, Sheila Rodríguez de León, agricultora de Tenerife que ha continuado los pasos de su familia en el cultivo de plantas tropicales, dando un giro a su trayectoria profesional para apostar por su propio proyecto y, por otro, Aray Santana de la Guardia, ganadero tinerfeño que ha trasladado a la Isla parte de los conocimientos adquiridos durante cinco años de trabajo en una compañía ganadera en Países Bajos. “Ahora se dice que ‘ya no hay cabreros, sino ganaderos’ con cierta nostalgia por el estilo de vida de antaño, pero lo cierto es que yo reivindico mi profesión como tal dentro de la ganadería porque, en mi caso, estudié para acabar bien en el campo, así como tener trabajadores y tiempo libre”, apuntó Santana, que lidera una empresa ganadera dedicada al pastoreo, la fabricación de queso y la prevención de incendios forestales. Rodríguez, por su parte, se dedica al cultivo de frutal tropicales y subtropicales con extensiones en los municipios de Tegueste, La Laguna y, recientemente, también en Arona:“Hay que saber hasta qué punto merece la pena dedicarse a un cultivo concreto, a pesar de ser conscientes de que en Canarias somos un vergel y eso tenemos que explotarlo”. La emprendedora también destacó la importancia de creer en el producto y saber transmitir su valor al consumidor. En su experiencia, presentar el proyecto directamente a los clientes ha sido fundamental para comprobar que existe interés por una producción diferenciada y de calidad. El Punto de Encuentro también puso sobre la mesa la necesidad de mejorar el ecosistema de apoyo al emprendimiento agrario. Entre los retos pendientes figura actualizar los modelos de gestión, facilitar el desarrollo empresarial y aprovechar mejor los recursos disponibles. Santana defendió que el sistema precisa de una “actualización general” en la que los agricultores y ganaderos se reafirmen como empresarios, mientras que Rodríguez destacó el agroturismo como una vía más para explotar el sector. En lo que ambos jóvenes coincidieron fue en la calidad de los alimentos que se producen en Canarias: “La calidad en los productos canarios es lo que realmente nos diferencia y eso es lo que tenemos que defender”. Sin duda, este último debate puso de manifiesto que la calidad, la diversificación, la comercialización y el vínculo con el turismo pueden convertirse en herramientas fundamentales para que la agricultura y la ganadería sean actividades rentables, atractivas para las nuevas generaciones y esenciales para el desarrollo económico y territorial de las Islas.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Llegar a Madrid sin salir de Canarias con Binter",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/llegar-a-madrid-sin-salir-de-canarias-con-binter/",
+   "publicada": "2026-12-20T00:01+00:00",
+   "vista": "2026-12-20T00:50+00:00",
+   "resumen": "El acento, la cercanía y los sabores del Archipiélago acompañan al pasajero desde que embarca. Binter traslada a la ruta con la capital su manera de entender el viaje: comodidad, atención y conexión con todas las islas",
+   "texto": "Hay viajes en los que uno cambia de ciudad, pero no termina de dejar atrás su casa. En los vuelos de Binter entre Canarias y Madrid, esa sensación empieza a bordo: en la bienvenida de la tripulación, en el aperitivo con productos de las islas y en una cabina donde el asiento central no existe. Al aterrizar en la capital, el pasajero habrá recorrido cientos de kilómetros, pero quizá conserve algo familiar: la calidez de sentirse en casa. La compañía ha llevado a esta ruta algo más que sus aviones. Ha trasladado una forma de entender el servicio que resume en el #ModoCanario: cuidar los detalles, ofrecer comodidad y convertir el trayecto en parte de la experiencia. Una propuesta que busca diferenciarse en un mercado donde, como explica Miguel Ángel Suárez, director Comercial y de Marketing y Comunicación de Binter, la compañía apuesta por «un servicio de calidad, un servicio distinto». Aperitivo Gourmet a bordo de los vuelos nacionales de Binter La diferencia se percibe en cuanto se entra en la cabina de los Embraer E195-E2. Su configuración de filas de dos asientos elimina la butaca central y permite viajar siempre en ventanilla o pasillo, con más espacio para las piernas. «Es una maravilla», resume Maite García, jefa de la unidad de operaciones y rampa de la aerolínea en Madrid, al referirse a una comodidad que se convierte en uno de los rasgos reconocibles de la experiencia Binter. Pero el #ModoCanario no se mide solo en centímetros. También está en el aperitivo gourmet de cortesía, elaborado con productos de las islas, que lleva el sabor del Archipiélago a bordo. Para Suárez, la apuesta tiene un sentido que va más allá de sorprender al pasajero: «Cuando nosotros decimos que somos canarios y que potenciamos la esencia canaria, ¿qué menos que contribuir a bordo con productos canarios?». Una manera de apoyar a productores locales y hacer que la identidad de la compañía se saboree durante el vuelo. Esa identidad se construye también en tierra, antes de que el avión despegue. En la base de Madrid, Manuel Sánchez, jefe de escala, y su equipo coordinan cada operación para que la experiencia sea fluida desde el aeropuerto. «Nosotros celebramos cuando nuestros aviones salen puntuales y demostramos la eficiencia que tenemos en el servicio de tierra», explica. Detrás de cada salida hay un trabajo conjunto entre los equipos de escala, operaciones y tripulación. Y es precisamente el trato humano lo que más aprecian y recuerdan algunos pasajeros, que repiten con Binter. Para Mónica Ewa, coordinadora de la base de Madrid, esa diferencia está en «cuidar el más mínimo detalle, y transmitir la amabilidad, la cercanía, la calidez». Maite García y Manuel Sánchez Flexibilidad para que el viaje juegue a favor Para quienes viajan por trabajo o necesitan margen para adaptar sus planes, la tarifa FlexiPlus añade ventajas pensadas para aprovechar mejor el tiempo: dos maletas facturadas de hasta 23 kilos, elección gratuita de asiento estándar, preferente o XL, facturación y embarque prioritarios, acceso a salas VIP y Fast Track en los aeropuertos donde esté disponible. Uno de sus principales atractivos es la flexibilidad: permite cambiar la fecha del vuelo antes de la salida y adelantar o retrasar el horario dentro del mismo día sin penalización, sujeto a las condiciones de la tarifa. Una tranquilidad especialmente útil cuando los planes cambian. Además, de forma específica para los vuelos con Madrid se ha creado la clase Premium, que suma a todos los atractivos de la FlexiPlus otros tan interesantes como viajar en las primeras filas, que el asiento de al lado esté libre o el reembolso del billete, además de 1.600 puntos BinterMás. Se trata de dos alternativas que amplían las posibilidades de elección en los vuelos con la capital y permiten ajustar el viaje a las prioridades de cada pasajero. Otra de las ventajas de Binter es que volar a Madrid en #ModoCanario está disponible desde cualquier aeropuerto del archipiélago. El vuelo en conexión está incluido en el precio de los vuelos nacionales, de modo que el pasajero puede salir y volver a cualquier isla sin que el enlace interinsular suponga un coste adicional. Al final, llegar a Madrid sin salir del todo de Canarias no es una cuestión de distancia. Es una cuestión de cómo se viaja: con espacio, con sabor a las islas y con esa cercanía que Binter quiere llevar consigo, vuelo tras vuelo.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "La Candelaria investiga el impacto del Ozempic más allá del control de la diabetes",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/la-candelaria-investiga-el-impacto-del-ozempic/",
+   "publicada": "2026-12-20T00:00+00:00",
+   "vista": "2026-12-20T00:50+00:00",
+   "resumen": "Investigadores de La Candelaria analizan si los medicamentos que ayudan a controlar la diabetes conservan la fuerza y el movimiento en los pacientes renales crónicos",
+   "texto": "La Consejería de Sanidad del Gobierno de Canarias entregó recientemente los III Premios Canarias a las Ciencias de la Salud e Investigación Biomédica, a la excelencia profesional, la investigación y la innovación en la sanidad pública de las Islas. En la categoría de Mejor proyecto de investigación fue galardonado el biólogo Javier Donate, que lidera el grupo de Fisiopatología del Metabolismo Mineral del Hospital de la Candelaria, por su análisis de los medicamentos que ayudan a controlar la diabetes y si permiten conservar la fuerza y el movimiento de las personas con enfermedad renal crónica. La vinculación de la diabetes y la enfermedad renal es muy importante debido a la alta prevalencia de ambas patologías entre la población canaria. Recientemente, su equipo ha adquirido un equipo de análisis proteómico dirigido de última generación capaz de medir decenas de proteínas a partir de micromuestras, demostrando grandes beneficios en cuanto a la velocidad, versatilidad y capacidad para analizar de forma multiplexada muchísimas proteínas y con un volumen mínimo de muestra. Las utilidades de esta tecnología en el entorno clínico y de investigación son múltiples, pudiendo ser utilizada para la detección temprana y/o la progresión de distintas patologías e incluso para evaluar la respuesta al tratamiento. La Unidad de investigación del Hospital la Candelaria ha adquirido el Olink Q100, un equipo único en Canarias “que permite analizar exclusivamente las proteínas que nos interesan dentro del múltiple análisis de circunstancias, afecciones, síndromes, etcétera, que puedes estar investigando. Por ejemplo, a mí me interesan los paneles que son específicos para enfermedad renal y diabetes, otro grupo de investigación puede estar centrado en procesos oncológicos, otro investigador en inflamación, en reacciones alérgicas, etc.”. Su uso no será exclusivo de los investigadores de La Candelaria, sino para cualquier grupo de investigación biomédica de Canarias. Donate destaca su flexibilidad a la hora de contar los distintos paneles que puedes analizar dentro del equipo para que se centre en la investigación que estás desarrollando. Otra ventaja con respecto a otros equipos de análisis de sangre o de tejidos tumorales es que va exactamente a lo que tú quieres investigar. “Lo más habitual que se suele utilizar es plasma o suero de pacientes, también puedes utilizar cultivos celulares, hay paneles para modelos animales, ratas y ratones”. Además, ofrece una mejora en la rapidez de obtención de los datos. “Un día cargas la muestra y al siguiente tienes los resultados, y la cantidad de informaciones que recibes es ingente, el procesado de la información es tan grande que te puede servir para muchos tipos de investigación distintos. Nos ofrece datos que podemos tratar de la forma que quieras, en múltiples bases y sistemas de análisis de datos”. Otra ventaja muy importante es el bajo volumen de muestra necesario. “No es una cuestión banal, muchas veces podemos utilizar muestras de biobancos y en archivos de muestras de pacientes que tenemos desde hace muchos años -para ver de forma retrospectiva cómo evolucionó ese paciente-. Esas muestras se han ido agotando y es probable que tengamos poco volumen”. De este modo, el Olink Q100 “permite sacar 1 microlitro (µL), que es prácticamente nada, una gota de agua equivale a 50 microlitros (µL). Hablamos de que necesitamos una cincuentésima parte de una gota de agua para analizar 96 proteínas en una muestra de plasma, de suero o de cualquier tejido”. Diabetes-riñón El equipo permitirá obtener pistas y anticipar esa pérdida de función en uno de los pacientes con diabetes. Se estudia si los nuevos medicamentos antidiabéticos que se están utilizando ahora -los inhibidores de SGLT2 (iSGLT2) y los agonistas del receptor de GLP-1 (arGLP-1), entre los que se encuentra el Ozempic (semaglutida)- tienen efectos beneficiosos que van más allá del control de la glucosa, y el efecto de los agonistas del receptor de GLP-1 sobre la funcionalidad física del paciente renal (sobre la cantidad de masa muscular y sobre la calidad de masa magra) que se puede asociar o no a la pérdida de peso, además de investigar si lleva asociada a una pérdida de funcionalidad. Para ello, el grupo de investigación de la Candelaria analiza mediante bioimpedancia, que es una técnica muy sencilla para medir masa muscular en el cuerpo utilizando una pequeña corriente eléctrica que lo atraviesa, la cantidad músculo y la funcionalidad del paciente. El paciente con enfermedad renal es muy frágil, suele tener pérdida de masa muscular, en ocasiones diabetes, y es muy propenso a una enfermedad cardiovascular. “Podemos proponer nuevas estrategias y dosificación de los fármacos, de usos más allá de pacientes con diabetes y obesidad, ante sus evidentes beneficios más allá de la pérdida de peso y del control de la glucemia, a pacientes con enfermedad renal, discapacidad física y enfermedades cardiovasculares. Por tanto, el estudio de sus efectos sobre la masa muscular es importante”, finalizó.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Maltrato y violencia en la infancia",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/maltrato-y-violencia-en-la-infancia/",
+   "publicada": "2026-12-20T00:00+00:00",
+   "vista": "2026-12-20T00:50+00:00",
+   "resumen": "El maltrato infantil no siempre deja marcas visibles. Reconocer las señales y escuchar a los niños es una tarea que nos implica a todos.",
+   "texto": "Hace poco leí que hay que terminar con los bulos que acompañan al maltrato infantil, como que se trata fundamentalmente de maltrato físico, o que en una misma familia no pueden coexistir el amor y la violencia. Según la Organización Mundial de la Salud (OMS), seis de cada diez niños en el mundo, menores de cinco años, sufren regularmente castigos corporales o violencia psicológica perpetrada por sus progenitores o cuidadores. Según la misma fuente, una de cada cinco mujeres y uno de cada siete hombres declaran haber sufrido abusos sexuales en la infancia. La protección de las personas menores de edad es una obligación prioritaria de los poderes públicos reconocida en el artículo 39 de nuestra Constitución y en diversos tratados internacionales, entre los que destaca, la Convención sobre los Derechos del Niño, adoptada por la Asamblea General de las Naciones Unidas el día 20 de noviembre de 1.989, y ratificada en España en 1.990. A pesar de las múltiples definiciones que intentan acotar lo que debemos entender por violencia o maltrato infantil, personalmente creo que hay tantos tipos distintos de maltrato como menores maltratados. Me quedo con la definición corta de algunos autores que entienden el maltrato como “ la no satisfacción de las necesidades infantiles resumiendo estas en dos dimensiones: la salud física y la autonomía, entendida ésta en su sentido más amplio y referida a necesidades cognitivas, emocionales y sociales ” (Ochaíta y Espinosa 2001). En España existe una Ley Orgánica de 2021, la LOPIVI (Ley de Protección Integral a la infancia y la Adolescencia frente a la Violencia), que incluye en estas amenazas las cometidas a través de las tecnologías de la información y comunicación, citando especialmente a la violencia digital, representadas como pornografía infantil, ciberacoso, acoso sexual, acoso escolar, el acceso no solicitado a la pornografía o la difusión pública de datos privados. La visión restrictiva de los medios de comunicación, divulgando que el maltrato infantil es predominantemente físico, se fomenta dando gran importancia exclusivamente a los casos con lesiones físicas y al abuso sexual. En contraste, existe una alta tolerancia al maltrato físico “leve” o psicológico. Según el informe “Prevalencia de la Violencia contra la Infancia y la adolescencia en España” elaborado por el Ministerio de Juventud e Infancia del Gobierno de España, los principales perpetradores difieren según el tipo de violencia sufrida. Así se observa, que la madre y el padre tienen gran presencia en la violencia psicológica, física y por negligencia, mientras que la pareja destaca tanto en la violencia sexual como digital, y los amigos y compañeros en violencia psicológica, y estos últimos en violencia física. No existe un único factor que explique el maltrato. En la actualidad, se acepta que se trata de un fenómeno complejo que surge de la interacción de muchos factores presentes en los distintos contextos en los que se desenvuelve el niño. Entre estas condiciones de riesgo valoramos características de los padres, características del niño, aspectos sociales y económicos, relaciones en la familia, o el contexto social y cultural en que se encuentra la misma. Es difícil creer que, en la familia, como núcleo principal de afecto, pueda existir violencia. Sin embargo, son muchos los niños que a pesar de los malos tratos recibidos quieren a sus padres, y esta coexistencia de violencia y amor hace que el niño crezca aprendiendo que la violencia es aceptable. Entre algunos de los factores ligados al progenitor llama la atención la paternidad temprana, el haber sufrido malos tratos en la infancia, la baja autoestima, las expectativas poco realistas en cuanto a sus hijos, y el consumo de alcohol y drogas. Hay también factores en los niños que pueden aumentar esta probabilidad, como las edades inferiores a cuatro años y la adolescencia, ser hijo no deseado, tener necesidades especiales o discapacidad física o intelectual, e identificarse como lesbiana, gay, bisexual o transgénero. También son importantes factores comunitarios y sociales, como el desempleo y la pobreza, la desigualdad de género, o la existencia de normas culturales que exalten la violencia o respaldan los castigos corporales, así como el impulso de roles de género rígidos. Para evitarlo, son de vital importancia las políticas económicas, sociales, educativas y de salud, que eviten condiciones de vida precarias o gran desigualdad socioeconómica. De esta manera, la OMS promulga que, para prevenir el maltrato infantil, se adopte un planteamiento multisectorial, con acciones que se han demostrado eficaces y prometedoras. – Apoyo a los padres y cuidadores en la capacitación para fomentar una crianza cariñosa y sin violencia, promocionando el papel de los padres en la crianza y educación – Formación y preparación para la vida con una enseñanza de calidad que aporte conocimientos, aptitudes y vivencias que reduzcan los factores de riesgo de violencia. – Programas de prevención de abusos sexuales en niños y adolescentes que aporten conocimiento y actitudes prácticas para integrar la noción del consentimiento, así como el saber pedir ayuda. – Servicios de respuesta y apoyo para detectar casos a tiempo y atención continua al menor y a su familia. En 2.024 el Ministerio de Juventud e Infancia difundió una campaña publicitaria para la prevención de la violencia en la infancia con el eslogan: “VER, OIR, Y HABLAR. Señales que podrían decir mucho. Reconocer las señales marca la diferencia”. “Que quiera quedarse en el parque es normal. Que evite volver a casa podría no serlo”. “Que rompa sus juguetes es normal. Que los maltrate podría no serlo”. “Que le dé pereza ducharse es normal. Que le de miedo podría no serlo”. La lucha contra la violencia en la infancia es un imperativo de los derechos humanos, y aunque se insista en el ámbito escolar y sanitario, es una labor que nos implica a todos por lo que debemos estar alerta. Fuentes: Organización Mundial de la Salud, Ministerio de Juventud e Infancia. Gobierno de España, Defensor del Menor en la Comunidad de Madrid (Guía para la detección y prevención del maltrato infantil desde el centro educativo) Jorge Gómez Sirvent Jefe de Servicio de Pediatría Hospital Universitario Nuestra Señora de Candelaria",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "DIARIO DE AVISOS regala hoy a sus lectores una fantástica bolsa navideña",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/bolsa-navidena-diario-de-avisos/",
+   "publicada": "2026-12-20T00:00+00:00",
+   "vista": "2026-12-20T00:50+00:00",
+   "resumen": "Solo con la adquisición del periódico le entregarán este obsequio en el quiosco",
+   "texto": "¿Te tocó? Comprueba tu décimo de la Lotería de Navidad\nPatrocinado por\n¿Te ha tocado? Comprueba tu décimo de la Lotería de Navidad\nImporte por décimo de 20 €.\nA los lectores de DIARIO DE AVISOS les espera hoy un regalo en su punto de compra habitual, con motivo de las fiestas navideñas.\nEl Decano de la prensa de Canarias quiere premiar, en la recta final del año, la fidelidad de sus lectores, a los que regala este domingo una fantástica bolsa de Navidad de lo más práctica para estos días de compras.\nSolo con la adquisición del periódico le entregarán este obsequio en el quiosco. Una forma de agradecer su lealtad desde esta tribuna informativa",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Le Maître",
+   "enlace": "https://www.canarias7.es/gastronomia-c7/de-ruta/maitre-20261220010000-nt.html",
+   "publicada": "2026-12-19T23:00+00:00",
+   "vista": "2026-12-20T00:50+00:00",
+   "resumen": "",
+   "texto": "Mario Hernández Bueno\nNo sé si es bueno o malo. No sé si todas las encomiendas, que a principio de los pasados setenta proclamó un grupo de once ... cocineros, la Nouvelle Cuisine, con el apoyo de su ministro de cultura Jack Lang, fueron iguales tanto para los anónimos chefs como para los engolados maîtres. Jack Lang se proponía detener la «ola» italiana que vería apoderándose de la alta costura, la perfumería… y la gastronomía. Por lo que fue fácil convencerle.\nY los comensales descubrirán a Hipócrates: «La salud está vinculada a la alimentación». Los «once» estaban asesorados por el dr. Chart, quien advirtió que había que abstenerse de los alimentos demasiado calóricos porque el sedentarismo, que iba a llegar, generaría afecciones coronarias masivas.\nEl sedentarismo surgirá porque la vida laboral será más llevadera; aparecerá más y más tecnología y la televisión, con imparables mejoras, anclará a niños y mayores en el sofá. Y platos sabrosos, contundentes y calóricos se convierten en enemigos. Se abolirán los roux, no se recocerán las verduras ni los pescados, se abandonarán las salsas con nata, se dará protagonismo a los culís y los jugos, se mirarán las cocinas de Oriente…\nEn fin, dan rienda suelta a sus colegas para que abjuren de Careme y Escoffier y aconsejan que pongan a trabajar a la imaginación, el talento. Y surgen, quizás demasiados, chefs estrella que inventan miles de platos. Tan es así que motivará a los comensales a conocerles pues se convierten en personajes. Dan conferencias, editan libros, lideran programas en las televisiones… Por primera vez un cocinero, y padre de la Nouvelle Cuisine, Paul Bocuse, ilustra todas las portadas de las más importantes revistas del planeta. Hablar con ellos, fotografiarse, se convierten en logros de la mitomanía. Un día comiendo en Arzak, su célebre chef, primer español mediático y padre de la Nueva Cocina en España, me chivó que había clientes que venían expresamente desde EEUU y si ese día no estaba, y no podían saludarle, se marchaban frustrados.\nAquellos «once» eran zahorís: también advirtieron que habría mejoras laborales en la restauración, pidieron que estuviesen atentos ante los logros de la tecnología para las cocinas e impulsaron -como dije días pasados- la forma de comer china: poco de muchos platos. Y surgen cansinos menús de degustación.\nEsta forma de servicio hizo que desaparecieran «a la francesa», «a la inglesa» y «a la rusa» y se impusiera el pragmatismo norteamericano del emplatado. Se olvidan los complejos trinchados de piezas de caza, de vacuno o de aves a la vista como también los efectistas flameados. Y todo correrá parejo con el aumento de prestigio del cocinero, que será inversamente proporcional al del maître.\nEstos sufrirán cambios; tanto el «de table», del restorán, como el «d'hotel», que, debido a la moderna gestión hotelera angloamericana, se convertirá en director de comidas y bebidas. El primero de estos será Ramón Pajares, que primero fue contratado como maître de table del prestigioso restorán a la carta La Parrilla, del hotel Reina Isabel, por la hotelera, filial de la British Airways, HOCASA. Pajares marchó a Canadá… a Reino Unido (Londres), donde fue nombrado presidente de la prestigiosa cadena de hoteles de lujo Grupo Savoy y recibió, de su admiradora Isabel II, la distinción de la Orden del Imperio Británico en 1999. El único español que la ha recibido. Se nos fue en 2024\nEl maître de table pasará, simplemente, a recibir al comensal, sentarlo y tomarle el pedido. Con lo que se perdería gran parte de la responsabilidad de unos profesionales que, como Vatel, se quitaron la vida por involuntarios errores en el servicio. Y perderán las sempiternas rencillas con los chefs; los primeros vestían de gala, se presentaban relucientes, exigían prisa a los cocineros, se comunicaban y hasta socializaban con los comensales, y estos, a su vez, los adoraban porque les solucionaban los caprichos. Los cocineros, mientras tanto, oficiaban en habitáculos insalubres, calurosos, llenos de mugre por el carbón, muchos de ellos se hacían alcohólicos, y los comensales siquiera querían verlos. Y así, las escuelas de hostelería solo matriculan un 3 por cien para maître; las vocaciones son para convertirse en cocineros estrella. Y no pocos «creadores» han inundado el panorama.\nPocos son los maîtres que destacaría. Salvo omisión, Eustaquio del Rías Bajas y Tero del Ribera del Río Miño. Luis Ramos está jubilado y Salvador Torrubias, de Casa Brito, lo estará al final de mes. Por eso, días pasados el Club de Gastrónomos Extrísimo invitó a Ramos y Torrubia a una de sus comidas como agradecimiento; pero Salvador tenía otro compromiso, por lo que un grupo de admiradores nos desplazamos a su restorán y, como siempre, nos dimos un almuerzo espléndido.\nEnsalada de la casa: barroca, fresca, bien aderezada; riñones de lechal a las brasas, que vinieron tras unas barquitas coronadas con Ensaladilla rusa con gambas; un steak de 750 gramos de lomo alto de un magnífico angus y postres varios que se mojaron con el PX Alvear.\nPara el asado Salvador se empeñó en un tinto, un vinazo: Legaris Alcubilla de Avellaneda, 2019, de la D.O. Ribera del Duero, elaborado con un varietal poco conocido, Tinto fina. Y antes de abandonar el local de Visvique le dimos al buenazo de Salvador un caluroso abrazo. Y yo le dije al oído: Benvenutti al club del dolce far niente.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "De Arrakis a la eternidad: Villeneuve cierra el círculo de 'Dune' y redefine la ciencia-ficción",
+   "enlace": "https://www.canarias7.es/pantallas/cine/arrakis-eternidad-villeneuve-cierra-circulo-dune-redefine-20261219004807-ntrc.html",
+   "publicada": "2026-12-19T22:54+00:00",
+   "vista": "2026-12-20T00:50+00:00",
+   "resumen": "Pau Gómez, autor de 'La Mirada Salvaje' sobre el director canadiense, analiza la grandeza y legado de la trilogía que estrena su última entrega: «Es el heredero natural de Spielberg, James Cameron o Ridley Scott»",
+   "texto": "De Arrakis a la eternidad: Villeneuve cierra el círculo de 'Dune' y redefine la ciencia-ficción\nPau Gómez, autor de 'La Mirada Salvaje' sobre el director canadiense, analiza la grandeza y legado de la trilogía que estrena su última entrega: «Es el heredero natural de Spielberg, James Cameron o Ridley Scott»\nJuan Antonio Marrahí\nValencia\nEl viernes fue un día especial para los amantes del cine de ciencia-ficción. Ya se ha estrenado en todo el mundo la tercera entrega ... que cierra la última adaptación cinematográfica del clásico literario de Frank Herbert: 'Dune'. Es la particular visión del director canadiense Denis Villeneuve de lo que Herbert contó en su libro 'El Mesías de Dune', segundo de una larga y muy expandida saga literaria que arrancó en 1965.\nEn esencia, se narra la transformación final del joven Paul Atreides (Timothée Chalamet) en medio de un camino lleno de claroscuros y tensión política planetaria. Un viaje angustioso entre la traición y la venganza, el encuentro y la ruptura, la debilidad y la fortaleza extrema. Todo ello en un universo donde, más allá de aventuras, gusanos gigantes cabalgados y batallas, se aborda el sentido de la violencia, la huella del poder, el fervor y extremismo religioso y hasta la ecología.\nSi alguien en España conoce bien el talento de Villeneuve (alumbrado a lo más alto de Hollywood desde el cine independiente canadiense) es Pau Gómez, valenciano, doctor en cine, profesor y autor de varios libros sobre directores, entre ellos 'Villeneuve: La mirada salvaje' (Domen Editorial, 2021) que analiza su obra desde los inicios hasta 'Dune'.\n«Tenía mis dudas sobre si Villeneuve aceptaría dirigir una tercera película, dado que puede escoger prácticamente el proyecto que quiera, pero que haya decidido concluir la trilogía personalmente da tranquilidad en cuanto a la dimensión visual y narrativa. Si 'Dune 2' ya fue superior a 'Dune 1', 'Dune 3' será la mejor», opina desde su declarado amor por un director que ya se codea con Christopher Nolan en la magia de aunar éxito comercial con sello de autor, realismo máximo y profundidad psicológica.\n'Villeneuve: La mirada salvaje'\n- Dolmen Editorial 2021 Pau Gómez Nacido en Valencia en 1978, es licenciado en Periodismo y doctor en Cine con una tesis sobre la separación familiar en las películas de Steven Spielberg. Ha desarrollado la mayor parte de su trayectoria en la Radio Televisión Valenciana. Además de su libro sobre Villeneuve, ha firmado obras sobre Christopher Nolan, David Fincher, Robert Zemeckis, Ridley Scott o Clint Eastwood.\nEl tiempo dirá si las 'Dune' de Villeneuve logran pasar a la historia de lo fantástico con la grandeza de la trilogía clásica de 'Star Wars' o 'El Señor de los Anillos' de Peter Jackson. «'Dune' envejecerá con la misma distinción«, avanza Gómez. Ambas reformulan 'El viaje del héroe', de Joseph Campbell, trasladadas a mundos fantásticos y guerras épicas. En el caso de 'Dune', además, »salpicada por un toque de tragedia griega que la hace aún más irresistible y destinada a perdurar«.\nPara el experto en séptimo arte, Villeneuve «está redefiniendo la ciencia-ficción con un planteamiento vistoso y épico, pero lleno de conflictos emocionales y arcos dramáticos extraordinarios». 'Arrival' y 'Blade Runner 2049' fueron un excelente presagio y 'Dune' no ha hecho sino confirmarle como el gran referente contemporáneo del género, ahora que Nolan se desmarca hacia el cine histórico«.\nEsto, ahonda, «es algo que Spielberg pasó décadas intentando demostrar hasta que la lógica cayó por su peso. Por suerte, en el cine actual se acepta mucho más la visión artística de una película 'mainstream' y se reconoce como grandes creadores a cineastas cuyas obras arrasan en taquilla. En este sentido, Villeneuve, junto a Nolan, es el rey indiscutible y el heredero natural de Spielberg, James Cameron o Ridley Scott».\nSegún destaca Gómez, «Villeneuve ha conseguido encajar perfectamente un imaginario tan marcado y conocido como el de Herbert en su propia sensibilidad, y eso enlaza con su consideración de autor». 'Dune' habla de «sociedades que se descomponen, de la violencia de los hombres y la resiliencia y capacidad de liderazgo de las mujeres», señas que han definido su cine desde aquellas primeras películas en Canadá en los años 90. «Y llevar a tu terreno un material tan universal tiene muchísimo mérito».\n«Villeneuve hace una representación decadente y violenta del ser humano y la relación entre madres e hijos recorre todo su cine»\n¿Cuál es ese sello personal que el director ha dejado en 'Dune'? ¿Cómo resumir su logro? Gómez destaca «su representación decadente y violenta del ser humano, en especial de los hombres, y esa importancia de las relaciones entre madres e hijos que recorre todo su cine y que es consecuencia directa de su propia crianza entre mujeres». Y no podemos obviar el plano visual. De la trilogía de 'Dune' ya se dice que está entre las películas con la fotografía más bella y cuidada de la historia del cine. Deja un buen puñado de esos fotogramas en los que uno puede deleitarse hasta en 'pause', como sucede con algunas obras de Stanley Kubrick o Terrence Mallick, entre otros.\nEn las dos primera es el trabajo de Greig Fraser el que se nos clava en la retina como director de fotografía. En la tercera, el lujo en el foco lo pone el sueco Linus Sandgren. «Nunca el desierto se había mostrado tan salvaje y grandioso desde 'Lawrence de Arabia', por no hablar de la iluminación y de esa paleta cromática basada en los arcos dramáticos de los personajes», remarca Gómez.\nEn 'Dune', España también deja su legado de la mano de Javier Bardem. Gómez analiza su papel como el carismático líder fremen Stilgar: «Su interpretación fue una de mis favoritas en la segunda película. No esperaba menos de la unión de semejante animal interpretativo y un excelente director de actores como Villeneuve. Stilgar establece una conexión muy interesante con el espectador. Es una víctima del colonialismo, un renegado y un héroe torturado. Además, todos compartimos su fe mesiánica en Paul Atreides. A la hora de conseguir ese vínculo, Bardem es un genio».\n«Stilgar establece una gran conexión con el espectador. Víctima del colonialismo, renegado, héroe torturado... Compartimos su fe en Paul»\nEn cuanto al resto de actores, Gómez destaca a Timothée Chalamet, «aunque en registros como el de 'Marty Supreme' muestra más y mejor toda su valía como actor». También al guatemalteco Oscar Isaac (Duque Leto Atreides) en la primera entrega «y el nervio interpretativo de Zendaya y Austin Butler en la segunda». Además, Rebecca Ferguson «aporta ese misticismo nórdico a todo lo que hace».\nMás allá del reconocimiento de la taquilla y la crítica en su películas, a Villeneuve se le resiste el Oscar. ¿Conseguirá alzarse 'Dune' con la gloria de estatuillas doradas que dejó 'El Retorno del Rey' en la saga de 'El Señor de los Anillos'? El ensayista cinematográfico lo ve «complicado». Es un año «con una competencia muy fuerte y grandes favoritas como 'La Odisea', 'La bola negra' o 'Wild Horse Nine', que es excepcional».\nDel desierto a la licencia para matar\nSegún Gómez, «sería muy curioso que un autor que ha sido capaz de firmar obras maestras como 'Sicario' o 'La llegada', prácticamente ignoradas en los Oscar en su día, se llevara el premio por la trilogía. Eso sí, de darse, sería totalmente merecido, aunque tal vez al estilo de aquel Oscar que le dieron a Scorsese por 'Infiltrados' después de negárselo por 'Taxi Driver' o 'Uno de los nuestros'».\nEn cualquier caso, la saga ya atesora ocho Oscars de Hollywood. 'Dune 1' ganó seis estatuillas en la edición de 2022: fotografía, montaje, banda sonora original, diseño de producción, sonido y efectos visuales. Años después, en 2025, 'Dune 2' se alzó con dos: mejor sonido y mejores efectos visuales. Para los próximos Globos de Oro, 'Dune 3' está nominada a mejor banda sonora, con Hans Zimmer al frente de la partitura.\nEl siguiente paso de Denis Villeneuve le lleva a saltar de las dunas a dar vida al más célebre espía del celuloide: el 007 que toma el relevo a Daniel Craig. «El director definió recientemente a Bond como su particular cohete para huir de Arrakis. Después de cinco películas consecutivas en el género de la ciencia-ficción, no intuyo un regreso a corto o medio plazo». El cinéfilo valenciano ya intuye que Robert Pattinson, quien también tiene su papel en 'Dune 3' será, con Villeneuve, «errático y violento». El actor británico «tiene el carisma y la edad oportuna para el personaje",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Descargue el Especial Museo de Bellas Artes de Gran Canaria",
+   "enlace": "https://www.canarias7.es/cultura/arte/especial-museo-de-bellas-artes-de-gran-canaria-20261220000000-nt.html",
+   "publicada": "2026-12-19T22:47+00:00",
+   "vista": "2026-12-20T00:50+00:00",
+   "resumen": "",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "La empresa canaria que pone la IA al servicio del turismo",
+   "enlace": "https://www.laprovincia.es/canarias/2026/12/20/empresa-canaria-pone-ia-servicio-137679496.html",
+   "publicada": "2026-12-20T00:20+00:00",
+   "vista": "2026-12-20T00:50+00:00",
+   "resumen": "¿Cuántos kilos de pescado debe comprar un hotel para abastecer a sus huéspedes la próxima semana? ¿A qué precio debería ofrecer sus habitaciones a un grupo de turistas que solicita alojamiento dentro de tres meses? ¿Cómo resolver las barreras del idioma entre un recepcionista y un cliente? Para todas estas cuestiones, tan cotidianas en la principal industria de Canarias, la inteligencia artificial (IA) tiene una respuesta. Y es precisamente en las necesidades del motor económico del Archipiélago donde las empresas dedicadas al desarrollo de esta tecnología han encontrado un nicho de mercado en",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Isola, frutos secos que acompañan",
+   "enlace": "https://www.laprovincia.es/canarias/2026/12/20/isola-frutos-secos-acompanan-137679408.html",
+   "publicada": "2026-12-19T23:59+00:00",
+   "vista": "2026-12-20T00:50+00:00",
+   "resumen": "Detrás de cada envase de frutos secos de Isola hay una historia que empieza y termina en Canarias. La Gaviota Alimentación, empresa familiar de capital cien por cien canario y asociada a ASINCA, se ha consolidado como un referente en la distribución y comercialización de productos alimentarios, con una especialización bien definida, la elaboración y el envasado de frutos secos.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "HPS introduce en Gran Canaria una nueva generación de cirugía robótica",
+   "enlace": "https://www.laprovincia.es/gran-canaria/2026/12/20/hps-introduce-gran-canaria-nueva-137675163.html",
+   "publicada": "2026-12-19T23:59+00:00",
+   "vista": "2026-12-20T00:50+00:00",
+   "resumen": "La cirugía traumatológica afronta una nueva etapa marcada por la evolución de la tecnología digital y su integración en los procedimientos quirúrgicos. En este contexto, Hospital Perpetuo Socorro (HPS) da un paso adelante con la incorporación de VELYS, el sistema de cirugía robótica de rodilla desarrollado por Johnson & Johnson MedTech, que convierte al centro en el primero de Gran Canaria en disponer de esta tecnología.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Trece años fortaleciendo a quienes transforman vidas: el compromiso de Fundación DISA",
+   "enlace": "https://www.laprovincia.es/canarias/2026/12/20/trece-anos-fortaleciendo-transforman-vidas-137674951.html",
+   "publicada": "2026-12-19T23:59+00:00",
+   "vista": "2026-12-20T00:50+00:00",
+   "resumen": "Cada día, entidades sociales de toda Canarias trabajan para acompañar a personas con discapacidad, familias en situación de vulnerabilidad, menores en riesgo de exclusión o personas mayores que necesitan apoyo. Son organizaciones que conocen de primera mano las necesidades de cada territorio y que, en muchos casos, se convierten en un soporte fundamental para miles de personas. Sin embargo, para mantener y ampliar esta labor necesitan recursos, estabilidad y capacidad para adaptarse a los nuevos desafíos sociales.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Los Premios Forqué, en imágenes",
+   "enlace": "https://www.laprovincia.es/fotos/cultura/2026/12/19/premios-forque-imagenes-137678955.html",
+   "publicada": "2026-12-19T22:32+00:00",
+   "vista": "2026-12-20T00:50+00:00",
+   "resumen": "Los Forqué, que se celebran en Madrid. arrancan la carrera de premios con 'La bola negra' y 'El ser querido' como favoritas.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "La empresa canaria que pone la IA al servicio del turismo",
+   "enlace": "https://www.eldia.es/canarias/2026/12/20/empresa-canaria-pone-ia-servicio-137679495.html",
+   "publicada": "2026-12-20T00:20+00:00",
+   "vista": "2026-12-20T00:50+00:00",
+   "resumen": "¿Cuántos kilos de pescado debe comprar un hotel para abastecer a sus huéspedes la próxima semana? ¿A qué precio debería ofrecer sus habitaciones a un grupo de turistas que solicita alojamiento dentro de tres meses? ¿Cómo resolver las barreras del idioma entre un recepcionista y un cliente? Para todas estas cuestiones, tan cotidianas en la principal industria de Canarias, la inteligencia artificial (IA) tiene una respuesta. Y es precisamente en las necesidades del motor económico del Archipiélago donde las empresas dedicadas al desarrollo de esta tecnología han encontrado un nicho de mercado en",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Ejercicio de ventaja y resistencia del filial",
+   "enlace": "https://www.eldia.es/deportes-canarias/2026/12/20/ejercicio-ventaja-resistencia-filial-137679538.html",
+   "publicada": "2026-12-20T00:00+00:00",
+   "vista": "2026-12-20T00:50+00:00",
+   "resumen": "El Tenerife C se impuso por la mínima frente al Estrella (1-0). Tras un primer tiempo de dominio alterno y con pocas acciones de peligro, David Páez adelantó al filial al filo del descanso, y los de Rayco García supieron contener al cuadro grancanario durante la segunda mitad para conservar su mínima ventaja hasta el final.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El San Miguel golea y le pisa los talones al líder",
+   "enlace": "https://www.eldia.es/deportes-canarias/2026/12/20/san-miguel-golea-le-pisa-137679535.html",
+   "publicada": "2026-12-20T00:00+00:00",
+   "vista": "2026-12-20T00:50+00:00",
+   "resumen": "El San Miguel, que completó una primera vuelta perfecta con pleno de triunfos como local, sigue al asecho del liderato tras imponerse con facilidad a un Playas de Sotavento que sigue en zona de descenso (4-1). Pese a la clara superioridad amarilla, el cuadro majorero llegó a empatar cerca del descanso, pero el conjunto tinerfeño no tardó en reaccionar y acabó sellando la goleada en un segundo tiempo en el que no dejó de atacar.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El Cuesta Piedra gana un duelo clave para no bajar",
+   "enlace": "https://www.eldia.es/deportes-canarias/2026/12/20/cuesta-piedra-gana-duelo-clave-137679534.html",
+   "publicada": "2026-12-20T00:00+00:00",
+   "vista": "2026-12-20T00:50+00:00",
+   "resumen": "El Santa Cruz Cuesta Piedra logró ayer un valioso triunfo, en el duelo isleño, al vencer por 3-1 Fedes Ascensores La Laguna, por lo que da un gran paso en sus aspiraciones de salvación –saca ahora tres puntos respecto a la zona roja– dentro de la Liga Iberdrola. Todo lo contrario que el conjunto lagunero –que ya había perdido ante las capitalinas por 0-3 en el duelo de la primera vuelta–, que ve como arranca la segunda vuelta en puestos de descenso tras un partido en el que venció en la primera manga por 23-25 (tras remontar un 21-18) para luego venirse abajo, lastrado también por la lesión de",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Trece años fortaleciendo a quienes transforman vidas: el compromiso de Fundación DISA",
+   "enlace": "https://www.eldia.es/canarias/2026/12/20/trece-anos-fortaleciendo-transforman-vidas-137676029.html",
+   "publicada": "2026-12-19T23:59+00:00",
+   "vista": "2026-12-20T00:50+00:00",
+   "resumen": "Cada día, entidades sociales de toda Canarias trabajan para acompañar a personas con discapacidad, familias en situación de vulnerabilidad, menores en riesgo de exclusión o personas mayores que necesitan apoyo. Son organizaciones que conocen de primera mano las necesidades de cada territorio y que, en muchos casos, se convierten en un soporte fundamental para miles de personas. Sin embargo, para mantener y ampliar esta labor necesitan recursos, estabilidad y capacidad para adaptarse a los nuevos desafíos sociales.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Isola, frutos secos que acompañan",
+   "enlace": "https://www.eldia.es/canarias/2026/12/20/isola-frutos-secos-acompanan-137679409.html",
+   "publicada": "2026-12-19T23:59+00:00",
+   "vista": "2026-12-20T00:50+00:00",
+   "resumen": "Detrás de cada envase de frutos secos de Isola hay una historia que empieza y termina en Canarias. La Gaviota Alimentación, empresa familiar de capital cien por cien canario y asociada a ASINCA, se ha consolidado como un referente en la distribución y comercialización de productos alimentarios, con una especialización bien definida, la elaboración y el envasado de frutos secos.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "La mitad del camino, a la vista para el CD Tenerife antes de la pausa navideña",
+   "enlace": "https://www.eldia.es/deportes/cd-tenerife/2026/12/20/mitad-camino-vista-cd-tenerife-137678143.html",
+   "publicada": "2026-12-19T23:59+00:00",
+   "vista": "2026-12-20T00:50+00:00",
+   "resumen": "Con la mirada puesta en el largo plazo y partiendo de la idea de que la prioridad del CD Tenerife es la permanencia en Segunda División, no es una mala señal que el equipo tenga a su alcance la posibilidad de cubrir la mitad del camino con dos jornadas todavía por delante antes del cierre de la primera vuelta de la Hypermotion 26/27 (Las Palmas y Burgos). Porque la cota a alcanzar o a rebasar al final del curso sería la de los 50 puntos (hace un año fueron suficientes 41, hace dos valieron 46, en la 23/24 la salvación estuvo en 49...) y a los blanquiazules se les presenta la oportunidad de pas",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  }
+ ]
+}
