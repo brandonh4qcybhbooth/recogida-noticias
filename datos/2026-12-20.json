@@ -639,6 +639,322 @@
     }
    },
    "noticias_nuevas": 16
+  },
+  {
+   "hora": "2026-12-20T02:52+00:00",
+   "por_fuente": {
+    "Europa Press": 0,
+    "RTP": 0,
+    "Diário de Notícias": 0,
+    "Renascença": 0,
+    "BBC": 0,
+    "Al Jazeera": 2,
+    "DW": 0,
+    "NPR": 0,
+    "Euronews": 0,
+    "Politico Europe": 0,
+    "France 24": 0,
+    "EUobserver": 0,
+    "RTVE": 0,
+    "elDiario.es": 0,
+    "20minutos": 0,
+    "El Confidencial": 2,
+    "The Objective": 0,
+    "SIC Notícias": 0,
+    "CNN Portugal": 0,
+    "Notícias ao Minuto": 0,
+    "Canarias Ahora": 0,
+    "RTVC": 0,
+    "Diario de Avisos": 0,
+    "Canarias7": 0,
+    "La Provincia": 0,
+    "El Día": 0,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "Europa Press",
+     "error": "HTTPError: 403 Client Error: Forbidden!!! for url: https://www.europapress.es/rss/rss.aspx"
+    },
+    {
+     "fuente": "RTP",
+     "error": "ValueError: no se encontraron noticias en la portada"
+    },
+    {
+     "fuente": "Diário de Notícias",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.dn.pt/"
+    },
+    {
+     "fuente": "Renascença",
+     "error": "ReadTimeout: HTTPSConnectionPool(host='rr.pt', port=443): Read timed out. (read timeout=30)"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 22,
+     "repetidas": 20,
+     "antiguas": 2,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T01:15+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 23,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T02:13+00:00"
+    },
+    "DW": {
+     "leidas": 135,
+     "repetidas": 25,
+     "antiguas": 110,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T00:26+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T00:38+00:00"
+    },
+    "Euronews": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T20:53+00:00"
+    },
+    "Politico Europe": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T10:05+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T22:59+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 8,
+     "antiguas": 12,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T15:50+00:00"
+    },
+    "RTVE": {
+     "leidas": 58,
+     "repetidas": 37,
+     "antiguas": 18,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 110,
+     "repetidas": 93,
+     "antiguas": 17,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T20:41+00:00"
+    },
+    "20minutos": {
+     "leidas": 190,
+     "repetidas": 164,
+     "antiguas": 25,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T23:01+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 15,
+     "repetidas": 12,
+     "antiguas": 1,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T02:00+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T23:30+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T20:40+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T01:00+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 636,
+     "antiguas": 64,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T00:13+00:00"
+    },
+    "Canarias Ahora": {
+     "leidas": 88,
+     "repetidas": 36,
+     "antiguas": 52,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T19:12+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 23,
+     "antiguas": 20,
+     "descartadas": 0,
+     "no_noticias": 17,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Diario de Avisos": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T01:20+00:00"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 91,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 9,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T23:41+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 17,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T00:26+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 17,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T00:26+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 58,
+     "repetidas": 12,
+     "antiguas": 46,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 53,
+     "repetidas": 9,
+     "antiguas": 43,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 0,
+     "antiguas": 20,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-16T18:13+00:00"
+    }
+   },
+   "noticias_nuevas": 4
   }
  ],
  "noticias": [
@@ -1324,6 +1640,54 @@
    "vista": "2026-12-20T01:51+00:00",
    "resumen": "Tras haberlo perdido todo por el incendio en un edificio de Toscal Longuera que dejó cuatro víctimas mortales, Isaura Ulloa Sanabria y Carlos García vuelven a empezar de cero con mucha ilusión y un trauma que saben que los acompañará siempre",
    "texto": "En la madrugada del 18 de abril se produjo un incendio en el edificio Rosme II, en Toscal Longuera, en Los Realejos, que dejó cuatro víctimas mortales y obligó a evacuar a cerca de 30 personas que escaparon con lo puesto . La rapidez con la que se propagaron el humo y las llamas dificultó el desalojo en plena madrugada, cuando la mayoría de ellas descansaban. Isaura Ulloa Sanabria y Carlos García son los propietarios de la vivienda número 8, colindante al piso donde se originó el fuego. Ella fue la primera persona en salir del inmueble, con su bebé de siete meses envuelto en una manta y aguantando la respiración, logrando dar la voz de alarma al resto de los vecinos. La pareja vivió durante varios años de alquiler en la casa, que pertenecía a la madre de Isaura. Cuando ambos lograron estabilidad laboral -ella es profesora de Bellas Artes y él, protésico dental-, decidieron comprarla y formar una familia. Poco a poco la fueron poniendo a su gusto, cambiaron el suelo y la cocina y reformaron los baños. En marzo de 2025 firmaron la hipoteca y el 25 de agosto de ese mismo año nació Martín, su primer hijo. La noche del 17 de abril era su primera salida a solas desde el nacimiento del pequeño a quien dejaron a cargo de su abuela materna, junto a su perro, Tokio, para ir al cine. Al terminar la película lo recogieron, cenaron con unos amigos y regresaron a casa cerca de la medianoche. Apenas durmieron unas horas porque sobre las tres de la madrugada, como era habitual, Martín se despertó para comer. Isaura le estaba dando el pecho en la cama cuando escucharon un ruido muy fuerte, como si cayeran bloques o armarios. Al principio no le prestaron atención, pero los golpes se volvieron más frecuentes. Carlos se levantó de inmediato y fue hacia la cocina. Salió a la solana y no vio nada, pero a los pocos segundos se dio cuenta de que todo el techo estaba cubierto de humo. Fue en ese mismo instante cuando tocaron a la puerta y, al abrir, se encontró con el propietario del piso contiguo pidiéndole ayuda porque se le estaba quemando la casa. Sin dudarlo, corrió a avisar a Isaura y le pidió que cogiera a su hijo y lo envolviera en una manta. Ella nunca olvidará las palabras exactas de su pareja esa noche: “Coge al niño, trae una manta, nos vamos”. Salió descalza y en pijama, igual que la mayoría de sus vecinos, porque no tuvieron tiempo para nada. Siguiendo las indicaciones de Carlos, bajó todo lo rápido que pudo, aguantando la respiración, protegiendo a su hijo e intentando no gritar para que no se despertara asustado ni empezara a llorar. Cuando llegaron a la calle, pese a la insistencia de Isaura para que no regresara al interior, al comprobar que ella y el bebé estaban a salvo, Carlos volvió a ayudar a sus vecinos, “personas mayores que estaban muy aturdidas por el humo y a las que, creo, les quedaba poco para perder el conocimiento o sufrir una intoxicación muy grave”, cuenta. Mientras tanto, ella con el niño en brazos, avisaba por el portero a quienes aún dormían y cruzó la calle para tocar el timbre en las viviendas cercanas pidiendo ayuda. Antes de llevar a su hijo a casa de su madre, que vive muy cerca, pidió a una vecina que impidiera a Carlos volver al edificio. Él, siguiendo las indicaciones que los bomberos le daban por teléfono, logró sacar a varias personas y trasladó al resto la recomendación de encerrarse en las habitaciones, colocar toallas mojadas bajo las puertas y esperar el rescate. Martín se quedó durmiendo con su abuela mientras su madre se calzaba, cogía un abrigo y algo de ropa y regresaba al lugar de la tragedia. “A los vecinos que se iban asomando a los balcones les hacíamos señas para que estuvieran tranquilos, que los bomberos estaban llegando”, recuerda Carlos. Permanecieron en la calle hasta pasadas las cinco de la mañana, aunque las llamas no se extinguieron por completo hasta las siete debido al material inflamable acumulado en el inmueble. No saben si los bomberos tardaron mucho. “En ese momento pierdes la percepción del tiempo y piensas que es una eternidad”, coinciden. El dispositivo fue enorme. “Eran montones y para ellos también fue muy complicado. Salían del edificio, se tiraban al suelo, se quitaban las bombonas, se echaban agua, se hidrataban y decían que nunca habían visto tanta cantidad de humo en tan poco espacio, porque se había condensado entre la tercera y la cuarta planta. La calle estaba totalmente bloqueada, con ambulancias, coches de policía y personas en el suelo a quienes intentaban reanimar. No dábamos crédito a que nos estuviera pasando algo así”, confiesa Isaura. Al regresar finalmente a casa de su madre, se quedaron en shock, sentados a la mesa, preguntándose qué iban a hacer. Se acuerda que su hijo se orinó y ahí se dio cuenta que “no tenía siquiera un pañal para cambiarlo”. Tampoco chupas ni mudas de repuesto. “No teníamos nada”, dice conteniendo las lágrimas. Para ella, “lo más impactante fue cuando al día siguiente muchas amistades que también tienen bebés nos trajeron un montón de cosas que habían juntado para Martín”. Lo más duro llegó cuando entraron a la vivienda para comprobar los daños. Según les indicó el arquitecto, era la segunda más afectada del edificio. No pudieron recuperar absolutamente nada. Ropa, zapatos, enseres, juguetes, pañales, la cuna y la trona de Martín, la cama de matrimonio, armarios, electrodomésticos y cuadros estaban calcinados. Les dijeron que recogieran lo imprescindible, pero no sabían qué elegir porque no les quedaba nada. Isaura solo pudo rescatar su móvil, el ordenador, la cartera con el DNI y las llaves. Les costó muchos días conciliar el sueño y ahora, con la vuelta a casa, todos los recuerdos aparecen de golpe. Se han preparado psicológicamente para afrontar el reto de volver a casa tras las llamas y siendo conscientes de que el trauma los acompañará siempre, pero también con la ilusión de empezar de cero. “Estás de noche en tu casa, en tu cama, donde supuestamente estás segura, y cerrar los ojos intentando no pensar en ese momento no es fácil, estás en alerta al más mínimo ruido”, sostiene la joven. El camino no ha sido sencillo. Isaura pidió unos meses sin sueldo para poder ocuparse de la recuperación de la vivienda. Tras la valoración del perito “comenzó la verdadera pesadilla” que resume en gestiones interminables y solicitudes de presupuesto para absolutamente todo -su seguro no incluye reparadores-, desde el techo hasta las paredes. “Cada vez que venían a hacernos un presupuesto nos cobraban un mínimo de 50 euros que teníamos que adelantar de nuestro bolsillo y luego presentar la factura al seguro”, precisa Isaura. Pero lo peor no era el desembolso, sino repetir la misma historia una y otra vez a cada persona que cruzaba la puerta. Hubo días enteros en los que Isaura no dejaba de llorar. “Me despertaba por la mañana y no hacía otra cosa”, se sincera. La casa se reconstruyó casi desde cero, ya que después de vaciarla fue necesario levantar el suelo, picar las paredes, renovar la instalación eléctrica, la cocina y el recibidor, retirarlas cornisas derretidas y lidiar con el hollín que había penetrado hasta en los azulejos del baño. Fueron meses sin tregua aunque la reforma del año anterior agilizó el proceso porque las empresas ya conservaban las medidas. Poco a poco volvieron a amueblar la vivienda y compraron electrodomésticos, ropa y calzado para los tres. Tuvieron que tirar todo lo que les habían regalado para Martín, que ni siquiera llegaron a estrenar, y cajas enteras de pañales. Isaura “se desvivió” por terminar la obra lo antes posible. “Me dije a mí misma: tengo un bebé y no puedo seguir así, quiero mi casa, que además nos la acabábamos de comprar”. En agosto, su cuerpo empezó a pasarle factura. Entre la experiencia vivida, el estrés de las obras y la lactancia, estaba agotada. Comenzó a sufrir fuertes dolores de cabeza y tuvo que acudir al neurólogo, además de mantener la terapia con una psicóloga a la que confía en poder abonarle todas las sesiones pendientes. Regresar al trabajo también significó para ella recuperar parte de la normalidad. Al ser nueva en el centro educativo, no tenía que dar explicaciones ni revivir lo ocurrido, era una forma de desconexión, aunque al mismo tiempo le obligaba a pedir más favores a la familia. Ahora, poco a poco, empieza a compartir su historia con los compañeros de mayor confianza. Fueron dando pasos pequeños. Algunos días acudían al piso a almorzar, otros a guardar ropa en los armarios o a colocar algún detalle para hacerse a la idea de regresar. Un mural pintado por la propia Isaura en la cocina da fe de ello. “Lo hice para soltar tensiones y tener la ilusión de volver. Además, quería que Martín tuviera un espacio para entretenerse mientras cocinamos”, afirma. Martín salió de aquella casa en brazos de su madre, envuelto en una manta, y ocho meses después regresó caminando, de la mano de sus dos progenitores. Para la pareja han sido semanas de sentimientos encontrados. Por un lado, deseaba recuperar su hogar y por otro, sabía que ya no sería el mismo y debía convivir con la angustia de volver al mismo lugar donde ambos se sintieron atrapados. Ayer se instalaron definitivamente, tras pasar el domingo anterior su “primera noche de prueba”. “Lo perdimos todo, pero también lo ganamos todo, porque desde el primer momento tuvimos el apoyo y la solidaridad de nuestras familias y amigos, que se volcaron en ayudarnos para ir reconstruyendo poco a poco nuestro hogar”, asegura la joven. Isaura y Carlos están convencidos que Martín fue su “verdadero salvavidas” para poder escapar del infierno que vivieron. Pese al sueño que les quitó y a aquellas “noches horribles” en las que dormían muy poco porque se despertaba cada tres horas para comer, quizá no seguirían vivos si no fuera por él.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Thousands join Israel’s biggest protest yet against new government",
+   "enlace": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
+   "publicada": "2026-12-20T02:13+00:00",
+   "vista": "2026-12-20T02:52+00:00",
+   "resumen": "Police say 29 officers injured and more than 20 people arrested as demonstrators light bonfires and block a highway.",
+   "texto": "Thousands join Israel’s biggest protest yet against new government\nPolice say 29 officers injured and more than 20 people arrested as demonstrators light bonfires and block a highway.\nThousands of Israelis have gathered in Tel Aviv for the largest protest yet against the government of Prime Minister Gadi Eisenkot since he took office earlier this month, lighting bonfires and blocking a major highway.\nPolice said 29 officers were hurt and more than 20 people were arrested on Saturday, while authorities warned protesters against targeting Palestinian citizens of Israel.\nA historic turnout by Palestinian citizens in the October 27 elections helped remove previous Prime Minister Benjamin Netanyahu, who now leads the opposition and has encouraged the protests.\nNetanyahu has called for nationwide demonstrations to bring down the new government, which he seeks to paint as illegitimate for not having a “Jewish majority” to govern.\nAddressing the crowd by video on Saturday, the former prime minister said: “We will fight in the Knesset, in the streets and everywhere for our identity and our very existence.”\nOn Friday, Netanyahu called on supporters to gather on Tel Aviv’s Kaplan Street – a regular meeting point for protesters.\nEisenkot, meanwhile, has called for calm following recent violence targeting the Palestinian citizen minority, who make up 20 percent of the population.\nProtesters at recent rallies have repeatedly assaulted Arab motorists and passers-by, on occasion trying to pull them out of vehicles while chanting “Death to Arabs!”\nWhile pledging to protect the right to protest, Eisenkot’s national security minister, Yair Golan, said that “there is a clear line between protest and lynching”.\n“Lynching innocent Arab citizens is not protest,” Golan wrote on X on Saturday.\nIn another post, Golan accused Netanyahu of “fueling hatred, violence, and chaos” and said the government “will not let him drag Israel into a civil war just because he cannot come to terms with defeat and losing power”.\nProtest turns violent\nThe AFP news agency estimated Saturday’s crowd at between 7,000 and 8,000 people as the gathering began.\nThe protest spilled onto Tel Aviv’s main highway, which police had closed. Police said hundreds of “rioters” threw stones at officers, set off fireworks and lit bonfires, and officers responded with a water cannon and stun grenades.\nAs smoke billowed and horns blared, officers on horseback and on foot worked to disperse the crowd.\nIsraeli media said nearby train services were suspended as security forces tried to clear people from the tracks. Netanyahu’s Likud party objected to the move, claiming authorities were trying to prevent protesters from reaching the rally site.\nAfter originally saying he would attend in person, Netanyahu addressed the protest by livestream from a nearby location. He encouraged supporters to rally again next Saturday.\nNetanyahu spoke out against violence in the protests but did not single out attacks on Palestinian citizens.\nSome protesters on Saturday shouted, “You don’t build a government with terrorists!”\nOthers were seen trampling a sign bearing the image of Mansour Abbas, leader of the Arab party known by its Hebrew acronym Raam, whose support proved decisive for the new government’s formation.\nAfter being unseated as Israel’s longest-serving prime minister, Netanyahu repeatedly made unfounded claims that Arab-led parties stole the vote.\nHe accuses Eisenkot, a former military chief, of aligning with “terror supporters”. Arab parties supported Eisenkot’s government in the crucial December 10 parliamentary vote of confidence, but they are not members of his governing coalition.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "13 year old Iranian girl invades pitch to hug favourite player",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/20/13-year-old-iranian-girl-invades-pitch-to-hug-favourite-player?traffic_source=rss",
+   "publicada": "2026-12-20T01:41+00:00",
+   "vista": "2026-12-20T02:52+00:00",
+   "resumen": "Crowds have cheered a 13-year-old Iranian girl who ran onto a football pitch to hug her favourite player.",
+   "texto": "13 year old Iranian girl invades pitch to hug favourite player\nNewsFeed\n13 year old Iranian girl invades pitch to hug favourite player\nCrowds have cheered a 13-year-old Iranian girl who ran onto a football pitch to hug her favourite player, Esteghlal’s Albanian winger Jasir Asani. Women fought for more than four decades for the right to attend football matches in Iran and are now allowed entry in a limited capacity.\nPublished On 20 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "El Confidencial",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "La mítica discoteca de Tarragona que abrió hace 57 años: tiene ocho barras e inspiró una película y una serie en Países Bajos",
+   "enlace": "https://www.elconfidencial.com/espana/cataluna/2026-12-20/discoteca-tarragona-57-anos-pelicula-holanda_4487200/",
+   "publicada": "2026-12-20T02:00+00:00",
+   "vista": "2026-12-20T02:52+00:00",
+   "resumen": "Esta emblemática sala de la Costa Dorada ha conquistado a varias generaciones de jóvenes europeos y este año ha ampliado su oferta de ocio con un nuevo espacio gastronómico.",
+   "texto": "Las modas musicales cambian, pero hay locales que consiguen mantener su atractivo generación tras generación. Es el caso de esta mítica discoteca de Tarragona, inaugurada en 1969 , que lleva más de medio siglo siendo un referente del ocio nocturno en la Costa Dorada . Su popularidad entre los jóvenes europeos fue tal que llegó a inspirar una película y una serie de televisión en Países Bajos . Se trata de Flash Back , una de las discotecas más emblemáticas de Salou , que abrió sus puertas el 18 de julio de 1969. Fundada por Vicente Battini y dirigida por su hijo, Hugo Battini , la sala ha sabido reinventarse al ritmo de las nuevas tendencias musicales sin perder sus señas de identidad. Esta capacidad de adaptación le ha permitido mantenerse durante 57 años como uno de los grandes referentes del ocio nocturno de la Costa Dorada . La discoteca con más de 30 años de noches infinitas en Barcelona: de sala de conciertos a escenario de celebración de Joan Laporta por la Liga Marina Velasco La conquista de la Liga por parte del FC Barcelona terminó de madrugada en una de las discotecas más emblemáticas de la noche barcelonesa La discoteca de Salou que conquistó el cine neerlandés El salto de Flash Back a la gran pantalla tiene su origen en 1997, cuando el cineasta neerlandés Johan Nijenhuis veraneaba en Salou. Allí visitaba a su amigo Rens van Ineveld, que trabajaba como relaciones públicas de la discoteca. Sus vivencias y las de su compañera Frida inspiraron el guion de Costa! (2001) , una película que se convirtió en un fenómeno de taquilla en Países Bajos . Como curiosidad, los protagonistas conservaron los nombres de ambos trabajadores. Rebautizada en la ficción como Club Costa, la sala compartió protagonismo con The Empire, un local inspirado en La Cage, otra de las discotecas históricas de Salou . La trama retrataba las vacaciones estivales de los jóvenes europeos y la competencia entre los establecimientos por llenar sus pistas de baile. Ver esta publicación en Instagram Una publicación compartida de Flash Back Salou (@flashbacksalou) El éxito de la película propició su salto a la pequeña pantalla con una serie de televisión homónima que se mantuvo durante cuatro temporadas , entre 2001 y 2005, en la cadena pública neerlandesa BNN. Lejos de caer en el olvido, la historia regresó a los cines en 2022 con la secuela Costa!! y volvió a reinventarse dos años después con Costa!! de serie , una producción que llegó a Netflix en 2024 . El pueblo costero a solo 15 minutos de Tarragona donde se grabó 'Machos Alfa', la serie de los creadores de 'La que se avecina' en Netflix Marina Velasco Este destino turístico se posiciona como un imán para la industria audiovisual gracias a su combinación de playas, una vibrante vida nocturna y la presencia de PortAventura World Ocho barras, tres ambientes y fiestas temáticas Más allá de su vínculo con la gran pantalla, Flash Back dispone de ocho barras, tres ambientes diferenciados, un amplio jardín chill-out y aparcamiento privado con capacidad para 220 vehículos . Su gran novedad de 2026 ha sido la inauguración de Casa Flash , un espacio gastronómico que sustituye al antiguo Flash Bar y combina cocina mediterránea, coctelería y sesiones de DJ. La discoteca, por su parte, alterna los ritmos electrónicos y los éxitos del momento con fiestas temáticas como Wild Monday, Come Together, El Ochentazo o El Noventazo. Situada en el número 7 de la autovía de Tarragona a Salou, abre habitualmente los sábados y las vísperas de festivos de 23:30 a 06:00 horas. Cómo llegar a Flash Back Salou La discoteca se encuentra en el número 7 de la autovía de Tarragona a Salou (C-31B) , a apenas 15 minutos en coche de la capital tarraconense. Desde Barcelona, el trayecto dura aproximadamente una hora y 20 minutos por la AP-7, mientras que desde Lleida se puede llegar en poco más de una hora a través de la AP-2 y la A-27. Desde Girona, el desplazamiento por la AP-7 ronda las dos horas y 20 minutos. Además, el establecimiento dispone de aparcamiento privado , lo que facilita el acceso a quienes opten por desplazarse en vehículo particular.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "El Confidencial",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "El alfarero de Jaén que ha ganado el Premio Nacional de Artesanía: tres generaciones en Úbeda y un lema: \"menos Inteligencia Artificial y más Inteligencia Artesanal\"",
+   "enlace": "https://www.elconfidencial.com/espana/andalucia/2026-12-20/alfarero-ubeda-jaen-premio-nacional-artesania-pablo-tito_4485775/",
+   "publicada": "2026-12-20T02:00+00:00",
+   "vista": "2026-12-20T02:52+00:00",
+   "resumen": "La saga familiar ha mantenido vivo un espacio en el que el barro sigue pasando por el torno y por un horno hispanoárabe de leña, uno de los pocos que continúan en funcionamiento en España",
+   "texto": "En una época en la que la tecnología gana terreno en prácticamente todos los oficios, Pablo Tito reivindica el valor de las manos . El maestro alfarero de Úbeda , cuyo nombre real es Juan Pablo Martínez Sánchez , acaba de recibir el Premio Nacional de Artesanía 2026 , el máximo reconocimiento de estos galardones promovidos por el Ministerio de Industria y Turismo a través de Fundesarte. El jurado ha distinguido su trayectoria profesional y su capacidad para conservar una tradición centenaria sin renunciar a nuevas formas de expresión. El premio, dotado con 7.000 euros, se entregó el 10 de diciembre en el Teatro Principal de Zamora . El reconocimiento tuvo también un marcado carácter familiar . Al recoger el galardón de manos del ministro Jordi Hereu, Pablo Tito invitó a subir al escenario a su padre, Paco Tito, y a su hijo, Tito Martínez , en una imagen que resumía la transmisión del oficio entre generaciones . En su intervención lanzó un mensaje que resume su manera de entender el trabajo: \"Menos Inteligencia Artificial y más Inteligencia Artesanal\" . Una reivindicación de la experiencia, el conocimiento de los materiales y la destreza manual frente a la producción en serie. El refugio de Vicente Vallés en Arjona, Jaén: el pueblo de sus raíces familiares al que volvía durante su infancia S.A. Un horno de más de cinco siglos La historia de este taller de la calle Valencia se remonta a varias generaciones de alfareros . Pablo aprendió el oficio junto a su padre y su abuelo , y hoy trabaja con Paco y con su hijo Tito, que representa el relevo familiar. La saga ha mantenido vivo un espacio en el que el barro sigue pasando por el torno y por un horno hispanoárabe de leña, uno de los pocos que continúan en funcionamiento en España . La familia conserva así una forma de producción que combina el aprendizaje heredado con la experimentación de nuevas piezas y diseños . El horno es uno de los elementos más singulares del Alfar Pablo Tito . Levantado sobre el solar que ocupaba otro de origen andalusí , tiene más de 500 años de antigüedad y permite alcanzar temperaturas cercanas a los 1.000 grados . La cocción, conocida en el oficio como cochura, supera las 24 horas y exige después varios días para que la estructura recupere la temperatura ambiente. En su interior se cuecen piezas de distintos tamaños y acabados, entre ellas algunas de las características cerámicas verdes de Úbeda. El pueblo de Jaén que está entre los más bonitos de España y es parte de un parque natural que es hogar del emblemático lince ibérico Sara Castellanos El taller alberga además el Museo de Alfarería Paco Tito, Memoria de lo Cotidiano , que recorre la evolución de este oficio a través de objetos tradicionales como aceiteras, cazuelas y botijas, junto a esculturas y obras ornamentales de gran formato. Entre sus piezas destacan los enormes platos, los vasos inspirados en la Alhambra y una colección de figuras de Don Quijote . El espacio funciona como una ventana a la historia de la cerámica ubetense y conserva también palabras y expresiones propias del vocabulario de los alfareros, transmitidas durante generaciones. La trayectoria de Pablo Tito no se limita a reproducir modelos antiguos. Junto a su hijo ha desarrollado nuevas creaciones que han llevado el nombre de Úbeda a citas internacionales, como Luz de Andalucía, una reinterpretación del Vaso de la Alhambra reconocida con el Homo Faber Award 2026 en la categoría Press Choice. La ciudad, declarada Patrimonio Mundial por la Unesco junto a Baeza por su legado renacentista , cuenta con una Zona de Interés Artesanal que reúne once talleres de distintas disciplinas, desde la alfarería y la forja hasta la joyería y la espartería . El premio nacional tendrá además continuidad en el municipio: Úbeda será la sede de la próxima edición de estos galardones en 2027 .",
    "texto_estado": "rss"
   }
  ]
