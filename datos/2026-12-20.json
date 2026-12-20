@@ -4814,6 +4814,322 @@
     }
    },
    "noticias_nuevas": 93
+  },
+  {
+   "hora": "2026-12-20T15:59+00:00",
+   "por_fuente": {
+    "Euronews": 0,
+    "Europa Press": 0,
+    "RTP": 0,
+    "Diário de Notícias": 0,
+    "BBC": 0,
+    "Al Jazeera": 7,
+    "DW": 2,
+    "NPR": 1,
+    "Politico Europe": 0,
+    "France 24": 3,
+    "EUobserver": 0,
+    "RTVE": 0,
+    "elDiario.es": 0,
+    "20minutos": 9,
+    "El Confidencial": 0,
+    "The Objective": 2,
+    "SIC Notícias": 1,
+    "CNN Portugal": 5,
+    "Notícias ao Minuto": 9,
+    "Renascença": 7,
+    "Canarias Ahora": 0,
+    "RTVC": 1,
+    "Diario de Avisos": 1,
+    "Canarias7": 1,
+    "La Provincia": 4,
+    "El Día": 4,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "Euronews",
+     "error": "HTTPError: 406 Client Error: Not Acceptable for url: https://www.euronews.com/rss"
+    },
+    {
+     "fuente": "Europa Press",
+     "error": "HTTPError: 403 Client Error: Forbidden!!! for url: https://www.europapress.es/rss/rss.aspx"
+    },
+    {
+     "fuente": "RTP",
+     "error": "ValueError: no se encontraron noticias en la portada"
+    },
+    {
+     "fuente": "Diário de Notícias",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.dn.pt/"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 22,
+     "repetidas": 21,
+     "antiguas": 1,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T15:50+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T15:40+00:00"
+    },
+    "DW": {
+     "leidas": 135,
+     "repetidas": 24,
+     "antiguas": 109,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T15:40+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 9,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T15:23+00:00"
+    },
+    "Politico Europe": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T14:37+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 21,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T15:37+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 9,
+     "antiguas": 11,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T08:44+00:00"
+    },
+    "RTVE": {
+     "leidas": 60,
+     "repetidas": 39,
+     "antiguas": 18,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 103,
+     "repetidas": 89,
+     "antiguas": 14,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T13:38+00:00"
+    },
+    "20minutos": {
+     "leidas": 188,
+     "repetidas": 163,
+     "antiguas": 15,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T15:46+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 15,
+     "repetidas": 10,
+     "antiguas": 5,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T13:43+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T15:44+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 9,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T15:56+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 45,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T15:23+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 490,
+     "repetidas": 481,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T15:57+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 87,
+     "repetidas": 46,
+     "antiguas": 41,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T14:44+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 23,
+     "antiguas": 18,
+     "descartadas": 0,
+     "no_noticias": 18,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Diario de Avisos": {
+     "leidas": 20,
+     "repetidas": 19,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T15:15+00:00"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 95,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 4,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T14:52+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 16,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T15:26+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 16,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T15:40+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 60,
+     "repetidas": 16,
+     "antiguas": 44,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 53,
+     "repetidas": 15,
+     "antiguas": 37,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 1,
+     "antiguas": 19,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T13:23+00:00"
+    }
+   },
+   "noticias_nuevas": 57
   }
  ],
  "noticias": [
@@ -16538,6 +16854,690 @@
    "publicada": "2026-12-20T14:00+00:00",
    "vista": "2026-12-20T15:01+00:00",
    "resumen": "Bruselas no ve casualidades en los incidentes y sabotajes que se van acumulando en suelo europeo. Desde el incendio de una fábrica de armamento en Estonia, a los ataques contra infraestructuras alemanas o los planes frustrados de asesinato en Polonia y Dinamarca, la UE considera que todos forman parte de una \"campaña híbrida persistente y coordinada\" orquestada desde Moscú. Tras centenares de detenciones e identificaciones, los cuerpos policiales europeos han encontrado que detrás de muchos de estos ataques no hay espías, sino ciudadanos corrientes reclutados en internet con la promesa de dine",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "US Senate scraps Trump’s Colombia ambassador pick, stalls Saudi nomination",
+   "enlace": "https://www.aljazeera.com/news/2026/12/20/us-senate-scraps-trumps-colombia-ambassador-pick-stalls-saudi-nomination?traffic_source=rss",
+   "publicada": "2026-12-20T15:40+00:00",
+   "vista": "2026-12-20T15:59+00:00",
+   "resumen": "In its waning days, Republican-controlled Senate lets more than 100 Trump nominations sail through.",
+   "texto": "US Senate scraps Trump’s Colombia ambassador pick, stalls Saudi nomination\nIn its waning days, Republican-controlled Senate lets more than 100 Trump nominations sail through.\nIn one of its final acts under Republican control, the United States Senate confirmed more than 100 of President Donald Trump’s nominees but left several key diplomatic posts unfilled, sidelining Representative Wesley Hunt, Trump’s pick for ambassador to Saudi Arabia, while rejecting his choice for ambassador to Colombia.\nSeven Republican senators broke ranks with Trump early on Sunday to reject Nate Morris’s nomination as US ambassador to Colombia in a 44–54 vote. Meanwhile, the upper chamber left Wesley Hunt’s nomination as ambassador to Saudi Arabia in limbo, with his prospects appearing increasingly bleak under a Democratic-controlled Senate.\nTrump would have to renominate Hunt in January, when the Texas Republican lawmaker could face another confirmation hearing before a Democratic-controlled Senate Foreign Relations Committee. At his November hearing, Hunt faced pointed questions over his past remarks about Islam, including his assertion that the religion mandates the infiltration and eventual takeover of other countries.\nHis nomination comes at a particularly sensitive time for the US mission to Riyadh, following a string of deadly Houthi attacks on the kingdom.\nEarlier this month, the Senate paved the way for a 30-year civilian nuclear cooperation agreement with Riyadh to take effect, despite objections from Democrats.\nSpeaking to reporters during a meeting with Saudi Defence Minister Khalid bin Salman on the sidelines of the G20 summit last week, Trump renewed pressure on Riyadh to join the Abraham Accords.\nMorris, a Kentucky native, drew opposition from within his own party over his scathing attacks on Senate Minority Leader Mitch McConnell during his unsuccessful bid for the Kentucky Senate seat, as well as his comments on the January 6 Capitol riot.\nNorth Carolina’s outgoing Republican Senator Thom Tillis, who led efforts to derail the nomination, questioned Morris’s suitability for diplomatic office, citing his “bad temperament” and “bad judgment”.\nIn a statement following the vote, Morris said he was grateful to Trump despite the outcome, adding that he remained “committed to serving our country”.\nThe US ambassador role to Colombia has remained vacant since Philip S Goldberg’s departure in June 2022.\nAmong the 24 ambassador-level appointments approved by the Senate on Sunday were Trump’s picks for Egypt, Nick Oberheiden; Indonesia, William Grayson; Kuwait, Dino LaVerghetta; Haiti, Austin Holmes; Somalia, Devin Kennington; and Djibouti, Junaid Munir.\nAt Oberheiden’s Senate hearing for the role, he said he is “under no illusion about the difficulty of this assignment” and told the Senate he would work to implement the “president’s comprehensive peace plan for Gaza”.\nThe Senate also confirmed Julia Nesheiwat, the wife of incoming White House press secretary Mike Waltz, as ambassador-at-large for the Arctic.\nSeven of the 21 ambassadors confirmed on Sunday were career diplomats, according to an analysis of Senate confirmation records and data from the American Foreign Service Association.\nIn the early Sunday vote, Trump’s biggest setbacks were the outright rejection of Morris and his pick for the Federal Trade Commission, Christopher Mufarrige. Nominations also stalled for Kari Lake, the embattled former acting chief of the United States Agency for Global Media (USAGM), as ambassador to Jamaica and Doug Mastriano as ambassador to Slovakia.\nJust weeks ago, the US Government Accountability Office found that USAGM under Lake had violated the law by cutting staff in 2025 without Senate approval.\nThe upper chamber did, however, confirm former Fox News contributor Nicole Saphier as surgeon general, Trump’s third pick for the post, along with Brian Johnson, to head the Consumer Financial Protection Bureau and Joseph Weirsky to lead the National Counterterrorism Center.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "England beat South Africa by 218 runs in first Test to take 1-0 series lead",
+   "enlace": "https://www.aljazeera.com/sports/2026/12/20/england-south-africa-first-test-win-218-runs-gus-atkinson-ollie-robinson?traffic_source=rss",
+   "publicada": "2026-12-20T15:38+00:00",
+   "vista": "2026-12-20T15:59+00:00",
+   "resumen": "Gus Atkinson takes ⁠⁠4-51 as ⁠⁠England claim a convincing 218-run win over South Africa ⁠⁠on day four of ​the first Test.",
+   "texto": "England beat South Africa by 218 runs in first Test to take 1-0 series lead\nGus Atkinson takes 4-51 as England claim a convincing 218-run win over South Africa on day four of the first Test.\nEngland overcame stubborn resistance from hosts South Africa and won the first Test by 218 runs on the fourth day at the Wanderers Stadium on Sunday.\nSouth Africa were bowled out for 332, with Gus Atkinson and Ollie Robinson wrapping up the innings with the second new ball.\nAtkinson took four for 51, and Robinson claimed three for 69 as England went one up in the three-match series.\nThe last five wickets fell for 30 runs after South African captain Temba Bavuma was dismissed for 81, one ball before the tea break.\nThe floodlights were on, and storm clouds were gathering over the Wanderers when Bavuma was the sixth batsman out after getting a faint edge to a lifting delivery from Atkinson.\nBavuma was given not out by umpire Kumar Dharmasena, but an England review revealed the ball had brushed Bavuma’s bat. As the players left the field, the covers were brought onto the pitch and play was delayed for 45 minutes after tea because of the threat of lightning.\nBut the storm passed, and England were able to take the remaining four wickets in bright sunshine.\nBavuma, who started batting on Saturday evening, had batted for 269 minutes and faced 161 balls as South Africa sought to salvage some pride after being outplayed in the first innings.\nEngland’s bowlers were only able to take four wickets before tea after South Africa resumed on 160 for two.\nMarques Ackerman, who hit an 87-ball century on Saturday, took his overnight score of 108 to 124. Although he hit sixes off Atkinson and Robinson, he showed signs of frustration against some tight bowling and was out leg before wicket to a Robinson yorker, as he moved across his stumps and tried to whip the ball to leg.\nAlthough Wiaan Mulder was out for six, Bavuma found solid partners in Ryan Rickelton (31) and Lhuan-dre Pretorius, who batted despite a broken right thumb and made 24.\nEngland take a 1-0 lead in the series, which resumes at Centurion on Saturday and wraps up with the third fixture in ‌‌Cape ‌‌Town from January 3.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Cuba warns against US invasion: Will Trump topple its communist government?",
+   "enlace": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss",
+   "publicada": "2026-12-20T15:29+00:00",
+   "vista": "2026-12-20T15:59+00:00",
+   "resumen": "Cuban President Diaz-Canel says invaders will face ‘hell on earth’ as reports of potential US military action circulate.",
+   "texto": "Cuba warns against US invasion: Will Trump topple its communist government?\nCuban President Diaz-Canel says invaders will face ‘hell on earth’ as reports of potential US military action circulate.\nCuban President Miguel Diaz-Canel has warned that his country is ready should it be attacked, as the United States continues to ramp up its pressure campaign on the Caribbean island.\nThe warning comes as President Donald Trump has alluded to something “very positive and dramatic” in store for Cuba amid reports of increased US military presence in the region.\nWhat has the Cuban president said?\nDiaz-Canel said on Saturday that Havana had prepared a “theatre of operations” so that if it is attacked, it will become “hell on earth for any invader”.\nSpeaking during a parliamentary session, he said he did not want a military confrontation with the US and was “genuinely willing to seek solutions to some of our differences through serious and responsible dialogue”.\nEarlier this week, Cuba accused the US of intensifying its surveillance operations around the island. General Roberto Legra Sotolongo, the first deputy minister of the Revolutionary Armed Forces, said the country had revised its emergency plans in anticipation of possible US air strikes.\nCuba has also reinforced its territorial defences, increased training of reservists and militias and reviewed relocation plans for civilians near potential military targets.\nHas Trump threatened to topple the communist government in Cuba?\nTrump said he “did not want to discuss it” when a reporter asked him about a potential operation to topple the Cuban government on Friday.\nNoting that “a lot of things” were happening around the world that he thought would be positive for the US, he said, “I don’t want to keep talking about toppling a regime or anybody else right now, but there are some that are going to topple.”\n“They’re not going to have a choice,” he added. “You’ll be seeing the results as opposed to talk.”\nTrump went on to say that “something very dramatic and positive” would happen in Cuba in the next two years, and that “it may go faster than that”.\nIncoming White House Press Secretary Mike Waltz told CBS News that military action was not the only option the US was considering against Cuba. He pointed to former Cuban President Raul Castro being indicted by the US earlier this year, and, referencing former Venezuelan President Nicolas Maduro’s abduction from Caracas in January, said, “We’re completely within international norms. We’re enacting American laws.”\nHe added that “if the president decides to do that, the Cuban people will be far better for it”.\nMeanwhile, US Representative Carlos Gimenez of Florida, a Cuban-American, posted on X that “Cuba is next!”\nHas the Trump administration offered exile to Cuban President Miguel Diaz-Canel?\nThe Trump administration is reportedly pressuring Cuba’s leaders to go into exile in Turkiye or risk military intervention. The New York Times reported earlier this month that as many as six Cuban officials, including Diaz-Canel, former President Raul Castro and Castro’s grandson Raul Guillermo Rodriguez Castro, who has acted as an intermediary between the US and the Castro family, were being offered exile.\nCuba’s Deputy Foreign Minister Carlos Fernandez de Cossio dismissed the report as false.\nThe Wall Street Journal reported this week that the US is set to send Marine units to Cuba’s Guantanamo Bay, where it leases a naval base, for a military exercise in the next few weeks.\nWhat measures has Trump taken against Cuba since taking office in 2025?\nTrump has ramped up the US’s long-running pressure campaign on Cuba this year.\nAfter abducting Maduro in January, the US blocked Venezuelan fuel shipments to Cuba, which had been an essential lifeline for the island, claiming that Cuba was an “extraordinary threat” to US national security. It also threatened economic penalties for any other country that supplied Cuba with fuel.\nThe country has suffered countrywide blackouts as a result, with the healthcare system facing a crisis as a lack of electricity disrupts hospital operations.\nThe US has also introduced additional sanctions on Cuba, further choking its economy and affecting its tourism industry. The most recent were announced by the State Department on Friday. They targeted five individuals and 11 entities in Cuba’s energy, financial and manufacturing sectors. The State Department said the sanctions would “further the Trump Administration’s comprehensive push to end the Cuban regime’s malign activities”.\nCuba’s government said on Friday that gross domestic product (GDP) was set to shrink by 12 percent this year, with the economy on the brink of collapse. Life expectancy has dropped for the first time in 75 years, and the infant mortality rate has doubled.\n“After a year of cruel economic warfare to starve the Cuban people into submission, the US is escalating the threat of military operations to force the Cuban leadership to capitulate,” Peter Kornbluh, director of the Cuba Documentation Project at the National Security Archive in Washington, DC, told Al Jazeera.\nHe added that “the resultant death and destruction could be considerable”.\nWhat is the history of tense US-Cuba ties?\nThe US occupied Cuba several times for several years between 1898 and 1922. In 1959, Fidel Castro overthrew the US-backed government of Fulgencio Batista, and Washington responded with economic restrictions and then severed diplomatic relations. It placed a trade embargo on Cuba in the 1960s, which remains in place.\nIn 1961, the CIA backed the unsuccessful Bay of Pigs invasion of Cuba. This was followed by the Cuban Missile Crisis of 1962, which came amid several US plots to assassinate Castro.\nIn 2015, then-President Barack Obama restored diplomatic relations with Cuba. Trump rolled back many of the policies on Cuba enacted under the Obama administration, though a US embassy is still open in Havana.\nIs Secretary of State Marco Rubio spearheading the campaign against Cuba?\nSecretary of State Marco Rubio has long been focused on Cuba, and has been described as the architect of Trump’s Cuba policy.\nThe son of Cuban immigrants, he has made Cuba a pillar of his political identity. In his 2012 memoir, An American Son, he recalled telling his grandfather he would one day overthrow Fidel Castro and free Cuba.\nIn the wake of Maduro being taken to the US in January, Rubio stated, “If I lived in Havana and I was in the government, I’d be concerned at least a little bit.”\nThe secretary of state is said to favour sustained pressure on Cuba over military action, due to the risk of destabilising the island and diverting the US from its other areas of focus.\nWhat has been the US approach towards its neighbours under Trump?\nThe US has long employed a policy of maintaining Western Hemisphere dominance, known as the Monroe Doctrine. The Trump administration is pursuing its “rights” to hemispheric dominance through the so-called Donroe Doctrine, or Trump’s Corollary, which sees it applying military, economic or diplomatic leverage on neighbouring countries.\nIn January, the US abducted Maduro from Caracas. It also began conducting military strikes on boats in the Caribbean Sea and Pacific Ocean last year, which have killed more than 200 people in what it says are operations targeting drug trafficking.\nKornbluh said that as the first anniversary of the abduction of Maduro approaches, “President Trump has targeted Cuba as the next victim of his … openly imperialist Donroe Doctrine”.\nThe Trump administration has allied itself with the right-wing governments of Argentina’s President Javier Milei, Colombian President Abelardo de la Espriella, El Salvador’s President Nayib Bukele, Ecuadorian President Daniel Noboa and Peruvian President Keiko Fujimori.\nThe US has increased its military presence in Latin America, deploying several hundred troops there in recent months.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Trump’s Iran dilemma: Is ‘no war, no peace’ working?",
+   "enlace": "https://www.aljazeera.com/video/the-bottom-line/2026/12/20/trumps-iran-dilemma-is-no-war-no-peace-working?traffic_source=rss",
+   "publicada": "2026-12-20T15:16+00:00",
+   "vista": "2026-12-20T15:59+00:00",
+   "resumen": "Analyst Vali Nasr argues that Trump cannot sign a deal with Iran because it would be 'politically costly' at home.",
+   "texto": "The Bottom Line\nTrump’s Iran dilemma: Is ‘no war, no peace’ working?\nAnalyst Vali Nasr argues that Trump can’t sign a deal with Iran because it ‘would be politically costly to him at home.’\nUnited States President Donald Trump knows the Iran war is roiling the global economy but has no way out, argues Johns Hopkins University Professor Vali Nasr.\nNasr tells host Steve Clemons that resuming all-out war would do “a lot of damage” but not achieve Washington’s strategic goals, especially control of Hormuz. And Trump does not like the idea of signing a deal with Iran because Iran’s demands would be “politically costly” domestically.\nBut Trump’s overriding concern is not to go down in history as a loser, “so we basically have to guess what goes on in his head,” Nasr says.\nPublished On 20 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Rohingya ‘held for ransom’ on uninhabited Thai island",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/20/rohingya-held-for-ransom-on-uninhabited-thai-island?traffic_source=rss",
+   "publicada": "2026-12-20T15:03+00:00",
+   "vista": "2026-12-20T15:59+00:00",
+   "resumen": "Over 100 people from Bangladesh, Myanmar, and ethnic Rohingya, have been found on an uninhabited island in Thailand.",
+   "texto": "Rohingya ‘held for ransom’ on uninhabited Thai island\nNewsFeed\nRohingya ‘held for ransom’ on uninhabited Thai island\nMore than 100 people from Bangladesh and Myanmar, including ethnic Rohingya, have been found on an uninhabited island near Thailand’s tourist hotspot of Krabi. Authorities believe they were being held for ransom and have launched an investigation into human trafficking.\nPublished On 20 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Explosion near Tehran kills two in suspected assassination",
+   "enlace": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination?traffic_source=rss",
+   "publicada": "2026-12-20T14:58+00:00",
+   "vista": "2026-12-20T15:59+00:00",
+   "resumen": "Iran's judiciary orders an inquiry into the blast that killed 'senior expert' and his driver.",
+   "texto": "Explosion near Tehran kills two in suspected assassination\nIran’s judiciary orders an inquiry into the blast that killed ‘senior expert’ and his driver.\nA vehicle has exploded near Iran’s capital, killing two people in what Iranian media have described as a targeted assassination amid the country’s ongoing war with the United States and Israel.\nThe blast on Sunday in Safadasht, 65km (28 miles) west of Tehran, killed a “senior expert” with a “knowledge-based company” as well as the man’s driver, the semi-official Tasnim news agency reported. No further details were reported.\nThe incident comes months after a series of assassinations of Iranian scientists and technical experts during the war that Tehran has blamed on Israel.\nIran’s semi-official Fars news agency identified one of those killed as the manager of a private company engaged in specialised technical work.\nIt reported that a fire triggered by the explosion had spread to another vehicle nearby.\nTasnim cited unnamed sources familiar with the incident as saying the specialist had been deliberately targeted.\nNeither outlet identified the man or disclosed the nature of the company’s work.\nIranian judicial authorities have ordered an investigation, according to Mizan, the judiciary’s news outlet, which reported that technical teams were examining the scene.\nThere has been no official confirmation that the explosion was an assassination, and no indication from the reports of who might be responsible.\nSeveral Iranian scientists and experts were killed in attacks between 2010 and 2020, including people associated with the country’s nuclear programme, according to the Reuters news agency.\nThe explosion comes nearly 10 months into the Iran war, which began in late February. Military tensions between the US and Iran have persisted in the Strait of Hormuz, a strategically important waterway separating Iran from several Arab countries, and other maritime corridors in the Gulf.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Nine Months of Lies",
+   "enlace": "https://www.aljazeera.com/video/people-power/2026/12/20/nine-months-of-lies?traffic_source=rss",
+   "publicada": "2026-12-20T14:51+00:00",
+   "vista": "2026-12-20T15:59+00:00",
+   "resumen": "Women exploited and parents defrauded. We investigate Georgia’s surrogacy Wild West.",
+   "texto": "People & Power\nNine Months of Lies\nWomen exploited and parents defrauded. We investigate Georgia’s surrogacy Wild West.\nOn December 10, 2026, Georgia’s parliament voted to ban all surrogacy. But for years, it was one of only a handful of countries where commercial surrogacy was legal. Tbilisi has been a hub for a profitable and unregulated business built on the hopes of would-be parents and the financial desperation of women.\nKinderly, a surrogacy agency, used social media to recruit young women from Russia and Central Asia, promising $16,000–20,000 for the delivery of a healthy baby, and living expenses throughout the pregnancy. But the reality was very different. Women were left unpaid, without proper medical care and, in some cases, evicted from their accommodation.\nThousands of kilometres away, Chinese clients had paid between $50,000 and $200,000 for exclusive VIP surrogacy programmes. When Kinderly collapsed, their embryos and unborn babies were left in limbo.\nAs the business unravelled, it left a trail of financial deception and human exploitation, exposing the consequences of a high-stakes industry where accountability is nowhere to be found.",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "DW",
+   "bloque": "Internacional / Europa",
+   "bloque_principal": "Internacional",
+   "titulo": "Lebanon: Hezbollah stages large anti-government protest in Beirut",
+   "enlace": "https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf",
+   "publicada": "2026-12-20T15:40+00:00",
+   "vista": "2026-12-20T15:59+00:00",
+   "resumen": "The Iran-backed group is resisting government moves to disarm it. Two people were reportedly killed and several were injured after gunfire at the end of the rally.",
+   "texto": "Lebanon: Hezbollah stages large anti-government protest in Beirut\nDecember 20, 2026\nTens of thousands of Hezbollah supporters on Sunday protested inLebanon's capital, Beirut against government efforts to disarm the Iran-backed militia.\nThe Reuters news agency reported that two people were killed and several wounded in gunfire following the rally, citing security sources.\nA suspect has been arrested, the military said on X.\nLebanon's government is trying to disarm the group as Hezbollah supporters hold near-daily protests over government efforts to seize its weapons stash.\nHezbollah chief declares 'no limits and no ceiling' to action\nThe AFP news agency reported that some 200,000 Hezbollah supporters flooded the streets of central Beirut where they waved yellow flags and burned a US flag and trampled on an Israeli one.\n\"There are no limits and no ceiling to our action until the objectives are achieved and this aggressive political course is halted, and this destructive and divisive course for Lebanon is stopped,\" said Hezbollah chief Naim Qassem in a speech broadcast on a large screen in front of protesters.\nQassem emphasized that the protest movement would remain \"peaceful\" and called on security forces to refrain from using force against his supporters.\nSeveral countries have designated Hezbollah a terrorist organization. The European Union classified its armed wing as a terrorist group in 2013, a decision that was considered controversial because of the role Hezbollah has played in successive Lebanese governments since 1992.\nGovernment's efforts to disarm Hezbollah\nDisarming the group is a key element of a ceasefire agreement with Israel and the government is facing pressure to disarm the group.\nOn October 5, authorities seized explosives that were being smuggled from eastern Lebanon to the Beirut area. Hezbollah said the explosives were intended for the fight against Israel, which it has fought in two recent wars and whose forces currently control swathes of southern Lebanon\nAt the start of December, the government announced plans to prosecute 13 Hezbollah members.\nQassem has portrayed the standoff as an existential threat to Hezbollah and has accused Lebanon's government of acquiescing to US and Israeli demands to disarm it.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "DW",
+   "bloque": "Internacional / Europa",
+   "bloque_principal": "Internacional",
+   "titulo": "Israel: Eisenkot 'won't surrender' after violent far-right protests",
+   "enlace": "https://www.dw.com/en/israel-eisenkot-won-t-surrender-after-violent-far-right-protests/a-80267265?maca=en-rss-en-all-1573-rdf",
+   "publicada": "2026-12-20T15:15+00:00",
+   "vista": "2026-12-20T15:59+00:00",
+   "resumen": "Thousands of supporters of former Prime Minister Benjamin Netanyahu took to the streets of Tel Aviv, demanding the removal of current PM Gadi Eisenkot. The new PM says he \"will not surrender\" to violence.",
+   "texto": "Israel: Eisenkot 'won't surrender' after violent far-right protests\nDecember 20, 2026\nIsraeli Prime Minister Gadi Eisenkot on Sunday said he \"will not surrender\" to protesters calling for him to step down.\nAddressing his Cabinet, Eisenkot condemned the violence in Tel Aviv on Saturday night, when thousands of supporters of former Prime Minister Benjamin Netanyahu and his far-right allies protested against Israel's new government.\nEisenkot called on Netanyahu and other opposition members to \"act responsibly\" after the rallies turned violent, leaving 43 police officers injured and leading to 45 arrests.\nThe Times of Israel described it as the largest and most violent protest against Eisenkot's government, which quickly escalated into a riot.\nThe protesters demanded the removal of Eisenkot's government, which relies on parliamentary support from parties representing Israel's Arab minority. Some protesters chanted \"Death to Arabs,\" according to reports.\nSecurity Minister Yair Golan blamed the violence squarely on the former prime minister.\n\"Netanyahu incites hatred against Israeli police officers and puts their lives in danger. The police are not the enemy of the people... they are the people,\" Golan said, adding that Netanyahu \"should be ashamed. I hold him personally responsible for the consequences of his inciting hatred.\"\nProtesters attack police\nPolice said \"hundreds of rioters\" were on the Ayalon Highway, \"throwing rocks at officers, firing pyrotechnic devices and setting fires\" along the freeway, which was closed for several hours before reopening on Sunday.\nAuthorities deployed water cannons to disperse the crowds.\nSimilar protests were held in other cities with arrests reported from Jerusalem, Eilat and Herzliya, where several teenagers were detained for allegedly assaulting an Arab bus driver, the Times of Israel reported.\nEisenkot called for calm saying that \"attacking citizens, striking and injuring them, whether they are Jews or Arabs, is totally unacceptable.\"\nNetanyahu says Eisenkot's government lacks legitimacy\nThe nationwide demonstrations were called by Netanyahu, who accused Eisenkot's government of lacking legitimacy because it relied on Arab lawmakers.\n\"We need a solid Jewish majority. They formed a government without a Jewish majority and without a Zionist majority. This is a government that projects weakness abroad,\" he said.\n\"We will fight in the Knesset, in the streets, and everywhere for our identity and our very existence,\" Netanyahu said to the crowd by video.\nHe urged supporters to continue protesting until the government \"of lies, deceit, and broken trust\" was brought down, while also calling on demonstrators to respect the law and refrain from violence.\nGolan denounces 'lynchings of innocent Arab citizens'\nOn Saturday, demonstrators prevented Knesset Speaker Matan Kahana from leaving a building where he was staying. Eisenkot labelled it a \"serious incident.\"\nRight-wing protesters also gathered outside the home of Mansour Abbas, a leader of one of the major Arab parties, Raam.\nYair Golan, the new minister for internal security, urged protesters to refrain from violence. \"Lynchings of innocent Arab citizens are not protest,\" Golan said.\nIsrael's Arab minority make up 20% of the population.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "NPR",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Senate burns the midnight oil in last gasp of 119th Congress",
+   "enlace": "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress",
+   "publicada": "2026-12-20T15:23+00:00",
+   "vista": "2026-12-20T15:59+00:00",
+   "resumen": "The Senate wrapped up work for the year in the early hours of Sunday morning. They approved a federal overhaul for college sports but did not pass an annual defense bill.",
+   "texto": "Senate burns the midnight oil in last gasp of 119th Congress\nSenators worked all through Saturday night to finish a slate of priorities from confirming President Trump's nominees to reauthorizing a foreign surveillance measure, a practical punctuation to an often chaotic 119th Congress.\nThe Senate confirmed more than 100 of the president's executive branch nominees, including U.S. marshals, attorneys and ambassadors. The group did not include several more controversial nominees.\nThat brings the total of Trump nominees confirmed by the GOP-controlled chamber to over 700. This was a major priority for Republicans as they eyed the Jan. 3 start to the new Congress, when they'll hand over control to Democrats.\nThe Senate created new rules last year to make it easier to confirm groups of nonjudicial nominations, paving the way for the high number of confirmations. Those rules enable senators to advance groups of nominees with a simple majority vote.\nDespite a productive overnight session, the Senate did not advance the annual defense reauthorization bill, considered a must-pass bipartisan bill. The National Defense Authorization Act had a 65 year streak of passage, but became stuck this year largely over an impasse over funding restrictions on the Iran war.\nSenators passed a bill to overhaul college sports, sending that measure to President Trump for his signature. They also approved a six-month extension of a foreign surveillance bill.\nThat measure, Section 702 of the Foreign Intelligence Surveillance Act, was approved by the House last week. The 2008 law enables the federal government to execute surveillance of people outside of the United States for intelligence gathering purposes. The bill Congress passed extends Section 702 until mid-June of 2027.\n\"Although I am disappointed this short-term FISA Section 702 reauthorization does not include all the reforms we proposed in the Senate, this law is still a vital tool for keeping Americans safe in an increasingly dangerous world,\" said Sen. Chris Coons, D-Del, who is expected to be the next chair of the Senate Foreign Relations Committee. \"This brief reauthorization will give us the time to put forward a new bill with real reforms that will pass next Congress, while still protecting American security today.\"\nThe Senate also unanimously approved a rules change that will prohibit sexual relations between senators and staff. The effort was led by Republican Sen. Katie Britt of Alabama and Democratic Sen. Adam Schiff of California.\n\"Most Americans would be surprised to learn that today, nothing in the Senate rules stops a senator from dating staff, interns or other Senate employees,\" said Britt on the Senate floor. \"Our resolution is simple: Senators should not have sexual relationships with any senate employee — period.\"\nSeveral House members admitted to sexual or inappropriate relationships with staff this congress.\n\"This unanimous approval of our long overdue bipartisan rules change is proof that, even slowly, the Senate is willing to bring our rules into the modern era to better prevent predatory and inappropriate conduct in our chamber,\" said Schiff in a statement.\nThe House of Representatives will return to Washington for votes on Monday to take up Senate-passed bills.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "France 24",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Shots fired at Hezbollah supporters in Beirut, at least 1 killed",
+   "enlace": "https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed",
+   "publicada": "2026-12-20T15:37+00:00",
+   "vista": "2026-12-20T15:59+00:00",
+   "resumen": "Shots fired at Hezbollah supporters returning from a mass protest against Lebanon's authorities in Beirut killed at least one person on Sunday.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed"
+  },
+  {
+   "fuente": "France 24",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "France holds teens on terror charges over suspected plot against hard-left",
+   "enlace": "https://www.france24.com/en/france-holds-teens-on-terror-charges-over-suspected-plot-against-hard-left",
+   "publicada": "2026-12-20T15:35+00:00",
+   "vista": "2026-12-20T15:59+00:00",
+   "resumen": "French prosecutors have charged two teenagers with terror offences over a suspected plot to attack targets including the headquarters of the hard-left France Unbowed (LFI) party, a judicial source said on Sunday.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/france-holds-teens-on-terror-charges-over-suspected-plot-against-hard-left"
+  },
+  {
+   "fuente": "France 24",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Ukraine stages new attack on Crimea bridge ahead of end-of-year ceasefires",
+   "enlace": "https://www.france24.com/en/europe/20261220-ukraine-stages-new-attack-on-crimea-bridge",
+   "publicada": "2026-12-20T10:45+00:00",
+   "vista": "2026-12-20T15:59+00:00",
+   "resumen": "Kyiv struck the landmark bridge linking Russia to annexed Crimea for the second time in three days with over 200 drones and missiles, halting traffic.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/europe/20261220-ukraine-stages-new-attack-on-crimea-bridge"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Expertos aventuran un 2027 al límite por el volumen de ciberataques potenciados por IA: \"Va a ser un año muy duro\"",
+   "enlace": "https://www.20minutos.es/tecnologia/actualidad/expertos-aventuran-un-2027-limite-por-volumen-ciberataques-potenciados-por-ia-va-ser-un-ano-muy-duro_7075862_0.html",
+   "publicada": "2026-12-20T15:10+00:00",
+   "vista": "2026-12-20T15:59+00:00",
+   "resumen": "Las empresas de ciberseguridad están detectando un aumento drástico de incidentes debido a la irrupción de sistemas de IA capaces de dirigir ataques de forma autónoma.",
+   "texto": "En las últimas semanas, los incidentes de ciberseguridad se han multiplicado en empresas y organismos de España y el resto del mundo. Esta oleada de ciberataques potenciados por la inteligencia artificial son solo la antesala de lo que llegará a partir de 2027 y que están dejando a las empresas de ciberseguridad \"al límite de su capacidad\", advierten los expertos. \" Va a ser un año muy duro \", ha señalado Cynthia Kaiser, exfuncionaria de alto rango en la división cibernética del FBI en declaraciones al diario The Guardian . Kaiser es actualmente ejecutiva de Halcyon , una empresa de ciberseguridad estadounidense especializada en ataques de ransomware , una modalidad de ciberataque en el que un programa malicioso ( malware ) secuestra tus archivos, bloquea dispositivos o roba datos confidenciales y exige un rescate a cambio de devolver el acceso o no hacer pública la información. Esta experta advierte de que la situación para las empresas y organismos públicos, que antes no invertían tanto en seguridad bajo la premisa de que probablemente no sufrirían un ataque, ha cambiado de un tiempo a esta parte de forma radical: \"Ahora, todo el mundo es un objetivo \". Las empresas de ciberseguridad están detectando un aumento drástico de incidentes debido a la irrupción de sistemas de IA capaces de dirigir ataques de forma autónoma. Una de estas herramientas empleadas es Artex , un marco de código abierto que ejecuta tareas sin intervención humana y está causando estragos en numerosas organizaciones. El equipo de ciberseguridad de las instituciones europeas (CERT-EU) recoge un informe de la empresa CrowdStrike sobre una campaña con Artex contra unas 290 organizaciones en casi 60 países y territorios . \"Ha aumentado la disponibilidad de atacantes capaces de causar un gran impacto y ha reducido el umbral de acceso\", explica Nate Drier, un 'hacker ético' de la empresa de ciberseguridad Sophos. Drier compara esta situación \"como si alguien que siempre quiso jugar al baloncesto, pero carecía de las aptitudes físicas para ser profesional, de repente contara con un exoesqueleto que le permitiera saltar, hacer mates, correr y lanzar el balón con una precisión perfecta\". Esta semana, la oficina de ciberseguridad de la UE ha advertido de que los ataques ejecutados por IA seguirán aumentando muy probablemente en las próximas semanas tras observar por primera vez entre las entidades a las que da servicio a atacantes que usan la IA no como asistente, sino como medio para ejecutar el ataque , algo que califica de \"cambio fundamental\". \"La ciberseguridad ya no es un asunto de tecnologías de la información; es un riesgo para la continuidad del negocio \", avisan desde el equipo de respuesta a emergencias informáticas de las instituciones, órganos, oficinas y agencias de la UE. A lo largo de la última semana han sido cada vez más las empresas e instituciones españolas que han afirmado haber sido víctimas de estos incidentes, entre ellas Renfe , Red.es , Aena, la Agencia Tributaria , Indra, Booking o GLS . En el Reino Unido, la Oficina del Comisionado de Información ha detectado que el país está sufriendo más de 100 ciberataques por semana impulsados por el avance de la IA, entre ellos uno que ha afectado recientemente al Ministerio de Trabajo y Pensiones. En Australia, la oleada de ciberataques ha tenido como objetivos el banco National Australia Bank (NAB) o la principal cadena de supermercados del país, Woolworths, ciberatacada dos veces en cuatro días y obligada a paralizar sus servicios online hasta el próximo año. \"No es una cuestión de hace muchos meses, en el último mes, dos meses, el numero de incidentes de ciberseguridad, de ciberataques, ha explotado en el mundo entero \", expuso esta semana el ministro de Presidencia de Portugal, António Leitão Amaro, en una rueda de prensa donde reconocía que este era un problema \"serio\" que también afectaba a Portugal. Por otra parte, los expertos también advierten sobre el agotamiento en el sector de la ciberseguridad , donde los profesionales llegan a trabajar semanas consecutivas sin un solo día de descanso. \"Es posible trabajar jornadas de 18 horas respondiendo a incidentes durante unas semanas o un par de meses, pero, más allá de ese punto, las personas terminan colapsando, tanto física como mentalmente\", señala Jamie MacColl, investigador sénior del think tank Royal United Services Institute. La UE va en esta línea al señalar que los fabricantes están desbordados , con un récord de más de 1.400 vulnerabilidades corregidas por Microsoft en octubre en un solo mes. \"Los agentes de IA no se toman vacaciones\", avisan. Las puertas de entrada son corrientes, como contraseñas por defecto, aplicaciones olvidadas expuestas a internet o cuentas inactivas que aún funcionan, pero la IA las encuentra y encadena fallos menores hasta lograr brechas graves , detalla el equipo de ciberseguridad de las instituciones europeas.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Un ciberataque al banco francés Crédit Mutuel Arkéa provoca pérdidas de 220 millones de euros",
+   "enlace": "https://www.20minutos.es/internacional/ciberataque-banco-frances-credit-mutuel-arkea-provoca-perdidas-millones-euros_7075871_0.html",
+   "publicada": "2026-12-20T15:36+00:00",
+   "vista": "2026-12-20T15:59+00:00",
+   "resumen": "Hay nueve personas detenidas en lo que la entidad ya admite que es \"el primer ataque fraudulento exitoso\" a un banco europeo.",
+   "texto": "El banco francés Crédit Mutuel Arkéa estima en 220 millones de euros las pérdidas generadas por el ciberataque que sufrió la entidad financiera el pasado mes de noviembre, tal y como recoge Le Figaro . Este dato lo ha revelado la Fiscalía de París este sábado, que además ha confirmado que nueve personas han sido acusadas por su presunta participación en el ciberataque. El viernes se abrió una investigación judicial por diversos delitos relacionados con el ataque informático, así como por robo organizado, conspiración criminal y blanqueo de capitales , según informó la Fiscalía. Cinco de las personas detenidas quedaron en prisión preventiva, mientras que las otras cuatro fueron puestas en libertad bajo supervisión judicial. El presidente de Crédit Mutuel Arkéa, Julien Carmona , reveló que se trata de un ciberataque \"sin precedentes en cuanto a sofisticación\" y \"técnica\". Carmona reconoció tener el \"dudoso honor de ser el primer banco francés, y creo que el primer banco europeo, en ser blanco de un ataque fraudulento exitoso\". En todo caso, Carmona cifró en 100 millones la pérdida inicial, lo que explicó que representaba \" el 1% del capital de la empresa , o el equivalente a las ganancias de un trimestre, por lo que la estabilidad financiera de la empresa no se ve afectada en absoluto\". En cuanto a quién estuvo detrás del robo, Carmona dijo: \"Según la información de la que disponemos, podemos hablar de un grupo criminal muy bien organizado y equipado, que llevó a cabo un robo de una nueva índole\".",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "\"¡No queremos morir todos...!\": Timothée Chalamet pide límites a la IA con un exabrupto en 'SNL'",
+   "enlace": "https://www.20minutos.es/television/no-queremos-morir-todos-timothee-chalamet-pide-limites-ia-con-un-exabrupto-snl_7075865_0.html",
+   "publicada": "2026-12-20T15:01+00:00",
+   "vista": "2026-12-20T15:59+00:00",
+   "resumen": "En su intervención, el actor se dirigió a los expertos para que analicen las medidas necesarias y pongan límites a su desarrollo.",
+   "texto": "En la despedida de Saturday Night Live antes de las vacaciones de Navidad, Timothée Chalamet apareció este sábado 19 de diciembre para hablar de la inteligencia artificial (IA) y los límites de la misma. En su monólogo, el actor hizo una petición pública dirigida a todos aquellos expertos, a los que pidió que analicen las medidas necesarias de esta herramienta. Así, junto a la cantante Charli xcx y dos de sus compañeros en Dune , Anya Taylor-Joy y Jason Momoa , Chalamet explicó que, aunque no quería aguar la fiesta, sí buscaba esa \"importante plataforma\" para lanzar su mensaje. \"No pretendo aguar la fiesta, pero esta es una plataforma importante. No soy un experto en este tema ni tengo ninguna superioridad moral . Sin embargo, quienes sí son expertos en esto de la inteligencia artificial dicen que necesitamos mecanismos de control \", empezó diciendo el actor. Y\"o no soy experto, básicamente no tengo ni idea de lo que estoy hablando, pero aquellos que tienen el poder sobre esta tecnología, por favor, establezcan medidas de seguridad, tal como sugieren los expertos, porque no queremos morir todos, joder. Así que, por favor, hagan algo al respecto\", zanjó. Sus palabras sobre Bardem y Penélope Cruz Recientemente, el actor ha hablado en una entrevista de su relación con Javier Bardem durante el rodaje de Dune . El estadounidense ha contado que el español les enseñó a jugar a un juego de mesa muy popular en España. Sobre su experiencia con él, Chalamet ha elogiado la trayectoria cinematográfica y la personalidad del actor en el trabajo. \" Es una leyenda , un actor increíble y un oso de peluche \", ha dicho. El momento más comentado llega cuando cuenta que Bardem les enseñó, junto a Penélope Cruz , El pueblo duerme , también conocido como El lobo . \"Están obsesionados con el juego . Es un juego al estilo de Mafia , pero con cartas. A cada uno se le asigna un papel, cierras los ojos y hay un narrador\", explicó a Fotogramas . \"Jugamos alguna vez y Javier hacía de narrador, le ponía muchísimo dramatismo (risas). Era muy intenso . Y, básicamente, el hombre lobo iba asesinando a los demás, uno por uno. Dicho así suena mucho más intenso, pero es solo un juego\", añadió. Según contó, lo disfrutaban \"en casa de Timmy\", como llaman a Chalamet, y describió el ambiente entre los actores como una \" especie de secta de Los Ángeles\".",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Un muerto y un desaparecido tras volcar un planeadora que huía de la Guardia Civil en Lugo",
+   "enlace": "https://www.20minutos.es/galicia/lugo/un-muerto-un-desaparecido-tras-volcar-un-planeadora-que-huia-guardia-civil-lugo_7075872_0.html",
+   "publicada": "2026-12-20T15:21+00:00",
+   "vista": "2026-12-20T15:59+00:00",
+   "resumen": "La embarcación volcó cerca de la playa de A Marosa durante un temporal con olas de más de ocho metros. Continúa la búsqueda del desaparecido.",
+   "texto": "Una persona ha muerto este domingo 20 de diciembre, y otra permanece desaparecida tras volcar en aguas próximas a Burela ( Lugo ) una planeadora que huía de la Guardia Civil. Según han confirmado Salvamento Marítimo, el suceso se produjo en torno a las 10:10 horas de esta mañana, cuando desde el instituto armado se les solicitó que interviniesen para aproximarse a una embarcación situada en una boya próxima al puerto industrial de Alcoa en el municipio de Cervo (Lugo). Al desplazarse hasta el lugar la Salvamar Alioth, la planeadora encendió los motores y emprendió la huida con dos personas a bordo. El helicóptero de la Guardia Civil halló poco después la lancha volcada en una zona próxima a la playa de A Marosa, en el ayuntamiento lugués de Burela, sin rastro de los tripulantes. La búsqueda llevada a cabo en las inmediaciones permitió encontrar el cuerpo de uno de ellos, que fue rescatado por el helicóptero Pesca 2 del servicio de Guardacostas de Galicia y transportado ya sin vida al Hospital de A Mariña, en Burela. En el momento del siniestro, estaba vigente una alerta de nivel rojo , el máximo existente, en todo el litoral de la provincia de Lugo por temporal costero; con la previsión de fuertes vientos y olas por encima de los ocho metros de altura. En estos momentos, la advertencia se ha rebajado a nivel naranja, aunque el oleaje y las malas condiciones meteorológicas siguen dificultando la intervención de los servicios de emergencias presentes en la zona. Allí permanecen movilizados los citados medios de la Guardia Civil, Salvamento Marítimo y Guardacostas; a la espera de que puedan incorporarse más efectivos de Protección Civil para la búsqueda en áreas costeras y el Helimer 401, de Salvamento Marítimo, con base en A Coruña.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Decenas de miles de personas participan en una manifestación de Hezbolá para exigir la expulsión del embajador de EEUU",
+   "enlace": "https://www.20minutos.es/internacional/decenas-miles-personas-participan-una-manifestacion-hezbola-para-exigir-expulsion-embajador-eeuu_7075875_0.html",
+   "publicada": "2026-12-20T15:36+00:00",
+   "vista": "2026-12-20T15:59+00:00",
+   "resumen": "El secretario general de Hezbolá advierte de que Líbano \"no sobrevivirá\" sin la resistencia.",
+   "texto": "Decenas de miles de simpatizantes del partido-milicia chií libanés Hezbolá han tomado este domingo 20 de diciembre, las calles del centro de Beirut en el vigésimo día de protestas contra el Gobierno del país por parte del grupo, que ha pedido la expulsión del embajador de Estados Unidos , Michel Issa. \"La gran concentración en Beirut tiene como objetivo defender nuestra existencia y apoyar al Líbano. Las acciones en la calle son un acto defensivo y una reacción\", ha argumentado el secretario general de Hezbolá, el jeque Naim Qassem, en un discurso difundido por una pantalla ante la multitud concentrada en la plaza Riad al Sol en la manifestación convocada bajo el lema \"Con la resistencia y en defensa de la existencia\". Qassem ha pedido además la expulsión del embajador estadounidense porque \"incita a la sedición y quiere enfrentar al ejército y al pueblo\" e incluso ha asegurado que \"se ofreció a bombardear a los manifestantes\". En cualquier caso, Qassem ha hecho un llamamiento a los manifestantes para mantener el carácter pacífico del movimiento y ha exigido a las autoridades la liberación de los detenidos. El líder de Hezbolá ha mencionado además la prohibición del pasado 3 de marzo del Gobierno libanés sobre \"toda la actividad militar\" de Hezbolá y la orden de que entreguen todas las armas. \"El mundo entero sabe que esta decisión se tomó para implementar una decisión estadounidense al servicio de Israel \", ha denunciado antes de mencionar específicamente la \"presión\" del embajador Issa. \"Los combatientes de la resistencia son los más nobles y honorables, y deberían ser honrados, pero en cambio están siendo juzgados y encarcelados al servicio de Israel \", ha reprochado antes de reivindicar su alianza con Irán. \"Nos sentimos honrados por la relación con Irán, ya que no nos impone nada y quiere que seamos independientes\", ha argüido. Ha defendido además la resistencia como \"opción para la liberación, la soberanía y la independencia, y que es militar, política, cultural y educativa, e incluye a todos los ciudadanos\", ya que supone una defensa ante el \"peligro\" del \"Gran Israel\". Columnas enteras de autobuses y coches particulares han convergido este domingo sobre Beirut para el desplazamiento de los simpatizantes de Hezbolá hasta la capital. También ha habido importantes concentraciones en los barrio del sur de Beirut, bastión de Hezbolá, donde se han podido ver numerosas banderas de Hezbolá y libanesas en la marcha hacia el centro de la ciudad.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Un coche choca contra una autoescuela en Girona y deja cuatro heridos, dos graves",
+   "enlace": "https://www.20minutos.es/cataluna/girona/un-coche-choca-contra-una-autoescuela-girona-deja-4-heridos-2-graves_7075866_0.html",
+   "publicada": "2026-12-20T14:53+00:00",
+   "vista": "2026-12-20T15:59+00:00",
+   "resumen": "Ambos afectados han sido trasladados al Hospital Josep Trueta.",
+   "texto": "Un coche choca contra una autoescuela en Girona y deja 4 heridos, 2 graves\nBasado en hechos observados y verificados directamente por nuestros periodistas o por fuentes informadas.\nElígenos como tu fuente preferida en Google.\nAmbos afectados han sido trasladados al Hospital Josep Trueta.\nUn coche ha chocado este domingo contra el local de una autoescuela de la calle Emili Grahit de Girona y ha provocado cuatro heridos: dos hombres que se encontraban dentro del local, que están en estado grave; y dos mujeres ocupantes del vehículo, en estado leve.\nLos 2 afectados graves han sido trasladados al Hospital Josep Trueta y los bomberos han retirado el vehículo y los vidrios rotos del escaparate, según han informado los Bombers y el SEM a través de las redes sociales.\nEl SEM ha movilizado a 4 unidades y los bomberos han desplazado a cuatro dotaciones tras recibir el aviso a las 13.14 horas a través del teléfono de emergencias 112.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Detenido un conductor que ha disparado contra agentes de la Guardia Urbana que intentaban detenerlo",
+   "enlace": "https://www.20minutos.es/cataluna/barcelona/detenido-un-conductor-que-ha-disparado-contra-agentes-guardia-urbana-barcelona-que-intentaban-detenerlo_7075867_0.html",
+   "publicada": "2026-12-20T14:59+00:00",
+   "vista": "2026-12-20T15:59+00:00",
+   "resumen": "Fuentes municipales señalan que no hay heridos.",
+   "texto": "Detenido un conductor que ha disparado contra agentes de la Guardia Urbana de Barcelona que intentaban detenerlo\nBasado en hechos observados y verificados directamente por nuestros periodistas o por fuentes informadas.\nElígenos como tu fuente preferida en Google.\nFuentes municipales señalan que no hay heridos.\nUn hombre ha sido detenido después de disparar contra agentes de la Guardia Urbana de Barcelona que intentaban detenerlo tras verlo circular de forma temeraria, según publica 'El Caso'.\nFuentes municipales detallan que, alrededor de las 4.45 horas de la madrugada, en las inmediaciones de la avenida Meridiana con Río de Janeiro, el cuerpo policial ha arrestado a un conductor acusado de conducción temeraria, atentado contra la autoridad y negativa a someterse a las pruebas de alcoholemia.\nNo hay heridos\nLas mismas fuentes señalan que, durante la intervención, el acusado ha utilizado un arma de fuego, sin dejar a nadie herido, y añaden que la policía está investigando los hechos.\nSegún 'El Caso', los agentes han tenido que disparar contra el vehículo, obligar al conductor a salir y reducirlo por la fuerza. El medio también explica que hasta el lugar de los hechos se han desplazado los Mossos d'Esquadra y detalla que el detenido ha sido trasladado a comisaría.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Los detalles de la gran boda de Rodrigo De Paul y Tini Stoessel: los vestidos, Messi entre los invitados y móviles vetados",
+   "enlace": "https://www.20minutos.es/gente/los-detalles-gran-boda-rodrigo-paul-tini-stoessel-los-vestidos-artista-messi-entre-los-invitados-moviles-vetados_7075869_0.html",
+   "publicada": "2026-12-20T15:38+00:00",
+   "vista": "2026-12-20T15:59+00:00",
+   "resumen": "El futbolist y gla cantante se casaron este sábado en Argentina junto a unos 300 invitados.",
+   "texto": "Los detalles de la gran boda de Rodrigo De Paul y Tini Stoessel: los vestidos de la artista, Messi entre los invitados y móviles vetados\nBasado en hechos observados y verificados directamente por nuestros periodistas o por fuentes informadas.\nElígenos como tu fuente preferida en Google.\nEl futbolist y gla cantante se casaron este sábado en Argentina junto a unos 300 invitados.\nEl futbolista argentino Rodrigo De Paul, del Inter Miami, y la cantante y actriz argentina Tini Stoessel celebraron este sábado su boda en Argentina, con una fiesta a la que asistieron, entre otros, Lionel Messi.\nDe Paul, de 32 años, y Tini, de 29 años, hicieron su fiesta de boda en El Dok Haras, en la ciudad bonaerense de Exaltación de la Cruz (a 90 kilómetros de Buenos Aires).\nSegún informaron medios locales, a la fiesta invitaron a unas 300 personas, entre ellas, Messi, excapitán de la selección argentina y compañero de De Paul en el Inter Miami, y su esposa, Antonella Roccuzzo. A la boda también invitaron figuras de la música, como Ángela Torres, La Joaqui, Nicki Nicole y Ricky Montaner.\nEso sí, los grandes ausentes fueron los padres de la cantante, Alejandro Stoessel y Mariana Muzlera, y su hermano Francisco, que no acudieron al enlace, en medio del enfrentamiento familiar que mantienen desde hace meses por la gestión del patrimonio de la intérprete.\nEn una ceremonia íntima con móviles vetados e inspirada en Disney, el vestido de novia de la artista era uno de los secretos mejor guardados. La cantante lució hasta dos vestidos, cuyo doseño confió al creador francés Ludovic de Saint Sernin.\nTini y De Paul se conocieron a finales de 2021, aunque su romance se hizo público en abril de 2022, cuando ambos fueron fotografiados juntos en Ibiza (España).\nEl futbolista tiene dos hijos, Francesca y Bautista, frutos de su relación con la modelo Camila Homs.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Horarios del metro de Barcelona: cuándo cierra en Nochebuena, Fin de Año y Reyes",
+   "enlace": "https://www.20minutos.es/cataluna/barcelona/horarios-metro-barcelona-navidad-2026-cuando-cierra-nochebuena-fin-ano-reyes_7075877_0.html",
+   "publicada": "2026-12-20T15:46+00:00",
+   "vista": "2026-12-20T15:59+00:00",
+   "resumen": "Transports Metropolitans de Barcelona (TMB) aplicará horarios especiales en el transporte durante las principales fechas navideñas: Nochebuena, Navidad, San Esteban, Nochevieja y el día de Reyes.",
+   "texto": "El metro de Barcelona tendrá horarios especiales durante las fiestas de Navidad de 2026 y Año Nuevo. Transports Metropolitans de Barcelona (TMB) ha establecido modificaciones en el servicio durante las jornadas festivas, concretamente en Nochebuena, Navidad, San Esteban, Nochevieja y Reyes. El 24 de diciembre adelantará su cierre y el 31 de diciembre circulará durante toda la noche. Quienes tengan previsto utilizar el transporte público para acudir a las celebraciones navideñas deberán prestar atención a estos horarios, especialmente si necesitan regresar a casa de madrugada. ¿A qué hora cierra el metro de Barcelona en Nochebuena? El jueves 24 de diciembre, víspera de Navidad, el metro de Barcelona prestará servicio desde las 5.00 hasta las 23.00 horas. Esto supone que los últimos trenes saldrán desde ambos extremos de las diferentes líneas a dicha hora. La modificación también afectará a lo s autobuses de TMB : el día de Nochebuena realizarán su última salida desde las paradas de origen a las 22.00 horas. El viernes 25 de diciembre, día de Navidad, el suburbano funcionará desde las 5.00 horas hasta las 2.00 de la madrugada . Por tanto, quienes tengan previsto desplazarse durante la jornada podrán utilizarlo hasta bien entrada la noche. El sábado 26 de diciembre , festividad de San Esteban en Cataluña, el metro ofrecerá servicio ininterrumpido durante toda la noche , como sucede habitualmente los sábados. ¿Funcionará el metro toda la noche en Fin de Año y Reyes? El jueves 31 de diciembre, el metro de Barcelona permanecerá abierto durante toda la noche, para facilitar los desplazamientos de quienes salgan a celebrar la llegada de 2027. El servicio continuará durante la madrugada del 1 de enero. Ese viernes, día de Año Nuevo, los trenes circularán desde las 5.00 horas hasta las 2.00 de la madrugada del sábado 2 de enero. Las fiestas navideñas también tendrán un horario específico durante los días de Reyes. El martes 5 de enero, víspera de la festividad, el metro funcionará desde las 5.00 hasta las 2.00 horas de la madrugada del miércoles 6, por lo que quienes acudan a las cabalgatas podrán utilizarlo durante la noche. El miércoles 6 de enero , día de Reyes, el servicio comenzará a las 5.00 horas y finalizará a medianoche. Los refuerzos de las líneas durante las fiestas Además de los cambios horarios, TMB mantendrá refuerzos en algunas líneas para responder al aumento de desplazamientos durante las fiestas. Las líneas L1 y L5 contarán con dos trenes adicionale s cada sábado durante los fines de semana del periodo navideño. La L5 también dispondrá de un tren extra durante las horas punta de los días laborables. En el caso de los autobuses, algunas líneas aumentarán su capacidad mediante la incorporación de vehículos articulados. TMB recomienda consultar los horarios y posibles alteraciones antes de realizar cada trayecto, especialmente en las jornadas con mayor afluencia de viajeros.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "The Objective",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Ucrania asegura que un ataque ha inutilizado el tramo ferroviario ruso del puente de Crimea",
+   "enlace": "https://theobjective.com/internacional/2026-12-20/ucrania-asegura-ataque-deja-inutilizado-tramo-ferroviario-ruso-puente-crimea/",
+   "publicada": "2026-12-20T15:44+00:00",
+   "vista": "2026-12-20T15:59+00:00",
+   "resumen": "Ucrania ha asegurado este domingo que un nuevo ataque contra el puente de Crimea ha dejado inutilizado el tramo ferroviario de la infraestructura rusa, que une […]",
+   "texto": "Ucrania ha asegurado este domingo que un nuevo ataque contra el puente de Crimea ha dejado inutilizado el tramo ferroviario de la infraestructura rusa , que une la Rusia continental con la anexionada península bajo control ruso desde 2014. «Las Fuerzas de Defensa de Ucrania han alcanzado el tramo ferroviario del puente sobre el estrecho de Kerch y lo han dejado inutilizado para el transporte», indicó el Estado Mayor General de las Fuerzas Armadas en un comunicado. Según esta fuente, los ataques alcanzaron el tramo ferroviario de la estructura, incluido su arco. En total, se registraron más de 20 impactos, de acuerdo con el Estado Mayor General. Varios misiles FP-5 ‘Flamingo’ impactaron directamente en el punto donde la columna del arco se une al puente, es decir, la denominada zona del amortiguador. Según Kiev, se trata de uno de los elementos más vulnerables de la estructura y fue allí donde se había previsto concentrar el ataque. «En estos momentos, la conexión con la Crimea temporalmente ocupada está completamente interrumpida» , afirmó el Estado Mayor. Rusia denuncia un ataque de Ucrania contra el puente de Crimea y corta el tráfico THE OBJECTIVE El tráfico por carretera en el puente de Crimea ya fue suspendido indefinidamente tras los dos ataques perpetrados por Kiev a mediados de noviembre y que destruyeron un tramo del puente inaugurado en 2018. También fueron alcanzados sistemas de defensa antiaérea de Rusia, entre ellos los complejos ‘Pantsir’ y S-400, aseguró el Estado Mayor General. A juicio de Ucrania, este ataque «demuestra una vez más que esta infraestructura ilegal es vulnerable, a pesar de los importantes recursos que el enemigo destina a su protección» . El Estado Mayor General aseguró que Ucrania continuará atacando instalaciones estratégicas del enemigo mientras Rusia prosiga su agresión armada contra Ucrania. Rusia denuncia un nuevo ataque de Ucrania contra el puente de Crimea THE OBJECTIVE El ataque fue una operación especial llevada a cabo en varias fases y que la planificación y ejecución de la misma se realizaron de forma coordinada entre varias agencias y unidades especiales , lo que permitió «alcanzar el objetivo en una zona donde el enemigo había concentrado importantes recursos de defensa antiaérea». En la operación participaron el Centro de Operaciones Especiales ‘Alfa’ del Servicio de Seguridad de Ucrania (SBU), las Fuerzas de Sistemas No Tripulados (SBS), la Dirección Principal de Inteligencia (GUR), las Fuerzas de Operaciones Especiales (SSO), el Servicio de Inteligencia Exterior de Ucrania (SZRU), las Fuerzas Navales y las Tropas de Misiles y Artillería. El gobernador de la anexionada península, Serguéi Axiónov, afirmó que el Ejército ucraniano había atacado con más de 200 drones y misiles el puente de Crimea. El Estado Mayor General de Ucrania precisó que en el ataque se utilizaron sistemas bélicos de fabricación ucraniana: ‘Dovbush’, ‘Sichen’, ‘DaVinci’, ‘Mich-2000’, ‘Bars’, ‘Ruta’, ‘Peklo’, ‘Palianytsia’, ‘Black Fury’, ‘FFP-31’, ‘FP-1’, ‘Vendetta’, así como los FP-5 ‘Flamingo’ y ‘Neptuno’.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "The Objective",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Trump anuncia un informe sobre fraude e injerencia extranjera en las ‘midterms’",
+   "enlace": "https://theobjective.com/internacional/2026-12-20/trump-informe-fraude-injerencia-extranjera/",
+   "publicada": "2026-12-20T15:20+00:00",
+   "vista": "2026-12-20T15:59+00:00",
+   "resumen": "El presidente de Estados Unidos, Donald Trump, ha anunciado este domingo la presentación «dentro del plazo establecido» de un informe sobre el fraude electoral y la […]",
+   "texto": "El presidente de Estados Unidos, Donald Trump , ha anunciado este domingo la presentación «dentro del plazo establecido» de un informe sobre el fraude electoral y la posible injerencia extranjera en los procesos electorales, un documento que –según ha asegurado– recoge conclusiones «exhaustivas y de gran precisión» y cuyo contenido permanecerá reservado por el momento, según informa Europa Press. El mandatario ha explicado que el contenido del informe permanece clasificado de forma temporal y ha asegurado que será desclasificado «en el momento oportuno» , al tiempo que ha agradecido la labor del director de Inteligencia Nacional, Jay Clayton, y del resto de personas que han participado en su elaboración. Trump ha reconocido también los esfuerzos del Grupo de Trabajo sobre Transparencia Gubernamental de la Casa Blanca, cuyo plazo de actuación ha sido ampliado debido a la amplitud de las conclusiones. Trump señala al Gobierno cubano: «Algo sucederá en menos de dos años» THE OBJECTIVE Este anuncio llega después de que el Departamento de Justicia estadounidense imputase a principios de noviembre a un total de 63 personas en todo el territorio nacional «en relación con la emisión ilegal de votos, el registro fraudulento de votantes y otros delitos electorales» , en el marco de las operaciones emprendidas por la Administración de Donald Trump de cara a las elecciones de medio mandato, celebradas el día tres de noviembre. A lo largo de todo 2026, Trump ha recurrido con frecuencia a calificativos como «amañadas» y «fraudulentas» para referirse a las elecciones en el país, llegando a reclamar una reforma electoral mediante la denominada ley SAVE America , la Ley Salvaguardar la Elegibilidad del Votante Estadounidense. Trump aventura que podría reunirse con Kim Jong-un el año que viene THE OBJECTIVE Sus acusaciones de irregularidades en el sistema electoral estadounidense se remontan a las elecciones presidenciales de 2020, en las que fue derrotado por el demócrata Joe Biden, a quien también acusó de cometer fraude electoral ; sus intentos de cuestionar el resultado de aquellos comicios dieron lugar a una investigación del fiscal especial Jack Smith sobre sus esfuerzos para interferir en el proceso electoral.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "SIC Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Sindicato acusa CP de divulgar dados manipulados sobre a greve dos maquinistas",
+   "enlace": "https://sicnoticias.pt/pais/2026-12-20-sindicato-acusa-cp-de-divulgar-dados-manipulados-sobre-a-greve-dos-maquinistas-e3361b6b",
+   "publicada": "2026-12-20T15:56+00:00",
+   "vista": "2026-12-20T15:59+00:00",
+   "resumen": "O presidente do SMAQ acusa a CP de divulgar dados manipulados sobre a greve. A adesão à greve é de 100%, com supressão total de comboios na linha de Sintra.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: HTTP Forbidden for url: https://sicnoticias.pt/pais/2026-12-20-sindicato-acusa-cp-de-divulgar-dados-manipulados-sobre-a-greve-dos-ma"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"Guerra na Ucrânia está congelada na linha da frente\" e é agora \"muito específica\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/guerra-na-ucrania-esta-congelada-na-linha-da-frente-e-e-agora-muito-especifica/6b27f0200cf294b9345ee877",
+   "publicada": "2026-12-20T15:23+00:00",
+   "vista": "2026-12-20T15:59+00:00",
+   "resumen": "&lt;p&gt;O comentador da CNN Portugal Miguel Baumgartner defende que a guerra na Ucr&#xe2;nia est&#xe1; agora numa nova fase, &quot;tornou-se numa guerra muito espec&#xed;fica&quot;.&lt;/p&gt;",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"Francisco Moura virou a página muito bem\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/francisco-moura-virou-a-pagina-muito-bem/6b27eef20cf294b9345ee874",
+   "publicada": "2026-12-20T15:06+00:00",
+   "vista": "2026-12-20T15:59+00:00",
+   "resumen": "&lt;p&gt;Francesco Farioli elogiou o regresso de Francisco Moura &#xe0; competi&#xe7;&#xe3;o no jogo frente ao U. Leiria, ap&#xf3;s uma fase complicada a n&#xed;vel individual O treinador do FC Porto destacou a atitude do lateral esquerdo nos treinos e esclareceu o papel que o jogador ter&#xe1; na equipa.&lt;/p&gt;",
+   "texto": "\"Francisco Moura virou a página muito bem\"\n\t                Há 51 min\n\t            \nFrancesco Farioli elogiou o regresso de Francisco Moura à competição no jogo frente ao U. Leiria, após uma fase complicada a nível individual O treinador do FC Porto destacou a atitude do lateral esquerdo nos treinos e esclareceu o papel que o jogador terá na equipa.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"Jogar depois do Benfica? Imaginem se desviarmos a atenção para outro campo...\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/jogar-depois-do-benfica-imaginem-se-desviarmos-a-atencao-para-outro-campo/6b27ee840cf294b9345ee872",
+   "publicada": "2026-12-20T15:04+00:00",
+   "vista": "2026-12-20T15:59+00:00",
+   "resumen": "&lt;p&gt;Na antevis&#xe3;o da visita ao Famalic&#xe3;o, Francesco Farioli desvalorizou o facto de o FC Porto entrar em campo j&#xe1; depois do jogo do Benfica, n&#xe3;o considerando que tal represente uma vantagem.&lt;/p&gt;",
+   "texto": "\"Jogar depois do Benfica? Imaginem se desviarmos a atenção para outro campo...\"\n\t                Há 50 min\n\t            \nNa antevisão da visita ao Famalicão, Francesco Farioli desvalorizou o facto de o FC Porto entrar em campo já depois do jogo do Benfica, não considerando que tal represente uma vantagem.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Giménez continua de fora e Farioli destaca: \"Oportunidade de trazer novas energias\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/gimenez-continua-de-fora-e-farioli-destaca-oportunidade-de-trazer-novas-energias/6b27ee7b0cf22114c912bb28",
+   "publicada": "2026-12-20T15:04+00:00",
+   "vista": "2026-12-20T15:59+00:00",
+   "resumen": "&lt;p&gt;Al&#xe9;m de confirmar que Santi Gim&#xe9;nez continua fora das op&#xe7;&#xf5;es para o jogo frente ao Famalic&#xe3;o, Francesco Farioli abordou os problemas f&#xed;sicos que t&#xea;m afetado o ataque do FC Porto. O t&#xe9;cnico italiano explicou como gere as op&#xe7;&#xf5;es ofensivas e sublinhou a necessidade de ter todos os jogadores ligados.&lt;/p&gt;",
+   "texto": "Giménez continua de fora e Farioli destaca: \"Oportunidade de trazer novas energias\"\n\t                Há 52 min\n\t            \nAlém de confirmar que Santi Giménez continua fora das opções para o jogo frente ao Famalicão, Francesco Farioli abordou os problemas físicos que têm afetado o ataque do FC Porto. O técnico italiano explicou como gere as opções ofensivas e sublinhou a necessidade de ter todos os jogadores ligados.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"Mercado? Mesmo com uma boa proposta, não acredito que queiram deixar o FC Porto\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/mercado-mesmo-com-uma-boa-proposta-nao-acredito-que-queiram-deixar-o-fc-porto/6b27ee5b0cf294b9345ee871",
+   "publicada": "2026-12-20T15:03+00:00",
+   "vista": "2026-12-20T15:59+00:00",
+   "resumen": "&lt;p&gt;Francesco Farioli, treinador do FC Porto, comentou a possibilidade de haver mexidas no plantel durante o mercado de inverno.&amp;#xa0;&lt;/p&gt;",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Incêndio em habitação deixa três desalojados no concelho de Aljustrel",
+   "enlace": "https://www.noticiasaominuto.com/pais/3102718/incendio-em-habitacao-deixa-tres-desalojados-no-concelho-de-aljustrel#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-20T15:57+00:00",
+   "vista": "2026-12-20T15:59+00:00",
+   "resumen": "",
+   "texto": "Três pessoas, do mesmo agregado familiar, ficaram hoje desalojadas na sequência de um incêndio na sua habitação em Ervidel, no concelho de Aljustrel, distrito de Beja, disseram fontes da Proteção civil e da GNR.\nFonte do Comando Sub-Regional de Emergência e Proteção Civil do Baixo Alentejo indicou à agência Lusa que o alerta para o incêndio foi dado às 11h37, estando, às 15h35, \"ainda em fase de rescaldo\".\nJá a fonte da GNR adiantou que as três pessoas \"não se encontravam na habitação\" aquando do incêndio, \"cujas causas estão ainda por apurar\".\nAs operações de socorro mobilizaram os bombeiros voluntários de Aljustrel, Beja e Ferreira do Alentejo, assim como a GNR, a Proteção Civil Municipal de Aljustrel e uma equipa da E-Redes, num total de 23 operacionais, apoiados por 11 veículos.\nLeia Também: Aljustrel: ALMINA elimina 4.200 toneladas de CO2 com 70 camiões elétricos",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Das obras aos conselhos, a vida de autarca que fez 9 mandatos em Pombal",
+   "enlace": "https://www.noticiasaominuto.com/pais/3102616/poder-local50-anos-das-obras-aos-conselhos-a-vida-de-um-autarca-que-fez-nove-mandatos-em-pombal#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-20T15:49+00:00",
+   "vista": "2026-12-20T15:59+00:00",
+   "resumen": "",
+   "texto": "Metade da vida de Manuel Nogueira Matos, hoje com 72 anos, foi a liderar uma freguesia e depois união de freguesias do concelho de Pombal (distrito de Leiria), onde fez nove mandatos, deixou obra e até deu conselhos pessoais.\n\"Tínhamos na altura pessoas que nos pediam aconselhamento, mesmo pessoal. A junta de freguesia era, de alguma forma, além de um espaço de aconselhamento, de ajuda também. Era onde elas encontravam algum conforto, onde achavam que tinham alguma resposta às suas necessidades\", descreveu Manuel Nogueira Matos, antigo presidente da Junta de Freguesia de São Simão de Litém e da união de freguesias que lhe sucedeu.\nEm 1985, menos de uma década após as primeiras eleições autárquicas democráticas (realizaram-se em 12 de dezembro de 1976), o jovem de 31 anos liderou a lista do PSD à sua freguesia de São Simão de Litém, tornando-se, como conta, no mais jovem presidente de junta do país.\nNuma altura em que a norma era os candidatos serem pessoas reformadas, que \"podiam dedicar tempo à autarquia\", Manuel Nogueira Matos recordou como foi natural o ingresso na vida política, ele que esteve, \"desde muito novo, ligado a associações, tudo o que tinha a ver com coisas públicas e com a comunidade\".\n\"Abarquei a causa pública com unhas e dentes e com muito gosto mesmo. Entendi que aquilo seria um bom desafio para mim e também senti que teria alguma capacidade para executar algumas funções, embora não tivesse a noção das funções\", reconheceu.\nManuel Nogueira Matos repetiu a vitória (uma das quais pelo PS) em 1989, 1993, 1997, 2001 e 2005.\nCom as autárquicas de 2009, a limitação de mandatos empurrou o \"Manel da junta\" para a liderança da Assembleia de Freguesia.\nNas eleições de 2013, quando a reforma administrativa reduziu o número de freguesias por imposição da 'troika', Manuel Nogueira Matos ganhou a União de Freguesias de Santiago e São Simão de Litém e Albergaria dos Doze.\nNesta união de freguesias, ganhou de novo em 2017 e 2021, fechando, no final de 2025, um ciclo de nove mandatos autárquicos, num ano em que as três freguesias tornaram a ser autónomas.\nRecuando a 1985, o ex-autarca lembrou que o presidente da junta era uma figura de prestígio, uma autoridade, e \"tinha de ter uma responsabilidade muito grande socialmente, moralmente\", estabelecendo um paralelismo com os padres.\nNum tempo em que nas juntas escasseava dinheiro e competências, o seu poder era executado \"de uma forma muito pessoal, muito personalizada\", e os presidentes \"até levavam o selo branco para casa\".\n\"Eu, quando fui para a junta a primeira vez, havia um telefone público na freguesia e estava no extremo da freguesia\", relatou, referindo que, sem redes sociais, eram as redes de proximidade que importavam e o autarca tinha, ainda assim, \"um grau de informação muito atempado das situações\".\nSegundo Manuel Nogueira Matos, nos seus primórdios no Poder Local os pedidos passavam muito por estradas e iluminação pública, registando \"um comportamento diferente\" dos fregueses.\n\"Às pessoas custava-lhes ceder os terrenos porque, efetivamente, usavam-nos para subsistência. Hoje, as pessoas recusam-se a ceder espaço para uma beneficiação pública por uma questão de imposição de vontade, não por necessidade\", notou.\nO \"Manel da junta\" adiantou que os habitantes reclamavam, \"mas depois valorizavam muito\" a cedência feita, para poderem ter uma estrada, que depois seria asfaltada e ter iluminação publica, ao ponto até de \"participarem financeiramente para que algumas obras\" se concretizassem.\n\"Por exemplo, na freguesia de São Simão do Litém, muitas obras de iluminação pública e de abastecimento de energia elétrica às populações e de asfalto e até o edifício da junta de freguesia\" tiveram a colaboração financeira de residentes, explicou.\nA evolução do Poder Local democrático trouxe mais dinheiro às juntas e mais responsabilidades, aumentando os serviços, mas também \"a ter outros horizontes e outras preocupações para a sua comunidade\", tornando-se num cargo cuja exigência e necessidade de conhecimento das matérias cresceram.\nA uma gestão pessoal seguiu-se uma mais profissional e \"mais burocrática\", com Manuel Nogueira Matos a considerar que as pessoas deixaram de dar \"a mesma importância à junta de freguesia porque tratam das coisas à distância\" e \"a intermediação da junta com a Câmara ou com outro organismo deixou de se fazer\", a não ser em \"casos estritamente necessários\".\nEntre o autarca que entra para a junta em 1985 e o que sai da união de freguesias em 2025, sem mágoas nem arrependimentos, a grande alteração foi \"a desvalorização do cargo em si\", destacando o tempo em que existia um sentido de deferência.\nO antigo autarca acrescentou que o cargo exigia que \"estivesse ao lado das pessoas sempre que elas precisassem e as pessoas recorriam à junta com os mais diversos problemas para serem ajudadas\".\n\"Se isso é 'pau para toda a obra', eu punha-me a jeito (…). Mas esse era o meu entendimento do exercício da função de presidente de junta. Ainda hoje acho, e só o entendo dessa forma, como sendo o órgão mais próximo da população e que deve estar mesmo em defesa da população\", afirmou.\nManuel Nogueira Matos salientou ainda que parte do que é \"também foi construído por todo este exercício\".\n\"E foi muito bom o poder contribuir para a resolução dos problemas das pessoas e enquanto comunidade\", concluiu.\nLeia Também: Destroem bomba de gasolina, agridem funcionário e ameaçam PSP em Pombal",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Ensino no Paquistão junta diálogo inter-religioso e ONG com base em Portugal",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3102631/ensino-a-milhares-de-criancas-no-paquistao-junta-dialogo-inter-religioso-e-ong-com-base-em-portugal#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-20T15:48+00:00",
+   "vista": "2026-12-20T15:59+00:00",
+   "resumen": "",
+   "texto": "Apoiado pelo Centro Internacional de Diálogo (KAICIID), com sede em Lisboa, o projeto de formação da cristã Sister Zeph é considerado um exemplo de empoderamento feminino e apoio aos mais carenciados de um dos países mais populosos do Mundo.\nEntão com 13 anos numa vila do Punjab paquistanês, Sister Zeph começou em 1997 a dar aulas no quintal da casa dos pais a crianças carenciadas e hoje quer construir um complexo educativo – a Escola dos Sonhos – para duas mil crianças.\n\"Peço às pessoas de Portugal que nos ajudem neste sonho. Podem ir à nossa página - https://sisterzeph.com – e encontram formas de nos ajudar a concretizar\", apelou.\nEntão \"sofri discriminação religiosa e pensei nos milhões de crianças em redor que enfrentam discriminação por questões religiosas, de aparência ou económicas\", recorda a ativista.\n\"Se isto aconteceu comigo, aconteceu com outras crianças, e sempre acreditei que cada criança merece uma hipótese de futuro\", considerou a galardoada com o Prémio Global para Professores em 2023.\nAs \"crianças têm sido negligenciadas e depois ficam pessoas quebradas na vida adulta, porque a discriminação é a pior coisa que se pode sofrer em idades tão novas\", explicou.\nA escola é gratuita e \"os primeiros livros foram financiados por trabalhos de artesanato\", recordou Sister Zeph.\nAo longo destes anos, o projeto ensinou 3.000 crianças e 6.600 mulheres receberam formação profissional, tendo sido atribuídas 31 bolsas universitárias para raparigas, com despesas todas pagas.\n\"As pessoas que procuram a nossa escola não têm nada, precisam de tudo\", explicou Sister Zeph, admitindo que ser cristã num país muçulmano tem sido um desafio.\n\"Penso que as coisas estão a mudar, mas trabalhar num país muçulmano faz com que enfrente muitas dificuldades. Em 2006, a minha casa foi atacada por homens armados, mas isso são apenas indivíduos e não representam a sociedade\", salientou.\n\"Ao nível do governo, sempre recebi apoio e penso que a maioria das pessoas me apoia\", disse.\n\"A nossa religião é um assunto pessoal e eu sou uma cristã e serei sempre cristã, mas qualquer religião tem por base a tolerância e ensina-nos humanidade e foi isso que aprendi na plataforma do Kaiciid\", acrescentou.\nO discurso contra as mulheres também é frequente e Sister Zeph insiste que o combate deve ser uma prioridade: \"12 milhões de meninas nunca foram às escolas e há muitos homens contra o empoderamento e melhoria das condições das mulheres\".\n\"É por isso que eu falo todos os dias que as mulheres são seres humanos, têm direito a perseguir os seus sonhos\", mas o seu crescimento pessoal também terá consequências positivas.\nEsta discriminação \"também é uma razão para a manutenção dos níveis de pobreza no país: as mulheres ficam em casa, são obrigadas a isso, e vivem dos maridos. Se elas trabalhassem, poderíamos criar mais riqueza\", salientou a ativista, recordando que a própria \"mulher do profeta Maomé era uma empresária e já o era quando decidiram casar\".\n\"Se ele era contra as mulheres empoderadas, porque é que ele casou com ela?\" – questionou, recusando que a discriminação das mulheres seja \"uma questão religiosa, mas sim uma questão cultural e de machismo\".\nFundado há 12 anos, na sequência de um encontro do rei da Arábia Saudita com o Papa Bento XVI, a estrutura intergovernamental KAICIID resultou de um acordo entre Estados para uma \"organização Internacional que pudesse promover o diálogo entre religiões e entre culturas\".\nDesde 2022 com sede em Portugal, o KAICIID, que conta com a Espanha, Arábia Saudita, Áustria e a Santa Sé como fundadores, tem programas de bolseiros em vários países, desenvolve áreas de formação e eventos culturais em África, Médio Oriente, Europa e América Latina.\nLeia Também: Dez membros da mesma família morreram num acidente de viação no Paquistão",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Trump anuncia para \"momento oportuno\" relatório sobre fraude eleitoral",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3102713/trump-anuncia-para-momento-oportuno-relatorio-sobre-fraude-eleitoral#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-20T15:40+00:00",
+   "vista": "2026-12-20T15:59+00:00",
+   "resumen": "",
+   "texto": "O Presidente dos Estados Unidos anunciou hoje a apresentação, \"dentro do prazo estabelecido\", de um relatório sobre fraude eleitoral e possível ingerência estrangeira nas eleições, com conclusões \"exaustivas e de grande precisão\" e cujo conteúdo permanecerá confidencial por enquanto.\nDonald Trump explicou na sua rede social, Truth Social, que o conteúdo do relatório permanece temporariamente confidencial e garantiu que será divulgado \"no momento oportuno\", agradecendo o trabalho do diretor de Inteligência Nacional, Jay Clayton, e de todos os que participaram na sua elaboração.\nO chefe de Estado norte-americano reconheceu também os esforços do Grupo de Trabalho sobre Transparência Governamental da Casa Branca, cujo prazo de ação foi alargado devido à amplitude das conclusões obtidas.\nEste anúncio surge depois de o Departamento de Justiça dos Estados Unidos ter indiciado, no início de novembro, 63 pessoas em todo o território nacional alegadamente ligadas à \"emissão ilegal de votos, ao registo fraudulento de eleitores e a outros crimes eleitorais\", no âmbito das eleições intercalares, realizadas no dia 03 de novembro.\nAo longo de todo o ano de 2026, Trump recorreu frequentemente a termos como \"manipuladas\" e \"fraudulentas\" para se referir às eleições no país, chegando a exigir uma reforma eleitoral através da chamada lei \"SAVE America\", a Lei de Salvaguarda da Elegibilidade do Eleitor Americano.\nAs suas acusações de irregularidades no sistema eleitoral norte-americano remontam às eleições presidenciais de 2020, nas quais foi derrotado pelo democrata Joe Biden, a quem também acusou de cometer fraude eleitoral.\nAs suas tentativas de contestar o resultado dessas eleições deram origem a uma investigação conduzida pelo procurador especial Jack Smith sobre os seus esforços para interferir no processo eleitoral.\nLeia Também: Zelensky volta a denunciar atraso na entrega de mísseis dos EUA",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Familiares de indultados desmontam acampamento junto à embaixada dos EUA",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3102712/venezuela-familiares-de-presos-indultados-desmontam-acampamento-junto-a-embaixada-dos-eua#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-20T15:37+00:00",
+   "vista": "2026-12-20T15:59+00:00",
+   "resumen": "",
+   "texto": "Na segunda-feira, a Presidente interina da Venezuela, Delcy Rodríguez, anunciou o perdão de mais de 1.000 pessoas que enfrentavam acusações políticas, incluindo 300 que se encontravam presas.\nPerante essa decisão, familiares de presos políticos reuniram-se no acampamento com vários dos libertados para celebrar a medida e recordar os que ainda continuam presos, segundo o jornal venezuelano El Nacional.\nO Foro Penal, uma organização independente especializada na monitorização de casos de presos por motivos políticos, informou hoje que 243 pessoas foram libertadas após o anúncio de Delcy Rodríguez. A grande maioria (204) saiu no mesmo dia dessa comunicação, na segunda-feira.\nDe acordo com esta organização, pouco menos de 100 pessoas permanecem detidas por motivos políticos na Venezuela, após as libertações ocorridas desde a captura do então Presidente venezuelano Nicolás Maduro, numa incursão militar dos EUA, em 03 de janeiro, que provocou mais de 100 mortos.\nLeia Também: Ação militar em Cuba? Da mudança ao \"inferno na Terra\": O que foi dito",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"Os bombeiros voltam a ter comando próprio, a nível nacional e distrital\"",
+   "enlace": "https://www.noticiasaominuto.com/pais/3102711/bombeiros-vao-passar-a-ter-comando-proprio-nacional-e-distrital-ministro#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-20T15:34+00:00",
+   "vista": "2026-12-20T15:59+00:00",
+   "resumen": "",
+   "texto": "Os bombeiros voluntários vão passar a ter um comando próprio nacional e distrital com a nova lei orgânica da Proteção Civil, anunciou hoje o ministro da Administração Interna, avançando que esta mudança permitirá uma aproximação aos municípios e freguesias.\n\"Os bombeiros voltam a ter comando próprio, a nível nacional e distrital, com autonomia técnica e operacional\", disse Luís Neves na cerimónia que assinalou os 93 anos da Associação Humanitária dos Bombeiros Voluntários de Anadia, no distrito de Aveiro.\nNo discurso, o ministro deu a conhecer algumas das alterações prevista na lei orgânica da Autoridade Nacional de Emergência e Proteção Civil (ANEPC), que está finalizada, mas Luís Neves não indicou quando será aprovada pelo Governo, nem para quando está prevista a sua entrada em vigor.\nO governante frisou que o comando próprio \"dará aos bombeiros melhores condições para preparar os dispositivos, mobilizar meios, treinar em conjunto e assegurar a unidade de comando nas operações\".\nSegundo o ministro, vai passar a existir cinco direções regionais que vão agrupar os distritos, permitindo dar \"acesso a uma capacidade de reforço mais ampla\".\nPor sua vez, avançou, o distrito terá um coordenador distrital de proteção civil, integrado na direção regional.\n\"É uma mudança que aproxima a Proteção Civil dos municípios e das freguesias. A primeira resposta é local\", destacou, salientando que \"a organização regional permite mobilizar meios adicionais à escala que a ocorrência exigir\".\nO ministro adiantou também que a nova lei da ANEPC terá \"de forma permanente\" no apoio à decisão um grupo de peritos de análise de risco, \"que reunirá, por exemplo, competências em meteorologia, hidrologia, geologia, engenharia e comportamento do fogo, entre outras áreas, e trabalhará com universidades e laboratórios do Estado\".\nA nova lei orgânica da ANEPC, prevista no programa do Governo e prometida para depois da época dos fogos de 2026, prevê também o regresso dos Comandos Distritais de Operações de Socorro (CDOS), extintos em 2023 e substituídos por 24 Comandos Sub-regionais de Emergência e Proteção Civil, alinhados com as Comunidades Intermunicipais (CIM).\nA atual lei orgânica da ANEPC foi aprovada pelo anterior Governo socialista em 2019 e entrou em vigor na sua plenitude em 2023.\nNa cerimónia, o ministro anunciou também que \"está pronto\" o diploma que prevê a criação de uma carreira para os bombeiros contratados pelas associações humanitárias.\n\"Posso hoje assumir que, depois de um longo processo de concertação com a Liga dos Bombeiros Portugueses, a Associação Nacional de Bombeiros Profissionais e a Associação Portuguesa dos Bombeiros Voluntários, da parte do Ministério da Administração Interna o diploma das carreiras está pronto. É histórico. Nunca tinha sido feito\", frisou.\n\"Quem escolhe o socorro como profissão deve poder planear a sua vida profissional\", acrescentou, sobre o impacto do diploma.\nLeia Também: MAI pede \"fim ao discurso\" de desvalorização da carreira nas polícias",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Miranda do Corvo quer ser um concelho mais atrativo para famílias",
+   "enlace": "https://www.noticiasaominuto.com/pais/3102621/reportagem-miranda-do-corvo-quer-ser-um-concelho-mais-atrativo-para-familias#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-20T15:32+00:00",
+   "vista": "2026-12-20T15:59+00:00",
+   "resumen": "",
+   "texto": "Em Miranda do Corvo, uma biblioteca itinerante percorre, por mês, mais de uma centena de localidades para combater o isolamento e para promover a proximidade, uma iniciativa integrada no \"Miranda Family Lab\", que quer responder aos desafios das famílias.\nÀs 129 localidades, escolas de 1.º ciclo e instituições, a Biblioteca Itinerante leva livros, mas também companhia e apoio social a quem vive mais isolado naquele concelho do distrito de Coimbra.\n\"Significa um bocadinho de conversa e alegria\", disse à agência Lusa Celeste Dias, de 76 anos, após a visita da equipa a Corga, na freguesia de Vila Nova, a cerca de cinco quilómetros da sede do concelho.\nCeleste Dias disse que \"também é preciso conversar um bocadinho\" e notou que o convívio com as vizinhas é ocasional: aos domingos e quando se cruzam na rua.\nDesde junho, o projeto conta com cerca de 2.500 utilizadores. Mil usaram a área social, o seu elemento diferenciador.\n\"Esta componente social tem como objetivo o combate ao isolamento social, a escuta ativa e o encaminhamento para serviços de acordo com as necessidades de cada pessoa que vamos encontrando\", explicou a educadora social da Divisão de Desenvolvimento Social da Câmara de Miranda do Corvo, Márcia Andrade.\nAs pessoas começaram por estranhar a presença da equipa, mas, agora, já anseiam pela sua chegada.\n\"Já sentem a necessidade da nossa passagem nas localidades, acabam por esperar por nós, perguntam quando é próxima vez que fazemos a visita\", descreveu, considerando que o serviço \"já faz a diferença no dia-a-dia de muitas pessoas\".\nO combate ao isolamento é uma das dimensões do \"Miranda Family Lab\", lançado em junho, que integra medidas como o alargamento do horário das escolas, clubes de férias, requalificação de escolas e equipamentos desportivo, e bolsas de estudo para todos os universitários que necessitam.\n\"Tem sido um projeto transformador do nosso concelho\", disse o presidente da Câmara.\nSegundo José Miguel Ferreira, este é \"o primeiro laboratório público de políticas para a família em Portugal e na Europa\", pela vontade de experimentar respostas aos desafios das famílias, \"desde a pré-natalidade até à longevidade\", e para medir o seu impacto.\n\"Partimos de um princípio muito simples: um território será mais competitivo e atrativo se se conseguir transformar num território extraordinariamente bom para as famílias viverem\", notou.\nO objetivo é inverter a tendência de perda populacional no concelho, que atingiu 10% entre 2011 e 2021, mas que já se começa a notar, no mercado habitacional e contratos feitos com a autarquia.\n\"Em média, desde o início do ano, temos celebrado 40 novos contratos de água por mês\", detalhou.\nPara José Miguel Ferreira, a iniciativa é também importante para chamar conhecimento científico para o concelho com o envolvimento de universidades e associações filantrópicas no projeto, com ideias e medindo o seu impacto, e que tem crescido.\nUm exemplo, revelou, é o \"Longevidade +\", que arrancará, em fevereiro, com a Universidade da Beira Interior e a Agência para o Desenvolvimento Turístico das Aldeias do Xisto (ADXTUR), com atividades nas zonas rurais e procurando antecipar doenças degenerativas em cinco concelhos da região.\n\"É um projeto que vem encaixar que nem uma luva naquilo que estamos a fazer\", disse.\nO \"Miranda Family Lab\" é também finalista do prémio \"The Bay Awards 2027\", na categoria \"Horizon Shaper\", que distingue projetos e estratégias capazes de transformar o futuro das cidades e territórios, ao lado de Bombaim, na Índia, e Santiago do Chile.\n\"É uma oportunidade de aprendermos com os melhores, porque o prémio é entregue numa iniciativa de três dias, onde temos acesso a consultores de excelência e peritos internacionais na área do desenvolvimento urbano e a outros projetos (…), e também nos permite ter um reconhecimento ao projeto, que é importante\", destacou.\nOrganizado pela associação Bilbao Metropoli 30, o prémio será entregue em março de 2027.\nLeia Também: Trabalhadores municipais de Miranda do Corvo com descontos no comércio",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Ex-primeira-ministra do Bangladesh responsabiliza governo por \"massacre\"",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3102707/ex-primeira-ministra-do-bangladesh-responsabiliza-governo-por-massacre-com-12-mortos#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-20T15:26+00:00",
+   "vista": "2026-12-20T15:59+00:00",
+   "resumen": "",
+   "texto": "A ex-primeira-ministra do Bangladesh Sheikh Hasina responsabilizou hoje o Governo de Tarique Rahman por um \"massacre planeado\" que causou 12 mortos e apelou à mobilização da população, num momento de tensão face ao anúncio do seu regresso ao país.\n\"A Guarda de Fronteira (BGB), juntamente com milícias armadas do BNP, do Jamaat e do NCP, mataram pelo menos 12 dos nossos e deixaram quase 200 feridos por tiros […]. Responsabilizo o atual regime fascista por este massacre planeado e deliberado\", afirmou a líder da Liga Awami, citada num comunicado divulgado a partir do seu exílio na Índia.\nNo sábado, após o bloqueio de uma estrada entre Gopalganj, bastião de Hasina, e Madaripur por parte de simpatizantes do partido da ex-líder, a Liga Awami, eclodiram distúrbios que deixaram pelo menos oito mortos e dezenas de feridos, confirmaram à EFE fontes médicas e policiais.\nHasina elevou o número de mortos para 12 e exortou a população a mobilizar-se para pôr fim à repressão do atual Governo de Rahman, a qualquer custo, embora através de uma luta \"democrática\".\n\"Nada é mais forte do que a determinação do povo disposto a sacrificar tudo pela sua liberdade. Em breve serão derrotados pela vontade do povo. Exorto os membros das forças de segurança a não se oporem ao seu próprio povo\", escreveu a ex-primeira-ministra.\nO aumento da violência ocorre num contexto em que se prevê o regresso de Hasina da Índia antes de 31 de dezembro, tal como ela própria anunciou, o que levou Daca a ordenar um destacamento maciço das forças de segurança em vários pontos do país.\n\"Temos de pôr fim a esta repressão e restaurar o direito do povo a determinar o seu próprio futuro. Estamos determinados a alcançá-lo através da nossa luta democrática unida, quaisquer que sejam os sacrifícios que isso possa exigir […]. A vitória está próxima\", concluiu Hasina.\nA ex-primeira-ministra fugiu para a Índia a 05 de agosto de 2024, na sequência de uma revolta estudantil que pôs fim a 15 anos no poder, marcados por uma repressão que causou até 1.400 mortos, segundo a Organização das Nações Unidas.\nSe regressar ao território do Bangladesh, enfrenta a pena de morte a que foi condenada à revelia em novembro de 2025 por crimes contra a humanidade, por ter ordenado a repressão.\nEm declarações à Associated Press (AP), disse que regressaria ao Bangladesh em dezembro.\nO Governo rejeitou o seu pedido para o envio de um avião estatal, para a emissão de um passaporte e de um bilhete de identidade.\nApós a queda de Hasina e durante 18 meses, o Nobel da Paz do Bangladesh, Muhammad Yunus, assumiu a liderança interina do país, tendo depois transferido o poder para o Governo eleito.\nLeia Também: Ex-primeira-ministra do Bangladesh promete recuperar o país",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "PS apresenta em 2027 proposta para Serviço Nacional de Habitação Acessível",
+   "enlace": "https://www.noticiasaominuto.com/politica/3102709/ps-apresenta-em-2027-proposta-para-servico-nacional-de-habitacao-acessivel#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-20T15:23+00:00",
+   "vista": "2026-12-20T15:59+00:00",
+   "resumen": "",
+   "texto": "O PS irá apresentar em 2027 a proposta legislativa para a criação do Serviço Nacional de Habitação Acessível, afirmou hoje o secretário-geral do partido.\n\"Apresentaremos no decurso deste ano [parlamentar] a nossa proposta legislativa para criarmos o Serviço Nacional de Habitação Acessível\", afirmou José Luís Carneiro, que discursava na sessão de encerramento do Congresso Nacional da Juventude Socialista, no Pavilhão Mário Mexia, em Coimbra.\nSegundo o líder dos socialistas, a habitação vai continuar a ser uma das \"linhas de força do trabalho político\" do PS em 2027, e esta proposta legislativa pretende assegurar \"melhores condições de vida aos mais jovens\".\nDurante a sua intervenção, José Luís Carneiro elegeu a necessidade de uma economia mais produtiva e mais competitiva, mas, ao mesmo tempo, terá de ser possível de assegurar \"respostas políticas para os custos com a habitação\".\n\"Nenhum jovem se consegue autodeterminar, nenhum jovem consegue sair mais cedo de casa dos seus pais se não formos capazes de construir uma política de habitação que responda às principais necessidades dos mais jovens\", disse.\nO dirigente criticou as políticas do Governo na área da habitação, referindo que, em dois anos e meio, os custos neste setor \"aumentaram 34%\".\nReiterando a oposição do PS às chamadas rendas moderadas, o secretário-geral do PS criticou também a \"desfaçatez\" do Governo ao entender uma renda de 2.300 euros como moderada.\n\"Qual é o jovem português que comece a desenvolver a sua atividade profissional e que em Portugal consiga ter recursos para pagar uma renda moderada de 2.300 euros?\", questionou.\n\"É inaceitável para o PS e é certamente inaceitável para os jovens socialistas, e vamos continuar a combater essa proposta do Governo, essa prioridade do Governo, cujo único efeito é puxar para cima o valor das rendas\", afirmou.\nJosé Luís Carneiro vincou que o PS continuará a combater a nova lei das rendas, considerando que esta \"lança na insegurança e na incerteza os mais jovens, as famílias das classes médias, e lança na incerteza os mais idosos\".\n\"É uma lei injusta que tem de ser combatida\", frisou.\nDurante o seu discurso, o secretário-geral do PS abordou também a proposta de reforma da educação por parte do Governo, criticando que nada seja dito \"sobre o ensino técnico e profissional\" ou sobre \"os jovens que nem estudam nem trabalham\".\nLeia Também: Carneiro diz que detenção de jornalista da CMTV é \"inaceitável\"",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Ricardo Silva. “FC Porto é uma equipa extremamente competente”",
+   "enlace": "https://rr.pt/bola-branca/noticia/futebol-nacional/2026/12/20/ricardo-silva-fc-porto-e-uma-equipa-extremamente-competente/498335/?utm_medium=rss",
+   "publicada": "2026-12-20T15:57+00:00",
+   "vista": "2026-12-20T15:59+00:00",
+   "resumen": "A partida entre Famalicão e FC Porto, para a jornada 15 da I Liga, está marcada para as 20h45 desta segunda-feira.",
+   "texto": "Famalicão\nRicardo Silva. “FC Porto é uma equipa extremamente competente”\n20 dez, 2026 - 15:57\nA partida entre Famalicão e FC Porto, para a jornada 15 da I Liga, está marcada para as 20h45 desta segunda-feira.\nO treinador do Famalicão, Ricardo Silva, acredita que vai ser um jogo difícil contra o FC Porto, mas acredita que pode pontuar.\nPreparação de um jogo contra FC Porto\n\"Prepara-se como se preparam todos os jogos. Tem a particularidade de ser contra o líder do campeonato, que ainda não perdeu, mas da nossa parte a preparação é a mesma. Procurando, naturalmente, perceber de que forma e podemos contrariar e lutar por aquilo que é o objetivo do jogo\".\nComo é que se trava este FC Porto?\n\"Vai ser uma tarefa muito difícil, temos a consciência disso porque o FC Porto é uma equipa extremamente competente, e tem demonstrado isso jogo após jogo. É uma equipa que causa sempre muitas dificuldades aos seus adversários. É uma equipa muito intensa nas suas ações, embora eu ache que até estarei a ser injusto ao começar por falar na intensidade porque o FC Porto é muito mais do que a sua intensidade. É uma equipa que tem uma primeira fase de construção que prepara muito bem e procura desmontar sempre a primeira linha de pressão do adversário para encontrar o seis e colocar o jogo de frente. Uma equipa muito objetiva a chegar à baliza, chega à baliza com poucos toques. Isso vai exigir da nossa parte alguns cuidados tanto na nossa primeira fase de construção, como depois também do ponto de vista defensivo, a fechar determinados espaços. O FC Porto tem dinâmicas muito definidas de corredores, muita mobilidade. Há alguns padrões que nós identificamos, que vamos, naturalmente, procurar contrariar\".\nOportunidade para bater o pé a um dos grandes\n\"Esta é uma oportunidade que temos, porque é o próximo jogo. É mais um jogo em que temos a oportunidade de voltar a ser consistentes, de demonstrar que temos ideias e capacidades para pô-las em prática. Naturalmente, é um adversário de dificuldade alta, um adversário que ainda não perdeu na Liga, que foi travado uma vez com um empate, e sabemos que é muito difícil contrariar isso. Agora, para mim e para nós não existe outra forma de preparar um jogo que não seja com a perspetiva e com a possibilidade de o ganhar. E isso foi o que nós fizemos esta semana, conscientes, naturalmente, das dificuldades que vamos ter pela frente\".\nA partida entre Famalicão e FC Porto está marcada para as 20h45 desta segunda-feira.\n- Bola Branca 18h15\n- 18 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Incêndio em habitação deixa três desalojados no concelho de Aljustrel",
+   "enlace": "https://rr.pt/noticia/pais/2026/12/20/incendio-em-habitacao-deixa-tres-desalojados-no-concelho-de-aljustrel/498334/?utm_medium=rss",
+   "publicada": "2026-12-20T15:54+00:00",
+   "vista": "2026-12-20T15:59+00:00",
+   "resumen": "Causas do incêndio estão ainda por apurar.",
+   "texto": "Beja\nIncêndio em habitação deixa três desalojados no concelho de Aljustrel\n20 dez, 2026 - 15:54 • Lusa\nCausas do incêndio estão ainda por apurar.\nTrês pessoas, do mesmo agregado familiar, ficaram este domingo desalojadas na sequência de um incêndio na sua habitação em Ervidel, no concelho de Aljustrel, distrito de Beja, disseram fontes da Proteção civil e da GNR.\nFonte do Comando Sub-Regional de Emergência e Proteção Civil do Baixo Alentejo indicou à agência Lusa que o alerta para o incêndio foi dado às 11h37, estando, às 15h35, \"ainda em fase de rescaldo\".\nJá a fonte da GNR adiantou que as três pessoas \"não se encontravam na habitação\" aquando do incêndio, \"cujas causas estão ainda por apurar\".\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\nAs operações de socorro mobilizaram os bombeiros voluntários de Aljustrel, Beja e Ferreira do Alentejo, assim como a GNR, a Proteção Civil Municipal de Aljustrel e uma equipa da E-Redes, num total de 23 operacionais, apoiados por 11 veículos.\n- Noticiário das 15h\n- 20 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Vasco Seabra. “Jogo de exigência máxima” contra Benfica",
+   "enlace": "https://rr.pt/bola-branca/noticia/futebol-nacional/2026/12/20/vasco-seabra-jogo-de-exigencia-maxima-contra-benfica/498333/?utm_medium=rss",
+   "publicada": "2026-12-20T15:47+00:00",
+   "vista": "2026-12-20T15:59+00:00",
+   "resumen": "O Rio Ave recebe o Benfica esta segunda-feira, a partir das 18h45.",
+   "texto": "Rio Ave\nVasco Seabra. “Jogo de exigência máxima” contra Benfica\n20 dez, 2026 - 15:47\nO Rio Ave recebe o Benfica esta segunda-feira, a partir das 18h45.\nO treinador do Rio Ave, Vasco Seabra, considera que a sua equipa terá de apresentar o seu melhor nível para vencer o Benfica.\n\"Vamos enfrentar um adversário muito poderoso e temos de estar muito poderosos também. Para encarar o Benfica, temos de ter a nossa melhor versão, a roçar a perfeição, e, naquilo que são as nossas maiores forças, conseguir que estejam no nível máximo\", afirmou.\nO técnico reconhece o bom momento dos encarnados, mas encara a partida como uma oportunidade para avaliar a evolução do Rio Ave.\n\"É um jogo de exigência máxima, de concentração absoluta, em que temos de ser nós mesmos, com muita coragem e personalidade, enfrentando o jogo com essa raça, crença e determinação para querermos ser melhores\", reforçou.\nO Rio Ave recebe o Benfica esta segunda-feira, a partir das 18h45.\n- Bola Branca 18h15\n- 18 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "União Europeia lamenta execuções na Jordânia e pede moratória sobre pena de morte no país",
+   "enlace": "https://rr.pt/noticia/mundo/2026/12/20/uniao-europeia-lamenta-execucoes-na-jordania-e-pede-moratoria-sobre-pena-de-morte-no-pais/498332/?utm_medium=rss",
+   "publicada": "2026-12-20T15:33+00:00",
+   "vista": "2026-12-20T15:59+00:00",
+   "resumen": "Nove pessoas foram executadas na Jordânia, após terem sido condenadas à morte por “terrorismo”.",
+   "texto": "Médio Oriente\nUnião Europeia lamenta execuções na Jordânia e pede moratória sobre pena de morte no país\n20 dez, 2026 - 15:33 • Lusa\nNove pessoas foram executadas na Jordânia, após terem sido condenadas à morte por “terrorismo”.\nA União Europeia (UE) lamentou este domingo a execução de nove pessoas condenadas à morte por “terrorismo” na Jordânia, apelando ao país para que restabeleça uma moratória sobre a pena de morte.\nEstas execuções são “profundamente lamentáveis (…). Os responsáveis por atos terroristas devem ser levados à justiça. Mas, mesmo os crimes mais hediondos, não podem justificar a pena de morte”, sublinhou a União Europeia.\n“A Jordânia deveria restabelecer a sua moratória sobre as execuções, o que constituiria um primeiro passo para a abolição total da pena de morte. Esta questão continuará a ser uma prioridade nas nossas discussões com a Jordânia”, assegurou a UE, num comunicado conjunto da chefe da diplomacia europeia, Kaja Kallas, e das comissárias Dubravka Suica (Mediterrâneo) e Hadja Lahbib (Igualdade).\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\nNove pessoas foram executadas na Jordânia, após terem sido condenadas à morte por “terrorismo”, anunciou o Governo, o que representa a maior onda de execuções no reino desde há quase 10 anos.\n“Ao amanhecer, foram executadas sentenças de morte por enforcamento na prisão de Swaqa”, a 70 quilómetros da capital Amã, “contra nove pessoas consideradas culpadas de crimes terroristas”, indicou o ministro da Comunicação e porta-voz do Governo jordano, Mohammed al-Momani.\nEntre os executados, encontram-se três homens condenados à morte pelo ataque a uma igreja ortodoxa grega a 23 de outubro, em Karak, no sul do país.\nAs execuções anteriores na Jordânia remontam a 21 de junho, quando as autoridades executaram seis pessoas, nomeadamente pelo homicídio de membros das forças de segurança.\nO porta-voz do Governo tinha então indicado que mais de 100 condenados se encontravam no corredor da morte das prisões jordanas.\nAs execuções de junho puseram fim a uma moratória de nove anos, desde a execução, em março de 2017, de 15 “terroristas e criminosos”.\nEntre os outros executados encontra-se um homem considerado culpado de ter esfaqueado mortalmente um polícia frente à embaixada do Sri Lanka, a 05 de novembro.\nOutros dois tinham sido condenados pelo atentado reivindicado pelo grupo Estado Islâmico (EI) contra a cidadela de Karak, um local turístico do século XII, em dezembro de 2016.\nO ataque causou 10 mortos, incluindo sete polícias, dois civis jordanos e uma turista canadiana.\nUm cidadão sírio ligado ao EI foi também executado.\nO parlamento jordano aprovou, a 10 de dezembro, um endurecimento da legislação antiterrorista, alargando a definição de infrações e reforçando as medidas de vigilância, bem como a confiscação de bens.\nA definição de ato terrorista foi alterada para incluir explicitamente a divulgação, a promoção, o apoio ou a aprovação do extremismo “que prejudique a segurança nacional”.\n- Noticiário das 15h\n- 20 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Farioli. \"Não acredito que alguém queira deixar este clube”",
+   "enlace": "https://rr.pt/bola-branca/noticia/porto/2026/12/20/farioli-nao-acredito-que-alguem-queira-deixar-este-clube/498330/?utm_medium=rss",
+   "publicada": "2026-12-20T15:32+00:00",
+   "vista": "2026-12-20T15:59+00:00",
+   "resumen": "Os dragões defrontam, esta segunda-feira, o Famalicão, a partir das 20h45.",
+   "texto": "FC Porto\nFarioli. \"Não acredito que alguém queira deixar este clube”\n20 dez, 2026 - 15:32 • Lusa\nOs dragões defrontam, esta segunda-feira, o Famalicão, a partir das 20h45.\nO treinador do FC Porto, Francesco Farioli, manifesta o desejo de manter a maioria do plantel no mercado de transferências de janeiro, admitindo a possível saída de futebolistas menos utilizados.\nNa véspera da visita ao Famalicão, da 15ª ronda da I Liga de futebol, o técnico italiano mostrou-se convicto de que os jogadores dos campeões nacionais não estarão interessados em abandonar o clube, mesmo perante propostas aliciantes.\n\"Não acredito que, mesmo perante uma boa proposta, alguém queira deixar este clube, porque penso que todos estão muito felizes por ficar, por competir e têm o desejo de ajudar a equipa até ao final da temporada\", declarou, em conferência de imprensa, no Olival.\nFarioli apontou a estabilidade do plantel como um fator fundamental para responder às crescentes exigências competitivas, antevendo um reforço da concorrência na segunda metade da temporada.\n\"Pelo que leio, esperamos que o nosso adversário invista bastante no mercado, se as vossas notícias estiverem corretas. Sabemos que tudo se está a tornar cada vez mais difícil e temos de estar preparados para isso\", afirmou, sem identificar o clube a que se referia.\nO treinador dos dragões destacou que 27 dos 29 futebolistas do plantel já tiveram a oportunidade de ser titulares em pelo menos um encontro e reiterou a importância da profundidade do grupo de trabalho, perante a perspetiva de disputar nove a 10 jogos até ao final de janeiro, entre campeonato, `final four` da Taça da Liga e Liga dos Campeões.\nPara a deslocação a Famalicão, Farioli confirmou a ausência do avançado mexicano Santiago Gimenez e elogiou a organização coletiva dos minhotos.\n\"O Famalicão é uma equipa com uma identidade muito clara com bola. Tem muitos padrões de jogo que nos são familiares, talvez em espaços diferentes, mas é uma equipa que quer jogar, muito corajosa e claramente bem organizada\", analisou.\nO italiano rejeitou ainda que o facto de o FC Porto entrar em campo depois do Benfica possa condicionar a abordagem dos campeões nacionais ao encontro da 15ª jornada.\n\"As margens estão a tornar-se cada vez menores em tudo. Qualquer circunstância pode alterar a dinâmica do jogo, por isso imaginem se desviarmos a nossa atenção para outro campo\", vincou.\nSobre a ausência de Pablo Rosario dos últimos dois encontros, Farioli salientou a polivalência do internacional dominicano, sem esclarecer se o médio regressará à titularidade frente aos famalicenses, e elogiou as exibições de Alan Varela.\n\"O Pablo é, seguramente, um jogador importante. [...] Pelas suas exibições e pela capacidade de nos ajudar em várias posições, tornou-se um jogador importante para o plantel, tal como muitos outros\", concluiu.\nO FC Porto, líder da I Liga, com 40 pontos, mais três do que o Benfica, segundo classificado, desloca-se ao terreno do Famalicão, 10º, com 17, na segunda-feira, a partir das 20h45, em jogo sob arbitragem de Miguel Nogueira, da associação de Lisboa.\n- Bola Branca 18h15\n- 18 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Marco Silva. “Total foco no jogo com o Rio Ave\"",
+   "enlace": "https://rr.pt/bola-branca/noticia/benfica/2026/12/20/marco-silva-total-foco-no-jogo-com-o-rio-ave/498329/?utm_medium=rss",
+   "publicada": "2026-12-20T15:20+00:00",
+   "vista": "2026-12-20T15:59+00:00",
+   "resumen": "A partida em Vila do Conde está marcada para as 18h45 desta segunda-feira.",
+   "texto": "Benfica\nMarco Silva. “Total foco no jogo com o Rio Ave\"\n20 dez, 2026 - 15:20 • Lusa\nA partida em Vila do Conde está marcada para as 18h45 desta segunda-feira.\nO treinador do Benfica, Marco Silva, garante \"zero pensamento\" no dérbi da I Liga de futebol da próxima semana e lembra que \"não adianta\" pensar no Sporting antes do duelo de segunda-feira com o Rio Ave.\n\"Zero pensamento no jogo seguinte. Nenhuma referência, nenhuma análise, nada. Esse seria o primeiro erro que cometeríamos para o jogo de amanhã [segunda-feira]\", vincou o técnico dos encarnados, no Seixal, durante a antevisão da visita ao Rio Ave.\nO Benfica desloca-se a Vila do Conde na segunda-feira, cerca de uma semana antes de receber o Sporting, em 29 de dezembro, num encontro em que não pode perder pontos, sob pena de ver o líder, o FC Porto, alargar a distância no topo da tabela.\nPorém, o \"foco total\" do plantel encarnado está no encontro da 15ª jornada frente aos vila-condenses, assegurou Marco Silva.\n\"A partir do momento em que estamos proibidos de perder pontos, não adianta pensar [no jogo] daqui a 10 dias quando o de amanhã é o mais importante. Total foco no jogo com o Rio Ave\", insistiu.\nOs encarnados, de resto, partem \"muito confiantes\" para o ciclo de jogos que se avizinha, que inclui, também, as meias-finais da Taça da Liga, frente ao FC Porto, em janeiro, mas Silva considera \"importante ganhar jogos\" para manter o estado de espírito.\n\"Precisamos de continuar a ganhar jogos para nos continuar a dar confiança. Não se podem ganhar sempre jogos de uma forma clara, com resultados expressivos. Isso não existe ao longo de uma temporada. Sei que acaba por dar muita confiança aos adeptos, mas, para nós, três pontos são três pontos\", resumiu.\nPara a visita ao Rio Ave, o técnico não deverá contar, ainda, com Leandro Barreiro, mas o médio está \"praticamente a 100%\" e deve voltar às contas já no jogo seguinte, contra o Sporting.\n\"Para amanhã, se calhar, é muito cedo para estar envolvido na lista [de convocados], mas para o próximo jogo, com uma semana para preparar, com mais treinos em cima, acredito que estará disponível e, assim, poder ajudar a equipa antes do final do ano\", adiantou o técnico.\nO Benfica visita o Rio Ave na segunda-feira, em encontro com início previsto para as 18h45, no Estádio do Rio Ave Futebol Clube, em Vila do Conde, e arbitragem de Luís Godinho (AF Évora).\nA equipa orientada por Marco Silva entra em campo antes do FC Porto, que visita o Famalicão, duas horas depois, e procura pressionar o líder, que segue com três pontos de vantagem, uma semana antes de receber o Sporting, terceiro classificado a sete pontos das águias e a 10 dos dragões.\nO Rio Ave, 15º classificado, com 12 pontos, \"está no seu melhor momento da temporada em termos de resultados\", de acordo com Marco Silva, uma vez que não perde há três jogos e vem de uma vitória no terreno do Marítimo (2-1), a primeira nos últimos dois meses na I Liga.\n\"Precisamos de um Benfica forte, como sempre, para jogar ao nosso nível e de estar perto da nossa melhor versão para ganharmos o jogo\", advertiu Marco Silva.\n- Bola Branca 18h15\n- 18 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Polícia de Berlim detém suspeito de planear atentado contra mercado de Natal",
+   "enlace": "https://rr.pt/noticia/mundo/2026/12/20/policia-de-berlim-detem-suspeito-de-planear-atentado-contra-mercado-de-natal/498328/?utm_medium=rss",
+   "publicada": "2026-12-20T15:16+00:00",
+   "vista": "2026-12-20T15:59+00:00",
+   "resumen": "No sábado, completaram-se 10 anos do atentado ao mercado de Natal de Breitscheidplatz, em Berlim, que fez 13 mortos.",
+   "texto": "Alemanha\nPolícia de Berlim detém suspeito de planear atentado contra mercado de Natal\n20 dez, 2026 - 15:16 • Lusa\nNo sábado, completaram-se 10 anos do atentado ao mercado de Natal de Breitscheidplatz, em Berlim, que fez 13 mortos.\nA polícia de Berlim deteve preventivamente um homem com ligações ao extremismo islâmico, por receio de que estivesse a planear um atentado contra um mercado de Natal, 10 anos depois do atentado mortal na capital, foi este domingo anunciado.\nO suspeito, um homem de 23 anos, foi detido entre a noite de sexta-feira e sábado, por violar as condições impostas pela justiça quanto aos termos da sua liberdade condicional, disse um porta-voz da polícia de Berlim, em declarações à agência de notícias AFP, sem especificar quais.\nSegundo o jornal alemão Die Zeit, o detido é um cidadão sírio e simpatizante do grupo Estado Islâmico, que se encontrava sob vigilância policial desde o atentado à Parada do Orgulho LGBT (lésbicas, gays, bissexuais e transgénero) de Berlim que ocorreu este verão.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\nO homem visitou vários mercados de Natal nos últimos dias, apesar da proibição de frequentar estes locais, segundo o jornal.\nUm juiz ordenou a sua detenção preventiva até 25 de dezembro, inclusive, informou a polícia à AFP. Estas detenções podem durar no máximo sete dias na capital alemã.\nNo sábado, completaram-se 10 anos do atentado ao mercado de Natal de Breitscheidplatz, em Berlim, que fez 13 mortos e foi o ataque jihadista mais mortífero em solo alemão.\nTrinta mortos e dezenas de feridos numa década. Principais ataques contra multidões na Alemanha\nO último aconteceu no sábado, durante uma parada d(...)\nEsta domingo, a cidade de Magdeburgo, no leste da Alemanha, assinalou dois anos desde o atentado com um carro armadilhado num mercado de Natal, que fez seis mortos e mais de 300 feridos, tendo o ataque sido cometido por um médico saudita com tendências islamofobias, segundo os investigadores.\nEm alerta máximo devido à ameaça de novos ataques no país, as autoridades alemãs reforçaram significativamente a segurança nestes locais populares durante a época de Natal e passagem de ano.\nNo sábado, o ministro dos Negócios Estrangeiros, Friedrich Merz, declarou que o Governo alemão estava a fazer tudo o que era possível para garantir que “os mercados de Natal, parte integrante da cultura alemã, se mantêm seguros”.\n- Noticiário das 15h\n- 20 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "RTVC",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Largas colas este domingo en la conocida como 'la gasolinera de la suerte de Tenerife' - Radio Televisión Canaria",
+   "enlace": "https://rtvc.es/largas-colas-este-domingo-en-la-conocida-como-la-gasolinera-de-la-suerte-de-tenerife-20-diciembre-2026/",
+   "publicada": "2026-12-20T15:14+00:00",
+   "vista": "2026-12-20T15:59+00:00",
+   "resumen": "",
+   "texto": "Este próximo martes 22 de diciembre, La Chasnera tendrá una nueva oportunidad para prolongar su particular racha de buena suerte\nmartes 22 de diciembre, La Chasnera tendrá una nueva oportunidad para prolongar su particular racha de buena suerte y alcanzar los catorce sorteos consecutivos repartiendo premios, así como dejando ilusión, sonrisas y nervios.\nSon muchos los que apuran estos días para comprar números para el Sorteo de la Lotería de Navidad. Este año se repartirá 98 millones de euros más que el año pasado. Ante ello, siempre han existido lugares clave, uno de ellos, es la conocida como ‘la gasolinera de la suerte de Tenerife’, donde las colas este domingo han comenzado desde muy temprano.\nMiles de personas se acercan hasta el establecimiento cada año con la esperanza de que la suerte sonría. Hasta el momento, La Chasnera ha acumulado un gran historial de premios de la Lotería de Navidad en la última década. Uno de ellos ha sido el Gordo, que ha dejado un buen pellizco en varias ocasiones. Pero sus clientes también han podido celebrar un Tercero, un Cuarto…\nLotería de Navidad\nEste próximo martes 22 de diciembre, La Chasnera tendrá una nueva oportunidad para prolongar su particular racha de buena suerte y alcanzar los catorce sorteos consecutivos repartiendo premios, así como dejando ilusión, sonrisas y nervios.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "EN VIVO: CD Tenerife – Real Oviedo (0-0)",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/en-vivo-cd-tenerife-real-oviedo-0-0/",
+   "publicada": "2026-12-20T15:15+00:00",
+   "vista": "2026-12-20T15:59+00:00",
+   "resumen": "Los blanquiazules buscan reencontrarse con la victoria liguera en casa",
+   "texto": "¿Te tocó? Comprueba tu décimo de la Lotería de Navidad\nPatrocinado por\n¿Te ha tocado? Comprueba tu décimo de la Lotería de Navidad\nImporte por décimo de 20 €.\nEl CD Tenerife afronta este domingo un nuevo compromiso como local en LALIGA HYPERMOTION, en el que recibe al Real Oviedo. Los blanquiazules buscan en este encuentro reencontrarse con la victoria liguera en casa, prolongando las buenas sensaciones tras sellar esta semana su pase a los octavos de final de la Copa del Rey MAPFRE ante el FC Andorra.\nMás allá de ese impulso en la competición copera, el equipo encabezado por Álvaro Cervera ha incidido en la importancia de mantener la solidez colectiva y hacerse fuertes en casa para cerrar el año 2026 con un resultado positivo ante sus aficionados en el Heliodoro Rodríguez López.\nEl Real Oviedo visita la Isla con la intención de firmar un buen cierre de año en LALIGA HYPERMOTION y competir en un estadio exigente como es el Heliodoro Rodríguez López. No obstante el entrenador blanquiazul reconoce “la dificultad que tendremos frente a un equipo que llega en un momento muy peligroso”.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "El 37,6% de las mujeres que viven en hogares de bajos ingresos sufre violencia machista",
+   "enlace": "https://www.canarias7.es/sociedad/376-mujeres-viven-hogares-bajos-ingresos-sufre-20261220164833-ntrc.html",
+   "publicada": "2026-12-20T14:49+00:00",
+   "vista": "2026-12-20T15:59+00:00",
+   "resumen": "Se trata de 7,3 puntos más del conjunto de mujeres, según se desprende del informe 'Prevención y participación: estrategias contra la violencia de género en contextos de pobreza'",
+   "texto": "El 37,6% de las mujeres que viven en hogares de bajos ingresos sufre violencia machista\nSe trata de 7,3 puntos más del conjunto de mujeres, según se desprende del informe 'Prevención y participación: estrategias contra la violencia de género en contextos de pobreza'\nC. P. S.\nEl 37,6% de las mujeres que viven en hogares de bajos ingresos ha sufrido algún tipo de violencia en la pareja, 7,3 puntos ... más del conjunto de mujeres. Así se desprende del informe 'Prevención y participación: estrategias contra la violencia de género en contextos de pobreza', que analiza la relación entre pobreza, exclusión social y violencias machistas' que ha presentado la Red Europea de Lucha contra la Pobreza y la Exclusión Social en el Estado Español (EAPN-ES)\nLa falta de ingresos propios, las dificultades de acceso a una vivienda, las responsabilidades de cuidados y la insuficiencia de las redes de apoyo «pueden limitar las alternativas de las mujeres e, incluso, condicionar su retorno a una relación de violencia», según se desprende del estudio.\nUno de los principales hallazgos del estudio, según recoge Europa Press, es «la relación bidireccional entre pobreza y violencias machistas». La organización ha señalado que la situación socioeconómica de las mujeres condiciona tanto su exposición a determinadas formas de violencia como los recursos para afrontarlas, mientras que las propias violencias pueden desencadenar o agravar «procesos de pobreza y exclusión social».\nPara profundizar en esta relación, la red ha constituido un grupo de Investigación-Acción Participativa integrado por ocho mujeres, situando en el centro de la investigación «el conocimiento de las mujeres con experiencia de pobreza». En el encuentro ha participado también un diálogo multiactor con profesionales de entidades sociales y representantes de distintos ámbitos de intervención.\nA partir de la Macroencuesta de Violencia contra la Mujer 2024, EAPN-ES ha señalado que «todas las formas de violencia en la pareja analizadas son más frecuentes entre las mujeres de hogares con ingresos mensuales de hasta 1.200 euros». La diferencia es especialmente acusada en la violencia económica, que ha afectado al 19,2% de estas mujeres, frente al 11,7% del conjunto de mujeres de 16 años o más.\nLa investigación también señala el papel de la división sexual del trabajo. La red ha explicado que las desiguales oportunidades laborales y la dedicación a los cuidados no remunerados limitan la generación de ingresos propios y, en contextos de pobreza, los mandatos de género «pueden condicionar sus decisiones respecto a su propia protección».\nFeminización de la pobreza\nAnte esta realidad, EAPN-ES ha reivindicado que «la lucha contra la feminización de la pobreza forme parte de las políticas de prevención de las violencias machistas». Para ello, considera fundamental avanzar hacia un sistema público de cuidados que garantice «el derecho a cuidar y a recibir cuidados».\nLa red ha advertido también de que las respuestas institucionales «pueden reproducir las desigualdades socioeconómicas». Las prácticas de tutelaje, la sospecha sobre el uso de las ayudas o el cuestionamiento de las capacidades de las mujeres pueden generar desconfianza y disuadirlas de solicitar ayuda, a lo que se suman las barreras administrativas para las mujeres migrantes en situación irregular.\nEn este sentido, EAPN-ES ha reclamado «garantizar que la pobreza no constituya por sí misma un criterio de negligencia parental» y asegurar «el acceso efectivo a la protección y a la justicia para todas las mujeres». La organización ha insistido en que las campañas centradas en promover la denuncia resultan insuficientes si no van acompañadas de garantías efectivas de protección.\nPor ello, la red ha defendido «una reparación que no se limite a restituir las condiciones de vida anteriores a la violencia», especialmente cuando estas ya estaban atravesadas por la pobreza. Garantizar la autonomía económica, la estabilidad residencial y unas condiciones de vida dignas, según ha subrayado, debe formar parte de las políticas de reparación.\nEn el mismo encuentro, la red ha presentado su informe '¿Por qué la pobreza afecta más a las mujeres? Caracterización de la feminización de la pobreza en España 2026'. Según sus resultados, el 26,8 % de las mujeres se encuentra en riesgo de pobreza o exclusión social (AROPE), frente al 24,5% de los hombres, brecha que, según ha explicado, se amplía a lo largo del ciclo vital.\nLas cifras son especialmente elevadas en hogares monomarentales (49,4%) y entre las mujeres migrantes, ya que el 54,4% de quienes tienen nacionalidad extracomunitaria está en AROPE. El informe concluye que la feminización de la pobreza no responde únicamente a «una menor disponibilidad de ingresos», sino también a una organización social y económica que reparte de forma desigual el empleo, los cuidados y la protección social.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Una pensionista pierde su pensión por irse a Marruecos y tendrá que devolver más de 32.000 euros a la Seguridad Social: el TSJC le quita su ayuda no contributiva por estar casi dos años fuera de España",
+   "enlace": "https://www.laprovincia.es/economia/2026/12/20/jubilada-pierde-pension-viajar-marruecos-seguridad-social-dv-137689632.html",
+   "publicada": "2026-12-20T15:26+00:00",
+   "vista": "2026-12-20T15:59+00:00",
+   "resumen": "Cuando un jubilado se marcha de España a otro país puede perder su pensión. Esto es lo que le ha ocurrido a una pensionista de Cataluña, que tendrá que devolver más de 30.000 euros a la Seguridad Social después de seguir cobrando su pensión durante una estancia prolongada en Marruecos. La mujer permaneció fuera de España más tiempo del permitido para mantener el derecho a su prestación, por lo que el pago debería haberse suspendido. Sin embargo, continuó percibiendo las mensualidades y acumuló una importante deuda con la Tesorería General de la Seguridad Social (TGSS). Ahora, el Tribunal Super",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El Rayo gana al Málaga y amarga el estreno de Paco López",
+   "enlace": "https://www.laprovincia.es/deportes/2026/12/20/rayo-gana-malaga-estreno-paco-lopez-137689550.html",
+   "publicada": "2026-12-20T15:23+00:00",
+   "vista": "2026-12-20T15:59+00:00",
+   "resumen": "El Rayo Vallecano, con goles de Adrià Pedrosa, Jorge de Frutos y el portero Alfonso Herrero en propia puerta, logró una victoria con sufrimiento (3-2) que le permite despedir el año lejos de un descenso en el que está el Málaga, que sigue hundido como colista y volvió a demostrar sus carencias defensivas en el estreno en el banquillo de Paco López.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Trump alimenta de nuevo la teoría del fraude electoral y anuncia la publicación de un informe",
+   "enlace": "https://www.laprovincia.es/mundo/2026/12/20/trump-alimenta-teoria-fraude-electoral-publicacion-informe-137689243.html",
+   "publicada": "2026-12-20T15:10+00:00",
+   "vista": "2026-12-20T15:59+00:00",
+   "resumen": "El presidente de Estados Unidos, Donald Trump, ha anunciado este domingo la presentación \"en el momento oportuno\" de un informe sobre el fraude electoral y la posible injerencia extranjera en los procesos electorales, incluidas las elecciones de medio mandato celebradas el pasado noviembre. Un documento que, según ha asegurado, recoge conclusiones \"exhaustivas y de gran precisión\".",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Jacques Cousteau, oceanógrafo: “La felicidad de la abeja y del delfín es existir. Para el ser humano, es saberlo y maravillarse por ello”",
+   "enlace": "https://ecologiaverde.elperiodico.com/jacques-cousteau-oceanografo-la-felicidad-de-la-abeja-y-del-delfin-es-existir-para-el-ser-humano-es-saberlo-y-maravillarse-por-ello-8316.html?utm_source=rss-noticias&utm_medium=feed&utm_campaign=ecologiaverde",
+   "publicada": "2026-12-20T15:00+00:00",
+   "vista": "2026-12-20T15:59+00:00",
+   "resumen": "",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Partido Valencia Basket - La Laguna Tenerife, en imágenes",
+   "enlace": "https://www.eldia.es/deportes/2026/12/20/partido-valencia-basket-laguna-tenerife-137689757.html",
+   "publicada": "2026-12-20T15:40+00:00",
+   "vista": "2026-12-20T15:59+00:00",
+   "resumen": "Imágenes del partido de la Liga Endesa entre el Valencia Basket y La Laguna Tenerife.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El Rayo gana al Málaga y amarga el estreno de Paco López",
+   "enlace": "https://www.eldia.es/deportes/2026/12/20/rayo-gana-malaga-estreno-paco-lopez-137689559.html",
+   "publicada": "2026-12-20T15:23+00:00",
+   "vista": "2026-12-20T15:59+00:00",
+   "resumen": "El Rayo Vallecano, con goles de Adrià Pedrosa, Jorge de Frutos y el portero Alfonso Herrero en propia puerta, logró una victoria con sufrimiento (3-2) que le permite despedir el año lejos de un descenso en el que está el Málaga, que sigue hundido como colista y volvió a demostrar sus carencias defensivas en el estreno en el banquillo de Paco López.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Trump alimenta de nuevo la teoría del fraude electoral y anuncia la publicación de un informe",
+   "enlace": "https://www.eldia.es/internacional/2026/12/20/trump-alimenta-teoria-fraude-electoral-publicacion-informe-137689238.html",
+   "publicada": "2026-12-20T15:10+00:00",
+   "vista": "2026-12-20T15:59+00:00",
+   "resumen": "El presidente de Estados Unidos, Donald Trump, ha anunciado este domingo la presentación \"en el momento oportuno\" de un informe sobre el fraude electoral y la posible injerencia extranjera en los procesos electorales, incluidas las elecciones de medio mandato celebradas el pasado noviembre. Un documento que, según ha asegurado, recoge conclusiones \"exhaustivas y de gran precisión\".",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Todo listo en Garachico por si entran las olas: cortes de tráfico preparados y prohibición de aparcamiento en las vías alternativas",
+   "enlace": "https://www.eldia.es/tenerife/2026/12/20/listo-garachico-entran-olas-cortes-137688474.html",
+   "publicada": "2026-12-20T15:01+00:00",
+   "vista": "2026-12-20T15:59+00:00",
+   "resumen": "La experiencia es un grado y pocas localidades tienen tanta historia con la entrada del mar en la tierra como Garachico. El municipio del Norte de Tenerife, acostumbrado a que el oleaje acabe inundando la costa en cada temporal, ya se ha preparado por si el episodio de oleaje intenso de este domingo,con olas de hasta cuatro metros, alcanza el litoral.",
    "texto": null,
    "texto_estado": "no_pedido (solo titulares)"
   }
