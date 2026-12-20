@@ -317,6 +317,328 @@
     }
    },
    "noticias_nuevas": 41
+  },
+  {
+   "hora": "2026-12-20T01:51+00:00",
+   "por_fuente": {
+    "Euronews": 0,
+    "Europa Press": 0,
+    "Diário de Notícias": 0,
+    "BBC": 2,
+    "Al Jazeera": 3,
+    "DW": 0,
+    "NPR": 0,
+    "Politico Europe": 0,
+    "France 24": 2,
+    "EUobserver": 0,
+    "RTVE": 0,
+    "elDiario.es": 0,
+    "20minutos": 0,
+    "El Confidencial": 1,
+    "The Objective": 0,
+    "RTP": 5,
+    "SIC Notícias": 0,
+    "CNN Portugal": 1,
+    "Notícias ao Minuto": 0,
+    "Renascença": 0,
+    "Canarias Ahora": 0,
+    "RTVC": 0,
+    "Diario de Avisos": 2,
+    "Canarias7": 0,
+    "La Provincia": 0,
+    "El Día": 0,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "Euronews",
+     "error": "HTTPError: 406 Client Error: Not Acceptable for url: https://www.euronews.com/rss"
+    },
+    {
+     "fuente": "Europa Press",
+     "error": "HTTPError: 403 Client Error: Forbidden!!! for url: https://www.europapress.es/rss/rss.aspx"
+    },
+    {
+     "fuente": "Diário de Notícias",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.dn.pt/"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 22,
+     "repetidas": 18,
+     "antiguas": 2,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T01:15+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 22,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T01:12+00:00"
+    },
+    "DW": {
+     "leidas": 135,
+     "repetidas": 25,
+     "antiguas": 110,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T00:26+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T00:38+00:00"
+    },
+    "Politico Europe": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T10:05+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 22,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T22:59+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 8,
+     "antiguas": 12,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T15:50+00:00"
+    },
+    "RTVE": {
+     "leidas": 58,
+     "repetidas": 37,
+     "antiguas": 18,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 110,
+     "repetidas": 93,
+     "antiguas": 17,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T20:41+00:00"
+    },
+    "20minutos": {
+     "leidas": 190,
+     "repetidas": 164,
+     "antiguas": 25,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T23:01+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 15,
+     "repetidas": 13,
+     "antiguas": 1,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T01:00+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T23:30+00:00"
+    },
+    "RTP": {
+     "leidas": 8,
+     "repetidas": 3,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada (RSS vacío)"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T20:40+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 49,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T01:00+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 636,
+     "antiguas": 64,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T00:13+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 25,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 88,
+     "repetidas": 36,
+     "antiguas": 52,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T19:12+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 23,
+     "antiguas": 20,
+     "descartadas": 0,
+     "no_noticias": 17,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Diario de Avisos": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T01:20+00:00"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 91,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 9,
+     "sobran": 0,
+     "mas_reciente": "2026-12-19T23:41+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 17,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T00:26+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 17,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T00:26+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 58,
+     "repetidas": 12,
+     "antiguas": 46,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 53,
+     "repetidas": 9,
+     "antiguas": 43,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 0,
+     "antiguas": 20,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-16T18:13+00:00"
+    }
+   },
+   "noticias_nuevas": 16
   }
  ],
  "noticias": [
@@ -811,6 +1133,198 @@
    "resumen": "Con la mirada puesta en el largo plazo y partiendo de la idea de que la prioridad del CD Tenerife es la permanencia en Segunda División, no es una mala señal que el equipo tenga a su alcance la posibilidad de cubrir la mitad del camino con dos jornadas todavía por delante antes del cierre de la primera vuelta de la Hypermotion 26/27 (Las Palmas y Burgos). Porque la cota a alcanzar o a rebasar al final del curso sería la de los 50 puntos (hace un año fueron suficientes 41, hace dos valieron 46, en la 23/24 la salvación estuvo en 49...) y a los blanquiazules se les presenta la oportunidad de pas",
    "texto": null,
    "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
+   "enlace": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-20T01:15+00:00",
+   "vista": "2026-12-20T01:51+00:00",
+   "resumen": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
+   "texto": "Hiking boom draws more Kenyans to the mountains despite safety concerns\n- Published\nMarsha Mumbi Kariuki, 32, spends almost every weekend hiking, whatever the season.\nShe says she discovered it by \"accident\" at a corporate team-building event near the Kenyan capital, Nairobi.\nWhat started as a one-off experience soon became a regular activity. She began sharing stories and pictures of her hikes on social media, attracting a growing following among people curious about life on the trails.\nWithin months, she had quit her job at a technology start-up to pursue her new passion.\nIt has since grown into a business organising hiking expeditions for Kenya's expanding community of outdoor enthusiasts, many eager to experience the thrill of reaching a mountain summit.\nBut as more people take to the trails, the growing appetite for conquering mountains is also exposing hikers to serious risks.\nGlobally, hiking is among the most popular adventure travel activities, according to the Adventure Travel Trade Association.\nAlthough there are no publicly available figures on the number of hikers in Kenya, the Kenya Tourism Board says the activity has gained \"considerable momentum\" in recent years.\nFor beginners, Kariuki says, the attraction often goes beyond reaching a summit. Some are drawn by the sense of community, others want to keep fit or clear their minds, while some simply want to spend time in the outdoors.\nBut as their confidence grows, many begin seeking tougher trails and more demanding climbs, eager to test their limits.\nKariuki is quick to point out that hiking is a \"risky sport\".\n\"We are operating in an environment we have no control over,\" she tells the BBC.\n\"The biggest risk is in us wanting to push beyond what we can't control.\"\nFor many hikers, however, reaching the summit is the ultimate reward.\nThe sense of achievement, coupled with breathtaking views from the top, can make the physical and mental struggle worthwhile.\n\"When you get to the summit, you feel like you can conquer the world,\" says Martin Mumo, who says he has climbed mountains more than 50 times.\nHe began mountaineering about seven years ago, shortly before the Covid-19 pandemic.\nHis first major challenge was Elephant Hill in Kenya's Aberdare range. The trail winds through bamboo forests, with sections of waterlogged ground where hikers can sink into peat bogs or slip on muddy, uneven paths.\nIt is a demanding route that is not recommended for beginners. It requires proper preparation, suitable equipment, a reasonable level of fitness and mental readiness.\nMumo, however, had little idea of what awaited him when he first set out.\n\"It was a brutal experience getting to the summit,\" he says.\nBut the exhilaration of reaching the top proved irresistible, and he was hooked.\nSince then, he has climbed Mount Kenya several times, tackled Tanzania's Mount Meru and Kilimanjaro, Africa's highest mountain, as well as Uganda's Rwenzori Mountains.\nOne of his proudest achievements was reaching the summit of Ama Dablam in Nepal, a technically challenging mountain in the Himalayas.\nHe says he was inspired by the story of Kenyan mountaineer James Muhia, who lost four fingers during an expedition there in 2021.\nNow Mumo is preparing for what he considers the ultimate challenge, climbing Mount Everest.\nHe is not overly concerned about possible risks, believing that as a mountaineer, he can make informed decisions about the challenges he takes on, while recognising his limits.\nThere are instances in the past where he has had to turn back from a mountain, after assessing the risk to be too high, he says.\n\"For me, usually the threshold is if this is going to risk my life or someone else's life who is in the team, it's not worth pursuing,\" he tells the BBC.\nHis experience reflects a familiar pattern among passionate hikers - the desire to keep pushing further and taking on increasingly difficult climbs, despite the dangers.\nFor some, however, the consequences have been devastating, sometimes fatal.\nIn 2024, Kenyan climber Joshua Cheruiyot Kirui died while attempting to reach the summit of Mount Everest without supplementary oxygen.\nCloser to home, the disappearance of David Kihuna has highlighted the dangers that can arise even on familiar hiking routes.\nOn 14 November, Kihuna became separated from a group of six hikers and three mountain guides while traversing the Aberdare mountain range.\nDespite ongoing searches involving authorities and local communities, it remains unclear what happened to him. Kihuna is said to have hiked in the area several times before.\nA Kenya Wildlife Service (KWS) spokesman told the BBC that its criminal investigations department had taken over the matter.\nKelvin Gakure, vice-chairman of the Aberdare Guides and Porters Association, has been involved in the search alongside KWS, the military and members of the local community.\nHe describes the terrain being covered by search teams as \"very strenuous\".\nIn his eight years as a mountain guide, he says, the search has been the most difficult operation he has encountered.\nTeams on the ground have been supported by drones and helicopters, but there has so far been no trace of Kihuna.\n\"We are trying our best,\" he says.\nYet even as such incidents underline the dangers, experienced hikers continue to return to the mountains.\nNick Shiribwa, who runs a hiking organisation, says the sense of accomplishment that comes with reaching a summit often creates an appetite for even greater challenges.\n\"The excitement of conquering that mountain makes you desire to try something more difficult and complex in your next expedition,\" he says.\nHe believes this helps explain why some serious accidents and fatalities involve experienced hikers rather than beginners.\nHe has seen some become overconfident and ignore warning signs. Accounts of particularly difficult routes can even attract people who want to prove they can conquer them.\nPhysical exhaustion, severe altitude sickness, overconfidence and impaired decision-making are among the most common dangers he has encountered on the mountains.\nAnd as hiking becomes more popular, the risks are growing, with an increasingly competitive culture adding another dimension.\n\"Everyone wants to hike with the shortest time possible,\" Shiribwa says.\nThe growing number of people on nature trails is also raising concerns about the environmental impact of the sport.\nVictor Riitho, an avid hiker, says the rise of affordable commercial hiking groups has made it easier for more Kenyans to take up the activity.\nThese companies organise transport, provide information and guide participants through the experience, lowering some of the barriers that might otherwise discourage beginners.\nRiitho is also vice-chairman of the Mountain Club of Kenya, an organisation that promotes mountain safety, environmental conservation and guide training.\nLike other hiking enthusiasts, he attributes the sport's growing popularity partly to increased interest in fitness among Kenyans.\nWhile he sees this as a positive development, he warns that it has also brought \"overcrowded trails, littering and greater safety challenges\" in some areas.\n\"The biggest challenge is the increased human footprint. More people means more litter, more pressure on trails and more impact on the environment,\" he says.\nSome of Kenya's nature parks ban visitors from taking any plastic items in an effort to reduce waste and protect the environment. Riitho says such measures have helped address the problem.\nBut environmental concerns are only part of the challenge. Safety remains a major issue.\nMountaineering experts advise that before attempting to climb mountains, especially the challenging ones, hikers should ensure they have the right gear, stay close to their guides and remain alert to unpredictable mountain weather.\nThey also insist on the importance of knowing when to turn back, especially when their safety or health is at risk.\n\"The mountain will always be there, but you won't,\" Gakure says.\nRiitho believes hiking could be made safer through better training, more professional guiding services and clearly marked trails. He points to hiking experiences in Western countries, where he says such measures are more established.\nFor Shiribwa, however, part of the solution lies in changing the mindset of hikers themselves.\nRather than constantly testing the limits of their endurance, he believes people should pay more attention to the experience of the journey.\nMany mountaineers, he says, are so focused on what comes next that they struggle to appreciate what they have already achieved.\nHis own business has responded to this shift by moving beyond conventional mountain climbing to incorporate cultural experiences and visits to lesser-known destinations.\nThe Aberdares, Mount Kenya and Mount Longonot remain among Kenya's most popular hiking and climbing destinations.\nBut Shiribwa says he no longer leads groups to these routes as often as he once did.\nInstead, he is exploring destinations in West Pokot and Samburu, where outdoor activities can be combined with encounters with local communities and their cultures.\nHe also organises nature walks and ultrarunning events along natural landmarks, including the River Nile in Uganda, offering experienced outdoor enthusiasts different ways to challenge themselves.\nThe \"metamorphosis\" of hiking is already under way, he says.\nAs more people seek ways to connect with nature, he believes the future of the sport may lie not simply in conquering higher mountains, but in discovering new experiences along the way.\nYou may also be interested in:\n- Kenyan climber's body to be left on Everest - family \n  - Published30 May 2024\n- The black climbers chasing Mt Everest history \n  - Published9 April 2022\n- Mountain challenge inspires women to overcome fears \n  - Published8 May 2024\nGo to BBCAfrica.com, external for more news from the African continent.\nFollow us on Twitter @BBCAfrica, external, on Facebook at BBC Africa, external or on Instagram at bbcafrica, external",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "This family share a home with young offenders - and say it's tougher than regular prison",
+   "enlace": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-20T00:49+00:00",
+   "vista": "2026-12-20T01:51+00:00",
+   "resumen": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
+   "texto": "This family share a home with young offenders - and say it's tougher than regular prison\n- Published\nIt's 8am and five-year-old Naomi (not her real name) is eating breakfast at a large wooden table. Sitting alongside her, three young men quietly drink their morning coffee before heading out to the carpentry workshop.\nIt looks like an ordinary domestic scene, except the men are young offenders serving prison sentences, and the house is part of an open prison, located just outside Stuttgart in Germany.\nIt has no fences, no bars on its windows, and no locked doors.\nOverseeing the men are Naomi's mother and father, Debbie and Carsten, who are known as the \"house parents\".\n\"In the beginning we had serious doubts about moving in because we have a five-year-old daughter,\" says Debbie.\nBut eight months ago, she and her husband decided that any fears they had about what could go wrong were outweighed by their desire to help rehabilitate young offenders.\nDebbie and Carsten have a private apartment which is attached to the home they share with the young men, and one of them is paid a salary.\nThis scheme, known as Seehaus, or \"lake house\", was founded in 2003 by German entrepreneur Tobias Merckle, who spent years studying approaches to prison reform in Brazil and the United States.\nHe believed conventional prisons were failing to prepare young offenders for life after release and persuaded the regional government in Baden-Württemberg to try a different approach: allowing prisoners to serve their sentences in a family environment.\nIt was a controversial idea. When Seehaus first opened, it faced strong opposition from local residents - some of whom protested outside the facility.\nAnd more than two decades later, while its own data suggests it can cut reoffending rates, Seehaus and its sister site in Saxony remain the only schemes of their kind, and attempts to expand have never got off the ground on a large scale.\nSome in Germany - including Chancellor Friedrich Merz - believe prison sentences for young adults should be tougher, especially after the killing of a 20-year-old man by his peers in 2024, which thrust the issue of youth offending into the spotlight.\nBut Seehaus's advocates argue it is tough - and see it as a model for how to rehabilitate young criminals.\nThere are three family houses on the site, each with space for up to seven prisoners. Aged between 14 and 23, the young men here are serving custodial sentences for a range of offences, including robbery and drug-related crimes.\nThe programme specifically targets those with longer sentences for violent offences, but not everyone is eligible. Young offenders must apply from within the conventional prison system and must be drug-free before admission. Women, individuals subject to deportation, and those convicted of sexual offences are ineligible.\nDebbie and Carsten say their decision to move into Seehaus was not taken lightly.\nTo be house parents here at least one person in each couple must have relevant qualifications and since Debbie is a social worker, the couple felt they would be a good fit.\nThe facility is rooted in Christian values - although it houses offenders from any religious background and non-religious people - and this was a big selling point for Debbie and Carsten, who are practising Christians.\nThey say their faith and the principle of Nächstenliebe, love for one's neighbour, helped alleviate any concerns that their daughter might be in danger.\n\"Most of the men here have siblings themselves,\" says Debbie, when asked if they were ever worried. \"Most of them love kids. So they are really respectful with my daughter and treat her like their little sister.\"\nThere are safeguarding measures in place - for example, the offenders are only allowed to be with Naomi in communal areas, and are not permitted to be alone with her.\nThe peaceful surroundings might suggest a relatively comfortable alternative to prison. But Seehaus is far from easy. The young men wake at 05:45 for morning exercise, followed by breakfast with their house parents. Their days are tightly structured until lights out at 22:00.\nEven the smallest details of daily life are subject to rules. At mealtimes everyone must remain seated until the whole table has been served. Seehaus also operates a zero-tolerance policy towards abusive language and violence.\nFor young men who have struggled with authority and impulse control, and who often communicate through punches, these routines can present a significant challenge. Some find it so difficult they ask to serve their sentences back in a conventional setting.\n\"This environment is tougher than regular prison,\" says Debbie.\nResidents are assessed through a six-stage behavioural system, with privileges gradually introduced as they demonstrate progress. Initially, restrictions are severe with arrivals even being accompanied to the toilet.\nBut by following the rules and taking responsibility for their behaviour, they can earn privileges, including phone calls home and accompanied visits outside the facility.\nStructure wasn't something Fabian (not his real name) had much of in conventional prison. Although there were set times for exercise, he spent most of his day in a cell watching TV and feeling unproductive.\n\"At Seehaus you do things together and it feels like we are a team,\" he says, \"and this gives me the motivation to do better.\"\nFabian arrived after committing a serious crime, the details of which cannot be reported because of legal restrictions in Germany. His time at Seehaus has helped him think more carefully about how he wants his future to look, he says.\n\"A normal life. Working, family, getting back some time that I've wasted.\"\nOne distinctive element of the programme is that residents are required to participate in what is known as victim-offender mediation - which also happens in some other justice systems, including in the UK.\nBut since many victims decline offers of contact from their offenders, Seehaus also arranges meetings between offenders and people who have suffered at the hands of others who committed similar crimes.\n\"The victim's perspective is so important,\" says founder Merckle. \"Criminals need to take responsibility for their crimes.\"\nThe model has its faults. About once a year, a prisoner absconds from the site. Once caught they aren't able to return and are sent to a conventional prison.\nThere is also the question of cost. According to Seehaus's own figures in 2026, it costs about €270 (£235) a day to accommodate each man, while government figures for 2023 show it cost about €180 (£157) to accommodate an adult in a typical German prison.\nMerckle puts this difference down to staffing - at Seehaus, there is almost one member of staff for each prisoner, a considerably higher ratio than in conventional institutions.\nHe also says these figures don't tell the whole story: \"The men who go through our programme are less likely to reoffend and go back to prison - so the long-term costs will be lower.\"\nAccording to data from the Federal State of Saxony, 14% of men in open prison environments reoffend, compared with 32% who have served sentences in conventional German prisons.\nBut these figures are not directly comparable. Young offenders must apply to join Seehaus and be drug-free.\nMerten Neumann from the Criminological Research institute of Lower Saxony studies adult male transfers to open prisons. He points out there are restrictions on who can participate in such schemes, for example those with an active drug addiction are excluded.\n\"Those admitted therefore tend to be at lower risk [of reoffending] from the outset,\" Neumann says.\nSimilar rules apply at Seehaus, and this raises the possibility that its lower reoffending rate may, at least in part, reflect that participants are more motivated to change even before entering the facility.\nNevertheless, these figures have attracted interest from academics in the UK, where the government puts the reoffending rate at 31.8%, external for those aged 10 to 17 in England and Wales.\n\"We know these large, prison-like settings harm children and do little to stop reoffending,\" says Anne-Marie Day, a senior lecturer in criminology at Manchester Metropolitan University. She believes the UK's young offender institutions are in crisis.\n\"Seehaus is an inspiring example of what custody can look like, when it's built around relationships, family-style living and giving young people a real stake in their future.\nBack at Debbie and Carsten's home, dinner is being served.\nOver time, strong bonds have developed between the young men, the couple and their daughter.\nWhen a young man's sentence comes to an end, it's a bittersweet occasion for the family, usually marked by the exchange of gifts and a special meal.\n\"It's a very weird time, because in some way all are sad to leave and to let them go,\" says Debbie.\n\"But on the other hand we're happy for them, because they will start a new life and have a million opportunities in front of them.\"\nRelated topics\nMore weekend picks\n  - Published7 December\n  - Published8 November",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Why are US servicemen leaving the military?",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss",
+   "publicada": "2026-12-20T01:12+00:00",
+   "vista": "2026-12-20T01:51+00:00",
+   "resumen": "A US Airforce pilot, Alejandro Muniz, quit over the war on Iran and he’s far from alone.",
+   "texto": "Why are US servicemen leaving the military?\nNewsFeed\nWhy are US servicemen leaving the military?\nA US Airforce pilot, Alejandro Muniz, quit over the war on Iran and he’s far from alone. Al Jazeera’s Emma Withrow reveals the growing crisis of conscience within the US military.\nPublished On 20 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Iraqi militias protest government disarmament order",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss",
+   "publicada": "2026-12-20T01:00+00:00",
+   "vista": "2026-12-20T01:51+00:00",
+   "resumen": "Supporters of Iraq’s Kataib Hezbollah rallied in Basra after the government issued a disarmament order.",
+   "texto": "Iraqi militias protest government disarmament order\nNewsFeed\nIraqi militias protest government disarmament order\nSupporters of Iraq’s Iran-backed armed group Kataib Hezbollah rallied in Basra after the government issued a disarmament order. Amid US pressure, Iraq’s government is seeking to bring all weapons under state control.\nPublished On 20 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Jordan to execute three men for deadly church attack, state media say",
+   "enlace": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss",
+   "publicada": "2026-12-20T00:54+00:00",
+   "vista": "2026-12-20T01:51+00:00",
+   "resumen": "The men, two Jordanian brothers and their brother-in-law, were sentenced to death in November.",
+   "texto": "Jordan to execute three men for deadly church attack, state media say\nThe men, two Jordanian brothers and their brother-in-law, were sentenced to death in November.\nJordan will soon execute three men sentenced to death for carrying out a deadly church attack in October, state media have reported.\nJordanian Minister of Government Communication Mohammad Al-Momani announced on Saturday evening that “the execution of the terrorists will be carried out tonight”, the Jordan News Agency (Petra) reported.\n“The state will not tolerate those involved in terrorist acts targeting the security of the kingdom,” Al-Momani was also quoted as saying.\nEarlier on Saturday, Al Jazeera’s Mohammed Al-Tarawneh cited official sources as saying that authorities were preparing to carry out the church shooting perpetrators’ death sentences.\nNine people were killed, and dozens were injured after gunmen opened fire during a funeral at a Greek Orthodox church on October 23 in the village of Hamoud, in Karak governorate, about ‌‌120km (75 miles) southwest of the capital, Amman.\nAuthorities said three men, two Jordanian brothers and their brother-in-law, fled after the attack and were arrested three days later.\nIn November, a Jordanian court sentenced the three men to death by hanging.\nThe court found them guilty of “committing terrorist attacks” resulting in death, as well as weapons offences, “conspiracy to commit terrorist acts” and “promoting the ideas of a terrorist organisation”.\nKing Abdullah II said those behind the church shooting would face the “harshest penalties”.\nFollowing the attack, Jordan’s Parliament reviewed proposed amendments to its “antiterrorism” law that would double minimum prison sentences for offences related to “terrorism”.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "France 24",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Why do footballers \"fall down to stay ahead\"? A new study tries to find out...",
+   "enlace": "https://www.france24.com/en/video/20261219-why-do-footballers-fall-down-to-stay-ahead-a-new-study-tries-to-find-out",
+   "publicada": "2026-12-19T22:59+00:00",
+   "vista": "2026-12-20T01:51+00:00",
+   "resumen": "Football is a technical sport as well as a tactical sport, where teams will do anything to gain a slight advantage over their opponent, and sometimes that involves the dark arts. A new study by academics at the University of McGill in Canada called \"Falling down to stay ahead\" tries to understand the predictors behind \"apparent injuries\", \"Ostensible Occurences of Pain\", or OOPs for short.",
+   "texto": null,
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "France 24",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Raving in the face of war: Inside Ukraine’s wartime techno scene",
+   "enlace": "https://www.france24.com/en/video/20261219-raving-in-the-face-of-war-inside-ukraine-s-wartime-techno-scene",
+   "publicada": "2026-12-19T22:56+00:00",
+   "vista": "2026-12-20T01:51+00:00",
+   "resumen": "In wartime Ukraine, the dance floor has become a place of resistance. From Kyiv to Kharkiv, despite air raids, blackouts and curfews, civilians and soldiers are finding refuge in techno music. France 24's Mélina Huet and Assiya Hamza went to explore Ukraine's underground music scene, with the beat pulsing as war rages. Watch the full documentary here: https://f24.my/CLqT",
+   "texto": null,
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "El Confidencial",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "El día que un avión sobrevoló Almería por primera vez: el francés Julien Serviès voló 23 minutos en 1911 ante cientos de vecinos",
+   "enlace": "https://www.elconfidencial.com/espana/andalucia/2026-12-20/primer-vuelo-avion-almeria-1911-julien-servies-aviacion_4486490/",
+   "publicada": "2026-12-20T01:00+00:00",
+   "vista": "2026-12-20T01:51+00:00",
+   "resumen": "Durante las fiestas de agosto de 1911, despegó junto al río Andarax con un monoplano Deperdussin y recorrió unos 70 kilómetros sobre la ciudad ante cientos de espectadores",
+   "texto": "A comienzos del siglo XX, ver un avión surcando el cielo era todavía una escena extraordinaria. En Almería , aquella novedad llegó durante las fiestas de agosto de 1911 , cuando el piloto francés Julien Serviès protagonizó una exhibición que congregó a cientos de personas junto al río Andarax . El aviador había desembarcado dos días antes en el puerto, procedente de Orán , a bordo del vapor Turia, con su aeroplano desmontado o transportado como mercancía. La expectación fue tal que muchos vecinos se acercaron a los muelles para contemplar por primera vez aquel ingenio de alas y motor que parecía salido de otro mundo. El aparato era un monoplano Deperdussin de 50 caballos de potencia , una máquina ligera que los mecánicos trasladaron hasta un terreno acondicionado en la ribera del Andarax . Allí se improvisó un pequeño hangar de madera y lona, además de una tribuna reservada para las autoridades y los invitados. La Comisión de Festejos había preparado el espacio para convertirlo en un aeródromo provisional y ofrecer a la ciudad un espectáculo que el año anterior se había quedado en una promesa. En 1910, la feria ya había anunciado una semana de aviación, pero el piloto contratado no llegó a presentarse y los almerienses se quedaron mirando un cielo vacío. El bonito pueblo de Almería que es todo un descubrimiento: con un castillo-palacio renacentista y declarado Conjunto Histórico-Artístico Sara CastellanosUn vuelo de 70 kilómetros sobre la ciudad La cita definitiva se celebró el 25 de agosto . Desde primeras horas de la tarde, una multitud se desplazó hacia el campo de vuelo : algunos utilizaron los carruajes que salían de la ciudad y otros emprendieron el camino a pie, entre el polvo y el calor. La prensa de la época describió una afluencia excepcional , con espectadores que se repartían entre las inmediaciones del improvisado aeródromo, las azoteas y las alturas cercanas. La banda municipal amenizaba la espera mientras las autoridades ocupaban sus asientos. Cuando Serviès se encaramó al monoplano , los ayudantes sujetaron la cola para facilitar el arranque del motor. Poco después, el aparato comenzó a rodar y se elevó ante el asombro general . La crónica publicada al día siguiente permite reconstruir aquella exhibición con bastante detalle. El avión se elevó primero sobre el cauce del Andarax y puso rumbo al mar ; después alcanzó las estribaciones de Sierra Alhamilla, donde llegó a volar a unos 700 metros de altura . Durante unos instantes desapareció de la vista del público, lo que provocó cierta inquietud entre quienes temían que hubiera sufrido un accidente. Más tarde reapareció sobre la ciudad , pasó por la zona nordeste y se dirigió hacia el embarcadero de Alquife antes de regresar al punto de partida. El recorrido rondó los 70 kilómetros y la prensa local calculó que el aparato alcanzó una velocidad de entre 110 y 120 kilómetros por hora . El nuevo pueblo mágico que tienes que visitar en Almería: tierra de horizontes infinitos en el único desierto de Europa Sara Castellanos El aterrizaje se produjo junto a la tribuna, entre aplausos y vítores. Serviès permaneció en el aire cerca de 27 minutos , aunque otros relatos históricos posteriores reducen la duración a 23. La banda interpretó La Marsellesa y el aviador fue llevado a hombros por sus admiradores , en una escena que la prensa comparó con las celebraciones dedicadas a los toreros . El Ayuntamiento había pactado pagarle 7.000 pesetas si conseguía volar y 1.500 si no podía hacerlo por causas ajenas a su voluntad. El éxito de la demostración convirtió aquella jornada en uno de los momentos más recordados de la feria. La exhibición no fue un episodio aislado. Almería volvió a programar espectáculos aéreos en los años siguientes y en 1912 recibió al piloto español Benito Loygorri , aunque el viento le impidió completar la demostración prevista. En 1913 también se anunció la llegada de otro aviador, Vendrines , pero una avería en una pieza del motor frustró la actuación. Un año después, Lucien Demazel tomó el relevo y protagonizó nuevas acrobacias, incluso sobre la plaza de toros, ante la mirada de los aficionados. Décadas más tarde, la actividad aeronáutica de la provincia avanzaría con la construcción de aeródromos y, finalmente, con la inauguración del aeropuerto de Almería en 1968 .",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "RTP",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"Têm que ir embora\". Montenegro avisa que estrangeiros que não cumpram regras serão expulsos",
+   "enlace": "https://www.rtp.pt/noticias/politica/tem-que-ir-embora-montenegro-avisa-que-estrangeiros-que-nao-cumpram-regras-serao-expulsos_n1785192",
+   "publicada": null,
+   "vista": "2026-12-20T01:51+00:00",
+   "resumen": "",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "RTP",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Morreu a jornalista Judite Sousa aos 66 anos",
+   "enlace": "https://www.rtp.pt/noticias/pais/morreu-a-jornalista-judite-sousa-aos-66-anos_n1786163",
+   "publicada": null,
+   "vista": "2026-12-20T01:51+00:00",
+   "resumen": "",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "RTP",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Detido um dos dois suspeitos do assalto a agência do Novo Banco em Lisboa",
+   "enlace": "https://www.rtp.pt/noticias/pais/detido-um-dos-dois-suspeitos-do-assalto-a-agencia-do-novo-banco-em-lisboa_n1786114",
+   "publicada": null,
+   "vista": "2026-12-20T01:51+00:00",
+   "resumen": "",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "RTP",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"Prestação única\". Montenegro anuncia suplemento extraordinário ao abono de família",
+   "enlace": "https://www.rtp.pt/noticias/economia/prestacao-unica-montenegro-anuncia-suplemento-extraordinario-ao-abono-de-familia_n1785866",
+   "publicada": null,
+   "vista": "2026-12-20T01:51+00:00",
+   "resumen": "",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "RTP",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Estados Unidos preparam deportação de mais de 4.400 refugiados da Somália",
+   "enlace": "https://www.rtp.pt/noticias/mundo/estados-unidos-preparam-deportacao-de-mais-de-4-400-refugiados-da-somalia_n1786707",
+   "publicada": null,
+   "vista": "2026-12-20T01:51+00:00",
+   "resumen": "",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Rússia e EUA \"criaram uma sensação de impunidade para os outros países\": a última entrevista de Guterres à CNN como secretário-geral da ONU",
+   "enlace": "https://cnnportugal.iol.pt/videos/russia-e-eua-criaram-uma-sensacao-de-impunidade-para-os-outros-paises-a-ultima-entrevista-de-guterres-a-cnn-como-secretario-geral-da-onu/6b26fb6c0cf2c0fc744ba594",
+   "publicada": "2026-12-20T01:00+00:00",
+   "vista": "2026-12-20T01:51+00:00",
+   "resumen": "&lt;p&gt;Ant&#xf3;nio Guterres reconhece que o poder de interven&#xe7;&#xe3;o das Na&#xe7;&#xf5;es Unidas ficou diminu&#xed;do com as guerras da Ucr&#xe2;nia e do M&#xe9;dio Oriente. A culpa, diz, &#xe9; da R&#xfa;ssia e dos Estados Unidos, dois membros permanentes do Conselho de Seguran&#xe7;a da ONU, por terem violado o direito internacional. Na sua &#xfa;ltima entrevista &#xe0; CNN Internacional como secret&#xe1;rio-geral das Na&#xe7;&#xf5;es Unidas, Guterres afirma que a China foi quem mais beneficiou com os conflitos.&lt;/p&gt;",
+   "texto": "Rússia e EUA \"criaram uma sensação de impunidade para os outros países\": a última entrevista de Guterres à CNN como secretário-geral da ONU\n\t                Há 49 min\n\t            \nAntónio Guterres reconhece que o poder de intervenção das Nações Unidas ficou diminuído com as guerras da Ucrânia e do Médio Oriente. A culpa, diz, é da Rússia e dos Estados Unidos, dois membros permanentes do Conselho de Segurança da ONU, por terem violado o direito internacional. Na sua última entrevista à CNN Internacional como secretário-geral das Nações Unidas, Guterres afirma que a China foi quem mais beneficiou com os conflitos.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Grabados rupestres y rituales aborígenes: el tesoro arqueológico de Santa Cruz que sobrevive a la expansión urbanística",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/santa-cruz-la-gallega-zona-arqueologica/",
+   "publicada": "2026-12-20T01:20+00:00",
+   "vista": "2026-12-20T01:51+00:00",
+   "resumen": "La zona arqueológica existente en un afloramiento basáltico situado junto al núcleo poblacional de La Gallega, cerca de El Sobradillo, en la margen derecha de un barranquillo, a 400 metros sobre el nivel del mar, cuyo cauce solo subsiste en la parcela que acoge el yacimiento, ya que el resto de su trazado ha desaparecido al ser sepultado por rellenos de los procesos urbanísticos desarrollados en la zona. El conjunto de petroglifos que caracterizan esta estación se encuentra aislado en un mogote rocoso (elevación de roca volcánica que destaca sobre el terreno circundante), sometido a un intenso",
+   "texto": "La zona arqueológica existente en un afloramiento basáltico situado junto al núcleo poblacional de La Gallega, cerca de El Sobradillo, en la margen derecha de un barranquillo, a 400 metros sobre el nivel del mar, cuyo cauce solo subsiste en la parcela que acoge el yacimiento, ya que el resto de su trazado ha desaparecido al ser sepultado por rellenos de los procesos urbanísticos desarrollados en la zona. El conjunto de petroglifos que caracterizan esta estación se encuentra aislado en un mogote rocoso (elevación de roca volcánica que destaca sobre el terreno circundante), sometido a un intenso proceso de diaclasado vertical (grietas orientadas de arriba abajo, formadas por la contracción de la lava al enfriarse) fragmentado en grandes bloques cúbicos de superficies lisas y planas en las que aparece un leve vacuolado o presencia de pequeñas cavidades dispersas en la roca, formadas por el escape de burbujas de gas durante la solidificación del magma. En torno al afloramiento existe una extensión de terreno que aún conserva indicios de su antigua distribución en bancales con paredes de piedras en los muros de contención. La vegetación de la zona se encuentra muy degradada, y solo existen algunas especies, tabaibal-cardonal, bejeques, tabaibas amargas y tuneras, que fueron introducidas durante el ciclo de la cochinilla. Estación de grabados rupestres La estación de grabados rupestre está constituida por cuatro paneles orientados hacia el sur, localizados en la parte baja del afloramiento, muy cerca del suelo, en planos de representación vertical. Los motivos rupestres representados fueron ejecutados mediante la técnica de incisión contigua y no demasiado profunda, cubriendo toda la superficie del plano de representación. En ellos no se aprecian signos de abrasión y sí algunos grabados efectuados con técnica de rayado, generalmente asociados a algún grafiti o inscripción moderna. La temática utilizada con motivos rectilíneos es esquemático-geométrica, reticulados cruciformes, haces de líneas paralelas, y líneas con trazados irregulares; uno de los paneles cubre la casi totalidad de la superficie del bloque. Entre los grabados destaca el formado por una estrella de cinco puntas, muy poco frecuente en el Archipiélago y de gran significación en cuanto a sus paralelismos culturales. Grupo de cazoletas El grupo de cazoletas que aparecen excavados en una plataforma de toba volcánica, de 17 metros cuadrados, identificadas con forma circular u oval, están interconectadas por canalillos de recorrido sinuoso por la que discurrían los líquidos aprovechando la topografía del terreno. Las cazoletas están ubicadas en un lugar con amplio dominio visual del horizonte, ya que se interpretan como espacios vinculados a rituales de la población aborigen, como altares o espacios sagrados donde se vertía leche, agua o sangre de animales para pedir lluvia, fertilidad o agradecimiento a las divinidades. Protección y conservación Este afloramiento basáltico pertenece a la amplia rampa que desciende desde la dorsal de La Esperanza hasta el litoral suroriental de la isla, con una adscripción cronológica del período prehistórico, y posible prolongación hasta fechas posteriores a la conquista de la isla. Aunque su grado de conservación es bueno, con una elevada fragilidad y muy vulnerables a la acción antrópica, con el fin de garantizar la protección, integridad y disfrute público de las manifestaciones rupestres que alberga debe establecerse una zona de seguridad en torno al afloramiento rocoso que permita asegurar este conjunto rupestre y su protección frente al intenso proceso de urbanización que sufre toda la zona. Además, de los depósitos antrópicos localizados en las inmediaciones, es muy probable que en el subsuelo aún pueda existir algún vestigio arqueológico asociado a este conjunto rupestre.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "El reto de volver a casa tras las llamas: la historia de una familia que lo perdió todo en Los Realejos",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/el-reto-de-volver-a-casa-tras-las-llamas/",
+   "publicada": "2026-12-20T00:59+00:00",
+   "vista": "2026-12-20T01:51+00:00",
+   "resumen": "Tras haberlo perdido todo por el incendio en un edificio de Toscal Longuera que dejó cuatro víctimas mortales, Isaura Ulloa Sanabria y Carlos García vuelven a empezar de cero con mucha ilusión y un trauma que saben que los acompañará siempre",
+   "texto": "En la madrugada del 18 de abril se produjo un incendio en el edificio Rosme II, en Toscal Longuera, en Los Realejos, que dejó cuatro víctimas mortales y obligó a evacuar a cerca de 30 personas que escaparon con lo puesto . La rapidez con la que se propagaron el humo y las llamas dificultó el desalojo en plena madrugada, cuando la mayoría de ellas descansaban. Isaura Ulloa Sanabria y Carlos García son los propietarios de la vivienda número 8, colindante al piso donde se originó el fuego. Ella fue la primera persona en salir del inmueble, con su bebé de siete meses envuelto en una manta y aguantando la respiración, logrando dar la voz de alarma al resto de los vecinos. La pareja vivió durante varios años de alquiler en la casa, que pertenecía a la madre de Isaura. Cuando ambos lograron estabilidad laboral -ella es profesora de Bellas Artes y él, protésico dental-, decidieron comprarla y formar una familia. Poco a poco la fueron poniendo a su gusto, cambiaron el suelo y la cocina y reformaron los baños. En marzo de 2025 firmaron la hipoteca y el 25 de agosto de ese mismo año nació Martín, su primer hijo. La noche del 17 de abril era su primera salida a solas desde el nacimiento del pequeño a quien dejaron a cargo de su abuela materna, junto a su perro, Tokio, para ir al cine. Al terminar la película lo recogieron, cenaron con unos amigos y regresaron a casa cerca de la medianoche. Apenas durmieron unas horas porque sobre las tres de la madrugada, como era habitual, Martín se despertó para comer. Isaura le estaba dando el pecho en la cama cuando escucharon un ruido muy fuerte, como si cayeran bloques o armarios. Al principio no le prestaron atención, pero los golpes se volvieron más frecuentes. Carlos se levantó de inmediato y fue hacia la cocina. Salió a la solana y no vio nada, pero a los pocos segundos se dio cuenta de que todo el techo estaba cubierto de humo. Fue en ese mismo instante cuando tocaron a la puerta y, al abrir, se encontró con el propietario del piso contiguo pidiéndole ayuda porque se le estaba quemando la casa. Sin dudarlo, corrió a avisar a Isaura y le pidió que cogiera a su hijo y lo envolviera en una manta. Ella nunca olvidará las palabras exactas de su pareja esa noche: “Coge al niño, trae una manta, nos vamos”. Salió descalza y en pijama, igual que la mayoría de sus vecinos, porque no tuvieron tiempo para nada. Siguiendo las indicaciones de Carlos, bajó todo lo rápido que pudo, aguantando la respiración, protegiendo a su hijo e intentando no gritar para que no se despertara asustado ni empezara a llorar. Cuando llegaron a la calle, pese a la insistencia de Isaura para que no regresara al interior, al comprobar que ella y el bebé estaban a salvo, Carlos volvió a ayudar a sus vecinos, “personas mayores que estaban muy aturdidas por el humo y a las que, creo, les quedaba poco para perder el conocimiento o sufrir una intoxicación muy grave”, cuenta. Mientras tanto, ella con el niño en brazos, avisaba por el portero a quienes aún dormían y cruzó la calle para tocar el timbre en las viviendas cercanas pidiendo ayuda. Antes de llevar a su hijo a casa de su madre, que vive muy cerca, pidió a una vecina que impidiera a Carlos volver al edificio. Él, siguiendo las indicaciones que los bomberos le daban por teléfono, logró sacar a varias personas y trasladó al resto la recomendación de encerrarse en las habitaciones, colocar toallas mojadas bajo las puertas y esperar el rescate. Martín se quedó durmiendo con su abuela mientras su madre se calzaba, cogía un abrigo y algo de ropa y regresaba al lugar de la tragedia. “A los vecinos que se iban asomando a los balcones les hacíamos señas para que estuvieran tranquilos, que los bomberos estaban llegando”, recuerda Carlos. Permanecieron en la calle hasta pasadas las cinco de la mañana, aunque las llamas no se extinguieron por completo hasta las siete debido al material inflamable acumulado en el inmueble. No saben si los bomberos tardaron mucho. “En ese momento pierdes la percepción del tiempo y piensas que es una eternidad”, coinciden. El dispositivo fue enorme. “Eran montones y para ellos también fue muy complicado. Salían del edificio, se tiraban al suelo, se quitaban las bombonas, se echaban agua, se hidrataban y decían que nunca habían visto tanta cantidad de humo en tan poco espacio, porque se había condensado entre la tercera y la cuarta planta. La calle estaba totalmente bloqueada, con ambulancias, coches de policía y personas en el suelo a quienes intentaban reanimar. No dábamos crédito a que nos estuviera pasando algo así”, confiesa Isaura. Al regresar finalmente a casa de su madre, se quedaron en shock, sentados a la mesa, preguntándose qué iban a hacer. Se acuerda que su hijo se orinó y ahí se dio cuenta que “no tenía siquiera un pañal para cambiarlo”. Tampoco chupas ni mudas de repuesto. “No teníamos nada”, dice conteniendo las lágrimas. Para ella, “lo más impactante fue cuando al día siguiente muchas amistades que también tienen bebés nos trajeron un montón de cosas que habían juntado para Martín”. Lo más duro llegó cuando entraron a la vivienda para comprobar los daños. Según les indicó el arquitecto, era la segunda más afectada del edificio. No pudieron recuperar absolutamente nada. Ropa, zapatos, enseres, juguetes, pañales, la cuna y la trona de Martín, la cama de matrimonio, armarios, electrodomésticos y cuadros estaban calcinados. Les dijeron que recogieran lo imprescindible, pero no sabían qué elegir porque no les quedaba nada. Isaura solo pudo rescatar su móvil, el ordenador, la cartera con el DNI y las llaves. Les costó muchos días conciliar el sueño y ahora, con la vuelta a casa, todos los recuerdos aparecen de golpe. Se han preparado psicológicamente para afrontar el reto de volver a casa tras las llamas y siendo conscientes de que el trauma los acompañará siempre, pero también con la ilusión de empezar de cero. “Estás de noche en tu casa, en tu cama, donde supuestamente estás segura, y cerrar los ojos intentando no pensar en ese momento no es fácil, estás en alerta al más mínimo ruido”, sostiene la joven. El camino no ha sido sencillo. Isaura pidió unos meses sin sueldo para poder ocuparse de la recuperación de la vivienda. Tras la valoración del perito “comenzó la verdadera pesadilla” que resume en gestiones interminables y solicitudes de presupuesto para absolutamente todo -su seguro no incluye reparadores-, desde el techo hasta las paredes. “Cada vez que venían a hacernos un presupuesto nos cobraban un mínimo de 50 euros que teníamos que adelantar de nuestro bolsillo y luego presentar la factura al seguro”, precisa Isaura. Pero lo peor no era el desembolso, sino repetir la misma historia una y otra vez a cada persona que cruzaba la puerta. Hubo días enteros en los que Isaura no dejaba de llorar. “Me despertaba por la mañana y no hacía otra cosa”, se sincera. La casa se reconstruyó casi desde cero, ya que después de vaciarla fue necesario levantar el suelo, picar las paredes, renovar la instalación eléctrica, la cocina y el recibidor, retirarlas cornisas derretidas y lidiar con el hollín que había penetrado hasta en los azulejos del baño. Fueron meses sin tregua aunque la reforma del año anterior agilizó el proceso porque las empresas ya conservaban las medidas. Poco a poco volvieron a amueblar la vivienda y compraron electrodomésticos, ropa y calzado para los tres. Tuvieron que tirar todo lo que les habían regalado para Martín, que ni siquiera llegaron a estrenar, y cajas enteras de pañales. Isaura “se desvivió” por terminar la obra lo antes posible. “Me dije a mí misma: tengo un bebé y no puedo seguir así, quiero mi casa, que además nos la acabábamos de comprar”. En agosto, su cuerpo empezó a pasarle factura. Entre la experiencia vivida, el estrés de las obras y la lactancia, estaba agotada. Comenzó a sufrir fuertes dolores de cabeza y tuvo que acudir al neurólogo, además de mantener la terapia con una psicóloga a la que confía en poder abonarle todas las sesiones pendientes. Regresar al trabajo también significó para ella recuperar parte de la normalidad. Al ser nueva en el centro educativo, no tenía que dar explicaciones ni revivir lo ocurrido, era una forma de desconexión, aunque al mismo tiempo le obligaba a pedir más favores a la familia. Ahora, poco a poco, empieza a compartir su historia con los compañeros de mayor confianza. Fueron dando pasos pequeños. Algunos días acudían al piso a almorzar, otros a guardar ropa en los armarios o a colocar algún detalle para hacerse a la idea de regresar. Un mural pintado por la propia Isaura en la cocina da fe de ello. “Lo hice para soltar tensiones y tener la ilusión de volver. Además, quería que Martín tuviera un espacio para entretenerse mientras cocinamos”, afirma. Martín salió de aquella casa en brazos de su madre, envuelto en una manta, y ocho meses después regresó caminando, de la mano de sus dos progenitores. Para la pareja han sido semanas de sentimientos encontrados. Por un lado, deseaba recuperar su hogar y por otro, sabía que ya no sería el mismo y debía convivir con la angustia de volver al mismo lugar donde ambos se sintieron atrapados. Ayer se instalaron definitivamente, tras pasar el domingo anterior su “primera noche de prueba”. “Lo perdimos todo, pero también lo ganamos todo, porque desde el primer momento tuvimos el apoyo y la solidaridad de nuestras familias y amigos, que se volcaron en ayudarnos para ir reconstruyendo poco a poco nuestro hogar”, asegura la joven. Isaura y Carlos están convencidos que Martín fue su “verdadero salvavidas” para poder escapar del infierno que vivieron. Pese al sueño que les quitó y a aquellas “noches horribles” en las que dormían muy poco porque se despertaba cada tres horas para comer, quizá no seguirían vivos si no fuera por él.",
+   "texto_estado": "rss"
   }
  ]
 }
