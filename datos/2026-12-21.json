@@ -653,6 +653,322 @@
     }
    },
    "noticias_nuevas": 13
+  },
+  {
+   "hora": "2026-12-21T02:05+00:00",
+   "por_fuente": {
+    "El Confidencial": 0,
+    "Europa Press": 0,
+    "RTP": 0,
+    "Diário de Notícias": 0,
+    "BBC": 0,
+    "Al Jazeera": 1,
+    "DW": 0,
+    "NPR": 0,
+    "Euronews": 0,
+    "Politico Europe": 0,
+    "France 24": 0,
+    "EUobserver": 0,
+    "RTVE": 0,
+    "elDiario.es": 0,
+    "20minutos": 2,
+    "The Objective": 0,
+    "SIC Notícias": 0,
+    "CNN Portugal": 0,
+    "Notícias ao Minuto": 2,
+    "Renascença": 0,
+    "Canarias Ahora": 0,
+    "RTVC": 0,
+    "Diario de Avisos": 0,
+    "Canarias7": 0,
+    "La Provincia": 0,
+    "El Día": 0,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "El Confidencial",
+     "error": "RSSVacio: el RSS no tiene noticias"
+    },
+    {
+     "fuente": "Europa Press",
+     "error": "HTTPError: 403 Client Error: Forbidden!!! for url: https://www.europapress.es/rss/rss.aspx"
+    },
+    {
+     "fuente": "RTP",
+     "error": "ValueError: no se encontraron noticias en la portada"
+    },
+    {
+     "fuente": "Diário de Notícias",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.dn.pt/"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 22,
+     "repetidas": 20,
+     "antiguas": 2,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T22:19+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T01:19+00:00"
+    },
+    "DW": {
+     "leidas": 135,
+     "repetidas": 22,
+     "antiguas": 113,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T00:21+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T00:08+00:00"
+    },
+    "Euronews": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T22:06+00:00"
+    },
+    "Politico Europe": {
+     "leidas": 10,
+     "repetidas": 6,
+     "antiguas": 4,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T14:37+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T20:53+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 3,
+     "antiguas": 17,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T21:31+00:00"
+    },
+    "RTVE": {
+     "leidas": 55,
+     "repetidas": 30,
+     "antiguas": 22,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 108,
+     "repetidas": 88,
+     "antiguas": 20,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T22:43+00:00"
+    },
+    "20minutos": {
+     "leidas": 190,
+     "repetidas": 158,
+     "antiguas": 29,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T00:35+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T22:39+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T23:26+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T23:46+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 469,
+     "antiguas": 229,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T01:49+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 25,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 89,
+     "repetidas": 39,
+     "antiguas": 50,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T21:11+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 21,
+     "antiguas": 21,
+     "descartadas": 0,
+     "no_noticias": 18,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Diario de Avisos": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T00:08+00:00"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 96,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 4,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T23:05+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T00:00+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T00:16+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 60,
+     "repetidas": 8,
+     "antiguas": 52,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 53,
+     "repetidas": 7,
+     "antiguas": 45,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 3,
+     "antiguas": 17,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T18:21+00:00"
+    }
+   },
+   "noticias_nuevas": 5
   }
  ],
  "noticias": [
@@ -1447,6 +1763,66 @@
    "resumen": "El gol de Manu Vila y tres paradas de mérito de Gastesi explican la victoria del Tenerife B sobre un Antoniano muy ordenado y con pegada que obligó a los blanquiazules a un despliegue defensivo con premio final. Los puntos alejan al filial del descenso –y a tres de la promoción por la permanencia– a falta del partido aplazado contra el Betis Deportivo (3 de enero).",
    "texto": null,
    "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
+   "enlace": "https://www.aljazeera.com/news/2026/12/21/us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority?traffic_source=rss",
+   "publicada": "2026-12-21T01:19+00:00",
+   "vista": "2026-12-21T02:05+00:00",
+   "resumen": "Republican-majority Senate races to fill positions before Democrats take control of Congress in January.",
+   "texto": "US Senate confirms more than 100 Trump nominees before GOP loses majority\nRepublican-majority Senate races to fill positions before Democrats take control of Congress in January.\nThe United States Senate has confirmed 103 of President Donald Trump’s executive branch nominees, as Republicans race to fill positions before Democrats take control of Congress in January.\nThe group appointed on Sunday includes a new head of the Consumer Financial Protection Bureau, two members of the Securities and Exchange Commission, five US attorneys, about two dozen ambassadors, and a new director of the National Counterterrorism Center.\nThe Republican-majority Senate voted 50-47 to appoint the nominees in one large package, allowed under a new rule established in September 2025 after Senate Democrats blocked nearly all of Trump’s nominations.\nThe rule allows the Senate to confirm multiple nominees at once with a simple majority, a move that would have previously been blocked by just one objection. However, the rule does not apply to judicial or high-level Cabinet posts.\nIncoming Senate Leader Chuck Schumer said in an interview with the Associated Press news agency in November that his Democratic majority is “not going to allow any crappy nominees”.\nOn a potential Supreme Court vacancy in the next two years, Schumer said, “The bottom line is, we’re not going to allow a right-winger on the court.”\nSenate Majority Leader John Thune said earlier this month that the chamber confirmed more than 600 of Trump’s civilian nominees since the US president began his second term in 2025, bringing the total appointees to more than 700.\n“Presidents should be able to get their teams in place, and the American people deserve to have a fully staffed administration,” the Republican senator said in remarks on the Senate floor.\nWith a 56-44 Democratic majority starting January 3, Trump will need at least some support from the Democrats for any nomination.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Una presencia enmudece al equipo de 'Cuarto Milenio': \"Lo extraño, sorprendente era saber que encima no había nada\"",
+   "enlace": "https://www.20minutos.es/television/una-presencia-enmudece-equipo-cuarto-milenio-extrano-sorprendente-era-saber-que-encima-no-habia-nada_7075960_0.html",
+   "publicada": "2026-12-21T00:30+00:00",
+   "vista": "2026-12-21T02:05+00:00",
+   "resumen": "Las hermanas Lorenzo Julián relatan ruidos de arrastre, temperaturas sin lógica y una habitación, la 316, que nunca dejó de dar problemas.",
+   "texto": "Una presencia enmudece al equipo de 'Cuarto Milenio': \"Lo extraño, sorprendente era saber que encima no había nada\"\nBasado en hechos observados y verificados directamente por nuestros periodistas o por fuentes informadas.\nElígenos como tu fuente preferida en Google.\nLas hermanas Lorenzo Julián relatan ruidos de arrastre, temperaturas sin lógica y una habitación, la 316, que nunca dejó de dar problemas.\nAlfon Arranz vio una presencia durante el reportaje que Cuarto Milenio grabó en el Hotel Convento de Coreses, a pocos kilómetros de Zamora, y creyó que era una de las hermanas del hotel. Cuando descubrió que no era ella, se quedó sin palabras.\nNuria y Rosa Lorenzo Julián, hijas del hombre que convirtió el antiguo convento de los Misioneros del Verbo Divino en hotel en 1995, contaron en el programa lo que les trasladaban los huéspedes al día siguiente de una noche allí. \"Esas personas no pudieron dormir\", recordó una de ellas.\nLos ruidos se concentraban sobre todo en un par de habitaciones. \"Lo extraño, sorprendente era saber que encima no había nada\", explicó una de las hermanas, en alusión a unas plantas superiores vacías. A eso se sumaba la temperatura: bajaba mucho en una habitación y en verano hacía muchísimo calor.\n\"De repente hay muchos insectos, muchísimos insectos\", detalló una de ellas sobre la 316, donde además la llave dejaba de funcionar. El fallo persistía aunque cambiaran la puerta y la cerradura, y obligaba a que acudiera el jefe de mantenimiento a abrir.\nClara Tahoces hizo un aislamiento en el hotel, Alfon Arranz aseguró no haber vivido nunca nada igual y contó su visión en La nave del misterio, e Iker Jiménez condujo el análisis en plató. Una de las hermanas lo resumió: \"Pues no sabemos lo que pasaba en la 316\".",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Estos son los nominados de 'GH VIP 9' que se juegan la salida esta semana: Nochebuena adelanta el adiós",
+   "enlace": "https://www.20minutos.es/television/estos-son-los-nominados-gh-vip-9-que-se-juegan-salida-esta-semana-nochebuena-adelanta-adios_7075961_0.html",
+   "publicada": "2026-12-21T00:35+00:00",
+   "vista": "2026-12-21T02:05+00:00",
+   "resumen": "Karmele Marchante y Arturo Requejo se enfrentan al veredicto del martes, después de que Pipi Estrada y Nacho de Borbón se libraran con los votos casi empatados.",
+   "texto": "Estos son los nominados de 'GH VIP 9' que se juegan la salida esta semana: Nochebuena adelanta el adiós\nBasado en hechos observados y verificados directamente por nuestros periodistas o por fuentes informadas.\nElígenos como tu fuente preferida en Google.\nKarmele Marchante y Arturo Requejo se enfrentan al veredicto del martes, después de que Pipi Estrada y Nacho de Borbón se libraran con los votos casi empatados.\nSin gala el jueves por Nochebuena, GH VIP tendrá que decidir antes de tiempo quién abandona Tres Cantos: la expulsión será el martes por la noche. El programa, con Ion Aramendi al frente estos días, dejó la palestra reducida a dos nominados tras una doble salvación.\nLa semana había arrancado con polémica. Katrin Ortega intentó anular el poder de doble intercambio, pero el programa la obligó a ejecutarlo y metió en la zona de peligro a Karmele Marchante y a Nacho de Borbón.\nNacho fue el primer salvado de la noche, con un porcentaje en contra muy inferior al del resto: poco más del 8%. Para él terminó el susto, mientras que Karmele seguía en juego.\nDespués llegó el giro. Los porcentajes ciegos cambiaron durante la emisión y dejaron tres cifras casi iguales: 31,16%, 31,73% y 37,11%. Pipi Estrada, que en las primeras gráficas encabezaba la lista de posibles expulsados, fue el segundo salvado.\nEl duelo quedó entre Arturo Requejo y Karmele Marchante, dos concursantes que generan contenido suficiente para imponerse a quienes se han expuesto menos ante la audiencia. Solo uno de los dos pasará la Nochebuena en la casa.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Trump afirma ter nomeado um terço dos juízes federais nos EUA",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3102867/trump-afirma-ter-nomeado-um-terco-dos-juizes-federais-nos-eua#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-21T01:49+00:00",
+   "vista": "2026-12-21T02:05+00:00",
+   "resumen": "",
+   "texto": "Os juízes federais nomeados pelo Presidente dos Estados Unidos, nos seus dois mandatos, já representam um terço do total no sistema judicial dos Estados Unidos, segundo o próprio Donald Trump, na rede Truth Social. O presidente afirmou, na rede social que detém, que nos seis anos em que exerceu o cargo - entre 2017 e 2021, no primeiro mandato, e desde janeiro de 2025 -, o Senado confirmou 322 juízes federais, \"um terço da magistratura no ativo, e o maior número atualmente em funções na história do país\". O número de juízes federais em atividade, no sistema judicial norte-americano, situa-se entre 900 e um milhar. A declaração de Donald Trump acontece no termo da \"sessão maratona\" do Senado norte-americano, realizada no domingo, na qual os republicanos aprovaram mais de 100 nomeações propostas pela atual administração da Casa Branca, antes de os democratas recuperarem a maioria em ambas as câmaras do Congresso (parlamento), em janeiro, na sequência das eleições intercalares de novembro. Segundo Trump, na atual legislatura, as nomeações judiciais foram confirmadas \"ao ritmo mais rápido desde a administração do presidente Ronald Reagan [1981-1989]\". \"O Senado preencheu o maior número de vagas judiciais desde 1977. Neste momento, temos o nível mais baixo de vagas judiciais em meio século\", declarou Trump, na rede Truth Social. Trump destacou ainda que, \"apesar de uma obstrução sem precedentes\", no total do seu segundo mandato, foram confirmados 734 dos seus nomeados para diferentes cargos na administração federal, um número superior aos 715 nos dois primeiros anos do seu primeiro mandato. Para o atual líder da Casa Branca, \"as últimas semanas foram das mais produtivas em termos de sessões legislativas na história do Congresso\". O Senado dos Estados Unidos confirmou no domingo mais de 100 nomeações do Presidente Donald Trump, tentando os republicanos preencher o maior número possível de cargos antes de perderem o poder, no início do próximo ano, para a maioria democrata. O grupo de nomeados - que, segundo a agência de notícias norte-americana Associated Press, são na sua maioria figuras consensuais - inclui um novo responsável pelo Gabinete de Proteção Financeira do Consumidor, dois membros da Comissão de Valores Mobiliários e cinco procuradores federais. Confirmados foram também secretários-adjuntos e subsecretários de vários departamentos governamentais, cerca de duas dezenas de embaixadores e um novo diretor para o Centro Nacional de Contraterrorismo. O Senado dos EUA confirmou ainda a escolha da médica Nicole Saphier, ex-comentadora da emissora Fox News, para cirurgiã-geral dos Estados Unidos. O Senado é a câmara alta do Congresso, que inclui igualmente a Câmara dos Representantes, tendo o líder da atual maioria, o republicano John Thune, afirmado, no início deste mês, que tinham sido confirmadas mais de 600 nomeações de Trump desde que este assumiu o poder, no início de 2025. Leia Também: Confirmados nomeados por Trump num dos últimos atos da maioria republicana",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Aviso laranja em vigor em Lisboa, Leiria e Coimbra por agitação marítima",
+   "enlace": "https://www.noticiasaominuto.com/pais/3102866/aviso-laranja-em-vigor-em-lisboa-leiria-e-coimbra-por-agitacao-maritima#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-21T01:46+00:00",
+   "vista": "2026-12-21T02:05+00:00",
+   "resumen": "",
+   "texto": "Os distritos de Lisboa, Leiria e Coimbra estão atualmente sob aviso laranja devido à agitação marítima, informou hoje o IPMA, prevendo ondas até 11 metros de altura, no âmbito da passagem da depressão Diane. Num comunicado, o Instituto Português do Mar e da Atmosfera (IPMA) disse que o aviso laranja, o segundo mais grave, estará em vigor até às 03:00. O IPMA disse que espera ondas de noroeste que poderão atingir até 11 metros de altura máxima nos três distritos. A nota sublinha a probabilidade de ocorrência de \"perturbações significativas causadas por fortes correntes de retorno\", perigo elevado de arrastamento para o mar em atividades desportivas ou de lazer junto da orla costeira, perigo elevado para a navegação costeira, possíveis galgamentos em áreas urbanas, danos em infraestruturas e condicionamento da circulação em vias junto da orla costeira. O aviso laranja é emitido pelo IPMA quando existe uma situação meteorológica de risco moderado a elevado, enquanto o aviso amarelo, o menos grave, é emitido sempre que existe uma situação de risco para determinadas atividades dependentes da situação meteorológica. Depois das 03:00, os três distritos irão continuar sob aviso amarelo, que já está atualmente em vigor em sete dos 18 distritos de Portugal continental: Viana do Castelo, Braga, Porto, Aveiro, Setúbal, Beja e Faro. O aviso amarelo continuará em vigor até às 09:00 nos distritos do Porto, Viana do Castelo, Beja, Aveiro, Coimbra e Braga. No caso de Leiria, Lisboa, Setúbal e Faro, o aviso amarelo só deverá ser retirado às 12:00. No arquipélago da Madeira, também a costa norte da ilha da Madeira e a ilha de Porto Santo estão atualmente sob aviso amarelo devido à agitação marítima, devido a ondas de noroeste com quatro a cinco metros de altura. Leia Também: Cuidado! Aviso laranja em sete distritos devido à agitação marítima",
+   "texto_estado": "rss"
   }
  ]
 }
