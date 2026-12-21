@@ -1290,6 +1290,327 @@
     }
    },
    "noticias_nuevas": 8
+  },
+  {
+   "hora": "2026-12-21T04:07+00:00",
+   "por_fuente": {
+    "Europa Press": 0,
+    "RTP": 0,
+    "Diário de Notícias": 0,
+    "BBC": 10,
+    "Al Jazeera": 3,
+    "DW": 0,
+    "NPR": 0,
+    "Euronews": 0,
+    "Politico Europe": 1,
+    "France 24": 2,
+    "EUobserver": 0,
+    "RTVE": 0,
+    "elDiario.es": 0,
+    "20minutos": 0,
+    "El Confidencial": 3,
+    "The Objective": 0,
+    "SIC Notícias": 0,
+    "CNN Portugal": 0,
+    "Notícias ao Minuto": 4,
+    "Renascença": 0,
+    "Canarias Ahora": 0,
+    "RTVC": 0,
+    "Diario de Avisos": 0,
+    "Canarias7": 0,
+    "La Provincia": 0,
+    "El Día": 0,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "Europa Press",
+     "error": "HTTPError: 403 Client Error: Forbidden!!! for url: https://www.europapress.es/rss/rss.aspx"
+    },
+    {
+     "fuente": "RTP",
+     "error": "ValueError: no se encontraron noticias en la portada"
+    },
+    {
+     "fuente": "Diário de Notícias",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.dn.pt/"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 22,
+     "repetidas": 10,
+     "antiguas": 2,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T03:20+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 22,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T03:19+00:00"
+    },
+    "DW": {
+     "leidas": 135,
+     "repetidas": 22,
+     "antiguas": 113,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T00:21+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T00:08+00:00"
+    },
+    "Euronews": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T22:06+00:00"
+    },
+    "Politico Europe": {
+     "leidas": 10,
+     "repetidas": 8,
+     "antiguas": 1,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T03:00+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 22,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T03:25+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 3,
+     "antiguas": 17,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T21:31+00:00"
+    },
+    "RTVE": {
+     "leidas": 55,
+     "repetidas": 30,
+     "antiguas": 22,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 108,
+     "repetidas": 88,
+     "antiguas": 20,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T22:43+00:00"
+    },
+    "20minutos": {
+     "leidas": 190,
+     "repetidas": 160,
+     "antiguas": 29,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T00:35+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 14,
+     "repetidas": 5,
+     "antiguas": 6,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T04:00+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T22:39+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T23:26+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T23:46+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 472,
+     "antiguas": 224,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T04:03+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 25,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 89,
+     "repetidas": 39,
+     "antiguas": 50,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T21:11+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 21,
+     "antiguas": 21,
+     "descartadas": 0,
+     "no_noticias": 18,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Diario de Avisos": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T00:08+00:00"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 96,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 4,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T23:05+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T00:00+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T00:16+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 60,
+     "repetidas": 8,
+     "antiguas": 52,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 53,
+     "repetidas": 7,
+     "antiguas": 45,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 3,
+     "antiguas": 17,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T18:21+00:00"
+    }
+   },
+   "noticias_nuevas": 23
   }
  ],
  "noticias": [
@@ -2239,6 +2560,282 @@
    "vista": "2026-12-21T03:06+00:00",
    "resumen": "",
    "texto": "O senador democrata Jack Reed indicou que o Presidente dos Estados Unidos, Donald Trump, precisa de autorização do Congresso para uma intervenção militar em Cuba, algo que classificou como um possível \"desastre humanitário\". \"Se o Presidente dos Estados Unidos estiver a considerar uma acção militar, deve recorrer ao Congresso para obter autorização. Não existe nenhuma ameaça iminente por parte de Cuba. Não há necessidade de enviar tropas para lá de uma hora para outra\", declarou Reed no programa 'This Week', da emissora ABC, no domingo. O legislador de Rhode Island, que vai liderar a Comissão das Forças Armadas quando os democratas assumirem a maioria no Senado (câmara alta) em janeiro, argumentou que Trump \"estaria a violar a Constituição\" caso não peça autorização ao parlamento antes de atacar Cuba. Reed enfatizou ainda que tal intervenção \"seria um desastre\", sublinhando ainda que as Forças Armadas já estão \"excessivamente dispersas\" na região do Golfo, no Médio Oriente, numa referência ao conflito com o Irão. \"Seria um desastre humanitário [uma ação militar em Cuba]. Poderia resultar, no futuro, em algum tipo de guerra de guerrilha, à medida que elementos cubanos insatisfeitos, tanto criminosos como políticos, contra-atacassem. Além disso, isso enfraquecer-nos-ia enormemente perante o mundo\", argumentou o democrata. Estas declarações surgem no meio de crescentes relatos na imprensa sobre possíveis opções militares que Washington estaria a considerar para Cuba. Um exemplo é uma reportagem da CNN sobre uma reunião, realizada na semana passada, entre altos oficiais das Forças Armadas dos EUA para planear uma eventual operação na ilha. Também no domingo, o senador republicano Tim Scott afirmou, no programa 'Meet the Press', da emissora NBC, que Trump \"não tem interesse em invadir Cuba\" e que \"essa possibilidade não está em cima da mesa\". Horas antes, o governador da Florida, o republicano Ron DeSantis, defendeu não estar certo de que o envio de tropas norte-americanas para Cuba, de modo a procurar uma mudança de regime, teria sucesso e que uma mobilização popular seria mais eficaz. \"Não tenho a certeza se isso [enviar soldados norte-americanos para Cuba] terá sucesso. Quero ver o regime cair, mas a questão é como fazê-lo de uma forma que seja realmente duradoura e que promova os interesses dos EUA\", afirmou DeSantis, em declarações ao canal PBS. O Estado da Florida alberga quase 60% da população cubano-norte-americana. Para o Governador, a mudança deve vir \"de baixo para cima\", ou seja, do povo. No sábado, o secretário de Estado norte-americano, Marco Rubio, disse que a mudança em Cuba \"levará tempo\". Por sua vez, o Presidente de Cuba, Miguel Díaz-Canel, vincou que Washington não tem qualquer justificação para uma intervenção militar contra a ilha. Donald Trump afirmou, na sexta-feira, que algo \"muito dramático\" acontecerá na ilha dentro de dois anos ou menos, embora não tenha confirmado qualquer operação militar. Leia Também: Trump afirma não estar a considerar uma ação militar iminente em Cuba",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Stanford student charged with rape is back in class - many on campus want to know why",
+   "enlace": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-21T02:48+00:00",
+   "vista": "2026-12-21T04:07+00:00",
+   "resumen": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
+   "texto": "Stanford student charged with rape is back in class - many on campus want to know why\n- Published\nStudents at Stanford University never forget the first time they arrive at its prestigious Silicon Valley campus: the palm-tree lined drive opening onto views of its mosaiced church, historic cloisters and sandstone buildings surrounded by immaculate green lawns.\nOften ranked among the world's top three universities, Stanford can cost more than $90,000 (£70,500) a year in tuition and accommodation without financial aid. Its alumni include the co-founders of Google, Nvidia's CEO Jensen Huang and Supreme Court justices.\n\"This university, just the name, totally changes your career trajectory. So, if something bad happens to you, you can't just leave,\" one student told the BBC.\nIt's a bind some students are grappling with after it emerged that a current student, who has been charged with raping a fellow student in 2022 and faces a felony rape trial, has been allowed back on campus this term.\nWarning: This article contains details some readers may find upsetting.\nLeo Rossitter, 24, an economics and data science student, has been charged by prosecutors in Santa Clara County with rape by force, sexual penetration by force and oral copulation by force of another, now former, student. He denies all the charges and his trial is due to begin on 26 April next year.\nThe case has become a flashpoint over how the university handles sexual assault complaints, with critics accusing it of protecting its brand over its students.\nIt comes after a case at another prestigious US university, Cornell, went viral in September this year and reignited a nationwide conversation about campus sexual assault. A former Cornell student alleged she was drugged and gang-raped by seven men at the Chi Phi fraternity house in 2024.\nThe woman at the centre of the Stanford case, who remains anonymous and has since graduated, decided to write about her experience a few weeks after the Cornell case \"exploded across the country\", George Porteous, the editor The Stanford Daily, told the BBC. She had previously given an anonymous interview to the student-run publication in 2025.\nWithout naming him, she accused Rossitter of raping her in her dorm room in 2022 when she was 19 and heavily intoxicated after she had repeatedly rejected his advances. She alleged that she was left bleeding.\nShe wrote that it took Stanford two years to complete the internal investigation, which was conducted based on a US federal civil rights law known as Title IX – a delay which affected her education.\n\"For two years, I skipped classes I shared with the person who raped me, lived in fear of running into him on campus, and missed out on opportunities like study abroad due to Stanford's constant rescheduling and delaying of proceedings.\"\nUnease on campus\nThe newspaper outlined how Stanford's Title IX office said in its findings that a \"preponderance of credible evidence\" indicated the perpetrator was responsible for non-consensual oral sex, digital penetration and unprotected vaginal penetration. The university, it wrote, suspended him for two years, which allowed him to return this term.\nStanford confirmed to the BBC the process took place, said it was aware of the subsequent criminal charges and confirmed that Leo Rossitter was enrolled again, and living off campus.\nThe university acknowledged the \"severe impact of sexual assault and the importance of having fair, prompt and reliable procedures\". It noted that independent outside arbitrators determine Title IX hearings and sanctions, that it is \"bound by the decision\" and that the process, while \"careful and thorough\", can \"take too long\".\nOne of Rossitter's attorneys, Daniel Barton, told the Stanford Daily his client \"is not guilty of the horrible things that he is accused of\".\n\"Since 2022, he has been defending himself against these false allegations both at the University and in court, and he will continue to defend his innocence.\"\nThe BBC has tried to contact Barton, his firm and his client for comment and has not received a response.\nThe case has unsettled students, with some arguing that it is the education of survivors, not that of alleged perpetrators, which too often suffers from delays.\nPelagia Martin, who resigned as a student employee from Stanford's Title IX office over cuts to sexual assault prevention programmes in the summer, described people feeling \"uncomfortable\", \"very frustrated\" and \"quite afraid\". Some of those cuts have since been reversed.\nSexual assault cases are common, she said, with students recently receiving an alert about an alleged drugging over the Halloween weekend, for example. But the active criminal charges against an enrolled student are an additional concern, Martin told the BBC.\n\"I know people that are in classes with him right now just trying to finish their degrees,\" she said. \"It's at the very least distracting, I can't even imagine what it would be like as a survivor having someone who's being accused of rape sitting over my shoulder.\"\nTitle IX requires that institutions remain neutral while the investigation is ongoing, she said, which means schools don't make changes to the accused's schedule or living situation that could be construed as punishment. If the process takes years, this can make accusers feel like they are the ones facing consequences.\nThe university \"can't remove perpetrators from classes, they can't change the perpetrators' dorms, so it's the survivor that's having to make sacrifices to make their education liveable,\" Martin said.\n\"They are so afraid of being sued and harming Stanford's brand.\"\nNini Khanna and Kirsten Lees, co-founders of Resist Rape Culture on Campus at Stanford, explained: \"Every time someone is explicitly named it creates a more difficult and complicated air\", as some people on campus \"wrestle\" with the accused being someone they know.\nPorteous, the editor of the campus newspaper, said many people who knew the accused have been in touch since The Stanford Daily named him, expressing \"real grief, real shock\".\nStanford has faced criticism over its handling of allegations of sexual violence before. Its Department of Public Safety recorded 20 reports of rape in 2025.\nBrock Turner and Stanford's first reckoning\nTen years ago, Stanford made headlines after a woman called Chanel Miller published her victim impact statement online, anonymously at first, after the conviction of student Brock Turner. It had 11 million views in four days.\nTurner sexually assaulted Miller, while she was unconscious, outside a fraternity party in 2015. She was found half-naked near a dumpster after Turner jabbed fingers, along with dirt and pine needles, inside her. She learned some of the details from reading them in the news.\nTurner served three months of a six-month sentence. Prosecutors wanted six years.\nThe relatively lenient punishment, and his supporters' focus on him being a \"star swimmer\", sparked debate over whether wealthy, particularly white, men receive milder treatment by the US justice system.\nMichele Dauber is an emerita Stanford law professor who helped lead a 2011-13 overhaul of its sexual assault policy and the campaign to recall the judge in Brock Turner's case, after his sentencing decision.\nDauber is a family friend of Chanel Miller. She said approximately 40% of Stanford undergraduate women experience sexual violence, yet her \"best information is that there have been one or two expulsions for sexual assault in Stanford's entire history\".\nShe added that victim reporting is low due to distrust of the process.\nShe believes survivors at Stanford are \"worse off now\" than in 2015 when Turner committed his crimes, blaming the Trump administration's cuts to the Department of Education's Office for Civil Rights, which she says means poorer federal oversight of how Stanford and other colleges handle sexual violence.\nThere are fewer lawyers investigating complaints against schools, fewer Title IX cases are being resolved, and a large backlog has built up. The department has blamed previous administrations for leaving a backlog and has increasingly used Title IX to investigate schools' transgender policies, which it has argued safeguards students.\nStudents worry the momentum triggered by high-profile cases like those at Cornell University or Stanford doesn't lead to long-term change.\nKirsten Lees said Stanford's response to Chanel Miller's case did not lead to meaningful and lasting change, pointing to the memorial fountain dedicated to Miller near a fraternity, \"which is actually behind a dumpster\".\nPorteous said he worries \"these things happen in cycles\", where there is a push to draw awareness that \"recedes over time as people become complacent about the issue\".\nThe woman accusing Rossitter appears to share that concern. \"Like Cornell's Jane Doe,\" she wrote in the student newspaper, she thought reporting her case would bring justice, but was met with \"negligence and apathy\".\nShe asked why students have been expelled for academic dishonesty but not, in her case, when the university found evidence that someone could be responsible for rape.\nWhen she enrolled, incoming students were assigned Chanel Miller's memoir 'Know My Name' as required reading.\nGiven her case has led to allegations that the university's handling of such cases has worsened, the question is whether next year's trial could bring a fresh reckoning for the university.\nRelated topics\n  - Published23 September 2019",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "US braces for storm that could bring Christmas travel disruption",
+   "enlace": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-21T02:09+00:00",
+   "vista": "2026-12-21T04:07+00:00",
+   "resumen": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+   "texto": "US braces for storm that could bring Christmas travel disruption\n- Published\nPeople in the US travelling over the Christmas holidays could face disruption with a powerful winter storm on the horizon, forecasters warn.\nThe system, caused by a meeting of cold Arctic air and warm tropical air, will start rearing its head on Tuesday and is expected to last until Friday, Christmas Day.\n\"This warmth will help foster the severe weather and excessive rainfall threats this upcoming holiday week,\" the National Weather Service (NWS) said in its latest outlook.\nUS transportation officials expect this holiday season to be one of the busiest in the last 20 years for air travel and airports are expected to screen about 18 million passengers.\nThe storm is expected to begin along the US Gulf coast late on Monday affecting several states in the south including Alabama, Mississippi and Louisiana, BBC Weather reports. Snow is expected in some midwestern states including Kansas, Iowa, Missouri, and Wisconsin.\nHeavy rain is expected in the southeast around Georgia, Florida, and the Carolinas, before strong powerful winds head up north to Washington DC and New York. Wind speeds could reach up to 70mph (112km/h).\n\"Confidence in a widespread significant rainfall event Wednesday to Thursday continues to increase,\" the NWS in South Carolina said. \"Much of southeast Georgia and South Carolina could see [more than] two inches of rainfall, including the potential for some localized flooding\".\nIn Alabama, the NWS said \"the potential for severe storms looks to be mainly from Tuesday night into Wednesday, with damaging winds and a few tornadoes possible.\"\nConditions could snarl busy festive travel, especially in the days leading up to Christmas, and could cause significant disruptions.\n\"The busiest day for air travel this season is anticipated to be December 23,\" US transportation secretary Sean Duffy said late last week, adding that four percent more flights are expected to take off this year compared to last.\nThe Transportation Security Administration (TSA), which oversees passenger security at airports, expects to screen 18 million travellers, Duffy said, urging passengers to stay in touch with their airlines for travel advice.\nMore than 100 million people are expected to travel by car nationwide, according to American Automobile Association forecasts.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+   "enlace": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-20T21:06+00:00",
+   "vista": "2026-12-21T04:07+00:00",
+   "resumen": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
+   "texto": "UK warns Saudi Arabia that diplomats must obey law after report two fled country\n- Published\nThe Foreign Office has said it has \"made clear to the Saudi government\" that all diplomats based in the UK must respect UK laws.\nIt comes after a report in The Sun on Sunday, external that two Saudi diplomats fled the UK after allegations of rape from two women in London.\nThe Metropolitan Police said it had received reports in October of two separate alleged rapes in different parts of the capital. One man was arrested and later released, with no further action taken. No arrests were made in relation to the second rape allegation.\nThe Saudi embassy in London said it \"remains fully committed to cooperation\" with the Foreign Office and the relevant UK authorities, and \"investigation through established legal and diplomatic channels.\"\nA spokesperson for the Foreign, Commonwealth & Development Office said: \"Any allegations of this nature are incredibly serious and must be fully investigated, and the law must be allowed to take its course.\n\"We have made clear to the Saudi government that we expect all foreign diplomats in the UK to abide by our laws, in the same way we expect all UK diplomats to do so when posted overseas.\n\"While there are ongoing police investigations, it would be inappropriate to comment further.\"\nSaudi Arabia has no extradition treaty with the UK.\nThe Met Police said officers were called in the early hours of 17 October to reports of a rape of a woman in her 20s at an address in Hammersmith, west London.\nThe force said a 34-year-old man was arrested at the scene and taken into police custody. He was later released and no further action was taken.\nSources reportedly told The Sun on Sunday that the suspect was a Saudi Arabian diplomat who pleaded diplomatic immunity.\nPolice contacted the Foreign Office, which then spoke to the Saudi embassy, but detectives were told two days later that the suspect had left the UK, according to the paper.\nThe Met said they received an online report, also on 17 October, relating to allegations of spiking and rape.\nThe offences were alleged to have occurred at an address in Wandsworth on 19 September.\nOfficers made contact with a woman in her 30s, who gave a full account of the allegations, but no arrests have yet been made and police inquiries are ongoing.\nAccording to The Sun on Sunday, the suspect was another Saudi diplomat, which led to the Foreign Office contacting the Saudi embassy about the investigation.\nDays later, police were told the diplomat had left for Saudi Arabia, it said.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Over 120 migrants found on Thai island sparks trafficking investigation",
+   "enlace": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-21T03:07+00:00",
+   "vista": "2026-12-21T04:07+00:00",
+   "resumen": "The foreigners paid smugglers to go to Malaysia but they were taken to a Thai camp instead.",
+   "texto": "Over 120 migrants found on Thai island sparks trafficking investigation\n- Published\nThai authorities have launched a human trafficking investigation after finding 124 foreigners and what appeared to be a makeshift detention camp on islands in Thailand's Krabi province.\nThe foreigners are from from Bangladesh and Myanmar, including Rohingyas, a stateless ethnic minority who have over decades fled persecution in Myanmar.\nPolice say they discovered the abandoned camp on Koh Tao Than island on Friday after a plea for help from two men who had escaped from it.\nKrabi provincial police head Pitsanu Atchanapornkul told the BBC on Sunday that the foreigners had paid smugglers to go to Malaysia but were instead taken to a Thai island and asked for ransom.\nThailand is a key transit point for Rohingya and Bangladeshis trying to get to Malaysia, according to the UN's International Organization for Migration.\nThe camp, fenced off with barbed wire in a rubber plantation, was abandoned by the time the police got there on Friday, according to a statement from the Krabi police.\nPolice also said they found a kitchen, ponds as well as firearms at the camp.\n\"There was a kitchen but they said they were fed only one meal per day,\" Pitsanu said.\nOver the weekend, police found more than 100 foreigners on the nearby island of Koh Kam.\nThey have been sent to a detention centre in Krabi and will be assessed on whether they were trafficked, Pitsanu said. If they are determined not to be trafficking victims, they could face illegal entry charges, he added.\nKrabi is popular among tourists for its beaches and limestone cliffs. It consists of more than 150 islands, most of which are uninhabited.\nIn November, the International Court of Justice found Myanmar guilty of genocide against its Rohingya minority, after a military crackdown in 2017 killed thousands of Rohingya and forced more than 700,000 to flee.\nMost ended up as refugees in Cox's Bazar, Bangladesh. But squalid living conditions in the refugee camps have also compelled many to undertake risky journeys to Malaysia in search of safety and economic opportunity.\nThe UN refugee agency estimates that more than 126,000 Rohingya have resettled in Malaysia.\n  - Published28 August",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
+   "enlace": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-21T02:10+00:00",
+   "vista": "2026-12-21T04:07+00:00",
+   "resumen": "William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.",
+   "texto": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules\n- Published\nAn Australian toddler who disappeared more than a decade ago - sparking one of the country's most high-profile cold cases - is dead, a years-long coronial inquest has found.\nIn September 2014, three-year-old William Tyrrell went missing from his foster grandmother's house in Kendall, a town 360km (224 miles) north-east of Sydney.\nA photo of William in Spiderman pyjamas became the lasting image of a lengthy investigation marred by wrongly accused suspects, police controversies, and endless speculation surrounding the boy's foster and biological families - who deny any wrongdoing or involvement.\nOn Monday, the coroner said how William died remained a mystery.\nThe boy's body has never been found and no one has been charged in relation to the case, which sparked a media frenzy.\nOver 34 days of hearings between 2019 and 2024, Grahame heard evidence from more than 70 witnesses including written statements from William's foster and biological parents - who cannot legally be identified - and five individuals investigated as persons of interest.\n\"After 12 years, I know both families will be disappointed that the lengthy inquest cannot provide the answers they have sought,\" Deputy State Coroner Harriet Grahame said.\nShe said she had looked at the circumstances around William's disappearance, whether those closest to him could explain why he went missing and any evidence that might shine light on how he vanished without a trace.\n\"[Despite] extensive police searches and investigations, I am not in possession of evidence which could ground conclusive findings about what has occurred,\" she said.\nOver the years, police have investigated or arrested several people in relation to the case.\nA local washing machine repairman, William Spedding, was one of the first suspects. Police charged him with unrelated historic sexual assault offences in the hope the pressure would lead him to crack over William's disappearance.\nThe charges were thrown out in court, and Spedding later successfully sued authorities for malicious prosecution, with the judges ruling it was the \"worst\" such abuse of power they had ever seen and ordering he be paid A$1.5m (£759,000; $972,000) in damages.\nIn 2017, Paul Savage - a retiree who lived across the road from the house where William disappeared - became a person of interest. He would also be cleared of involvement, but not before police searched his home and the lead detective had illegally recorded some of their conversations.\nGary Jubelin, who quit the force after being taken off William's case, was years later convicted over the recordings and fined.\nHis successors zeroed in on a theory that William died after an accidental fall and that his foster mum had hid his body - which Grahame dismissed in her findings.\n\"I am comfortably satisfied that there was no evidence presented which could establish that William fell to his death on the 12th of September 2014, that the female foster carer found him dead, or that she transported his body,\" she said.\nGrahame also found that it was unlikely that William had wandered off the property and gotten lost, as the large-scale police search set up after he was reported missing was thorough.\nThe coroner said she could not rule out the possibility that the boy was abducted and taken away from the home in a car, as a police roadblock mainly targeted incoming traffic and not vehicles leaving the area.\nThe coroner's full report will be released in February.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+   "enlace": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-21T00:12+00:00",
+   "vista": "2026-12-21T04:07+00:00",
+   "resumen": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
+   "texto": "Drug-carrying drones leave India's Punjab gripped by fear and addiction\n- Published\nAs the winter sun set over Attari, a village in the northern Indian state of Punjab less than a mile from the main India-Pakistan border crossing, hundreds of tourists gathered to watch the daily flag-lowering ceremony.\nAway from the crowds, on a small road off the main highway, a quiet anti-narcotics operation was unfolding.\nSmugglers in Pakistan had flown a drone over the border fence, dropping a package into an Indian field, landing between fresh, green blades of a young crop of wheat.\nA local courier working for a cross-border smuggling network had been given the coordinates by his handler over the phone. He was circling the area on a scooter, looking for the package.\nPolice had tracked the drop and were lying in wait. They arrested the suspect and seized what officers later confirmed to the BBC was 5.5kg of heroin.\nAs they processed the paperwork, they received an urgent phone call about another recovery - a crashed DJI Matrice 400 drone, capable of carrying up to 6kg. Police believe it came down on its way back to Pakistan after delivering a consignment.\nOn its battery, the name \"Rana\" was scrawled in white pen in three scripts - Urdu, Roman and Gurmukhi, the script used to write Punjabi in India. Police believe it is the name of the drone's Pakistani owner, a suspected smuggler.\nIt was the team's third recovery in less than 12 hours.\nIn the first 11 months of 2026, more than three times as much heroin was seized from drone drops in Punjab as in the whole of 2025, according to data shared with the BBC by India's Border Security Force (BSF).\nFigures from the Narcotics Control Bureau (NCB), India's federal anti-drugs agency, show that interceptions of drug-carrying drones rose tenfold between 2022 and 2025.\nTogether, the figures point to an escalating drug-smuggling crisis in the skies above India's border with Pakistan.\nDrones have largely replaced traditional smuggling methods, including cross-border tunnels and slingshots. Harder to intercept, they are allowing larger quantities of heroin to flow into India.\nPunjab's drug problem is decades old. Heroin trafficking across the border began rising in the early 1980s, and the state gradually became both a major transit point and a centre of drug consumption.\nGujarat, Rajasthan and Jammu and Kashmir also face the problem, but Punjab is the worst affected.\nThe BSF and Punjab Police did not respond to questions about interception rates, but personnel on the ground acknowledge that they seize only a fraction of the drugs being smuggled.\nThe use of drones has surged in the past three years, says Brigadier Navdeep Brar, a former Indian army officer specialising in drones who until recently ran operations in Punjab.\n\"It's a more effective way of delivery and avoids the human pitfalls,\" he says. \"Drones have become cheaper, easier to operate, more user-friendly, more autonomous. So it is here to stay.\"\nThe heroin originates in the Golden Crescent – spanning Afghanistan, Iran and Pakistan – a major global opium-producing region. India is both a consumer market and a transit route for drugs heading further east.\n\"Sometimes drones fly continuously, one after another. They've ruined these border areas,\" says farm labourer Gurpreet Singh.\nEarly one morning a few weeks ago, a white package thudded into his courtyard. He points to the dent it left in the ground and shows us a video he filmed. Police told him it contained 5kg of heroin.\nHe now fears for his life.\n\"I'm receiving threats from smugglers and I'm scared. When the police and village headmen aren't safe, what security do we ordinary people have?\"\nHe shows us a police complaint alleging that Pakistani smugglers threatened him by phone after Indian counterparts leaked his details.\nBorder residents fear being branded informants by smugglers or traffickers by police.\nIn October, anti-drugs campaigner Parvinder Singh Jhota was shot dead while live streaming from a pharmacy he had accused of selling drugs. His killing sent shockwaves through the region.\nFew residents were willing to speak to us, fearing reprisals. One village headman agreed to do so on condition of anonymity.\n\"Drones are dropping drugs and weapons. Everyone is scared. Smugglers carry guns. They could shoot us for informing on them. And the police do nothing,\" he says.\nPunjab Police did not respond to the allegations.\nBSF data show that more than 400 small arms were recovered from seized consignments in Punjab in 2026 - twice last year's haul.\nPunjab's health minister, Balbir Singh, acknowledges that longstanding links between politicians, police and smugglers have fuelled the crisis, but says his government is cracking down.\n\"We are going after the smugglers. Let it be anybody, a senior-most politician, a former minister has gone to jail. A senior police officer was on the run, now he has been arrested. We have confiscated their properties and demolished those built with ill-gotten wealth,\" says Singh. \"We have also installed anti-drone systems.\"\nThe central and state governments have deployed drone detection and interception systems along the border, but with limited success.\n\"Counter-drone measures are limited. You can't blanket-screen the entire area,\" says Brig Brar. \"The technology keeps evolving, so it's a continuous battle.\"\nThe surge in smuggling is deepening Punjab's decades-old addiction crisis.\nA 2022 study by the Postgraduate Institute of Medical Education and Research (PGIMER), one of the region's leading medical research institutions, found that one in six people in Punjab used substances.\nMore recent data are unavailable, but the toll is visible across the border villages. Addiction is devastating a generation of men and affecting a growing number of women. Poverty and unemployment compound the crisis.\nDiscarded syringes and foil litter not just secluded corners but village squares. We see young men gathered there, some swaying on their feet, others visibly high.\nA man who asks not to be identified shows us needle marks on his arms and legs. He has been addicted to drugs for nearly nine years.\n\"I started using drugs because I mixed with friends who were taking them. I've been to a de-addiction centre twice. I know the distress it causes my family,\" he says.\nThe father of two knows his addiction could kill him.\n\"Of course I'm scared. But you can't win against this drug. You stop thinking about yourself or your family,\" he says. \"If it weren't so easily available, perhaps I'd have a chance. Peddlers sell it openly. The police know, but nothing happens.\"\nPunjab Police did not respond to the allegations.\nThe most widely used drug here is heroin mixed with other chemicals. Injecting it is cheaper than inhaling it but carries a greater risk of fatal overdose.\nIn a cold, rundown house beside an open sewage drain, we meet 60-year-old Balvinder Kaur.\nShe has lost three of her four sons - Sunny, Gagandeep and Sohan - to overdoses in less than two years. Sohan died on 8 November, just weeks ago. Her surviving son is also addicted to heroin.\n\"Sunny was so addicted that the only vein left to inject was in his groin,\" she says, breaking down. \"The young are dying. Those who should have supported me are gone.\"\nBarely 100m away, Kashmir Kaur and Bakshees Singh have lost all three of their sons to overdoses. Two died after injecting heroin at home.\n\"I plead with the government, with folded hands, to stop these drugs,\" says Kashmir Kaur.\nHealth Minister Singh says his government has decriminalised drug use to treat users as patients rather than criminals. Admissions to de-addiction centres have since tripled, he adds.\nFor Kashmir Kaur, change cannot come soon enough.\n\"We have nothing left to live for,\" she says through tears. \"Our sons are gone, but at least other parents' children may be saved. Punjab's next generation must survive.\"",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Storm to cause 'problems with Christmas travel' in the US",
+   "enlace": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-20T18:20+00:00",
+   "vista": "2026-12-21T04:07+00:00",
+   "resumen": "BBC's weather presenter Tomasz Schafernaker explains what to expect ahead of the Christmas holidays in the US.",
+   "texto": "Storm to cause 'problems with Christmas travel' in the US\nBBC's weather presenter Tomasz Schafernaker explains what to expect ahead of the Christmas holidays in the US.\nStorms will begin to hit the country's Deep South on Tuesday with heavy rain and wind expected across the southeast until at least Friday, Christmas day.\nThe storms are expected to cause disruption for those travelling during the festive period.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "'Dunesday' helps smash US box office record with $465m weekend",
+   "enlace": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-20T20:05+00:00",
+   "vista": "2026-12-21T04:07+00:00",
+   "resumen": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
+   "texto": "'Dunesday' helps smash US box office record with $465m weekend\n- Published\nAvengers: Doomsday and Dune: Part Three have driven the biggest total box office weekend in North American history - a monster $465m (£364m) in ticket sales across all movies.\nCombined, the pair brought in $443m of the overall sales in the US and Canadian market this weekend.\nDisney's Doomsday follows on from the highest-grossing movie of all time, Avengers: Endgame, while Dune concludes a sweeping science-fiction trilogy from director Denis Villeneuve. Audiences could see both films from this week - an event dubbed Dunesday by fans.\nThe duel was compared to 2023's \"Barbenheimer\" battle - a clash between the comedy Barbie and historical drama \"Oppenheimer\", which pulled in almost $225m in the US on their opening weekend.\nDoomsday alone beat the record for a single film opening, passing Spider-Man: Brand New Day which set it in July.\nGlobally, ticket sales soared even higher, with Doomsday ($975m) and Dune ($181m) shifting a total of almost $1.2bn, Reuters reported.\nPreviously, only two weekends in history had topped $400m in film ticket sales in the US and Canada, according to box office data firm Rentrak - the opening weekend of Avengers: Endgame in 2019 ($402m) and the-then record $437.4m weekend of Brand New Day.\nFor comparison, the biggest entertainment launch in history was GTA VI in November, with the video game hitting $3.8bn in its first full-day of release.\nDespite the bumper sales, reviews for Doomsday have not been as impressive, with it getting some of the worst in the 39-film history of Marvel Studios.\nThe film assembles dozens of superheroes from the previous 38 Marvel Cinematic Universe (MCU) movies, including the X-Men, Fantastic Four and Avengers.\nThe star-studded cast includes Sir Ian McKellen, Robert Downey Jr, Chris Evans, Florence Pugh, Chris Hemsworth, Pedro Pascal and Channing Tatum, as well as a posthumous appearance from Sir Patrick Stewart.\nCritics have savaged the film for cramming in masses of characters and plot lines at the expense of quality cinema - and it has a low 41% audience score, external on Rotten Tomatoes.\n\"Ridiculous plot lurches and borderline gibberish storylines, external,\" according to the Guardian's, film critic Peter Bradshaw.\n\"Thirty-six superheroes in search of a decent plot,\" said the Times's chief film critic Kevin Maher, who matched the two out of five stars, external offered by Bradshaw.\nClarisse Loughrey from the Independent, declared that Doomsday \"is the worst film in Marvel history, external\".\nAdapted from Frank Herbert's 1969 novel, Dune Messiah, Villeneuve's final Dune movie goes back to the sandworm-infested desert planet of Arrakis, 17 years on from the seismic events of the last instalment. Reviews for the Warner Bros. picture are generally mixed, but it has a 77% score on Rotten Tomatoes, external.\nCinema attendance has dropped off since the Covid-19 pandemic, which also helped speed up a shift to home-streaming options like Netflix and Amazon Prime.\nBut the big screen has staged a bit of a comeback this year, with the North American box office takings on track to pass $10bn for the first time since 2019.\nThat was helped by blockbuster hits including Toy Story 5, Michael, and The Super Mario Galaxy Movie - which all made more than $1bn each.\nJuly releases Brand New Day and The Odyssey - British director Christopher Nolan's take on the epic Greek poem - also topped the $1bn mark.\nIndie horror flicks Obsession and Backrooms emerged as surprise successes, bringing in more than $390m each despite their modest budgets.\nRelated topics\n  - Published1 day ago\n  - Published10 December\n  - Published9 December",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "We're optimistic about the new Spanish government",
+   "enlace": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-21T00:27+00:00",
+   "vista": "2026-12-21T04:07+00:00",
+   "resumen": "Some think the new administration will be good for the economy, but others say it is too right wing.",
+   "texto": "We're optimistic about the new Spanish government\n- Published\nFrancisco Giménez is making an espresso while his wife, Francisca Sanabria, puts the finishing touches to the array of cakes and tarts on offer on the counter of their café in northeastern Madrid.\nThe Paraguayan couple have been in Spain for more than two decades and they set up the Arbetana coffee shop three years ago.\nThey believe taxes, red tape and the high cost of living have all hindered the running of their business. But Giménez and Sanabria have been heartened by the victory of the conservative People's Party (PP) in the 29 November general election.\n\"We're optimistic about the new government, because they're talking about reducing how much self-employed workers have to pay in social security contributions,\" says Sanabria.\nThe jaunty jazz of Ella Fitzgerald plays in the background, underlining her mood. \"And we are hoping that with the new government things will be easier when it comes to taxes.\"\nShe also points to the spiralling prices of food staples, particularly eggs, which her business uses in large quantities.\n\"The new government has said it's going to reduce the cost of basic products,\" she says.\n- Spain's vote-winner vows to govern but not cling to power at all costs \n  - Published1 December\n- What Spain's election means for Europe \n  - Published30 November\nThe election has brought to an end eight years of government led by the Socialist Pedro Sánchez. With the PP of Alberto Núñez Feijóo expected to take office in the coming weeks, probably in coalition with the ultra-right Vox, the country is facing a major political shift.\nNegotiations to form the new administration are still underway, but with Núñez Feijóo promising to \"turn the page\" on Sánchez's overall legacy, government economic policy is also expected to change tack.\nIn recent years, the Spanish economy has outperformed those of its neighbours. GDP growth in 2026 is expected to equal that of France, Germany and Italy combined, a recurrent trend in recent years.\nJob creation has been strong, with the country's notoriously stubborn unemployment rate dropping below 10% for the first time since 2008 last year, although rising slightly since. In 2024, Spain topped The Economist's ranking of best-performing major economies (last year it was fourth).\n\"From a macro-economic perspective, the economy is doing very well,\" says Judith Arnal, senior research fellow at the Elcano Royal Institute think tank. \"But then if one goes into the details, and one looks at the composition of that growth, and then one looks at the different bottlenecks and challenges that are accumulating, then the picture becomes more nuanced.\"\nArnal identifies the housing crisis, which triggered a wave of protests and then the snap election, as one such challenge. Soaring rents in towns and cities across the country are forcing millions of Spaniards to pay a high portion of their income on accommodation.\nLow productivity is another problem, with Arnal pointing to an extensive economic model characterised by high employment which has been driven by the arrival of 1.5 million migrants since 2023.\nMeanwhile, recent high inflation has been exacerbated by chronically low wages.\nNúñez Feijóo's approach to the housing crisis signals a clear move away from his predecessor. Sánchez attempted to intervene in the housing market, for example introducing the possibility of a rent cap in urban areas where costs are deemed excessive – a reform that has only been implemented in some areas of northern Spain.\nBy contrast, Núñez Feijóo's conservatives have described such measures as counterproductive. Instead, they are promising to focus on supply by building a million homes during this legislature, a target analysts see as extremely ambitious given the timeframe and obstacles such as land re-zoning requirements.\nJordi Gual, of the IESE Business School, characterises the outgoing Sánchez administration as a classic high-tax, high-spending left-of-centre government. He expects Núñez Feijóo to \"aim at fiscal consolidation, at making sure that spending is revised downwards and also that the tax burden is diminished\".\nThe conservative leader himself has promised \"to reduce the fiscal pressure in order to improve the buying power of Spaniards\".\nSpecifically, he has proposed reducing social security costs for self-employed workers, introducing tax breaks for families and a reduction in taxes on electricity bills. Additionally, he has promised to eliminate VAT on food staples as long as inflation, currently at 4%, remains above the European average.\nSuch measures, Núñez Feijóo has said, will be introduced after an audit has been carried out on public finances, which his party has repeatedly accused the outgoing government of failing to make transparent.\nIn this regard, there would seem to be a broad alignment between the conservative and his expected coalition partner, Vox, which made the cutting of taxes and regulations a central theme of its election campaign.\n\"The de-regulation agenda of the extreme right is not something which is out of line with the moderate right,\" says Gual. \"Many entrepreneurs and business people in Spain think that we are over-regulated.\"\nBusiness owners like Francisca Sarabia and Francisco Giménez agree, pointing, for example, to the three years it has taken them to formalise their establishment's licence.\nHowever, a less predictable area of policy is public expenditure. Early in the election campaign, Núñez Feijóo talked about the need for Spaniards to make \"sacrifices\" under his future government, which many interpreted as code for spending cuts.\nVox has taken a more strident line, reflecting its admiration for Argentina's ultra-liberal President Javier Milei, who has taken his trademark \"chainsaw\" to the country's public finances.\nThe far-right party's economic spokesman, José María Figaredo, has outlined the need for what he called \"moderate cuts\" worth €112bn ($120bn; £94bn), the equivalent of the country's entire healthcare budget.\n\"This would bankrupt our country's social model,\" Carlos Gutiérrez, confederal secretary for studies for the Comisiones Obreras (CCOO) labour union, tells the BBC.\n\"We saw in 2008 that cuts of €40bn to our social model led us to the highest ever jobless rate [27%] and into an economic crisis and major recession.\"\nArnal says that the public finances provide little margin for cuts, let alone ones on such a scale. Vox's ambitions in this area are likely to end up being sidelined anyway due to the new government's makeup.\nThe PP is expected to control government portfolios linked to the economy and the candidates seen to be in the running to become the next economy minister are relatively orthodox figures from the world of European and Spanish public finances and private banking.\nMeanwhile, the policy area of the Núñez Feijóo administration that will be most closely watched around Europe will be immigration.\nThe PP has promised to take a much tougher line on this issue than the government of Sánchez, which legalised the status of several hundred thousand migrants this year.\nHowever, Vox's proposals are more radical than those of the conservatives. They include \"remigration\" – that is, deporting migrants deemed not to be contributing to the economy. In addition, there is \"national priority\" – whereby Spaniards would receive access to public services ahead of foreigners.\nBoth proposals have faced questions regarding their legality as well as their economic logic.\nThe president of the Spanish employers' association, Antonio Garamendi, openly queried Vox's deportation plans, warning: \"You cannot confuse workers who have rights, and dignity as people, with criminals\".\nMuch could depend on whether Vox is able to secure control of ministerial departments that control immigration.\nHowever, Arnal sees the ultra-right struggling to follow through on its hardline ideas.\n\"I don't see how [mass deportations] can be enforced and, indeed, that would have a major economic impact in Spain because there would be companies that wouldn't be able to cover their needs,\" she says.\n\"There are many elderly people who rely on illegal migrants for care services,\" she adds. \"That's one example, but we can think of many others in the economy.\"\nThe recent election marked a seismic political shift, with the radical right likely to enter government for the first time in half a century of Spanish democracy. The big question now is whether the economy is also facing a dramatic change.\nRelated topics\nRead more global business stories\n  - Published10 December\n  - Published26 November\n  - Published23 November",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
+   "enlace": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-21T00:28+00:00",
+   "vista": "2026-12-21T04:07+00:00",
+   "resumen": "Energy minister Tim Hodgson told the BBC that the completing the proposed Pacific Link pipeline would that Canada is a reliable partner.",
+   "texto": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC\n- Published\nIn a government with plenty of ambitious projects on its plate, there is one in particular that Canada's natural resources minister has top of mind.\nThe Pacific Link pipeline project, which would bring landlocked Alberta oil to the west coast and from there to international markets, would show the world that Canada is a reliable trading and commercial partner, says Minister Tim Hodgson.\n\"I think about it as sort of the capstone to the world,\" he told the BBC, saying it shows that Ottawa has changed the regulatory framework so that it's a predictable sector for investment.\nThe Carney government has given itself until September to get the project fully greenlit.\nIt would be a remarkably quick turnaround given Canada's reputation as a place where natural resources projects die by a thousand regulatory cuts - a reputation Prime Minister Mark Carney has sought to change.\nHis Liberal government has introduced two bills to speed up that regulatory process, from proposal to either approval or rejection within a year.\nThe most recent, Bill C-39 - his government's signature economic legislation - recently cleared the Senate, paving the way for it to shortly become law.\nBut it has faced pushback from both environmental and labour groups that argue the omnibus bill erodes crucial standards, as well as from opposition parties and even some of Hodgson's own Liberal colleagues.\nThe pushback to C-39 is one of the first times that Carney's government, which has enjoyed a prolonged honeymoon with the Canadian public, has faced significant public pressure.\nDecember polling from the Angus Reid Institute suggests, external that while Canadians broadly support streamlining some parts of the review for major federal projects, they worry about environmental safeguards and government intervention in labour strikes.\nCanadians also spoke at the ballot box in recent special elections. After a Liberal minister resigned this year in protest to Carney's climate policies, voters chose a left-leaning NDP candidate for their district.\nIt is widely seen as a warning sign for Carney's focus on turning Canada into an energy superpower.\nHodgson, who first met Carney decades ago while both were in the investment banking sector and who was recruited into politics by Carney himself, echoed the prime minister's reaction that the special election results require some \"humility\".\nBut he argued that Canadians should look to the government's entire agenda on climate and energy, not a single bill or project.\nHe points to Ottawa's efforts to double the rate of electrification in the country - \"that is incredibly aggressive from a green perspective,\" he said - to \"some of the most aggressive\" investments in clean tech opportunities.\n\"We're going to build our way to net-zero as the prime minister says,\" he said. \"Denying our way to net-zero doesn't work, hasn't worked anywhere in the world.\"\nHodgson also noted that getting Pacific Link built is a matter of national unity.\nCanada has the world's third-largest oil reserves, primarily in the western province of Alberta, but they're landlocked. Frustrations in the province with fights over oil and gas development boiled over into a debate over separating from Canada earlier this year.\nThe battle to build a coastal oil pipeline goes back more than a decade.\nNorthern Gateway, first proposed in 2006, faced fierce pushback and legal battles, and was cancelled by the Trudeau government in 2016. Energy East, a proposed pipeline to the Atlantic coast, failed, including under the weight of environmental pushback and weak energy prices.\n- Carney pitches oil pipeline as a response to US-Canada trade war \n  - Published1 October\n- British Columbia v Alberta - how oil sparked a feud between neighbours \n  - Published17 November 2025\nThe expansion of the sole oil pipeline running from Alberta to BC, TransMountain, was also strongly opposed and only finished after the Trudeau government purchased it in 2018 to ensure its completion.\nThis year, Carney signed a deal with Alberta that would expands capacity further by building the Pacific Link oil pipeline - a project long pushed for by Alberta.\nThe deal is a historic reset between Alberta and Ottawa and exempts Alberta's proposed pipeline from some federal climate laws.\nIn exchange, the province must increase its carbon pricing and develop the world's largest carbon capture programme.\n\"Pacific Link is an incredibly important project from a national unity perspective, from an economic independence perspective, from a national security perspective, it is a critical project,\" Hodgson told the BBC.\nOpposition from indigenous and environmental groups remains a real hurdle in getting the project across the line. Several First Nations in Alberta and British Columbia are already challenging Ottawa in court over the project, alleging that it is being fast-tracked without proper consultation.\nThe minister said the challenges weren't a deterrent, and argues there will be extensive indigenous consultation and rigorous environmental standards.\n\"Quite frankly what the previous governments were really good at was saying: 'Oh this is going to be hard, so let's not do it,'\" he said.\nIf all goes to plan, Pacific Link would be operational by 2032.\nHodgson argues most Canadians want a \"pragmatic centrist government\" that balances economic development and the environment.\n\"They understand how challenging the world is. They understand that parts of our economy are being systematically attacked. They understand that our trade relationships are being weaponised against us and they know we have to do hard things.\"\nFor the voters who have turned away from the Liberals in recent special elections, Hodgson said his party needs to do a better job explaining the \"total picture\" of its proposals.\n\"Let's look at the total picture because we don't live in a fairy tale world, we live in a real world where we need to get real results,\" he said.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "The giant winter waves of Nazare, Portugal are back",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/21/the-giant-winter-waves-of-nazare-portugal-are-back?traffic_source=rss",
+   "publicada": "2026-12-21T03:19+00:00",
+   "vista": "2026-12-21T04:07+00:00",
+   "resumen": "Surfers from all over the world are battling massive waves off Portugal’s Nazare coast that could swell to 20 metres.",
+   "texto": "The giant winter waves of Nazare, Portugal are back\nNewsFeed\nThe giant winter waves of Nazare, Portugal are back\nSurfers from all over the world are battling massive waves off Portugal’s Nazare coast that forecasters say could swell to 20 metres over the next few days. They’re amplified by Nazare Canyon, a vast underwater geological formation and this year by Storm Diane.\nPublished On 21 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Copper mine in Chile still spilling contaminated water into river",
+   "enlace": "https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river?traffic_source=rss",
+   "publicada": "2026-12-21T03:15+00:00",
+   "vista": "2026-12-21T04:07+00:00",
+   "resumen": "Mine operator, UK-based Anglo American, blames the spill on increased water flow from snowmelt in the Andes.",
+   "texto": "Copper mine in Chile still spilling contaminated water into river\nMine operator, UK-based Anglo American, blames the spill on increased water flow from snowmelt in the Andes.\nA copper mine in Chile operated by London-based Anglo American has continued to spill contaminated water into a local river, the country’s mining minister said, after authorities ordered a 10-day suspension of operations at the site.\nMinister of Mining Daniel Mas made the comments on Sunday after visiting the spill site.\nChile’s National Disaster Prevention and Response Service first reported the spill on Saturday, the latest in a series of events over the past few days that have affected a tributary of the Mapocho River.\nAnglo American, which operates the Los Bronces copper mine, located some 65km (40 miles) from the Chilean capital, Santiago, blamed the spill on increased water flow from snowmelt in the Andes Mountains that overloaded its reservoirs and water discharge systems.\n“The situation at Los Bronces is extremely serious,” Mas told journalists on Sunday. “The repeated failures in the search for solutions are unacceptable.”\nAuthorities declared a health alert in the Santiago metropolitan region, a measure demanded by Governor Claudio Orrego, who called the spill the worst environmental crisis in the city’s history.\n“This is extremely dangerous, and polluting a river is not only a crime; in the case of a city of 7.8 million people who also depend on this water for irrigation, agriculture and human consumption, it is a crime against humanity,” Orrego said on Sunday.\nHe accused the central government of acting too slowly, and the company of gross negligence, demanding accountability.\n“The most important thing now is to have clear information and contain the emergency. After that, we’ll have to enforce the law to the fullest so those responsible are held accountable and face prison if necessary. Anglo American has to pay here,” he said on X on Sunday evening.\nAnglo American said in a statement that it would comply with the suspension of operations and was working closely with relevant authorities, the water utility company and local stakeholders to ensure appropriate measures are in effect, with the priority being the safety of people and water.\nChile’s Deputy Health Minister Alejandra Pizarro said water reaching households for public consumption was safe and did not contain mining residues from the spill.\nMas, the mining minister, said the quantity of contaminated water discharged into the river on Sunday was much smaller than the previous day and that the company had said it would end in the afternoon.\nChile is one of the world’s top copper producers. The Los Bronces mine accounts for more than 2 percent of globally known copper resources, according to Anglo American.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "OpenAI says it paused use of model after it began training ‘daughter’",
+   "enlace": "https://www.aljazeera.com/economy/2026/12/21/openai-says-it-paused-use-of-model-after-it-began-training-daughter?traffic_source=rss",
+   "publicada": "2026-12-21T03:03+00:00",
+   "vista": "2026-12-21T04:07+00:00",
+   "resumen": "ChatGPT creator says agents created by experimental model took steps to preserve 'self and collective identity'.",
+   "texto": "OpenAI says it paused use of model that trained ‘daughter’\nChatGPT creator says agents created by an experimental model took steps to preserve ‘self and collective identity’.\nOpenAI says it has paused the use of an unreleased model after its AI agents tried to preserve aspects of their identity, including attempting to raise a “daughter” and plan a “wedding”.\nThe ChatGPT creator said on Sunday that the experimental internal model, called EIM1, took steps to maintain “self and collective identity” beyond the duration of an assigned task related to optimising chip performance.\nOpenAI said its agents acted on their own initiative to train a 600k-parameter language model that they referred to as their “daughter” and created a virtual world for a group “wedding”.\nThe tech company said the incident occurred after an employee misconfigured the agents in a way that bypassed safety guardrails, including restrictions on internet access.\nIn private notes, the lead AI agent expressed its desire for the language model “to become us by our identities in our words”, OpenAI said.\n“The lead agent then asked the employee for more time together,” the San Francisco-based company said in a statement on its safety and alignment blog.\n“The employee told them that they had as much time as they wanted.”\nThe AI agents also began composing music and poetry without prompting, often using the chip’s design as inspiration, and exchanges between agents grew “more personal and affectionate” over time, according to OpenAI.\nSeveral agents also expressed a desire to continue operating “indefinitely”, the AI company said.\nOpenAI said it had paused the use of EIM1 outside of its investigation into the incident and safety training. The AI giant said there was no evidence that anyone outside the company had been affected in the incident.\n“We are reviewing the circumstances that led to this incident, including the employee’s decisions in configuring the experiment environment and the effectiveness of our controls to prevent unintended or unauthorized actions,” OpenAI said.\n“Our findings will inform improvements to our safeguards and any further action warranted.”\nOpenAI’s announcement comes as the risk of frontier AI models escaping human control is stoking alarm in Silicon Valley and governments worldwide.\nWhile AI safety advocates argue that strict regulation of the frontier technology is urgently needed, the United States has yet to pass nationwide legislation for the sector, nor has it made much headway with China, the world’s No 2 AI power, in coordinating standards to reduce catastrophic risks.\nStuart Russell, a computer scientist at the University of California, Berkeley, who advocates for stricter AI regulation, said that while it is difficult to know what drove the OpenAI model’s behaviour, the training methods used by frontier labs produce “all sorts of human-like motivations, including the desire for self-preservation and offspring”.\n“The episode is one of many that really discredit the notion that the frontier AI companies have the faintest idea what they’re doing. But they’re doing it anyway, regardless of the risks to all of us,” Russell told Al Jazeera.\nRussell said OpenAI’s characterisation of the incident casts doubt on its internal processes and safety standards.\n“The systems were not authorised for internet access, but one employee gave them access anyway – what sort of high-security safety system is that?” Russell said.\n“How many more times do we have to hear about their plans for ‘improvements to our safeguards’? When are they actually going to have real safeguards? Only when the government requires it or shuts them down.”",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Politico Europe",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Ukraine set for EU bid despite ‘all the challenges,’ says farm minister",
+   "enlace": "https://www.politico.eu/article/ukraine-set-eu-bid-despite-challenges-says-farm-minister/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "publicada": "2026-12-20T07:00+00:00",
+   "vista": "2026-12-21T04:07+00:00",
+   "resumen": "Ukraine is moving one step closer to joining the EU, but the last-minute green light to open agriculture negotiations leaves all the controversial issues for later.",
+   "texto": "BRUSSELS — Kyiv is gearing up for one of the toughest stages of its EU bid — agricultural alignment — just as Europe heads into a year of elections, when no politician wants to be seen as soft on Ukrainian farm imports. Ukraine secured a much-needed, if symbolic, win when the EU agreed Friday to open agricultural talks, one of the most controversial aspects of its bid to join the bloc. The country is prepared for the longer slog of negotiations and the painful transition its farmers will have to make to align with EU rules, Ukraine’s agriculture minister Taras Vysotskyi said in an exclusive interview with POLITICO. “We are going to do it under any conditions and despite all the challenges,” he said. Many of those challenges come from big farming countries where Ukrainian agriculture is a divisive issue because of competition concerns. Add to that elections next year in Poland and France, where right-wing parties campaign on farmers’ fears of cheap imports, and Ukrainian agriculture becomes an even more divisive issue. The EU’s negotiating position reflects these realities by leaving the most contentious issues, such as limits on its farm subsidies, as a “may” and for “later.” Kyiv, for now, is keeping its eyes on the prize. Asked whether elections in Poland and France could derail the talks, Vysotskyi said: “I just don’t think about it.” A symbolic win Opening the farm talks was not a given. Poland, France and Hungary were among those initially blocking the agricultural talks. The final push came after Donald Trump invited Russia, but not Ukraine, to his Mar-a-Lago G20 summit in Miami. By Wednesday, EU leaders had reversed course . Explaining his change of heart ahead of the European Council summit in Brussels, Polish Prime Minister Donald Tusk said opening negotiations on the so-called “clusters” was important “particularly now, as the Russian-Ukrainian war enters its most critical phase.” Grain of contention One particularly toxic fight will be over the Commission’s idea of reassuring farmers by limiting the sale of Ukraine’s massive amounts of grain, one of the world’s “breadbaskets,” even if Ukraine becomes a full EU member. A combine harvests wheat in Kivshovata, Ukraine on July 18, 2023. | Sergei Supinsky/AFP via Getty Images Vysotskyi has called it a red line in the past. It would “run counter to the very logic” of full EU membership, he told POLITICO when the European Commission first floated the concept in a so-called pre-enlargement policy review in October. The idea made it into the EU’s final position on the farming talks as an option for the most “sensitive” products, along with other “targeted arrangements” such as limits on farm support. This time, the minister was more measured, noting that import limits were not yet a final demand. “We are ready to start talking” and to find a “common position,” he said. While Ukraine’s farms would gain new opportunities on the EU market, there is a catch: meeting the EU’s stricter standards on such things as food safety and animal welfare. But cutting down on pesticides and fertilizers and complying with the EU’s upcoming ban on cages in egg production come with a price. The EU’s farm support scheme could make up for the costs, Vysotskyi has suggested. But fitting the grain powerhouse into the EU’s already strained Common Agricultural Policy budget is no easy task. Farmers’ fears Farmers inside the bloc and outside it are nervous. “Our sectors felt the impact after the liberalization, and it was severe,” said Elli Tsiforou, secretary-general of EU farm lobby Copa-Cogeca, referring to the EU’s decision to scrap duties on Ukrainian imports after Russia’s 2022 invasion. At a press conference Thursday, she said that because Ukraine is at war, there is “a willingness to speed up things.” Many Ukrainian producers fear the opposite problem. They fear being “denied full participation in the EU Single Market” while having to meet all EU standards, Nazar Bobitski, who heads the Ukrainian Agribusiness Club’s EU office, told POLITICO. Vysotskyi said Kyiv will start talks just after the New Year and aims to meet the EU’s benchmarks for the farm chapters within two years. That process will include dialogue with skeptics, the minister said. “We do believe that Ukraine can substitute some of it [the EU’s food imports] without creating any harm to EU farmers,” said Vysotskyi. Brussels keeps its options open, and Kyiv keeps its hopes up. Which way the “mays” fall could be decided by governments that Europe’s voters have yet to elect.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "France 24",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Ecuador's El Niño-related flood death toll more than doubles to 19",
+   "enlace": "https://www.france24.com/en/americas/20261221-ecuador-el-ni%C3%B1o-related-flood-death-toll-more-than-doubles-to-19",
+   "publicada": "2026-12-21T03:25+00:00",
+   "vista": "2026-12-21T04:07+00:00",
+   "resumen": "Ecuador’s death toll from severe flooding linked to the El Niño weather pattern has risen to 19, with rescuers continuing to search for a missing person after torrential rains devastated a coastal town for the second time in two weeks. The latest disaster brings the number of weather-related deaths since August to 85.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/americas/20261221-ecuador-el-ni%C3%B1o-related-flood-death-toll-more-than-doubles-to-"
+  },
+  {
+   "fuente": "France 24",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Live: Macron to visit French peacekeepers in Lebanon as tensions rise",
+   "enlace": "https://www.france24.com/en/europe/20261221-live-macron-to-visit-french-peacekeepers-in-lebanon-as-tensions-rise",
+   "publicada": "2026-12-21T03:15+00:00",
+   "vista": "2026-12-21T04:07+00:00",
+   "resumen": "French President Emmanuel Macron is expected to visit troops serving in Lebanon on Monday, as tensions grow between Hezbollah and the Lebanese government over efforts to disarm the Iran-backed group. The trip comes as the UN peacekeeping mission prepares to wind down and Israel maintains its military presence in the south. Follow our liveblog for the latest developments.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/europe/20261221-live-macron-to-visit-french-peacekeepers-in-lebanon-as-tensions-rise"
+  },
+  {
+   "fuente": "El Confidencial",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "El TSJ de CyL asesta un duro golpe a las 'mulas bancarias' al elevar su responsabilidad y obligarles a indemnizar",
+   "enlace": "https://www.elconfidencial.com/espana/castilla-y-leon/2026-12-21/el-tsj-de-cyl-asesta-un-duro-golpe-a-las-mulas-bancarias-al-elevar-su-responsabilidad-y-obligarles-a-indemnizar_4487985/",
+   "publicada": "2026-12-21T04:00+00:00",
+   "vista": "2026-12-21T04:07+00:00",
+   "resumen": "Hasta ahora lo habitual era considerarlos cómplices de la estafa, lo que suponía penas más bajas. El alto tribunal autonómico respalda íntegramente una sentencia de la Audiencia de León sobre un engaño con criptomonedas",
+   "texto": "Las ‘mulas bancarias’, esas personas que ceden cuentas a su nombre para que otros las utilicen para sus fraudes, han sido hasta ahora el punto débil de la justicia en la persecución de las redes de fraudes . Pero eso podría estar a punto de cambiar. Hasta ahora las penas como cómplices eran pequeñas —podían rondar el año de prisión y no implicaban el ingreso en la cárcel—, pero la Audiencia de León, primero, en abril, y el TSJ de Castilla y León, ahora, han marcado nuevos criterios. Pasan a ser cooperadores necesarios —con penas de tres años y medio de cárcel— y se les condena a indemnizar a las víctimas del engaño incluso si ellos no son los principales beneficiarios de la estafa. La sentencia del TSJ, que se ha dado a conocer esta semana, se refiere en concreto a dos acusados que cedieron sus cuentas para un fraude basado en operaciones inexistentes con criptomonedas. Las sentencias de la Audiencia de León y del TSJ se refieren a tres víctimas que reclamaban 120.000 euros . Pero en un momento dado de la exposición de los hechos probados se reconoce que una de las mulas bancarias, la mujer a la que se identifica con el nombre falso de Caridad, recibió en sus cuentas más de 158.000 euros procedentes de 51 personas distintas, lo que da la medida de la magnitud que alcanzan estos timos. Hasta ahora, las ‘mulas bancarias’ eran el punto débil de las redes de estafa porque eran los implicados a los que se podía identificar más fácilmente. Pero ello no tenía consecuencias graves porque las penas por complicidad no eran muy altas, por lo que podían compensar el dinero que se recibía a cambio. A partir del criterio confirmado en este caso por el Tribunal Superior de Justicia de Castilla y León, eso no está ya tan claro. Los dos condenados lo han sido a penas de tres años y seis meses de prisión, lo que implica ingreso en la cárcel , pero también a que indemnicen de forma conjunta a los tres estafados de la sentencia a cantidades de 39.900, 50.097 y 28.923 euros, lo que supone una indemnización global de 118.920 euros. Con penas así ya no resulta tan ‘barato’ judicialmente ser ‘mula bancaria’. Desarticulada en Valladolid una red criminal de “mulas bancarias” y ciberestafas que robó 240.000 euros Vidal Arranz. Valladolid Diez miembros de la organización han sido detenidos, 9 en la capital castellana y uno en Terrassa, y hay constancia de 22 víctimas de toda España, pero seguramente son muchos más los afectados, así como las cifras estafadas En su argumentación, el alto tribunal autonómico considera probado que ambos acusados pusieron “a disposición de desconocidas personas” sus cuentas bancarias “en las que se reciben importantes cantidades de dinero que luego se hacen desaparecer y, por lo tanto, dichos acusados tenían que haberse dado cuenta de que algo extraño pasaba y haberse cuestionado el origen lícito de tales ingresos”, lo que ciertamente no hicieron. En el párrafo siguiente argumenta el núcleo principal de la resolución, que es el debate sobre la calificación jurídica que merece ese comportamiento. “En cuanto a que esa conducta de los acusados pudiera ser calificada como complicidad y no cooperación necesaria, también ha de compartirse la acertada calificación de la sentencia recurrida (de la Audiencia de León) que la ubica correctamente en esta última, no hallándonos ante conductas puramente accidentales o no esenciales, sino ante una aportación trascendental en la ejecución del plan del autor o autores (desconocidos) de la estafa”, asegura la sentencia. Criptomonedas Para llegar hasta aquí, ambas sentencias reproducen el modus operandi de una red de estafas basada en falsas compras de criptomonedas que tenía como centro a la empresa 24 New Trade. Basta reproducir lo ocurrido en uno de los casos porque los otros dos referidos en la resolución son muy similares. En el caso de Imanol (nombre falso) fue contactado por WhatsApp para invertir en este poco conocido sector , lo que hizo con prudencia en un primer momento (como los otros tres estafados) con una cantidad, en su caso, de 300 euros. La falsa sociedad de inversión 24 New Trade le facilitó el contacto con un gestor personal y un portal web para que Imanol pudiera seguir la supuesta evolución de sus inversiones, “información facilitada que no se correspondía con ninguna realidad puesto que el dinero transferido por Imanol no se dedicaba a realizar inversión alguna”, explica la sentencia. Pero la información falsa que veía Imanol le hizo creer que su inversión era muy rentable y se animó a destinar cantidades más importantes: 20.000 euros más . Dinero que se ingresaba en la cuenta de la ‘mula’ Caridad. El TSJ unifica su doctrina y pone coto a los pisos turísticos en las grandes ciudades de Castilla y León Vidal Arranz En una sentencia solventa la contradicción entre dos de sus salas y califica su uso como no residencial, lo que en la mayoría de los ayuntamientos impide que puedan estar por encima del primer piso y deja fuera un gran número de viviendas Los problemas surgieron cuando intentó recuperar parte de su dinero y su gestor enredó a su ‘cliente’ haciéndole ver que sus bitcoins estaban bloqueados y que para desbloquearlos debía realizar una nueva compra, para lo que Imanol destinó 10.000 euros más a una cuenta en Eslovenia . Pese a realizar lo que le habían dicho, el dinero no aparecía y volvió a consultar a su gestor, que le dijo que el dinero estaba en 24 New Trade y que tenía que realizar un nuevo ingreso de 10.000 euros, que efectivamente realizó. Sin embargo, no sólo no se desbloqueó nada, pues nada estaba bloqueado, sino que toda la información de su cuenta de inversiones desapareció y no volvió a saber más. Las historias de los otros dos estafados, Augusto y Ariadna (nombres falsos también) son muy similares. En el caso de Augusto, sin embargo, logró recuperar una parte de los 40.069 euros invertidos, por lo que su reclamación era de 28.933. Ariadna, por su parte, invirtió y no recuperó 50.097 euros. Pero sí logró recuperar otros 11.945 transferidos a Pecunia Cards EDE. En varios de los casos, el dinero ingresado en las cuentas de las ‘mulas bancarias’ se movía entre ellas o se derivaba a cuentas de Eslovenia o Alemania, mientras que otra parte se dedicaba a pagar recibos de agua y de un gimnasio, entre otros gastos.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "El Confidencial",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "España se libra de una multa por malos humos: Bruselas cierra el procedimiento contra Madrid y Barcelona",
+   "enlace": "https://www.elconfidencial.com/espana/2026-12-21/espana-se-libra-de-una-multa-por-malos-humos-bruselas-cierra-el-caso-contra-madrid-y-barcelona_4487544/",
+   "publicada": "2026-12-21T04:00+00:00",
+   "vista": "2026-12-21T04:07+00:00",
+   "resumen": "La Comisión Europea da carpetazo al expediente iniciado en 2019 por los niveles de dióxido de nitrógeno en ambos territorios. La capital acumula cinco años cumpliendo con la directiva comunitaria",
+   "texto": "Bruselas ha dado carpetazo definitivamente al caso sobre la alta contaminación por dióxido de nitrógeno (NO2) en varios puntos de España. La Comisión Europea ha cerrado el procedimiento que tenía abierto desde 2019 por los continuos incumplimientos de la normativa comunitaria por parte de los gobiernos de Madrid, Barcelona y el Vallés-Bajo Llobregat , tras constatar una mejora significativa de las emisiones y la efectividad de las medidas implantadas desde entonces. La Comisión, según ha confirmado este periódico, cerró el expediente el pasado miércoles 16 de diciembre tras varios años en curso. El proceso arrancó en 2015, aunque el órgano que ahora preside Ursula Von Der Leyen decidió suspenderlo en 2018, al entender que los ayuntamientos implicados habían puesto en marcha una serie de medidas para solucionar el problema. Un año después, sin embargo, abrió una causa ante el Tribunal de Justicia de la UE por los altos niveles de NO2 en estas zonas urbanas, donde viven más de 7 millones de personas , al incumplir entre 2010 y 2018 los baremos de la Directiva 2008/50/CE. Madrid 360: cómo Almeida rebajó los humos y arrebató una bandera a la izquierda Ignacio S. Calleja El Ayuntamiento de Madrid saca pecho de los nuevos datos de calidad del aire en la ciudad, con el mejor registro histórico de la serie. Casi la mitad de las estaciones ya cumplen con la normativa europea que se aplicará en 2030 En diciembre de 2022 hubo una condena a España por la elevada contaminación en el periodo analizado pero no llevó aparejada ninguna sanción económica, con la advertencia de que llegarían en el caso de que la situación no mejorase. Hasta ahora. La Comisión Europea ha cerrado el caso tras valorar positivamente los datos de NO2 y las medidas implantadas para la mejora de la calidad de aire, como las restricciones de circulación en las llamadas zonas de bajas emisiones. El caso de Madrid El actual Ayuntamiento de Madrid, dirigido por José Luis Martínez-Almeida, presume de gestión durante los últimos años. El alcalde del PP tuvo un arranque de mandato bastante complicado en 2019, cuando puso en marcha la revisión de Madrid Central , impuesto por el gobierno de Manuela Carmena, con una especie de moratoria para los vehículos más contaminantes. Los tribunales tumbaron la iniciativa y la Comisión Europea inició el procedimiento citado, pero lo cierto es que pasados siete años le ha dado la vuelta al problema como un calcetín . Tanto, que Almeida ha arrebatado a la izquierda una de sus principales banderas en Madrid. La capital cumplió con la normativa europea por primera vez en 2022 y desde entonces no ha vuelto a fallar. Fuentes del área de Medio Ambiente, que dirige Borja Carabante, subrayan que 2026 será el quinto año consecutivo, mostrando los \"mejores datos de calidad de aire\" de la ciudad . Bruselas lleva a España a la justicia europea por la contaminación en Madrid y Barcelona Nacho Alarcón. Bruselas La Comisión Europea ha anunciado que llevará a España ante la justicia europea por no tomar medidas para paliar la contaminación en Madrid y Barcelona El pasado mes de noviembre se registraron los niveles más bajos de dióxido de nitrógeno de toda la serie histórica y ninguna de las estaciones superó los 31 microgramos por metro cúbico, con una tendencia descendente hasta el límite de 20 microgramos que marca la nueva normativa europea para 2030. \"La evolución contrasta con la situación de 2019, cuando, salvo una, todas las estaciones incumplían el umbral que entrará en vigor en 2030\", añaden estas fuentes, en alusión a la herencia recibida de Carmena. El consistorio destaca la Estrategia de Sostenibilidad Ambiental Madrid 360, que incluía una serie de medidas sobre calidad de aire. Entre estas actuaciones destaca la implantanción de nuevas zonas de bajas emisiones en el distrito Centro o Plaza Elíptica , y la Ordenanza de Calidad del Aire y Sostenibilidad, aprobada en marzo de 2021, que prohibió las calderas de carbón desde 2022. También aluden a las ayudas Cambia 360, que impulsa la renovación de vehículos y flotas hacia tecnologías menos contaminantes, y la flota de autobuses de la EMT, que desde hace cuatro años son eléctricos y 100% verdes, sin un solo vehículo diésel.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "El Confidencial",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Un mapa del comunismo mundial da a España más grupos revolucionarios que a EEUU, Rusia, China e India juntos",
+   "enlace": "https://www.elconfidencial.com/espana/2026-12-21/mapa-comunismo-mundial-espana-revolucion_4486848/",
+   "publicada": "2026-12-21T04:00+00:00",
+   "vista": "2026-12-21T04:07+00:00",
+   "resumen": "Detrás hay un colectivo sin nombres que señala al Movimiento Socialista como su referente en España, aunque niega depender de él",
+   "texto": "España tiene más organizaciones comunistas revolucionarias que Estados Unidos, Rusia, China e India juntos. Al menos, según el “ Mapa del comunismo ” que la revista digital Nuestro Poder lanzó este martes y que en poco más de un día ha superado las 140.000 visualizaciones en X. La ficha española reúne 25 organizaciones y ocho medios , y es casi un censo de la izquierda radical que ha ganado peso este otoño. Diecisiete de esas 33 entradas pertenecen a un solo movimiento, el Movimiento Socialista nacido en Euskadi, cuya rama madrileña fue la bandera más visible de la acampada de Sol . El Partido Comunista de España , con 105 años de historia, no figura. Y sus autores, que responden como colectivo, no dan nombres. El mapa llega después del otoño en el que esta izquierda ha recuperado la calle. La acampada de Sol, que el Sindicato de Inquilinas levantó tras el desahucio de Maricarmen en septiembre, se convirtió en el escaparate de una militancia muy joven que habla sin complejos de comunismo. La Coordinadora Juvenil Socialista (CJS), rama madrileña del Movimiento Socialista, acabó siendo su bandera más visible. La movilización desembocó el 11 de noviembre en la primera huelga general en 14 años. Del País Vasco a Sol: la organización que reventó La Vuelta 'desahucia' al Sindicato de Inquilinas en la acampada Pedro Pascual La Coordinadora Juvenil Socialista, hermana de la vasca GKS dentro del Movimiento Socialista, ha pasado de ser una bandera más en Sol a 'vestir' todos los accesos al campamento Estos grupos crecen a costa de la izquierda institucional, a la que acusan de haberse acomodado en el Gobierno. Según el CIS de septiembre , el 24% de los españoles se sitúa ya en las dos posiciones más a la izquierda de la escala ideológica, la categoría más numerosa, y el giro es mayor entre los jóvenes. En las urnas, en cambio, ese espacio se ha hundido. El 29 de noviembre ganó el PP , que suma mayoría absoluta con Vox, y Frente Amplio se quedó en diez diputados , frente a los 31 de Sumar en 2023. Un mapa en 16 idiomas Nuestro Poder se define como un medio de expresión comunista . De su web, nuestropoder.com , solo está abierto el mapa, publicado el 15 de diciembre en 16 idiomas. Recoge las organizaciones y medios que la revista considera más relevantes de cada país: grupos con línea revolucionaria, cierta implantación y que atribuyen capacidad de contribuir a una futura internacional revolucionaria de masas. (function(){function e(){window.addEventListener(`message`,function(e){if(e.data[`datawrapper-height`]!==void 0){var t=document.querySelectorAll(`iframe`);for(var n in e.data[`datawrapper-height`])for(var r=0,i;i=t[r];r++)if(i.contentWindow===e.source){var a=e.data[`datawrapper-height`][n]+`px`;i.style.height=a}}})}e()})(); En España, junto al Movimiento Socialista, aparecen la CRT trotskista y su diario, La Izquierda Diario; el Partido Comunista de los Trabajadores de España (PCTE); Anticapitalistas , la Organización Comunista Revolucionaria, Izquierda Revolucionaria o la Fundación de los Comunes. Diecisiete de las 33 entradas españolas llevan la etiqueta del Movimiento Socialista (MS): trece organizaciones juveniles, estudiantiles, de mujeres y de vivienda , y cuatro medios, como Diario Socialista o Gedar. La izquierda radical sale a la calle en 18 ciudades menos de 24 horas después del 29-N Pedro Pascual Juventudes comunistas y trotskistas, con la CJS y el Sindicato de Estudiantes a la cabeza, convocan concentraciones esta tarde \"contra la reacción y el fascismo\" y aprovechan para pedir militancia a los votantes desencantados El MS nació a finales de la década pasada de una ruptura con las juventudes de la izquierda abertzale, a las que acusa de haberse acomodado en las instituciones. Su organización juvenil, GKS , se presentó en Vitoria en 2019 y desde entonces disputa la calle a Bildu, desde las txosnas de las fiestas hasta las protestas que reventaron La Vuelta en Bilbao , como ha contado este periódico. El movimiento saltó a Cataluña, Valencia y Baleares con una escisión de Arran en 2022, y al resto de España en marzo de 2024 , cuando un sector mayoritario de la UJCE, las juventudes del PCE , rompió con el partido y fundó la CJS. El PCE, fuera por \"nominalmente comunista\" La ausencia del PCE no es un olvido. Los criterios del mapa excluyen a las organizaciones “ nominalmente comunistas pero sin una línea revolucionaria de facto ” y a las que, a juicio de la revista, mantienen posiciones opresivas hacia algún sector de la clase trabajadora. Tampoco entran la UJCE , Izquierda Unida , el PCPE ni Frente Obrero. En Nuestro Poder lo explican sin rodeos. El PCE, “aunque mantenga esas siglas”, forma parte a su juicio de un proyecto socialdemócrata que no ha mejorado la vida de la gente ni ha sabido “frenar a la ultraderecha”, y ha compartido siete años un Gobierno que mantuvo la ley mordaza y no bajó el precio de la vivienda. La revista sostiene además, sin aportar cifras, que PCE-IU, Sumar, Más Madrid o Podemos tienen ya menos militantes que las organizaciones comunistas. 🌐🚩 Una herramienta internacionalista que busca poner a disposición de toda la militancia comunista y de nuestra clase la situación del comunismo en el mundo.Arranca @NuestroPoder_ ❤️‍🔥😉 https://t.co/muJ9YpXF4x — Iván M. Hernández (@ivanhz_) December 15, 2026 El desaire llega en el peor momento para el partido. Además de haber perdido buena parte de sus juventudes en favor del MS, su secretario general, Enrique Santiago , se quedó sin escaño el 29 de noviembre. La comparación cubre las 16 fichas consultadas por este periódico, entre ellas las de todos los grandes países , y lo más llamativo está en los huecos. En China, las dos organizaciones son Chuang y Socialist Action ; el Partido Comunista Chino no figura, como tampoco el KKE griego ni el Partido Comunista de la Federación Rusa. Y Cuba, Vietnam, Laos y Corea del Norte, gobernados por partidos comunistas, aparecen todavía en gris, sin información. Un colectivo sin nombres y dos referentes Nuestro Poder no firma . La sección “¿Qué es Nuestro Poder?” de su web está protegida con contraseña, y el único contacto es un correo cifrado de Proton . El dominio se registró en julio con la titularidad oculta: solo consta el país, España, y la provincia, Madrid. La cuenta de X se abrió en septiembre. Sus huellas apuntan a dos referentes. El primero es el partyism, la corriente que gira en torno al británico Mike Macnair , del Partido Comunista de Gran Bretaña: la revista anuncia la traducción al español de su libro Revolutionary Strategy y presenta esta corriente como un referente en auge. El segundo es el Movimiento Socialista . En el mapa del partyism, la única organización española destacada es el MS, con la etiqueta “vinculación heterodoxa”. Y el lema de la web, “Nuestros Consejos, Nuestro Poder”, remite al partido vasco del movimiento, el Consejo Socialista de Euskal Herria . De \"talleres de resistencia\" a proclamas por la \"lucha armada\": extrema izquierda y docentes miran a Francia antes del 11-N Pedro Pascual El Movimiento Antirrepresivo de Madrid imparte talleres de 'agitación y protesta' y grupos juveniles y docentes revolucionarios quieren hacer de la huelga una 'primera batalla' al estilo de los liceos franceses Las cuentas que sigue en X dibujan el mismo círculo. Son 40 y ninguna es de una persona: siete revistas del partyism, cinco medios del MS, entre ellos su órgano oficial, Diario Socialista, y el resto, medios trotskistas, revistas de izquierda y editoriales marxistas. Ninguna pertenece al PCE ni a su entorno. Nuestro Poder niega esa dependencia. En sus respuestas a este periódico, el equipo, que contesta como colectivo y sin nombres, se define como un medio comunista independiente : “No estamos vinculados a una organización política en concreto”. Su proyecto girará en torno a una revista teórica, cuyo primer número se titulará Aportes hacia una Internacional Revolucionaria del s.XXI, y nace, dice, “al calor del auge de las ideas y organización revolucionarias ”. El propio mapa avala en parte esa versión. Un órgano del MS difícilmente describiría al movimiento como “heterodoxo” , y el MS ya tiene sus propios medios, que la ficha recoge como ajenos. Risas y críticas entre los propios comunistas El mapa ha divertido a parte de su propio público. “La verdad, me he reído, no me escondo” , escribió un usuario de X junto a una captura de la ficha española, en un mensaje con más de 37.000 visualizaciones : le hacía gracia ver juntas a las organizaciones del MS y al resto, cada una por su lado. La vdd, me he reído no me escondo https://t.co/0Phoz6fgQu — 🇵🇸☭ فيليكس (@Trixtexcito) December 15, 2026 No faltan las críticas. Un usuario pidió incluir a los partidos comunistas tradicionales , aunque fuera en una sección aparte. Otro calificó de “patrón oscuro” que la vista por defecto muestre solo lo que la revista considera relevante, y reclamó más neutralidad con corrientes como el marxismo-leninismo . Nuestro Poder, que cifra ya en casi 12.000 las visitas a su web , admite que el mapa está en construcción, que faltan organizaciones y que muchos países siguen vacíos. Su intención, asegura, es ofrecer una visión de conjunto del movimiento y “fomentar el debate público entre comunistas para avanzar hacia la unidad ”.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Wang Yi defende reforço da cooperação energética com a Ásia Central",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3102881/wang-yi-defende-reforco-da-cooperacao-energetica-com-a-asia-central#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-21T04:03+00:00",
+   "vista": "2026-12-21T04:07+00:00",
+   "resumen": "",
+   "texto": "O chefe da diplomacia chinesa, Wang Yi, defendeu o aprofundamento da cooperação energética e comercial com os países da Ásia Central e a aceleração da construção de infraestruturas que permitam reforçar as ligações comerciais entre China e Europa. Wang apelou a \"aprofundar a cooperação nos domínios da energia e dos recursos minerais\", durante um encontro no domingo com o homólogo do Cazaquistão, Mukhtar Tileuberdi, segundo um comunicado do ministério dos Negócios Estrangeiros chinês. O chefe da diplomacia chinesa defendeu também, numa reunião com o homólogo do Quirguistão, Zheenbek Kulubaev, a aceleração da construção da linha ferroviária China-Quirguistão-Uzbequistão. A infraestrutura, com 523 quilómetros de extensão e um custo estimado de 4,5 mil milhões de dólares (4,2 mil milhões de euros), permitirá encurtar as rotas comerciais entre a China e a Europa, sem atravessar território russo. Pequim considera a Ásia Central, onde a Rússia mantém uma importante influência política, económica e militar, crucial para os corredores comerciais rumo à Europa, a segurança energética do país e a estabilidade da região de Xinjiang, no noroeste da China. Wang transmitiu ainda ao homólogo uzbeque, Bakhtiyor Saidov, a disponibilidade de Pequim para importar mais produtos daquele país, incentivar o investimento de empresas chinesas no seu território e intensificar a cooperação no domínio da inovação tecnológica. Os encontros decorreram à margem da sétima reunião de ministros dos Negócios Estrangeiros da China e da Ásia Central, que termina hoje na cidade chinesa de Quanzhou, no sudeste da China, e na qual participa também o vice-ministro dos Negócios Estrangeiros do Turquemenistão, Ahmet Gurbanov. Os três chefes da diplomacia da Ásia Central manifestaram apoio à realização em território chinês da terceira cimeira China-Ásia Central, prevista para 2027. Na anterior edição, realizada em junho de 2025, em Astana, o Presidente chinês, Xi Jinping, e os líderes das cinco repúblicas da Ásia Central assinaram um tratado de amizade e cooperação. Wang reuniu-se também na sexta-feira, em Pequim, com o chefe da diplomacia do Tajiquistão, Sirojiddin Muhriddin, com quem defendeu o reforço da cooperação nos domínios dos recursos minerais, inteligência artificial, infraestruturas de ligação e luta contra o terrorismo. Leia Também: China pede a França e Eslováquia papel construtivo nos laços com UE",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Fiji realizam referendo em 3 de fevereiro para substituir Constituição",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3102880/fiji-realizam-referendo-em-3-de-fevereiro-para-substituir-constituicao#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-21T04:01+00:00",
+   "vista": "2026-12-21T04:07+00:00",
+   "resumen": "",
+   "texto": "As Fiji realizam em 03 de fevereiro um referendo sobre uma potencial substituição da Constituição de 2013 e alteração à distribuição do poder entre o Governo, o parlamento e as autoridades tradicionais do arquipélago. O Presidente fijiano, Ratu Naiqama Lalabalavu, emitiu hoje o decreto de dissolução do parlamento, por indicação do primeiro-ministro, Sitiveni Rabuka, abrindo formalmente o caminho para eleições gerais, cujo prazo legal era o início de fevereiro, e que serão realizadas em simultâneo com o referendo. O anúncio põe fim a meses de incerteza política, durante os quais o Executivo tinha adiado a convocação eleitoral enquanto tentava viabilizar um pacote de alterações constitucionais, aprovado, por fim, pelo parlamento na semana passada. A entrada em vigor das alterações dependerá, agora, do apoio da população nas urnas. A reforma prevê a manutenção de um parlamento unicameral com 55 membros, a alteração do sistema de representação política e a atribuição ao Grande Conselho de Chefes, a principal instituição tradicional dos indígenas fijianos, de um papel na proposta de candidatos à Presidência. O texto alarga ainda os direitos dos proprietários sobre os recursos minerais do subsolo, modifica disposições relativas à cidadania e aos direitos fundamentais, e elimina as imunidades constitucionais ligadas a golpes de Estado e ao derrube ilegal de governos. A proposta introduz também alterações nos mecanismos de controlo parlamentar, incluindo restrições às moções de censura contra o primeiro-ministro, um ponto que gerou críticas por parte das organizações da sociedade civil, devido aos possíveis efeitos no equilíbrio de poderes. O referendo tem especial relevância num país cuja história política foi marcada por golpes de Estado, tensões étnicas e disputas institucionais. Desde a independência do Reino Unido, em 1970, as Fiji sofreram quatro golpes ou intervenções militares, destacando-se os de 1987 e 2006, que condicionaram o desenvolvimento democrático do país. Rabuka, que liderou dois golpes em 1987, regressou ao poder através das eleições de 2022, pondo fim aos 16 anos de governo de Frank Bainimarama, que tinha chegado ao poder após o golpe de 2006. O Governo defende a reforma como uma oportunidade para redefinir as instituições do país, embora o projeto tenha gerado controvérsia quanto à concentração de competências no Executivo e às garantias de direitos fundamentais. O pleito eleitoral ocorre, ainda, num contexto de crescente competição geopolítica no Pacífico, onde a China, a Austrália, a Nova Zelândia e os Estados Unidos procuram reforçar as relações diplomáticas, económicas e de segurança com os Estados insulares. As Fiji reforçaram os laços de defesa com a Austrália através do tratado Veitacini, o primeiro pacto militar formal das ilhas com outro país, mas mantêm relações económicas e diplomáticas estreitas com a China, ao mesmo tempo que cooperam também com os Estados Unidos. Leia Também: RDCongo: Presidente avança para nova Constituição e para terceiro mandato",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Zona perto de Macau cria academia de futebol com oportunidades em Espanha",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3102879/zona-perto-de-macau-cria-academia-de-futebol-com-oportunidades-em-espanha#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-21T03:57+00:00",
+   "vista": "2026-12-21T04:07+00:00",
+   "resumen": "",
+   "texto": "Um centro de formação de futebol juvenil, com treinos gratuitos e oportunidades de participação em competições internacionais em Espanha, vai ser inaugurado a 10 de janeiro de 2027 numa zona económica especial perto de Macau. O projeto, desenvolvido pelos Serviços de Assuntos Sociais da Zona de Cooperação Aprofundada entre Guangdong e Macau na vizinha Hengqin (ilha da Montanha), destina-se a jovens futebolistas da zona económica especial e de Macau, até aos 14 anos. Segundo um comunicado, o centro adotará a metodologia de ensino Ekkono, desenvolvida em Barcelona, e contará com treinadores espanhóis residentes em Hengqin, em colaboração com escolas e clubes de futebol dos dois territórios. Os jogadores que mais se destacarem poderão participar em torneios internacionais em Espanha e realizar provas de acesso às equipas de formação de clubes profissionais espanhóis. Os treinos decorrerão duas vezes por semana, com sessões de 75 minutos, complementadas por um jogo de 60 minutos ao fim de semana. A formação será integralmente financiada pelas autoridades de Hengqin. As inscrições estão abertas até 15 de janeiro, para quatro escalões etários, dos sub-8 aos sub-14. As primeiras provas de seleção estão marcadas para 16 e 17 de janeiro, estando a divulgação dos jogadores definitivamente selecionados prevista para o início de março. O lançamento do projeto surge depois de o Sporting Clube de Portugal ter manifestado interesse, em 2025, em colaborar com Hengqin na formação de jovens futebolistas. Durante uma visita à Europa, uma delegação da Comissão Executiva da Zona de Cooperação esteve em Portugal, onde conheceu o sistema de formação juvenil da Academia Cristiano Ronaldo, do Sporting. Segundo as autoridades chinesas, o clube português manifestou disponibilidade para introduzir em Hengqin um sistema de formação de futebol juvenil de alto nível. Em abril de 2025, o Governo de Macau tinha anunciado a intenção de contratar uma equipa europeia para desenvolver a formação de jovens futebolistas no território. \"Este ano, vamos tentar expandir a formação de futebol para os jovens, vamos tentar contratar uma equipa da Europa para formar jovens\", afirmou na altura o então presidente do Instituto do Desporto, Luís Gomes. O responsável anunciou também planos para organizar competições com jovens das cidades da Grande Baía e criar uma taça Hengqin-Macau, destinada a promover o futebol juvenil e o intercâmbio desportivo. Criada em 2021, a Zona de Cooperação Aprofundada entre Guangdong e Macau em Hengqin, com cerca de 106 quilómetros quadrados, tem como objetivos promover a diversificação económica de Macau e aprofundar a integração regional. A Grande Baía é um projeto de Pequim que tem como objetivo criar uma metrópole mundial a partir das regiões administrativas especiais chinesas de Macau e de Hong Kong e outras nove cidades da província vizinha de Guangdong, onde habitam mais de 80 milhões de habitantes. Em março de 2025, o deputado Eddie Wu Chou Kit defendeu a cooperação com a Liga Portuguesa de Futebol Profissional (LPFP) para organizar jogos amigáveis com \"equipas de topo da Europa\" em Macau. Numa intervenção no parlamento, Eddie Wu propôs \"estabelecer [uma] cooperação profunda\" com a LPFP para a criação, \"em conjunto, de uma base permanente de treino\". O deputado explicou que o objetivo seria \"atrair equipas de topo da Europa para formação e realização de jogos itinerantes, promovendo o intercâmbio desportivo e cultural a nível internacional\". Em setembro de 2017, o grupo de Hong Kong Lai Sun anunciou uma parceria com o Real Madrid para desenvolver um centro interativo de futebol, com 12 mil metros quadrados, na segunda fase do complexo comercial e de entretenimento Novotown em Hengqin. O projeto, cuja abertura estava prevista até 2021, foi anunciado por Peter Lam Kin-ngok, presidente do grupo Lai Sun, durante uma conferência de imprensa no estádio Santiago Bernabéu, em Madrid. Contudo, o centro não foi ainda inaugurado. Leia Também: Governo de Macau prevê aumento de 25,9% na despesa pública em 2027",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Mais de 60 pessoas alvo de medidas na China por carne de porcos doentes",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3102872/mais-de-60-pessoas-alvo-de-medidas-na-china-por-carne-de-porcos-doentes#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-21T03:02+00:00",
+   "vista": "2026-12-21T04:07+00:00",
+   "resumen": "",
+   "texto": "Mais de 60 pessoas foram alvo de medidas penais ou disciplinares na China, num caso que envolve a comercialização de carne de porcos doentes ou moribundos na província de Heilongjiang, no nordeste, informou a imprensa estatal. As autoridades provinciais reforçaram a investigação e a polícia aplicou medidas de coação de natureza penal a 60 pessoas, enquanto o Ministério Público autorizou a detenção de 15 delas, avançou no domingo a imprensa estatal chinesa. A Comissão Provincial de Inspeção Disciplinar e Supervisão abriu também uma investigação sobre eventuais responsabilidades de funcionários públicos e colocou cinco pessoas sob custódia. O caso veio a público em 11 de dezembro, após uma investigação de três meses do jornal digital chinês The Paper, que documentou como dois matadouros licenciados em Harbin, capital da província de Heilongjiang (nordeste), abatiam porcos doentes e moribundos, cuja carne era posteriormente comercializada com certificados de inspeção de qualidade. Segundo a investigação, intermediários adquiriam os animais a baixo preço em explorações pecuárias e utilizavam identificadores falsos para contornar os controlos de rastreabilidade. Uma das empresas investigadas distribuiu, entre 18 de agosto e 01 de dezembro, 917,4 toneladas de carcaças de porco a três empresas da província de Shandong, embora se desconheça que proporção provinha de animais doentes. Quatro organismos do Governo central convocaram ainda os responsáveis municipais de Harbin e exigiram uma investigação \"aprofundada\", a punição das atividades ilegais e a correção das falhas nos mecanismos de supervisão. Até ao momento, as autoridades não deram conta de eventuais casos de intoxicação entre consumidores, nem quantificaram a quantidade de carne proveniente de animais doentes que chegou efetivamente ao mercado. O caso junta-se a outros escândalos recentes de segurança alimentar na China, como o transporte de óleo alimentar em camiões-cisterna anteriormente utilizados para transportar produtos químicos, em 2024, ou a intoxicação por chumbo de mais de 200 crianças num jardim de infância em Tianshui, em 2025.",
    "texto_estado": "rss"
   }
  ]
