@@ -7425,6 +7425,322 @@
     }
    },
    "noticias_nuevas": 96
+  },
+  {
+   "hora": "2026-12-21T23:24+00:00",
+   "por_fuente": {
+    "Europa Press": 0,
+    "RTP": 0,
+    "Diário de Notícias": 0,
+    "Diario de Avisos": 0,
+    "BBC": 2,
+    "Al Jazeera": 1,
+    "DW": 0,
+    "NPR": 1,
+    "Euronews": 0,
+    "Politico Europe": 0,
+    "France 24": 1,
+    "EUobserver": 0,
+    "RTVE": 0,
+    "elDiario.es": 0,
+    "20minutos": 1,
+    "El Confidencial": 0,
+    "The Objective": 2,
+    "SIC Notícias": 1,
+    "CNN Portugal": 5,
+    "Notícias ao Minuto": 19,
+    "Renascença": 5,
+    "Canarias Ahora": 0,
+    "RTVC": 0,
+    "Canarias7": 1,
+    "La Provincia": 2,
+    "El Día": 2,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "Europa Press",
+     "error": "HTTPError: 403 Client Error: Forbidden!!! for url: https://www.europapress.es/rss/rss.aspx"
+    },
+    {
+     "fuente": "RTP",
+     "error": "ValueError: no se encontraron noticias en la portada"
+    },
+    {
+     "fuente": "Diário de Notícias",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.dn.pt/"
+    },
+    {
+     "fuente": "Diario de Avisos",
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='diariodeavisos.elespanol.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='diariodeavisos.elespanol.com', port=443)"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 37,
+     "repetidas": 35,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T23:06+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T22:07+00:00"
+    },
+    "DW": {
+     "leidas": 135,
+     "repetidas": 27,
+     "antiguas": 108,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T21:39+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 9,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T22:29+00:00"
+    },
+    "Euronews": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T22:07+00:00"
+    },
+    "Politico Europe": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T21:00+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 23,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T22:46+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 10,
+     "antiguas": 10,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T19:00+00:00"
+    },
+    "RTVE": {
+     "leidas": 59,
+     "repetidas": 40,
+     "antiguas": 16,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 113,
+     "repetidas": 97,
+     "antiguas": 16,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T21:56+00:00"
+    },
+    "20minutos": {
+     "leidas": 194,
+     "repetidas": 173,
+     "antiguas": 19,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T22:45+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 15,
+     "repetidas": 10,
+     "antiguas": 5,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T21:12+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 16,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T22:54+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 9,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T22:42+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 45,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T23:14+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 681,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T23:21+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 90,
+     "repetidas": 59,
+     "antiguas": 31,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T21:09+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 37,
+     "antiguas": 14,
+     "descartadas": 0,
+     "no_noticias": 9,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 98,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T21:54+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T22:44+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T22:44+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 60,
+     "repetidas": 16,
+     "antiguas": 44,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 50,
+     "repetidas": 16,
+     "antiguas": 33,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 3,
+     "antiguas": 17,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T18:21+00:00"
+    }
+   },
+   "noticias_nuevas": 43
   }
  ],
  "noticias": [
@@ -36477,6 +36793,522 @@
    "publicada": "2026-12-21T21:26+00:00",
    "vista": "2026-12-21T22:22+00:00",
    "resumen": "La Viceconsejería para la Recuperación Económica y Social de La Palma, dependiente de la Consejería de Presidencia y Administraciones Públicas del Gobierno de Canarias , solicita a la Consejería de Hacienda que amplíe hasta el 31 de diciembre de 2027 la vigencia de las medidas tributarias extraordinarias destinadas a favorecer la reconstrucción de la isla tras la erupción volcánica.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Why Canada is asking citizens to keep cash on hand",
+   "enlace": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-21T23:02+00:00",
+   "vista": "2026-12-21T23:24+00:00",
+   "resumen": "New cyber-attack preparedness guidelines in Canada has sparked a conversation on how to best be ready for possible AI-enabled attacks.",
+   "texto": "Why Canada is asking citizens to keep cash on hand\n- Published\nCanada is scrambling to reassure its citizens that their bank deposits are safe amid wider concerns over artificial intelligence (AI)-enabled cyber-attacks on financial institutions.\nIt comes after a warning issued last week by the Canada Deposit Insurance Corporation (CDIC), a government corporation that protects savings up to a set limit if a bank fails, that its insurance does not cover losses resulting from fraud, theft or a cyber-attack.\nThe notice sparked anxiety across social media, prompting Finance Minister François-Philippe Champagne to issue a message of reassurance on Saturday evening.\n\"The government fully stands behind your deposits and behind the institutions and regulators that protect against cyber-attacks on your hard-earned money,\" he wrote on social media.\nCanada is the latest country to ask citizens to be ready in case of an emergency, including a major cyber-attack.\nHere's what the government says, and why fears of cyber-attacks on banks and other critical infrastructure are growing.\nA 'modest' sum of emergency cash\nThis month, Ottawa released a checklist to help households prepare for a prolonged digital outage, including advice to keep some cash on hand.\nWhile stressing the importance of preparing for emergencies like natural disasters and wildfires, Prime Minister Mark Carney warned that Canada must also confront a new challenge: cyber-attacks that could expose how reliant people have become on technology.\n\"There are possibilities of urban centres and others being shut off for a period of time because of cyber-attacks,\" Carney said last week.\nThe guidance includes advice for digital security, such as using strong passwords, enabling multi-factor authentication for key accounts, keeping vital records at hand, and writing down important phone numbers.\nThe government is advising households to agree on a meeting location in case phones are disabled, and to be wary of AI-enabled scam calls and phishing attempts.\nCitizens are also being asked to keep \"a modest amount\" of cash in case they cannot access their bank accounts for a period of time.\nCyber-attacks are on the rise. Canada is not immune\nCarney has been sounding the alarm that rapid AI advancement could pose a major security risk. At the most recent G20 summit, in Florida, he urged countries to work collaboratively to address the threat.\nOttawa is proposing the creation of an international council on technology stability.\nSo far, no such body has been established, though other countries, including France and the UK, have also raised similar concerns.\nIn the US, tech leaders and security officials have warned that AI is making it easier and faster to launch attacks, and have called for stronger encryption standards.\nCanada is no exception when it comes to a rise in AI-enabled cyber incidents, which Carney estimates have increased \"probably tenfold\" worldwide in recent months.\nEarlier this month, the federal government revealed it has been the target of an AI-enabled cyber breach that accessed nearly 125,000 files from Canada's export control system, known as Nexcol, which manages export permits and certificates.\nInterac, a Canadian payment network that handles debit and e-transfer transactions, was hit with a cyber-attack in late November. The company assured users, external that the impact was minimal and that the breach was contained within 24 hours.\nOn Saturday, the province of Alberta said it believed 350,000 of its residents may have been affected by a recent attack on government systems.\nHackers may have gained access to people's names, birthdates, addresses, and health care and social insurance numbers, the province said.\nAlberta Premier Danielle Smith said her government would contact those affected and offer them credit monitoring to help prevent their data from being used to fraudulently obtain loans.\n\"That's the biggest risk at play here,\" she said. \"The goal is to coordinate how we respond to new technological risks on an international scale.\"\n- OpenAI shuts down AI model after it created virtual world for 'wedding' \n  - Published38 minutes ago\n- Microsoft boss calls out 'ever-increasing tax' created by new AI models \n  - Published2 hours ago\n'Prepare. Don't panic'\nCharles Finlay, a cyber-security expert at Toronto Metropolitan University, says concerns over \"a very dangerous\" cyber-threat environment are justified, but widespread bank failures are unlikely.\n\"The Canadian financial system is amongst the most stable in the world. It is very closely regulated. It has exceptionally capable cyber-security capacity,\" Finlay said.\n\"What is not likely to happen is you wake up one morning and without any action on your part, you just look at your bank balance and all of a sudden it's zero.\"\nThe CDIC statement, he added, came at a bad time, when Canadians were already anxious. \"I don't think it was particularly helpful.\"\nThe government corporation has apologised and clarified its statement, external to say that \"eligible deposits\" were protected in the event of a cyber-attack on a financial institution.\nCritics such as Conservative opposition leader Pierre Poilievre, however, say they still have questions and want further clarity on how Canadians' money is protected.\nFinlay noted that keeping some cash on the side in case ATMs or online banking go down temporarily is prudent, but if he had one piece of advice for Canadians, it would be: \"Prepare. Don't panic.\"\nRelated topics\n  - Published4 December\n  - Published2 December",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Hydropower project threatens one of India's richest biodiversity hotspots",
+   "enlace": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-21T23:06+00:00",
+   "vista": "2026-12-21T23:24+00:00",
+   "resumen": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
+   "texto": "Hydropower project threatens one of India's richest biodiversity hotspots\n- Published\n\"These trees gave us free oxygen for generations. I cannot bear to see them fall.\"\nPrasad Deshmukh fights back tears as he surveys the forest being cleared near his village in western India. Thousands of felled logs lie around him, with hundreds more trees marked for cutting.\nHis village of Pali, in Maharashtra, lies in the biodiversity-rich Western Ghats. Its 1,500 residents have long relied on surrounding forests for food, fuel and livelihoods.\nIndian energy company Torrent Power is clearing part of the forest to build a pumped-storage hydropower facility.\nThis works by using surplus electricity from the grid to pump water from a lower reservoir to a higher one. When power demand rises or solar and wind generation falls, the water is released downhill through turbines to generate electricity.\nOpposition to the Saidongar-1 project, named after a nearby hill, intensified in October when videos of tree-felling went viral.\nOn 26 October, divisional forest officer Sameer Shinde halted the work. Nearly 2,000 trees had already been felled, he told BBC Marathi.\nTorrent Power told BBC Marathi it had obtained the necessary permissions and would plant 90,000 trees elsewhere to compensate for those felled. But environmentalists say new plantations cannot replace established forests.\nThe Pali dispute highlights a growing challenge: India's clean-energy push is putting pressure on its most ecologically sensitive landscapes.\nMaharashtra has signed at least 55 agreements for pumped-storage projects, which Chief Minister Devendra Fadnavis says could bring in over four trillion rupees in investment and create 127,000 jobs.\nFadnavis has defended the expansion, saying pumped-storage projects provide clean energy and cheap power during peak demand.\nHe has cited India's reliance on imported batteries and concerns over hazardous e-waste. Such projects, he said, could last 80 years and use entirely Indian-made machinery.\nBut a BBC Marathi analysis of 28 proposed projects found that 24 are in the Western Ghats, including 10 in areas the Indian government has designated as ecologically sensitive in its latest draft plan for the Western Ghats.\nNineteen projects require more than 2,135 hectares (5,276 acres) of forest land. Impact assessments for just five, commissioned by developers, estimate nearly 165,000 trees could be felled.\nBBC Marathi sought answers from India's environment and renewable energy ministries and state officials on site selection and whether less ecologically sensitive alternatives were considered. None responded.\nFadnavis has said that projects would be approved only after meeting all legal requirements.\nHis government has since ordered an inquiry into alleged irregularities in approving an Adani Green Energy pumped-storage project at Tarali, near two protected wildlife areas.\nIn November, forest officials halted work, saying construction had begun without the required wildlife clearance.\nAdani told BBC Marathi it had complied with regulations, applied for wildlife clearance and voluntarily halted work, adding that it had received no stop-work order.\nBBC Marathi has sought a fresh response from Adani to the allegations under investigation.\nStretching 1,600km (994 miles) along India's western coast, the biodiversity-rich Western Ghats feed major rivers and harbour species found nowhere else. Their steep slopes also make them ideal for pumped storage.\nIndia has 10 operational pumped-storage projects and 11 more under construction, according to the Central Electricity Authority. The government has identified 320 potential sites nationwide.\nBut in the Western Ghats, the environmental cost can be huge.\nIn Pali, environmental clearance documents show that Torrent Power's 3,000-megawatt (MW) project will occupy 377 hectares, more than half of it forest land. About 48,000 trees are expected to be felled.\n\"Normally, forest officials don't allow us even to cut a branch. How did they allow felling such a large stretch of forest?\" asks Vijay Deshmukh, a resident of Pali.\nShinde, the divisional forest officer, said the necessary procedures had been followed, while Torrent Power said its approvals included \"binding commitments\" to protect biodiversity, restore native species, stabilise slopes and conserve water.\nBut the forest is not the villagers' only concern.\nPali relies on the Pej river for drinking water. Local environmental campaigner and lawyer Kailas More fears that drawing water from it to offset reservoir losses through evaporation and leakage could threaten supplies.\nTorrent Power told the BBC Marathi that the project was not expected to adversely affect drinking water supplies, irrigation or groundwater, and that it had obtained a water availability certificate from the hydrology department.\nIt said the project would reuse water after an initial filling of 23 million cubic metres, with monsoon runoff replenishing losses through evaporation.\nElsewhere in the Western Ghats, fears over water supplies are compounded by the prospect of losing farmland and homes.\nIn Bhavli, a village home to indigenous tribal communities in Nashik district, JSW Energy is developing a 1,500MW pumped-storage facility on 275 hectares of land, nearly 87% of it forest.\nThe project has received environmental and in-principle forest clearance, and preliminary construction has begun.\nBabytai Telam, who lives near the proposed site, fears losing a pond that provides water for drinking and irrigation.\n\"So many of our generations have lived here. Our deities are here, our ancestors are buried right here,\" she says.\n\"We are not against development, but what benefit is this to our people?\"\nTelam lost her farmland to a nearby irrigation dam in 2005. Though compensated, she says she never received a landless certificate needed to access certain government benefits.\nNow, documents from India's environment ministry show that the new project will affect 130 families across three villages, with 10 facing displacement.\nJSW Energy told BBC Marathi it would compensate the families being relocated and provide them with alternative land to build homes.\nThe company said it had also taken steps to improve drinking water supplies, healthcare and school facilities in the area.\nEnvironmentalists worry that development in the Western Ghats is outpacing efforts to protect the mountain range.\nSuccessive federal proposals have sought to tighten restrictions on hydropower projects in ecologically sensitive areas.\nStalin Dayanand, of Mumbai-based environmental group Vanashakti, questions whether projects are being approved before proposed safeguards are finalised.\nExperts also warn that assessing projects individually risks overlooking the cumulative impact of reservoirs, tunnels and access roads across the Western Ghats.\n\"There is no denying the need for electricity storage, including pumped storage. But build them where they will cause the least damage,\" says Shripad Dharmadhikary, of the research organisation Manthan Adhyayan Kendra, adding that its \"combined impact is enormous\".\nBBC Marathi asked India's environment ministry and the Ministry of New and Renewable Energy whether such an assessment had been carried out, but received no response.\nIn Pali, new shoots have begun sprouting from some stumps, more than a month after tree-felling was halted.\nBut villagers remain concerned about the excavation and tunnelling ahead. Prasad Deshmukh fears work will resume once media attention dies down.\n\"We have not given up yet. We are not against development, but we do not want this project here, not at the cost of our forest,\" he says.\n\"There's no future for us without this forest.\"\nAdditional reporting by Prachee Pratibha Shirish and Ashay Yedge, BBC Marathi",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Boat carrying ‘over a dozen migrants’ reaches San Diego beach",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/21/boat-carrying-over-a-dozen-migrants-reaches-san-diego-beach?traffic_source=rss",
+   "publicada": "2026-12-21T22:07+00:00",
+   "vista": "2026-12-21T23:24+00:00",
+   "resumen": "A boat allegedly carrying “over a dozen migrants” has reached a San Diego beach, where people were seen running.",
+   "texto": "Boat carrying ‘over a dozen migrants’ reaches San Diego beach\nNewsFeed\nBoat carrying ‘over a dozen migrants’ reaches San Diego beach\nA boat allegedly carrying “over a dozen migrants” has reached a San Diego beach, where people were seen running along the coastline. The landing follows a series of suspected maritime crossings off the Southern California coast.\nPublished On 21 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "NPR",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
+   "enlace": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
+   "publicada": "2026-12-21T22:29+00:00",
+   "vista": "2026-12-21T23:24+00:00",
+   "resumen": "The legislation clamps down on selling advanced chips to U.S. adversaries, requires location trackers on those chips and restricts the sale of advanced chipmaking equipment.",
+   "texto": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill\nCongress has taken its first concrete actions in response to the growing scandal involving the artificial intelligence chipmaker Nvidia by tightening the rules that control the sharing of sensitive technology.\nAfter a weekend vote by the Senate, the House voted unanimously on Monday to clamp down on the number and types of chips sold to international customers, to add trackers to those chips and to put restrictions on exporting advanced chipmaking equipment.\nSen. Elizabeth Warren, D-Mass. said the bills making up this package have been circulating for a year and a half. She told NPR in an interview that lawmakers were close to approving them when \"Jensen Huang and Nvidia came to Washington and somehow managed with their lobbying to kill the bills,\" referring to the company's past efforts to influence policy and regulation in Washington D.C.\nBut the effort to put strong controls on exports of advanced AI chips only regained momentum after Huang owned up to multiple affairs, including one with a woman suspected of having links with a Chinese intelligence agency, and admitted to Congress that some of Nvidia's most advanced chips were being diverted to China.\n\"The Senate passed the strongest package of export controls of all time, including my Overwatch bill, which will stop our best chips from going to China,\" Sen. Jim Banks, R-Ind., posted on X on Sunday.\nThe bills were initially added to the annual defense authorization bill. After that legislation was voted down three times this month, lawmakers split the export controls bills into a separate measure known as the Export Controls Modernization Act.\nThe bill now heads to President Trump for his signature.\nNvidia did not immediately respond to a request for comment about congressional passage of the new export control bill.\nHere's what you need to know about the different elements of the package:\nBans sales of advanced AI chips to China and other companies\nExports of the most advanced AI chips to China and other countries of concern are banned under the new law. For less powerful chips, the Commerce Department, which approves the sales of sensitive technologies, must give Congress 15 days notice before approving export licenses.\n\"[This bill] is about making sure that Congress can have oversight over the administration's own decisions,\" said Emily Kilcrease, a former deputy assistant U.S. trade representative who is now a senior fellow and director with the bipartisan Center for a New American Security. \"They don't trust the administration. They want to make sure that controls are put on and stay on.\"\nThe bill limits the sales of the most advanced American chips to U.S. adversaries, including China, Russia, Iran and North Korea for at least 18 months. after which chip thresholds can be adjusted, and requires the Commerce department to notify Congress before export licenses for such sales are made. The law also makes it the Commerce Department's responsibility to make sure chips don't end up in countries of concern.\nIn the newest version of the bill, a carve out was made for Lenovo, a global tech corporation founded in Beijing that also has a U.S. headquarters, said a congressional staffer who was not authorized to speak publicly about the bill. The carve out does not permit Lenovo to export advanced chips to China.\nChip tracking technology\nThe bill also offers a technological solution for chip diversion and smuggling by requiring that a device to track the chip's location be added In the last few weeks, both Commerce Secretary Howard Lutnick and Nvidia's Jensen Huang have endorsed this approach during congressional hearings as a way to ensure that Nvidia chips can't be diverted to China.\nBut there are limitations to this technology, said Rakesh Kumar, an electrical and computer engineering professor at the University of Illinois. He is skeptical about trackers on chips which only help once a chip is activated. \"Just because you have a tracker on something doesn't mean it can't end up where you don't want it to end up.\"\nRestrictions on chipmaking equipment and other export controls\nThe legislation blocks the sale of advanced chipmaking equipment to companies based in China, Russia, Iran, North Korea and other U.S. adversaries and encourages allied countries to do the same.\nKilcrease said there's long been a gap between U.S. export controls on the equipment used to make semiconductors and other countries' rules and that this legislation tries to close that gap by encouraging the Netherlands, Japan and other U.S. allies to stop selling this equipment to China.\nThe bill also prohibits foreign countries from training their AI models with U.S. models, a process known as distillation. The legislation would allow the federal government to impose export controls and sanctions against foreign companies that attempt to distill their models without permission.\nCompanies that run afoul of export control rules also face increased civil penalties of up to $1.2 million.\nKilcrease said that new controls could go a long way to addressing chip smuggling and diversion by creating a \"chilling effect on the commercial actors that might otherwise get involved,\" but that it is still tough to completely eliminate chip smuggling.\n\"This stuff does make a big difference when it comes to the overall AI race,\" she said, adding that Congress also needs to focus on giving more resources to the Bureau of Industry and Security, the Commerce Department agency that oversees export controls.\nKumar, who has long argued that export controls have backfired, said that after being cut off from Nvidia's hardware, Chinese companies are being forced to build their own AI chips and may be encouraging China to catch up faster with the U.S. technologically. He also said that U.S. restrictions on chip sales to China have also cost American companies access to the Chinese market and made it more difficult for the U.S. to work with China on AI safety.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "France 24",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Security Council picks top official Pollard as interim UN chief",
+   "enlace": "https://www.france24.com/en/video/20261221-security-council-picks-top-official-pollard-as-interim-un-chief",
+   "publicada": "2026-12-21T22:46+00:00",
+   "vista": "2026-12-21T23:24+00:00",
+   "resumen": "The United Nations Security Council voted Monday to name Catherine Pollard, a top UN official, as the world body's interim leader after the Council was unable to select a new permanent chief.",
+   "texto": null,
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "El PSOE pacta ceder un puesto a ERC en la Mesa del Congreso y otro a Frente Amplio en la del Senado",
+   "enlace": "https://www.20minutos.es/nacional/psoe-pacta-ceder-un-puesto-erc-mesa-congreso-otro-frente-amplio-senado_7076451_0.html",
+   "publicada": "2026-12-21T22:45+00:00",
+   "vista": "2026-12-21T23:24+00:00",
+   "resumen": "El PSOE ha negociado con los partidos a su izquierda para asegurarse cuatro puestos en la Mesa del Congreso y tres en la del Senado.",
+   "texto": "El Partido Socialista ha decidido finalmente ceder a Esquerra Republicana uno de los cuatro puestos a los que optará en la Mesa del Congreso y a Frente Amplio uno de los tres a los que aspira en la Mesa del Senado , según han informado a Europa Press fuentes parlamentarias. La elección de las Mesas de ambas Cámaras tendrá lugar el miércoles en la sesión constitutiva de las nuevas Cortes surgidas de las elecciones generales del pasado 29 de noviembre. En los últimos días los socialistas han mantenido negociaciones con los partidos a su izquierda para intentar llegar a un acuerdo que les permitiera aunar votos suficientes para amarrar cuatro de los nueve asientos de la Mesa del Congreso y tres de los siete que componen la del Senado. Colaboración para la nueva legislatura Este lunes la todavía presidenta del Congreso y también presidenta de la gestora del PSOE, Francina Armengol , ha defendido ante el Consejo Territorial del partido esa alianza con las fuerzas progresistas con el objetivo de construir \"una oposición fuerte contra los gobiernos\" de PP y Vox y con \"el espíritu de abrir un espacio de colaboración para la XVI Legislatura\" que empieza el miércoles. El PSOE propondrá a Armengol y a Rafael Simancas , hasta ahora secretario de Estado de Relaciones con las Cortes, para las dos vicepresidencias de la Mesa del Congreso a las que aspira. En cuanto a las secretarías, una recaería en el diputado del PSC José Zaragoza y otra en el candidato que proponga ERC. En el Congreso, Frente Amplio propuso inicialmente a la cabeza a lista de Ara Més-Front Ampli, Carme Gomila, para ocupar una Secretaría de las cuatro que tiene la Mesa de la Cámara Alta. Gomila es a su vez líder de ERC en Baleares, con lo que a priori podría haber contado con los votos del partido independentista y de Compromís, que concurrió a las generales con Esquerra Republicana del País Valencià (ERPV), pero finalmente Ara Més anunció este lunes que Gomila no presentará candidatura al órgano de gobierno. Donde sí habrá un representante de Frente Amplio , según el acuerdo cerrado este lunes, será en la Mesa del Senado , aunque su nombre no ha trascendido. El PSOE, por su parte, presentará para una Vicepresidencia a la líder del partido en Andalucía y exvicepresidenta del Gobierno, María Jesús Montero, y a la gallega Carmela Silva para una Secretaría. En todo caso, tanto el órgano de gobierno de la Cámara Baja como el de la Cámara Alta tendrán mayoría absoluta , gracias a los votos que suman el PP y Vox, que continúan negociando un programa de gobierno.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "The Objective",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Dos niños de 7 y 9 años, heridos tras explotar una olla exprés en una vivienda de Cuenca",
+   "enlace": "https://theobjective.com/sociedad/suceso/2026-12-21/dos-ninos-7-9-anos-heridos-explotar-olla-expres-vivienda-cuenca/",
+   "publicada": "2026-12-21T22:54+00:00",
+   "vista": "2026-12-21T23:24+00:00",
+   "resumen": "Dos niños de 7 y 9 años han resultado heridos este lunes tras la explosión de una olla exprés en una vivienda de Cuenca, según han […]",
+   "texto": "Dos niños de 7 y 9 años, heridos tras explotar una olla exprés en una vivienda de Cuenca\nLos menores habrían sufrido quemaduras y han sido trasladados al Hospital Universitario de la ciudad\nDos niños de 7 y 9 años han resultado heridos este lunes tras la explosión de una olla exprés en una vivienda de Cuenca, según han informado fuentes del Servicio de Emergencias 112 de Castilla-La Mancha.\nEl suceso ha tenido lugar en un domicilio situado en la plaza de la Morquera, donde los servicios de emergencia han recibido el aviso a las 19.47 horas. Según las primeras informaciones, ambos menores habrían sufrido quemaduras como consecuencia de la explosión, aunque por el momento no ha trascendido la gravedad de sus lesiones.\nHasta el lugar se han desplazado efectivos de la Policía Nacional, la Policía Local, los bomberos de Cuenca y una Unidad de Vigilancia Intensiva (UVI). Los dos niños han sido trasladados en una ambulancia de soporte al Hospital Universitario de Cuenca para recibir atención sanitaria.\nPor su parte, los bomberos han procedido a ventilar el interior de la vivienda y asegurar la zona tras el incidente. Por el momento, no se han concretado las circunstancias que provocaron la explosión ni se ha facilitado información adicional sobre la evolución de los menores.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "The Objective",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Page se desmarca de Sánchez y rechaza el indulto a García Ortiz: «No estoy de acuerdo»",
+   "enlace": "https://theobjective.com/espana/politica/2026-12-21/page-desmarca-sanchez-rechaza-indulto-garcia-ortiz/",
+   "publicada": "2026-12-21T22:30+00:00",
+   "vista": "2026-12-21T23:24+00:00",
+   "resumen": "El presidente de Castilla-La Mancha, el socialista Emiliano García-Page, ha afirmado este lunes que no está de acuerdo con el indulto al ex fiscal general del […]",
+   "texto": "El presidente de Castilla-La Mancha , el socialista Emiliano García-Page , ha afirmado este lunes que no está de acuerdo con el indulto al ex fiscal general del Estado Álvaro García Ortiz , al tiempo que ha planteado actualizar la figura del indulto para que «no se puedan dar indultos políticos , ni de unos ni de otros». «No he leído del todo el texto, porque no sé si lo habrán publicado ahora, pero cuando venía para acá no lo he podido leer», ha asegurado García-Page en el programa ‘El hormiguero’ de Antena 3, adonde ha acudido para presentar su libro ‘Luces de Emergencia’ . García-Page , que no ha querido escaparse de la pregunta, ha dejado claro que no está de acuerdo con el indulto . Es más, ha dicho: «En su momento dije que incluso tenía que haber dimitido para poderse defender». «Yo creo que tiene una gran capacidad profesional el fiscal, pero finalmente el daño que tiene la fiscalía es extraordinario y, por extensión, también el que se ha intentado con el sistema judicial ». Page opta por la prudencia y se pronunciará sobre el indulto al exfiscal tras leer la resolución THE OBJECTIVE Dicho esto, ha defendido que «la figura del indulto no está prevista para relatos políticos como este, está para otras cosas totalmente distintas», recordando que la ley del indulto es de antes de nacer el PSOE , es de 1870 , aunque —ha rememorado— ha tenido una pequeña modificación en el 88 . También, considera que la figura del indulto habrá que actualizarla para que «no se puedan dar indultos políticos , ni de unos ni de otros». García-Page plantea revisar la legislación sobre la amnistía «Yo nunca hubiera pensado que era posible una ley de amnistía . Por la simple razón de que, en los debates constituyentes , los constituyentes votaron por dos veces que no cabía en la Constitución . Fíjese, ha cabido. Es una obra de construcción constitucional que hay que aceptar, por supuesto. Pero una vez se ha planteado y abierto esa puerta, puede malinterpretarse el uso de la amnistía para muchas cosas». Page cree que se está haciendo una instrucción «impecable» en el caso del fiscal general THE OBJECTIVE De todas las cosas que han pasado, considera García-Page , también se pueden sacar propósitos positivos. «Creo que sería el momento de pensar que –ya que se ha abierto la puerta– habrá que abordar una legislación con mayorías reforzadas para acotar y perimetrar bien qué entendemos por amnistía , porque en el 78 entendíamos que no tenía que haberla». Propone sancionar los movimientos de «quebranto constitucional» Y por supuesto, ha añadido, «ya que vienen los indultados o los amnistiados a decir que lo van a volver a intentar, creo que hay que poner sobre la mesa la posibilidad de establecer una ley reforzada para penalizar, para castigar, en definitiva, todo lo que significa quebranto constitucional ». «Dentro de la ley, cualquier opinión es válida . Incluso dentro de la Constitución. Incluso el atacar a la Constitución. Incluso el querer acabar con ella. Pero, lo que son movimientos de quebranto constitucional , como fue el movimiento independentista , eso tiene que tener sanción . Sin duda de ningún tipo, porque si no, nos podrá volver a pasar», ha zanjado.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "SIC Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Bicicleta de Samu e bomba de Rosário garantem vitória do FC Porto em Famalicão",
+   "enlace": "https://sicnoticias.pt/especiais/primeira-liga/2026-12-21-bicicleta-de-samu-e-bomba-de-rosario-fc-porto-vence-em-famalicao-apos-chuva-de-golos-e-passa-natal-na-lideranca-b7bbcd32",
+   "publicada": "2026-12-21T22:42+00:00",
+   "vista": "2026-12-21T23:24+00:00",
+   "resumen": "Equipa orientada por Farioli entrou forte e construiu uma vantagem confortável na primeira parte, mas um hat-trick de Aranda fez os 'dragões' tremerem até ao último minuto .",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: HTTP Forbidden for url: https://sicnoticias.pt/especiais/primeira-liga/2026-12-21-bicicleta-de-samu-e-bomba-de-rosario-fc-porto-venc"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Caso da esquadra do Rato não é um \"problema sistémico\" das polícias nacionais: \"O cidadão confia muito nas forças de segurança\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/caso-da-esquadra-do-rato-nao-e-um-problema-sistemico-das-policias-nacionais-o-cidadao-confia-muito-nas-forcas-de-seguranca/6b29a1960cf29f111c0f7a77",
+   "publicada": "2026-12-21T23:14+00:00",
+   "vista": "2026-12-21T23:24+00:00",
+   "resumen": "&lt;p&gt;O advogado Paulo Sarago&#xe7;a da Mata, comentador da CNN Portugal, analisa o desfecho do caso da esquadra do Rato.&lt;/p&gt;",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "O Chega não virou à esquerda. Está é a \"namorar outros segmentos eleitorais\" por culpa das \"sondagens\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/o-chega-nao-virou-a-esquerda-esta-e-a-namorar-outros-segmentos-eleitorais-por-culpa-das-sondagens/6b29ad8d0cf2c0fc744ba920",
+   "publicada": "2026-12-21T23:13+00:00",
+   "vista": "2026-12-21T23:24+00:00",
+   "resumen": "&lt;p&gt;Rui Calafate, comentador da CNN Portugal, analisa as declara&#xe7;&#xf5;es do deputado Bruno Nunes depois de abandonar o Chega.&lt;/p&gt;",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "O ano fica marcado por uma \"política orçamental de gastar como se não houvesse nada a temer\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/o-ano-fica-marcado-por-uma-politica-orcamental-de-gastar-como-se-nao-houvesse-nada-a-temer/6b29abeb0cf29f111c0f7a8a",
+   "publicada": "2026-12-21T22:58+00:00",
+   "vista": "2026-12-21T23:24+00:00",
+   "resumen": "&lt;p&gt;O ciberataque &#xe0; Caixa Geral de Dep&#xf3;sitos e o rumo das contas p&#xfa;blicas foram os temas centrais do coment&#xe1;rio semanal de M&#xe1;rio Centeno.&lt;/p&gt;",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Operação militar ou intervenção política em Cuba? \"Até aos dias de hoje, Trump nunca disse que o Irão era uma guerra\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/operacao-militar-ou-intervencao-politica-em-cuba-ate-aos-dias-de-hoje-trump-nunca-disse-que-o-irao-era-uma-guerra/6b29a1f90cf2c0fc744ba915",
+   "publicada": "2026-12-21T22:26+00:00",
+   "vista": "2026-12-21T23:24+00:00",
+   "resumen": "&lt;p&gt;Tiago Andr&#xe9; Lopes, comentador de Internacional, analisa a hip&#xf3;tese de uma opera&#xe7;&#xe3;o militar dos EUA em Cuba.&lt;/p&gt;",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Dinheiro está a salvo na CGD? \"Se houvesse esse problema já ninguém conseguiria levantar dinheiro como medida preventiva\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/dinheiro-esta-a-salvo-na-cgd-se-houvesse-esse-problema-ja-ninguem-conseguiria-levantar-dinheiro-como-medida-preventiva/6b29a1d20cf2c0fc744ba914",
+   "publicada": "2026-12-21T22:19+00:00",
+   "vista": "2026-12-21T23:24+00:00",
+   "resumen": "&lt;p&gt;Porf&#xed;rio Trincheiras, especialista em ciberseguran&#xe7;a, analisa o impacto do ataque inform&#xe1;tico &#xe0; Caixa Geral de Dep&#xf3;sitos.&lt;/p&gt;",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Farioli resume vitória do FC Porto com nova série: \"Parecia 'Squid Game'\"",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3103440/farioli-resume-vitoria-do-fc-porto-com-nova-serie-parecia-squid-game#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-21T23:21+00:00",
+   "vista": "2026-12-21T23:24+00:00",
+   "resumen": "",
+   "texto": "Análise do encontro : \"Foi um jogo muito complicado, com muitas etapas durante o jogo. Não saio muito e tenho tempo para ver muitas séries televisivas. Este foi um jogo muito parecido com o Squid Game. Todas as etapas trouxeram dificuldades que tivemos de enfrentar. Foi bom termos dado a volta, conseguimos um resultado muito importante. Marcámos quatro golos e tivemos muitas mais oportunidades. É claro que não estamos felizes com a nossa solidez defensiva nos últimos três jogos, são coisas que temos de melhorar.\" Melhorias na defesa : \"O facto de apenas terem rematado três vezes não pode servir de desculpa. Nos últimos dois jogos sofremos cinco golos em muito poucos remates, mas o primeiro que sofremos é um bom exemplo. Temos de ser muito mais agressivos, ter mais ‘fome’ e desejo. Isto é futebol e tem de servir de lição. Tivemos uma lição para aprender com o Santa Clara, o Estrela da Amadora e também hoje. Há coisas que têm de mudar muito rapidamente, porque isto não somos nós, não são os nossos padrões. Em três jogos, sofremos quase o mesmo número de golos que em quase toda esta volta. Temos de melhorar.\" Reação elogiada : \"Há coisas positivas a retirar deste jogo. O ritmo que conseguimos manter é incrível. Estamos na mesma linha da época passada, com 43 pontos em 45 possíveis. O ritmo é incrível, mas se queremos celebrar no fim temos de mantê-lo e ainda melhorar. Sabemos da dificuldade desta competição.\" Contas no topo : \"Entrámos com muita maturidade. A abordagem ao jogo foi muito boa. Estávamos muito focados naquilo que conseguimos controlar.\" Leia Também: Alberto Costa arrasa defesa do FC Porto: \"Foi uma vitória muito à justa\"",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Alberto Costa arrasa defesa do FC Porto: \"Foi uma vitória muito à justa\"",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3103438/alberto-costa-arrasa-defesa-do-fc-porto-foi-uma-vitoria-muito-a-justa#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-21T23:15+00:00",
+   "vista": "2026-12-21T23:24+00:00",
+   "resumen": "",
+   "texto": "Rescaldo do jogo : \"Foi uma vitória muito à justa. Tenho que referir a reação após dois golos, é o que retiro do jogo. Estamos um pouco aziados por ter sofrido três golos, temos que melhorar isso e vamos rever.\" Processo defensivo : \"Temos vindo a falar muito esta semana, a nossa defesa não pode sofrer tantos golos num jogo. É um aspeto a melhorar.\" Resposta à vitória do Benfica : \"Preocupamo-nos connosco, queremos somar pontos e vamos lutar até ao fim.\" Ponto na carreira : \"Estou num ponto de crescimento, tenho de pensar e ir por mais.\" Leia Também: Samu admite melhor golo da carreira: \"Já tinha feito outro assim, mas...\"",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "EUA vão enviar mais militares para a Baía de Guantánamo",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3103421/eua-vao-enviar-mais-militares-para-a-baia-de-guantanamo-em-fase-de-incerteza-sobre-cuba#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-21T23:14+00:00",
+   "vista": "2026-12-21T23:24+00:00",
+   "resumen": "",
+   "texto": "O governo liderado por Donald Trump planeia enviar pessoal e recursos adicionais para a base naval na Baía de Guantánamo, para realizar exercícios militares, adiantaram responsáveis norte-americanos, numa fase de incerteza sobre uma eventual ação dos EUA contra Cuba. Segundo referiu à agência Associated Press (AP) um responsável norte-americano ligado ao processo, o destacamento não está necessariamente relacionado com qualquer operação militar contra Havana. Questionado sobre o envio de mais tropas para a base, um representante do Pentágono afirmou que a deslocação de forças norte-americanas para fins de treino é uma \"parte rotineira da manutenção da prontidão militar\". O mesmo responsável recusou-se a comentar eventuais operações futuras, mas sublinhou que o Departamento de Defesa \"está preparado para executar qualquer missão\" ordenada pelo Presidente Donald Trump. Ambas as fontes falaram à AP sob condição de anonimato. A NBC News noticiou anteriormente a existência de planos para a deslocação de tropas para a base norte-americana em Cuba. Há meses que Trump e membros do seu governo têm vindo a intensificar as ameaças contra os dirigentes da ilha, afirmando que a queda do governo comunista é apenas uma questão de tempo. As relações entre os EUA e Cuba atravessam o seu pior momento em décadas. Em janeiro, Trump impôs novas e abrangentes restrições nos setores energético e financeiro, na sequência de uma operação norte-americana destinada a capturar o então líder venezuelano, Nicolás Maduro. Estas medidas paralisaram grande parte da ilha, provocando cortes de energia com uma duração superior a 30 horas, escassez de recursos que afetou os setores da saúde e da educação, e a paralisação de atividades industriais. A situação agravou uma crise económica que dura já há cinco anos. A fonte citada pela AP não soube precisar a dimensão do contingente a enviar para a base naval, um território detido pelos EUA desde o início do século XX e cuja devolução tem sido exigida por Cuba. Atualmente, encontram-se na base cerca de 3000 militares norte-americanos e o local alberga também um centro de detenção onde se encontram indivíduos acusados de planear os ataques de 11 de setembro, entre outros. Também não ficou claro quanto tempo durariam, mas o responsável afirmou que os exercícios estão ligados à campanha militar dos EUA na América Latina contra o narcotráfico. Uma série de ataques a embarcações suspeitas de transportar droga, ocorridos desde setembro de 2025, resultou na morte de, pelo menos, 257 pessoas, designadas pela administração Trump como 'narcoterroristas'. Na sexta-feira, num discurso durante o encerramento da última sessão da Assembleia Nacional do Poder Popular, o Presidente cubano, Miguel Díaz-Canel, declarou que as ameaças de uma ação militar por parte de Washington estão a ser levadas muito a sério. Embora Trump tenha opções militares, o responsável norte-americano disse à AP que tanto o presidente como Rubio preferem um caminho diplomático que leve a uma resolução pacífica das divergências. Mas lembrou que Trump é imprevisível e que, durante as próximas duas semanas, estará no sul da Florida ao lado de Rubio e no meio de um grande número de cubano-americanos que se manifestam exigindo resultados. Leia Também: Senador Reed diz que Trump precisa do Congresso para ação militar em Cuba",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Samu admite melhor golo da carreira: \"Já tinha feito outro assim, mas...\"",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3103436/samu-admite-melhor-golo-da-carreira-ja-tinha-feito-outro-assim-mas#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-21T23:10+00:00",
+   "vista": "2026-12-21T23:24+00:00",
+   "resumen": "",
+   "texto": "Momento de forma impressionante : \"Primeiro quero agradecer aos adeptos que estiveram aqui, não é fácil estar aqui com a chuva que houve esta noite. Estou muito contente com a vitória da equipa porque foi um jogo muito complicado. Marcámos primeiro, mas a verdade é que eles têm qualidade e conseguiram responder. Temos de melhorar um pouco defensivamente, temos consentido golos ultimamente, que é uma coisa que não acontecia tantas vezes o ano passado. Pessoalmente estou muito contente, posso dar muito mais ainda.\" Golaço de pontapé de bicicleta : \"Sim, pode ser, já tinha feito outro de bicicleta, mas o importante é a vitória da equipa e não meu desempenho pessoal.\" Leia Também: Óscar Aranda e o hattrick: \"Sentimento agridoce, porque há uma tristeza…\"",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Óscar Aranda e o hattrick: \"Sentimento agridoce, porque há uma tristeza…\"",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3103434/oscar-aranda-e-o-hattrick-sentimento-agridoce-porque-ha-uma-tristeza#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-21T23:05+00:00",
+   "vista": "2026-12-21T23:24+00:00",
+   "resumen": "",
+   "texto": "Hattrick não impede derrota : \"No final, para a equipa, é um pouco igual quem faz os golos. Estou feliz, claro, por isso, mas a derrota pesa mais. É uma sensação um pouco de tristeza, sabendo que fizemos um jogo muito competente contra o líder do campeonato.\" Primeiro hattrick da carreira : \"Um sentimento um pouco agridoce. De felicidade pelo hat-trick, mas o que fica é a derrota da equipa.\" Resultado inglório? : \"Estivemos a perder 3-1… Quando a equipa saiu para o segundo tempo, fez um grande trabalho para empatar o jogo. Depois, o golaço de um jogador deles decide o jogo, mas podíamos ter tido mais sorte, sim, pelas chances que tivemos.\" Adversário de topo : \"Esta equipa tem sempre grandes jogadores que podem decidir os jogos. Estávamos a fazer um grande trabalho. Naquele momento não estávamos a consentir muitas chances de golos, o jogo estava equilibrado, mas numa oportunidade eles decidiram o jogo.\" Leia Também: FC Porto bate Famalicão em jogo 'louco' e passa o Natal isolado no topo",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Desarticulado grupo que vendeu alhos como biológicos e lucrou 9,5 milhões",
+   "enlace": "https://www.noticiasaominuto.com/pais/3103422/desarticulado-em-espanha-grupo-que-vendeu-alhos-e-cebolas-como-biologicos-e-lucrou-9-5-me#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-21T23:05+00:00",
+   "vista": "2026-12-21T23:24+00:00",
+   "resumen": "",
+   "texto": "A Guarda Civil espanhola desmantelou, na província de Ciudad Real, um grupo criminoso que comercializou mais de 8,5 milhões de quilos de alhos e cebolas convencionais como se fossem produtos biológicos, incluindo para Portugal. A operação, denominada Alilium, resultou na detenção de três pessoas em Ciudad Real (centro-sul) e na investigação de outras três, uma delas na província de Córdoba, além de envolver quatro empresas ligadas à atividade fraudulenta, adiantou hoje a força policial. A investigação, iniciada em meados de 2025 pela Seprona, teve início após a receção de informações sobre eventuais irregularidades na comercialização de alhos e cebolas por parte de duas empresas da província. Os agentes verificaram que uma das empresas adquiria grandes quantidades destes produtos convencionais a fornecedores em diferentes pontos de Espanha e, após a sua receção, rotulava-os fraudulentamente como biológicos para os distribuir nos mercados grossistas nacionais e internacionais. Entre os principais destinos dos lotes comercializados estiveram a França, Países Baixos, Portugal, Bélgica, Grécia, Alemanha e Reino Unido. Para manter a certificação biológica e passar pelas auditorias, os investigados falsificavam faturas e alteravam os volumes reais de compra e venda. Simulavam também possuir produção própria, realizando a plantação em áreas autorizadas que, posteriormente, eram abandonadas, sem que a colheita fosse realizada, com o objetivo de demonstrar à administração regional uma produção biológica que, na verdade, não existia. O grupo contava, ainda, com uma empresa de fachada, constituída nas mesmas instalações da primeira empresa, que atuava como intermediária para dificultar o rastreamento e a rastreabilidade dos produtos. Além disso, uma empresa de gestão agrícola da província de Córdoba encarregava-se de elaborar e tramitar a documentação falsificada, que era posteriormente apresentada à entidade certificadora para manter e renovar o selo ecológico. Segundo as estimativas dos investigadores, a fraude ultrapassa os 8,5 milhões de quilos e os 9,5 milhões de euros nos últimos três anos. Contudo, a Guarda Civil acredita que a dimensão pode ser ainda maior, uma vez que os dados disponíveis provêm da análise de documentos enviados por mais de 77 empresas lesadas. Os agentes aguardam ainda a receção de informações de outras empresas, sobretudo estrangeiras. Aos investigados são imputados alegados crimes de participação em grupo criminoso, burla, falsificação documental, crime contra o mercado e os consumidores, e furto de energia elétrica. Leia Também: \"Muitas camadas\". Apreendidos 100kg de droga escondidos em cebolas falsas",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Assembleias municipais querem reforço das verbas dos municípios",
+   "enlace": "https://www.noticiasaominuto.com/pais/3103371/assembleias-municipais-querem-reforco-das-verbas-dos-municipios-na-lei-das-financas-locais#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-21T23:02+00:00",
+   "vista": "2026-12-21T23:24+00:00",
+   "resumen": "",
+   "texto": "A Associação Nacional de Assembleias Municipais (ANAM) defendeu hoje o reforço das verbas dos municípios e a criação de um fundo para acudir a catástrofes, num parecer enviado ao grupo que trabalha na revisão da lei das finanças locais. Em declarações à Lusa, o presidente da ANAM, Fernando Santos Pereira, admitiu que na proposta o grupo de trabalho fez um esforço para aumentar as verbas para os municípios, mas ainda de forma insuficiente. \"Não querendo desmerecer esse trabalho, ficou aquém daquilo que era expectável. Portanto, as verbas são insuficientes. Sentimos que é um primeiro passo, mas a insuficiência é notória\", disse. O responsável destacou que os municípios assumem cada vez mais responsabilidades, nomeadamente as que decorrem da descentralização de competências, \"e as verbas não correspondem a esse aumento de responsabilidades\". Fernando Santos Pereira sublinhou que a atual lei das finanças locais \"resulta do garrote imposto muito pela Troika\", quando foi estabelecido um corte na transferência de verbas para os municípios. \"Havia desconfiança daquilo que os municípios faziam, do que podiam fazer. Até havia bastante dívida municipal, mas essa dívida municipal, ao longo destes anos, veio praticamente a desaparecer. Portanto, hoje ela está muito reduzida ou pouco existe. E o que importa aqui, e vincamos isso no nosso parecer, é que o Fundo de Equilíbrio Financeiro (FEF) volte, essas verbas voltem a atingir\" os valores anteriores aos cortes, disse. Antes da 'Troika' os municípios recebiam 25,3% da média aritmética simples das receitas cobradas de IRS, IRC e IVA, através do FEF, valor que baixou para os atuais 19,5% com a Lei das Finanças Locais de 2013. \"Atualmente, a 19,5%, se somarmos os 2% alocados pelo Fundo Social Municipal (FSM), dá 21,5%. Portanto, precisamos deste crescimento, por isso é que dizemos que as verbas são poucas e são reduzidas e era importante que elas viessem a aumentar. Aliás, não importa fazer uma revisão da lei das finanças locais e que não consiga trazer mais verbas para os municípios\", acrescentou. Santos Pereira destacou que as verbas dos municípios são também importantes para melhorar o funcionamento das assembleias municipais e sublinhou que a ANAM desconhece o mapa com a distribuição das verbas pelos municípios, realçando haver preocupação com os municípios de baixa densidade e os municípios mais pequenos, que têm maior dificuldade em conseguirem receitas próprias. A ANAM propôs ainda a criação de um fundo de catástrofe, emergência e alterações climáticas como mecanismo preventivo para acorrer aos fenómenos que têm atingido o país. \"No nosso entendimento, podia ser constituído uma parte pelos municípios e outra parte pela Administração Central, pelo Governo\", disse. Tanto a ANAM, como a Associação Nacional de Municípios Portugueses (ANMP) e a Associação Nacional de Freguesias (Anafre) são observadores no grupo de trabalho para a revisão da lei das finanças locais, que enviará uma proposta ao Governo, que, por sua vez, deverá apresentar depois uma proposta para ser discutida pela Assembleia da República. O Governo já afirmou pretender ter aprovada uma nova LFL em 2027 para vigorar a partir do Orçamento do Estado de 2028. Leia Também: Recolha do lixo exige reforço no Natal à ANMP mas esta rejeita competência",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Lousã recebe em fevereiro \"Entrelinhas\" de Tiago Rodrigues e Tónan Quito",
+   "enlace": "https://www.noticiasaominuto.com/pais/3103327/lousa-recebe-em-fevereiro-entrelinhas-de-tiago-rodrigues-e-tonan-quito#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-21T23:01+00:00",
+   "vista": "2026-12-21T23:24+00:00",
+   "resumen": "",
+   "texto": "O Teatro Municipal da Lousã, distrito de Coimbra, recebe no dia 27 fevereiro a peça de teatro intimista \"Entrelinhas\", uma produção de Tiago Rodrigues e Tónan Quito, anunciou hoje a Câmara A programação para o primeiro trimestre de 2027 apresenta ainda Diogo Piçarra, Salvador Sobral, Rui Massena, ainda a peça \"Projeto Marias\", de Inês Melo, entre outras propostas. O trimestre arranca em 09 de janeiro com a peça musical \"BANQUETE\", criada pelo Clube de Teatro Impulso, Espaço J — ACTIVAR. Ainda em janeiro, destaque para os habituais bailados das academias de dança da zona — Academia de Bailado da Lousã e My Turn — e o estúdio de dança Patrícia Gouveia (Condeixa--Nova). Em janeiro, o Teatro Municipal da Lousã recebe também o concerto \"Vozes de uma Geração — Tributo aos Resistência\". Parte da bilheteira do espetáculo reverte para a Liga dos Amigos dos Bombeiros da Lousã. Em conjunto com a comunidade, o Teatro cria a iniciativa \"Pare, escute e olhe - Arruada dos Estados de Alma\". \"A partir daqui, queremos reunir alunos, escolas e comunidade em torno da Saúde Mental (tema desta edição, proposto pelos alunos e acolhido pelo corpo docente), através da escrita de cartas (onde convidamos entidades conhecidas para as escreverem, como é o caso da cantora Carolina Deslandes, do jornalista Bento Rodrigues e do influencer Kiko is Hot), oficinas, palestras e uma arruada final que dará voz aos 'estados de alma' de todos os participantes\", explicou a Câmara. Este projeto culmina com uma arruada no dia 07 de abril, dia de aniversário da Organização Mundial de Saúde e o Dia Mundial da Saúde. \"Pare, escute e olhe\" terá várias sessões de mediação, no âmbito das mais diversas disciplinas, dirigidas para alunos e pessoal docente e para os mais novos e os mais velhos. Espetáculos, oficinas, exposições e conversas como é o caso do projeto Rap Nova Escola e de \"Todas as Coisas Extraordinárias\", com Joana Pupo, música para trilhos com Hélder Bruno e os alunos, oficina de serigrafia, entre outros, revelou o Município. Diogo Piçarra e Rui Massena apresentam-se em fevereiro e, em março, a peça \"Duas Casas\", de Pedro Saraiva, aborda, também, medos e preconceitos trazidos pela separação dos pais. Elisa e Tiago Nogueira estão igualmente no destaque do mês de março, assim como o \"Projeto Marias\", que, a partir de histórias reais, conta os depoimentos de mulheres silenciadas, julgadas e perseguidas pela censura em Portugal. Salvador Sobral, com Katerina L'Dokova no piano, Eva Fernandez no saxofone, Sebastià Gris nas guitarras, André Rosinha no contrabaixo e Joel Silva na bateria e percussão também se apresentam em palco em março, mês também para o Concurso Municipal de Leitura, uma iniciativa levada a cabo pela Biblioteca Municipal da Lousã. O trimestre encerra com dança, performance e música na \"Romaria\" (uma produção da companhia Réptil). Em abril, dia 02, Wim Mertens abre o mês, que tem ainda, no dia 23, Gisela João. \"Em maio, abrimos as portas a uma banda lendária no espetro do rock psicadélico e que nunca atuou na região Centro do pais: falamos dos The Brian Jonestown Massacre (com abertura dos ERRORR), que pisam o palco do Teatro, dia 29 de maio\", revelou a Câmara. O cinema vai ter a curadoria do Cineclube47. Para o presidente da Câmara Municipal da Lousã, Victor Carvalho, \"todos os lousanenses e visitantes\" terão acesso a uma agenda \"diversificada, em que música, teatro, dança e cinema se cruzam, valorizando os talentos locais, bem como as propostas destinadas a famílias e escolas\". Leia Também: Centro Cultural de Paredes propõe teatro, comédia e música para 2027",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Sacos de plástico? Governo, consumidores e indústria em acordo na redução",
+   "enlace": "https://www.noticiasaominuto.com/pais/3103332/governo-consumidores-e-industria-em-acordo-na-reducao-do-uso-de-sacos-de-plastico#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-21T22:59+00:00",
+   "vista": "2026-12-21T23:24+00:00",
+   "resumen": "",
+   "texto": "Governo, associações de consumidores, indústria e distribuição comprometeram-se a reduzir em 10% em 2027 o uso dos sacos de plástico habitualmente utilizados na venda a granel de frutas, pão e verduras, meta que sobe para 70% em 2029. O compromisso está traduzido num protocolo hoje assinado, e automaticamente em vigor, entre o Ministério do Ambiente e Energia, Agência Portuguesa do Ambiente, Associação Portuguesa para a Defesa do Consumidor, Associação Portuguesa de Empresas de Distribuição e Associação Portuguesa da Indústria dos Plásticos. O protocolo, disponibilizado pelo Ministério do Ambiente e Energia, estabelece para 2028 uma meta intermédia de redução em 35% do uso destes sacos de plástico. O documento ressalva que as metas de redução definidas \"constituem compromissos voluntários das partes especificamente dirigidos aos sacos de plástico muito leves\". Os sacos de plástico muito leves costumam ter uma espessura inferior a 15 micrómetros e, na prática, são sacos finos e transparentes habitualmente utilizados na venda a granel de pão, frutas e hortícolas. O protocolo exclui das metas de redução o uso destes sacos por razões estritamente necessárias de higiene ou segurança alimentar, nomeadamente na venda de carne e peixe. Caberá a uma comissão de acompanhamento, composta por um representante de cada entidade signatária do protocolo, avaliar as medidas adotadas para a redução progressiva do consumo de sacos de plástico muito leves. O protocolo prevê a realização de campanhas de comunicação e sensibilização, projetos-piloto de incentivo à redução do consumo, sistemas de recompensa dos consumidores e distribuição de soluções alternativas. Leia Também: Inovação em Aveiro: Máquina Selmatron recupera 90% de plástico industrial",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "EUA: Dois membros de grupo de hackers acusados de plano contra empresas",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3103430/dois-alegados-membros-de-grupo-de-hackers-acusados-de-plano-contra-empresas#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-21T22:58+00:00",
+   "vista": "2026-12-21T23:24+00:00",
+   "resumen": "",
+   "texto": "Dois cidadãos franceses acusados de pertencerem ao grupo de hackers ShinyHunters foram acusados nos EUA de conspirar para roubar dados e exigir resgates de dezenas de empresas, segundo registos do tribunal divulgados hoje. Adel Zohair El Mainy e Rafael Lenoir foram indiciados, sob sigilo, por um grande júri federal em Seattle. Ambos os arguidos estão presos em França desde que foram detidos separadamente em 2025, segundo o Departamento de Justiça. El Mainy e Lenoir são acusados de terem planeado invadir e roubar dados de mais de 60 empresas em 2020 e 2021. El Mainy também é acusado de participar num esquema de extorsão com pelo menos 30 alegadas vítimas entre 2023 e 2025. Os promotores dizem que El Mainy extorquiu cerca de 7 milhões de dólares em pagamentos de resgate a empresas em troca da promessa de destruir os dados roubados. El Mainy e Lenoir também são acusados de terem criado um fórum de hackers online chamado BreachForums para os membros comprarem e venderem informações hackeadas. El Mainy, 23 anos, de Bolbec, França, e Rafael Lenoir, 27 anos, de Valdalliere, França, estão acusados de conspiração para cometer fraude informática. E o primeiro também está acusado de um roubo de identidade agravado e de cinco crimes de fraude informática. Os registos judiciais online não referem os nomes de advogados de defesa para os dois réus. O grupo ShinyHunters assumiu em setembro a responsabilidade por um ataque ao portal de empregos do FBI e disse ter obtido acesso a informações \"muito sensíveis\" de milhares de agentes e candidatos, além de afirmarem ter comprometido o site de empregos do gabinete. Na sua mensagem, o ShinyHunters adiantava que daria ao FBI uma semana para corrigir ou remover o que considerava serem alegações falsas contidas num aviso público que fez em maio que descrevia a organização como um \"grupo criminoso cibernético especializado em grandes violações de dados e extorsão\". O grupo descreveu o ataque como uma retaliação por um assessor anterior do FBI que caracterizou os ShinyHunters como \"atores de ameaça\" que frequentemente \"usam as suas alegações reais ou exageradas de acesso a informação sensível ou pessoal para solicitar pagamento às vítimas\", assediam ou ameaçam frequentemente as vítimas e \"podem alegar falsamente ter informação sensível ou comprometedora, incluindo fotografias ou vídeos embaraçosos das vítimas, que frequentemente não existem\". Os ShinyHunters afirmaram, numa mensagem dirigida ao FBI, que se sentiram \"ofendidos\" por essas caracterizações e exigiram que o FBI retirasse essas alegações. Numa carta datada deste mês do deputado Jamie Raskin, o futuro presidente democrata do Comité Judicial da Câmara tentou quantificar o alcance da violação, dizendo que os ShinyHunters tinham comprometido a informação pessoal de pelo menos 100.000 pessoas, incluindo pessoal da Casa Branca, juízes federais e funcionários do congresso. Raskin descreveu o ataque como um resultado de \"negligência extrema\". A informação abrangia não apenas agentes e outros funcionários federais, estaduais e oficiais de aplicação da lei locais, mas também materiais de investigação, de autorização de segurança de pessoal da Casa Branca, juízes federais e funcionários do congresso, disse Raskin. As acusações contidas no processo tornado público hoje não estão relacionadas com o ataque informático ao FBI. Uma acusação anterior nos EUA envolveu três outros supostos membros dos ShinyHunters por crimes. Um desses réus, o cidadão francês Sebastien Raoult, foi condenado em 2024 a três anos de prisão, depois de se declarar culpado de conspiração para cometer fraude informática e roubo de identidade agravado. Leia Também: Booking comprometido. Hackers podem ter tido acesso a dados pessoais",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Alta velocidade. Aprovado relatório de consórcio vencedor do 2.º troço",
+   "enlace": "https://www.noticiasaominuto.com/economia/3103372/governo-aprova-relatorio-final-de-consorcio-vencedor-do-2-troco-da-alta-velocidade#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-21T22:56+00:00",
+   "vista": "2026-12-21T23:24+00:00",
+   "resumen": "",
+   "texto": "O Governo aprovou o relatório final de adjudicação ao consórcio vencedor do segundo troço da alta velocidade ferroviária, entre Oiã e Soure, adiantou o ministro da Presidência, António Leitão Amaro, no final do Conselho de Ministros de hoje. \"O relatório final aprovado hoje para a obra poder avançar com a seleção do consórcio vencedor\", indicou. A presidente da Câmara de Coimbra, Ana Abrunhosa, afirmou em novembro que o segundo troço da linha de alta velocidade entre Lisboa e Porto, que passa pelo concelho, deverá ser adjudicado ao consórcio liderado pela espanhola Sacyr. O Jornal de Negócios avançou em novembro que o relatório final do júri do concurso do segundo troço da linha de alta velocidade (LAV), entre Oiã e Soure, confirmava a adjudicação ao agrupamento liderado pela empresa espanhola Sacyr, excluindo a proposta do consórcio da Mota-Engil, que tinha apresentado uma alternativa à solução técnica de referência presente no caderno de encargos do concurso público. Em reunião do executivo da Câmara de Coimbra, a presidente do município confirmou a notícia, referindo que o relatório propõe a adjudicação ao consórcio luso-espanhol, com uma proposta de 1,458 mil milhões de euros, menos cerca de 145 milhões de euros face ao preço-base definido (1,6 mil milhões de euros). Leia Também: Estudo da ligação do TGV Porto-Vigo a aeroporto em consulta até fevereiro",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Assim se fecham as contas do 'Rosario'. Golaço valeu 3 pontos ao FC Porto",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3103428/assim-se-fecham-as-contas-do-rosario-golaco-valeu-3-pontos-ao-fc-porto#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-21T22:48+00:00",
+   "vista": "2026-12-21T23:24+00:00",
+   "resumen": "",
+   "texto": "O FC Porto saiu, esta segunda-feira, do Estádio Municipal de Famalicão com um 'suado' triunfo sobre o Famalicão, por 3-4, naquele que será recordado com um dos melhores jogos da temporada desportiva de 2026/27 da I Liga. O golo que sentenciou o resultado final surgiu apenas aos 66 minutos, quando Pablo Rosario apanhou tudo e todos de surpresa e, com um grande remate 'do meio da rua', surpreendeu Lazar Carevic e selou, de uma vez por todas, o triunfo azul e branco. Leia Também: FC Porto bate Famalicão em jogo 'louco' e passa o Natal isolado no topo",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "FC Porto bate Famalicão em jogo 'louco' e passa o Natal isolado no topo",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3103382/fc-porto-bate-famalicao-em-jogo-louco-e-passa-o-natal-isolado-no-topo#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-21T22:43+00:00",
+   "vista": "2026-12-21T23:24+00:00",
+   "resumen": "",
+   "texto": "O FC Porto se deixou afetar pela vitória conquistada pelo Benfica ao Rio Ave, por 2-5, e respondeu na mesma 'moeda', ao início da noite desta segunda-feira, com um triunfo sobre o Famalicão, por 3-4, que lhe vale o direito de passar o Natal na liderança isolada da I Liga... antes do tão aguardado dérbi da 16.ª jornada, entre os eternos rivais, Benfica e Sporting, no Estádio da Luz. Óscar Aranda fez de tudo para complicar a vida aos homens de Francesco Farioli, mas nem o hattrick chegou para lhes travar o ímpeto. Samu Aghehowa também brilhou, com um bis, que, associado aos golos de Borja Sainz e Pablo Rosario, sentenciaram um dos melhores jogos da edição de 2026/27 do campeonato nacional, até ao momento. Fúria espanhola no Minho Sabendo das dificuldades que o aguardavam, o Famalicão tentou controlar o jogo desde o primeiro instante, com bola no pé, mas a verdade é que, depois de uns primeiros minutos de aparente tranquilidade, o 'castelo de cartas' construído por Ricardo Silva não tardou a desmoronar. O primeiro sinal de aviso surgiu logo ao sexto minuto, quando, Lazar Carevic teve de aplicar-se para defender, 'a meias' com o poste, um cabeceamento de Victor Froholdt, após pontapé de canto cobrado por Borja Sainz. Logo no instante seguinte, o internacional montenegrino voltou a aplicar-se, desta feita, para negar o golo a Samu Aghehowa, num lance que, no entanto, não contou, por fora de jogo de Pepê. Ainda assim, à terceira, foi mesmo de vez. Samu Aghehowa combinou com Gabri Veiga, à entrada da grande área adversária, e atirou, com toda a classe, para a baliza adversária, aos 16 minutos. Estava instalada a festa azul e branca... que duraria apenas dez minutos, o tempo necessário para Óscar Aranda desferir um potente remate 'do meio da rua', que Diogo Costa se revelou incapaz de desviar. Estava instalada a 'loucura', no Minho, e, à passagem da meia hora de jogo, houve lugar a mais um golo de Samu Aghehowa, desta feita, com direito, inclusive, a 'nota artística', visto que o internacional espanhol 'respondeu' a um cruzamento rubricado por Alberto Costa, a partir da ala direita do ataque, com um deslumbrante pontapé de bicicleta, que relançou os campeões nacionais em título no marcador. Ainda assim, os homens de Francesco Farioli recusaram dar-se por satisfeitos, e, literalmente no último lance antes de Miguel Nogueira ter feito soar o apito para o intervalo, Borja Sainz fez, também ele, o gosto ao pé, a passe do compatriota Gabri Veiga, que aproveitou uma má abordagem de Rodrigo Pinheiro para ganhar a bola e voltar a fazer das suas. Pablo Rosario resolveu A segunda parte começou quase da mesma maneira como a primeira terminou, isto é, com um golo, só que, desta feita, a favor do Famalicão. Óscar Aranda, não se tendo dado por satisfeito com o 'tiraço' que já rubricara, assumiu a cobrança de um pontapé-livre, à entrada da grande área contrária, que fez passar por entre as pernas de Jakub Kiwior e para o fundo da baliza à guarda de Diogo Costa. O lance empolgou a formação da casa, que, aos 60 minutos, conseguiu mesmo repor a igualdade no marcador. Rodrigo Pinheiro 'redimiu-se' do erro cometido na primeira parte e, beneficiando de uma infelicidade de Zaidu Sanusi, deixou a bola nos pés do 'diabólico' Óscar Aranda, que, aos 24 anos de idade, alcançou aquele que foi o primeiro hattrick de toda a carreira. O Famalicão estava a apertar e até já começava a 'cheirar' a remontada. Foi então que surgiu mais um golaço, desta feita, por parte de Pablo Rosario, que, com um magnífico remate colocado à entrada da grande área, levou a melhor sobre Lazar Carevic e selou, de uma vez por todas, o resultado final. O FC Porto passa, desta maneira, a somar 43 pontos e 'descola', uma vez mais, na liderança isolada da I Liga, com três pontos de vantagem sobre o segundo classificado, o Benfica. O Famalicão, por seu lado, permanece com 17 pontos e deixa-se 'apanhar' na décima posição da tabela pelo Nacional, que, na véspera, 'resgatou' um empate a uma bola da receção ao Moreirense. Momento do jogo: Noite de chuva intensa, no plano meteorológico... e dos golos. Óscar Aranda e Samu Aghehowa estiveram particularmente inspirados, é verdade, mas o mais decisivo dos golaços surgiu aos 67 minutos, quando Pablo Rosario apanhou tudo e todos de surpresa, com um remate colocado de longa distância que permitiu ao FC Porto 'suspirar de alívio'. Leia Também: Assim se fecham as contas do 'Rosario'. Golaço valeu 3 pontos ao FC Porto",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Aprovado regime de emergência para lamas das ETAR (até junho de 2027)",
+   "enlace": "https://www.noticiasaominuto.com/pais/3103373/governo-aprova-regime-de-emergencia-para-lamas-das-etar-para-vigorar-ate-junho-de-2027#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-21T22:41+00:00",
+   "vista": "2026-12-21T23:24+00:00",
+   "resumen": "",
+   "texto": "O governo aprovou hoje um regime de emergência a vigorar até junho de 2027 para responder à redução da capacidade de tratamento de lamas das estações de tratamento de águas residuais (ETAR) devido a uma decisão judicial. \"Criamos um regime de emergência até ao final de junho de 2027 para responder à paragem súbita da operação de praticamente metade da capacidade de tratamento das lamas por força de uma decisão judicial\", adiantou o ministro da Presidência, após o Conselho de Ministros. Segundo António Leitão Amaro, o decreto-lei agora aprovado determina um aumento da capacidade acima dos limites iniciais das licenças, permitindo que as estações possam reforçar a sua capacidade de débito. O diploma prevê ainda a possibilidade de serem realizadas, em zonas seguras e com distância significativa de áreas com população e de captação de água, descargas de lamas, após um tratamento primário e com medição da segurança dos valores bacteriológicos, referiu o ministro. Estas duas medidas necessitavam de enquadramento legal, adiantou Leitão Amaro, ao salientar que o Governo tem acompanhado esta situação \"quase diariamente\". O problema das lamas colocou-se na sequência da operação policial que em novembro levou à detenção de 16 suspeitos de encaminhamento irregular de lamas de ETAR para terrenos agrícolas e florestais, no âmbito da investigação denominada \"Cloaca Máxima\". Na sequência da investigação, foi suspensa a atividade de alguns operadores, o que criou constrangimentos na capacidade de tratamento e encaminhamento de lamas, com um défice estimado em cerca de 600 mil toneladas por ano. Leia Também: Portugal envia lamas de ETAR para a Galiza",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Burnham diz que agressores de Young são \"desprezíveis\" e deixa promessa",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3103381/primeiro-ministro-britanico-promete-combater-comportamento-predatorio-apos-caso-semelhante-ao-pelicot#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-21T22:39+00:00",
+   "vista": "2026-12-21T23:24+00:00",
+   "resumen": "",
+   "texto": "O primeiro-ministro britânico, Andy Burnham, comprometeu-se hoje a combater o \"comportamento predatório\" na sua raiz e chamou \"desprezíveis\" aos cinco homens condenados por abusar e violar repetidamente de uma mulher, incluindo o ex-marido. Um juiz do tribunal de Winchester (sul de Inglaterra) condenou Philip Young a prisão perpétua com um mínimo de 24 anos por drogar e violar a mulher, Joanne Young, durante 13 anos, enquanto outros quatro homens receberam penas que variavam entre 9 e 14 anos por crimes sexuais contra mulheres, como parte de um caso semelhante ao da francesa Gisèle Pelicot. \"É justo que estes homens desprezíveis e violentos passem muito tempo atrás das grades, e espero que isto envie uma mensagem forte de que, enquanto nação, não toleraremos este tipo de abuso\", disse Burnham, num comunicado noticiado pelos meios de comunicação britânicos. O primeiro-ministro britânico expressou a sua admiração pela \"força e liderança\" de Joanne Young e por esta ter abdicado do anonimato para expor publicamente o seu caso, afirmando que é necessário desmantelar a cultura que desacredita as mulheres ou que, perante a justiça, as vitimiza duplamente. \"Essa mudança exigirá um esforço nacional para mobilizar todos os setores da sociedade e combater o comportamento predatório que está na sua raiz. E estou comprometido em impulsioná-lo para a frente\", afirmou Burnham. Depois de tomar conhecimento do veredicto de hoje — enquanto se aguarda o julgamento de outro arguido na terça-feira — a própria Joanne Young instou o executivo trabalhista de Burnham a endurecer a lei britânica de consentimento sexual, visando garantir que nenhuma outra mulher enfrente uma situação semelhante. \"Não é razoável pensar que uma mulher consente apenas por causa das palavras e ações do marido. Qualquer homem que queira ter sexo com uma mulher tem de lhe pedir. Eles nunca me perguntaram\", disse a mulher, numa conferência de imprensa. Young também enfatizou a necessidade de denunciar o abuso online, tanto aos utilizadores como às plataformas onde é propagado, e encorajou os homens \"aliados\" a levantarem a voz se testemunharem uma ação ou situação que possa ser errada. Por sua vez, a secretária do Interior britânica, Satvir Kaur, afirmou que o seu ministério está a fazer \"tudo o que é possível\" para prevenir outros crimes semelhantes, como financiar uma rede de agentes infiltrados em fóruns online que promovem abusos, ou mobilizar equipas especializadas em violação e crimes sexuais para apoiar vítimas em Inglaterra e no País de Gales. Leia Também: \"Pelicot britânica\" engravidou após abusos de ex-marido e outros homens",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Lisboa: Ameaça incendiar casa com mulher no interior e tenta agredir PSP",
+   "enlace": "https://www.noticiasaominuto.com/pais/3103418/lisboa-ameaca-incendiar-casa-com-mulher-no-interior-e-tenta-agredir-psp#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-21T22:37+00:00",
+   "vista": "2026-12-21T23:24+00:00",
+   "resumen": "",
+   "texto": "Um homem de 61 anos foi detido, no dia 16 de dezembro, por ser suspeito da prática dos crimes de sequestro, ofensas à integridade física e resistência e coação sobre funcionário. Em concreto, o indivíduo ameaçou incendiar uma residência, na qual estava uma mulher trancada, e tentou agredir os agentes da Polícia de Segurança Pública (PSP) com um martelo. A detenção ocorreu na sequência de uma denúncia \"de que, numa residência, estava uma mulher a gritar por socorro\", de acordo com um comunicado enviado esta segunda-feira às redações. De facto, as autoridades ouviram a vítima a gritar frases como, \"ajudem-me, ele vai-me matar, ele vai deitar fogo à casa\", tendo apurado que a mulher estava sequestrada e trancada no interior do imóvel. \"Perante as evidências de que existia perigo para a vida e integridade física de terceiros, foi efetuada a tentativa de arrombamento da porta\", descreveu a PSP. Contudo, o homem dirigiu-se aos polícias com um martelo, tendo mostrado \"a clara intenção de agredir\" os agentes e de os coagir \"a não cumprirem com a sua função\". Já depois de terem algemado o suspeito, as autoridades encontraram a vítima com ferimentos graves numa perna, que terão sido provocados por \"fortes pancadas com um martelo\". \"Apurou-se ainda que o suspeito já tinha usado diluente nas madeiras da habitação, para consumar o incêndio\", complementaram. O homem foi presente às autoridades judiciais para primeiro interrogatório, tendo ficado sujeito à medida de coação de Termo de Identidade e Residência. Precisa de ajuda? Precisa de falar com alguém? Está a viver uma situação de sofrimento emocional, violência física ou psicológica? Ou conhece alguém que possa estar em perigo? Reunimos aqui todos os contactos de apoio, gratuitos e confidenciais, para pedir ajuda ou orientar quem precisa Leia Também: Homem de 55 anos detido por abuso da sobrinha de 9 anos em Oeiras",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Os óculos mais avançados da Meta terão mais um rival",
+   "enlace": "https://www.noticiasaominuto.com/tech/3103230/os-oculos-mais-avancados-da-meta-terao-mais-um-rival#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-21T22:30+00:00",
+   "vista": "2026-12-21T23:24+00:00",
+   "resumen": "",
+   "texto": "Com os óculos inteligentes Intelligent Eyewear já no mercado, a Samsung e a Google estão longe de querer ficar por aqui e, de acordo com a publicação coreana The Bell, a dupla de gigantes tecnológicas já sabe o que pretende de uma segunda geração deste gadget. Conta a publicação que a próxima versão dos óculos Intelligent Eyewear continuarão a contar com o sistema operativo Android XR e que, além de todas as capacidades do modelo atual, contarão ainda com um ecrã integrado nas lentes. Não se sabe ainda se estão integrados ecrãs em ambas as lentes ou se só uma terá direito a este tratamento, permitindo assim aos utilizadores receberem notificações e direções de navegação diretamente através dos óculos - sem necessidade de tirarem o telemóvel do bolso ou de olharem para o relógio. Óculos inteligentes da Meta em risco de serem banidos nos Países Baixos Foi submetido em tribunal um pedido para suspender a venda dos óculos inteligentes Meta Ray-Ban, argumentando que são usados para gravar vídeos sem consentimento e usar as imagens obtidas para treinar modelos de Inteligência Artificial. Miguel Patinha Dias | 10:23 - 27/11/2026 As informações disponíveis indicam que esta nova versão dos óculos Intelligent Eyewear são conhecidos internamente pelo nome “Haean” e têm lançamento previsto para outubro de 2027. Como pode ver, ainda faltam uns bons meses até termos notícias sobre esta nova versão dos óculos Intelligent Eyewear mas, tal como aconteceu com os primeiros modelos da Samsung e da Google, é possível que os primeiros sinais da existência destes óculos sejam dados por altura do verão. Os melhores óculos inteligentes que são alternativas aos Meta Ray-Ban Se não se sente confortável em ter óculos inteligentes criados pela mesma empresa do Facebook e do Instagram, sugerimos que leve em conta uma lista com outros modelos que servem de alternativa. Miguel Patinha Dias | 11:49 - 09/11/2026 Lembrar que foi no evento de julho de 2026 da Samsung que os Intelligent Eyewear foram revelados pela primeira veza, sendo portanto inteiramente possível que as empresas adotem uma estratégia semelhante no próximo ano. É importante ainda mencionar que os atuais Intelligent Eyewear servem para rivalizar com os Meta Ray-Ban, sendo que esta rumorada versão com ecrã ajudaria a competir com outros modelos de óculos inteligentes desenvolvidos pela Meta, os Meta Ray-Ban Display. Leia Também: O ano de 2027 terá \"a maior avalanche de produtos da história da Apple\"",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "FPF atenta ao debate sobre publicidade a apostas desportivas",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3103419/fpf-atenta-ao-debate-sobre-publicidade-a-apostas-desportivas#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-21T22:23+00:00",
+   "vista": "2026-12-21T23:24+00:00",
+   "resumen": "",
+   "texto": "\"A FPF manifesta a sua inteira disponibilidade para participar neste debate e colaborar com os poderes públicos na construção dessas soluções, considerando essencial o envolvimento das organizações representativas do movimento desportivo\", lê-se no comunicado do organismo liderado por Pedro Proença. O secretário de Estado do Turismo, Comércio e Serviços, Pedro Machado, revelou a intenção de o Governo aumentar as proibições à publicidade do jogo online, nomeadamente em meios de comunicação social e em equipamentos desportivos. Atualmente, na I Liga, cujo 'naming' tem uma casa de apostas, 15 das 18 sociedades desportivas têm como patrocinadores principais este tipo de empresas. A FPF reconhece \"a importância da promoção de práticas de jogo responsável e da proteção dos consumidores\", mas também a \"particular relevância no financiamento do desporto nacional, contribuindo para a sustentabilidade das suas organizações e para o desenvolvimento da atividade desportiva\". \"A FPF considera fundamental que qualquer iniciativa legislativa relativa a esta matéria seja precedida de uma rigorosa avaliação dos seus impactos, designadamente na sustentabilidade do desporto em geral, e no caso concreto do futebol, nos clubes, na capacidade de investimento na formação, no desenvolvimento do futebol feminino e do futsal e na generalização do acesso à prática desportiva\", adverte. O organismo federativo defende que \"a prossecução dos legítimos objetivos de proteção dos consumidores deve ser compatibilizada com a salvaguarda das condições de desenvolvimento do desporto nacional, através de soluções equilibradas, proporcionais e que assegurem uma indispensável previsibilidade aos agentes desportivos\". Estas eventuais limitações devem resultar da revisão ao Código da Publicidade, sendo que o Executivo liderado por Luís Montenegro pretende reformular o Regime Jurídico dos Jogos e Apostas Online.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Boyacá Chicó perde 24 pontos por manipulação de resultados",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3103416/boyaca-chico-sancionado-com-24-pontos-de-deducao-por-manipulacao-de-resultados#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-21T22:22+00:00",
+   "vista": "2026-12-21T23:24+00:00",
+   "resumen": "",
+   "texto": "O Boyacá Chicó foi sancionado com 24 pontos de dedução no segundo escalão colombiano de futebol, por manipulação de resultados, anunciou hoje a FIFA, aplicando ainda uma multa de 50.000 dólares (cerca de 47 mil euros). Em comunicado, o Comité Disciplinar do organismo regulador mundial da modalidade informou que a Federação Colombiana de Futebol (FCF) tem de aplicar em 2027 uma dedução de 12 pontos em cada um dos torneios de abertura e encerramento do escalão, ao qual o clube desceu este ano. Além da sanção desportiva, o Boyacá Chicó terá de canalizar, no prazo de 60 dias, a totalidade do valor da multa para financiar um plano de combate à manipulação de resultados, aprovado pela FIFA. O clube tem 10 dias para solicitar a fundamentação da sentença e poderá recorrer da decisão junto do Comité de Apelo da FIFA, que não divulgou detalhes sobre os jogos envolvidos na infração ao artigo 20.º do Código Disciplinar do organismo, relativo à manipulação de partidas e competições. O Boyacá Chicó foi despromovido à segunda divisão colombiana, ao averbar uma das duas piores médias pontuais na primeira fase dos torneios de abertura e encerramento das últimas três edições da Liga Dimayor.",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Aranda marca três, mas é o FC Porto a levar os três pontos",
+   "enlace": "https://rr.pt/bola-branca/noticia/porto/2026/12/21/aranda-marca-tres-mas-e-o-fc-porto-a-levar-os-tres-pontos/498529/?utm_medium=rss",
+   "publicada": "2026-12-21T22:50+00:00",
+   "vista": "2026-12-21T23:24+00:00",
+   "resumen": "Dragões conquistam 43 dos 45 pontos disponíveis no campeonato. Veja o resumo da partida.",
+   "texto": "I Liga\nAranda marca três, mas é o FC Porto a levar os três pontos\n21 dez, 2026 - 22:50\nDragões conquistam 43 dos 45 pontos disponíveis no campeonato. Veja o resumo da partida.\nO FC Porto venceu, em Famalicão, por 4-3, em partida da jornada 15 da I Liga.\nNuma partida em que Aranda se destacou com um “hat-trick” (o primeiro da carreira), destaque para o facto de os dragões terem sofrido três golos pela primeira vez neste campeonato.\nPelos portistas marcaram Samu (que bisou), Borja Sainz e Pablo Rosário.\nFoi uma partida molhada e intensa em Famalicão. Os azuis e brancos tiveram mais remates, mas a equipa da casa nunca desistiu (resultado esteve 1-1 e 3-3).\nCom esta vitória arrancada a ferros, o FC Porto mantém os três pontos de vantagem sobre o Benfica, que, também esta segunda-feira, venceu o Rio Ave por 5-2.\nVeja o resumo da partida:\nVeja o resumo do relato da Renascença:\n- Bola Branca 12h45\n- 21 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Vanessa da Mata atua no Porto e em Lisboa no próximo ano",
+   "enlace": "https://rr.pt/noticia/vida/2026/12/21/vanessa-da-mata-atua-no-porto-e-em-lisboa-no-proximo-ano/498528/?utm_medium=rss",
+   "publicada": "2026-12-21T22:46+00:00",
+   "vista": "2026-12-21T23:24+00:00",
+   "resumen": "Cantora brasileira com concertos marcados para 4 de outubro de 2027, no Coliseu do Porto, e 5 de outubro, no Coliseu dos Recreios, em Lisboa.",
+   "texto": "Vanessa da Mata atua no Porto e em Lisboa no próximo ano\n21 dez, 2026 - 22:46 • Lusa\nCantora brasileira com concertos marcados para 4 de outubro de 2027, no Coliseu do Porto, e 5 de outubro, no Coliseu dos Recreios, em Lisboa.\nA cantora brasileira Vanessa da Mata regressa a Portugal em dezembro do próximo ano, para apresentar o espetáculo \"Todas Elas\", no Porto e em Lisboa, foi esta segunda-feira anunciado.\nVanessa da Mata apresenta em 4 de outubro de 2027, no Coliseu do Porto, e em 5 de outubro, no Coliseu dos Recreios, em Lisboa, um espetáculo \"que combina novas canções com temas incontornáveis de uma carreira marcada pelo reconhecimento do público e da crítica\", segundo a produtora Malpevent.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\n\"Nos dois concertos, com direção artística de Jorge Farjalla – que já trabalhou com artistas como Alcione, Ana Carolina e Zélia Duncan –, não faltarão algumas das canções que marcaram o percurso de Vanessa Da Mata, desde \"Não Me Deixe Só\" – do álbum homónimo de estreia, editado em 2003 –, até \"Ai, Ai, Ai\", \"Boa Sorte/Good Luck\" – colaboração com Ben Harper –, \"Amado\" ou \"Ainda Bem\", entre outros\", lê-se no comunicado.\nO título do espetáculo que traz Vanessa da Mata a Portugal em 2027, \"Todas Elas\", é também o nome do seu álbum mais recente, editado no ano passado.\n- Noticiário das 18h\n- 21 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Guerra dos chips. Congresso dos EUA aperta o cerco tecnológico à China",
+   "enlace": "https://rr.pt/noticia/mundo/2026/12/21/guerra-dos-chips-congresso-dos-eua-aperta-o-cerco-tecnologico-a-china/498526/?utm_medium=rss",
+   "publicada": "2026-12-21T22:17+00:00",
+   "vista": "2026-12-21T23:24+00:00",
+   "resumen": "Congresso norte-americano aprova por unanimidade novas restrições à exportação de tecnologia. Legislação aguarda promulgação de Donald Trump e poderá agravar as tensões comerciais com a China e a Europa.",
+   "texto": "Guerra dos chips. Congresso dos EUA aperta o cerco tecnológico à China\n21 dez, 2026 - 22:17 • Redação\nCongresso norte-americano aprova por unanimidade novas restrições à exportação de tecnologia. Legislação aguarda promulgação de Donald Trump e poderá agravar as tensões comerciais com a China e a Europa.\nA Câmara dos Representantes dos Estados Unidos aprovou esta segunda-feira um pacote legislativo que reforça as restrições à exportação de semicondutores e de equipamentos utilizados no seu fabrico.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui.\nA legislação foi aprovada por unanimidade, com 331 votos a favor e nenhum contra, depois de ter recebido luz verde do Senado no domingo.\nCabe agora ao Presidente norte-americano, Donald Trump, decidir se promulga o diploma.\nSegundo a \"NBC News\", a iniciativa legislativa ganhou urgência na sequência das suspeitas de contrabando de tecnologia avançada da Nvidia para a China, que suscitaram preocupações em matéria de segurança nacional.\nO pacote legislativo reúne três iniciativas distintas.\nA primeira restringe a exportação de chips avançados de inteligência artificial para a China e outros países considerados de risco pelos Estados Unidos.\nA segunda prevê a incorporação obrigatória de tecnologia de localização nos chips de inteligência artificial, para evitar o seu desvio para países sujeitos a restrições.\nA terceira iniciativa procura harmonizar as restrições norte-americanas com as dos países aliados, impedindo as empresas chinesas de adquirirem a fornecedores estrangeiros equipamentos que não podem comprar diretamente aos Estados Unidos.\nEsta última medida tem provocado particular preocupação nos Países Baixos, onde está sediada a ASML, empresa especializada no fabrico de equipamentos de litografia utilizados na produção de semicondutores e a maior empresa cotada em bolsa da União Europeia em valor de mercado.\n- Noticiário das 18h\n- 21 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Antonelli oferece capacete autografado ao Papa",
+   "enlace": "https://rr.pt/bola-branca/noticia/especial-de-corrida/2026/12/21/antonelli-oferece-capacete-autografado-ao-papa/498501/?utm_medium=rss",
+   "publicada": "2026-12-21T20:30+00:00",
+   "vista": "2026-12-21T23:24+00:00",
+   "resumen": "Piloto da Mercedes esteve também com Giorgia Meloni.",
+   "texto": "Fórmula 1\nAntonelli oferece capacete autografado ao Papa\n21 dez, 2026 - 20:30\nPiloto da Mercedes esteve também com Giorgia Meloni.\nO novo campeão do mundo de Fórmula 1, Kimi Antonelli, foi recebido, esta sexta-feira, pelo Papa Leão XIV, no Vaticano.\nNa audiência na Santa Sé, o jovem de 20 anos da Mercedes - campeão mais novo da história da modalidade e primeiro italiano a conquistar o título desde 1953 - ofereceu ao Papa um capacete autografado.\nDepois desta audiência, Antonelli foi depois recebido pela primeira-ministra de Itália, Giorgia Meloni.\nNa reunião também estiveram Toto Wolff, o diretor da Mercedes, e Stefano Domenicali, CEO da F1.\nÀ primeira-ministra, o piloto ofereceu um par de botas de corrida douradas, assinadas.\n- Bola Branca 12h45\n- 21 dez, 2026\nComentários",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "🔴 Recorde relato do Famalicão - FC Porto",
+   "enlace": "https://rr.pt/bola-branca/noticia/porto/2026/12/21/recorde-relato-do-famalicao-fc-porto/498459/?utm_medium=rss",
+   "publicada": "2026-12-21T19:15+00:00",
+   "vista": "2026-12-21T23:24+00:00",
+   "resumen": "Dragões querem manter-se na frente do campeonato. Veja o relato no Youtube, ouça o relato na Renascença e acompanhe ao minuto em rr.pt.",
+   "texto": "Termos e Condições Todos os comentários são mediados, pelo que a sua publicação pode demorar algum tempo. Os comentários enviados devem cumprir os critérios de publicação estabelecidos pela direcção de Informação da Renascença: não violar os princípios fundamentais dos Direitos do Homem; não ofender o bom nome de terceiros; não conter acusações sobre a vida privada de terceiros; não conter linguagem imprópria. Os comentários que desrespeitarem estes pontos não serão publicados.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Freire, ante el juez: «Él me tiró una ensaladera e intentó ahogarme»",
+   "enlace": "https://www.canarias7.es/deportes/ciclismo/freire-ante-juez-tiro-ensaladera-intento-ahogarme-20261221231408-ntrc.html",
+   "publicada": "2026-12-21T21:15+00:00",
+   "vista": "2026-12-21T23:24+00:00",
+   "resumen": "«Si hubiese ido con el objetivo de degollar, habría cogido un cuchillo», dijo el exciclista en la comparecencia a la que ha tenido acceso El Diario Montañés",
+   "texto": "Freire, ante el juez: «Él me tiró una ensaladera e intentó ahogarme»\n«Si hubiese ido con el objetivo de degollar, habría cogido un cuchillo», dijo el exciclista en la comparecencia a la que ha tenido acceso El Diario Montañés\nAbel Verano\nSantander\nEl tricampeón del mundo de ciclismo, Óscar Freire, ofreció ante el juez una versión totalmente opuesta a la que prestaron su exmujer Laura Cobo y la actual pareja de ella ... . «No fui con la intención en ningún momento de hacer daño porque allí hay 400 cosas para coger. Y si uno va con intención de hacer daño, es muy fácil coger algo. No fue ese el objetivo y tampoco que sucediera todo esto. (...) No tenía que haber ido, pero bueno, nunca consideré que iba a pasar nada de esto».\nDurante su comparecencia de apenas un cuarto de hora, a la que ha tenido acceso El Diario Montañés, Freire solo contestó a las preguntas de su abogada. Lo primero que explicó es por qué acudió de madrugada a la vivienda en la que se encontraban su exmujer con un hombre. Según su versión, sabía que Laura estaba llevando a su pareja a su domicilio «y no me gustaba que los niños se lo encontrarán allí». Entonces, la noche de los hechos dice que pasó con la moto a llevar al niño al fútbol y vio que estaba el coche de él allí. «A la vuelta seguía el coche y después de dejar a los niños dormidos, bajé la basura, cogí la moto y fui para allá con la intención de hablar con ellos y decirles que no lo veía normal».\nAsí, dijo que entró en la casa, «cosa que no hice bien, lógicamente», porque estaba abierta «como siempre», y se los encontró intimando. «Se levantaron los dos contra mí. Yo llevaba el móvil en la mano y me lo pidieron, pero no se le quería dar. Laura se puso muy agresiva, él un poco menos. Les dije que no lo consideraba justo, que esa también era mi casa...». Entonces cuenta que se empezó a «caldear el ambiente». «Yo intenté salir, él me estaba agarrando, no me dejaba salir, quería mi teléfono. Conseguí llegar casi hasta la cocina, cerca de la salida. Y Laura me agarró con la mano para quitarme el teléfono. De repente me di la vuelta y me tiró (él) con una tipo ensaladera de cristal, de cerámica, en la cara. Puse así las manos y me en la nariz. Imagino que algo le saltaría a Laura porque también estaba agarrándome a mí. Y luego me agarró (él) por el cuello y caí al suelo, donde había trozos de la cerámica. Me estaba apretando para ahogarme, me estaba haciendo un mataleón de esos, y con los trozos empecé a hacer así (movió el brazo) y ya se soltó y me fui a casa. Ella me tiró el móvil también, que no me pegó, pegó a la pared».\nSu letrada le preguntó si usó algún trozo de la ensaladera para agredir al hombre, y el exciclista lo negó. «Estaba intentando separarme de él. Hubo un momento que nos dimos la vuelta, pero no sé. Igual le pinché».\n–¿Y a Laura le profirió algún corte?–, planteó su defensa. «No, imagino que cuando él me tiro la ensaladera le saltó algo a ella y le pegó».\nFreire también negó haber amenazado a Laura y a su acompañante con degollarles. «No, eso en la vida, nunca. Esa palabra no la he utilizado en mi vida y si hubiera ido con el objetivo de degollar, pues igual habría cogido un cuchillo».\nAnte la sospecha de que el exciclista pudiera tener acceso a las cámaras de la casa, algo que también negó, el exciclista aseguró que se enteró de que Laura estaba con su pareja «porque tengo amigos que me lo acreditan porque viven justo en el cruce donde bajas de Sierrallana». «La única vez que he accedido a la vivienda ha sido cuando he tenido que ir con los críos a por ropa del fútbol. (...) La aplicación (de las cámaras) no me funciona desde hace tiempo. A parte de que se puede cambiar la contraseña y ella es la que la gestiona desde hace ocho meses».\nEl futuro de Óscar Freire se dirimirá en la vista señalada para este martes, en la que, en principio, la abogada de su exmujer tiene previsto solicitar nuevas diligencias.\nVolcado del móvil\nEn concreto, va a pedir el volcado del teléfono y registro de llamadas del deportista, según ha informado a este periódico su abogada, María Mendieta. Y lo hará después que agentes de la Guardia Civil han localizado el terminal móvil del exciclista, que «lanzó por la ventana de la casa Laura», en el transcurso de la pelea.\nEn la vista prevista a las 10.00 horas, ante el magistrado Guillermo Casal, de la Sección de Violencia sobre la Mujer de Torrelavega, Freire estará presente por videoconferencia desde El Dueso, donde se encuentra desde el viernes, y también acudirán presencialmente tanto su exmujer como la actual pareja de ella.\nEn principio, no se espera un acuerdo entre las partes, pero tampoco se puede descartar hasta que la Fiscalía plantee su posicionamiento, que no se conocerá hasta este martes.\nEl letrado del hombre que estaba en el domicilio y fue agredido, que a priori ha calificado el ataque como un homicidio en grado de tentativa, tampoco se plantea un acuerdo en estos momentos e interesará que su cliente sea reconocido y valorado por forenses del Instituto de Medicina Legal de Santander, para que determinen el alcance de las lesiones sufridas, que precisaron numerosos puntos de sutura y por una de las cuales tuvo que ser intervenido quirúrgicamente, y posibles secuelas.\nEn caso de que las dos acusaciones mantengan este martes que hay que practicar más pruebas y el magistrado accede a sus peticiones, las diligencias urgentes incoadas se transformarían en procedimiento del tribunal del jurado (al apreciarse el delito de allanamiento de morada, el único que hasta ha reconocido Freire) y los hechos serían juzgados por jueces legos en la Audiencia Provincial de Cantabria.\nOtra de los escenarios posibles, al objeto de no dar lugar a que el proceso judicial se alargue en el tiempo –lo que expondría más a las partes durante meses,– es que se llegue a un acuerdo, que implicaría dar por zanjada la instrucción e ir a juicio directamente. Pero para ello las acusaciones tendrían que renunciar a la práctica de más diligencias.\nEl exciclista está en una celda cuádruple del módulo 1\nEl exciclista Óscar Freire ha sido ubicada en una celda cuádruple del módulo 1 en el penal de El Dueso, donde se encuentra desde el pasado viernes, cuando el juez decretó su ingreso en prisión provisional, comunicada y sin fianza.\nSegún ha podido saber este periódico, el tricampeón del mundo de ciclismo ha estado «tranquilo» el fin de semana en compañía de reclusos de confianza, y un amigo del hermano se acercó hasta la cárcel para llevarle comida y bebida.\nFuentes penitenciarias explicaron ayer a este periódico que la decisión de reubicarle en una de las cuatro celdas cuádruples de El Dueso, en principio, con otros dos presos más, se basa en el «bajo estado de ánimo» que presentaba cuando le realizaron el examen psicosocial.\nPor el momento, seguirá con un preso de apoyo que cada día será distinto y, una vez que cumpla un mes, ya estaría en condiciones de poder pasar al módulo de respeto. En este módulo no residen más de una veintena de presos que están considerados más estables y menos conflictivos.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Un Athletic con diez remonta al Betis en la segunda parte",
+   "enlace": "https://www.laprovincia.es/deportes/2026/12/21/2-1-athletic-tira-epica-137731767.html",
+   "publicada": "2026-12-21T22:44+00:00",
+   "vista": "2026-12-21T23:24+00:00",
+   "resumen": "El Athletic Club tiró de épica para derrotar al Real Betis en San Mamés (2-1) después de remontar el tanto inicial del colombiano Deossa con dos goles de Robert Navarro y Nico Williams en la segunda parte, ambos conseguidos en inferioridad numérica tras la expulsión de Iñaki Williams en el minuto 44.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "ERC tendrá un puesto en la Mesa del Congreso y el Frente Amplio en la del Senado tras su pacto con el PSOE",
+   "enlace": "https://www.laprovincia.es/espana/2026/12/21/erc-puesto-mesa-congreso-amplio-senado-137731650.html",
+   "publicada": "2026-12-21T22:26+00:00",
+   "vista": "2026-12-21T23:24+00:00",
+   "resumen": "Las fuerzas de izquierdas han alcanzado un acuerdo para votar de forma coordinada en la constitución de las Mesas del Congreso y del Senado y hacer valer sus 154 diputados frente a la mayoría absoluta de PP y Vox. El pacto garantiza a la izquierda cuatro puestos en la Mesa de la Cámara Baja, tres de ellos para el PSOE y uno para ERC. El Frente Amplio, por su parte, tendrá un asiento en la Mesa del Senado, según han explicado fuentes de esta formación y han confirmado otras fuentes del partido republicano catalán.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Un Athletic con diez remonta al Betis en la segunda parte",
+   "enlace": "https://www.eldia.es/deportes/2026/12/21/2-1-athletic-tira-epica-137731763.html",
+   "publicada": "2026-12-21T22:44+00:00",
+   "vista": "2026-12-21T23:24+00:00",
+   "resumen": "El Athletic Club tiró de épica para derrotar al Real Betis en San Mamés (2-1) después de remontar el tanto inicial del colombiano Deossa con dos goles de Robert Navarro y Nico Williams en la segunda parte, ambos conseguidos en inferioridad numérica tras la expulsión de Iñaki Williams en el minuto 44.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "ERC tendrá un puesto en la Mesa del Congreso y el Frente Amplio en la del Senado tras su pacto con el PSOE",
+   "enlace": "https://www.eldia.es/nacional/2026/12/21/erc-puesto-mesa-congreso-amplio-senado-137731649.html",
+   "publicada": "2026-12-21T22:26+00:00",
+   "vista": "2026-12-21T23:24+00:00",
+   "resumen": "Las fuerzas de izquierdas han alcanzado un acuerdo para votar de forma coordinada en la constitución de las Mesas del Congreso y del Senado y hacer valer sus 154 diputados frente a la mayoría absoluta de PP y Vox. El pacto garantiza a la izquierda cuatro puestos en la Mesa de la Cámara Baja, tres de ellos para el PSOE y uno para ERC. El Frente Amplio, por su parte, tendrá un asiento en la Mesa del Senado, según han explicado fuentes de esta formación y han confirmado otras fuentes del partido republicano catalán.",
    "texto": null,
    "texto_estado": "no_pedido (solo titulares)"
   }
