@@ -969,6 +969,327 @@
     }
    },
    "noticias_nuevas": 5
+  },
+  {
+   "hora": "2026-12-21T03:06+00:00",
+   "por_fuente": {
+    "Europa Press": 0,
+    "RTP": 0,
+    "Diário de Notícias": 0,
+    "BBC": 0,
+    "Al Jazeera": 2,
+    "DW": 0,
+    "NPR": 0,
+    "Euronews": 0,
+    "Politico Europe": 3,
+    "France 24": 0,
+    "EUobserver": 0,
+    "RTVE": 1,
+    "elDiario.es": 0,
+    "20minutos": 0,
+    "El Confidencial": 1,
+    "The Objective": 0,
+    "SIC Notícias": 0,
+    "CNN Portugal": 0,
+    "Notícias ao Minuto": 1,
+    "Renascença": 0,
+    "Canarias Ahora": 0,
+    "RTVC": 0,
+    "Diario de Avisos": 0,
+    "Canarias7": 0,
+    "La Provincia": 0,
+    "El Día": 0,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "Europa Press",
+     "error": "HTTPError: 403 Client Error: Forbidden!!! for url: https://www.europapress.es/rss/rss.aspx"
+    },
+    {
+     "fuente": "RTP",
+     "error": "ValueError: no se encontraron noticias en la portada"
+    },
+    {
+     "fuente": "Diário de Notícias",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.dn.pt/"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 22,
+     "repetidas": 20,
+     "antiguas": 2,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T22:19+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 23,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T02:25+00:00"
+    },
+    "DW": {
+     "leidas": 135,
+     "repetidas": 22,
+     "antiguas": 113,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T00:21+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T00:08+00:00"
+    },
+    "Euronews": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T22:06+00:00"
+    },
+    "Politico Europe": {
+     "leidas": 10,
+     "repetidas": 6,
+     "antiguas": 1,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T03:00+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T20:53+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 3,
+     "antiguas": 17,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T21:31+00:00"
+    },
+    "RTVE": {
+     "leidas": 55,
+     "repetidas": 29,
+     "antiguas": 22,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 108,
+     "repetidas": 88,
+     "antiguas": 20,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T22:43+00:00"
+    },
+    "20minutos": {
+     "leidas": 190,
+     "repetidas": 160,
+     "antiguas": 29,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T00:35+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 15,
+     "repetidas": 8,
+     "antiguas": 6,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T02:00+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T22:39+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T23:26+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T23:46+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 471,
+     "antiguas": 228,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T02:21+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 25,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 89,
+     "repetidas": 39,
+     "antiguas": 50,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T21:11+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 21,
+     "antiguas": 21,
+     "descartadas": 0,
+     "no_noticias": 18,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Diario de Avisos": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T00:08+00:00"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 96,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 4,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T23:05+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T00:00+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T00:16+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 60,
+     "repetidas": 8,
+     "antiguas": 52,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 53,
+     "repetidas": 7,
+     "antiguas": 45,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 3,
+     "antiguas": 17,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T18:21+00:00"
+    }
+   },
+   "noticias_nuevas": 8
   }
  ],
  "noticias": [
@@ -1822,6 +2143,102 @@
    "vista": "2026-12-21T02:05+00:00",
    "resumen": "",
    "texto": "Os distritos de Lisboa, Leiria e Coimbra estão atualmente sob aviso laranja devido à agitação marítima, informou hoje o IPMA, prevendo ondas até 11 metros de altura, no âmbito da passagem da depressão Diane. Num comunicado, o Instituto Português do Mar e da Atmosfera (IPMA) disse que o aviso laranja, o segundo mais grave, estará em vigor até às 03:00. O IPMA disse que espera ondas de noroeste que poderão atingir até 11 metros de altura máxima nos três distritos. A nota sublinha a probabilidade de ocorrência de \"perturbações significativas causadas por fortes correntes de retorno\", perigo elevado de arrastamento para o mar em atividades desportivas ou de lazer junto da orla costeira, perigo elevado para a navegação costeira, possíveis galgamentos em áreas urbanas, danos em infraestruturas e condicionamento da circulação em vias junto da orla costeira. O aviso laranja é emitido pelo IPMA quando existe uma situação meteorológica de risco moderado a elevado, enquanto o aviso amarelo, o menos grave, é emitido sempre que existe uma situação de risco para determinadas atividades dependentes da situação meteorológica. Depois das 03:00, os três distritos irão continuar sob aviso amarelo, que já está atualmente em vigor em sete dos 18 distritos de Portugal continental: Viana do Castelo, Braga, Porto, Aveiro, Setúbal, Beja e Faro. O aviso amarelo continuará em vigor até às 09:00 nos distritos do Porto, Viana do Castelo, Beja, Aveiro, Coimbra e Braga. No caso de Leiria, Lisboa, Setúbal e Faro, o aviso amarelo só deverá ser retirado às 12:00. No arquipélago da Madeira, também a costa norte da ilha da Madeira e a ilha de Porto Santo estão atualmente sob aviso amarelo devido à agitação marítima, devido a ondas de noroeste com quatro a cinco metros de altura. Leia Também: Cuidado! Aviso laranja em sete distritos devido à agitação marítima",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Saudi-led coalition releases video of Houthi missile interceptions",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss",
+   "publicada": "2026-12-21T02:25+00:00",
+   "vista": "2026-12-21T03:06+00:00",
+   "resumen": "The Saudi-led coalition released footage it says shows the interception of a missile and a drone launched by Houthis.",
+   "texto": "Saudi-led coalition releases video of Houthi missile interceptions\nNewsFeed\nSaudi-led coalition releases video of Houthi missile interceptions\nThe Saudi-led coalition released footage it says shows the interception of a missile and a drone launched by Yemen’s Houthis towards Riyadh on December 19. Fighting between the two sides resumed in July, ending a period of relative calm following a 2022 UN-brokered truce.\nPublished On 21 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "US Senate passes chip export controls amid Nvidia scandal",
+   "enlace": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
+   "publicada": "2026-12-21T01:46+00:00",
+   "vista": "2026-12-21T03:06+00:00",
+   "resumen": "The bills would give Congress power over advanced chip exports and impose new rules ⁠on businesses to track their chips.",
+   "texto": "US Senate passes chip export controls amid Nvidia scandal\nThe bills would give Congress power over advanced chip exports and impose new rules on businesses to track their chips.\nThe United States Senate has approved export control legislation to stem the flow of advanced artificial intelligence chips to foreign adversaries amid mounting pressure to curb China’s access to sensitive US technology amid the Nvidia scandal.\nThe trio of bills had wide bipartisan support and passed without objection early Sunday during an overnight session, as senators wrapped up their work for the year. The House of Representatives is expected to approve similar legislation on Monday.\n“Passing these bills is a critical step forward to ensure advanced American technology does not end up in the hands of China or other countries of concern,” said Senator Elizabeth Warren, the top Democrat on the Senate Banking Committee.\nLawmakers had hoped to include the export controls in a sweeping defence policy bill. When that legislation faltered, they acted quickly to pass them on their own.\nThe legislation comes amid a widening congressional investigation into President Donald Trump’s administration’s handling of exports as Nvidia’s most advanced AI chips reached China despite US restrictions.\nSenate Democratic Leader Chuck Schumer said the legislation was aimed in particular at US chipmaker Nvidia.\n‘Countering Communist China’\nOne of the three bills passed on Sunday, the Chip Security Act, would require exported chips to include location verification technologies or other ways to track the products and ensure they are not being improperly diverted.\nThe AI Overwatch Act would tighten restrictions on exports of advanced AI chips to China and certain other countries.\nA third bill, the MATCH Act, would require federal agencies to work more closely with US allies to ensure semiconductor manufacturing equipment and other hardware are not being exported to countries of concern.\n“A world where Communist China leads in AI is bad for America and the rest of the world. The Senate took an important step towards protecting America’s leadership and countering Communist China,” said Republican Senator Pete Ricketts, who co-sponsored the MATCH Act, in a post on X.\n“We cannot afford further delays in the global tech race against Communist China. Our national security depends on it. I urge the House to pass this package as soon as possible,” he added.\nNvidia in the crosshairs\nNvidia CEO Jensen Huang was grilled in multiple congressional hearings this month, during which he admitted to a romantic affair with former Megaspeed executive Alice Huang, whose company acquired billions of dollars in advanced Nvidia AI chips and who is suspected of having links to Chinese intelligence.\nLast week, senators grilled Commerce Secretary Howard Lutnick, who refused to take responsibility for the flow of US chips overseas. He shifted blame for any potential smuggling of chips and its oversight to other federal agencies.\nRepublican and Democratic lawmakers have shown rare bipartisan agreement about the need to better control the US-made technology, which is central to the AI race.\n“This is why export controls matter,” Senator Ruben Gallego said on Fox News on Sunday. “And I think our biggest concern, Democrats and Republicans, is that we don’t believe Howard Lutnick was actually properly exerting export controls.”",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Politico Europe",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Lisnard’s online reach catches up with Le Pen and Mélenchon, study finds",
+   "enlace": "https://www.politico.eu/article/lisnard-online-reach-catches-up-le-pen-melenchon-study/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "publicada": "2026-12-21T03:00+00:00",
+   "vista": "2026-12-21T03:06+00:00",
+   "resumen": "France's three presidential contenders are far ahead of their rivals when it comes to online influence.",
+   "texto": "Far-right presidential candidate Marine Le Pen poses for a selfie in a crowd of people in Ardèche, southeast France, on March 6, 2026. | Nicolas Guyonnet/Hans Lucas/AFP via Getty Images\nPARIS — Three French presidential candidates are dominating the online conversation ahead of the vote next spring, a study commissioned by POLITICO shows — and that group includes a new entrant in Cannes Mayor David Lisnard.\nThe right-wing upstart rivals far-right front-runner Marine Le Pen and far-left leader Jean-Luc Mélenchon in terms of online influence, according to research from communications consultancy Jin. His soaring popularity online over the past month has been a major part of his surge in the polls.\nMainstream candidates from the country’s political center, meanwhile, are struggling to find their footing online.\nAdvertisement\nJin’s “influence score” looks not only at a candidate’s social media engagement and mentions, but also at how they are covered in online media, and their prominence in responses from AI assistants — which voters are increasingly relying on to inform their choices. It also looks at whether social media users are leaving positive or negative comments about a specific presidential hopeful.\nThe consultancy has collated data for nine declared candidates out of 19 political figures whose progress it has been monitoring for several weeks.\nOut of the woodwork\nLisnard’s AI-heavy social media strategy has netted him a combined total of 1.34 million followers across his X, Facebook, Instagram and TikTok accounts — 160,000 more than on Nov. 10.\nThe small-state conservative was propped up by an engaged online fanbase to burst onto the national scene only a few months ago, and polls suggest he could seriously challenge Le Pen and Mélenchon for one of the two spots in the race’s second-round runoff.\nBut not all tweets are good tweets, and now that he is more prominent, the proportion of critical comments directed towards Lisnard is also rising sharply. According to Jin, only 38% of recent online comments about Lisnard are favorable, down from 62% a month ago — confirming that the hardest part is only just beginning for him.\nMélenchon leads the pack as the most influential candidate online, with an influence score of 74.8 out of 100, the highest among the nine candidates assessed. Lisnard and Le Pen are neck and neck behind him with 69.1 and 68.\nAdvertisement\nWhile polls suggest Mélenchon is a highly divisive candidate, half of the online comments about the France Unbowed leader are positive — just below Marine Le Pen’s 54.8% of positive posts.\nThe trio’s success contrasts starkly with Edouard Philippe’s woes. The former prime minister, once seen as Le Pen’s strongest moderate opponent, is lagging significantly in terms of online influence. Only 15.4% of comments about him are positive — the worst score among the candidates studied.\n“Our problem,” one of his spokespeople told POLITICO, “is above all about making ourselves heard and being listened to.”\nBehind the score\nAlthough it does not rely on a representative sample of the electorate like a traditional poll, Jin’s influence score could be a useful indicator of where the campaign is headed — and shows how Lisnard’s social media campaign has yielded results, while Philippe’s lack of online presence could have factored in his recent struggles.\nThe data was collected from Dec. 2 to Dec. 8, and the score, expressed on a scale of 0 to 100, combines five indicators: the number of followers on X, Facebook, Instagram and TikTok makes up 20% of the score; the number of posts linked to the campaign makes up 10%; the interactions these generate (likes, shares and replies) relative to the number of followers account for 30% of the score; the number of press articles and posts on X that mention the candidate account for another 20%; and the proportion of AI assistant responses that mention them makes up the final 20%.\nA score of 50 corresponds to the median of the 19 public figures tracked by Jin.\nAdvertisement\nThe proportion of favorable opinions is derived from three sources: comments relating to the candidate (50%), positive reactions to their posts, relative to the number of views (30%), and the tone of press articles and statements made by other public figures about them (20%).\nThis story was adapted from an article first published by POLITICO in French.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Politico Europe",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Europe’s US charm offensive faces reality check",
+   "enlace": "https://www.politico.eu/article/europe-us-charm-offensive-reality-check-trade-ai-ukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "publicada": "2026-12-20T17:00+00:00",
+   "vista": "2026-12-21T03:06+00:00",
+   "resumen": "EU lawmakers will head to Washington to talk trade, AI and Ukraine, but are unsure what reception they will receive.",
+   "texto": "STRASBOURG — Senior EU lawmakers sense an opportunity to boost ties with the U.S. Congress after the Democrats’ success in the midterms — and want to talk Ukraine, AI and trade. In the new year, members of the European Parliament will head to Washington eyeing deeper cooperation on a range of issues. They hope that the Democrats — who won control of the House and Senate in the midterms — will be a better partner than U.S. President Donald Trump and the Republicans after two years of trade wars and wavering U.S. support for Kyiv. “I’m confident that ultimately that damage can be overcome,” Brendan Boyle, a senior Democratic lawmaker who is set to lead the House Budget Committee, told POLITICO. “We expect that there will be more willingness to work with Europe on finding common solutions,” said the chair of the European Parliament’s U.S. delegation, Brando Benifei, who will take a group of lawmakers to Washington in mid-March. Benifei said his priorities include AI (“because they are eager to work on AI regulation”); Ukraine (as Democrats are more inclined to oppose Trump’s “pro-Russia policies”); as well as trade, semiconductor export controls and supply chains. But MEPs are already tempering expectations as they fear domestic priorities and short electoral cycles will result in members of Congress having limited attention to spare. Plus, more goodwill on Ukraine and trade doesn’t necessarily mean Democrats will change course. No illusions Bernd Lange, chair of Parliament’s International Trade Committee, will head to Washington in early February to meet Richard Neal, the incoming chair of the powerful House Ways and Means Committee, which oversees trade and taxation. “I will have a chat with him about possible cooperation, about the question of how far the Congress might be intervening in the tariff policy,” Lange said. He added he didn’t expect “a fundamental change … perhaps a more rational approach,” and hoped “we have a situation where we can predict a little bit better” the policies that will come out of Washington. One recent example of U.S. legislation that has alarmed EU lawmakers is the bipartisan MATCH Act, which seeks to tighten export controls on chipmaking equipment to China. There are fears over its potential impact on European companies, particularly Dutch chipmaking equipment giant ASML. MEPs should figure out “how to destroy this explosive act that can really hurt our interests,” said Željana Zovko, a senior European People’s Party lawmaker working on U.S. relations. Even on Ukraine, where she acknowledged Democrats are “somehow more open towards working together with our cooperation and fighting the Russian aggression,” Zovko said she had no illusions. Željana Zovko participates in a presentation at the European Parliament on Nov. 4, 2026. | Alain Rolland/EP “I don’t think that any of them will advocate more participation in defense and in helping Europe. I think that they will focus on winning presidential elections and also explaining how they contribute to lowering inflation back home,” she said. Hopes and woes AI could offer another avenue for cooperation. In September, senators introduced the AI Systems Transparency Act, requiring companies to disclose more about their models’ data collection and safeguards. “In terms of regulation, the EU is so much better on this, and we hope that you keep it up, because you’ve been an inspiration for us. I think there is a new energy and a new mandate to really regulate these types of companies,” U.S. representative Pramila Jayapal told POLITICO during a visit to Paris. But Republicans and Democrats remain largely united in opposing European efforts to tax American tech giants, a European diplomat said, arguing that the Democratic midterm victories would make little difference to Washington’s position. EU lawmakers also want to establish a permanent structure linking the two legislatures. The existing Transatlantic Legislators’ Dialogue meets twice a year but has no permanent U.S. delegation, poor attendance by American lawmakers — even on home turf — and little to show beyond general joint statements. Boyle told POLITICO he had discussed making the dialogue “more worthwhile” with the team of incoming House Speaker Hakeem Jeffries, describing their exchanges as “casual conversations.” “It would be up to him [Jeffries] working in conjunction with our allies in Brussels,” said Boyle, who attended the dialogue in Cyprus earlier this year. But even then, Lange, a lawmaker for over 27 years, tempered expectations: “I would wish to have it … but it’s complicated.” He pointed to Congress’ short electoral cycles, which keep lawmakers focused on domestic affairs, recalling how one member described his daily schedule as “two hours for national politics, two hours regional politics and four hours for collecting money for the re-election.” As a result, “they are not really keen to travel and to have external intensive relations.”",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Politico Europe",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Santa bringing smart glasses? Privacy authorities have a warning for you.",
+   "enlace": "https://www.politico.eu/article/santa-bringing-smart-glasses-privacy-authorities-have-a-warning-for-you/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "publicada": "2026-12-20T10:00+00:00",
+   "vista": "2026-12-21T03:06+00:00",
+   "resumen": "Only St. Nick should see you when you're sleeping.",
+   "texto": "Santa bringing smart glasses? Privacy authorities have a warning for you. Only St. Nick should see you when you’re sleeping. By ELLEN O’REGAN in Brussels Illustration by Natália Delgado/POLITICO Europe’s privacy regulators are urging people to check twice before buying smart glasses as a Christmas gift — and check even closer if the wearable tech winds up under your tree. Camera-equipped smart glasses are edging into the mainstream just in time for the holidays, and European governments and privacy watchdogs are scrambling to respond to concerns about how the wearable tech could usher in widespread surveillance . POLITICO reached out to privacy regulators from across Europe to ask what advice they have for people with smart glasses on their holiday wish list. Anu Talus, head of Finland’s data protection authority and chair of Europe’s board of privacy regulators, told POLITICO that people buying or receiving smart glasses as a gift this Christmas should “think carefully about how they will use their glasses.” “You shouldn’t overlook the privacy of any individual just because recording has become easier and more discreet,” she said. “Always check if it is legal and appropriate to use smart glasses.” Talus noted that they may in fact be banned in medical facilities, schools, “at work or in intimate situations.” Market leader Meta has already sold millions of pairs as part of a collaboration with French-Italian eyewear company EssilorLuxottica. Google and Samsung are launching their own smart glasses in December, with Apple reportedly aiming to launch its smart specs next year. Many smart glasses models come with built-in cameras and microphones to record video and audio. They can also use AI for other features to assist wearers in real time, from answering questions and providing navigation, to identifying objects. Meta has pointed to privacy safeguards they have already built into smart glasses, like an LED light that activates to alert others when the glasses’ user is recording. Since Santa Claus’ official hometown is in Lapland in Finland, Talus said she also “took the opportunity to ask Santa for his view on smart glasses.” She quipped: “He confirmed that they haven’t made it onto his gift list this year. Because only Santa should see you when you’re sleeping!” On the Netherlands naughty list The Netherlands’ privacy regulator has gone as far as to warn consumers not to buy smart glasses at all this Christmas. AI-powered smart glasses pose “major issues” for privacy and safety, and people should avoid buying them until “we really enter a next generation of camera glasses which really come with different types of safeguards and functionality,” said Sven Stevenson, director of AI oversight at the Dutch Autoriteit Persoonsgegevens. Stevenson agreed it’s a “strong statement” to make, since most privacy regulators are reluctant to advise people on what specific products to buy or avoid. But he said it is warranted, after the Dutch regulator completed a study of six different AI-powered smart glasses models earlier this year, and found that they raised “alarming” privacy and product safety concerns. “We obviously all look forward to the benefits that new innovation can bring to us, but we see increasingly with digital technology that it also might be wise to sometimes take a step back and be patient. To ensure that all these products being offered are safe, that they respect fundamental rights,” Stevenson said. Like many other authorities, Slovakia’s privacy regulator said it won’t advise people against buying smart glasses “across the board,” since they can have positive uses. But the authority said people should be “particularly cautious” about buying smart glasses for children, since children “often get to grips with new technology faster than their parents do” but might not grasp the privacy implications of, for example, sharing a video of their classmates online. Slovenia’s privacy commissioner Jelena Virant Burnik told POLITICO she would advise against getting smart glasses as a gift this Christmas if it’s “not entirely clear” who will use them, or how, since they pose an “unprecedented” privacy risk if used irresponsibly. Europe’s privacy regulators put out a joint statement in October, recommending smart glasses should have multiple safety features to make sure people notice when they are being filmed. That could include things like flashing lights , audio alerts or notifications sent to the phones of people nearby. That joint statement is not legally binding, and it is now up to individual regulators to consider those recommendations in any future enforcement actions. Ireland’s privacy regulator, the Irish Data Protection Commission (DPC), tends to take the lead on a lot of major privacy investigations against tech giants, because the country hosts many of their EU headquarters. Commissioner Dale Sunderland said in an interview that the Irish DPC led work on the joint statement. “It’s an important time to try and get this right, because this is increasingly the technology, not even of the future, but the technology of today,” he said. The joint statement pointed out that not only tech firms, but individual smart glasses users, could find themselves under investigation for breaches of the EU’s General Data Protection Regulation. The GDPR generally applies to companies and other organizations, and includes a ‘household exemption’ for people who are processing data for personal use only. But if you unwrap a new pair of smart glasses this Christmas, start filming people in public, and upload the footage to social media, you might not benefit from that exemption. It’s hard for privacy regulators to track every such incident, but they “will intervene” where there are “egregious cases,” Sunderland said. He said this is “where the focus is at the moment” for privacy regulators. Sunderland said the Irish DPC is in “active conversations” with tech companies that have launched or are planning to launch smart glasses in the EU, and they’ll first “see how industry responds to that” before considering any further investigations. Getting ahead of GDPR National governments in Belgium, France, Germany, the Netherlands and Spain also warned earlier this month that the EU needs to take a coordinated approach to regulating smart glasses. Norway is introducing a temporary ban in settings like schools or healthcare facilities, while it considers more permanent measures. Sweden’s privacy regulator has called for an investigation into banning smart glasses in certain spaces, and lawmakers in Ireland have also called for a ban on smart glasses “capable of covert recording” without consent. In the U.K., they’ve been banned in Britain’s parliament and in courts in England and Wales. The acting head of international affairs at Norway’s privacy regulator, Anna Kristin Ulfarsdottir, said that the authority asked the Norwegian government to look at whether specific rules for smart glasses are needed, “including possible restrictions on sale and use.” The issue is “high on the political agenda” in Norway, she said, and the privacy regulator has “serious concerns regarding the privacy challenges” arising from their increasing prevalence. “Anyone considering buying smart glasses should consider not only what the product does for them, but what it does to everyone around them,” she said. Justice Commissioner Michael McGrath told POLITICO that countries have the freedom to “adopt their own approach” to smart glasses, but it is “significant and noteworthy” that the EU’s privacy rulebook (the GDPR) is relevant. Though GDPR may not be the only relevant law for regulating such technology being used in a public place, McGrath said data protection authorities have the powers and the resources that they need to enforce it. “I have no doubt that they will be willing to do so,” he said. And as the technology is developing so quickly, the Commissioner said that the response to regulate wearable tech should not focus on any single product. We should, McGrath concluded,”make sure that the benefits of such technology can be harnessed, but that we do guard against the potential risks.”",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "RTVE",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "La batalla cinematográfica del 'Dunesday' marca un fin de semana de récords en taquilla",
+   "enlace": "https://www.rtve.es/noticias/20261221/dunesday-records-taquilla/17368398.shtml",
+   "publicada": "2026-12-21T02:54+00:00",
+   "vista": "2026-12-21T03:06+00:00",
+   "resumen": "",
+   "texto": "La batalla cinematográfica del 'Dunesday' marca un fin de semana de récords en taquilla\n- Vengadores: Doomsday y Dune: Parte tres han logrado recaudar 1.156 millones de dólares en sus primeros días\n- La cinta de Marvel pulveriza el récord del mejor día de estreno en la historia de España con 3,4 millones de euros\nEl estreno simultáneo de Vengadores: Doomsday y Dune: Parte tres ha disparado la venta global de entradas hasta los 1.156 millones de dólares en sus primeros días. Este duelo cinematográfico, llamado 'Dunesday' por los fans, ha registrado el fin de semana con mayor recaudación en taquilla de la historia en Norteamérica (entre los 460 y los 465 millones de dólares) y a nivel global solo se ha quedado por detrás del estreno de Vengadores: Endgame en 2019.\nLa batalla no ha sido metafórica. Warner Bros. (ahora integrado en Skydance), logró reservar todas las salas IMAX a nivel global para las sesiones de la entrega final de Dune, lo que obligó a Disney y Marvel Studios a impulsar el certificado infinity vision para aquellas salas que cumplen ciertos estándares de pantalla, brillo y sonido. Una estrategia no exenta de polémica, puesto que la clásica escena postcréditos de la película de superhéroes solo puede verse en este tipo de 'formato'.\nAdemás, ambas películas enfrentan varios contrastes, como el estético: el entorno apocalíptico generado mediante cromas en Doomsday choca con los tonos cálidos del desierto de Denis Villeneuve rodado en ubicaciones reales.\nDos visiones opuestas del cine de gran presupuesto en una misma cartelera, con la crítica cineasta del lado de Dune y la taquilla otorgando el trono a Doomsday.\nEntre ambas superproducciones vendieron cerca de 1.200 millones de dólares en entradas en todo el mundo y 443 millones de dólares solo en Estados Unidos y Canadá, según datos del portal especializado Box Office Mojo.\nSumando el resto de la cartelera, el mercado norteamericano (EE.UU. y Canadá) vivió el mejor fin de semana de toda su historia, con un volumen total situado entre los 460 y los 465 millones de dólares. Un hito que deja atrás la referencia cultural de julio de 2023, cuando el doblete de Barbie y Oppenheimer ('Barbenheimer') recaudó 244,5 millones de dólares combinados en su arranque estadounidense y que rompe el récord de este verano de Spider-Man: Brand New Day y La odisea (436 millones de dólares en Norteamérica).\nAparte de por la inflación (las entradas en los cines, por lo general, son más caras cada año), este gran dato viene impulsado por formatos especiales que conllevan un sobrecoste: el conocido IMAX, el ya 'simple' 3D, el 4DX (movimiento de asientos, viento, agua y olores) o Screen X (formato panorámico de 270 grados de pantalla), entre otros.\nAdemás de los beneficios obtenidos por la simple entrada, los cines han hecho su particular agosto navideño con varios artículos promocionales, como cubos de palomitas o vasos customizados.\nLa corona global sigue siendo de Endgame\nPese a las malas críticas que se publicaron los días previos a su estreno, el gran motor de la taquilla ha sido Vengadores: Doomsday, la megaproducción de más de 400 millones de dólares de Marvel Studios y Walt Disney dirigida por los hermanos Anthony y Joe Russo.\nProyectada en 4.020 cines de Estados Unidos y Canadá, la cinta ha recaudado 365 millones de dólares durante el fin de semana, lo que supone el mejor debut doméstico de la historia por delante de Spider-Man: Brand New Day, que en julio de este mismo año había fijado el listón en 360 millones.\nEn su camino, la película ha firmado también el mejor jueves de preestrenos (75 millones) y el día de apertura más lucrativo jamás registrado en suelo norteamericano (180 millones), impulsada por la venta anticipada.\nPese a la magnitud de la cifra, la película se ha quedado por debajo de los 400 a 425 millones que algunos analistas habían proyectado antes de que llegaran las primeras reseñas. En el mercado internacional, sin embargo, ha superado las previsiones globales —que rondaban los 900 millones— al sumar 610 millones fuera de Norteamérica. El despliegue ha roto récords de debut en 28 mercados internacionales, con China (120,9 millones), el Reino Unido (55,9 millones, récord nacional) e India (41,6 millones) a la cabeza.\nCon 975 millones de dólares globales, Vengadores: Doomsday logra el segundo mejor estreno mundial de todos los tiempos, solo por detrás de Vengadores: Endgame, que conserva el récord con cerca de 1.220 millones (y 866 millones internacionales, incluidos 175,9 millones en China). El resultado desplaza a Spider-Man: Brand New Day (932 millones) al tercer puesto y confirma el dominio de Marvel, cuyos títulos ocupan ahora las cinco mejores aperturas globales de la historia.\nPor su parte, Dune: Parte tres —producida por Legendary Entertainment y distribuida por Warner Bros.— ha recaudado 78 millones de dólares en 3.602 salas norteamericanas y 103 millones en el extranjero, hasta alcanzar 181 millones en todo el mundo.\nAunque su arranque en EE.UU. ha quedado ligeramente por debajo de los 82,5 millones de la segunda entrega de la triología en marzo de 2024, la industria valora positivamente su resistencia frente a una competencia sin precedentes.\nDos películas, dos veredictos opuestos\nMás allá de las cifras, el 'Dunesday' ha trazado una nítida brecha entre el espectáculo de evento y el respaldo crítico. Vengadores: Doomsday llegaba respaldada por un presupuesto estimado de unos 400 millones de dólares y un reparto coral encabezado por el regreso de Robert Downey Jr. —esta vez en el papel del villano Doctor Doom— junto a figuras como Chris Hemsworth, Chris Evans, Ian McKellen, Pedro Pascal o Florence Pugh, que ha hecho un doblete por el que algunos han llamado al fenómeno 'Pughday'.\nEn definitiva, un cruce que reúne las eras de Vengadores, X-Men y Cuatro Fantásticos que, sin embargo, obtuvo las peores críticas en la historia del Universo Cinematográfico de Marvel: entre un 40% y un 42% de valoraciones positivas en Rotten Tomatoes, con reproches centrados en el exceso de subtramas, el ritmo atropellado y la sobrecarga sensorial. Pese a ese revés, los espectadores han respondido arropando el estreno.\nLa balanza del prestigio se inclina con claridad hacia Dune: Parte tres, cierre de la trilogía de Denis Villeneuve con Timothée Chalamet, Zendaya, Robert Pattinson y, de nuevo, Pugh.\nLa cinta cosechó entre un 77% y un 78% de críticas favorables en Rotten Tomatoes, obtuvo una A- en CinemaScore y convenció al 83% de los asistentes para recomendarla de forma rotunda según PostTrak.\nDoomsday rompe el récord también en España\nEn España, el fenómeno arrancó de forma escalonada con la llegada de Vengadores: Doomsday el jueves 17 de diciembre y el desembarco de Dune: Parte tres al día siguiente.\nSegún los datos publicados por el medio especializado Kinótico, la cinta de Marvel pulveriza el récord del mejor día de estreno en la historia del país con 3,4 millones de euros, superando los aproximadamente 3,2 millones que había anotado Spider-Man: Brand New Day en julio.\nCon más de 600.000 entradas vendidas de manera anticipada, ambos estrenos sitúan a las salas españolas —que ya acumulaban 336 millones de euros en 2026— a solo 21 millones de batir el techo anual histórico de 357 millones fijado en 2017, gracias en gran medida a los buenos datos de La bola negra o Torrente presidente. No obstante, productores y distribuidores independientes españoles han alzado la voz para advertir del \"acaparamiento\" de salas provocado por el doble desembarco.\nEn el plano global, las cifras certifican la vitalidad del modelo de sesión doble: las grandes cadenas estadounidenses reforzaron los horarios —más de 60 complejos mantuvieron proyecciones ininterrumpidas durante el fin de semana— y casi 250.000 socios de sus programas de fidelidad adquirieron entradas para ambas películas, frente a unos 40.000 en la época de 'Barbenheimer'.\nEl 'Dunesday' culmina además un año de clara recuperación para la industria: en Estados Unidos, la venta de entradas ha crecido cerca de un 20% respecto a 2025, con un acumulado anual en torno a los 9.800 millones de dólares que superará la barrera psicológica de los 10.000 millones por primera vez desde 2019 esta misma semana.\nLas incógnitas tras la Navidad\nSuperado el impacto inicial, ambos títulos afrontan pruebas decisivas en las próximas semanas. Para Vengadores: Doomsday, el reto será demostrar resistencia en el segundo fin de semana navideño y comprobar si las críticas negativas y un boca a oreja más tibio erosionan su carrera comercial a largo plazo en el camino hacia Vengadores: Secret Wars, cuyo estreno está fijado para el 17 de diciembre de 2027 (ahora sí con las salas IMAX reservadas).\nPara Dune: Parte tres —cuyo coste de producción asciende al menos a 250 millones de dólares—, el principal obstáculo es geopolítico y comercial: su estreno previsto en China para el 31 de diciembre permanece en el aire después de que las autoridades cancelaran los pases previos y la première en Pekín tras unas declaraciones de la diseñadora de vestuario.\nA la espera del balance definitivo, Hollywood despide 2026 con una certeza que parecía esquiva tras la pandemia: cuando la cartelera logra convertir el estreno simultáneo en un acontecimiento cultural ineludible, el público sigue respondiendo de forma masiva.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "El Confidencial",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "La fortaleza de Alicante de Felipe II que su hijo mandó derribar en 1612: una capilla y un foso salen a la luz",
+   "enlace": "https://www.elconfidencial.com/espana/comunidad-valenciana/2026-12-21/fortaleza-alicante-felipe-ii-derribo-1612-descubre-capilla-foso_4486343/",
+   "publicada": "2026-12-21T02:00+00:00",
+   "vista": "2026-12-21T03:06+00:00",
+   "resumen": "La excavación ha permitido identificar el lugar en el que se situaría la puerta principal y recuperar información sobre el sistema defensivo que rodeaba el conjunto",
+   "texto": "En plena sierra de Bèrnia , en el término municipal de Callosa d’en Sarrià , una fortificación del siglo XVI acaba de revelar algunos de los secretos que guardaba bajo tierra desde hace más de cuatro siglos . La segunda fase de restauración del Fort de Bèrnia ha sacado a la luz una capilla, el espacio donde la guardia se reunía para comer, una gran escalera y pavimentos originales que todavía conservan baldosas enteras. También se ha documentado parte del foso y el acceso por el que se entraba al recinto. Los trabajos, dirigidos por el arqueólogo Juan de Dios Boronat Soler, permiten reconstruir mejor cómo era la vida cotidiana de quienes ocuparon este enclave militar. Los hallazgos no se limitan a las dependencias interiores. La excavación ha permitido identificar el lugar en el que se situaría la puerta principal y recuperar información sobre el sistema defensivo que rodeaba el conjunto . Entre los elementos más llamativos figuran los suelos originales, cuyas piezas han resistido el paso del tiempo bajo los sedimentos. Sin embargo, quienes se acerquen ahora al monumento no encontrarán todos estos restos expuestos : una vez documentados, los arqueólogos han vuelto a cubrirlos para protegerlos de la lluvia, la erosión y otros agentes que podrían deteriorarlos. El arroz que se paseaba por el pueblo y es una receta tradicional de la Comunidad Valenciana: típico de Alicante y que se hace con las sobras del cocido Sara Castellanos La intervención forma parte de un proyecto de recuperación que comenzó en 2022 y que ha tenido que afrontar las dificultades de trabajar en un paraje montañoso y de acceso complicado. La primera etapa permitió recuperar el pórtico original y requirió incluso el uso de un helicóptero para transportar materiales hasta la zona. La segunda fase ha contado con una aportación de 150.000 euros de la Generalitat Valenciana . Tras su finalización, el Ayuntamiento de Callosa d’en Sarrià busca financiación de otras administraciones para impulsar una tercera actuación y continuar con la consolidación del yacimiento . El origen del Fort de Bèrnia se remonta a 1562, cuando Felipe II ordenó levantar una construcción militar destinada a reforzar la defensa del litoral valenciano frente a las incursiones de los piratas berberiscos. El proyecto fue obra del ingeniero italiano Juan Bautista Antonelli, responsable también de otras intervenciones defensivas en la costa. Su diseño respondía a los modelos renacentistas de fortificación abaluartada: una planta en forma de estrella de cuatro puntas, rodeada por un foso, que buscaba adaptarse a las nuevas necesidades de la guerra y al uso de la artillería. El refugio de Javier Cámara está en este pueblo de Alicante: donde encuentra “la felicidad por unos instantes” Sara Castellanos Aquel contexto estaba marcado por la inseguridad en el Mediterráneo . Durante el siglo XVI, los ataques corsarios afectaban tanto a las embarcaciones como a las poblaciones costeras, expuestas a asaltos nocturnos y secuestros . La preocupación por estas incursiones llegó también al interior: la población morisca tenía restringido el acceso a las localidades del litoral, bajo amenaza de condenas a galeras. Pese a las expectativas depositadas en el proyecto, la ubicación del fuerte, alejada de la primera línea de costa, redujo su utilidad militar . Además, las autoridades temían que, en caso de conflicto, pudiera acabar en manos del enemigo y convertirse en un punto desde el que hacerse fuerte. Por eso, apenas cincuenta años después de su construcción, el hijo de Felipe II, Felipe III, ordenó desmantelarlo en 1612. La fortaleza tuvo así una vida breve, aunque sus ruinas han llegado hasta nuestros días como testimonio de la arquitectura militar del Renacimiento. El Fort de Bèrnia está declarado Bien de Interés Cultural desde 1997 y todavía conserva arcos, restos de muralla, un bastión y el aljibe. Su entorno permite, además, comprender la posición estratégica que ocupaba en la sierra: en días despejados, desde este enclave se divisa buena parte de la costa alicantina e incluso Ibiza .",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Senador Reed diz que Trump precisa do Congresso para ação militar em Cuba",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3102870/senador-reed-diz-que-trump-precisa-do-congresso-para-acao-militar-em-cuba#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-21T02:21+00:00",
+   "vista": "2026-12-21T03:06+00:00",
+   "resumen": "",
+   "texto": "O senador democrata Jack Reed indicou que o Presidente dos Estados Unidos, Donald Trump, precisa de autorização do Congresso para uma intervenção militar em Cuba, algo que classificou como um possível \"desastre humanitário\". \"Se o Presidente dos Estados Unidos estiver a considerar uma acção militar, deve recorrer ao Congresso para obter autorização. Não existe nenhuma ameaça iminente por parte de Cuba. Não há necessidade de enviar tropas para lá de uma hora para outra\", declarou Reed no programa 'This Week', da emissora ABC, no domingo. O legislador de Rhode Island, que vai liderar a Comissão das Forças Armadas quando os democratas assumirem a maioria no Senado (câmara alta) em janeiro, argumentou que Trump \"estaria a violar a Constituição\" caso não peça autorização ao parlamento antes de atacar Cuba. Reed enfatizou ainda que tal intervenção \"seria um desastre\", sublinhando ainda que as Forças Armadas já estão \"excessivamente dispersas\" na região do Golfo, no Médio Oriente, numa referência ao conflito com o Irão. \"Seria um desastre humanitário [uma ação militar em Cuba]. Poderia resultar, no futuro, em algum tipo de guerra de guerrilha, à medida que elementos cubanos insatisfeitos, tanto criminosos como políticos, contra-atacassem. Além disso, isso enfraquecer-nos-ia enormemente perante o mundo\", argumentou o democrata. Estas declarações surgem no meio de crescentes relatos na imprensa sobre possíveis opções militares que Washington estaria a considerar para Cuba. Um exemplo é uma reportagem da CNN sobre uma reunião, realizada na semana passada, entre altos oficiais das Forças Armadas dos EUA para planear uma eventual operação na ilha. Também no domingo, o senador republicano Tim Scott afirmou, no programa 'Meet the Press', da emissora NBC, que Trump \"não tem interesse em invadir Cuba\" e que \"essa possibilidade não está em cima da mesa\". Horas antes, o governador da Florida, o republicano Ron DeSantis, defendeu não estar certo de que o envio de tropas norte-americanas para Cuba, de modo a procurar uma mudança de regime, teria sucesso e que uma mobilização popular seria mais eficaz. \"Não tenho a certeza se isso [enviar soldados norte-americanos para Cuba] terá sucesso. Quero ver o regime cair, mas a questão é como fazê-lo de uma forma que seja realmente duradoura e que promova os interesses dos EUA\", afirmou DeSantis, em declarações ao canal PBS. O Estado da Florida alberga quase 60% da população cubano-norte-americana. Para o Governador, a mudança deve vir \"de baixo para cima\", ou seja, do povo. No sábado, o secretário de Estado norte-americano, Marco Rubio, disse que a mudança em Cuba \"levará tempo\". Por sua vez, o Presidente de Cuba, Miguel Díaz-Canel, vincou que Washington não tem qualquer justificação para uma intervenção militar contra a ilha. Donald Trump afirmou, na sexta-feira, que algo \"muito dramático\" acontecerá na ilha dentro de dois anos ou menos, embora não tenha confirmado qualquer operação militar. Leia Também: Trump afirma não estar a considerar uma ação militar iminente em Cuba",
    "texto_estado": "rss"
   }
  ]
