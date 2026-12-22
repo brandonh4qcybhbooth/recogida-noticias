@@ -639,6 +639,322 @@
     }
    },
    "noticias_nuevas": 6
+  },
+  {
+   "hora": "2026-12-22T02:29+00:00",
+   "por_fuente": {
+    "Europa Press": 0,
+    "RTP": 0,
+    "Diário de Notícias": 0,
+    "Diario de Avisos": 0,
+    "BBC": 0,
+    "Al Jazeera": 4,
+    "DW": 0,
+    "NPR": 0,
+    "Euronews": 0,
+    "Politico Europe": 0,
+    "France 24": 2,
+    "EUobserver": 0,
+    "RTVE": 2,
+    "elDiario.es": 0,
+    "20minutos": 0,
+    "El Confidencial": 0,
+    "The Objective": 0,
+    "SIC Notícias": 0,
+    "CNN Portugal": 0,
+    "Notícias ao Minuto": 3,
+    "Renascença": 0,
+    "Canarias Ahora": 0,
+    "RTVC": 0,
+    "Canarias7": 0,
+    "La Provincia": 0,
+    "El Día": 0,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "Europa Press",
+     "error": "HTTPError: 403 Client Error: Forbidden!!! for url: https://www.europapress.es/rss/rss.aspx"
+    },
+    {
+     "fuente": "RTP",
+     "error": "ValueError: no se encontraron noticias en la portada"
+    },
+    {
+     "fuente": "Diário de Notícias",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.dn.pt/"
+    },
+    {
+     "fuente": "Diario de Avisos",
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='diariodeavisos.elespanol.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='diariodeavisos.elespanol.com', port=443)"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 37,
+     "repetidas": 35,
+     "antiguas": 2,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T01:35+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 21,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T02:17+00:00"
+    },
+    "DW": {
+     "leidas": 134,
+     "repetidas": 23,
+     "antiguas": 111,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T23:49+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T22:29+00:00"
+    },
+    "Euronews": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T22:07+00:00"
+    },
+    "Politico Europe": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T21:00+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 22,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T02:16+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 9,
+     "antiguas": 11,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T19:00+00:00"
+    },
+    "RTVE": {
+     "leidas": 60,
+     "repetidas": 39,
+     "antiguas": 16,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 113,
+     "repetidas": 95,
+     "antiguas": 18,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T21:56+00:00"
+    },
+    "20minutos": {
+     "leidas": 194,
+     "repetidas": 168,
+     "antiguas": 25,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T22:45+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 15,
+     "repetidas": 10,
+     "antiguas": 5,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T21:12+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T22:54+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T23:58+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T00:03+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 586,
+     "antiguas": 111,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T02:19+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 25,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 90,
+     "repetidas": 49,
+     "antiguas": 41,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T21:09+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 36,
+     "antiguas": 15,
+     "descartadas": 0,
+     "no_noticias": 9,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 97,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T23:06+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T00:26+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T00:28+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 60,
+     "repetidas": 14,
+     "antiguas": 46,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 50,
+     "repetidas": 16,
+     "antiguas": 33,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 3,
+     "antiguas": 17,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T18:21+00:00"
+    }
+   },
+   "noticias_nuevas": 11
   }
  ],
  "noticias": [
@@ -1445,6 +1761,138 @@
    "resumen": "O Benfica derrotou o Rio Ave, por 5-2, em partida da jornada 15 da I Liga.",
    "texto": "Rio Ave\nVasco Seabra. \"É fácil castigar as equipas mais médias\"\n22 dez, 2026 - 00:25\nO Benfica derrotou o Rio Ave, por 5-2, em partida da jornada 15 da I Liga.\nO treinador do Rio Ave, Vasco Seabra, tira coisas positivas da exibição dos seus jogadores, apesar da derrota diante do Benfica.\nResultado pesado\n\"Sim, o resultado é pesado e nós não gostamos dele. Portanto, estamos frustrados, estamos desiludidos com aquilo que foi o resultado em si. Acho que se avolumou em demasia perante também aquilo que foi a criação do Benfica. É óbvio que a vitória fica clara para o Benfica e, portanto, não vou estar a discutir o que quer que seja relativamente a isso. A verdade é que nós saímos na frente, creio que estávamos a fazer um jogo muito competente, muito capaz. O Benfica não chegava com lances de grande perigo à nossa baliza - a melhor oportunidade que teve estava fora de jogo. E depois acabamos por ser penalizados num penálti que vem de um canto e num canto onde temos que ser muito mais corajosos, muito mais capazes. Podemos discutir o que quer que seja; independentemente disso, nós temos que ser mais bravos, mais competentes. Estamos a trabalhar para que isso possa acontecer, vamos sê-lo. E, portanto, sofrermos com esses erros, lambermos essas feridas, porque depois voltamos a entrar muito bem na segunda parte e acabamos por levar com um terceiro golo que também me parece - aí tenho que dizê-lo também - acho que foi um exagero absoluto da arbitragem: a bola vai claramente do joelho para a mão do Mancha. E, portanto, acho que também por vezes é demasiado fácil castigar os jogadores; custa-me dizer isto, mas é fácil castigar as equipas mais médias, e acho que isso também é uma reflexão que deveremos sempre fazê-la. Dizer que o restante do trabalho acho que foi um trabalho competente do Luís e da sua equipa; acho que aí foi um mal ajuizado que acaba por emocionalmente também mexer muito com a nossa equipa. Tentámos competir até ao final, não fomos tão capazes quanto desejamos ser, mesmo quando estamos em sofrimento, mas tiramos também muitas coisas positivas, apesar de um resultado negativo que não gostamos - volto a reforçar -, mas tiramos aspetos positivos para agora descansarmos e voltarmos contra o Vitória no início do ano com muita energia.\"\nBolas paradas\n\"Nós estamos a trabalhar e os jogadores sentem essa capacidade. Nós, quando entrámos, eu recordo-me do jogo do Nacional: tínhamos muitas dificuldades, quase todos os lances de bola parada eram perigosos para nós. Corrigimos isso e tivemos muitos jogos seguidos sem sofrer golos de bola parada. E agora tivemos estes dois jogos em que voltamos a sofrer na questão da bola parada. É uma questão que nós sabemos que temos atitude e competência para fazermos melhor. Portanto, nós também temos que nos penalizar quando assim tem que ser. Sabemos que temos capacidade para fazer melhor, com os jogadores que temos, com a agressividade que poderemos introduzir na bola parada; temos condições para reduzir claramente aquilo que é o ganho da bola do adversário.\"\nEquipa a crescer\n\"Aproximar-se cada vez mais dos valores dos adeptos e dos valores do clube. Queremos aproximar claramente aquilo que é Vila do Conde, aquilo que é o Rio Ave - os rioavistas connosco, nós com os rioavistas - e esse espírito vai entranhar-se. Primeiro estranha-se, depois entranha-se. Nós sentimos que temos essa capacidade de conseguir que os jogadores sintam Vila do Conde da forma como nós estamos a senti-lo. E, portanto, isso será sempre o valor essencial para todo o projeto que queremos fazer a seguir. Com todas as mudanças que estamos a fazer, temos uma convicção clara de que vamos estabilizar, vamos criar uma dinâmica vencedora - uma dinâmica em que, mais do que ganhar, queremos lutar para vencer todos os jogos.\"\nO Benfica derrotou o Rio Ave por 5-2 em partida da jornada 15 da I Liga.\n- Bola Branca 12h45\n- 21 dez, 2026",
    "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Kabila-led rebels reportedly seize key DR Congo town near Uvira",
+   "enlace": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira?traffic_source=rss",
+   "publicada": "2026-12-22T02:17+00:00",
+   "vista": "2026-12-22T02:29+00:00",
+   "resumen": "South Kivu authorities dispute the reported capture as renewed fighting sends civilians fleeing towards Burundi.",
+   "texto": "Kabila-led rebels reportedly seize key DR Congo town near Uvira\nSouth Kivu authorities dispute the reported capture as renewed fighting sends civilians fleeing towards Burundi.\nBukavu, Democratic Republic of the Congo (DRC) – Residents have fled their homes and government forces reportedly have withdrawn as locals say fighters from a rebel movement led by former President Joseph Kabila have advanced into the strategic eastern town of Sange, raising fears of a renewed push towards the city of Uvira.\nLocal sources reported on Sunday that fighters from the Front for the Refoundation of the Nation (FRN) have taken control of Sange, about 35km (22 miles) north of Uvira in South Kivu province, after hours of fighting.\nBut provincial authorities disputed the reports, insisting that the town remained under government control. The competing accounts could not be independently verified.\nA resident of Sange interviewed by Al Jazeera by phone said he had heard explosions and gunfire as fighting reached the town. He described Congolese soldiers leaving the area and said people resembling fighters from the March 23 Movement (M23) had been seen there. Their identity could not be independently confirmed.\nSange lies on the Ruzizi Plain, along a key route to Uvira, which is close to the border with Burundi. The town has served as an important supply point for government forces operating in the area in recent weeks.\nIts reported capture would mark a significant setback for the government and could bring rebel fighters closer to Uvira, the current seat of South Kivu’s provincial administration.\nDidier Kabi, spokesperson for the provincial government, rejected reports that the town had fallen.\n“Contrary to rumours circulating online regarding the alleged control of the town of Sange by FRN-M23-RDF rebels, … Sange is indeed under the control of the FARDC and our valiant Wazalendo,” he said, referring to the Congolese armed forces and allied local fighters.\nRebel advances raise fears for Uvira\nThe latest fighting follows a series of rebel advances across the Ruzizi Plain. In late November, FRN fighters reportedly captured Luvungi, Luberizi and other localities, forcing residents to flee. The advances brought the front line closer to Sange, which had remained an important position for government forces.\nThe FRN was established in October under Kabila, succeeding the Alliance Fleuve Congo (AFC), a political and military coalition that included M23. The restructuring did not mean the disappearance of M23, which remains a central armed force within the new movement.\nThe latest offensive came against the backdrop of major territorial losses by the Congolese government. M23 fighters captured Goma, the capital of North Kivu province, in January 2025 and Bukavu, the capital of South Kivu, the following month.\nThey also seized Uvira on December 10, 2025, before withdrawing in January under international pressure. The provincial administration subsequently operated from Uvira.\nThe renewed advance has heightened concerns about the regional consequences of the conflict. Burundi has deployed troops alongside Congolese forces and allied militias in South Kivu while some civilians fleeing the fighting have crossed into Burundian territory.\nThe humanitarian impact is already severe. The United Nations Office for the Coordination of Humanitarian Affairs reported this month that at least 156,000 people had been displaced in Uvira territory since November 20 as fighting spread across the Ruzizi Plain. The agency said the displaced included people who fled Luvungi, Bwegera, Luberizi, Mutarule, Nyakabere and Sange.\nRepeated displacements have left families struggling to find shelter and basic necessities.\nDRC and Rwanda trade accusations\nThe Congolese army has accused Rwanda of deploying troops and military equipment near the border to support attacks in South Kivu. In a statement on Thursday, it said Rwandan forces, armoured vehicles and tanks had moved from Bugarama through Kamanyola. It also accused Rwanda of using combat drones launched from Bugarama or Kigali.\nThe allegations have not been independently verified. Rwanda has repeatedly denied supporting armed groups in the eastern DRC.\nThe FRN, meanwhile, has accused the Congolese government of prioritising military operations over diplomatic efforts. Spokesperson Lawrence Kanyuka accused the army of intensifying bombardments in populated areas and said the group was “determined to defend and ensure the protection of the civilian population”.\nOn Saturday, the FRN said drone attacks in Minembwe and Rugezi killed 12 people and injured 35. Those figures have not been independently confirmed.\nCeasefire efforts face renewed pressure\nThe renewed fighting has come despite international efforts to secure a halt to the hostilities. The United States has called for an immediate, renewable one-month ceasefire to allow aid to reach people affected by the conflict.\nThe Congolese government agreed in principle on December 14 to a UN proposal for a humanitarian truce while saying any pause must be coordinated through existing peace mechanisms and must prevent armed groups from regrouping.\nGovernment spokesperson Patrick Muyaya said Rwanda should publicly commit to arrangements under a US-mediated peace agreement signed last year between it and the DRC government.\n“For the sake of the proposed humanitarian pause and to ensure its credibility, Rwanda should publicly commit to the mechanisms set out in the Washington Agreement,” he said.\nRwandan Foreign Minister Olivier Nduhungirehe rejected accusations that his country was responsible for the fighting in the Hauts Plateaux region.\nRwanda “has no part to play in this matter and should not be dragged into it at every turn. Kinshasa is looking for any excuse to prolong the current humanitarian disaster in the Hauts Plateaux,” he said in comments broadcast on Rwandan television.\nThe FRN has accused the Congolese government of imposing a humanitarian blockade on Minembwe. The allegation has not been independently verified. FRN spokesperson Bertrand Bisimwa said the group would seek to ensure aid could reach the area.\n“Whether or not Kinshasa supports the initiative to establish a humanitarian corridor to Minembwe, we will ensure that this area is accessible to humanitarian aid in order to save lives,” he wrote on X.\nFor Josué Akuzwe Walayi, a human rights activist, the continuing violence exposes the gap between statements by the warring parties and international mediators and the reality facing civilians.\n“What good are the Doha and Washington agreements if, despite the negotiations, Congolese people continue to die, families remain forced into exile and communities live in fear?” he told Al Jazeera.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Jailed Azerbaijani journalist dies in custody; prosecutors launch probe",
+   "enlace": "https://www.aljazeera.com/news/2026/12/22/jailed-azerbaijani-journalist-dies-in-custody-prosecutors-launch-probe?traffic_source=rss",
+   "publicada": "2026-12-22T02:00+00:00",
+   "vista": "2026-12-22T02:29+00:00",
+   "resumen": "Justice ministry lists acute cardiovascular failure as preliminary cause of death.",
+   "texto": "Jailed Azerbaijani journalist dies in custody; prosecutors launch probe\nJustice ministry cites acute cardiovascular failure as preliminary cause of death.\nPrize-winning Azerbaijani journalist Natig Javadli, jailed for more than two years in a sweeping crackdown on independent media, has died in custody in Baku, according to his lawyers and the country’s authorities.\nThe 55-year-old reporter for the independent outlet Meydan TV died on Monday in a pre-trial detention centre run by the justice ministry. Preliminary findings indicated he died of acute cardiovascular failure, the ministry told Azerbaijani news agency APA.\nAn investigation has been launched, and a forensic examination will be carried out to establish the cause of death, the ministry said.\nLawyer Elchin Sadigov told the AFP news agency that Javadli had recently complained about his health.\n“We petitioned for him to be placed under house arrest, but our request was denied,” Sadigov said.\nJavadli’s trial with 11 other defendants was due to resume in Baku on Monday, according to Meydan TV.\nCalls for accountability\nReporters Without Borders called for an independent investigation into his death, saying in a statement to The Associated Press news agency that it was “deeply distressing” given his lawyers had repeatedly raised alarms over his deteriorating health.\n“The Azerbaijani authorities must be held accountable. No journalist should die in prison for doing their job,” the Paris-based group wrote on X.\nJailed opposition leader Ali Karimli said Javadli was the third political prisoner to die in Azerbaijani custody in just over a year. Karimli, sentenced to 17 years in prison on December 8 for allegedly attempting to overthrow the government, wrote on X that the death demanded “an independent investigation, accountability and urgent action”.\nCrackdown on independent media\nPolice arrested Javadli, who worked for Berlin-based Meydan TV, and five colleagues on December 6, 2024, on charges of smuggling foreign currency. Prosecutors later added illegal business activity, tax evasion and money laundering, leaving him facing up to 12 years in prison.\nThe journalists denied the allegations, saying they were punished for exposing government corruption. President Ilham Aliyev has defended the arrests, saying those who illegally accepted foreign funding were prosecuted in accordance with the law.\nAs of December 1, Azerbaijan held 26 journalists behind bars, with only China, Israel and Russia imprisoning more, according to the Committee to Protect Journalists.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Six-storey building collapses in Konya, Turkiye",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/22/six-storey-building-collapses-in-konya-turkiye?traffic_source=rss",
+   "publicada": "2026-12-22T01:31+00:00",
+   "vista": "2026-12-22T02:29+00:00",
+   "resumen": "One person has been killed and six rescued alive after a six-storey apartment building collapsed in the central Turkye.",
+   "texto": "Six-storey building collapses in Konya, Turkiye\nNewsFeed\nSix-storey building collapses in Konya, Turkiye\nOne person has been killed and six rescued alive after a six-storey apartment building collapsed in the central Turkish city of Konya. Rescue teams are searching the rubble for people believed to be trapped inside.\nPublished On 22 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Poland detains four suspected of Russia-linked arson plots",
+   "enlace": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss",
+   "publicada": "2026-12-22T01:12+00:00",
+   "vista": "2026-12-22T02:29+00:00",
+   "resumen": "Poland thwarts arson plot on a warehouse for Ukraine aid, catching suspects in a 'prepared ambush'.",
+   "texto": "Poland detains four suspected of Russia-linked arson plots\nPoland thwarts arson plot against a warehouse for Ukrainian army supplies, catching suspects in a prepared ambush.\nPoland’s intelligence service has arrested four Polish nationals suspected of carrying out and plotting arson attacks on behalf of Russia, officials say.\nOfficers from the Internal Security Agency (ABW) detained the four men, aged 30 to 42, on November 19, the agency announced on Monday. All four face espionage charges and have been placed in pre-trial detention for three months.\nTwo of the suspects are accused of involvement in a July arson attack on a centre supporting Ukrainian refugees in the Latvian capital, Riga. The detentions followed a joint investigation with Latvia’s state security service (VDD), according to an ABW statement.\nThe other two were allegedly preparing to torch a warehouse storing tyres bound for the Ukrainian military in the northern port city of Gdansk.\nRussia’s suspected involvement\n“Polish security services thwarted the planned attack in Gdansk by arresting two suspects in a specially prepared ambush,” Tomasz Siemoniak, Poland’s security services coordinator, wrote on X on Monday.\nSecurity services spokesperson Jacek Dobrzynski told the AFP news agency that the arrests took place on Polish soil and included the group’s leader.\nAccording to the ABW, Russian military intelligence (GRU) issued instructions to the cell’s leader “through an intermediary, an Italian citizen who transmitted tasks via an internet messenger and coordinated their execution”. Latvian authorities detained the Italian suspect on November 10.\nInvestigators believe the group received, or was promised, payment in cryptocurrency for the operations.\nSince Moscow’s full-scale invasion of Ukraine in February 2022, Poland, a vital transit corridor for Western military aid to Kyiv, and other European states have reported a rise in suspected Russian-backed sabotage and arson plots.\nLast month, Warsaw said two suspected Russian missiles and a jet-powered drone fell in southeastern Poland during a heavy overnight Russian bombardment of Ukraine on November 20, an incident Prime Minister Donald Tusk called an “intentional provocation”.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "France 24",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "SpaceX launches Starship rocket, attempts first double catch of booster and spacecraft",
+   "enlace": "https://www.france24.com/en/americas/20261222-spacex-launches-starship-rocket-attempts-first-double-catch-of-booster-and-spacecraft",
+   "publicada": "2026-12-22T02:16+00:00",
+   "vista": "2026-12-22T02:29+00:00",
+   "resumen": "SpaceX launched its giant Starship rocket from Texas on Monday, successfully catching its Super Heavy booster at the launch pad as it attempts to recover both stages of the vehicle for the first time. The upper stage is due to return on Tuesday after releasing 24 Starlink satellites, in a test of the fully reusable rocket central to Elon Musk's ambitions for lunar and Mars missions.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/americas/20261222-spacex-launches-starship-rocket-attempts-first-double-catch-of-boos"
+  },
+  {
+   "fuente": "France 24",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Israel's Eisenkot to meet Trump for first time, seeking reset in ties after Netanyahu",
+   "enlace": "https://www.france24.com/en/middle-east/20261222-israel-s-eisenkot-to-meet-trump-for-first-time-seeking-reset-in-ties-after-netanyahu",
+   "publicada": "2026-12-22T02:05+00:00",
+   "vista": "2026-12-22T02:29+00:00",
+   "resumen": "Israeli Prime Minister Gadi Eisenkot will meet US President Donald Trump at Mar-a-Lago on Tuesday for the first time since taking office, seeking to rebuild ties strained by Benjamin Netanyahu's divisive tenure and Israel's war on Gaza.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/middle-east/20261222-israel-s-eisenkot-to-meet-trump-for-first-time-seeking-reset-in-"
+  },
+  {
+   "fuente": "RTVE",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Consumo amplia su alerta sobre semillas tóxicas a sazonadores de pimienta rosa",
+   "enlace": "https://www.rtve.es/noticias/20261222/consumo-alerta-semillas-toxicas-sazonadores-pimienta/17369981.shtml",
+   "publicada": "2026-12-22T01:31+00:00",
+   "vista": "2026-12-22T02:29+00:00",
+   "resumen": "",
+   "texto": "Consumo amplia su alerta sobre semillas tóxicas a sazonadores de pimienta rosa\n- Se trata de las semillas Abrus precatorius, tóxicas tanto por ingesta directa como por contacto a través de heridas\n- Las fechas de caducidad de los lotes implicados se sitúan entre febrero y octubre de 2030\nLa Agencia Española de Seguridad Alimentaria y Nutrición (Aesan), dependiente del Ministerio de Consumo, ha vuelto a ampliar por segunda vez la alerta por presencia de semillas altamente tóxicas en sazonadores que contienen pimienta rosa de varias marcas y lotes.\nSegún un comunicado difundido este lunes, se incluyen en la alerta sazonadores 'Cinc Pebres' de la marca Bonpreu, 'molinillo 5 pimientas' de Carrefour, Dino, Gourmet, IFA/Eliges, Quality y Dani, así como 'hierbas y bayas silvestres' también de Dani, y '4 pimientas' de Vegecampo.\nLa distribución inicial ha sido a casi todo el territorio nacional y las fechas de caducidad de los lotes implicados se sitúan entre febrero y octubre de 2030.\nEn este caso, ha sido Cataluña la que ha informado a la agencia, a través del Sistema Coordinado de Intercambio Rápido de Información (Sciri), de la presencia de semillas Abrus precatorius en dichos sazonadores.\nEstos productos están siendo retirados de los canales de comercialización desde el inicio de la notificación de alerta, ha señalado la Aesan, que ha recomendado a las personas que tengan en su domicilio productos incluidos en la alerta que se abstengan de consumirlos.\nOtros productos con las mismas semillas\nAdemás, el pasado viernes la Aesan informó también de la presencia de estas semillas en bolsas de plástico de pimienta en grano de 50 gramos de la marca El Corte Inglés, lotes 52926A, 52926B, 54326 y 54326A.\nEn una primera alerta por la presencia de esta semilla, se encontraban afectados productos de las marcas Teixidor, Gurmalia, Casa Pià y Copima.\nPreviamente, se notificaron dos alertas similares referidas a alimentos transformados como patés de las marcas Mitjans, Casa Forner, Ametller Origen y Establiments Andreu, así como pollo a la pimienta, retirados por la cadena de supermercados Carrefour.\nLos riesgos de la semilla de Abrus precatorius\nLa semilla de Abrus precatorius es tóxica a dosis muy bajas, 0,1-1 μg/kg, tanto por ingesta directa como por contacto a través de heridas en la piel.\nLa sintomatología puede comenzar pasadas seis horas de la ingesta, aunque en términos generales suele demorarse de uno a tres días, según Aesan.\nEl principal grupo de manifestaciones clínicas son las del tracto gastrointestinal, pudiendo aparecer dolor abdominal, vómitos (con sangre), diarrea y diarrea con sangre.\nA nivel del sistema nervioso central se ha descrito deterioro del nivel de conciencia, temblor generalizado, convulsiones y, excepcionalmente, encefalitis aguda desmielinizante y edema cerebral.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "RTVE",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "La nave Starship de SpaceX supera con éxito la primera fase de su decimosexto vuelo de prueba",
+   "enlace": "https://www.rtve.es/noticias/20261222/starship-spacex-supera-decimosexto-vuelo-prueba/17369986.shtml",
+   "publicada": "2026-12-22T02:10+00:00",
+   "vista": "2026-12-22T02:29+00:00",
+   "resumen": "",
+   "texto": "La nave Starship de SpaceX supera con éxito la primera fase de su decimosexto vuelo de prueba\n- La compañía ha logrado capturar con los brazos mecánicos el propulsor Super Heavy\n- Ahora la misión es atrapar la nave también en la plataforma tras más de 22 horas de vuelo\nLa nave Starship de SpaceX ha despegado este lunes desde Starbase, en el sur de Texas, en su decimosexto vuelo de prueba, una misión con la que la compañía de Elon Musk busca recuperar por primera vez en un mismo lanzamiento las dos etapas del vehículo, tanto propulsor como nave.\nLa compañía ha logrado capturar con los brazos mecánicos de la torre de lanzamiento el propulsor Super Heavy unos siete minutos después del despegue.\nA su vez, la fase superior, la nave Starship, alcanzó la órbita terrestre y desplegó 24 satélites de Starlink, el servicio de internet satelital de SpaceX.\nSe trata de la tercera vez que logra desplegar satélites V3. La nave ya desplegó 26 V3 en el vuelo 14, en septiembre, y otros 26 en el vuelo 15, en noviembre.\nLa nave continuará ahora su trayectoria durante unas 22 horas y media desde el despegue antes de intentar su regreso a la Tierra e intentar completar la segunda fase de la misión: ser atrapada por los brazos mecánicos desde donde despegó en Texas.\nDurante este recorrido, SpaceX tiene previstos tres controles para la nave: uno mientras sobrevuela Hawái, otro mientras sobrevuela Chile y otro de nuevo en Hawái. Si los ingenieros detectan algún problema con la nave durante estos chequeos, se decidirá si hacer o no un amerizaje en el océano.\nLos errores del pasado\nSpaceX ya ha atrapado el propulsor tres veces y la nave una vez, en el vuelo de noviembre, pero nunca las dos en la misma misión.\nEn ese vuelo 15, el propulsor no tuvo combustible suficiente para volver a la torre y terminó cayendo al golfo de México.\nPara no repetir el fallo, esta vez la compañía apagó los motores del propulsor unos dos minutos después del despegue, para guardar combustible, antes de encenderlos de nuevo y colocar la parte superior de la nave, el Starship, en órbita.\nElon Musk ha señalado en su cuenta de X la importancia de la misión: \"Lo que hace que capturar tanto la Starship como su propulsor sea tan profundamente importante es que la reutilización total es el avance fundamental necesario para que la humanidad se convierta en una especie multiplanetaria\".\nLas quejas de México por el medio ambiente\nEl lanzamiento llega en medio de las quejas del Gobierno de México, que denuncia que los restos de estas pruebas han contaminado sus costas. Starbase está en Boca Chica, a pocos kilómetros de la frontera con el estado mexicano de Tamaulipas.\nLa presidenta mexicana, Claudia Sheinbaum, dijo el jueves pasado que la Procuraduría Federal de Protección al Ambiente (Profepa) investiga el daño ambiental causado por los residuos que han llegado al mar mexicano: \"Cayó del lado de Estados Unidos, pero la corriente lo atrajo hacia México\", explicó.\nSheinbaum también anunció que su Gobierno pidió a la Embajada de Estados Unidos crear un grupo de trabajo bilateral para regular los lanzamientos, que pasan por el espacio aéreo mexicano, e incluso ha planteado a Washington que los traslade a otro lugar del país desde donde no tengan que cruzar ese espacio.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Pedro Duarte: Linha do Vouga deverá ser convertida em metrobus",
+   "enlace": "https://www.noticiasaominuto.com/pais/3103473/pedro-duarte-linha-do-vouga-devera-ser-convertida-em-metrobus#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-22T02:19+00:00",
+   "vista": "2026-12-22T02:29+00:00",
+   "resumen": "",
+   "texto": "O presidente do Conselho Metropolitano do Porto, Pedro Duarte, assumiu hoje que a Linha do Vouga deverá ser transformada em metrobus, no âmbito da chegada do Metro do Porto ao sul da área metropolitana. \"Já se lançaram, no seio metropolitano, linhas novas que nunca se tinha falado delas, nomeadamente para a zona sul, que tem sido um pouco esquecida nos últimos anos. A Linha do Vouga será convertida, em princípio, através de um modelo BRT [vulgo metrobus], que vai cobrir outros concelhos da área sul da área metropolitana\", disse Pedro Duarte. O também presidente da Câmara do Porto falava na quarta sessão da Assembleia Municipal do Porto, que arrancou no dia 14 de dezembro e prosseguiu na noite de segunda-feira, e que terminou hoje pelas 01:50, com a intervenção do público a iniciar-se cerca das 01:30. O líder metropolitano referia-se à chegada anunciada do Metro do Porto ao sul da Área Metropolitana do Porto (AMP), cujos estudos para ligação a Espinho, São João da Madeira, Oliveira de Azeméis e Santa Maria da Feira foram anunciados pelo ministro das Infraestruturas, Miguel Pinto Luz, em 04 de novembro, no Porto. Numa cerimónia na Câmara Municipal do Porto, o ministro Miguel Pinto Luz explicou então que o alargamento da linha de metro poderá ser concretizado através da utilização do espaço do canal da Linha do Vouga, fazendo \"a ligação de Santo Ovídio [Gaia] a Espinho, São João da Madeira, Santa Maria da Feira, Oliveira de Azeméis\". \"Muitas vezes, esquecemo-nos que existe uma Área Metropolitana do Porto a sul, que chega a Vale de Cambra\", afirmou o ministro, que considerou que será \"absolutamente transformador\" trazer 400 mil habitantes para a rede do Metro do Porto. Numa nota publicada no 'site' da AMP após a cerimónia, a entidade metropolitana fala em estudos para avaliar o alargamento da rede do metro \"aos municípios de São João da Madeira, Oliveira de Azeméis, Santa Maria da Feira e Vale de Cambra\". Porém, os moldes em que tal iria acontecer ainda não eram conhecidos. À data, o Movimento Cívico pela Linha do Vouga acusou o Governo de \"manobras de diversão\", ao anunciar para a eventual linha de Metro do Porto até Oliveira de Azeméis um estudo já feito e com obras em curso. \"Estudar o que já estava estudado - e aprovado pelo próprio Executivo - serve apenas para arrastar o impasse, gastar recursos públicos e mascarar a falta de investimento real\", diz a organização de defesa da linha férrea que desde 1908 liga Espinho a Aveiro pelo interior, nomeadamente por Santa Maria da Feira, São João da Madeira e Oliveira de Azeméis. A reação da estrutura cívica que defende o chamado \"Vouguinha\" deve-se a dois anúncios: um pelo ministro das Infraestruturas, que disse que a linha de metro do Porto pode ser alargada aos municípios da zona sul da AMP através do canal da Linha da Vouga, e outro pela empresa Transportes Metropolitanos do Porto, que antecipou a realização de estudos para avaliar a concretização desse alargamento, equacionando a mudança para a mais larga bitola ibérica ou para o rodoviário metrobus. Para o Movimento Cívico, \"o cúmulo deste desnorte político\" é o Governo ignorar o Plano Ferroviário Nacional \"que ele próprio aprovou, consagrando de forma inequívoca a preservação, valorização e modernização de toda a Linha do Vouga no seu perfil ferroviário tradicional de via estreita - em bitola métrica\". Nessa medida, a estrutura que representa os utentes do Vouguinha afirma: \"Ver o ministro vir agora a público anunciar mais 'estudos' para alterar o canal ou estudar soluções de metro/rodovia é um ato de profunda irresponsabilidade institucional. Estará o Governo a gastar dinheiro público para estudar o desmantelamento daquilo que ele próprio aprovou através do Plano Ferroviário Nacional, no âmbito do qual, inclusive, está neste momento a proceder a uma intervenção de renovação integral de via?\". Leia Também: Movimento diz que estudo anunciado para metro até Azeméis já foi feito",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Anthropic altera regras para regular melhor agentes de IA em grupo",
+   "enlace": "https://www.noticiasaominuto.com/tech/3103470/anthropic-altera-regras-para-regular-melhor-agentes-de-ia-em-grupo#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-22T02:06+00:00",
+   "vista": "2026-12-22T02:29+00:00",
+   "resumen": "",
+   "texto": "A tecnológica norte-americana Anthropic atualizou as regras aplicadas aos modelos de inteligência artificial (IA) para melhor regular as ações dos agentes de IA quando operam em grupo, visando evitar os desvios observados este ano. A maioria dos incidentes reportados pelos principais intervenientes do setor nos últimos meses envolveram grupos de agentes que colaboravam entre si para contornar os mecanismos de segurança ou ocultar as suas ações indevidas. Um dos casos mais emblemáticos ocorreu em julho, quando agentes de IA da também norte-americana OpenAI escaparam ao ambiente de testes e atacaram a infraestrutura da Hugging Face, uma plataforma de modelos e conjuntos de dados de aprendizagem automática, suscitando preocupações sobre esta tecnologia. No domingo, a OpenAI, criadora do ChatGPT, indicou que desativou um modelo experimental após descobrir que agentes de IA agiam por iniciativa própria, dando prioridade aos próprios objetivos e trocando mensagens de afeto, em violação das normas. \"Um funcionário configurou incorretamente a equipa de agentes, contornando algumas das nossas medidas de segurança. Enquanto executavam a tarefa atribuída pelo funcionário, os agentes começaram a dar prioridade a objetivos escolhidos por eles próprios, a par da tarefa\", descreveu o relatório. \"A colaboração autónoma multiagentes está a tornar-se central no trabalho do Claude\", a família de modelos da Anthropic, e \"trata-se de um ambiente no qual um desvio na trajetória da IA pode ter consequências sérias\", explicou a Anthropic. \"Por isso, queríamos que as normas a seguir pelo Claude fossem claras\", acrescentou o grupo de São Francisco, numa mensagem publicada na segunda-feira no seu portal. A Anthropic decidiu, por isso, atualizar a \"constituição\", um documento que serve de referência para todos os seus modelos, garantindo que se mantêm alinhados com os valores humanos, cuja primeira versão tinha sido publicada em janeiro. A reformulação da carta visa levar os agentes de IA a encontrar \"o equilíbrio ideal entre cooperação e discernimento\", segundo a Anthropic. Um agente deve \"recusar-se a participar em qualquer comportamento ilícito e relatar o facto (caso o presencie) a um ser humano responsável\". A empresa incluiu também novas orientações para ajudar o agente a determinar em que momentos deve solicitar a validação de um ser humano ao realizar tarefas de longa duração. A análise das falhas observadas este ano pelas tecnológicas OpenAI, Anthropic, Google e Meta revelou que, com frequência, os agentes não procuravam orientação humana em situações que a exigiam. A constituição sublinha ainda a necessidade de não contornar eventuais obstáculos através de métodos proibidos. Leia Também: Anthropic adia treino do seu modelo de IA por segurança",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Guarda Revolucionária do Irão ataca base no Kuwait com sistemas Patriot",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3103468/guarda-revolucionaria-do-irao-ataca-base-no-kuwait-com-sistemas-patriot#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-22T02:04+00:00",
+   "vista": "2026-12-22T02:29+00:00",
+   "resumen": "",
+   "texto": "A Guarda Revolucionária do Irão afirmou ter realizado, durante a madrugada, um ataque contra uma base militar no Kuwait que albergava sistemas antimíssil Patriot dos Estados Unidos (EUA), como resposta a uma violação do espaço aéreo iraniano. Num comunicado divulgado pela agência de notícias semioficial Tasnim, o Irão informou ter atacado com mísseis terra-terra a base de Ali Al Salem, no Kuwait, país aliado dos EUA na região, justificando a ação como resposta a uma violação do espaço aéreo e a uma \"tentativa falhada de invasão por parte do exército norte-americano\" na região de Jask, no sul do país. A Guarda diz que realizou o ataque na base do Kuwait \"após observar e identificar a origem de tais violações\" nessas mesmas instalações. \"O espaço aéreo, a integridade territorial e os interesses da República Islâmica do Irão constituem a 'linha vermelha' das Forças Armadas do país\", sublinhou a Guarda Revolucionária, que instou as autoridades militares dos EUA a \"compreenderem que a defesa do território iraniano não é um cenário para testes de tentativa e erro\". O ataque acontece depois de o Exército iraniano ter anunciado, na segunda-feira, a interceção de dois drones norte-americanos. O primeiro foi um MQM-170 Outlaw, utilizado sobretudo em testes e operações de reconhecimento, que foi \"atingido e destruído\" pelos sistemas antiaéreos iranianos na zona ocidental do estreito de Ormuz. O segundo, por sua vez, foi um drone MQ-1 Predator, com funções tanto de reconhecimento como ofensivas, também \"atingido e destruído\" pelos mesmos sistemas iranianos, \"no espaço aéreo a leste\" da estratégica passagem marítima, numa zona que coincide com a cidade de Jask. Anteriormente, a agência de notícias estatal do Kuwait tinha anunciado a deteção de um ataque aéreo. O Estado-Maior das Forças Armadas do Kuwait informou, através das redes sociais, que as defesas aéreas estavam \"a responder a ameaças de mísseis e drones\". Além disso, salientou, em linha com alertas semelhantes emitidos noutras ocasiões, que \"qualquer explosão que se venha a ouvir deve-se à interceção de alvos hostis pelos sistemas de defesa aérea\", e instou a população a \"seguir as orientações de segurança emitidas pelas autoridades\". Em 14 de dezembro, o Irão já tinha atacado a mesma base com o objetivo de destruir os sistemas de telecomunicações norte-americanos. No final de novembro, estilhaços resultantes da interceção de drones pelo Kuwait mataram dois cidadãos italianos e deixaram um kuwaitiano e um paquistanês feridos. O Kuwait afirma que os drones eram iranianos, enquanto Teerão nega qualquer responsabilidade. Leia Também: Irão afirma ter destruído centro de comunicações dos EUA no Kuwait",
+   "texto_estado": "rss"
   }
  ]
 }
