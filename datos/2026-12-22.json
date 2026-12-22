@@ -955,6 +955,327 @@
     }
    },
    "noticias_nuevas": 11
+  },
+  {
+   "hora": "2026-12-22T03:27+00:00",
+   "por_fuente": {
+    "Europa Press": 0,
+    "RTP": 0,
+    "Diário de Notícias": 0,
+    "BBC": 0,
+    "Al Jazeera": 2,
+    "DW": 0,
+    "NPR": 0,
+    "Euronews": 0,
+    "Politico Europe": 3,
+    "France 24": 0,
+    "EUobserver": 0,
+    "RTVE": 1,
+    "elDiario.es": 0,
+    "20minutos": 0,
+    "El Confidencial": 1,
+    "The Objective": 0,
+    "SIC Notícias": 0,
+    "CNN Portugal": 0,
+    "Notícias ao Minuto": 1,
+    "Renascença": 0,
+    "Canarias Ahora": 0,
+    "RTVC": 0,
+    "Diario de Avisos": 9,
+    "Canarias7": 0,
+    "La Provincia": 0,
+    "El Día": 0,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "Europa Press",
+     "error": "HTTPError: 403 Client Error: Forbidden!!! for url: https://www.europapress.es/rss/rss.aspx"
+    },
+    {
+     "fuente": "RTP",
+     "error": "ValueError: no se encontraron noticias en la portada"
+    },
+    {
+     "fuente": "Diário de Notícias",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.dn.pt/"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 37,
+     "repetidas": 35,
+     "antiguas": 2,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T01:35+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 23,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T02:33+00:00"
+    },
+    "DW": {
+     "leidas": 134,
+     "repetidas": 23,
+     "antiguas": 111,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T23:49+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T22:29+00:00"
+    },
+    "Euronews": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T22:07+00:00"
+    },
+    "Politico Europe": {
+     "leidas": 10,
+     "repetidas": 7,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T03:00+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T02:16+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 9,
+     "antiguas": 11,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T19:00+00:00"
+    },
+    "RTVE": {
+     "leidas": 60,
+     "repetidas": 41,
+     "antiguas": 15,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 113,
+     "repetidas": 95,
+     "antiguas": 18,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T21:56+00:00"
+    },
+    "20minutos": {
+     "leidas": 194,
+     "repetidas": 168,
+     "antiguas": 25,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T22:45+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 15,
+     "repetidas": 9,
+     "antiguas": 5,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T03:00+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T22:54+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T23:58+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T00:03+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 589,
+     "antiguas": 110,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T03:05+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 25,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 90,
+     "repetidas": 49,
+     "antiguas": 41,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T21:09+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 36,
+     "antiguas": 15,
+     "descartadas": 0,
+     "no_noticias": 9,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Diario de Avisos": {
+     "leidas": 20,
+     "repetidas": 11,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T00:09+00:00"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 97,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T23:06+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T00:26+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T00:28+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 60,
+     "repetidas": 14,
+     "antiguas": 46,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 50,
+     "repetidas": 16,
+     "antiguas": 33,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 3,
+     "antiguas": 17,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T18:21+00:00"
+    }
+   },
+   "noticias_nuevas": 17
   }
  ],
  "noticias": [
@@ -1893,6 +2214,210 @@
    "resumen": "",
    "texto": "A Guarda Revolucionária do Irão afirmou ter realizado, durante a madrugada, um ataque contra uma base militar no Kuwait que albergava sistemas antimíssil Patriot dos Estados Unidos (EUA), como resposta a uma violação do espaço aéreo iraniano. Num comunicado divulgado pela agência de notícias semioficial Tasnim, o Irão informou ter atacado com mísseis terra-terra a base de Ali Al Salem, no Kuwait, país aliado dos EUA na região, justificando a ação como resposta a uma violação do espaço aéreo e a uma \"tentativa falhada de invasão por parte do exército norte-americano\" na região de Jask, no sul do país. A Guarda diz que realizou o ataque na base do Kuwait \"após observar e identificar a origem de tais violações\" nessas mesmas instalações. \"O espaço aéreo, a integridade territorial e os interesses da República Islâmica do Irão constituem a 'linha vermelha' das Forças Armadas do país\", sublinhou a Guarda Revolucionária, que instou as autoridades militares dos EUA a \"compreenderem que a defesa do território iraniano não é um cenário para testes de tentativa e erro\". O ataque acontece depois de o Exército iraniano ter anunciado, na segunda-feira, a interceção de dois drones norte-americanos. O primeiro foi um MQM-170 Outlaw, utilizado sobretudo em testes e operações de reconhecimento, que foi \"atingido e destruído\" pelos sistemas antiaéreos iranianos na zona ocidental do estreito de Ormuz. O segundo, por sua vez, foi um drone MQ-1 Predator, com funções tanto de reconhecimento como ofensivas, também \"atingido e destruído\" pelos mesmos sistemas iranianos, \"no espaço aéreo a leste\" da estratégica passagem marítima, numa zona que coincide com a cidade de Jask. Anteriormente, a agência de notícias estatal do Kuwait tinha anunciado a deteção de um ataque aéreo. O Estado-Maior das Forças Armadas do Kuwait informou, através das redes sociais, que as defesas aéreas estavam \"a responder a ameaças de mísseis e drones\". Além disso, salientou, em linha com alertas semelhantes emitidos noutras ocasiões, que \"qualquer explosão que se venha a ouvir deve-se à interceção de alvos hostis pelos sistemas de defesa aérea\", e instou a população a \"seguir as orientações de segurança emitidas pelas autoridades\". Em 14 de dezembro, o Irão já tinha atacado a mesma base com o objetivo de destruir os sistemas de telecomunicações norte-americanos. No final de novembro, estilhaços resultantes da interceção de drones pelo Kuwait mataram dois cidadãos italianos e deixaram um kuwaitiano e um paquistanês feridos. O Kuwait afirma que os drones eram iranianos, enquanto Teerão nega qualquer responsabilidade. Leia Também: Irão afirma ter destruído centro de comunicações dos EUA no Kuwait",
    "texto_estado": "rss"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "SpaceX catches Starship booster, part one of double catch",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss",
+   "publicada": "2026-12-22T02:33+00:00",
+   "vista": "2026-12-22T03:27+00:00",
+   "resumen": "SpaceX has successfully caught its Super Heavy booster during Starship’s 16th test flight.",
+   "texto": "SpaceX catches Starship booster, part one of double catch\nNewsFeed\nSpaceX catches Starship booster, part one of double catch\nSpaceX has successfully caught its Super Heavy booster during Starship’s 16th test flight, ticking off phase one in its historic attempt at a double catch. It will try to catch the upper stage when it returns after 22 hours in orbit.\nPublished On 22 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Eisenkot leaves for first meeting with President Trump",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump?traffic_source=rss",
+   "publicada": "2026-12-22T02:26+00:00",
+   "vista": "2026-12-22T03:27+00:00",
+   "resumen": "Israeli Prime Minister Gadi Eisenkot praised US President Donald Trump before departing for their first meeting.",
+   "texto": "Eisenkot leaves for first meeting with President Trump\nNewsFeed\nEisenkot leaves for first meeting with President Trump\nIsraeli Prime Minister Gadi Eisenkot praised US President Donald Trump before departing for their first meeting since he took office on December 10. Eisenkot described Trump as ‘the State of Israel’s greatest friend’.\nPublished On 22 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "Politico Europe",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "My not-so-fun, not entirely practical guide for surviving wartime Ukraine",
+   "enlace": "https://www.politico.eu/article/ukraine-war-survival-guide-kyiv-journalist/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "publicada": "2026-12-22T03:00+00:00",
+   "vista": "2026-12-22T03:27+00:00",
+   "resumen": "Power cuts, missile alerts and 14 flights of stairs: Welcome to my daily routine.",
+   "texto": "My not-so-fun,\nnot entirely practical guide\nfor surviving wartime Ukraine\nPower cuts, missile alerts and 14 flights of stairs: \nWelcome to my daily routine.\n      By VERONIKA MELKOZEROVA\nin Kyiv, \n      with illustrations by\nLARS LEETARU for POLITICO\n    \nChoose your Kyiv color palette and start scrolling.\n88:88A.M.06:30A.M.\nI grab my phone to check the city’s power outage schedule. Sometimes it tells the truth, but frequently it lies, and the power in my house switches off and on every few minutes.\nHalf-empty water pipes sing whale songs in my walls, leaving me wondering how much longer my old building can withstand the city-imposed rolling power outages put in place in response to Russia’s relentless campaign of bombing our water and electricity supplies.\nWe are lucky, though. People living in frontline cities like Kherson, Kramatorsk and Sloviansk have it even harder. Their outages are longer. Sometimes they are forced to cook outside.\nRussian officials know we have fewer interceptors to shoot down their missiles and drones. They can see how some of our allies are getting wobbly. They hope they can finally bomb us into submission.\nAnd so, once again, every Ukrainian civilian has no choice but to endure, coming up with wild survival routines so we can stay fed, clean, safe — or as safe as possible — and able to keep working.\nWhen Russia bombarded the power plants that provide our heating in the middle of last January, we had to learn how to survive in dark, freezing-cold apartments. This year, our energy grid is already suffering. Russia is also bombing our gas and water supplies — and bridges too, making it harder for us to function.\n88:88A.M.07:10A.M.\nGeopolitics aside, my dog Hans still needs to pee every morning, so I pull myself together and climb down 14 floors to walk him, hoping the electricity will be on by the time I return.\nI am not always so lucky. Some days, I have to do this 14-floor cardio workout, up and down, multiple times. It’s easier with Hans than with the 12-liter water bottles I sometimes have to carry up the same route. Even when there is power, using an elevator is as much a gamble as a luxury. Every day someone gets stuck, forced to wait for hours for extraction.\n88:88A.M.08:00A.M.\nMy morning shower has gotten fancier during power outages — no longer just a bowl of heated water. This year, I bought an electric pump connected to a showerhead. You put one end in a bowl of warm water and use the other to wash yourself.\nIt uses a lithium battery, so I sometimes wonder if one day I’ll get a shock. Twice as bracing!\n88:88A.M.08:30A.M.\nWhen the power is out, breakfast is continental. My house uses electricity for everything, so if I want to cook, I need to use a portable gas stove intended for long hiking trips in the mountains.\nFor safety reasons, I use small gas containers. A neighbor blew up his apartment last year because he had bought a big one. After that, I bought a fire extinguisher.\n88:88A.M.09:00A.M.\nAlready winded, I get to work. I no longer mind working from home most days. Moscow’s attacks on three of Kyiv’s seven bridges have collapsed the city’s transport network. It used to take my husband 45 minutes to get to work. Now it takes him three, sometimes even four, hours.\nBut even if you don’t have to navigate around a damaged bridge, frequent missile and drone alerts stop the metro lines spanning the river. Sometimes people just cross a damaged bridge on foot. The government has promised to build pontoon crossings.\nWith so many ways to cross a river, some Ukrainians have taken to making memes featuring a popular comedian crossing the open water on an inflatable banana.\nMeanwhile, with the power out, I am using a power bank and a USB cable with a voltage booster to power my wi-fi router. These days, to get online, you need an internet provider to come and hook you up with a cable to a generator-powered internet connection.\n88:88P.M.01:00P.M.\nWhen my colleagues in Brussels and elsewhere are having lunch, I finally get power back. I have only about three hours of electricity during which I have to eat, load the washing machine and charge all the lamps, power banks and phones. If I have time, I wash my hair. You never know when the next opportunity will come.\nBefore I turn anything on, I check my adjustable voltage protectors, which are now attached to every important device in my house. I once had to pay to repair my television after a power surge fried it.\nWhen the power stays on longer than I expect, it makes me uncomfortable. I can’t help but think it means Russia will soon launch another missile attack, taking us back off the grid.\n88:88P.M.03:00P.M.\nTime to go shopping. Since Russia began bombing our malls and food storage facilities, a run to the store comes with a hint of the post-apocalyptic, like a looting spree but with a credit card.\nWe are allowed to try our luck at the store when the drones are coming, but when a missile alert sounds, staff will throw you out, whether or not you have managed to fill up your cart.\nWhen businesses get destroyed or damaged — a near-weekly occurrence — goods can suddenly disappear. On the bright side, when something reappears on the shelves, like my favorite brand of hummus or Coca-Cola — a drink my granny loves — it is a moment to celebrate. It means a business was able to get back on its feet.\nSometimes, you can find goods that are partially burned and sold at a discount. When you buy them, you know you are helping the businesses survive.\n88:88P.M.05:30P.M.\nWhen I finish work, I take Hans on another walk. He isn’t always happy about this because he is scared by the sirens and drone attacks. So being out is now stressful for us both. The city only just started to erect concrete barriers to give people a place to hide in case of a nearby attack. But so far, our street hasn’t received one.\nOn the way out, I meet neighbors crowding near the elevators, trying to decide whether to test their luck. People with impaired mobility or with kids sometimes wait for hours, asking in our building’s group chat whether the lights are back on so they can head out.\nI feel privileged because I can still walk up and down the stairs, persuading myself that it can help me lose some weight. Hans is not that enthusiastic.\n88:88P.M.07:00P.M.\nIt is time for real exercise. Three times a week, I go to Pilates and weight-training sessions with a group of strong middle-aged Ukrainian women. They come whatever the weather, during power cuts, even risking drone attacks. “Now, girls, breathe and squeeze your glutes in a low squat,” our trainer Maria tells us.\nJust then, Ukrainian air defense shoots down a killer drone not far from the windows of our gym. Glutes squeeze automatically. After training, we compare notes on who had the most hours of electricity that day and complain that this is, in fact, not a normal way to live. “I think we keep coming because this is the only way to stay sane,” my weight trainer Svitlana says. “It is also cheaper than therapy.”\n88:88P.M.08:00P.M.\nWhile walking home through the dark streets, I talk to my granny on the phone. Lighting is limited because of the outages. The highways are rivers of headlights. Smaller streets and courtyards are in total darkness, pierced only by flashlights.\nLike all of us, she keeps hearing about negotiations. The U.S. keeps assuring us Vladimir Putin wants to end the war.\n“Nika, tell me, how long?” my granny asks. “How much longer do I have to spend my last years of life like this? You should know, as a journalist.”\nThe truth is that nobody knows. And so while people like my granny keep living through the war, or simply dying, Russia doesn’t get punished. It gets a seat at the table, where it demands a say in deciding the security architecture for all of Europe.\n“I think it will end when either Ukraine or Russia falls,” I tell her. “And whoever lasts a bit longer will win this in the end.”\n88:88P.M.10:00P.M.\nGetting ready for the night usually means making two beds: one in the bedroom and one on the floor of a corridor, in case of a missile or drone attack.\nHans loves when we sleep in the hall. He feels safest next to the double wall. The dog knows how to keep safe better than we do, so we always listen to his signals.\n\t\n\t\t\t\n\t\t\tDecember 22, 2026\t\t\n\t\n\t\t\t\n\t\t\t4:00 am CET\t\t\n\t\n\t\n\t\t\t\tAdvertisement",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Politico Europe",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "This tiny country is pushing for global nicotine control",
+   "enlace": "https://www.politico.eu/article/palau-global-nicotine-control/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "publicada": "2026-12-21T17:22+00:00",
+   "vista": "2026-12-22T03:27+00:00",
+   "resumen": "Palau has triggered a review of the World Health Organization's classification of nicotine after an \"explosion\" in the number of teens vaping in the country.",
+   "texto": "A tiny island nation is leading the charge for stronger global nicotine controls after almost half of its 13- to 15-year-olds started vaping. The Pacific island of Palau, which has a population of 17,000 people, asked the United Nations to review whether nicotine induces “a state of dependence,” impacts mood or behavior and is likely to be abused — and should therefore be subject to stricter regulations globally. If the World Health Organization finds that nicotine meets these thresholds, it could have implications for rules governing nicotine products, including their manufacture, trade and use. The European Commission is currently fine-tuning EU rules on tobacco and nicotine products and their advertising in draft legislation expected to land early in 2027. Global nicotine controls could restrict the production and sale of vapes and nicotine pouches in Europe. But that would only happen if two-thirds of the 53 members of the U.N. narcotics commission — which includes major tobacco producers — agreed to a new classification for nicotine, categorizing it as a controlled substance. Alcohol, for example, has not been classified in this way. Palau’s President Surangel S. Whipps Jr. triggered the review after the arrival of vapes resulted in an “explosion” of use among young people without fully knowing the risks, he said. The country then banned the devices. Whipps Jr. told POLITICO that countries needed a comprehensive analysis of the evidence on nicotine to help inform regulation and protect children from harm and addiction. “We want to help those that are addicted. We want to help make sure that regulatory gap is bridged,” Whipps Jr. said. “We need to think more upstream,” Palau’s First Lady Valerie Whipps added, calling nicotine “the root of the dependence.” The tobacco industry has argued its nicotine products are less harmful than cigarettes and provide a way to help smokers quit. Tobacco Europe declined to comment. But one industry representative, granted anonymity to provide background on the sensitive topic, raised concerns that classifying nicotine as a controlled substance would restrict the sale of smoke-free products that are used to curb cigarette use. The benefits of using nicotine products over tobacco smoking weren’t adequately represented in Palau’s argument, the industry representative argued, adding that classifying it would also open the door to bans, which spur illegal markets and unregulated products. The latest science The WHO already recognizes nicotine as a “highly potent addictive compound” with risk of dependence, intoxication and withdrawal, along with more than a dozen types of chemicals listed as causing disease from addiction. But not all chemicals on that list are controlled substances and listed under the 1971 Convention on Psychotropic Substances. Surangel S. Whipps Jr. speaks at a press conference in Koror, Palau on Aug. 30, 2026. | Saeed Khan/AFP via Getty Images Chemicals that are scheduled — officially listed so that governments can track, restrict, or ban their manufacture, trade, or use — are classified from I to IV, with I having the greatest risk to health and no therapeutic value. These include synthetic and natural psychedelics (such as LSD and DMT) and amphetamines. Schedule IV chemicals face lighter controls and include barbiturates (such as phenobarbital), benzodiazepines and weaker stimulants (such as modafinil). Palau has now kick-started a review of nicotine under the 1971 convention. While 1.2 billion people worldwide use tobacco, nicotine has never been under international drug controls, and the expert committee has never conducted a critical review of it, Palau said in its explanation for triggering the review . The WHO’s Expert Committee on Drug Dependence will review it in 2027. If the committee finds the convention’s conditions are met, the WHO director-general will pass on the assessment and recommendations to the U.N. Commission on Narcotic Drugs. Two-thirds of the U.N. commission members must back the recommendations for nicotine to be scheduled. The WHO committee can advise that nicotine be classified under one of the four categories depending on its public health risk and “therapeutic usefulness.” Classifications carry control measures on the manufacturing, trade, distribution and use of the substance. Depending on the classification, these can include limiting use to scientific and medical purposes, licenses and authorizations, and control and inspections. Balancing benefits and risks Palau says a comprehensive review of the evidence would give countries the information they need to act. “Having that scientific review and an objective review then helps guide that policy,” Whipps Jr. said. But to Robert West, professor emeritus of health psychology at University College London, scheduling nicotine would be disproportionate and potentially do more harm than good. Because the Convention on Narcotic Drugs applies to substances and not to plant material, “scheduling would paradoxically restrict nicotine products while leaving cigarettes on open sale,” West said. “Scheduling would therefore protect cigarette sales and most likely cost lives.” Concerns about young people’s use of nicotine products “are better addressed through proportionate regulation under the WHO’s Framework Convention on Tobacco Control and through national laws, such as age-of-sale limits, marketing and flavour restrictions, nicotine strength limits and controls on disposable products, rather than through international prohibition,” West added in a written response. Evidence-driven policy Meanwhile, the industry representative also pointed to a 1996 review by the WHO Expert Committee on Drug Dependence on nicotine, which didn’t recommend it be scheduled. This was not a deep-dive critical review — as Palau has requested — but an examination of low-dose therapeutic preparations like nicotine patches and chewing gum. It found that while nicotine was a dependence-producing substance, patches and gum didn’t reach the threshold required to produce the “psychotropic effect” the convention covers. The World Health Organisation headquarters in Geneva, Switzerland on Dec. 7, 2021. | Fabrice Coffrini/AFP via Getty Images It did note that “in the future, new therapeutic nicotine-replacement preparations may enable the user’s blood concentration of nicotine to reach a level high enough to produce such psychotropic effects.” A critical review wasn’t recommended unless new information became available. While the industry says there is no new information to work with, Palau says the increased potency of new nicotine products and evidence of harm cross this line. A commentary on the scope of the convention stipulated that it didn’t cover tobacco, as “although it is capable of producing a ‘state of dependence,’ it is not capable of producing the central nervous system stimulation (or depression) resulting in any of the disturbances mentioned.” Palau says it won’t prejudge the outcome of the U.N. review, but regardless of whether nicotine is scheduled or not, the evidence from the review can help guide nicotine control in other countries. “Having nicotine reviewed would actually give more evidence to see if it should be under the same international rules that apply to comparable substances with addiction and the dangers,” Paula’s First Lady Whipps said. Ultimately, it would ensure nicotine policy is evidence-driven, Whipps Jr. added.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Politico Europe",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Chinese job recruiters seek Brussels insiders — but the mission may be espionage",
+   "enlace": "https://www.politico.eu/article/china-job-recruiters-seek-brussels-insiders-the-mission-may-be-espionage/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "publicada": "2026-12-21T16:00+00:00",
+   "vista": "2026-12-22T03:27+00:00",
+   "resumen": "Western security services have warned about Chinese intelligence services making contact through social media and professional networking platforms.",
+   "texto": "BRUSSELS — The message usually arrives via LinkedIn or WhatsApp, from someone who says they work for a Chinese consultancy and is interested in your professional services. The proposition is appealing enough: a few hundred euros, sometimes considerably more, for writing assignments on subjects you already know inside and out. For those making a living navigating the intricacies of European policymaking, it could be a reasonable way to earn some extra income. But security experts warn the offer may not be — or may be more than — what it seems. Multiple Western security agencies have warned about such approaches. They say it bears the hallmarks of a broader Chinese intelligence-gathering strategy that favors volume over exclusivity. Rather than painstakingly cultivating a handful of highly placed sources, the idea is to cast a wide-enough net to capture the countless fragments of information circulating among the people who inhabit the corridors of European power. POLITICO spoke to four people who’ve had exchanges like the ones described, including one of its own journalists. All were granted anonymity to protect their online security. The recruiters, who say they are based in Hong Kong or Singapore, were interested in everything from the nuances of EU-China relations to the medical devices industry. What was the going rate offered to the POLITICO journalist? Between $150 and $1,000 for an article delivered directly to the consultant. Others were offered up to $3,000. Belgium’s Security Services warned last year that “a widely used and well-established” Chinese intelligence services technique is to make contact through social media and professional networking platforms like LinkedIn. According to the intelligence agency, several journalists in the EU bubble have been approached this way. “Chinese intelligence officers pose as consultants or headhunters on these platforms in order to make contact with people in Belgium who have direct or indirect access to sensitive information,” a VSSE report said. “The covers used include both fake and real companies, universities or think tanks.” POLITICO was unable to verify whether the recruiters approaching the four Brussels insiders have links to Chinese intelligence. The Mission of China to the EU did not respond to a request for comment. Still, the value of such an operation would lie less in the quality of any one source than in the sheer volume of information collected. By approaching thousands of people through professional networking sites and offering paid consultancy work, intelligence operatives can gather seemingly innocuous fragments of information that, pieced together, offer a detailed picture of how political and economic decisions are made in the West. “They basically do carpet bombing to try and to see who will get into the net and who will stay and who can be cultivated later on,” said Ivana Karaskova, China projects lead at the Prague-based Association for International Affairs. Jensen Huang testifies before the Senate Banking Committee on Capitol Hill in Washington on Dec. 3, 2026. | Kent Nishimura/AFP via Getty Images The most recent approaches come at a delicate time for the EU-China relationship: Brussels and Beijing are locked in high-stakes trade talks to resolve long-running commercial disputes. A request for more information about the medical devices industry came soon after EU officials flew to China to try to promote better access for European medical device makers. The revelations also come amid heightened concerns about Chinese intelligence-gathering tactics following the scandal involving Nvidia chief Jensen Huang. His affair with a woman some U.S. officials allege was working for Chinese intelligence services would be the kind of extremely high-value target sought in so-called honeytrap operations. While the methods differ, both illustrate how intelligence operatives can exploit seemingly ordinary human interactions to obtain vital information. In another recent exchange seen by POLITICO, a recruiter made clear that publicly available information was of little interest. They wanted to know whether France, Germany or other European countries were considering deploying troops in response to the conflict with Iran. “Need real discussions in the government about it, don’t need open source analysis or speculation,” the recruiter wrote to the targeted candidate. Other topics of interest included EU and U.S. foreign policy, tariffs and technological competition. The recruiter wanted people with contacts inside institutions who could provide insights into what officials were discussing, their assessments and their real intentions. “The expert doesn’t only understand the topic, but also have [sic] access and contacts to help them get advantage in terms of information,” the recruiter wrote via WhatsApp. In June, the Five Eyes intelligence alliance warned that Chinese military intelligence services were using fake consultancies to recruit not just government and military personnel, but also journalists, academics and policy experts — people who may not have access to state secrets themselves but move in circles where sensitive information circulates. Karaskova says she was also targeted directly on more than one occasion, including as recently as Nov. 2, when a Czech contact reached out to her on behalf of a consultancy and asked about a recent EU-China report submitted to the European Parliament’s Committee on Foreign Affairs. The contact wanted to know whether it was evidence that the EU strategy toward China was “converging with that of the United States” in a sign of increased transatlantic coordination. “These are very specific questions, which go well beyond a person who just read a report or drafted a report,” Karaskova said. “It’s really about what kind of behind the scenes cooperation there is with a third actor in the United States.” In one WhatsApp message, a person identifying himself as Shawn Drew Koh, a research associate at Singapore Horizon Strategic Consulting, said the firm was managing several Europe-focused projects and looking to recruit experts with “profound expertise and unique insights.” POLITICO could not locate anyone online with that name and job title, despite subsequent attempts. Robust network The purported consultancy offered a flexible “one-task-one-pay model,” with payments ranging from $600 to $3,000 per report, depending on clients’ requirements. The message did not identify those clients, saying only that the firm had established partnerships with international consultancies and undertook outsourced research projects for them. The recruitment efforts have also extended to vaguely worded job advertisements. One such ad, posted by a firm calling itself West-Eastern Consulting, sought a “Freelance Geopolitical Advisor.” A man looks at his phone by an image of the Chinese flag on the side of a building in Beijing on Oct. 23, 2017. | Greg Baker/AFP via Getty Images “We are seeking highly connected freelance Geopolitical Advisors with a robust, active network within European institutions and key member state political ecosystems,” the advertisement reads. The firm appeared particularly interested in policymakers in an applicant’s Rolodex, describing the position as a “senior advisory role ideal for former officials, diplomats, policy experts, or senior strategists who maintain a powerful network and wish to leverage it.” A lobbyist, one of the four people POLITICO spoke with , said he had searched Singapore’s corporate registry for West-Eastern Consulting, but found no trace of the company. When questioned, the recruiter blamed an administrative delay, explaining that the firm was still in the process of being registered. Curious, the lobbyist asked someone he knew in Singapore to pay the company a visit. At the address the recruiter supplied stood an empty office building. There was no sign of West-Eastern Consulting. For those on the receiving end of such offers, Karaskova had a word of caution — before being flattered by the approach, consider what could make you interesting to the recruiter. “Why do these people contact you in the first place?” Karaskova said targets should ask themselves. Don’t “get into the trap of letting your ego or desire for being congratulated as an insider get into sharing this kind of sensitive information.” Eliza Gkritsi contributed to this report .",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "RTVE",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "El tiempo hoy 22 de diciembre: toda España, salvo Canarias, en aviso por lluvia, viento, nieve y temporal marítimo",
+   "enlace": "https://www.rtve.es/noticias/20261222/tiempo-hoy-espana-22-diciembre/17369543.shtml",
+   "publicada": "2026-12-22T03:00+00:00",
+   "vista": "2026-12-22T03:27+00:00",
+   "resumen": "",
+   "texto": "El tiempo hoy 22 de diciembre: toda España, salvo Canarias, en aviso por lluvia, viento, nieve y temporal marítimo\n- Andalucía, Aragón, Cataluña y Baleares, además de Melilla, están bajo aviso naranja de la Aemet\n- Consulta el tiempo y toda la información meteorológica en RTVE.es\nEl paso de un frente y la formación de una borrasca en el Mediterráneo dejarán este martes una situación de inestabilidad en la Península y Baleares, según la previsión de la Agencia Estatal de Meteorología. Todas las comunidades, salvo las islas Canarias, están en aviso por lluvia, viento, nieve y temporal marítimo, cuatro de ellas en aviso naranja: Andalucía, Aragón, Cataluña y Baleares, además de Melilla.\nPredominarán los cielos nubosos o cubiertos y se esperan precipitaciones en la mayor parte del territorio, salvo en el extremo suroeste peninsular y en el oeste de la meseta norte. Serán en general de carácter débil y ocasional, a excepción del extremo norte, donde se prevén abundantes, persistentes y localmente fuertes. También serán más intensas en Baleares, con posibles chubascos localmente fuertes con tormenta y granizo. A lo largo del día tenderán en general a cesar, abriéndose claros en la mitad sur.\nNevará en entornos de montaña, con acumulados significativos en los del tercio norte peninsular, también probables en el centro. La cota se situará en 800-1.000 metros en el extremo nordeste, 1.000-1.200 metros en el resto de la mitad norte, centro y Baleares, y por encima de 1.500 m en el sureste. En Canarias, se esperan cielos nubosos con precipitaciones débiles en la vertiente norte e intervalos nubosos en el resto. Brumas y bancos de niebla matinales en los principales entornos de montaña que podrán ser persistentes en los del norte.\nMáximas en ascenso en el sur\nLas temperaturas máximas ascenderán en la mitad sur peninsular, con descensos en el Cantábrico, Ampurdán y Mallorca. Las mínimas también aumentarán en la mitad sur de la Península además de en la meseta Norte, con descensos en buena parte del tercio nordeste y en Baleares. Pocos cambios térmicos en el resto. Se darán heladas débiles en las montañas de la mitad norte y del sureste, moderadas en Pirineos.\nSoplará viento intenso del oeste y noroeste en la Península y Baleares, alcanzando intensidad fuerte con rachas muy fuertes en el Mediterráneo, interiores del tercio este, Cantábrico y montañas del centro y norte. Alisio con intervalos fuertes y posibles rachas muy fuertes en zonas expuestas de Canarias.\n*Sigue las últimas noticias sobre el tiempo y la previsión meteorológica en RTVE.es",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "El Confidencial",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "El pueblo de Salamanca donde aparecen estelas romanas en puertas, bodegas y jardines: su iglesia del siglo XV tiene varias en suelo, paredes y torre",
+   "enlace": "https://www.elconfidencial.com/espana/castilla-y-leon/2026-12-22/espadana-salamanca-estelas-romanas-iglesia-santa-ana_4483827/",
+   "publicada": "2026-12-22T03:00+00:00",
+   "vista": "2026-12-22T03:27+00:00",
+   "resumen": "Una de las piezas conserva una inscripción que permite reconstruir parte de la historia de una mujer llamada Nicotyche: falleció a los 17 años y su madre habría encargado la dedicatoria funeraria",
+   "texto": "En Espadaña , una pequeña localidad de la comarca de Vitigudino, algunas piedras guardan una historia mucho más antigua que las casas y construcciones entre las que hoy se encuentran. La iglesia de Santa Ana conserva varios fragmentos de estelas funerarias romanas integrados en sus muros , un testimonio de la presencia de población en este territorio hace cerca de dos mil años . No son piezas expuestas en una vitrina ni restos trasladados a un museo: forman parte de la propia arquitectura del templo . Los restos fueron estudiados por los investigadores Agustín Jiménez de Furundarena y Liborio Hernández Guerra en un trabajo dedicado a la epigrafía romana de Espadaña. En él documentaron cuatro fragmentos de lápidas funerarias empotrados en la fábrica de la iglesia . Están realizados en granito y presentan formas y motivos ornamentales característicos de este tipo de monumentos, aunque el paso del tiempo ha deteriorado buena parte de sus inscripciones . Su ubicación resulta especialmente llamativa: se encuentran concentrados en el ábside , en distintos puntos de sus paramentos. El pueblo de Salamanca que es Conjunto Histórico-Artístico: una villa que alberga las reliquias de Santa Teresa Sara CastellanosLa lápida de Nicotyche Una de las piezas conserva una inscripción que permite reconstruir parte de la historia de una mujer llamada Nicotyche . Según la lectura que recogieron los investigadores a partir de los trabajos anteriores de César Morán, falleció a los 17 años y su madre habría encargado la dedicatoria funeraria . El nombre, de origen griego, se ha interpretado como fortuna victoriosa . Aunque hoy el desgaste dificulta reconocer el texto completo, todavía pueden distinguirse las letras iniciales D M S, abreviatura de Dis Manibus Sacrum , una fórmula latina dedicada a los dioses Manes, vinculados al mundo de los difuntos. La procedencia de estos vestigios aporta otra pista sobre el pasado del municipio. Los especialistas relacionan las estelas con el entorno de El Humilladero , un yacimiento arqueológico situado cerca del actual casco urbano. Allí se han identificado restos de ocupación romana , entre ellos fragmentos de tejas y cerámicas . No hay pruebas concluyentes de que hubiese un asentamiento antiguo justo donde se levanta el templo, por lo que la hipótesis más probable es que las lápidas llegaran desde ese enclave cercano y fueran aprovechadas posteriormente como material de construcción. La sencilla ruta de senderismo de Castilla y León ideal para hacer en otoño: en un bello castañar junto a uno de los pueblos más bonitos de Salamanca Sara Castellanos Esta práctica, conocida como reutilización de materiales o spolia , fue habitual durante siglos: bloques y elementos de edificios anteriores se incorporaban a nuevas construcciones por su disponibilidad y utilidad. En Espadaña, aquellas piedras que en origen señalaban enterramientos terminaron integradas en una iglesia medieval . El resultado es una especie de archivo arqueológico a la vista , aunque algunas inscripciones apenas puedan leerse y otras hayan quedado parcialmente ocultas por reformas posteriores. La propia iglesia de Santa Ana también merece detenerse en ella. Su aspecto actual es fruto de varias etapas constructivas: conserva elementos de origen románico , mientras que la nave experimentó importantes transformaciones durante la Baja Edad Media y el siglo XVI. Entre sus atractivos destaca la armadura mudéjar octogonal que cubre el presbiterio , fechada en torno a la segunda mitad del Quinientos y considerada una de las muestras de este tipo de carpintería histórica que aún pueden encontrarse en la provincia. En el exterior sobresale la espadaña que corona el edificio y da nombre a la localidad . El pueblo medieval de Castilla y León lleno de retratos: Conjunto Histórico y donde conocer a todos sus vecinos Sara Castellanos Espadaña se encuentra en un paisaje de dehesas y encinares atravesado por la ribera de los Casales, que divide el núcleo en dos barrios: el de la Iglesia y el de los Prietos . El caserío tradicional, con viviendas de granito, conserva el carácter rural de esta zona del oeste salmantino . En sus alrededores también pueden localizarse los restos de la ermita del Santo Cristo del Humilladero , vinculada al lugar que habría albergado el antiguo poblamiento romano. Así, entre caminos, piedras reutilizadas y construcciones de distintas épocas, el municipio ofrece una forma poco habitual de acercarse a la historia: seguir las huellas de quienes vivieron allí mucho antes de que existiera el pueblo actual .",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "China pede ao Japão \"postura correta\" para cooperação económica",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3103476/china-pede-ao-japao-postura-correta-para-cooperacao-economica#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-22T03:05+00:00",
+   "vista": "2026-12-22T03:27+00:00",
+   "resumen": "",
+   "texto": "O vice-primeiro-ministro chinês, He Lifeng, apelou a uma \"postura correta\" do Japão para facilitar a cooperação económica, numa reunião com empresários japoneses, em plena crise diplomática entre os dois países que dura há meses. \"A China e o Japão são vizinhos importantes. O reforço da cooperação económica e comercial serve os interesses comuns de ambas as partes, mas exige uma boa base política\", afirmou o diplomata em Pequim, na segunda-feira, citado pela agência de notícias oficial chinesa Xinhua. He manifestou o desejo de que o empresariado japonês continue a promover os intercâmbios entre os dois países e contribua para criar condições favoráveis à cooperação económica. O chefe da delegação, Masayoshi Matsumoto, presidente da Federação Económica de Kansai (centro-sul), assegurou que o setor empresarial da região \"atribui grande importância\" aos laços comerciais com a China e deseja alargar os intercâmbios bilaterais. O encontro aconteceu depois de Pequim ter protestado, na semana passada, contra a revisão da estratégia de segurança japonesa e um acordo de cooperação económica e tecnológica entre Tóquio e Taiwan. As relações bilaterais atravessam uma crise desde novembro de 2025, quando a primeira-ministra japonesa, Sanae Takaichi, afirmou que um eventual ataque chinês contra Taiwan poderia justificar uma intervenção das Forças de Autodefesa japonesas. A China respondeu com protestos diplomáticos, restrições comerciais e recomendações aos seus cidadãos para que evitem viagens para o arquipélago. No sábado, a reunião anual entre os responsáveis pelo ambiente do Japão, Coreia do Sul e China teve início na cidade japonesa de Yokohama, sem a presença de um ministro chinês pela primeira vez em 12 anos. Pequim informou à última hora que o ministro chinês Huang Runqiu não compareceria ao encontro, que terminou no domingo, afirmou o ministro do Ambiente japonês, Hiroyuki Sasagawa, em conferência de imprensa. \"Compreendo que esta decisão tenha sido tomada pela parte chinesa\", afirmou Sasagawa, embora tenha defendido que \"o facto de a reunião se realizar é de grande importância\". Na sexta-feira, a China apresentou um protesto formal ao Japão pela revisão da estratégia de segurança nacional, considerando que os novos planos de Tóquio contrariam os compromissos assumidos no pós-guerra e ameaçam a paz e a estabilidade regionais. O Governo japonês aprovou na sexta-feira a revisão da sua Estratégia de Segurança Nacional, da Estratégia Nacional de Defesa e do Plano de Desenvolvimento das Capacidades de Defesa, que preveem despesas militares de aproximadamente 411 mil milhões de dólares (384 mil milhões de euros) nos próximos cinco anos, bem como a análise da eventual aquisição de submarinos de propulsão nuclear. Sanae Takaichi e o Presidente chinês, Xi Jinping, mantiveram em 15 de dezembro uma breve conversa durante a cimeira do G20. Leia Também: China acusa Japão de ameaçar estabilidade regional com reforço militar",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "El CD Tenerife anuncia los precios de la Copa ante el Sevilla",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/el-cd-tenerife-anuncia-los-precios-de-la-copa-ante-el-sevilla/",
+   "publicada": "2026-12-22T00:09+00:00",
+   "vista": "2026-12-22T03:27+00:00",
+   "resumen": "Los abonados del Tenerife disponen desde este martes 22 de diciembre de un plazo preferente para adquirir su localidad",
+   "texto": "La Real Federación Española de Fútbol (RFEF ) ha confirmado los horarios de los octavos de final de la Copa del Rey, una eliminatoria en la que el CD Tenerife se medirá al Sevilla FC. El encuentro se disputará el jueves 7 de enero, a las 19:00 horas, en el Heliodoro Rodríguez López. La cita, declarada Día del Club, ha despertado una gran expectación entre la afición blanquiazul. Los abonados del Tenerife disponen desde este martes 22 de diciembre de un plazo preferente para adquirir su localidad y asegurar su presencia en un partido que promete registrar una gran entrada en el recinto capitalino. Las localidades para el público general oscilan entre los 35 y los 75 euros en categoría adulta, en función de la grada elegida. Tribuna presenta los precios más elevados, con entradas a 75 euros, mientras que en San Sebastián cuestan 55 euros, en Herradura 45 y en Popular 35 euros. Los abonados blanquiazules dispondrán de tarifas reducidas. Los precios para adultos serán de 30 euros en Tribuna, 25 en San Sebastián, 20 en Herradura y 15 en Popular. También se han establecido precios especiales para los más pequeños. Los hijos de abonados podrán acceder a Tribuna Baja por 15 euros, San Sebastián Baja por 12 y Herradura Baja por 10 euros. En Popular Baja, esta última localidad tendrá un precio de 10 euros. Además, las entradas para personas con movilidad reducida tendrán un coste de cinco euros para abonados en Herradura Baja. A partir del 5 de enero, se liberarán los asientos para su venta general de los abonados que no hayan adquirido su entrada. La venta general para el partido se iniciará también este martes, día 22 de diciembre de 2026, y estará habilitada hasta el día del encuentro (sujeta a disponibilidad). Resto de duelos En las eliminatorias, a partido único, habrá diez representantes de LaLiga EA Sports, tres de LaLiga Hypermotion y tres de Primera Federación. Todos los partidos serán retransmitidos por Movistar, excepto el Europa-Real Madrid, que será televisado por La 1 y TV3. La ronda empezará el martes 5 de enero, víspera de Reyes, a las 20.00 horas con el encuentro entre el CF Rayo Majadahonda y el Atlético de Madrid. El miércoles 6 de enero, el Antequera CF recibirá a la Real Sociedad, vigente campeona del torneo, a las 15.30 horas; el Athletic Club hará lo propio con el RC Deportivo a las 17.45 horas; y el CE Europa y el Real Madrid CF volverán a verse las caras en el torneo del KO cien años después a las 20.00 horas. Por último, el jueves 7 de enero empezará con el duelo entre el CD Castellón y el Real Betis (18.00 horas). A las 20.00 horas, el Valencia CF recibirá al Deportivo Alavés y el Real Sporting de Gijón recibirá en El Molinón al FC Barcelona, equipo con más títulos coperos.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "El funcionario preso en La Palma por presuntos amaños en la DGT fue Míster España en 2005",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/funcionario-preso-amanos-en-la-dgt-fue-mister-espana/",
+   "publicada": "2026-12-22T00:05+00:00",
+   "vista": "2026-12-22T03:27+00:00",
+   "resumen": "A Borja Alonso González, que ya fue tiroteado en su Vigo natal en 2008, se le acusa de falsear pruebas teóricas del permiso de conducir",
+   "texto": "La Plaza número 2 de la Sección de Instrucción del Tribunal de Instancia de Santa Cruz de La Palma acordó el pasado jueves la prisión provisional , comunicada y sin fianza del que fuera elegido Míster España en 2005 y hasta ahora funcionario de la Dirección General de Tráfico (DGT) destinado en la oficina local de la Isla, confirmaron fuentes de toda solvencia. A Borja Alonso González (Vigo, 1981) se le investiga como presunto autor de un delito continuado de falsedad en documento oficial cometido por funcionario público, otro continuado de cohecho y uno más de pertenencia a organización criminal, informó la semana pasada la Oficina de Comunicación del Tribunal Superior de Justicia de Canarias. Según el auto dictado por dicho juzgado palmero, existen indicios de que entre el 16 de octubre de 2025 y el 16 de diciembre de 2026 el referido funcionario, “actuando de común acuerdo y en coordinación con terceras personas”, habría facilitado que aproximadamente 200 personas obtuvieran de forma fraudulenta la calificación de apto en las pruebas teóricas del permiso de conducir a cambio de pagos que oscilarían “entre los 800 y los 5000 euros por cada expediente”. Borja Alonso González obtuvo una plaza como operador de información en la DGT palmera por una Resolución de 7 de junio de 2024 de la Secretaría de Estado de Función Pública que a su vez fue publicada una semana después en el Boletín Oficial del Estado. Tras ser elegido Míster España, Alonso adquirió cierta popularidad televisiva, pero dejó de frecuentar los platós después de que en 2008 dos personas le pegasen en su Vigo natal un tiro en un muslo y le fracturasen el fémur izquierdo. De acuerdo con el auto dictado en La Palma, el ahora preso reconoció la existencia de un reparto coordinado de funciones en el que él se habría limitado “a la reconstrucción de los expedientes para la obtención del permiso de conducir”, mientras que otros dos implicados -de los que se desconocen más datos- se encargaban “de conseguir a los suplantadores, las personas interesadas y cobrar las dádivas para su posterior reparto entre los miembros de la banda”. Para justificar la decisión de enviarlo a prisión, el juez aprecia en primer lugar riesgo de fuga, al no constar arraigo patrimonial, laboral ni personal. La resolución señala que, según su propia declaración, el investigado se encuentra en La Palma “casi de manera casual pareciendo incluso que la hubiese elegido para facilitar la presunta comisión de los hechos”, y que la ausencia de cargas familiares, su condición de arrendatario de la vivienda y la falta de otros vínculos “revelan un cierto nomadismo y falta de arraigo en el territorio insular”. En el auto también se aprecia riesgo de reiteración delictiva, y además el magistrado considera igualmente que, en caso de quedar en libertad, existe riesgo de destrucción de prueba en un caso cuyos “delitos imputados podrían acarrear, según el auto, penas que rondarían los 20 años de prisión”.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Guía de Isora ‘jubilará’ la tubería que abastece a Las Fuentes desde 1941",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/tuberi-agua-las-fuentes-guia-de-isora/",
+   "publicada": "2026-12-22T00:00+00:00",
+   "vista": "2026-12-22T03:27+00:00",
+   "resumen": "El proyecto incluye un depósito de agua potable en la parte alta del caserío y una nueva red de distribución para sus 33 viviendas",
+   "texto": "El caserío de Las Fuentes, en las medianías de Guía de Isora , encara la resolución de una de sus demandas históricas. Los operarios comenzaron recientemente los preparativos de la obra del depósito de agua potable y de su red de abasto, que permitirá llevar el agua de consumo con garantías a todas las casas del núcleo, aproximadamente configurado por una treintena de viviendas. “Llevamos reclamándolo desde los años noventa”, recordó Félix Álvarez, presidente de la asociación vecinal, que define el proyecto como “un gran avance que posibilita tener acceso a un servicio vital”. Sistema precario La actuación consiste en construir un depósito de agua potable en la parte alta del caserío y una red de distribución que lleve el agua hasta cada vivienda. Se divide en dos fases, la primera dedicada a la tubería y la segunda al depósito. Los trabajos comenzarán por una de ellas y después avanzarán de forma simultánea. El caserío no carece por completo de agua potable, pero el sistema actual es catalogado como “precario”. Álvarez explicó que el suministro depende de una tubería de media pulgada instalada en 1941, cuando se construyó el chorro al que los vecinos acudían a buscar agua. De esa conducción, que no parte de una derivación de la tubería de una galería, salieron después las tomas hacia las casas. Por eso, aunque casi la mitad de las 33 viviendas del caserío ya tienen contador, la antigua instalación no da para abastecerlas a todas. “Tener agua sin presión es muy deficitario”, resumió. La asociación atribuyó el avance al compromiso adquirido por la alcaldesa, Ana Dorta (CC). La mejora del abastecimiento lleva años en la agenda de los distintos gobiernos municipales. En febrero de 2022, con Josefa Mesa (PSOE) en la Alcaldía, el Consistorio pidió al Cabildo la cesión de suelo para mejorar el depósito y construir un cuarto de clorificación, además de las primeras maniobras para lograr el cambio de la tubería. Recuperar la vida Las Fuentes se encuentra junto a la montaña de Tejina, a unos 1.000 metros de altitud, y fue el lugar (habitado) más alto del municipio hasta los años setenta. La crisis de la agricultura de secano, las malas comunicaciones y la lejanía incentivó su despoblación. “Queremos recuperar la vida y es fundamental este servicio”, subrayó Álvarez.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "José Amaro, el único edil de CC en Los Realejos, renuncia al acta y a ser candidato",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/jose-amaro-renuncia-los-realejos/",
+   "publicada": "2026-12-22T00:00+00:00",
+   "vista": "2026-12-22T03:27+00:00",
+   "resumen": "El concejal confiesa ante el Pleno que siente “una profunda desafección por la política” y que no tiene la misma ilusión que en sus comienzos",
+   "texto": "El único concejal de Coalición Canaria (CC) en el Ayuntamiento de Los Realejos , José Amaro Acosta , ha dejado su cargo y también ha renunciado a ser el candidato a la Alcaldía en las elecciones municipales que se celebran en 2027. Su renuncia se hizo efectiva en el pleno extraordinario celebrado en la tarde de ayer con ese único punto del orden del día y sirvió para explicar los motivos que lo llevaron a tomar la decisión. Dijo que ingresó en política “por convicción” , la misma con la que ha venido actuando en los tres últimos años, pero que no sabría decir en qué momento dejó de tenerla. En un breve pero crítico discurso, apuntó que al principio, cada reto que afrontaba “en esta denostada política del siglo XXI” le daba una razón más para querer cambiarla. “Pero con el tiempo, la cruda realidad se ha impuesto y sobre mí se ha precipitado algo que siempre he manifestado en todas mis intervenciones y es que mi estancia política iba a ser finita y hoy me duele reconocer que siento una profunda desafección por la política”, declaró. Confirmó que “sigue profesando las mismas ideas y principios” que lo llevaron a ser concejal; que “ha peleado con compromiso y responsabilidad”; ha aplicado disciplina en los momentos que le ha faltado ilusión” y ha antepuesto “intereses ajenos a los suyos”. Sin embargo, “por mucha disciplina que uno se imponga, cuando desaparece esa convicción y la lucha se vuelve estéril, la decisión de permanecer en el cargo a sabiendas que ya no me siento capaz de aportar lo debido, me haría cómplice del daño que ello pudiera ocasionar”. Asimismo, dejó claro que “no quiere convertirse en un parásito de tantos que se empeñan en perpetuarse en este gremio”. Emocionado, y con la voz casi quebrada, subrayó que era “un chico normal, de 30 años, que solo aspira a ser feliz y que en su paso por la política quería defender las ideas que entendía razonables y que para muchos a su alrededor también lo fueran”, y por eso renunciaba al cargo “con profundo dolor”. Tanto el portavoz del PSOE, Eladio Hernández, como su homóloga del PP, Noelia García, agradecieron a Amaro el trabajo realizado por Los Realejos, dando un paso al frente en un momento en el que la política ni es fácil ni está bien vista y además, que haya reconocido “con toda la valentía” que no tenía la misma ilusión que cuando tomó posesión de su cargo, el 25 de enero de 2024 en sustitución de su compañera de filas Isabel Pérez Expósito. Los mismos deseos le transmitió el alcalde, Adolfo González, quien además destacó del ahora exedil su saber estar, su corrección y su educación.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Canarias, segunda comunidad con más denuncias de violencia machista",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/canarias-aumenta-violencia-machista/",
+   "publicada": "2026-12-22T00:00+00:00",
+   "vista": "2026-12-22T03:27+00:00",
+   "resumen": "El Archipiélago registra en el tercer trimestre una tasa de 26,1 víctimas por cada 10.000 mujeres, casi cinco puntos por encima de la media nacional y un aumento de cerca del 10%",
+   "texto": "Canarias registró una tasa de 26,1 víctimas de violencia de género por cada 10.000 mujeres en el tercer trimestre del año, segunda con más casos del país, y casi cinco puntos por encima de la media nacional, y aumentaron un 9,6% las denuncias presentadas por violencia machista y un 9% las mujeres víctimas de estos hechos durante ese periodo del año, según se desprende del Informe trimestral sobre Violencia de Género , publicado por el Observatorio contra la Violencia Doméstica y de Género del Consejo General del Poder Judicial (CGPJ) . Este verano se presentaron 3.292 denuncias por violencia machista , lo que supone un aumento del 9,6% -289 más- respecto al mismo periodo de 2025, cuando se registraron 3.003, lo que sitúa en una media de 35,8 infracciones presentadas al día. En la gran mayoría de los casos se denunciaron delitos de lesiones y malos tratos, y un presunto homicidio en Gran Canaria. El informe también refleja que el número de mujeres víctimas de la violencia machista en el Archipiélago aumentó entre julio y septiembre de este año un 9%, pasando de 2.762 en 2025 a las 3.010 de este 2026 -248 más-. Canarias registró durante el tercer trimestre una tasa de 26,1 mujeres víctimas de violencia de género por cada 10.000, lo que la sitúa como segunda Comunidad con más casos del Estado, y casi cinco puntos por encima de la media nacional de 21,3. De estas 3.010 víctimas, 2.202 fueron españolas y las 808 restantes, extranjeras. De ellas, 314 se acogieron durante la tramitación del proceso a la dispensa a la obligación de testificar contra su presunto agresor, lo que supone una reducción del 19,5% respecto al verano de 2025. En cuanto al número de resoluciones dictadas por los juzgados canarios en materia de violencia de género en el tercer trimestre de 2026, se dictaron 805 sentencias condenatorias -un 9,7% menos-, 17 absolutorias -un 52,8% menos-, 126 autos de sobreseimiento libre -un 10,6% menos- y 1.090 de sobreseimiento provisional de las actuaciones -un 7,5% más-. En lo que respecta a las personas enjuiciadas por este tipo de hechos, durante el verano pasaron por los órganos judiciales canarios 822 personas, un 5% menos, y fueron condenados el 97,9% de ellas. De las personas condenadas, 545 fueron de origen español, y 260, extranjeras. Los órganos judiciales canarios registraron 495 peticiones de órdenes de protección, un 15,4% menos que en 2025, de las que se adoptaron 369, se denegaron 121 y se inadmitieron 5. Entre julio y septiembre se registraron 1.227 denuncias por violencia machista en Tenerife; 13 en La Gomera; 69 en La Palma, y 8 en El Hierro. Además de 1.470 denuncias registradas en Gran Canaria; 278 en Lanzarote; y 228 en Fuerteventura. Los órganos judiciales de toda España recibieron entre el 1 de julio y el 30 de septiembre 59.556 denuncias, un incremento del 11,8% respecto al 2025, mientras que el número de mujeres que figuran como víctimas creció un 9,61%, hasta las 53.880. Tanto el número de denuncias como el de víctimas crecieron un 9,81% y un 7,64%, con relación al año anterior.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Canarias busca entrar en el mapa de la suerte que dibuje el ‘Gordo’",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/canarias-gordo-loteria-de-navidad/",
+   "publicada": "2026-12-22T00:00+00:00",
+   "vista": "2026-12-22T03:27+00:00",
+   "resumen": "Los isleños son los cuartos que menos juegan en el sorteo que paralizará hoy al país desde primera hora; el 5 es la última cifra que más veces se ha repetido en el primer premio",
+   "texto": "El Sorteo Extraordinario de la Lotería de Navidad 2026 repartirá hoy 2.870 millones de euros en premios, lo que supone 98 millones más que el año pasado . El sorteo se celebrará un año más en el Teatro Real de Madrid. Este año se han puesto a la venta 205 millones de décimos. La emisión consta de 205 series (siete más que el año anterior) de 100.000 números cada una, ascendiendo a un total de 4.100 millones de euros. El 5 es la última cifra que más veces se ha repetido en El Gordo, con un total de 32 apariciones, seguido del 4 y del 6, con 27 cada uno, según los datos históricos de Loterías. Por detrás figuran el 8, con 25 apariciones; el 0, con 24; el 7, con 22, y el 3, con 21. En cambio, el 1 es el reintegro menos frecuente, al haber salido en ocho ocasiones, seguido del 2, con 14, y del 9, con 16. Las fechas del mundial de fútbol, el eclipse o las tragedias de Adamuz y Urda figuran entre los números más buscados. LOS CANARIOS, ENTRE LOS QUE MENOS GASTAN Los canarios son los cuartos que menos gastan en el Sorteo de Navidad, con una media de 46,96 euros, solo por detrás de Melilla (16,75 euros) Ceuta (20,15 euros) y Baleares (42,23 euros), según la cifra de consignación por habitante de Loterías y Apuestas del Estado (LAE). En total, cada español gastará este año 2026 una media de 76,49 euros en comprar décimos. El Gordo de la Lotería de Navidad se ha vendido 76 veces en Canarias durante trece ediciones distintas del sorteo, ya que en un mismo año el primer premio puede repartirse entre varias localidades. La primera vez que cayó en el Archipiélago fue en Telde (Gran Canaria) en el año 1978. Luego volvió a repetirse en 1982 en Las Palmas de Gran Canaria y no volvió a tocar la comunidad autónoma hasta 2001, cuando el primer premio se vendió en Santa Cruz de La Palma. A partir de ahí cayó en los años 2007, 2010, 2012, 2014, 2017, 2018, 2020, 2021, 2022 y 2023, según datos de la Sociedad Estatal de Loterías y Apuestas del Estado. Por provincias, del total 76 veces que el Gordo se ha vendido en las Islas, 46 corresponden a la provincia de Las Palmas y 30 a la de Santa Cruz de Tenerife; siendo Las Palmas de Gran Canaria y Granadilla de Abona las localidades más agraciadas con cinco ocasiones. En cambio, el primer premio nunca ha llegado a Ávila capital (sí a otros pueblos más pequeños) ni a la ciudad autónoma de Melilla. IMPORTE DE LOS PREMIOS El primer premio, el Gordo de Navidad, tiene un importe de 4 millones de euros por serie, mientras que el segundo premio asciende a 1.250.000 euros por serie y el tercero se sitúa en 500.000 euros por serie. También destacan dos cuartos premios (200.000 euros por serie) y ocho quintos (60.000 euros por serie). Los premios podrán comenzar a cobrarse la misma tarde del 22 de diciembre, una vez finalizadas las verificaciones de los números extraídos y realizados los procesos informáticos. El plazo para percibirlos finalizará el 22 de marzo de 2027. Según Loterías y Apuestas del Estado, para cobrar un premio será “imprescindible” presentar el décimo o resguardo premiado. El lugar de cobro dependerá tanto de la cuantía obtenida como del canal a través del que se haya adquirido la participación. DÓNDE COBRAR LOS PREMIOS De este modo, en el caso de los décimos o resguardos comprados en los puntos de venta de la red comercial de Loterías, los premios inferiores a 2.000 euros se podrán cobrar exclusivamente en alguno de sus 10.855 establecimientos. El pago podrá efectuarse en metálico, hasta 1.000 euros, mediante transferencia o a través de Bizum. Los premios de importe igual o superior a 2.000 euros deberán cobrarse necesariamente en las entidades financieras autorizadas, BBVA y CaixaBank. Cuando el décimo o resguardo premiado sea compartido y alcance ese importe, será necesario identificar a todos los participantes en el momento del cobro en la entidad financiera. El derecho al cobro de los premios de la Lotería de Navidad caduca a los tres meses, contados a partir del día siguiente al de la celebración del sorteo. Por ello, los agraciados dispondrán hasta el 22 de marzo de 2027. Loterías y Apuestas del Estado recuerda que los premios iguales o inferiores a 40.000 euros están exentos de tributación, mientras que los que excedan dicha cantidad deberán tributar. El porcentaje de retención o ingreso a cuenta será del 20%. Así, por ejemplo un premio de 100.000 euros, tributaría al 20% sobre 60.000 euros (100.000 – 40.000), por lo que se practicaría una retención de 12.000 euros y se percibirían 88.000 euros.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Adeje cerró 2025 sin deuda y con casi 19 millones de inversión pagada",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/adeje-cerro-2025-sin-deuda/",
+   "publicada": "2026-12-22T00:00+00:00",
+   "vista": "2026-12-22T03:27+00:00",
+   "resumen": "El Pleno toma en consideración la auditoría de gestión del ejercicio, que permitirá liberar fondos pendientes por valor de 6 millones",
+   "texto": "El Ayuntamiento de Adeje cerró el ejercicio 2025 sin deuda a largo plazo y con casi 19 millones de euros de inversión real ejecutada y pagada. Son dos de los datos de la auditoría de gestión del Fondo Canario de Financiación Municipal (FCFM), según la cual el municipio cumple todos los indicadores de salud económica y financiera. El Pleno la tomó en consideración el pasado viernes 11 de diciembre con 12 votos a favor, del Grupo Socialista y del Partido Popular, y 6 abstenciones, de Coalición Canaria y de Unidas Sí Podemos. El acuerdo se remitirá a la Viceconsejería de Administraciones y Transparencia del Gobierno de Canarias, que tiene pendiente su aprobación definitiva. El trámite debía hacerse antes de que terminara el año para que el Ayuntamiento pueda recibir antes del 31 de diciembre los casi seis millones de euros del Fondo que aún tiene pendientes de ingreso, y que se recibirán íntegramente. Remanente y cumplimiento El concejal del Área de Buen Gobierno y Hacienda, Epifanio Díaz Hernández, explicó que la auditoría “mide la situación económica y financiera del Ayuntamiento” mediante varios ratios, y que su cumplimiento determina si el municipio recibe el Fondo de forma íntegra o parcial. El endeudamiento a largo plazo del Ayuntamiento es del 0 %, cuando la ley permite llegar hasta el 70 %. El concejal destacó además la mejora del ahorro neto, que “era el único indicador que Adeje no cumplía”. En la auditoría del ejercicio 2024 se quedó en el 2,8 %, por debajo del mínimo del 6 %, aunque aquel incumplimiento no redujo lo que el Ayuntamiento cobró del Fondo. En la de 2025 sube hasta el 9,9 %, por encima de lo exigido. El remanente de tesorería sube del 51,2 % al 56 %, muy por encima del 1 % que se exige. La gestión recaudatoria baja del 93 % al 90 %, pero sigue lejos del mínimo del 75 %, y el esfuerzo fiscal también supera el 72 % que fija la normativa. Las empresas municipales cerraron el ejercicio con resultados favorables. Sobre la inversión, Díaz Hernández recordó que los casi 19 millones de euros de 2025 son inversión “real, ejecutada y pagada”, y adelantó que en 2026 la cifra “seguramente será mayor”. El edil añadió que el resultado presupuestario ajustado del ejercicio fue de casi 20 millones de euros. “Al no incumplir ningún indicador podemos asignar el fondo sin penalizaciones, y creo que es para felicitarnos, porque viene a apuntalar la adecuada salud económica y financiera del Ayuntamiento”, señaló. El alcalde, José Miguel Rodríguez Fraga, incidió en el buen momento de la inversión municipal. “Estamos como nunca”, aseguró, aunque reconoció que las obras se enfrentan a dificultades. Por un lado, citó los precios, que suponen “una incertidumbre total” desde que se inicia el proceso de adjudicación hasta que se culmina. Por otro, la falta de mano de obra.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Confirmado: las guaguas urbanas de Santa Cruz seguirán siendo gratis en 2027",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/guaguas-urbanas-santa-cruz-gratis/",
+   "publicada": "2026-12-22T00:00+00:00",
+   "vista": "2026-12-22T03:27+00:00",
+   "resumen": "La Junta de Gobierno del Ayuntamiento capitalino aprueba prorrogar la medida, cuyo efecto se traduce en el incremento del total de pasajeros que este año superará los 17,6 millones",
+   "texto": "El transporte urbano en Santa Cruz de Tenerife mantendrá su gratuidad para 2027. La Junta de Gobierno del Ayuntamiento capitalino aprobó ayer una resolución que garantiza la prórroga del transporte público gratuito en el municipio , cuyas competencias recaen en el Consistorio a través de la concesionaria Titsa. El alcalde, José Manuel Bermúdez, destacó que con esta medida se afianza la apuesta estratégica que se está realizando en este ámbito e incidió en que, a la partida anual que el Ayuntamiento destina al servicio público urbano, que en 2027 se situará en los 14 millones, se suma la inversión de más de 29 millones realizada este año para la contratación de 61 guaguas, una actuación sin precedentes que permitirá renovar la actual flota e incorporar guaguas más sostenibles y eficientes”. Por su parte, la concejala de Movilidad, Evelyn Alonso, recordó la importancia de esta medida que comenzó a aplicarse en 2023 para los usuarios frecuentes, fijándose un mínimo de 10 viajes en el período bonificado inmediatamente anterior o de 30 viajes en los últimos 90 días, y cuyos resultados se han traducido en un incremento del número de pasajeros. La edil señaló que “los buenos resultados se van superando cada año y en 2026 la previsión se sitúa por encima de los 17,6 millones de pasajeros, con un alza de más del 5,5% respecto al ejercicio pasado”. Todo ello, “sin olvidar el efecto positivo de las mejoras aplicadas en los que a rutas se refiere, así como en frecuencias y puntualidad”. En este sentido, explicó que los datos del año acumulados a 18 de diciembre contabilizan 17.645.151 pasajeros en las líneas urbanas del municipio, 916.479 personas más que en el mismo periodo del año anterior, lo que supone un alza del 5,5%. Respecto a los aumentos más significativos, éstos se centraron en las líneas del centro de la ciudad y el Suroeste, con subidas del 8,7% y del 6,5%, respectivamente, lo que evidencia a su vez el efecto positivo de las mejoras introducidas, así como las frecuencias y la puntualidad. Sobre las líneas que cubren servicios en el centro, la 902 (Intercambiador-plaza Los Patos-Barrionuevo) fue la que registró el mayor aumento, con un 13,3% y 341.387 pasajeros, seguida por la 914 (intercambiador-plaza Weyler-El Pilar-plaza de España-Intercambiador), con un alza del 13% y un total de 282.308 personas transportadas. Asimismo, el mayor número de pasajeros se registró en la línea 921 (Intercambiador-avenida Reyes Católicos-Intercambiador), con 525.270, un 11,5% más, seguida por la 920 (Intercambiador-plaza España-La Marina-Ramblas-Reyes Católicos-Tres de Mayo-Intercambiador), con 523.425 personas, lo que supone un aumento del 5,3%. En lo que a las líneas que cubren el distrito suroeste, la evolución más importante la registró la 936 (Circular Intercambiador-Añaza-Santa María del Mar-Taco), con un aumento del 148,3% y 13.366 pasajeros, seguida por la 975 (Intercambiador-Tíncer-La Gallega Nocturno), con un aumento del 19,8% y 35.433 usuarios.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Santa Cruz busca reinventar sus quioscos de prensa para garantizar su supervivencia",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/santa-cruz-quiosco-de-prensa/",
+   "publicada": "2026-12-22T00:00+00:00",
+   "vista": "2026-12-22T03:27+00:00",
+   "resumen": "Se permitirá que puedan instalar dos mesas y ocho butacas, vender flores, café en cápsulas, tecnología o souvenirs",
+   "texto": "¿Te tocó? Comprueba tu décimo de la Lotería de Navidad\nPatrocinado por\n¿Te ha tocado? Comprueba tu décimo de la Lotería de Navidad\nImporte por décimo de 20 €.\nEl Ayuntamiento de Santa Cruz ha iniciado la tramitación de la nueva ordenanza municipal, con la que busca modernizar y garantizar la supervivencia de los tradiciones quioscos de prensa del municipio. Para ello, el Boletín Oficial de la Provincia (BOP) publicó ayer la aprobación inicial de la normativa, cuyo expediente será remitido ahora al Pleno, previo dictamen de la Comisión Informativa.\nLa ordenanza será publicada en la web municipal, lo que no implica todavía la apertura de un trámite de audiencia pública, el cual solo comenzará una vez que el Pleno dé luz verde inicial a la normativa. Superado este trámite, se abrirá un plazo de 30 días, tras el anuncio en el BOP, durante el cual la ciudadanía y las personas interesadas podrán presentar alegaciones, reclamaciones o sugerencias.\nEntre los cambios previstos en los quioscos, a fin de diversificar su oferta comercial, se permitirá que puedan instalar dos mesas y ocho butacas, vender flores, café en cápsulas, tecnología o souvenirs.\nAsimismo, la nueva normativa fija la adjudicación de quioscos mediante concurso público y abre la posibilidad de nuevas ubicaciones. También contempla concesiones de hasta 40 años, para permitir su continuidad sin relevo generacional.",
+   "texto_estado": "descargado"
   }
  ]
 }
