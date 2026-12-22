@@ -6999,6 +6999,317 @@
     }
    },
    "noticias_nuevas": 77
+  },
+  {
+   "hora": "2026-12-22T22:44+00:00",
+   "por_fuente": {
+    "Europa Press": 0,
+    "RTP": 0,
+    "Diário de Notícias": 0,
+    "Renascença": 0,
+    "Diario de Avisos": 0,
+    "BBC": 0,
+    "Al Jazeera": 8,
+    "DW": 2,
+    "NPR": 0,
+    "Euronews": 1,
+    "Politico Europe": 0,
+    "France 24": 1,
+    "EUobserver": 0,
+    "RTVE": 0,
+    "elDiario.es": 0,
+    "20minutos": 4,
+    "El Confidencial": 0,
+    "The Objective": 3,
+    "SIC Notícias": 1,
+    "CNN Portugal": 1,
+    "Notícias ao Minuto": 15,
+    "Canarias Ahora": 0,
+    "RTVC": 1,
+    "Canarias7": 0,
+    "La Provincia": 2,
+    "El Día": 3,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "Europa Press",
+     "error": "HTTPError: 403 Client Error: Forbidden!!! for url: https://www.europapress.es/rss/rss.aspx"
+    },
+    {
+     "fuente": "RTP",
+     "error": "ValueError: no se encontraron noticias en la portada"
+    },
+    {
+     "fuente": "Diário de Notícias",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.dn.pt/"
+    },
+    {
+     "fuente": "Renascença",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://rr.pt/rssfeed-ultimas"
+    },
+    {
+     "fuente": "Diario de Avisos",
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='diariodeavisos.elespanol.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='diariodeavisos.elespanol.com', port=443)"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 30,
+     "repetidas": 29,
+     "antiguas": 1,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T22:17+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 17,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T22:36+00:00"
+    },
+    "DW": {
+     "leidas": 136,
+     "repetidas": 29,
+     "antiguas": 105,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T22:22+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T17:51+00:00"
+    },
+    "Euronews": {
+     "leidas": 50,
+     "repetidas": 49,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T22:24+00:00"
+    },
+    "Politico Europe": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T19:36+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 23,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T21:45+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 16,
+     "antiguas": 4,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T19:00+00:00"
+    },
+    "RTVE": {
+     "leidas": 50,
+     "repetidas": 32,
+     "antiguas": 15,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 126,
+     "repetidas": 111,
+     "antiguas": 15,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T21:03+00:00"
+    },
+    "20minutos": {
+     "leidas": 200,
+     "repetidas": 181,
+     "antiguas": 14,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T22:27+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 15,
+     "repetidas": 10,
+     "antiguas": 5,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T16:47+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 15,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T22:26+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 9,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T22:23+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 49,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T22:00+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 685,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T22:34+00:00"
+    },
+    "Canarias Ahora": {
+     "leidas": 97,
+     "repetidas": 69,
+     "antiguas": 28,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T20:20+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 38,
+     "antiguas": 11,
+     "descartadas": 0,
+     "no_noticias": 10,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 100,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T20:28+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T22:39+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 16,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T22:44+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 60,
+     "repetidas": 23,
+     "antiguas": 37,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 48,
+     "repetidas": 21,
+     "antiguas": 26,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 3,
+     "antiguas": 17,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T18:21+00:00"
+    }
+   },
+   "noticias_nuevas": 42
   }
  ],
  "noticias": [
@@ -35393,6 +35704,510 @@
    "resumen": "",
    "texto": "- Verdugo defiende la aplicación de la Ley de Memoria Democrática y recuerda que el aviador era “defensor del Estado totalitario”, mientras que Rastrero reivindica su figura con un mensaje de “honor y orgullo”\nPuerto del Rosario retira del callejero al fundador de Falange Ruiz de Alda y dedica la vía al escritor Alexis Ravelo\nVerdugo defiende la aplicación de la Ley de Memoria Democrática y recuerda que el aviador era “defensor del Estado totalitario”, mientras que Rastrero reivindica su figura con un mensaje de “honor y orgullo”\nEl pleno del Ayuntamiento de Puerto del Rosario ha aprobado este martes retirar del callejero de la capital majorera el nombre de Julio Ruiz de Alda, uno de los fundadores de Falange Española, y dedicar la vía al escritor canario Alexis Ravelo, tras un debate sobre la aplicación de la Ley de Memoria Democrática y los méritos aeronáuticos del aviador.\nLa propuesta ha salido adelante con 12 votos a favor de Coalición Canaria, PSOE y el concejal no adscrito Javier Montserrat, frente a los ocho votos en contra del Partido Popular, Fuerteventura Avanza, Asambleas Municipales de Fuerteventura (AMF) y el edil no adscrito Miguel Felipe Rastrero, afiliado al PP.\nEl concejal de Cultura, Juan Manuel Verdugo (PSOE), ha defendido la elección de esta calle para ejecutar el acuerdo plenario del pasado 27 de julio de 2026 por el que se aprobó dedicar una vía pública a Alexis Ravelo.\nVerdugo ha dado lectura al informe técnico que fundamenta la propuesta y que esgrime, en primer lugar, “razones de memoria democrática”, por la vinculación de Ruiz de Alda con la fundación de Falange Española y en aplicación del artículo 35 de la Ley de Memoria Democrática.\nA ello se suman el reconocimiento a la trayectoria literaria de Ravelo, la actualización del callejero y la escasa repercusión del cambio de denominación para la ciudadanía, puesto que, según la información municipal disponible, en la vía “no constan residentes empadronados”.\nEl responsable de Cultura ha destacado también la transformación prevista en este entorno del antiguo Puerto de Cabras, donde el Cabildo de Fuerteventura ha adquirido varios inmuebles para su rehabilitación y posterior destino a actividades culturales.\nVerdugo ha añadido que el escritor tuvo una “especial vinculación” con Puerto del Rosario, con su participación en numerosas ediciones de la Feria del Libro organizada por el Cabildo y en otras actividades promovidas por el Ayuntamiento.\nEl edil socialista ha defendido que en esta zona, en la que se pretende preservar el patrimonio del antiguo Puerto de Cabras, tengan presencia en el callejero figuras de la literatura canaria contemporánea con proyección nacional.\nRastrero reivindica la figura del aviador\nEl concejal no adscrito Miguel Felipe Rastrero ha recordado que votó a favor de la concesión de una calle a Alexis Ravelo, aunque ha cuestionado que para ello se retire el nombre de Ruiz de Alda.\n“Más que concejal me voy a poner ahora mismo como aviador”, ha anunciado Rastrero, que es piloto de avión, quien ha reprochado que se aborde la figura de Ruiz de Alda únicamente desde su trayectoria política.\nEl cambio sale adelante con los votos a favor de CC, PSOE y el no adscrito Javier Montserrat y los votos en contra del PP, Fuerteventura Avanza, AMF y Miguel Felipe Rastrero\nEl edil ha destacado que este año se cumple el centenario del vuelo del Plus Ultra y ha enumerado los homenajes que, según ha señalado, han recibido sus tripulantes en Gran Canaria, Huelva, Brasil, Uruguay, Argentina y Cabo Verde.\nTambién ha aludido a un homenaje del Gobierno de España en marzo de 2026 y a la emisión de un cupón de la ONCE conmemorativo del centenario de la hazaña aeronáutica.\n“Si hablamos de política vamos a hablar de todo”, ha señalado Rastrero, quien ha recordado que Ramón Franco, compañero de vuelo de Ruiz de Alda, fue diputado de Esquerra Republicana de Cataluña.\nEl concejal ha cuestionado asimismo que el informe municipal se refiera a la muerte de Ruiz de Alda en prisión. “Fue asesinado, fusilado sin juicio este señor, que es otra víctima más”, ha manifestado.\nRastrero, piloto de Iberia, ha anunciado que la compañía aérea tiene previsto rendir un homenaje a Ruiz de Alda en el mismo acto en el que, según ha explicado, será reconocido él mismo por ser el piloto en activo con más horas de vuelo de España.\n“Todos los aviadores del mundo nos sentimos tremendamente orgullosos de lo que significó Ruiz de Alda para la aviación española”, ha afirmado.\nUna calle concedida hace un siglo\nPor su parte, la concejala de AMF Mayra Marichal ha diferenciado el reconocimiento a Alexis Ravelo de la elección de la vía que llevará su nombre y ha destacado que la calle se concedió a Ruiz de Alda en 1926, cuando la capital majorera se denominaba Puerto de Cabras.\nEl motivo fue su participación en la hazaña aeronáutica del Plus Ultra, siete años antes de intervenir en la fundación de Falange Española, ha subrayado.\nEl Ayuntamiento concedió la calle a Ruiz de Alda en 1926 por su participación en el vuelo del Plus Ultra, siete años antes de la fundación de Falange Española\n“No debemos confundir el motivo por el que en su momento se le otorgó una distinción con la trayectoria política posterior de esta persona”, ha señalado Marichal, quien también ha reivindicado la recuperación de la toponimia histórica del municipio y ha recordado que antes de 1926 la vía se denominaba calle El Puente.\nDesde el PP, Antonio Agustín Borrero ha reiterado el respaldo de su formación a que Ravelo tenga una calle en el municipio, pero ha rechazado que se retire la distinción al aviador.\nMientras en otros puntos de España y del mundo se conmemora el centenario de su hazaña, “aquí lo borramos de la historia”, ha reprochado.\nEl concejal no adscrito Javier Montserrat ha justificado su voto favorable por la importancia de reconocer a los referentes culturales canarios y mantener vivo el legado literario de Ravelo.\nDesde Coalición Canaria se ha replicado a Rastrero que los integrantes de la Corporación ocupan un sillón en el salón de plenos “en calidad de concejal y no de aviador” y se ha defendido la obligación de aplicar la legislación de memoria democrática.\n“Como representantes públicos no podemos decidir qué leyes cumplimos, cuáles dejamos de cumplir y en función de nuestras convicciones personales”, ha señalado la concejala de CC.\nRuiz de Alda contra la democracia\nEn su segunda intervención, Verdugo ha reconocido los méritos profesionales de Ruiz de Alda y ha admitido que la concesión de la calle en 1926, durante la dictadura de Primo de Rivera, estuvo vinculada al vuelo del Plus Ultra.\n“El señor Ruiz de Alda no se puede desproveer de su condición de fundador de Falange Española”, afirma Verdugo: “Abominaba del régimen parlamentario y democrático”\n“No voy a entrar a discutir la valía profesional, desde un punto de vista aeronáutico, del señor Ruiz de Alda, que la tiene sin duda alguna y es incuestionable”, ha manifestado.\nNo obstante, ha insistido en la aplicación de la Ley de Memoria Democrática. “El señor Ruiz de Alda no se puede desproveer de su condición de fundador de Falange Española”, ha recalcado.\nEl concejal de Cultura ha recordado los discursos del aviador en los que, según ha explicado, “abominaba del régimen parlamentario y del régimen democrático” y en los que sostenía que “los partidos políticos eran el cáncer de este país”.\n“Era defensor del Estado totalitario”, ha subrayado Verdugo, quien ha relacionado su encarcelamiento en marzo de 1936 con los preparativos del golpe de Estado.\nTambién ha respondido a las referencias de Rastrero a la militancia política de Ramón Franco y ha recordado que, pese a haber sido diputado de Esquerra Republicana, se sumó a la sublevación encabezada por su hermano.\nVerdugo sí ha coincidido con Rastrero en que Ruiz de Alda fue “injustamente ajusticiado” y careció de un juicio justo. “Yo no soy un guerra civilista”, ha manifestado el edil socialista. “Se trata de cumplir la ley”, ha insistido Verdugo, quien ha defendido que Alexis Ravelo reúne todos los requisitos para recibir la distinción.\n“Honor y orgullo” para Ruiz de Alda\nEn su réplica, Rastrero ha señalado que la Ley de Memoria Democrática debe cumplirse, aunque ha cuestionado la tramitación del expediente municipal por la ausencia, según ha asegurado, de un informe jurídico.\nEl edil ha criticado que el informe histórico remita a unos informes jurídicos que, según ha sostenido, no figuran en el expediente. “Pongo en duda que el procedimiento sea el más adecuado”, ha afirmado.\nRastrero se ha desvinculado de las ideas políticas tanto de Ruiz de Alda como de Ramón Franco y ha insistido en que la concesión de la calle respondió a “una gesta única, tanto técnica como aeronáutica”.\n“A mí lo que dijera el señor Ruiz de Alda me da exactamente igual”, ha manifestado el concejal, quien ha reiterado que el aviador fue asesinado sin posibilidad de defenderse ante un tribunal.\n“Es historia viva de la aeronáutica española”, ha argumentado. “Por tanto, honor y orgullo al señor Ruiz de Alda. Punto”, ha concluido Rastrero antes de que se sometiera a votación el cambio de denominación de la calle.",
    "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
+   "enlace": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
+   "publicada": "2026-12-22T22:36+00:00",
+   "vista": "2026-12-22T22:44+00:00",
+   "resumen": "The State Department said the proposed sale would advance US foreign policy and national security goals.",
+   "texto": "US approves $12bn ballistic warning system for Saudi Arabia: What we know\nThe administration of United States President Donald Trump has approved a potential $12bn deal to supply Saudi Arabia with a ballistic missile warning and satellite communications system as the kingdom’s conflict with Yemen’s Iran-backed Houthis persists.\nThe US State Department said in a statement on Monday that the proposed sale would contribute to US foreign policy goals and national security objectives by improving the security of a major non-NATO ally.\nThe Houthis have been striking Saudi Arabia’s energy infrastructure, civilian targets and commercial sites with missiles and drones since the conflict flared up in July.\nWashington, which itself is embroiled in a protracted war on Tehran, has expressed support for Riyadh against the Houthis, but stopped short of actively contributing to Riyadh’s war effort.\nHere is what we know.\nWhat are the details of the potential deal?\nSaudi Arabia had requested to purchase ballistic missile warning satellites, satellite ground control stations and other communications security devices and communications equipment, according to the State Department.\nRiyadh also requested spare parts, software, satellite and technical support, and training services, among other materiel.\nThe State Department said on Monday it had notified Congress of the potential sale on December 18.\nThe US government will select the principal contractor through competitive procurement, it added.\nWhy would Saudi Arabia need this deal?\nThe Houthis and a Saudi-led military coalition which is fighting on the side of Yemen’s internationally recognised government have exchanged near-daily fire since a four-year truce in their long-running war unravelled in July.\nThe Houthis have targeted the kingdom with drones and missiles, striking oil infrastructure and airports. Meanwhile, Saudi Arabia has intensified air strikes on Houthi strongholds in Yemen.\nThe group has used its weapons in concert, mixing drones and missiles of varying speeds to confound air defences.\nMohamed al-Basha, a Yemeni-American security analyst and founder of Basha Report, said the latest potential deal would help cut Saudi Arabia’s dependence on its Western allies’ own equipment for early warning capabilities.\n“This is a long-term strategic investment in Saudi Arabia’s national security and defence architecture. Riyadh wants to develop its own sovereign satellite communications and ballistic missile early warning capabilities and reduce its reliance on the United States and its European partners,” al-Basha told Al Jazeera.\nBut he argued the new deal would not solve the kingdom’s immediate needs to confront daily Houthi attacks.\nThe attacks have forced the cancellation of major events in Saudi Arabia and curtailed flights at Riyadh airport, which was closed for weeks.\nThe Yemeni group also targeted a series of landmark buildings in Riyadh housing some of the most high-profile Saudi enterprises, in what seems to be a coordinated campaign to pierce the kingdom’s sense of safety and mar its most prominent symbols of success.\nMost recently, a Houthi attack on December 9 damaged the Kingdom Tower, a skyscraper in Riyadh famous for its inverted arch, wounding 13 people.\nThe Associated Press news agency reported in September, citing regional officials, that Saudi Arabia was running low on missile interceptors and had turned to regional and Western allies for assistance.\nEver since, some of Saudi Arabia’s allies have shown varying forms of support.\nWho has come to Saudi Arabia’s aid?\nFrance, the United Kingdom, Egypt, Pakistan and Turkiye pledged in October to lend military support to Saudi Arabia.\nFrance said it had begun sending assets to Saudi Arabia after President Emmanuel Macron committed to deploying troops and air defence systems to help protect the Red Sea port city of Yanbu, which has come under attack from the Houthis.\nThe UK vowed to deploy fighter jets to help shield the kingdom from Houthi attacks.\nEgypt’s parliament authorised providing military support to Saudi Arabia as attacks by the Houthis intensified.\nIn November, Pakistan – which had signed a trilateral mutual-defence agreement with Saudi Arabia and Turkiye in August, known as the Mecca pact – deployed troops to the kingdom without specifying their mission.\nTurkiye confirmed earlier this month that it had provided Riyadh with support for air defence systems.\nHow did the United States react?\nWashington has so far avoided direct participation in air strikes in support of the Saudi-led coalition’s campaign against the Houthis.\nFrom March to May 2025, US forces carried out so-called Operation Rough Rider against the Yemeni group, striking, by the Pentagon’s own reckoning, 1,000 targets and killing hundreds of Houthi fighters.\nBut in the latest fighting, the US has preferred to lend intelligence and advisory assistance instead. At the same time, it has provided some mixed signals on its intentions regarding Saudi Arabia’s conflict with the Houthis.\nWhile meeting with Saudi Defence Minister Khalid bin Salman earlier this month in Miami, Trump said of the continuing Houthi attacks against the kingdom, “we can’t have that”. “We’re going to have to maybe do something,” he added.\nHis secretary of state, Marco Rubio, reiterated that the US has a defence and security agreement with Saudi Arabia. “We intend to live by it,” he told a news conference in October.\nAccording to Adam Baron, a Future Security Program fellow at the New America think tank, the Trump administration has been attempting to “walk a fine line” between its historic support for the kingdom and getting involved in the Yemeni conflict.\n“This is deepened by the broader resilience of detente between the Houthis and the US,” he told Al Jazeera.\nThe Trump administration has been public about its contact with the Houthis.\nTrump said in September the group had phoned his administration asking the United States to keep out of the Yemen war. Vice President JD Vance also confirmed direct contact with its representatives.\nA few days later, the Reuters news agency reported that US and Houthi officials had met in Oman. It cited unnamed sources saying the Houthis told US officials they had no intention of attacking American vessels and that they were committed to the 2025 ceasefire with Washington.\nThat meeting reportedly took place after the Houthis had captured a strategic stretch of the Red Sea coast in a sweeping September offensive that routed Saudi-backed forces.\nBut aside from this contact, the Trump administration has repeatedly expressed public support for Saudi Arabia and public condemnation of the Houthi attacks, linking the group’s activities to Iran’s regional influence.\n“It is not surprising that the US would be open to assisting the Saudis to beef up their military capacity,” Baron added.\n“It’s not just about assisting an ally, but also about the important role the kingdom plays in the global economy and broader positioning in the region.”",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Crane falls onto six-storey apartment building in Istanbul",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/22/crane-falls-onto-six-storey-apartment-building-in-istanbul?traffic_source=rss",
+   "publicada": "2026-12-22T22:17+00:00",
+   "vista": "2026-12-22T22:44+00:00",
+   "resumen": "A construction crane toppled onto a six-storey apartment building in Istanbul’s Silivri district.",
+   "texto": null,
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Mexico’s president condemns death of another Mexican in US ICE custody",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/22/mexicos-president-condemns-death-of-another-mexican-in-us-ice-custody?traffic_source=rss",
+   "publicada": "2026-12-22T22:13+00:00",
+   "vista": "2026-12-22T22:44+00:00",
+   "resumen": "‘It is outrageous’ Mexico’s President Claudia Sheinbaum has condemned the death of Ricardo Rojas-Morales.",
+   "texto": "Mexico’s president condemns death of another Mexican in US ICE custody\nNewsFeed\nMexico’s president condemns death of another Mexican in US ICE custody\n‘It is outrageous’ Mexico’s President Claudia Sheinbaum has condemned the death of Ricardo Rojas-Morales in US ICE custody, bringing the number of Mexicans who have died in custody or during its migration raids to 19.\nPublished On 22 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "More than 70 quarantined in Swiss border city after measles outbreak",
+   "enlace": "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss",
+   "publicada": "2026-12-22T22:06+00:00",
+   "vista": "2026-12-22T22:44+00:00",
+   "resumen": "More than 350 people across Switzerland, France and Germany traced after three cases were identified in Basel last week.",
+   "texto": "More than 70 quarantined in Swiss border city after measles outbreak\nMore than 350 people in Switzerland, France and Germany contact-traced after three cases were found in Basel last week.\nMore than 70 people have been placed in quarantine after a measles outbreak in Basel, Switzerland.\nThree cases were discovered on December 15, but local authorities said on Tuesday that they “remain vigilant due to the long incubation period, which can last up to 21 days”.\nOf the 73 people in quarantine in Basel, nine are infants under six months old.\nContact tracing is underway and more than 300 contacts have been identified in the Basel area. The city spills across the border with France, where 17 contacts were identified, and Germany, where 12 were found. A further 22 were identified elsewhere in Switzerland.\nBasel authorities said that holiday gatherings can be held safely if participants are vaccinated or were born before 1964, a group considered to have immunity due to the prevalence of the disease before the introduction of a vaccine.\nMeasles is highly contagious and most common in children. It causes fever, respiratory symptoms and skin rashes but in some cases can lead to pneumonia or inflammation of the brain and potentially cause death. It spreads easily when an infected person breathes, coughs or sneezes.\nThe World Health Organization (WHO) says at least 95 percent coverage with two vaccination doses is required to stop transmission and protect communities.\nMeasles vaccines are not mandatory in Switzerland, where the vaccination rate is approximately 90 percent, according to Infovac, a Swiss platform for information and advice on vaccines.\nIn November, the WHO warned that global progress on measles elimination had stalled amid rising misinformation and disinformation.\nOn Tuesday, the US Centers for Disease Control and Prevention (CDC) released a five-point plan to reduce measles cases, which have reached their highest levels in 35 years.\nThe United States lost its measles elimination status last month as the country had not stopped the continuous spread of the virus for more than a year. Health Secretary Robert F Kennedy Jr, who oversees the CDC, has for years cast doubt on the safety and efficacy of the measles, mumps and rubella vaccine.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Maradona’s medical team sentenced over football legend’s death",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss",
+   "publicada": "2026-12-22T21:34+00:00",
+   "vista": "2026-12-22T22:44+00:00",
+   "resumen": "A court in Argentina has sentenced three members of Diego Maradona’s medical team to prison over his death in 2020.",
+   "texto": "Maradona’s medical team sentenced over football legend’s death\nNewsFeed\nMaradona’s medical team sentenced over football legend’s death\nA court in Argentina has sentenced three members of Diego Maradona’s medical team to prison over his death in 2020. Fans celebrated the verdict, saying the football legend was neglected and treated as an object before he died. Al Jazeera’s Teresa Bo reports from Buenos Aires.\nPublished On 22 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Father tries to build a life in Spain after Israel killed his wife and son",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss",
+   "publicada": "2026-12-22T21:31+00:00",
+   "vista": "2026-12-22T22:44+00:00",
+   "resumen": "Mohamed al-Kurdi is a father who lost his wife and son to Israel’s genocidal war. He is now in Spain with his daughter.",
+   "texto": "A father tries to rebuild a life in Spain after losing family in Israel’s war on Gaza\nNewsFeed\nFather tries to build a life in Spain after Israel killed his wife and son\nMohamed al-Kurdi is a Palestinian father who lost his wife and son to Israel’s genocidal war on Gaza. He is now in Spain with his young daughter. Al-Kurdi told Al Jazeera about the struggles of trying to rebuild a life away from his home and family.\nPublished On 22 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Are Hezbollah protests an existential fight?",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/22/are-hezbollah-protests-an-existential-fight?traffic_source=rss",
+   "publicada": "2026-12-22T21:26+00:00",
+   "vista": "2026-12-22T22:44+00:00",
+   "resumen": "“Hezbollah has made it existential”. Tensions between Hezbollah and the Lebanese state are escalating again.",
+   "texto": "Are Hezbollah protests an existential fight?\nNewsFeed\nAre Hezbollah protests an existential fight?\n“Hezbollah has made it existential”. Tensions between Hezbollah and the Lebanese state are escalating again, as the Lebanese government makes another push to strip Hezbollah of its weapons. Professor of political science, Karim Makdisi, says this is part of a broader push by the US and Israel to remove any form of resistance to Israel in Lebanon. Al Jazeera’s Mohammad Saleh explains.\nPublished On 22 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Blackouts and high prices dim Christmas in Cuba",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/22/blackouts-and-high-prices-dim-christmas-in-cuba?traffic_source=rss",
+   "publicada": "2026-12-22T21:21+00:00",
+   "vista": "2026-12-22T22:44+00:00",
+   "resumen": "Residents in Cuba say soaring prices and blackouts are making it harder to celebrate Christmas.",
+   "texto": "Blackouts and high prices dim Christmas in Cuba\nNewsFeed\nBlackouts and high prices dim Christmas in Cuba\nResidents in Cuba say soaring prices and blackouts are making it harder to celebrate Christmas, with some unsure how they will afford even a holiday meal. The crisis has deepened amid US fuel restrictions and new sanctions imposed in December.\nPublished On 22 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "DW",
+   "bloque": "Internacional / Europa",
+   "bloque_principal": "Internacional",
+   "titulo": "US: Trump meets new Israeli PM Eisenkot for first time",
+   "enlace": "https://www.dw.com/en/us-trump-meets-new-israeli-pm-eisenkot-for-first-time/a-80282555?maca=en-rss-en-all-1573-rdf",
+   "publicada": "2026-12-22T22:22+00:00",
+   "vista": "2026-12-22T22:44+00:00",
+   "resumen": "The two leaders meet for the first time since Eisenkot took over as Israel's leader.",
+   "texto": "Breaking\nPoliticsIsrael\nUS: Trump meets new Israeli PM Eisenkot for first time\nDecember 22, 2026\nAdvertisement\nUS President Donald Trump received Israeli Prime Minister Gadi Eisenkot at his Mar-a-Lago mansion.\nThis is the first face-to-face meeting between the two leaders since Eisenkot took office on December 10.\nMore to come...",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "DW",
+   "bloque": "Internacional / Europa",
+   "bloque_principal": "Internacional",
+   "titulo": "Russia strikes Kyiv ahead of Christmas ceasefire — mayor",
+   "enlace": "https://www.dw.com/en/russia-strikes-kyiv-ahead-of-christmas-ceasefire-mayor/a-80282545?maca=en-rss-en-all-1573-rdf",
+   "publicada": "2026-12-22T21:59+00:00",
+   "vista": "2026-12-22T22:44+00:00",
+   "resumen": "Russian attacks on the southern Ukrainian city of Zaporizhzhia killed six people and wounded nine others, including a child, Ukraine’s State Emergency Service said.",
+   "texto": "Russia strikes Kyiv ahead of Christmas ceasefire — mayor\nDecember 22, 2026\nRussiaon Tuesday attacked Kyiv with ballistic missiles less than two days before a scheduled Christmas ceasefire, mayor Vitaliy Klitschko said.\nDW reporters heard explosions ringing out exactly 24 hours before the planned Christmas ceasefire, and repeated explosions were heard afterwards.\n\"The ballistic attack is ongoing,\" Klitschko said in a social media post.\nKlitschko said an infrastructure target had been struck on the east side of the Dnipro River.\nRussian strikes disrupt power and heating in Kyiv\nKyiv's Mayor Vitaliy Klitschko said several infrastructure facilities had been damaged in the attack, disrupting essential services as winter sets in.\n“There are disruptions to electricity, heating, and water supply on the left bank and in some other districts.”\nAuthorities imposed emergency power outages across the Ukrainian capital following the strikes.\nRussian strikes kill six in Zaporizhzhia\nRussian attacks on the southern Ukrainian city of Zaporizhzhia killed six people and wounded nine others, including a child, Ukraine’s State Emergency Service said.\n“Two residential buildings, a Red Cross building, five cars, and a store were damaged,” the rescue service said.\nMoscow has intensified attacks on Zaporizhzhia this month. Ukrainian President Volodymyr Zelenskyy warned that Russia “wants to split Zaporizhzhia in two” by destroying its bridges.\nEarlier this month, Russian military chief Valery Gerasimov briefed President Vladimir Putin on plans to storm the city in the coming months.\nAttacks come ahead of US-brokered ceasefires\nFollowing US mediation, Russia and Ukraine have agreed to three temporary ceasefires coinciding with Christmas, New Year’s and Orthodox Christmas.\nThe first truce is scheduled for December 24-26, 2026 while the Orthodox Christmas ceasefire is set for January 6-8, 2027.\nThis is a developing story, more to follow...",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Euronews",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Russia launches strikes on Kyiv and Zaporizhzhia ahead of holiday truces",
+   "enlace": "https://www.euronews.com/2026/12/22/russia-launches-strikes-on-kyiv-and-zaporizhzhia-ahead-of-holiday-truces",
+   "publicada": "2026-12-22T22:24+00:00",
+   "vista": "2026-12-22T22:44+00:00",
+   "resumen": "Ukrainian President Volodymyr Zelenskyy had earlier warned that Moscow wanted to \"split Zaporizhzhia in two.\"",
+   "texto": "Ukrainian President Volodymyr Zelenskyy had earlier warned that Moscow wanted to \"split Zaporizhzhia in two.\"\nRussian forces carried out strikes on Kyiv and Zaporizhzhia on Tuesday, authorities and Ukraine's emergency service said.\n\"Explosions in the city. The capital is under ballistic attack,\" Kyiv Mayor Vitali Klitschko wrote in a post on Telegram on Tuesday evening, a night before a series of holiday truces is set to come into effect.\nIn the southeastern city of Zaporizhzhia, six people were killed and nine were injured in a Russian attack, according to Ukraine's State Emergency Service.\n\"In the evening, the Russian Federation attacked Zaporizhzhia for almost three hours,\" it said. \"Three cars and a five-storey block of flats were on fire - the blazes have been extinguished. Two residential buildings, a Red Cross building, five cars and a shop were damaged.\"\nUkrainian President Volodymyr Zelenskyy had earlier warned that Moscow wanted to \"split Zaporizhzhia in two\" by destroying all bridges in the city. He called Zaporizhzhia the \"most important issue today.\"\nRussian forces have ramped up strikes on the region in recent weeks following Russian leader Vladimir Putin's pledge to take the territory.\nRussian attacks on two buses in Zaporizhzhia earlier this month killed 25 people in one day.\nFor its part, Ukraine has launched a number of fresh attacks on Putin's prized Crimean Bridge over the last week, disrupting traffic between the occupied Crimean Peninsula and the Russian mainland.\nOn Sunday, the General Staff of the Armed Forces of Ukraine said more than 20 hits had been recorded on the bridge, with strikes on the railway section and its arch.\nThe latest attacks come as Ukraine and Russia are set to begin the first of three 48-hour holiday ceasefires overnight Wednesday into Thursday.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "France 24",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Nigeria partially shuts Niger border over refugee influx",
+   "enlace": "https://www.france24.com/en/nigeria-partially-shuts-niger-border-over-refugee-influx",
+   "publicada": "2026-12-22T21:45+00:00",
+   "vista": "2026-12-22T22:44+00:00",
+   "resumen": "In tonight's edition, Nigeria shuts key border crossings with Niger after nearly 13,000 Arab nomads flee across the border. Also, the hidden radioactive threat beneath the surface of Congo’s cobalt boom. And archaeologists have uncovered a burial site linked to the family of one of history's most famous pharaohs, Ramses II.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/nigeria-partially-shuts-niger-border-over-refugee-influx"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Ya está disponible la 'sábana': consulta si tu décimo está premiado",
+   "enlace": "https://www.20minutos.es/nacional/ya-esta-disponible-sabana-premios-loteria-navidad-2026-consulta-si-tu-decimo-esta-premiado_7076931_0.html",
+   "publicada": "2026-12-22T21:27+00:00",
+   "vista": "2026-12-22T22:44+00:00",
+   "resumen": "Loterías y Apuestas del Estado ha publicado el listado oficial con todos los números agraciados en el Sorteo Extraordinario de Navidad.",
+   "texto": "Ya está disponible la 'sábana' de premios de la Lotería de Navidad 2026: consulta si tu décimo está premiado\nBasado en hechos observados y verificados directamente por nuestros periodistas o por fuentes informadas.\nElígenos como tu fuente preferida en Google.\nLoterías y Apuestas del Estado ha publicado el listado oficial con todos los números agraciados en el Sorteo Extraordinario de Navidad.\nLa tradicional 'sábana' de premios de la Lotería de Navidad, que durante décadas ha servido a los lectores de periódicos para comprobar sus décimos, ya está disponible tras la celebración del Sorteo Extraordinario de este martes, 22 de diciembre, en el Teatro Real de Madrid.\nEl número 11076 ha sido agraciado con el Gordo de la Lotería de Navidad 2026, dotado con 400.000 euros por décimo, en una edición en la que se han repartido un total de 2.870 millones de euros en premios.\nA continuación, puedes consultar el listado oficial de números premiados, que incluye también los premios de la pedrea, las aproximaciones y las terminaciones.\nBuscador de números premiados\nComprueba en el siguiente buscador si tu décimo ha resultado premiado en el sorteo de este 22 de diciembre.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "El terremoto en Granada provoca nueve réplicas, dos de ellas de magnitud 2,5 y 2,1",
+   "enlace": "https://www.20minutos.es/andalucia/granada/terremoto-granada-provoca-nueve-replicas-dos-ellas-magnitud-2-5-2-1_7076928_0.html",
+   "publicada": "2026-12-22T21:25+00:00",
+   "vista": "2026-12-22T22:44+00:00",
+   "resumen": "Todos los movimientos sísmicos se han producido en el entorno de la localidad de Cacín, el epicentro del fuerte temblor ocurrido a las 17.32 horas.",
+   "texto": "El terremoto en Granada de magnitud 4,7 registrado a las 17.32 horas de este martes ha provocado hasta nueve réplicas, las dos de mayor intensidad de 2,5 y 2,1 . Según ha informado el Instituto Geográfico Nacional (IGN) en su página oficial, el movimiento sísmico se ha producido a tres kilómetros de profundidad y el epicentro se sitúa en Cacín. Todas las réplicas se han producido en el entorno de la citada localidad. El terremoto se ha sentido en 244 municipios andaluce s, repartidos entre seis provincias: 131 en Granada, 64 en Málaga, 27 en Jaén, 11 en Almería, diez en Córdoba y uno en Sevilla, concretamente en la capital. La Consejería de Presidencia, Sanidad y Emergencias ha informado de la activación de la fase de preemergencia, situación operativa 0, del Plan de Emergencia ante el riesgo sísmico en Andalucía. En cuanto a las réplicas, la primera se ha registrado a las 17.38 horas , con una magnitud de 1,6, seguida de otra de 1,4 a las 17.40 horas y una tercera de 1,8 a las 17.41 horas. No obstante, las dos de mayor magnitud se han producido posteriormente, a las 17.45 y a las 17.47 horas, con valores de 2,5 y 2,1, respectivamente. Posteriormente, se han registrado otros cuatro movimientos sísmicos: uno de 1,4 a las 18.12 horas; otro de 1,2 a las 18.19 horas; uno más de 1,6 a las 18.52 horas, y el último, de 0,4, a las 20.11 horas. Por otro lado, en la provincia de Granada se han registrado desde la pasada madrugada otros diez movimientos sísmicos, con magnitudes comprendidas entre 0,8 y 1,9. Estos terremotos han tenido sus epicentros en la capital granadina, Huétor Tájar, La Zubia (tres), Armilla, Gójar (tres) y Albondón.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Yolanda Ramos cuenta en 'La Revuelta' la confusión que vivió de pequeña: \"Pensaba que mi abuelo era Franco\"",
+   "enlace": "https://www.20minutos.es/television/yolanda-ramos-cuenta-revuelta-confusion-que-vivio-pequena-pensaba-que-mi-abuelo-era-francisco-franco_7076921_0.html",
+   "publicada": "2026-12-22T22:27+00:00",
+   "vista": "2026-12-22T22:44+00:00",
+   "resumen": "La actriz y humorista visitó el programa de David Broncano para presentar la tercera temporada de 'LOL: Si te ríes, pierdes', ya disponible en Prime Video.",
+   "texto": "Yolanda Ramos visitó este martes La Revuelta para presentar la tercera temporada de LOL: Si te ríes, pierdes, ya disponible en Prime Video . Durante la entrevista con David Broncano , la actriz recordó una curiosa anécdota de cuando era pequeña: \"P ensaba que mi abuelo era Francisco Franco\". \"¿Esto es real?\", quiso saber el presentador en una primera instancia. \"Superreal\", confirmó ella. \" ¿Era autoritario el abuelo? \", prosiguió el jiennense con su cuestionario. \"No, yo no lo conocí\", respondió la humorista, que explicó que su abuelo había sido policía y que había muerto dos años antes de que ella naciera. Durante años, ni siquiera se le ocurrió preguntar en casa quién era el hombre del retrato. \"Yo creía que era mi abuelo, pero es que ni siquiera preguntaba [...] Me enteré c uando la cambiaron por la del rey \", precisó Ramos al preguntarle Broncano en qué momento se dio cuenta de que no era su familiar. En ese momento, lo que más le extrañó a Yolanda Ramos fue que nadie fuera a su casa a darles el pésame. \" Nadie, no ha venido nadie, no nos querrán molestar, ¿verdad? \", bromeó al ponerse de nuevo en la piel de cuando era niña. Tras contar la anécdota, Broncano quiso saber si alguna vez le había contado a su padre lo que pensaba de pequeña. \"Se enterará ahora\", contestó por su parte, y a continuación añadió: \"Ah no, que se ha muerto\". El presentador le preguntó entonces directamente si su padre seguía vivo. \"No, no, creo que está vivo\" , respondió ella. Por último, Yolanda Ramos aclaró que su padre \"está muy bien de salud\" y, a petición de Broncano, le dedicó unas palabras por si estaba viendo el programa. \"Papá, si es que estás vivo...\" , empezó la actriz. \"Si nos estás escuchando, comunícate\", remató el presentador para finalizar con la broma.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Deva Cassel explica por qué hizo un retiro de silencio: \"Necesita que mis dudas y temores desaparecieran\"",
+   "enlace": "https://www.20minutos.es/television/deva-cassel-explica-hormiguero-por-que-hizo-un-retiro-silencio-necesita-que-mis-dudas-temores-desaparecieran_7076922_0.html",
+   "publicada": "2026-12-22T21:52+00:00",
+   "vista": "2026-12-22T22:44+00:00",
+   "resumen": "La actriz, hija de Monica Bellucci y Vincent Cassel, visitó el programa de Pablo Motos para presentar 'Año Cero: el nacimiento de Cristo'.",
+   "texto": "Deva Cassel ha sido la invitada de este martes en El Hormiguero . La actriz, hija de Monica Bellucci y Vincent Cassel, visitó el programa de Pablo Motos para presentar Año Cero: el nacimiento de Cristo , la nueva película que protagoniza y que llega a los cines el 25 de diciembre. Durante la entrevista, el presentador le preguntó por el retiro de silencio que hizo en Marruecos para preparar su papel: \"¿En qué momento empiezan a pasar cosas en tu cabeza?\". \"Lo que necesitaba para este proyecto en concreto era meterme en un estado en el que todo estuviese amortiguado , en el que no hubiese caos ni interno ni externo y que todas esas dudas y temores que pudieran surgir de mi vida personal desapareciesen completamente\", contó ella por su parte. La intérprete pasó una semana sin guía en un alojamiento que le había buscado una persona del equipo de producción y, hasta que llegó, apenas sabía cómo era el lugar. \"La verdad es que me encontré allí, en mitad de las montañas con unas palmeras en un hotelito muy pequeño, que no había nadie allí\", recordó al respecto. \"Y bueno, ni música ni teléfono, como te decía\", añadió Cassel, que solamente se llevó un libro en cuanto a entretenimiento personal, aunque apenas lo abrió. \"Quería que mi mente estuviera completamente despejada y ser consciente plenamente de lo que estaba pasando en mi interior\" , explicó. Durante aquellos días, la intérprete madrugaba, daba largos paseos, se acostaba temprano y parte de su día lo dedicaba a escribir. \" Iba escribiendo todo lo que me iba surgiendo, todo lo que sentía, todo lo que se me ocurría \", relató.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "The Objective",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Julieta, la bebé que recibió los pulmones más pequeños del mundo, recibe el alta hospitalaria",
+   "enlace": "https://theobjective.com/sanidad/2026-12-22/julieta-bebe-recibio-pulmones-pequenos-mundo-alta-hospitalaria/",
+   "publicada": "2026-12-22T22:26+00:00",
+   "vista": "2026-12-22T22:44+00:00",
+   "resumen": "Julieta, la bebé a la que con menos de medio año trasplantaron los pulmones más pequeños del mundo, procedentes de un donante recién nacido, dos órganos […]",
+   "texto": "Julieta , la bebé a la que con menos de medio año trasplantaron los pulmones más pequeños del mundo , procedentes de un donante recién nacido , dos órganos diminutos que cabían en las manos de un adulto, ha salido del hospital y se va a casa con su familia. El Hospital de La Paz de Madrid , donde se practicó este trasplante con el donante y la receptora más jóvenes del mundo , ha informado a través de X de que Julieta ha recibido el alta hospitalaria . «La pequeña, que recibió en el Hospital La Paz el trasplante de los pulmones más pequeños del mundo cuando aún no había cumplido seis meses , ha recibido el alta hospitalaria », ha escrito este centro, junto a una foto de los médicos y los padres de esta bebé, protagonista de este hito de la sanidad madrileña . Francia registra el primer nacimiento de un bebé tras un transplante de útero THE OBJECTIVE Hasta el caso de Julieta , en la literatura científica mundial no existía evidencia de un trasplante bipulmonar completado con órganos de este tipo y tamaño tan reducido. Desde que nació, Julieta presentó una insuficiencia respiratoria muy grave provocada por un déficit de surfactante de la proteína B , una alteración genética sin curación farmacológica que impedía el normal funcionamiento de sus pulmones y comprometía su supervivencia. A la espera de que llegasen los órganos, Julieta necesitó de un sistema de oxigenación por membrana extracorpórea (ECMO) , una técnica que extrae la sangre, la oxigena fuera del organismo y la devuelve al cuerpo, proporcionando soporte cuando los pulmones no pueden cumplir su función. Y a los dos meses de vida tuvieron que conectarla a una máquina para poder respirar , según detallaron sus médicos. Ahora, tras recibir los dos pulmones de un recién nacido que estaba en asistolia , Julieta respira ya por sí misma , sin ningún tipo de soporte, a excepción de un poco de oxígeno, como explicó recientemente a los periodistas su madre, Ana . La Paz , acreditado como unidad de referencia en Cirugía Torácica Pediátrica Compleja y en Vía Aérea Central Pediátrica Compleja , ha completado en lo que va de año —hasta el 11 de diciembre — 75 trasplantes pediátricos , entre ellos cinco bipulmonares .",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "The Objective",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "De la Espriella no asistirá a la reunión del Escudo de las Américas convocada por Trump",
+   "enlace": "https://theobjective.com/internacional/2026-12-22/de-la-espriella-no-asistira-escudo-americas-trump/",
+   "publicada": "2026-12-22T21:57+00:00",
+   "vista": "2026-12-22T22:44+00:00",
+   "resumen": "El presidente de Colombia, Abelardo De La Espriella, no asistirá a la reunión de líderes del Escudo de las Américas convocada por su homólogo estadounidense, Donald […]",
+   "texto": "El presidente de Colombia, Abelardo De La Espriella , no asistirá a la reunión de líderes del Escudo de las Américas convocada por su homólogo estadounidense, Donald Trump , para el 29 de diciembre en Florida, informó este martes la Presidencia. En su lugar acudirá el vicepresidente, José Manuel Restrepo , como ha ocurrido en ocasiones anteriores en las que el mandatario ha delegado su participación en encuentros internacionales. La reunión tendrá lugar en Mar-a-Lago, la residencia de Trump en Palm Beach , y reunirá a representantes de los países miembros de esta iniciativa multilateral de seguridad impulsada por el líder republicano estadounidense para combatir el narcotráfico y el crimen organizado. Rubio advierte de que el cambio en Cuba «es inevitable» en plena presión militar de EEUU THE OBJECTIVE El presidente de Ecuador, Daniel Noboa, confirmó el lunes la celebración de la cita tras recibir una invitación de Trump, mientras que el Gobierno de Panamá anunció que su mandatario, José Raúl Mulino, también asistirá . De La Espriella recibió igualmente una invitación del presidente estadounidense, pero decidió no acudir «en cumplimiento de su compromiso público de no salir del país» , según el comunicado de la Presidencia colombiana. Trump asegura que Netanyahu busca desestabilizar al nuevo Gobierno israelí THE OBJECTIVE La cita en Florida se producirá menos de un mes antes de la reunión oficial del Escudo de las Américas prevista para los próximos 27 y 28 de enero en Medellín , según había anunciado el Gobierno colombiano. La Presidencia señaló que De La Espriella agradece a Trump la invitación y reiteró la voluntad de Colombia de fortalecer las relaciones bilaterales y la cooperación internacional en materia de seguridad .",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "The Objective",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "EEUU ataca un carguero frente a Omán tras intentar romper el bloqueo naval a Irán",
+   "enlace": "https://theobjective.com/internacional/2026-12-22/eeuu-ataca-carguero-oman-romper-bloqueo-naval-iran/",
+   "publicada": "2026-12-22T21:53+00:00",
+   "vista": "2026-12-22T22:44+00:00",
+   "resumen": "El Ejército estadounidense ha atacado este martes un carguero mientras navegaba frente a las costas de Omán que intentó romper el bloqueo impuesto a los puertos […]",
+   "texto": "El Ejército estadounidense ha atacado este martes un carguero mientras navegaba frente a las costas de Omán que intentó romper el bloqueo impuesto a los puertos de Irán , desde donde zarpó. Las fuerzas del Mando Central del Ejército de Estados Unidos (CENTCOM) han anunciado en un comunicado que sus fuerzas han « inutilizado un buque de carga comercial (…) después de que la tripulación del buque hiciera caso omiso de las repetidas advertencias e intentara violar el bloqueo naval vigente contra Irán ». Se trata de la embarcación ‘M/V Ken G’ , con bandera de Panamá , según ha agregado Washington , que ha sido objeto de un ataque de « precisión », inutilizando « por completo (su) propulsión », lo que explica que no se hayan registrado heridos entre la tripulación. El buque, que había zarpado de Bandar Abbas , en Irán , intentó evadir a las fuerzas estadounidenses en múltiples ocasiones y había sido escoltado hasta el golfo de Omán por el CENTCOM «antes de intentar huir de nuevo de las aguas regionales». EEUU captura un carguero iraní que pretendía burlar su bloqueo del estrecho de Ormuz THE OBJECTIVE El Centro de Operaciones de Comercio Marítimo de Reino Unido ( UKMTO , por sus siglas en inglés), por su parte, ha informado de un « incidente de seguridad marítima en el que se han visto implicados un granelero y fuerzas militares » y que no ha dejado víctimas . Según este organismo vinculado a la Armada británica , el suceso ha tenido lugar frente a las costas de la localidad omaní de Sohar , en el norte del país. Irán ha declarado cerrado el estrecho de Ormuz —paso estratégico del petróleo desde el golfo Pérsico a países de todo el mundo— a causa de la ofensiva lanzada en febrero por Estados Unidos e Israel contra el país y ha advertido de que solo es seguro cruzar a través de las rutas autorizadas por sus Fuerzas Armadas . Estados Unidos , por su parte, asegura que no hay bloqueo del estrecho de Ormuz porque controla este paso militarmente, una presencia que se limita a la parte exterior del mismo, por donde afirma que escolta a buques para garantizar la continuidad de la exportación de petróleo desde Oriente Próximo",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "SIC Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Sismo de magnitude 2,7 registado em Sesimbra",
+   "enlace": "https://sicnoticias.pt/pais/2026-12-22-sismo-de-magnitude-27-registado-em-sesimbra-1bd9260d",
+   "publicada": "2026-12-22T22:23+00:00",
+   "vista": "2026-12-22T22:44+00:00",
+   "resumen": "Abalo foi registado pouco depois das 21:30 desta terça-feira, a 18 quilómetros a oeste-sudoeste de Sesimbra.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: HTTP Forbidden for url: https://sicnoticias.pt/pais/2026-12-22-sismo-de-magnitude-27-registado-em-sesimbra-1bd9260d"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Trump afirma que Netanyahu está \"a tentar sabotar o novo Governo\"",
+   "enlace": "https://cnnportugal.iol.pt/donald-trump/benjamin-netanyahu/trump-afirma-que-netanyahu-esta-a-tentar-sabotar-o-novo-governo/20261222/6b2af3160cf22114c912c0ea",
+   "publicada": "2026-12-22T22:00+00:00",
+   "vista": "2026-12-22T22:44+00:00",
+   "resumen": "declara&#xe7;&#xf5;es do presidente dos EUA foram proferidas ante do encontro com Gadi Eisenkot na Florida. O Ir&#xe3;o ser&#xe1; um dos temas centrais da reuni&#xe3;o",
+   "texto": "declarações do presidente dos EUA foram proferidas ante do encontro com Gadi Eisenkot na Florida. O Irão será um dos temas centrais da reunião\nO Presidente norte-americano, Donald Trump, disse esta terça-feiranão ter visto os avisos sobre o Irão do ex-primeiro-ministro israelita Benjamin Netanyahu, pouco antes de reunir com o seu sucessor, Gadi Eisenkot, comentando que está \"a tentar sabotar o novo Governo\".\nA poucas horas do esperado primeiro encontro de Trump com Eisenkot, na sua residência em Mar-a-Lago, na Florida, Netanyahu avisou, numa entrevista à estação Fox News, que \"o tempo está a esgotar\" para agir contra o Irão.\nAnteriormente, o político israelita tinha criticado o novo executivo de Eisenkot por cancelar uma operação contra a República Islâmica, mesmo sem apoio de Washington, durante a transição de poder em Israel.\nNetanyahu afirmou que existe uma agenda bilateral \"enorme\" na reunião desta terça-feira, mas a prioridade deve ser \"tomar medidas contra o Irão que ajudem a derrubar o regime\".\nO agora líder da oposição israelita lamentou que o novo Governo, empossado em 10 de dezembro, tenha perdido \"a oportunidade de agir rapidamente, numa janela temporal significativa, para impedir o Irão de desenvolver armas letais\", mas continuará a apoiar uma ação que venha a ser decidida agora.\nQuestionado posteriormente pelo portal Axios se Netanyahu estava a procurar sabotar a reunião com o seu sucessor, Donald Trump começou por dizer que não viu as declarações do seu antigo aliado israelita.\n\"Não sei se ele está a tentar sabotar o encontro, mas, certamente, está a tentar sabotar o novo Governo\", comentou.\nUm conselheiro de Trump que assistiu à entrevista disse, segundo o Axios, que \"transmitia uma imagem de ex-namorada louca\".\nAs declarações do ex-primeiro-ministro israelita foram também mal recebidas pelo titular da diplomacia de Telavive, que acusou Netanyahu de \"prejudicar o Estado de Israel e a sua segurança\", num novo episódio da alta tensão entre o novo Governo e o agora líder da oposição.\n\"A intifada de Netanyahu continua\", criticou Yair Lapid, observando que \"nunca antes um líder da oposição israelita deu uma entrevista nos Estados Unidos poucas horas antes de o primeiro-ministro se reunir com o Presidente norte-americano\".\nGadi Eisenkot disse na segunda-feira que o Irão será o tema central do encontro com o líder da Casa Branca, que descreveu como o \"maior amigo\" de Israel.\n\"A minha posição inabalável durante décadas tem sido a de que o Irão não deve possuir armas nucleares\", advertiu o chefe do Governo antes de partir de Israel, não sendo claro o modo como pretende evitá-lo.\nNo mesmo dia, o novo ministro da Defesa israelita, Avigdor Lieberman, admitiu ter cancelado uma ordem de Netanyahu para preparar um ataque contra o Irão antes da transição de poder.\nAntes da reunião desta terça-feira na Florida, Donald Trump transmitiu ao Axios que se sente otimista e elogiou \"um ambiente muito positivo\" com o novo chefe de Governo israelita.\nNas suas declarações ao portal norte-americano, o líder da Casa Branca não se quis alongar sobre o Irão, referindo apenas que \"uma mudança de regime é algo complexo\", apesar de sustentar que o poder em Teerão é esta terça-feira diferente desde a ofensiva israelo-americana em fevereiro passado.\nNo entanto, avisou que, mesmo que o regime teocrático seja derrubado, \"não se vai arranjar um bom rapaz\", nem aparecer \"uma pessoa maravilhosa, um autêntico escuteiro\".\nIsrael atacou o Irão em junho de 2025 com a cooperação dos Estados Unidos e, em fevereiro passado, os dois países lançaram uma vasta campanha aérea contra a República Islâmica, abrindo um conflito que se alastrou a quase todo o Médio Oriente.\nAntigo aliado próximo de Donald Trump, Benjamin Netanyahu recebeu o seu apoio antes das eleições israelitas, em 27 de outubro.\nMas o Presidente norte-americano começou rapidamente a elogiar Eisenkot quando percebeu que o antigo chefe das forças armadas e líder do partido Yashar! (Íntegro!) iria conseguir uma maioria para formar Governo.\n\"O Presidente [Trump] aguarda com expectativa ouvir diretamente do primeiro-ministro Eisenkot os seus planos para reforçar a segurança de Israel, promover a estabilidade regional e consolidar a parceria histórica entre as nossas duas nações\", disse um porta-voz da Casa Branca.\nOs dois dirigentes vão discutir formas de impedir o Irão de adquirir armas nucleares, avançar com o plano de 20 pontos de Washington para a Faixa de Gaza, preservar a estabilidade na Cisjordânia e explorar formas de promover a paz regional, acrescentou.\nOs Estados Unidos estão também a mediar as negociações de paz entre Israel e o Líbano, que não são porém reconhecidas pelo grupo xiita Hezbollah, aliado de Teerão.\nOs confrontos diretos com o Hezbollah nos últimos três anos levaram Israel a invadir o sul do Líbano e as suas tropas continuam no terreno.\nDo mesmo modo, as forças israelitas mantêm uma ocupação no sul da Síria, desde a queda do regime de Bashar al-Assad, em dezembro de 2024.\nNas suas declarações ao Axios, Donald Trump indicou que vai também pedir a Eisenkot que alcance um acordo com as novas autoridades de Damasco.\n\"Acho que ele quer. O Bibi [Netanyahu] até queria, de certa forma, mas o problema com o Bibi é que com ele nunca se sabe…\", adicionou.\nAntes de ser eleito, Gadi Eisenkot acusou o então primeiro-ministro de minar as relações com os Estados Unidos, comprometendo-se a restabelecer o diálogo com Washington, que considera um \"pilar central\" da segurança israelita e do Médio Oriente.\nPouco antes da reunião, o gabinete do novo líder de Israel anunciou que Eisenkot oferecerá simbolicamente uma pedra proveniente de Jabalia, no norte da Faixa de Gaza, onde o seu filho Gal morreu em combate em 2023, com uma oliveira esculpida a partir de fragmentos de projéteis disparados pelo grupo islamita Hamas contra território israelita.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Sobe para 88 o número de mortos no Equador devido às chuvas do El Niño",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3104032/sobe-para-88-o-numero-de-mortos-no-equador-devido-as-chuvas-do-el-nino#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-22T22:34+00:00",
+   "vista": "2026-12-22T22:44+00:00",
+   "resumen": "",
+   "texto": "O número de mortos devido às chuvas fortes associadas ao fenómeno do El Niño no Equador já ascende a 88, segundo informou hoje a Secretaria Nacional de Gestão de Riscos (SNGR). A SNGR é a entidade que contabiliza os efeitos do evento climático desde 29 de agosto passado, quando foi declarado o alerta vermelho no país. De acordo com aquela entidade, ainda há três pessoas desaparecidas, uma na província de Guayas e duas na de Manabí, devido a um deslizamento ocorrido a 05 de dezembro em San Vicente, declarada zona de calamidade, onde na última sexta-feira outro deslizamento de terras causou a morte de vinte pessoas. Nas primeiras horas de hoje, San Vicente voltou a enfrentar chuvas fortes, que provocaram mais danos nas vias. As chuvas fortes deixaram feridos em várias províncias e 88 mortos, além de afetarem um total 350.483 pessoas. Segundo os registos da SNGR, 84.500 habitações foram afetadas e 332 ficaram destruídas. Além disso, cerca de cem quilómetros de vias, 82 pontes, diversas infraestruturas educativas e de saúde, assim como milhares de hectares de culturas ficaram afetadas. As precipitações causaram 3.422 eventos adversos, a maioria deles inundações (59,53%) e deslizamentos de terras (17,94%) e afetaram especialmente as populações das províncias costeiras de Guayas, Manabí, Esmeraldas, na fronteira com a Colômbia, El Oro, que faz fronteira com o Peru, Santa Elena e Galápagos, assim como a tropical Los Ríos e a andina Bolívar. Embora Los Ríos registe o maior número de pessoas afetadas (111.119), Manabí é a província onde morreram mais pessoas por causa da tempestade (34), vinte delas após o aluvião da passada sexta-feira. No passado dia 13 de dezembro, o Governo declarou estado de emergência nacional devido à intensificação dos impactos do El Niño sobre a população e, no dia seguinte, o presidente, Daniel Noboa, declarou como prioridade a atenção a essa emergência, com o objetivo de mobilizar recursos. Leia Também: Inundações no Equador deixam 19 mortos e um desaparecido",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Samsung quer lançar relógios com ecrãs mais brilhantes e eficientes",
+   "enlace": "https://www.noticiasaominuto.com/tech/3103770/samsung-quer-lancar-relogios-com-ecras-mais-brilhantes-e-eficientes#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-22T22:30+00:00",
+   "vista": "2026-12-22T22:44+00:00",
+   "resumen": "",
+   "texto": "A Samsung está a avaliar substituir os ecrãs OLED atualmente presentes nos seus relógios inteligentes por mostradores com tecnologia microLED, conta o site ETNews. É preciso lembrar que ecrãs com tecnologia microLED recorrem a LEDs menores do que cabelos humanos e, comparado com os atuais OLED, esta tecnologia permite oferecer um melhor contraste, assim como maior iluminação e durabilidade. Na prática, isto significa que dispositivos com ecrã microLED consomem menos energia e melhoram a legibilidade em ambientes exteriores - o que serviria para tornar os relógios inteligentes modernos ainda melhores. Os óculos mais avançados da Meta terão mais um rival Os óculos da Meta equipados com ecrã, os Meta Ray-Ban Display, terão de competir no próximo ano com óculos desenvolvidos pela Samsung e pela Google que também estarão equipados com ecrã. Miguel Patinha Dias | 22:30 - 21/12/2026 A informação de que a Samsung pretende apostar na tecnologia microLED para os seus relógios inteligentes indica que a empresa sul-coreana já deu início à fase de testes. A divisão da tecnológica dedicada ao desenvolvimento e produção de ecrãs, a Samsung Display, investiu recentemente cerca de 216 milhões de euros na fabricante de chips microLED ams Osram, com as duas partes a unirem-se também no que diz respeito à investigação e desenvolvimento. Mais ainda, parte da capacidade de produção da ams Osram na fábrica da Malásia, será alocada à Samsung Display, o que mostra um estreia de relações assinalável entre as duas empresas. De momento, o objetivo da Samsung Display é criar uma linha de produção com caráter piloto que sirva para avaliar a estabilidade e qualidade desta tecnologia de ecrãs em relógios inteligentes - um passo necessário antes que possa ter lugar a produção em massa. Samsung está prestes a revelar uma nova geração de televisões A Samsung partilhou um pequeno teaser onde confirma que apresentará novas televisões logo nos primeiros dias de 2027, deixando a ideia que os novos modelos representarão um passo em frente para este tipo de gadgets. Miguel Patinha Dias | 19:30 - 21/12/2026 Serve lembrar que a Samsung não é a única fabricante de relógios inteligentes interessada em desenvolver ecrãs microLED para estes dispositivos. A Apple também tentou aplicar esta tecnologia de ecrãs aos seus Apple Watch, com o projeto a ser abandonado em 2024 devido não só à dificuldade como também ao facto de ser mais caro de produzir. É improvável que a Samsung venha a lançar relógios inteligentes com ecrãs microLED em 2027, mas é bastante provável que o possa fazer algures durante os próximos anos. Leia Também: Temos boas e más notícias sobre o próximo dobrável triplo da Samsung",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "PSP detém homem por agressões e ameaças à mulher em Portalegre",
+   "enlace": "https://www.noticiasaominuto.com/pais/3103923/violencia-domestica-psp-detem-homem-por-agressoes-e-ameacas-a-mulher-em-portalegre#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-22T22:17+00:00",
+   "vista": "2026-12-22T22:44+00:00",
+   "resumen": "",
+   "texto": "Um homem de 39 anos foi detido pela PSP, em flagrante delito, por violência doméstica contra a mulher, que sofreu agressões, ameaças e injúrias, em Portalegre, revelou hoje aquela força policial. Em comunicado publicado nas redes sociais, o Comando Distrital de Portalegre da Polícia de Segurança Pública (PSP) explicou que o homem foi detido, na segunda-feira à noite, através da Esquadra de Competência Territorial. No âmbito \"do episódio de violência doméstica\", a vítima, cuja idade não foi divulgada, \"sofreu agressões, ameaças e injúrias\", tendo ligado \"via 112 a relatar o sucedido e a solicitar auxílio\". \"Rapidamente e após ter conhecimento da chamada telefónica efetuada pela vítima, a PSP de Portalegre fez deslocar vários meios policiais para a referida residência onde a vítima se encontrava\", lê-se no comunicado. Já no local, acrescentou a PSP, perante os agentes policiais, o suspeito tentou novamente agredir a companheira, mas não o conseguiu. A PSP, \"para imobilizar o indivíduo, teve que utilizar a força estritamente necessária para fazer cessar aquele comportamento criminoso, procedendo à sua algemagem e consequente detenção em flagrante delito\", é ainda referido. O suspeito foi presente hoje a primeiro interrogatório judicial, acrescentou a Polícia, aguardando-se \"a aplicação das respetivas medidas de coação\". Leia Também: Violência doméstica. Maioria das crianças acolhidas tinha até seis anos",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Pedro Duarte diz que trânsito na Ponte Luiz I seria \"muito contraditório\"",
+   "enlace": "https://www.noticiasaominuto.com/pais/3103762/pedro-duarte-diz-que-transito-na-ponte-luiz-i-seria-muito-contraditorio#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-22T22:16+00:00",
+   "vista": "2026-12-22T22:44+00:00",
+   "resumen": "",
+   "texto": "O presidente da Câmara do Porto, Pedro Duarte, considerou hoje que seria \"muito contraditório\" permitir que o trânsito automóvel voltasse a circular sem restrições na Ponte Luiz I quando o município tem restringido o trânsito no centro histórico. \"A questão de fundo é que nós temos tido uma política de tentar limitar a utilização do automóvel, nomeadamente no centro histórico (...). Seria muito contraditório nós dentro da cidade estarmos a limitar o trânsito e, de repente, abrirmos uma via de entrada direta no nosso centro histórico, que seria incontrolável do ponto de vista da gestão\", afirmou hoje o autarca, na reunião de executivo da Câmara do Porto. Pedro Duarte, eleito pela coligação PSD/CDS/IL, respondia a questões colocadas pelo vereador do PS Manuel Pizarro e contextualizou que a decisão de cortar o trânsito na ponte foi tomada pelo anterior executivo e é uma \"boa medida\". \"Foi uma boa medida e nós não temos grandes condições para a reverter. Já o disse ao presidente da Câmara de Gaia e estamos em conversas muito saudáveis e muito cordiais para ver se eventualmente encontramos algumas exceções [para circular trânsito automóvel] porque ele tem alguma pressão do ponto de vista económico de quem está daquele lado (...)\", explicou. Pedro Duarte acrescentou que terá uma reunião com o seu homólogo de Gaia, Luís Filipe Menezes, também eleito por uma coligação PSD/CDS/IL. A 15 de dezembro, Luís Filipe Menezes garantiu, numa reunião do executivo gaiense, que vai conseguir fazer reabrir totalmente o trânsito automóvel no tabuleiro inferior da Ponte Luiz I, criticando a \"radicalidade\" das suas restrições. \"A ponte vai abrir comigo, vai abrir ao trânsito. Só que eu tenho uma postura de não querer ter uma relação com a Câmara do Porto de isenção de qualquer tipo de iniciativa: foi o que aconteceu durante 12 anos em que as anteriores câmaras (...) a única coisa que fizeram em comum era cumprimentar-se no São João [festa] a meio da ponte, de resto não fizeram um 'charuto' em comum\", disse à data. No início da sua intervenção sobre este assunto - levado à reunião após o recebimento de uma carta de empresários sediados em Gaia que reivindicam a reabertura da ponta ao trânsito geral durante o dia (está fechada entre as 06:00 e as 20:00) - Menezes criticou a \"radicalidade\" desta medida, cuja reversão constava do seu programa eleitoral. \"Após recebermos essa carta reiterámos ao executivo da Câmara do Porto que gostaríamos de nos sentar à mesa para discutir globalmente este assunto\", disse o presidente da Câmara de Gaia, que admitiu, no entanto, mais à frente na discussão, \"algumas limitações de horas\" para o trânsito corrente, mas defendeu a sua utilização para fins turísticos e empresariais até estar construída a ponte pedonal já protocolada entre Porto e Gaia. O autarca considera ainda que os anteriores presidentes da Câmara de Gaia e do Porto, respetivamente Eduardo Vítor Rodrigues (PS) e Rui Moreira (independente) cometeram uma \"ilegalidade\" ao decidirem fechar o tabuleiro inferior da ponte ao trânsito automóvel (exceto para transportes públicos) em 2023, após obras de reabilitação, por ignorarem o papel da Infraestruturas de Portugal (IP) na gestão daquela. Empresários hoteleiros, do Vinho do Porto, comerciantes e taxistas de Vila Nova de Gaia querem que os carros voltem a passar no tabuleiro inferior da Ponte Luiz I, no sentido Porto-Gaia, segundo uma carta enviada aos respetivos autarcas. Na missiva, dizem que as suas atividades \"têm sido particularmente penalizadas\" pela decisão de restringir o tráfego automóvel durante o dia. Leia Também: Transportes no Porto. Passes mantêm preços, mas bilhetes ficam mais caros",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Cinemateca com retrospetivas a Frampton, Mitchell Leisen e Margarida Gil",
+   "enlace": "https://www.noticiasaominuto.com/cultura/3103963/cinemateca-dedica-retrospetivas-a-hollis-frampton-mitchell-leisen-e-margarida-gil-em-2027#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-22T22:14+00:00",
+   "vista": "2026-12-22T22:44+00:00",
+   "resumen": "",
+   "texto": "A programação da Cinemateca Portuguesa, em Lisboa, para a primeira metade de 2027 explora diferentes momentos do cinema americano e português e inclui retrospetivas dedicadas a realizadores como Hollis Frampton, Mitchell Leisen e Margarida Gil. Segundo a Cinemateca Portuguesa, num comunicado hoje divulgado, \"o primeiro semestre do novo ano será povoado pelo desvendamento (ou redescoberta) de pérolas do cinema português e internacional, pelo percorrer das transformações do cinema de Hollywood ou pela demonstração da importância da família\". O novo ano será dedicado a \"grandes retrospetivas, integrais (ou perto) de várias filmografias de inúmeros realizadores internacionais, que, de uma forma ou outra, deixaram a sua marca no firmamento cinematográfico mundial\". Já na primeira metade do ano, serão alvo de retrospetiva os trabalhos do cineasta de pendor etnográfico, montador e programador francês, radicado em Portugal desde os anos 1990, Pierre-Marie Goulet, e do norte-americano Hollis Frampton, \"conhecido pelo seu cinema estrutural, que também se interessou pela poesia, fotografia e ensaio\", ambos em fevereiro. Em março, haverá um ciclo dedicado à realizadora portuguesa Margarida Gil, \"ativa desde a década de 1970, com uma obra notável que se desdobra tanto no mundo do cinema como da televisão\", que incluirá também eventos paralelos. Abril será dedicado ao cinema \"psicológico, melancólico e noir\" do realizador alemão John Brahm, e maio a uma das mais reconhecidas cineastas da nova vaga de Hong Kong, Ann Hui, e ao realizador e figurinista norte-americano Mitchell Leisen, \"conhecido pelos seus polidos melodramas e 'screwball comedies' dos anos 1930 e 1940\". Em junho, estará em destaque a obra do realizador polaco Grzegorz Królikiewicz, \"cujos filmes estão fortemente associados à experimentação formal e um uso idiossincrático do espaço no cinema\", e do \"mestre máximo do cinema burlesco americano do início do século XX, Buster Keaton\". Em julho, a Cinemateca Portuguesa tem programado um ciclo dedicado à obra de um dos pioneiros do movimento nova vaga de Taiwan dos anos 1980, Edward Yang, \"conhecido pelas suas meditações sobre a vida e a família na geografia emotiva de Taipei\". A programação da primeira metade do ano \"explora, de diferentes ângulos, diferentes momentos do cinema americano e português\", iniciando em fevereiro o ciclo \"Velha Nova Hollywood\", que será inaugurado com a presença da escritora, historiadora de cinema e criadora, produtora e apresentadora do 'podcast' You Must Remember This, Karina Longworth. Para março está marcado o programa \"Entuziazm\", que inclui filmes de José Leitão de Barros, Manoel de Oliveira, Reinaldo Ferreira, Eduardo Chianca de Garcia \"e cria ligações com um universo cinematográfico internacional composto por títulos de Dziga Vertov, Carl Dreyer, Robert Flaherty ou Aleksandr Medvedkin\". A programação para abril inclui a segunda parte do ciclo dedicado ao Cinema Experimental Português e aos artistas plásticos nacionais que utilizaram suportes de filme nas suas práticas nas décadas de 1960 e 1970, que teve início em novembro do ano passado. No novo ano regressa a rubrica \"Histórias do Cinema\", com o crítico e programador Federico Rossin a dedicar uma semana de conferências a Mario Bava, \"um dos grandes nomes da idade dourada do cinema de terror italiano e do giallo\", em maio, e o crítico Adrian Martin a \"olhar a pente-fino cinco filmes de Michael Powell, realizador sobejamente conhecido pela sua colaboração com Emeric Pressburger (que resultou em clássicos britânicos incontornáveis), mas também em nome próprio, como o fiasco-tornado-filme-de-culto 'Peeping Tom' (1960)\", em maio. O cineasta inglês Chris Petit é o \"Realizador Convidado a colocar a sua filmografia em diálogo com uma constelação de filmes que conversa com os seus\", em abril. A programação da Cinemateca para o novo ano inclui também o ciclo temático \"As Ilhas Portuguesas – 100 Anos de Cinema Insular\", a conclusão do ciclo dedicado ao realizador norte-americano Frank Borzage e continuação da retrospetiva do cineasta japonês Hiroshi Shimizu. Leia Também: Guillermo del Toro: Usar IA é como competir com o Usain Bolt num carro",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Irão diz que cinco petroleiros sofreram explosões no estreito de Ormuz",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3104027/medio-oriente-irao-diz-que-cinco-petroleiros-sofreram-explosoes-no-estreito-de-ormuz#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-22T22:12+00:00",
+   "vista": "2026-12-22T22:44+00:00",
+   "resumen": "",
+   "texto": "As Forças Armadas iranianas adiantaram hoje que cinco petroleiros sofreram explosões e incêndios no estreito de Ormuz, três destes após atingirem minas, e voltou a advertir que as embarcações que navegam por rotas \"não autorizadas\" correm o mesmo perigo. \"Dois destes petroleiros sofreram explosões e incêndios enquanto realizavam transferências não autorizadas de petróleo bruto de navio para navio, na parte leste do Estreito de Ormuz. Outros dois, que participaram no contrabando de petróleo bruto nos últimos dias, sofreram explosões e incêndios após colidirem com minas navais na zona oeste daquela via marítima\", detalhou a Força Naval da Guarda Revolucionária iraniana num comunicado divulgado pela agência Tasnim. A unidade militar de elite iraniana assegurou que monitoriza permanentemente as atividades dos navios infratores em todo o Golfo Pérsico e no estreito de Ormuz, sublinhando que nem as mudanças de rota nem o desligamento dos sistemas de posicionamento impedirão a identificação destas embarcações. \"Os proprietários e capitães das embarcações devem abster-se de participar no contrabando de petróleo, de navegar por rotas não autorizadas e de transitar sem coordenação com o Centro de Controlo de Tráfego Marítimo do Estreito de Ormuz\", advertiu o exército ideológico do Irão. Por sua vez, a Marinha iraniana afirmou hoje, noutro comunicado, que um petroleiro pegou fogo depois de colidir com uma mina naval na zona leste do estreito, depois de entrar numa \"zona proibida\". Os incidentes ocorrem no contexto da disputa entre Teerão e Washington pelo controlo de Ormuz, iniciada com o início da guerra em 28 de fevereiro. O Irão tem restringido o tráfego marítimo através do estreito, enquanto os Estados Unidos mantêm um bloqueio naval aos portos iranianos. A agência britânica de Operações de Comércio Marítimo (UKMTO, na sigla em inglês) registou, até ao momento em dezembro, pelo menos 27 incidentes marítimos no estreito de Ormuz, no Golfo Pérsico e no Golfo de Omã. Segundo a UKMTO, o tráfego de embarcações por Ormuz continua cerca de 80% abaixo dos níveis anteriores à guerra. A escalada dos incidentes coincide com um ataque, reivindicado na segunda-feira à noite pela Guarda Revolucionária, contra uma instalação militar norte-americana na base aérea de Ali al-Salem, no Kuwait. A ação foi uma represália a uma alegada violação do espaço aéreo iraniano por parte dos Estados Unidos. O exército do Kuwait confirmou que as suas defesas aéreas responderam a ameaças de mísseis e drones, sem registar vítimas ou danos. Leia Também: UKMTO: Dois navios em chamas após serem atingidos por projéteis em Ormuz",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Sporting teve novo golo anulado frente ao Estoril e Alvalade reagiu assim",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3104024/sporting-teve-novo-golo-anulado-frente-ao-estoril-e-alvalade-reagiu-assim#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-22T22:11+00:00",
+   "vista": "2026-12-22T22:44+00:00",
+   "resumen": "",
+   "texto": "O Sporting-Estoril Praia teve um coro de assobios perto do apito para o intervalo, depois de os leões terem visto um segundo golo anulado nos primeiros 45 minutos da partida desta terça-feira. Num momento em que um pontapé livre ainda não tinha sido batido, Sergi Altimira empurrou de forma ostensiva o seu adversário direto, mas a bola seguiu e entrou no fundo da baliza após um cabeceamento de Gonçalo Inácio. No entanto, o VAR interveio para chamar o árbitro à cabine, de forma a anular o lance e mandar o livre ser repetido, já que o lance foi antes de a bola partir dos pés de Zalazar. Ainda assim, o Estádio de Alvalade foi à loucura e reagiu com um coro quase infinito de assobios. A verdade é que não há margem para dúvidas e o lance foi bem ajuizado, mas certamente que a demora de David Silva ajudaram ao 'incendiar' do ambiente nas bancadas. Confira o vídeo do lance que gerou (muita) polémica. Leia Também: 'Passadeira leonina' convidou Begraoui a marcar e Estoril já vence",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "O inverno chegou: 5 coisas que deve mudar de lugar em casa",
+   "enlace": "https://www.noticiasaominuto.com/lifestyle/3103681/o-inverno-chegou-5-coisas-que-deve-mudar-de-lugar-em-casa#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-22T22:00+00:00",
+   "vista": "2026-12-22T22:44+00:00",
+   "resumen": "",
+   "texto": "O inverno chegou oficialmente esta terça-feira, dia 21 de dezembro, por isso, está na hora de preparar a sua casa para os dias mais frios que se aguardam. Conforme destaca um artigo do Real Simple, o frio intenso pode danificar objetos que normalmente deixaria na parte exterior da sua casa, como varanda, terraço ou jardim, garagem ou sótão. De forma a prevenir possíveis prejuízos no futuro, tome nota destas dicas. 1. Plantas Embora talvez não seja possível trazer todas as plantas para dentro de casa, o melhor será selecionar aquelas que são mais sensíveis ao frio. Sierena Bailey, diretora de operações da Superb Maids Portland, destaca uma dica simples: afaste as plantas das janelas com correntes de ar. Esta também aconselha a que se invista num tapete de aquecimento para plantas com controlo de temperatura. \"Isto pode ajudar a manter as raízes quentes e saudáveis ​​durante uma onda de frio\". 2. Recipientes e decoração de vidro Se guarda recipientes ou objetos de decoração de vidro ao ar livre ou num local sem aquecimento, como um sótão ou garagem, Bailey afirma que com o frio intenso os vidro podem partir. Se estes tiverem algum conteúdo, como água ou bebidas, o melhor é esvaziá-los ou colocá-los dentro de casa. 3. Mangueiras de jardim Se tem um jardim, o melhor será guardar a mangueira de rega dentro de casa. Sobretudo nos dias em que se prevê um frio mais intenso. 4. Produtos de limpeza à base de água Rochelle Wilkinson, proprietária da Dirt Detective Cleaning em Lutherville, Maryland, afirma que produtos de limpeza à base de água podem congelar durante uma onda de frio. \"Isto inclui produtos de limpeza de vidros, sprays de espuma em lata, produtos para o chão e até mesmo detergente de louça \", observa. 5. Tintas É comum guardar as latas de tinta para eventuais retoques, mas se estas ficarem expostas a dias muitos frios a tinta à base de água poderá ficar granulada, deixando-a inutilizável. Dicas para manter as plantas saudáveis no inverno No caso das plantas é preciso ter cuidados extra no inverno, de maneira a que estas cheguem à primavera saudáveis e prontas para voltar a florescer ou a crescer. Anote estas dicas do especialista em plantas Chris Bonnett, da GardeningExpress.co.uk. Tente agrupar as plantas . Fazer isto cria \"um microambiente com maior humidade\" e, assim, as plantas \"beneficiam mutuamente da humidade que libertam através da transpiração\"; Mantenha o seu espaço húmido . Para contrariar o ar seco dos aquecedores, \"utilize um humidificador para aumentar os níveis de humidade\". Pode também levar \"as plantas para a casa de banho e utilizar a humidade dos duches ou banhos quentes\", ou, simplesmente, \"colocar tabuleiros de água perto das plantas\"; Faça mudanças no calendário de rega . Recomenda que esteja atento aos níveis de humidade do solo e regue quando o topo estiver seco; Proteja as plantas das correntes de ar . \"Embora seja crucial proteger as suas plantas do calor direto, também é necessário protegê-las das correntes de ar frio provenientes das janelas ou das portas, uma vez que o ar frio pode causar stress nas suas plantas e provocar danos\". 5 sítios em casa onde nunca deve ligar o aquecedor elétrico Pode achar que todos os espaços de casa são boa ideia, mas a verdade é que existem alguns riscos. De forma também a garantir a eficácia do equipamento, conheça os locais onde se evitar ligar o aquecedor elétrico. Adriano Guerreiro | 15:18 - 21/12/2026",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Ataque russo em Zaporijia faz seis mortos antes do cessar-fogo de Natal",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3104025/ataque-russo-em-zaporijia-deixa-seis-mortos-antes-do-cessar-fogo-de-natal#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-22T22:00+00:00",
+   "vista": "2026-12-22T22:44+00:00",
+   "resumen": "",
+   "texto": "Pelo menos seis pessoas morreram e outras nove ficaram feridas na sequência de um bombardeamento russo contra a cidade de Zaporijia, no sudeste da Ucrânia, denunciaram hoje as autoridades ucranianas. Os serviços de emergência confirmaram este balanço provisório nas redes sociais, informando ainda que uma das vítimas feridas é uma criança, noticiou a agência Europa Press. O bombardeamento russo, segundo os meios de comunicação social locais, durou cerca de três horas e provocou um incêndio num edifício de cinco andares e em três veículos. As chamas, no entanto, já foram extintas. Este ataque ocorre poucas horas antes do início dos cessar-fogos de Natal anunciados pela Rússia. A interrupção das hostilidades está programada para o período compreendido entre as 00:01 do dia 24 de dezembro e a mesma hora do dia 26 de dezembro, bem como no mesmo intervalo entre 31 de dezembro e 02 de janeiro. Além disso, haverá outro cessar-fogo no mesmo intervalo, entre os dias 06 e 08 de janeiro, por ocasião do Natal Ortodoxo, considerando sempre o horário de Moscovo, que está uma hora à frente do horário de Kiev e três horas à frente do horário de Lisboa. A Rússia invadiu a Ucrânia em 2014, anexando a Península da Crimeia, e lançou uma ofensiva de grande escala contra todo o território ucraniano em fevereiro de 2022. Desde então, morreram na guerra centenas de milhares de civis e militares dos dois países, segundo várias fontes. Leia Também: Rússia ataca Kyiv com mísseis balísticos 48h antes do cessar-fogo",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "'Passadeira leonina' convidou Begraoui a marcar e Estoril já vence",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3104014/passadeira-leonina-convidou-begraoui-a-marcar-e-estoril-ja-vence#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-22T21:59+00:00",
+   "vista": "2026-12-22T22:44+00:00",
+   "resumen": "",
+   "texto": "O Sporting estendeu a passadeira verde e branca para receber a homenagem a Nuno Santos, mas esqueceu-se de a retirar para o encontro frente ao Estoril, nesta noite de terça-feira. Numa jogada de entendimento por parte dos jogadores do Estoril Praia, que só foi possível face à passividade da turma de Paulo Fonseca, os visitantes fizeram estragos depois de João Carvalho ter assistido Yanis Begraoui. E, aos 36 minutos, o avançado marroquino não deu margem para dúvidas e colocou os estorilistas em vantagem no marcador. Confira o vídeo. Leia Também: Emocionante. A homenagem do Estádio de Alvalade dedicada a Nuno Santos",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Governo angolano aprova aumento de 10% na função pública a partir de 2027",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3104021/governo-angolano-aprova-aumento-de-10-na-funcao-publica-a-partir-de-2027#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-22T21:52+00:00",
+   "vista": "2026-12-22T22:44+00:00",
+   "resumen": "",
+   "texto": "O Governo angolano aprovou hoje o aumento de 10% nos salários da função pública, cuja implementação deve vigorar a partir do segundo trimestre de 2027, no âmbito da Nova Arquitetura Remuneratória da Administração Pública (RINAR). O RINAR, que institui a Tabela Única de Vencimentos, que redefine os critérios de remuneração de cargos políticos e salvaguarda integralmente os direitos adquiridos, foi apreciado hoje durante a 11ª sessão ordinária do Conselho de Ministros, orientada pelo Presidente angolano, João Lourenço. Em comunicado, as autoridades referem que o decreto presidencial que aprova o ajustamento geral dos vencimentos da função pública, prevê o aumento nominal dos salários de todo o quadro de pessoal da administração pública, dentro dos limites estabelecidos no Orçamento Geral do Estado (OGE) para 2027. A ministra da Administração Pública, Trabalho e Segurança Social de Angola, Teresa Dias, disse, no final do encontro que os ajustes recaem sobre todas as classes remuneratórias, incluindo os pensionistas. «Trouxemos dois ajustes salariais. O ajuste do aumento salarial da função pública para 2027, que entrará em vigor no segundo trimestre e já consta da aprovação do OGE, nomeadamente 10% para os nossos pensionistas, sendo que as classes mínimas que têm hoje um subsídio de 100 mil kwanzas (102 euros) estamos a dar 15%, 12% na classe intermédia e 10% nas classes mais altas», explicou. A medida visa aumentar os rendimentos dos funcionários públicos, estimular o consumo, o investimento e a criação de emprego, contribuindo para a melhoria das condições de vida dos cidadãos e o fortalecimento da economia nacional, refere-se na nota. Nesta sessão, o Conselho de Ministros apreciou igualmente uma proposta de lei que estabelece a metodologia para a fixação da remuneração base dos titulares de cargos políticos e equiparados. Para envio à Assembleia Nacional (parlamento), o órgão colegial do Governo de Angola apreciou igualmente as propostas de Lei de Bases da Organização da Defesa Nacional e de Lei de Bases da Organização e Funcionamento das Forças Armadas Angolanas. No capítulo das finanças públicas, o Conselho de Ministros apreciou o projeto de decreto presidencial que aprova as regras de execução do OGE 2027 e o Plano Anual de Endividamento para o próximo ano económico. Leia Também: Governo angolano estima 14,9 mil milhões de euros para Corredor do Lobito",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Ninguém ganhou prenda antecipada no Euromilhões. O que vem para Portugal?",
+   "enlace": "https://www.noticiasaominuto.com/pais/3104016/ninguem-ganhou-prenda-antecipada-no-euromilhoes-o-que-vem-para-portugal#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-22T21:50+00:00",
+   "vista": "2026-12-22T22:44+00:00",
+   "resumen": "",
+   "texto": "Ninguém acertou na chave do Euromilhões desta terça-feira, o que faz com que o jackpot volte a aumentar. Na sexta-feira, Dia de Natal, são sorteados 54 milhões de euros. Só foram entregues valores a partir do terceiro lugar do pódio, com quatro pessoas no estrangeiro a arrecadar 163.534,03 euros. Para Portugal, só saíram prémios a partir do 4.º - dois dos 36 apostadores que ficaram neste lugar arrecadaram 1.072,16 euros. Recorde abaixo a chave ordenada: Números: 3 - 14 - 18 - 19 -36 Estrelas: 4 e 6 Nota: Esta informação não dispensa a consulta da página oficial dos Jogos Santa Casa. Leia Também: Natal está à porta, mas prenda pode chegar antes: A chave do Euromilhões",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Registado sismo de magnitude 2,7 a 18 quilómetros de Sesimbra",
+   "enlace": "https://www.noticiasaominuto.com/pais/3104022/registado-sismo-de-magnitude-2-7-a-18-quilometros-de-sesimbra#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-22T21:49+00:00",
+   "vista": "2026-12-22T22:44+00:00",
+   "resumen": "",
+   "texto": "Um sismo de magnitude 2,7 na escala de Richter foi registado este sábado, com epicentro localizado a cerca de 18 km a Oeste-Sudoeste de Sesimbra. De acordo com um comunicado emitido pelo Instituto Português do Mar, o abalo deu-se pelas 21h32 (hora local). O sismo foi registado nas estações da Rede Sísmica do Continente e até à \"elaboração deste comunicado não foi recebida nenhuma informação confirmando que este sismo tenha sido sentido\" , lê-se na nota. A 15 de dezembro, um abalo de 2,5 na escala de Richter com epicentro localizado a cerca de 10 quilómetros a sul de Cadaval foi registado pelas estações da Rede Sísmica do Continente. Ao contrário das informações mais recentes sobre o sismo de hoje, o sismo que decorreu na semana passada \"foi sentido com intensidade máxima IV (escala de Mercalli modificada) no concelho de Cadaval (Lisboa). e também foi \"sentido com menor intensidade no concelho de Alenquer (Lisboa)\", adiantou então o IPMA. O abalo não causou danos pessoais ou materiais. De acordo com a escala de Richter, os sismos são classificados segundo a sua magnitude como micro (menos de 2,0), muito pequenos (2,0-2,9), pequenos (3,0-3,9), ligeiros (4,0-4,9), moderados (5,0-5,9), fortes (6,0-6,9), grandes (7,0-7,9), importantes (8,0-8,9), excecionais (9,0-9,9) e extremos (quando superior a 10). A escala de Mercalli Modificada mede os \"graus de intensidade e respetiva descrição\". Em casos de sismos com uma intensidade IV, \"os objetos suspensos baloiçam, a vibração é semelhante à provocada pela passagem de veículos pesados ou à sensação de pancada de uma bola pesada nas paredes, os carros estacionados balançam, as janelas, portas e loiças tremem, os vidros e loiças chocam ou tilintam e na parte superior deste grau as paredes e as estruturas de madeira rangem\", indica o Instituto Português do Mar e da Atmosfera na sua página da Internet [Notícia atualizada às 21h53] Leia Também: Sismo de magnitude 2,5 na escala de Richter sentido no Cadaval e Alenquer",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "AdC multa hospitais privados por concertação nas negociações com ADSE",
+   "enlace": "https://www.noticiasaominuto.com/economia/3104020/concorrencia-multa-em-133-me-hospitais-privados-por-concertacao-nas-negociacoes-com-adse#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-22T21:48+00:00",
+   "vista": "2026-12-22T22:44+00:00",
+   "resumen": "",
+   "texto": "A Autoridade da Concorrência (AdC) aplicou coimas superiores a 133 milhões de euros à Associação Portuguesa de Hospitalização Privada e aos maiores hospitais privados por coordenarem, entre 2016 e 2019, a sua estratégia negocial com a ADSE. Em comunicado, a Concorrência explicou que esta é a segunda decisão condenatória que determina neste processo, frisando que \"os principais grupos económicos prestadores de cuidados de saúde, através da associação e com a sua participação, acordaram os níveis de preços e outras condições comerciais a negociar com a ADSE (Instituto Público de Gestão Participada) para a prestação de serviços hospitalares privados\". \"As empresas coordenaram ainda a suspensão e/ou a ameaça de denúncia da convenção celebrada com a ADSE, com o objetivo de dificultar a regularização da faturação relativa aos anos de 2015 e 2016\", frisou ainda, detalhando que \"esta atuação concertada permitiu às empresas exercer pressão sobre a ADSE, aumentando a probabilidade de obterem preços e condições comerciais mais favoráveis do que os que resultariam de negociações individuais em condições de concorrência\". Para a AdC, estes comportamentos \"configuram um acordo ou prática concertada restritivos da concorrência\". Foi aplicada uma coima de 54,5 milhões de euros ao Luz Saúde, de 41,6 milhões de euros à CUF, de 27,9 milhões de euros ao Lusíadas, de 5,4 milhões de euros ao Hospital Particular do Algarve, de 3,4 milhões de euros ao Trofa Saúde e de 50 mil euros à Associação Portuguesa de Hospitalização Privada. No comunicado, a AdC indicou que iniciou a investigação em 14 de março de 2019 e que adotou, em junho de 2022, uma \"primeira decisão condenatória\". De acordo com a Concorrência, as entidades visadas recorreram para o Tribunal da Concorrência, Regulação e Supervisão (TCRS) e contestaram também, em tribunal, a forma como a AdC tratou e classificou a confidencialidade das mensagens de correio eletrónico apreendidas durante a investigação. \"Embora o TCRS tenha rejeitado esta contestação, uma das visadas recorreu para o Tribunal da Relação de Lisboa (TRL). Este tribunal entendeu que a autorização do Ministério Público para a apreensão das mensagens de correio eletrónico era insuficiente, por ser necessária a autorização prévia de um juiz de instrução criminal, e determinou que o TCRS declarasse a nulidade desses elementos de prova\", pode ler-se. A AdC explicou que, na sequência desta decisão, em 15 de abril de 2024, o TCRS excluiu do processo as mensagens de correio eletrónico apreendidas com autorização do Ministério Público e devolveu o processo à AdC, cabendo à autoridade decidir se prosseguia a investigação. \"Apesar da exclusão destes elementos de prova, a AdC decidiu prosseguir a investigação e, em 26 de junho de 2025, voltou a acusar as empresas e a associação\", tendo concluído novamente que as empresas \"coordenaram a sua estratégia e posição negocial face à ADSE, entre 2016 e 2019\". Para a AdC, a \"atuação concertada dos principais grupos privados de saúde em Portugal assume particular seriedade por incidir sobre a prestação de cuidados de saúde e por limitar a capacidade da ADSE - e consequentemente, dos seus beneficiários - de usufruir da concorrência entre prestadores na negociação de preços e de outras condições comerciais\". Em comunicado enviado à agência Lusa, a CUF rejeitou \"em absoluto\" a decisão da AdC, destacando que \"sempre cumpriu escrupulosamente as regras da concorrência\" e garantindo que irá avançar com um recurso. A CUF frisou que a decisão \"incide sobre os mesmos factos e decorre do mesmo processo que esteve na origem da decisão de 2022, entretanto anulada por determinação judicial\". \"No entender da CUF, a decisão agora conhecida assenta em fundamentos factuais ainda mais frágeis do que os que sustentaram a decisão inicial, como bem demonstra a significativa redução do valor da coima face à decisão de 2022\", pode ler-se. Leia Também: PCP exige \"mais e melhores\" cuidados de saúde em Portalegre",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Trump nomeia novo diretor de comunicação da Casa Branca",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3104018/trump-nomeia-novo-diretor-de-comunicacao-da-casa-branca#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-22T21:47+00:00",
+   "vista": "2026-12-22T22:44+00:00",
+   "resumen": "",
+   "texto": "O Presidente norte-americano, Donald Trump, designou hoje Jarrod Agen, conselheiro para as questões energéticas, como novo diretor de comunicação da Casa Branca. Agen substitui Steven Cheung, aliado de longa data de Trump, que anunciou a sua saída do cargo no início de dezembro. A saída deste profissional de comunicação — conhecido pelas suas declarações frequentemente grosseiras — seguiu-se às da ex-porta-voz Karoline Leavitt, no verão passado, e, mais recentemente, da chefe de gabinete Susie Wiles. Trump já tinha anunciado a chegada de um novo porta-voz da Casa Branca a partir de 01 de janeiro: Mike Waltz, atualmente embaixador na ONU. O cargo de diretor de comunicação é exercido, em grande parte, nos bastidores — ao contrário da função de porta-voz da Casa Branca, que responde aos jornalistas em conferências de imprensa regulares. A escolha de Agen para o cargo de diretor de comunicação foi noticiada pelo site Axios e depois confirmada à AFP pela Casa Branca. Numa publicação na rede social X, Agen agradeceu ao Presidente, bem como ao seu chefe de gabinete, Stephen Miller, e ainda a Steven Cheung e a Mike Waltz. O seu antecessor tinha implementado uma estratégia de comunicação declaradamente agressiva, repleta de provocações e muito em sintonia com as últimas tendências das redes sociais. Leia Também: Trump acusa Netanyahu de tentar \"sabotar o novo Governo\" de Israel",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "RTVC",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Puerto de la Cruz reunirá a 16 murgas en el Carnaval del Norte de Tenerife 2027 - Radio Televisión Canaria",
+   "enlace": "https://rtvc.es/concurso-murgas-norte-2027-puerto-cruz-22-diciembre-2026/",
+   "publicada": "2026-12-22T21:56+00:00",
+   "vista": "2026-12-22T22:44+00:00",
+   "resumen": "",
+   "texto": "El concurso se celebrará del 14 al 17 de febrero y contará con cinco agrupaciones infantiles y once adultas. El sorteo ya ha establecido el orden de actuación de todas ellas\nEl Concurso de Murgas del Norte 2027 ya tiene fechas y orden de actuación. Puerto de la Cruz será la sede de esta cita que reunirá a 16 agrupaciones, cinco infantiles y once adultas, entre el 14 y el 17 de febrero.\nLa programación comenzará el domingo 14 de febrero con el XVI Certamen de Murgas Infantiles. A continuación, los días 15, 16 y 17 de febrero se celebrarán las tres fases del XXXIII Concurso de Murgas Adultas del Norte.\nEl Ayuntamiento de Puerto de la Cruz acogió el sorteo que determinó el orden de participación. Al acto asistieron representantes de Icod de los Vinos, Garachico, La Orotava, Los Realejos y Puerto de la Cruz, además de personal técnico del área de Fiestas.\nOrden de actuación de las murgas infantiles\nEl certamen infantil tendrá lugar el domingo 14 de febrero y contará con cinco agrupaciones. El orden de actuación será el siguiente:\nMenudos Irónicos\nMinivirgues\nTiralingüines\nFerrusquentitos\nRaviscuditos\nLas murgas adultas actuarán en tres fases\nPrimera fase: lunes 15 de febrero\nParlanchinas\nTras con Tras\nFerrusquentos\nTrinkosos\nSegunda fase: martes 16 de febrero\nChaladas\nPijoteras\nVirgueritos\nOxidadas\nTercera fase: miércoles 17 de febrero\nIrónicos\nPizzicatos\nDeslenguados",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Gáldar restaura el centenario trono de Santiago ante el Año Santo Jacobeo",
+   "enlace": "https://www.laprovincia.es/gran-canaria/2026/12/22/galdar-restaura-centenario-trono-santiago-137763094.html",
+   "publicada": "2026-12-22T22:39+00:00",
+   "vista": "2026-12-22T22:44+00:00",
+   "resumen": "El trono procesional de Santiago Apóstol de Gáldar recupera su esplendor coincidiendo con el centenario de su creación y a las puertas de la celebración del Año Santo Jacobeo 2027. El Ayuntamiento presentó este martes el resultado de los trabajos de restauración de la pieza, una intervención que ha supuesto una inversión de 8.352 euros, sufragada por el Consistorio como obsequio institucional a la parroquia.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Yolanda Ramos se compremete con David Broncano por el futuro de 'La Revuelta': \"Me pongo con un piquete\"",
+   "enlace": "https://www.laprovincia.es/ocio/tv/2026/12/22/la-revuelta-yolanda-ramos-descoloca-david-broncano-137769591.html",
+   "publicada": "2026-12-22T21:57+00:00",
+   "vista": "2026-12-22T22:44+00:00",
+   "resumen": "Cada visita de Yolanda Ramos a 'La Revuelta' funciona como un detonante imprevisible, y su tercer año consecutivo en el espacio de David Broncano no fue una excepción. Aunque la intérprete acudió para presentar un nuevo concurso de comedia —y avisó al entrar de que el presentador estaba de suerte \"porque hoy vengo cansada y más seria\"—, el guion saltó por los aires desde el primer minuto.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El Madrid encadena en Bolonia su cuarta derrota consecutiva a domicilio en la Euroliga",
+   "enlace": "https://www.eldia.es/deportes/2026/12/22/madrid-encadena-bolonia-cuarta-derrota-137769954.html",
+   "publicada": "2026-12-22T22:44+00:00",
+   "vista": "2026-12-22T22:44+00:00",
+   "resumen": "El Real Madrid acrecentó sus problemas cuando le toca ejercer como visitante en la Euroliga cosechando su cuarta derrota consecutiva fuera de casa, esta vez ante el Virtus Bolonia en un partido de anotación alta (113-105) que se le escapó por culpa de algunos momentos puntuales de desconexión en la segunda mitad y tras el cual cierra la primera vuelta de la competición con un balance de 10-9.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Lanzarote celebra una lluvia de millones con el 09445, quinto premio de la Lotería de Navidad: \"Ha sido muy emocionante\"",
+   "enlace": "https://www.eldia.es/canarias/2026/12/22/lanzarote-celebra-lluvia-millones-quinto-quintos-137769561.html",
+   "publicada": "2026-12-22T22:00+00:00",
+   "vista": "2026-12-22T22:44+00:00",
+   "resumen": "La fortuna ha querido hacer una parada especial en Lanzarote en una de las jornadas más esperadas del año. El tradicional sorteo de Lotería de Navidad ha dejado este lunes una importante lluvia de dinero en la Isla, donde la alegría se ha repartido entre Playa Honda, Puerto del Carmen y Arrecife. Tres administraciones han sido las encargadas de llevar la suerte a sus clientes gracias a uno de los quintos premios, que ha dejado un total de 1.830.000 euros y ha convertido la mañana en una jornada difícil de olvidar para los establecimientos agraciados.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Yolanda Ramos se compremete con David Broncano por el futuro de 'La Revuelta': \"Me pongo con un piquete\"",
+   "enlace": "https://www.eldia.es/ocio/tv/2026/12/22/la-revuelta-yolanda-ramos-descoloca-david-broncano-137769594.html",
+   "publicada": "2026-12-22T21:57+00:00",
+   "vista": "2026-12-22T22:44+00:00",
+   "resumen": "Cada visita de Yolanda Ramos a 'La Revuelta' funciona como un detonante imprevisible, y su tercer año consecutivo en el espacio de David Broncano no fue una excepción. Aunque la intérprete acudió para presentar un nuevo concurso de comedia —y avisó al entrar de que el presentador estaba de suerte \"porque hoy vengo cansada y más seria\"—, el guion saltó por los aires desde el primer minuto.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
   }
  ]
 }
