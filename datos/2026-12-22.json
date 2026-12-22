@@ -323,6 +323,322 @@
     }
    },
    "noticias_nuevas": 61
+  },
+  {
+   "hora": "2026-12-22T01:27+00:00",
+   "por_fuente": {
+    "Europa Press": 0,
+    "RTP": 0,
+    "Diário de Notícias": 0,
+    "Diario de Avisos": 0,
+    "BBC": 0,
+    "Al Jazeera": 1,
+    "DW": 0,
+    "NPR": 0,
+    "Euronews": 0,
+    "Politico Europe": 0,
+    "France 24": 0,
+    "EUobserver": 0,
+    "RTVE": 0,
+    "elDiario.es": 0,
+    "20minutos": 0,
+    "El Confidencial": 0,
+    "The Objective": 0,
+    "SIC Notícias": 0,
+    "CNN Portugal": 0,
+    "Notícias ao Minuto": 0,
+    "Renascença": 5,
+    "Canarias Ahora": 0,
+    "RTVC": 0,
+    "Canarias7": 0,
+    "La Provincia": 0,
+    "El Día": 0,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "Europa Press",
+     "error": "HTTPError: 403 Client Error: Forbidden!!! for url: https://www.europapress.es/rss/rss.aspx"
+    },
+    {
+     "fuente": "RTP",
+     "error": "ValueError: no se encontraron noticias en la portada"
+    },
+    {
+     "fuente": "Diário de Notícias",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.dn.pt/"
+    },
+    {
+     "fuente": "Diario de Avisos",
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='diariodeavisos.elespanol.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='diariodeavisos.elespanol.com', port=443)"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 37,
+     "repetidas": 35,
+     "antiguas": 2,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T23:06+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T00:20+00:00"
+    },
+    "DW": {
+     "leidas": 134,
+     "repetidas": 23,
+     "antiguas": 111,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T23:49+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T22:29+00:00"
+    },
+    "Euronews": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T22:07+00:00"
+    },
+    "Politico Europe": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T21:00+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T00:22+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 9,
+     "antiguas": 11,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T19:00+00:00"
+    },
+    "RTVE": {
+     "leidas": 59,
+     "repetidas": 39,
+     "antiguas": 17,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 113,
+     "repetidas": 95,
+     "antiguas": 18,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T21:56+00:00"
+    },
+    "20minutos": {
+     "leidas": 194,
+     "repetidas": 168,
+     "antiguas": 25,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T22:45+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 6,
+     "repetidas": 0,
+     "antiguas": 6,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-11T04:00+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T22:54+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T23:58+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T00:03+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 586,
+     "antiguas": 114,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T00:01+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 90,
+     "repetidas": 49,
+     "antiguas": 41,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T21:09+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 36,
+     "antiguas": 15,
+     "descartadas": 0,
+     "no_noticias": 9,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 97,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-21T23:06+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T00:26+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T00:28+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 60,
+     "repetidas": 14,
+     "antiguas": 46,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 50,
+     "repetidas": 16,
+     "antiguas": 33,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 3,
+     "antiguas": 17,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T18:21+00:00"
+    }
+   },
+   "noticias_nuevas": 6
   }
  ],
  "noticias": [
@@ -1057,6 +1373,78 @@
    "resumen": "Tan diligentes como abejas, si no tan ligeros como hadas, sus señorías llegaron al último pleno parlamentario del año, que es al mismo tiempo el preludio de sus sabrosonas vacaciones de 45 días como 45 soles, en los que la actividad de la Cámara casi se paraliza. El diputado, aun en regiones subtropicales, al mediar diciembre entra en hibernación, como las marmotas o los murciélagos. Dicen que su temperatura corporal baja, pero lo compensan cobrando lo mismo. Los hay que se entristecen, como José Manuel Bermúdez o Patricia Hernández, que durante más de un mes no tendrán manera de escaquearse d",
    "texto": null,
    "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Sirens sound as Kuwait comes under Iranian attack",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss",
+   "publicada": "2026-12-22T00:20+00:00",
+   "vista": "2026-12-22T01:27+00:00",
+   "resumen": "Sirens sounded across Kuwait City as the military responded to missile and drone threats.",
+   "texto": "Sirens sound as Kuwait comes under Iranian attack\nNewsFeed\nSirens sound as Kuwait comes under Iranian attack\nSirens sounded across Kuwait City as the military responded to missile and drone threats. Iran’s Revolutionary Guard said it targeted a Kuwaiti base where US troops are stationed and US Patriot missile positions in response to alleged violations of Iranian airspace.\nPublished On 22 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Núncio Apostólico: \"Tenho a certeza que em 2027 o Papa vem a Portugal\"",
+   "enlace": "https://rr.pt/noticia/religiao/2026/12/22/nuncio-apostolico-tenho-a-certeza-que-em-2027-o-papa-vem-a-portugal/498539/?utm_medium=rss",
+   "publicada": "2026-12-22T00:54+00:00",
+   "vista": "2026-12-22T01:27+00:00",
+   "resumen": "Dom Andrés Carrascosa Coso afirma que é \"absolutamente claro\" que Leão XIV vem a Portugal no próximo ano. A convicção vem de um conjunto de fatores, desde os 110 anos das Aparições de Nossa Senhora às \"conversas\" que teve com o Papa.",
+   "texto": "Núncio Apostólico: \"Tenho a certeza que em 2027 o Papa vem a Portugal\"\n22 dez, 2026 - 00:54 • Tomás Anjinho Chagas\nDom Andrés Carrascosa Coso afirma que é \"absolutamente claro\" que Leão XIV vem a Portugal no próximo ano. A convicção vem de um conjunto de fatores, desde os 110 anos das Aparições de Nossa Senhora às \"conversas\" que teve com o Papa.\n[artigo em atualização]\nO Núncio Apostólico em Portugal diz ter a \"certeza\" que o Papa Leão XIV vem a Portugal em 2027.\nEm declarações aos jornalista e em resposta a uma pergunta da Renascença, Dom Andrés Carrascosa Coso revela que as conversas que teve com o Papa e as datas que se assinalam no próximo ano são a combinação perfeita para uma nova visita do Papa ao nosso país.\n\"Vai ser, mas não sei quando será. Mas tenho certeza que no decorrer do ano de 2027 ele vai vir, porque tem várias recorrências que para ele são importantes\", afirmou esta segunda-feira à noite.\nÀ margem da Vigília de Oração pela Paz na Terra Santa, na cerimónia que o próprio presidiu na Basílica da Estrela, em Lisboa, o Núncio Apostólico lembra que no próximo ano se assinalam os 110 anos das aparições de Nossa Senhora em Fátima, os 500 anos do \"estabecimento na Nunciatura estável em Lisboa\" e aproximam-se os 900 anos da Fundação de Portugal.\nO Núncio Apostólico conclui: \"Tudo isso me faz pensar, também pelas conversas com ele, que no decorrer do ano de 2027 vamos ter o Papa aqui\".\n- Noticiário das 1h\n- 22 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"Segurança de um povo não pode construir-se negando a dignidade de outro\", diz Núncio sobre Gaza",
+   "enlace": "https://rr.pt/noticia/religiao/2026/12/22/seguranca-de-um-povo-nao-pode-construir-se-negando-a-dignidade-de-outro-diz-nuncio-sobre-gaza/498510/?utm_medium=rss",
+   "publicada": "2026-12-22T00:47+00:00",
+   "vista": "2026-12-22T01:27+00:00",
+   "resumen": "Bispo Andrés Carrascosa Coso defende que o \"outro não é uma ameaça\" e diz que a paz começa quando começamos a recusar a \"linguagem do ódio\" e dos \"preconceitos\". Patriarca de Lisboa pede que se reconheça \"dignidade\" no outro e o Cardeal Pizzaballa, neste momento em Gaza, relata situação \"realmente dramática\" agravada pela chuva.",
+   "texto": "\"Segurança de um povo não pode construir-se negando a dignidade de outro\", diz Núncio sobre Gaza\n22 dez, 2026 - 00:47 • Tomás Anjinho Chagas\nBispo Andrés Carrascosa Coso defende que o \"outro não é uma ameaça\" e diz que a paz começa quando começamos a recusar a \"linguagem do ódio\" e dos \"preconceitos\". Patriarca de Lisboa pede que se reconheça \"dignidade\" no outro e o Cardeal Pizzaballa, neste momento em Gaza, relata situação \"realmente dramática\" agravada pela chuva.\nO Núncio Apostólico em Portugal defende que \"a segurança de um povo não pode construir-se negando a dignidade de outro\".\nA frase do Bispo Dom Andrés Carrascosa Coso foi proferida na noite desta segunda-feira, na Vigília de Oração pela Paz na Terra Santa, na cerimónia que o próprio presidiu na Basílica da Estrela, em Lisboa.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui.\nDurante a homilía, o Núncio Apostólico falou durante vários minutos sobre a guerra em Gaza e afirmou que \"não podemos habituar-nos a este sofrimento\", numa referência às imagens que nos chegam todos os dias do conflito na Palestina.\nDom Andrés Carrascosa Coso cita o Papa Leão XIV para afirmar que \"a guerra começa muitas vezes antes das armas\".\n\"Quando deixamos de reconhecer a humanidade do outro, quando alimentamos o desprezo, quando transformamos o diferente no inimigo\", começou por dizer.\nO Núncio Apostólico considera que cada um tem de fazer a sua parte: \"Construir a paz começa também na nossa maneira de falar, pensar, julgar. Começa por recusar a imagem do ódio, preconceitos e a lógica da vingança\".\nPatriarca Latino de Jersusálem: \"A chuva em Gaza cria uma situação dramática para quem vive em tendas\"\nDurante a cerimónia foram transmitidas imagens da situação humanitária em Gaza, que foram pontuadas de seguida pelo Cardeal Pierbattista Pizzaballa, Patriarca Latino de Jerusalém, que está esta semana na Faixa de Gaza, e que relata uma situação dramática nesta zona da Palestina.\n\"A situação humanitária onde estou, em Gaza, é realmente dramática. Vi pessoas a viver em campos de refugiados em condições miseráveis\", relata o Cardeal.\nO Patriarca de Jerusálem relata que tem visto crianças descalças a brincar em esgotos e assinala que o inverno torna a situação ainda pior: \"A chuva cria uma situação dramática para quem vive em tendas, e são centenas de milhares\".\nSem falar diretamente na mudança de Governo em Israel, agora liderado por Gadi Eisenkot, o Cardeal Pizzaballa tem esperança que o momento possa trazer melhorias na situação humanitária: \"Estamos no início de um novo período\".\nO Patriarca de Jerusalém considera que \"ainda é cedo para falar de paz\", e defende que antes disso é fundamental melhorar a vida dos civis em Gaza que vivem em tendas e em situação de enorme fragilidade.\nPatriarca desafia a olhar para o outro com \"a mesma dignidade\"\nNo arranque da cerimónia, Dom Rui Valério, Patriarca de Lisboa, vincou que esta oração acontece porque há esperança numa mudança da situação no Médio Oriente: \"Acreditamos na força da paz\".\nO Bispo de Lisboa considera que é fundamental que a humanidade se esforce para não distinguir as pessoas, dependendo da origem: \"Reconhecer em cada pessoa a mesma dignidade que desejamos ver respeitada em nós próprios\", apelou Dom Rui Valério.\nNa cerimónia, presidida pelo Núncio Apostólico em Portugal, Dom Andrés Carrascosa Coso, estiveram presentes figuras de outros setores da sociedade, com destaque para a ministra da Saúde, Ana Paula Martins, o vice-presidente e deputado do Chega, Pedro Frazão, o antigo líder do CDS, Manuel Monteiro, e Dom Duarte de Bragança.\n- Noticiário das 1h\n- 22 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Neymar renova com o Santos",
+   "enlace": "https://rr.pt/bola-branca/noticia/futebol-internacional/2026/12/22/neymar-renova-com-o-santos/498538/?utm_medium=rss",
+   "publicada": "2026-12-22T00:44+00:00",
+   "vista": "2026-12-22T01:27+00:00",
+   "resumen": "Mais um ano do internacional brasileiro no clube que o formou.",
+   "texto": "Brasil\nNeymar renova com o Santos\n22 dez, 2026 - 00:44 • Carlos Calaveiras\nMais um ano do internacional brasileiro no clube que o formou.\nO avançado Neymar renovou contrato com o Santos.\nO internacional brasileiro, de 34 anos, estica o vínculo por mais um ano, até final de 2027.\nNeymar foi formado no “Peixe” (alcunha do Santos) e regressou ao clube – onde o pai é o CEO - em 2025.\nA equipa apurou-se para a Libertadores. Nesta temporada marcou12 golos e fez nove assistências em 31 jogos.\n- Bola Branca 12h45\n- 21 dez, 2026\nComentários",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Espanha desmantela fraude com 8,5 milhões de quilos de alhos e cebolas vendidos como biológicos",
+   "enlace": "https://rr.pt/noticia/pais/2026/12/22/espanha-desmantela-fraude-com-85-milhoes-de-quilos-de-alhos-e-cebolas-vendidos-como-biologicos/498535/?utm_medium=rss",
+   "publicada": "2026-12-22T00:32+00:00",
+   "vista": "2026-12-22T01:27+00:00",
+   "resumen": "Autoridades espanholas detiveram três pessoas e estão a investigar outras três. Fraude ultrapassa os 9,5 milhões de euros e envolve a comercialização de produtos em Portugal.",
+   "texto": "Espanha desmantela fraude com 8,5 milhões de quilos de alhos e cebolas vendidos como biológicos\n22 dez, 2026 - 00:32 • Lusa\nAutoridades espanholas detiveram três pessoas e estão a investigar outras três. Fraude ultrapassa os 9,5 milhões de euros e envolve a comercialização de produtos em Portugal.\nA Guarda Civil espanhola desmantelou, na província de Ciudad Real, um grupo criminoso que comercializou mais de 8,5 milhões de quilos de alhos e cebolas convencionais como se fossem produtos biológicos, incluindo para Portugal.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui.\nA operação, denominada Alilium, resultou na detenção de três pessoas em Ciudad Real (centro-sul) e na investigação de outras três, uma delas na província de Córdoba, além de envolver quatro empresas ligadas à atividade fraudulenta, adiantou hoje a força policial.\nA investigação, iniciada em meados de 2025 pela Seprona, surgiu após a receção de informações sobre eventuais irregularidades na comercialização de alhos e cebolas por parte de duas empresas da província.\nOs agentes verificaram que uma das empresas adquiria grandes quantidades destes produtos convencionais a fornecedores em diferentes pontos de Espanha e, após a sua receção, rotulava-os fraudulentamente como biológicos para os distribuir nos mercados grossistas nacionais e internacionais.\nEntre os principais destinos dos lotes comercializados estiveram a França, os Países Baixos, Portugal, a Bélgica, a Grécia, a Alemanha e o Reino Unido.\nPara manter a certificação biológica e passar nas auditorias, os investigados falsificavam faturas e alteravam os volumes reais de compra e venda.\nSimulavam também possuir produção própria, realizando a plantação em áreas autorizadas que, posteriormente, eram abandonadas, sem que a colheita fosse realizada, com o objetivo de demonstrar à administração regional uma produção biológica que, na verdade, não existia.\nO grupo contava ainda com uma empresa de fachada, constituída nas mesmas instalações da primeira empresa, que atuava como intermediária para dificultar o rastreamento e a rastreabilidade dos produtos.\nAlém disso, uma empresa de gestão agrícola da província de Córdoba encarregava-se de elaborar e tramitar a documentação falsificada, que era posteriormente apresentada à entidade certificadora para manter e renovar o selo ecológico.\nSegundo as estimativas dos investigadores, a fraude ultrapassa os 8,5 milhões de quilos e os 9,5 milhões de euros nos últimos três anos.\nContudo, a Guarda Civil acredita que a dimensão da fraude pode ser ainda maior, uma vez que os dados disponíveis provêm da análise de documentos enviados por mais de 77 empresas lesadas.\nOs agentes aguardam ainda a receção de informações de outras empresas, sobretudo estrangeiras.\nAos investigados são imputados alegados crimes de participação em grupo criminoso, burla, falsificação documental, crime contra o mercado e os consumidores e furto de energia elétrica.\n- Noticiário das 1h\n- 22 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Vasco Seabra. \"É fácil castigar as equipas mais médias\"",
+   "enlace": "https://rr.pt/bola-branca/noticia/futebol-nacional/2026/12/22/vasco-seabra-e-facil-castigar-as-equipas-mais-medias/498537/?utm_medium=rss",
+   "publicada": "2026-12-22T00:25+00:00",
+   "vista": "2026-12-22T01:27+00:00",
+   "resumen": "O Benfica derrotou o Rio Ave, por 5-2, em partida da jornada 15 da I Liga.",
+   "texto": "Rio Ave\nVasco Seabra. \"É fácil castigar as equipas mais médias\"\n22 dez, 2026 - 00:25\nO Benfica derrotou o Rio Ave, por 5-2, em partida da jornada 15 da I Liga.\nO treinador do Rio Ave, Vasco Seabra, tira coisas positivas da exibição dos seus jogadores, apesar da derrota diante do Benfica.\nResultado pesado\n\"Sim, o resultado é pesado e nós não gostamos dele. Portanto, estamos frustrados, estamos desiludidos com aquilo que foi o resultado em si. Acho que se avolumou em demasia perante também aquilo que foi a criação do Benfica. É óbvio que a vitória fica clara para o Benfica e, portanto, não vou estar a discutir o que quer que seja relativamente a isso. A verdade é que nós saímos na frente, creio que estávamos a fazer um jogo muito competente, muito capaz. O Benfica não chegava com lances de grande perigo à nossa baliza - a melhor oportunidade que teve estava fora de jogo. E depois acabamos por ser penalizados num penálti que vem de um canto e num canto onde temos que ser muito mais corajosos, muito mais capazes. Podemos discutir o que quer que seja; independentemente disso, nós temos que ser mais bravos, mais competentes. Estamos a trabalhar para que isso possa acontecer, vamos sê-lo. E, portanto, sofrermos com esses erros, lambermos essas feridas, porque depois voltamos a entrar muito bem na segunda parte e acabamos por levar com um terceiro golo que também me parece - aí tenho que dizê-lo também - acho que foi um exagero absoluto da arbitragem: a bola vai claramente do joelho para a mão do Mancha. E, portanto, acho que também por vezes é demasiado fácil castigar os jogadores; custa-me dizer isto, mas é fácil castigar as equipas mais médias, e acho que isso também é uma reflexão que deveremos sempre fazê-la. Dizer que o restante do trabalho acho que foi um trabalho competente do Luís e da sua equipa; acho que aí foi um mal ajuizado que acaba por emocionalmente também mexer muito com a nossa equipa. Tentámos competir até ao final, não fomos tão capazes quanto desejamos ser, mesmo quando estamos em sofrimento, mas tiramos também muitas coisas positivas, apesar de um resultado negativo que não gostamos - volto a reforçar -, mas tiramos aspetos positivos para agora descansarmos e voltarmos contra o Vitória no início do ano com muita energia.\"\nBolas paradas\n\"Nós estamos a trabalhar e os jogadores sentem essa capacidade. Nós, quando entrámos, eu recordo-me do jogo do Nacional: tínhamos muitas dificuldades, quase todos os lances de bola parada eram perigosos para nós. Corrigimos isso e tivemos muitos jogos seguidos sem sofrer golos de bola parada. E agora tivemos estes dois jogos em que voltamos a sofrer na questão da bola parada. É uma questão que nós sabemos que temos atitude e competência para fazermos melhor. Portanto, nós também temos que nos penalizar quando assim tem que ser. Sabemos que temos capacidade para fazer melhor, com os jogadores que temos, com a agressividade que poderemos introduzir na bola parada; temos condições para reduzir claramente aquilo que é o ganho da bola do adversário.\"\nEquipa a crescer\n\"Aproximar-se cada vez mais dos valores dos adeptos e dos valores do clube. Queremos aproximar claramente aquilo que é Vila do Conde, aquilo que é o Rio Ave - os rioavistas connosco, nós com os rioavistas - e esse espírito vai entranhar-se. Primeiro estranha-se, depois entranha-se. Nós sentimos que temos essa capacidade de conseguir que os jogadores sintam Vila do Conde da forma como nós estamos a senti-lo. E, portanto, isso será sempre o valor essencial para todo o projeto que queremos fazer a seguir. Com todas as mudanças que estamos a fazer, temos uma convicção clara de que vamos estabilizar, vamos criar uma dinâmica vencedora - uma dinâmica em que, mais do que ganhar, queremos lutar para vencer todos os jogos.\"\nO Benfica derrotou o Rio Ave por 5-2 em partida da jornada 15 da I Liga.\n- Bola Branca 12h45\n- 21 dez, 2026",
+   "texto_estado": "descargado"
   }
  ]
 }
