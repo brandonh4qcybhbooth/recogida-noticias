@@ -1,0 +1,941 @@
+{
+ "fecha": "2026-12-23",
+ "zona_horaria": "Atlantic/Canary",
+ "recogidas": [
+  {
+   "hora": "2026-12-23T00:44+00:00",
+   "por_fuente": {
+    "Europa Press": 0,
+    "RTP": 0,
+    "Diário de Notícias": 0,
+    "BBC": 0,
+    "Al Jazeera": 3,
+    "DW": 0,
+    "NPR": 0,
+    "Euronews": 0,
+    "Politico Europe": 0,
+    "France 24": 1,
+    "EUobserver": 0,
+    "RTVE": 1,
+    "elDiario.es": 0,
+    "20minutos": 0,
+    "El Confidencial": 0,
+    "The Objective": 0,
+    "SIC Notícias": 4,
+    "CNN Portugal": 6,
+    "Notícias ao Minuto": 9,
+    "Renascença": 3,
+    "Canarias Ahora": 0,
+    "RTVC": 1,
+    "Diario de Avisos": 13,
+    "Canarias7": 3,
+    "La Provincia": 2,
+    "El Día": 5,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "Europa Press",
+     "error": "HTTPError: 403 Client Error: Forbidden!!! for url: https://www.europapress.es/rss/rss.aspx"
+    },
+    {
+     "fuente": "RTP",
+     "error": "ValueError: no se encontraron noticias en la portada"
+    },
+    {
+     "fuente": "Diário de Notícias",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.dn.pt/"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 30,
+     "repetidas": 27,
+     "antiguas": 3,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T23:41+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 22,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T00:33+00:00"
+    },
+    "DW": {
+     "leidas": 132,
+     "repetidas": 28,
+     "antiguas": 104,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T22:22+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T17:51+00:00"
+    },
+    "Euronews": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T23:21+00:00"
+    },
+    "Politico Europe": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T19:36+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 23,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T00:39+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 14,
+     "antiguas": 6,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T19:00+00:00"
+    },
+    "RTVE": {
+     "leidas": 50,
+     "repetidas": 30,
+     "antiguas": 16,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 126,
+     "repetidas": 110,
+     "antiguas": 16,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T21:03+00:00"
+    },
+    "20minutos": {
+     "leidas": 200,
+     "repetidas": 178,
+     "antiguas": 21,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T22:27+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 15,
+     "repetidas": 10,
+     "antiguas": 5,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T16:47+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T22:51+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 6,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T23:55+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 44,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T23:57+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 691,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T00:13+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 22,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 97,
+     "repetidas": 62,
+     "antiguas": 35,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T20:20+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 36,
+     "antiguas": 13,
+     "descartadas": 0,
+     "no_noticias": 10,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Diario de Avisos": {
+     "leidas": 20,
+     "repetidas": 7,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T00:01+00:00"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 94,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T23:26+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 16,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T00:19+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 12,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T00:29+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 60,
+     "repetidas": 18,
+     "antiguas": 42,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 48,
+     "repetidas": 15,
+     "antiguas": 32,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 0,
+     "antiguas": 20,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T18:21+00:00"
+    }
+   },
+   "noticias_nuevas": 51
+  }
+ ],
+ "noticias": [
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "IMF approves $2bn loan for Senegal as Olympic workers await pay",
+   "enlace": "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay?traffic_source=rss",
+   "publicada": "2026-12-23T00:33+00:00",
+   "vista": "2026-12-23T00:44+00:00",
+   "resumen": "More than 800 Olympic workers in Senegal remain unpaid despite a $2bn IMF loan.",
+   "texto": "IMF approves $2bn loan for Senegal as Olympic workers await pay\nMore than 800 Olympic workers in Senegal remain unpaid despite a $2bn IMF loan.\nDakar, Senegal – The Youth Olympics were meant to be a moment of national pride for Senegal, proof that a country of modest means, deep in debt, could pull off an event of this scale. More than five weeks after the last medals were handed out, hundreds of people who helped make it happen were still waiting to be paid.\nFor Senegal’s government, the wait for money from Washington ended on Monday.\nThe International Monetary Fund (IMF) approved a $2bn loan and released $365.6m in initial financing that same day, Majdi Debbich, the IMF’s resident representative in Senegal, told me on Tuesday. But will any of that money reach the people who helped stage the Olympics?\nIn September, Lauriane Nembrot, the Games’ web editor, wrote that a medal rewards “years of hard work, sacrifice and perseverance”.\nWhen I met her, she had not been paid since October.\nNeither had Fatoumata Toure, who managed the venue where swimmers and skateboarders competed, nor Fatou Jabbi, who oversaw ticket sales. The workers’ collective said more than 800 staff were owed November wages or end-of-contract payments.\n“Not being paid means that they cannot pay their rents,” Toure told me. “Some of them, they cannot feed themselves.”\nOrganisers said they were waiting for government funds.\nHow did billions go unreported?\nUnder former President Macky Sall, Senegal borrowed to build the railway, which carried more than 24,000 spectators to the Youth Olympics opening ceremony. Other loans went unrecorded.\nThe Court of Auditors found that finance ministers had borrowed without parliamentary approval to pay suppliers, fund state companies and repay earlier loans.\nDebbich described one method. To borrow from a local bank, the finance minister could sign a “comfort letter” promising repayment from future budgets.\n“Those loans were then not counted in the stock of debt,” he said.\nThe IMF estimated that unreported debt exceeded $11bn by the end of 2023. It froze lending after President Bassirou Diomaye Faye’s government uncovered the borrowing in 2024.\nSenegal’s 2026 budget law banned the practice. Debbich said the government had pledged to publish details of new loans every month.\nWhat will the loan change?\nDebbich called the agreement “very good news for the country as a whole”. He said it would restore confidence, attract other lenders and help Senegal settle overdue bills.\nInterest payments alone consume more than a quarter of the government’s tax revenues.\n“The money that is spent on interest is not spent on hospitals, on education,” Debbich said.\nBut when I spoke to economist Marieme Toure earlier this month, she argued that Senegal needed debt relief.\n“We do not need an additional loan,” she said.\nThe IMF and World Bank estimate that Senegal needs $6.55bn in debt relief between 2026 and 2029.\nUnder the G20’s Common Framework, creditor governments negotiate together. On December 18, 20 countries led by China and France announced their commitment to renegotiate Senegal’s loan repayment terms.\nTheir pledge helped secure IMF approval, Debbich said. Senegal is expected to seek comparable relief from private lenders.\n‘Diomaye is Sonko’\n“Diomaye is Sonko, Sonko is Diomaye,” supporters chanted during the 2024 election campaign.\nFaye appointed Ousmane Sonko prime minister after winning the presidency, then dismissed him in May this year. Now parliamentary speaker, Sonko opposes debt restructuring.\n“The Fund met everyone except the National Assembly,” he said in November.\nAlphonse Mane Sambou, head of the National Assembly’s finance committee, told me the government’s economic report and budget bill contained conflicting figures.\nParliament rejected the revised 2026 budget and the first part of the 2027 budget. Faye enacted both by decree.\nOn Tuesday, Guy Marius Sagna, an MP from Sonko’s Pastef party, accused the IMF of downplaying its role in the scandal.\nBefore Monday’s decision, MP Elhadji Ousmane Fall told me he feared higher petrol and food prices.\n“This loan never came before the National Assembly,” he said.\nAs Senegal cuts energy subsidies, Debbich said the programme sets minimum spending levels for cash transfers. Faye has said family grants will reach more than a million households in 2027.\n“And the Olympic workers?” I asked Debbich.\nThe money went to Senegal’s treasury, he said. The government would decide which bills to pay first.\nYouth and Sports Minister Djireye Clotilde Coly promised that the workers would be paid but gave no date.\nBack at the now-empty Olympic complex, Jabbi worried that the dispute would overshadow their achievement.\nFatoumata Toure, Jabbi and Nembrot walked out together, still wearing their Olympic T-shirts.\n“We have people that know how to do things in this continent,” Jabbi said.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+   "enlace": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
+   "publicada": "2026-12-23T00:18+00:00",
+   "vista": "2026-12-23T00:44+00:00",
+   "resumen": "Officials say one person was killed in a ballistic missile attack on Kyiv and six others in strikes on Zaporizhzhia.",
+   "texto": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire\nOfficials say one person was killed in a ballistic missile attack on Kyiv and six others in strikes on Zaporizhzhia.\nRussian forces have fired ballistic missiles at Ukraine’s capital, Kyiv, killing at least one person and disrupting the city’s power and heating supply as winter sets in, according to officials.\nThe attack on Tuesday evening came as Russian forces also pounded the southeastern city of Zaporizhzhia, killing at least six people, emergency services said.\nThe deadly strikes come less than two days before Russia and Ukraine are due to begin the first of three ceasefires to coincide with Christmas and New Year. Both sides have pledged to observe the ceasefires.\nIn Kyiv, Mayor Vitali Klitschko said the body of one person was found in the courtyard of a badly damaged apartment block. Fourteen people were wounded, with at least eight of them being treated in hospital.\nKlitschko said emergency crews were trying to rescue at least one family trapped in their apartment. A school was also hit in the attack.\n“Several of the city’s infrastructure facilities have been damaged,” Klitschko wrote on social media. “There are disruptions to electricity, heating and water supply on the left bank and in some other districts.”\nIn Zaporizhzhia, Ukraine’s State Emergency Service said at least six people were killed and “nine wounded, including a child, in enemy strikes”.\nRussia “had been attacking Zaporizhzhia for nearly three hours” on Tuesday evening, it said. “Two residential buildings, a Red Cross building, five cars and a store were damaged.”\nUkrainian President Volodymyr Zelenskyy condemned the strikes, saying Russia “wants to split Zaporizhzhia in two”.\n“That is, of course, Russia’s goal: to take out all the bridges,” Zelenskyy said during a meeting with Ukrainian ambassadors.\nHe called the situation there “very difficult” and said that Zaporizhzhia “is the most important issue today”.\nStrikes on Zaporizhzhia, which had a pre-war population of 700,000, have intensified this month. Strikes on two buses on December 11 killed at least 25 people.\nThe first of Ukraine and Russia’s three-day ceasefires will begin at 12:01am Moscow time on Thursday (21:01 GMT on Wednesday). Truces will also be observed for New Year and on January 6-8 for Orthodox Christmas.\nThe pauses were agreed after United States President Donald Trump discussed holiday ceasefires with Zelenskyy and Russian President Vladimir Putin in separate calls.\nZelenskyy said that Kyiv was counting on 700 more Ukrainians returning from Russian captivity “in the near future”.\nMore than 2,000 prisoners of war were returned earlier this month in a two-phase exchange.\nThe swap is one of the few concrete results of US-led peace efforts, which have otherwise faltered.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
+   "enlace": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
+   "publicada": "2026-12-23T00:00+00:00",
+   "vista": "2026-12-23T00:44+00:00",
+   "resumen": "Iran's IRGC says four Iranians have been killed in an attack in Iraq and warns the US will receive a 'harsh response'.",
+   "texto": "Live updatesLive updates, \nIran war live: IRGC says four Iranians killed in Iraq attack, vows response\nPublished On 23 Dec 2026\n- Iran’s Islamic Revolutionary Guard Corps (IRGC) says four Iranian nationals were killed in a drone attack on a highway in southern Iraq on Monday and pledges that the United States will receive a “decisive and harsh response”.\n- Iran’s navy says an oil tanker has hit a naval mine and caught fire east of the Strait of Hormuz, while US Central Command says a commercial vessel was “disabled” in the Gulf of Oman after its crew “repeatedly attempted to violate the naval blockade against Iran”.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "France 24",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Trump says 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
+   "enlace": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot",
+   "publicada": "2026-12-23T00:39+00:00",
+   "vista": "2026-12-23T00:44+00:00",
+   "resumen": "President Donald Trump said Tuesday that Washington and Israel were not planning fresh military action against Iran, despite calls from former Israeli leader Benjamin Netanyahu for renewed strikes. Trump met new Prime Minister Gadi Eisenkot in Florida for their first face-to-face talks, covering Iran, Gaza, Syria and Lebanon.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeti"
+  },
+  {
+   "fuente": "RTVE",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "SpaceX recupera por primera vez las dos partes de la Starship en un hito que abre \"el camino de la humanidad hacia las estrellas\"",
+   "enlace": "https://www.rtve.es/noticias/20261223/spacex-recupera-primera-vez-dos-partes-starship/17371655.shtml",
+   "publicada": "2026-12-22T23:49+00:00",
+   "vista": "2026-12-23T00:44+00:00",
+   "resumen": "",
+   "texto": "SpaceX recupera por primera vez las dos partes de la Starship en un hito que abre \"el camino de la humanidad hacia las estrellas\"\n- La nave ha aterrizado con éxito en la plataforma Starbase de Boca Chica, en el sur de Texas\n- Es la primera prueba de éxito del prototipo del cohete totalmente reutilizable\nSpaceX, la empresa del magnate Elon Musk, ha ejemplificado con éxito el prototipo del cohete totalmente reutilizable. Por primera vez, las dos partes de su megacohete Starship han sido atrapadas por los brazos mecánicos de la torre de lanzamiento en un hito en la tecnología aeroespacial.\nLa nave ha aterrizado con éxito en la plataforma de SpaceX en el sur de Texas sobre las 13:45 hora local (19:45 hora peninsular española).\nLa primera parte de la maniobra se había completado unos seis minutos y medio después del lanzamiento, el lunes, cuando el propulsor Super Heavy regresó a Starbase, la base de la compañía en Boca Chica, cerca de la frontera con México, y fue capturado por los brazos mecánicos de la torre.\nAsí se completó el hito\nSegún el comunicado de SpaceX, Super Heavy despegó impulsado por 33 motores Raptor y completó con éxito el ascenso de la primera etapa. A continuación, Starship encendió sus seis motores Raptor mediante una maniobra de \"ignición en caliente\" y continuó su vuelo hacia el espacio.\nEl Super Heavy realizó una maniobra de giro y un encendido de retorno para iniciar su regreso al lugar de lanzamiento. Posteriormente, ejecutó un encendido de aterrizaje y descendió hacia los brazos mecánicos —conocidos como 'palillos'— de la torre 2 en Starbase, donde fue capturado; esto marcó el primer lanzamiento y retorno exitoso de un propulsor Super Heavy V3.\nTras un ascenso nominal, Starship continuó su trayectoria por inercia durante un breve periodo antes de reactivar uno de sus motores Raptor para realizar el encendido de inserción orbital.\nUna vez en órbita, Starship desplegó 24 satélites Starlink V3. \"Todos ellos han sido contactados y están comenzando a elevar sus órbitas para integrarse en la constelación Starlink\", indica la nota informativa.\nTras el despliegue de la carga útil, Starship permaneció en una fase de vuelo por inercia alrededor de la Tierra durante aproximadamente 22 horas, antes de reactivarse para preparar su propio regreso al lugar de lanzamiento.\nStarship encendió uno de sus motores Raptor (configurado para el nivel del mar) para realizar el encendido de desorbitación, abandonando así su órbita e iniciando su descenso a través de la atmósfera terrestre.\nEl vehículo regresó a Starbase, donde encendió tres motores Raptor para realizar una maniobra de giro y descender hacia los brazos mecánicos de la torre de lanzamiento.\nDe este modo, el vuelo 16 de Starship marca la primera vez que un cohete orbital ha sido recuperado en su totalidad.\n\"Este hito representa el avance fundamental necesario para convertir la vida en multiplanetaria y abrir el camino de la humanidad hacia las estrellas. ¡Felicitaciones a todo el equipo de SpaceX!\", culmina el comunicado de la compañía.\nEl administrador de la NASA, Jared Isaacman, ha felicitado a SpaceX y Musk en su cuenta de la plataforma X y se ha referido a la misión como un \"hito extraordinario en la exploración espacial\".\nSpaceX ya había conseguido atrapar el propulsor Super Heavy en tres ocasiones y la nave superior una vez, durante el vuelo de noviembre. En aquella misión, correspondiente al vuelo 15, el propulsor no contó con suficiente combustible para regresar a la torre y terminó cayendo en el golfo de México.\nPara evitar que se repitiera el fallo, la compañía adelantó un segundo el apagado de sus motores, a los dos minutos y 18 segundos del despegue, con el objetivo de reservar combustible para la maniobra de regreso.\nEl éxito de la prueba llega en medio de las quejas del Gobierno mexicano, que denuncia que los restos de los ensayos de Starship han contaminado sus costas. Starbase se encuentra en Boca Chica, a pocos kilómetros de la frontera con el estado mexicano de Tamaulipas.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "SIC Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "IEFP lança nova ferramenta para encontrar as melhores oportunidades de emprego",
+   "enlace": "https://sicnoticias.pt/economia/emprego/2026-12-22-iefp-lanca-nova-ferramenta-para-encontrar-as-melhores-oportunidades-de-emprego-b4f8ad47",
+   "publicada": "2026-12-22T23:55+00:00",
+   "vista": "2026-12-23T00:44+00:00",
+   "resumen": "Cada oferta sugerida vem com uma justificação e grau de compatibilidade. Para aceder ao RUMO, os utilizadores devem estar inscritos no IEFPonline.",
+   "texto": "O Instituto do Emprego e Formação Profissional (IEFM) lançou a ferramenta RUMO - Recomendações Úteis para Melhores Oportunidades, que permite o acesso a ofertas de trabalho adequadas a cada perfil, foi anunciado.\n \"Quem procura emprego passa a ter à sua disposição o RUMO, uma ferramenta do IEFP que lhe dá acesso às ofertas que mais se adequam ao seu perfil\", anunciou, em comunicado, o Ministério do Trabalho, Solidariedade e Segurança Social. \nComo funciona?\nO objetivo desta nova ferramenta é que as pessoas inscritas no IEFP percam menos tempo a pesquisar ofertas de trabalho e mais tempo a efetivamente candidatarem-se.\nCada sugestão de oferta aparece com uma justificação e grau de compatibilidade.\nComo aceder ao RUMO?\nPara acederem ao RUMO basta os utilizadores estarem inscritos no IEFPonline.\nÉ ainda possível adaptar as ofertas à procura, através de um pedido submetido no RUMO.\n \"O RUMO incentiva ainda cada pessoa a manter o seu perfil no IEFP completo e atualizado. Quando faltam dados que ajudariam a encontrar melhores ofertas, ou quando a profissão pesquisada não consta do perfil, o serviço explica-o de forma clara e encaminha diretamente para a área onde a informação pode ser atualizada\", detalhou.\nO RUMO foi desenvolvido pelo Instituto de Informática e já está disponível no IEFP.\nTexto: LUSA",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "SIC Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Sporting de Braga vence Académico de Viseu ao cair do pano e sobe ao quinto lugar",
+   "enlace": "https://sicnoticias.pt/especiais/primeira-liga/2026-12-22-sporting-de-braga-vence-academico-de-viseu-ao-cair-do-pano-e-sobe-ao-quinto-lugar-765c3721",
+   "publicada": "2026-12-22T23:52+00:00",
+   "vista": "2026-12-23T00:44+00:00",
+   "resumen": "A formação comandada por Franclim Carvalho tem agora 24 pontos, destacando-se do Académico de Viseu, que somou a quarta derrota em cinco jogos sem ganhar e segue no oitavo posto.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: HTTP Forbidden for url: https://sicnoticias.pt/especiais/primeira-liga/2026-12-22-sporting-de-braga-vence-academico-de-viseu-ao-cair"
+  },
+  {
+   "fuente": "SIC Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Zelensky condecora Rangel por \"relevante contributo pessoal\" no apoio à Ucrânia",
+   "enlace": "https://sicnoticias.pt/especiais/guerra-russia-ucrania/2026-12-22-zelensky-condecora-rangel-por-relevante-contributo-pessoal-no-apoio-a-ucrania-6ae36d12",
+   "publicada": "2026-12-22T23:46+00:00",
+   "vista": "2026-12-23T00:44+00:00",
+   "resumen": "A condecoração foi atribuída cerca de um mês depois da visita oficial d o ministro dos Negócios Estrangeiros a Kiev, onde o Volodymyr Zelensky destacou o \"apoio inabalável\" de Portugal.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: HTTP Forbidden for url: https://sicnoticias.pt/especiais/guerra-russia-ucrania/2026-12-22-zelensky-condecora-rangel-por-relevante-co"
+  },
+  {
+   "fuente": "SIC Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Lazio conquista Supertaça de Itália frente ao Inter e quebra jejum de sete anos sem troféus",
+   "enlace": "https://sicnoticias.pt/desporto/futebol-internacional/2026-12-22-lazio-conquista-supertaca-de-italia-frente-ao-inter-e-quebra-jejum-de-sete-anos-sem-trofeus-aa2ec396",
+   "publicada": "2026-12-22T23:43+00:00",
+   "vista": "2026-12-23T00:44+00:00",
+   "resumen": "Os portugueses Diogo Leite e Nuno Tavares foram totalistas pela Lazio no triunfo frente ao campeão e detentor da Taça, com dois golos do dinamarquês Gustav Isaksen.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: HTTP Forbidden for url: https://sicnoticias.pt/desporto/futebol-internacional/2026-12-22-lazio-conquista-supertaca-de-italia-frente-"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"Vamos melhor preparados para o jogo com o Benfica do que fomos para o do FC Porto\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/vamos-melhor-preparados-para-o-jogo-com-o-benfica-do-que-fomos-para-o-do-fc-porto/6b2b0e940cf29f111c0f7d1b",
+   "publicada": "2026-12-22T23:57+00:00",
+   "vista": "2026-12-23T00:44+00:00",
+   "resumen": "&lt;p style=&quot;margin-bottom:11px&quot;&gt;Paulo Fonseca sente que o Sporting tem ainda muito por onde evoluir, mas v&#xea; a equipa a progredir em diversos aspetos, o que abre boas perspetivas para o d&#xe9;rbi na Luz da pr&#xf3;xima jornada da Liga.&lt;/p&gt;",
+   "texto": "\"Vamos mais bem preparados para o jogo com o Benfica do que fomos para o do FC Porto\"\n\t                Há 45 min\n\t            \nPaulo Fonseca sente que o Sporting tem ainda muito por onde evoluir, mas vê a equipa a progredir em diversos aspetos, o que abre boas perspetivas para o dérbi na Luz da próxima jornada da Liga.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Paulo Fonseca: \"Suárez esteve excelente, foi um verdadeiro capitão\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/paulo-fonseca-suarez-esteve-excelente-foi-um-verdadeiro-capitao/6b2b0ca50cf294b9345eee36",
+   "publicada": "2026-12-22T23:49+00:00",
+   "vista": "2026-12-23T00:44+00:00",
+   "resumen": "&lt;p style=&quot;margin-bottom:11px&quot;&gt;O treinador do Sporting elogia a postura do avan&#xe7;ado colombiano durante um jogo marcado por diversos casos e tr&#xea;s golos anulados aos &lt;em&gt;le&#xf5;es&lt;/em&gt;. &quot;O comportamento dele foi magn&#xed;fico&quot;, defende Paulo Fonseca.&lt;/p&gt;",
+   "texto": "Paulo Fonseca: \"Suárez esteve excelente, foi um verdadeiro capitão\"\n\t                Há 50 min\n\t            \nO treinador do Sporting elogia a postura do avançado colombiano durante um jogo marcado por diversos casos e três golos anulados aos leões. \"O comportamento dele foi magnífico\", defende Paulo Fonseca.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Paulo Fonseca: \"Estamos no Natal, vamos deixar a questão da arbitragem de lado\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/paulo-fonseca-estamos-no-natal-vamos-deixar-a-questao-da-arbitragem-de-lado/6b2b0bbe0cf22114c912c102",
+   "publicada": "2026-12-22T23:45+00:00",
+   "vista": "2026-12-23T00:44+00:00",
+   "resumen": "&lt;p style=&quot;margin-bottom:11px&quot;&gt;O treinador do Sporting considera que todos os jogos s&#xe3;o decisivos para os &lt;em&gt;le&#xf5;es&lt;/em&gt; e recusa comentar o trabalho da equipa de arbitragem do encontro com o Estoril.&lt;/p&gt;",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Paulo Fonseca vai pedir ao Pai Natal uma vitória no dérbi? \"Se eu pudesse, pedia\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/paulo-fonseca-vai-pedir-ao-pai-natal-uma-vitoria-no-derbi-se-eu-pudesse-pedia/6b2b0a3f0cf29f111c0f7d1a",
+   "publicada": "2026-12-22T23:39+00:00",
+   "vista": "2026-12-23T00:44+00:00",
+   "resumen": "&lt;p style=&quot;margin-bottom:11px&quot;&gt;O jogo com o Estoril ser&#xe1; certamente tema durante a ceia de Natal, mas o treinador do Sporting acredita que o seu pai est&#xe1; satisfeito pelo triunfo desta noite.&lt;/p&gt;",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"A Europa deve apoiar a posição do governo ucraniano e não pressionar\" Zelensky",
+   "enlace": "https://cnnportugal.iol.pt/videos/a-europa-deve-apoiar-a-posicao-do-governo-ucraniano-e-nao-pressionar-zelensky/6b2b095e0cf29f111c0f7d19",
+   "publicada": "2026-12-22T23:35+00:00",
+   "vista": "2026-12-23T00:44+00:00",
+   "resumen": "&lt;p&gt;O historiador Ant&#xf3;nio Jos&#xe9; Telo analisa a guerra entre Ucr&#xe2;nia e R&#xfa;ssia.&amp;#xa0;&lt;/p&gt; &lt;p&gt;&amp;#xa0;&lt;/p&gt;",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Paulo Fonseca sobre Blopa: \"Foi corajoso, sinceramente gostei do jogo dele\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/paulo-fonseca-sobre-blopa-foi-corajoso-sinceramente-gostei-do-jogo-dele/6b2b094e0cf22114c912c101",
+   "publicada": "2026-12-22T23:35+00:00",
+   "vista": "2026-12-23T00:44+00:00",
+   "resumen": "&lt;p style=&quot;margin-bottom:11px&quot;&gt;O treinador do Sporting elogia a exibi&#xe7;&#xe3;o do jovem que ocupou a vaga do castigado Maxi Ara&#xfa;jo frente ao Estoril e mostra-se satisfeito com a exibi&#xe7;&#xe3;o da equipa, &#xe0; exce&#xe7;&#xe3;o do per&#xed;odo em que sofreu o golo.&lt;/p&gt;",
+   "texto": "Paulo Fonseca sobre Blopa: \"Foi corajoso, sinceramente gostei do jogo dele\"\n\t                Há 1h e 0min\n\t            \nO treinador do Sporting elogia a exibição do jovem que ocupou a vaga do castigado Maxi Araújo frente ao Estoril e mostra-se satisfeito com a exibição da equipa, à exceção do período em que sofreu o golo.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "EUA sem \"plano imediato\" para novas ações militares contra Irão",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3104078/eua-sem-plano-imediato-para-novas-acoes-militares-contra-irao#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-23T00:13+00:00",
+   "vista": "2026-12-23T00:44+00:00",
+   "resumen": "",
+   "texto": "O Presidente Donald Trump afirmou que os Estados Unidos \"não têm um plano imediato\" para novas ações militares contra o Irão, após o seu primeiro encontro com o novo primeiro-ministro israelita, Gadi Eisenkot. \"Não temos um plano imediato. Veremos o que vai acontecer\", disse o Presidente norte-americano na terça-feira ao lado de Eisenkot, na Florida, após um encontro de aproximadamente uma hora. A República Islâmica, reiterou Trump, encontra-se numa \"situação precária\" militar e economicamente, pelo que não é necessária qualquer ação imediata. Após o encontro, Gadi Eisenkot descreveu Trump como o \"maior amigo\" de Israel. Leia Também: Trump rejeita novos ataques israelitas contra Irão antes de novo Governo",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Pelo menos seis mortos e 35 mineiros presos em inundações na Bolívia",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3104067/pelo-menos-seis-mortos-e-35-mineiros-presos-em-inundacoes-na-bolivia#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-23T00:01+00:00",
+   "vista": "2026-12-23T00:44+00:00",
+   "resumen": "",
+   "texto": "Pelo menos seis pessoas morreram devido às cheias no norte de La Paz, capital da Bolívia, que também deixaram pelo menos 35 mineiros presos e mais de 450 famílias afetadas, segundo anunciaram hoje as autoridades do país. O vice-ministro da Defesa Civil, Roberto Rivero, confirmou este balanço durante uma conferência de imprensa, na qual informou sobre a situação nas localidades de Tipuani, Mapiri, de onde foram retiradas dez famílias, e Sorata, sendo esta última \"a mais afetada\" pelas inundações. O titular da pasta afirmou que desde a última segunda-feira o Governo, a Unidade Militar de Emergências e as Forças Armadas têm estado a trabalhar para \"transmitir as primeiras ordens e os primeiros movimentos\", embora tenha lamentado que tem sido difícil aceder a todas as áreas afetadas devido às suas \"características geográficas\". O responsável governamental anunciou também que foi colocado um helicóptero à disposição para atender às necessidades das pessoas afetadas, incluindo o fornecimento de ferramentas como \"bombas e tanques, tendas\", o que se soma à \"ativação da ajuda internacional\". O governador de La Paz, Luis Revilla, declarou pouco antes ao jornal 'El Deber' que duas pessoas morreram e outra foi dada como desaparecida na comunidade de Joya, no município de Sorata. Por isso, pediu a ajuda do Governo central, liderado por Rodrigo Paz, embora já tenham sido enviados equipas da Defesa Civil e dos Bombeiros para responder a inundações que destruíram pontes, danificaram habitações e deixaram comunidades isoladas. No Peru, o Govero também anunciou hoje a morte de pelo menos 23 pessoas devido a uma nova enxurrada de lama que soterrou vários veículos numa estrada dos Andes, no sudeste do Peru. O acidente ocorreu na noite de segunda-feira em San Gabán, no departamento de Puno, cinco dias depois de uma primeira enxurrada ter soterrado dezenas de casas na cidade de Huancavelica, mais a oeste, causando 25 mortes. \"Infelizmente, 23 pessoas perderam a vida\", afirmou Marco Vinelli, presidente da Comissão Nacional de Gestão de Riscos ligados ao fenómeno El Niño, numa conferência de imprensa. Já no Equador o número de mortos devido às fortes chuvas associadas ao fenómeno de El Niño já ascende a 88, segundo informou hoje a Secretaria Nacional de Gestão de Riscos (SNGR), que contabiliza os efeitos do evento climático desde 29 de agosto, quando foi declarada a alerta vermelha no país. De acordo com aquela entidade, ainda há três pessoas desaparecidas, uma na província de Guayas e duas na de Manabí, devido a um deslizamento ocorrido a 05 de dezembro em San Vicente, declarada zona de desastre, onde na última sexta-feira outro deslizamento causou a morte de vinte pessoas. Leia Também: Brasil cria reserva de 45 mil hectares para jaguares no Pantanal",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Académico critica arbitragem: \"Merecemos respeito\"",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3104066/i-liga-academico-de-viseu-critica-arbitragem-na-derrota-em-braga-e-exige-respeito#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-23T00:01+00:00",
+   "vista": "2026-12-23T00:44+00:00",
+   "resumen": "",
+   "texto": "O Académico de Viseu condenou hoje o trabalho da equipa de arbitragem na derrota frente ao Sporting de Braga (3-2), decidida com um penálti do futebolista Ricardo Horta em tempo de compensação, na 15.ª jornada da I Liga. \"Condenamos o sucedido e consideramos inaceitável que o trabalho, o profissionalismo e o compromisso dos nossos atletas e equipa técnica sejam comprometidos por decisões desta gravidade. Os nossos jogadores, treinadores, sócios e adeptos, incluindo os mais de 600 academistas presentes na 'Pedreira', merecem respeito. O Académico merece respeito\", vincaram os viseenses, numa nota publicada através das redes sociais. No dia em que ultrapassou a marca dos 100 golos no escalão principal, ao longo de cinco participações e 143 jogos, o Académico sofreu o quarto desaire nas últimas cinco rondas, ao perder na visita ao Sporting de Braga, com um penálti do capitão 'arsenalista' Ricardo Horta já ao minuto 90+2. \"A nossa postura não pode ser confundida com conformismo ou aceitação. O limite foi ultrapassado e não ficaremos em silêncio perante aquilo que consideramos ser uma situação absolutamente intolerável\", prosseguiu. O suplente espanhol Nils Mortimer (69 minutos) e o brasileiro André Clóvis (90) ainda restabeleceram a igualdade por duas vezes, após os tentos do brasileiro Gabriel Silva (44) e do espanhol Pau Víctor (76), de penálti, mas os viseenses não evitaram a derrota, assumindo que a partida foi decidida por \"uma grande penalidade inexistente e por outra cujas imagens não são claras\". \"Decisões inexplicáveis, incompreensíveis e absolutamente inadmissíveis, que adulteraram o desfecho natural do encontro e encerraram um ano de 2026 cruel: sete grandes penalidades assinaladas contra o Académico, apenas uma delas revertida. Nenhuma grande penalidade a favor, todas elas englobadas num conjunto de outros lances, nos quais o videoárbitro (VAR) nunca atuou\", elencou. O Académico de Viseu manteve-se no oitavo lugar, com 21 pontos, e viu o treinador Bruno Pinheiro ser expulso nos instantes finais, por protestos na direção da equipa de arbitragem liderada por João Gonçalves, da associação do Porto. \"O nosso treinador não compareceu à conferência de imprensa de rescaldo, num inequívoco gesto de protesto que compreendemos e acompanhamos. Foi também nossa intenção proteger o técnico, que tanto tem orgulhado os academistas e que sempre privilegiou o diálogo e a discussão cordial de decisões que têm prejudicado a nossa equipa\", terminou.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Três em quatro agregados domésticos em Portugal sem crianças em 2025",
+   "enlace": "https://www.noticiasaominuto.com/pais/3104070/tres-em-quatro-agregados-domesticos-em-portugal-nao-tinha-criancas#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-23T00:01+00:00",
+   "vista": "2026-12-23T00:44+00:00",
+   "resumen": "",
+   "texto": "Três em cada quatro agregados domésticos em Portugal não tinha crianças em 2025 e um em cada quatro era de uma pessoa, mostram dados estatísticos da base Pordata, da Fundação Francisco Manuel dos Santos, divulgados hoje. O retrato da Pordata mostra que \"a realidade familiar é hoje muito diversificada em Portugal e na Europa\", refere a fundação em comunicado. Dos mais de 4,5 milhões de agregados domésticos existentes em Portugal no ano passado 75% não tinham crianças (face a 67% em 2010), uma média próxima da União Europeia (UE) de 76,6%. Daquele total de agregados domésticos – pessoa ou conjunto de pessoas que vivem na mesma casa com ou sem laços familiares – 26% era formado por um adulto sem crianças, 25% por um casal sem crianças, ascendendo os outros tipos de agregados sem crianças a 24%. Dados divulgados pelo Instituto Nacional de Estatística (INE) por ocasião do Dia Mundial da Criança (1 de junho) indicam que as crianças têm perdido peso na população em Portugal, com a proporção de crianças e jovens até aos 17 anos a cair de 25,2% em 1990 para 15,5% em 2024, o que representa menos 841 mil crianças em pouco mais de três décadas. A diminuição resulta da quebra da natalidade e do envelhecimento da população, referindo o INE que, em 2024, a taxa de fecundidade se situava em 37,9 nados-vivos por mil mulheres em idade fértil, abaixo dos 46,5 registados em 1990, enquanto a idade média das mulheres ao nascimento do primeiro filho subiu de 24,9 para 30,3 anos. O retrato estatístico do organismo mostra ainda que, apesar dos progressos registados em várias áreas, as crianças continuam a apresentar indicadores sociais mais desfavoráveis do que a população em geral. \"Na União Europeia, o agregado constituído por um adulto sem crianças é o mais comum, representando cerca de 38% do total. Na Lituânia e na Estónia, esta proporção ultrapassa metade dos agregados (63% e 54%, respetivamente)\", indica o comunicado da fundação. Os dados da Pordata mostram ainda famílias mais pequenas, com uma média de 2,4 pessoas (2,7 em 2010), assim como que dos 25% de agregados com crianças. Segundo as estatísticas, \"15,5% tinham uma criança, 8,1% tinham duas e apenas 1,5% tinham três ou mais\", proporções que na UE eram respetivamente de 11,7%, 8,8% e 2,8%. Os agregados portugueses constituídos por apenas uma pessoa em 2025 atingiam os 1,18 milhões, o equivalente a 26% do total (18% em 2010), menos 10 pontos percentuais que a média da UE, cerca de 37% (mais de 76 milhões). Entre os 27, a Lituânia lidera a lista dos agregados de uma só pessoa, com 63%, seguida da Estónia (54%), enquanto Portugal ocupa a 25.ª posição e a Eslováquia regista a menor proporção (10%). Mais de metade (55%) dos que viviam sozinhos em Portugal no ano passado tinha 65 ou mais anos, um total de 644.700 pessoas ou cerca de um em cada quatro dos 2,6 milhões de idosos do país. As pessoas entre os 25 e os 49 anos representavam 23% das que viviam sozinhas e as dos 55 aos 64 anos, 16%. Leia Também: População residente em Portugal aumenta 0,32% em 2025",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "PDL26 teve mais de 150 mil espetadores e termina com \"orgulho\"",
+   "enlace": "https://www.noticiasaominuto.com/pais/3104065/pdl26-teve-mais-de-150-mil-espetadores-e-termina-com-orgulho-no-trabalho-feito#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-22T23:57+00:00",
+   "vista": "2026-12-23T00:44+00:00",
+   "resumen": "",
+   "texto": "A Ponta Delgada – Capital Portuguesa da Cultura (PDL26) teve mais de 150 mil espetadores e envolveu mais de 65% dos agentes culturais locais, encerrando com «orgulho» no trabalho feito, disse hoje a comissária Katia Guerreiro. «Temos mais de 150 mil espetadores nos eventos da Capital Portuguesa da Cultura. Temos mais de 65% de agentes culturais locais envolvidos na programação da PDL26 e mais de 50 escolas trabalharam connosco», afirmou aos jornalistas a comissária, ressalvando, contudo, que ainda faltam «apurar os números finais» de alguns eventos. Katia Guerreiro, que falava no Coliseu Micaelense, em Ponta Delgada, onde decorreu a cerimónia de encerramento, admitiu que «existiram coisas que não foram possíveis de realizar», tendo sido «preciso abandonar ideias mais ambiciosas», mas disse ter «orgulho» no trabalho realizado. «Isto não é um conformismo, de todo, mas há aqui um orgulho muito grande por parte de todos nós, a equipa, por aquilo que foi alcançado». A comissária da PDL26 salientou «três caminhos importantes que foram alcançados»: «trazer à comunidade eventos que têm dificuldade» em chegar à região, promover a «capacitação do tecido cultural» e «levar cultura a pessoas que acham que não pertencem ao lugar onde a cultura acontece». «Aproximámo-nos muito de comunidades que não estão habituadas a receber eventos mais diferenciados». Katia Guerreiro admitiu «pena» por ter existido «alguma resistência inicial», mas disse ser uma circunstância «normal» em «eventos desta dimensão», salientando o aumento de público ao longo do ano. «Normalmente existe essa resistência inicial, até que se ganha confiança. Foi isso que nós conseguimos. Foi um número crescente de público substantivo ao longo do ano», reforçou. Já o presidente do Governo Regional enalteceu a «ousadia» da PDL26 e a destacou a sua importância na «notoriedade» da região. «Os Açores estão orgulhosos pela capital portuguesa da cultura que Ponta Delgada foi para o país em 2026. Deixa um legado. As realizações não são apenas um facto histórico. São, sobretudo, um estímulo», afirmou José Manuel Bolieiro aos jornalistas. Na cerimónia, numa conversa com Bolieiro, Katia Guerreiro desafiou o Governo dos Açores a «acreditar que vale a pena» investir na cultura para que o financiamento não termine com o fim da PDL26. Na resposta, José Manuel Bolieiro expressou a disponibilidade do Governo Regional, mas apelou à iniciativa dos agentes culturais. «Se ficarem todos à espera que as responsabilidades públicas sejam um impulso e sejam o primeiro passo estão equivocados. Devo dizer isso com a experiência que tenho das responsabilidades públicas, várias, que já assumi, ao longo de vários anos», afirmou. Na programação da PDL26 ao longo do ano, destaca-se a ópera «Carmen», do Teatro Nacional de São Carlos, «Os Maias», da Companhia Nacional de Bailado, a peça «Catarina e a Beleza de Matar Fascistas» ou os quatro \"capítulos\" do festival literário Utopia. A programação, contou, também, com o espetáculo de Sara Cruz & PMDS e a peça «Filhos de Alguém» e promoveu a criação do «Coro das Mulheres da Ilha». Ponta Delgada foi Capital Portuguesa da Cultura em 2026, depois de Aveiro (2024) e Braga (2025)e antes de Évora ser Capital Europeia da Cultura em 2027. Leia Também: Açores com \"consenso\" com empresários para profissionalizar Visit Azores",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Vídeo capta momento em que polícia militar erra e atinge colega com taser",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3104061/video-capta-momento-em-que-policia-militar-erra-e-atinge-colega-com-taser#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-22T23:54+00:00",
+   "vista": "2026-12-23T00:44+00:00",
+   "resumen": "",
+   "texto": "Um vídeo que mostra o momento em que um polícia militar é atingido pelo taser de um colega na região brasileira de Guará, no Distrito Federal, tornou-se agora viral nas redes sociais. Segundo explica a publicação Metrópoles, os agentes foram acionados para uma ocorrência que envolvia um homem que estava a sofrer um surto, homem este que estava a fazer uma mulher refém. A ocorrência obrigou ao uso da arma de choque, mas o polícia militar falhou o alvo e acabou por atingir o colega. As imagens, que podem ser vistas abaixo, começaram a circular nas redes sociais na segunda-feira. Foram captadas, no entanto, há alguns meses, segundo as autoridades explicaram à publicação. Apesar de ter caído ao chão, o agente atingido acaba por se levantar instantes depois e consegue controlar o suspeito. Uma outra viatura chegou depois, por forma a ajudar à situação. Leia Também: Brasil. Irmã de polícia encontra milhares em dinheiro escondido em puff",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Venezuela concede licença de gás à Shell e assina contrato com Eneva",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3104063/venezuela-concede-licenca-de-gas-a-shell-e-assina-contrato-com-eneva#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-22T23:53+00:00",
+   "vista": "2026-12-23T00:44+00:00",
+   "resumen": "",
+   "texto": "O Governo venezuelano concedeu hoje uma licença de exploração e produção de gás natural à empresa britânica Shell e assinou um contrato petrolífero com a companhia brasileira Eneva, num mesmo ato em Caracas presidido pela presidente interina Delcy Rodríguez. O Governo venezuelano atribuiu à Shell uma licença para a \"exploração e produção de hidrocarbonetos gasosos não associados [gás de jazigos que não contêm petróleo] na área este da Plataforma Marítima Deltana\", uma zona de mais de 2.500 quilómetros quadrados onde a multinacional aplicará a sua capacidade técnica e financeira, segundo explicou o vice-presidente comercial para a Venezuela, Elías Nucette. Elias Nucete referiu que esta licença soma-se a uma cooperação que inclui a presença nos campos marítimos Dragón e Lorán e no norte do estado de Monagas (leste) e assegurou que a empresa olha \"para o futuro com muita esperança, muito otimismo e muita gratidão\". Este mês o país sul-americano também concedeu uma licença a uma filial da britânica BP para a exploração e produção de gás não associado na área oeste de Deltana. Posteriormente, a estatal Petróleos de Venezuela (PDVSA) e a Eneva assinaram um contrato de participação produtiva, um modelo de negócio incorporado na reformada Lei de Hidrocarbonetos. O diretor-geral da Eneva na Venezuela, Iván del Jesús Betancourt, assegurou que se trata de um \"dia histórico\" e que esse contrato é o \"primeiro passo de muitas iniciativas\" que a empresa que representa tem \"em mente e pensou para o país a longo prazo\". Delcy Rodríguez afirmou que a Venezuela vive um \"processo de reconciliação internacional\" graças à crescente cooperação com países e empresas de todo o mundo e indicou que, com este último, foram assinados este ano um total de 92 contratos na área dos hidrocarbonetos. A chefe de Estado interina da Venezuela assegurou que o seu país está \"pronto e disposto\" a fomentar o desenvolvimento de investimentos e espera que seja uma \"referência pelo seu quadro jurídico e pelas suas grandes riquezas para receber capital e tecnologia\" estrangeira. A Venezuela abriu este ano setores estratégicos, como o de hidrocarbonetos, o mineiro e o elétrico ao investimento privado e estrangeiro, numa estreita colaboração com os Estados Unidos, depois de este país ter capturado o anterior presidente Nicolás Maduro em janeiro passado em Caracas. Leia Também: Carneiro pede a Delcy Rodríguez libertação de luso-venezuelanos detidos",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Putin e aliados euroasiáticos querem que Arménia referende entrada na UE",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3104062/putin-e-aliados-euroasiaticos-querem-que-armenia-referende-entrada-na-ue#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-22T23:47+00:00",
+   "vista": "2026-12-23T00:44+00:00",
+   "resumen": "",
+   "texto": "Vladimir Putin e os seus aliados da União Económica Euroasiática (UEE) pressionaram hoje o parceiro Arménia para que convoque em 2027 um referendo sobre o abandono deste bloco e a entrada na União Europeia (UE). Porém, o primeiro-ministro arménio, Nikol Pashinian, já tinha anunciado a convocatória da consulta, mencionada no comunicado final da cimeira da UEE, integrada também por Federação Russa, Bielorrússia, Cazaquistão e Quirguistão. \"Em 2027, planeamos realizar um referendo em que os cidadãos vão responder a duas perguntas, sobre a aprovação da nova Constituição e sobre a entrada na EU. Estas duas consultas devem ser simultâneas\", disse. Admitiu que a Arménia, \"naturalmente, não pode ser ao mesmo tempo membro da UEE e da UE\", realçando que o seu país sempre cumpriu as suas obrigações com o bloco euro-asiático ao mesmo tempo que desenvolvia as relações com os europeus. Quanto ao fator que criou a atual polémica - a lei aprovada pelo parlamento para iniciar as conversações de adesão à UE -, Nikol Pashinian responsabilizou dirigentes como o bielorrusso, Alexandr Lukashenko, sentado ao seu lado na cimeira, por dizer que \"ninguém precisa da Arménia nem dos arménios\". Putin considera que a aproximação da Arménia à UE é um \"desafio\" para a UEE, a que acrescenta o apoio financeiro e armamentista de Bruxelas à Ucrânia. A Nicarágua e a Birmânia entraram hoje na UEE como observadores, juntando-se a Cuba, Irão e Usbequistão. Antes, o chefe do Conselho de Segurança da Arménia perguntou hoje à Federação Russa se pretende \"bombardear\" a capital do seu país, Erevan, após comentários do chefe dos serviços de informação russos sobre as crescentes tensões entre os dois países. Em declaração publicada na segunda-feira, o chefe do serviço de informações externas russo, Serguei Naryshkin, afirmou que romper os laços de longa data entre Erevan e Moscovo seria \"extremamente doloroso\" para os arménios, referindo que a Europa quer que a Arménia \"sofra o mesmo destino da Ucrânia\", país invadido pela Rússia em fevereiro de 2022. O chefe do Conselho de Segurança da Arménia, Alen Simonyan, respondeu, numa mensagem publicada na plataforma Telegram, perguntando se aquelas declarações constituem uma \"ameaça direta contra a República da Arménia e o povo arménio\". A Rússia \"pretende enviar tropas e lançar uma 'operação militar especial' ou uma guerra aberta contra a Arménia? Bombardeará Erevan com mísseis Kinzhal e Oreshnik?\", questionou. O termo \"operação militar especial\" foi o utilizado pelo Governo russo para se referir à sua invasão da Ucrânia. As relações entre a Arménia, antigo membro da URSS, e a Rússia estão no seu ponto mais baixo em décadas. Leia Também: Arménia: Alen Simonyan questiona Rússia sobre \"bombardear\" Erevan",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Trump antecipa boa relação com \"bastante duro\" Gadi Eisenkot",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3104060/trump-antecipa-boa-relacao-com-bastante-duro-pm-israelita-gadi-eisenkot#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-22T23:42+00:00",
+   "vista": "2026-12-23T00:44+00:00",
+   "resumen": "",
+   "texto": "O Presidente norte-americano, Donald Trump, antecipou hoje, no início da primeira reunião com Gadi Eisenkot, uma «muito boa» relação com o novo primeiro-ministro israelita, que qualificou de «simpático», mas «bastante duro». \"Acredito que nos vamos dar muito bem\", disse Trump sobre a sua relação, ainda em desenvolvimento, com Eisenkot, ao receber o líder israelita em Mar-a-Lago. \"Parece-me ser um homem simpático (…). Ouvi dizer que também é bastante duro\", adiantou à imprensa sobre Eisenkot, que tomou posse a 10 de dezembro. Eisenkot disse na segunda-feira que o Irão será o tema central do encontro com o líder da Casa Branca, que descreveu como o \"maior amigo\" de Israel. \"A minha posição inabalável durante décadas tem sido a de que o Irão não deve possuir armas nucleares\", advertiu o chefe do Governo antes de partir de Israel, não sendo claro o modo como pretende evitá-lo. Eisenkot procura estabelecer uma base sólida na sua relação com o líder norte-americano, que tinha apoiado o antigo primeiro-ministro Benjamin Netanyahu nas eleições israelitas de outubro. Antes do encontro, Trump indicou ainda que vão falar sobre o anúncio que fez durante as eleições intercalares, a 04 de novembro, de cortar 4 mil milhões de dólares anuais em ajuda militar e económica a Israel até ao final de 2026, sob a justificação de que o país \"não precisa\" desta verba — uma decisão tomada em conjunto com Netanyahu. \"Na verdade, acordámos isto há um ano com o ex-primeiro-ministro (Netanyahu), no que diz respeito à ajuda militar, e ele considerou que deveria acabar. De facto, foi ele quem sugeriu que deveria acabar. Por isso, falaremos sobre isso\", afirmou o presidente nos seus breves comentários à imprensa. Durante o dia, Trump disse que Netanyahu, está \"a tentar sabotar o novo Governo\". A poucas horas do esperado primeiro encontro de Trump com Eisenkot, na sua residência em Mar-a-Lago, na Florida, Netanyahu avisou, numa entrevista à estação Fox News, que \"o tempo está a esgotar-se\" para agir contra o Irão. Anteriormente, o político israelita tinha criticado o novo executivo de Eisenkot por cancelar uma operação contra a República Islâmica, mesmo sem apoio de Washington, durante a transição de poder em Israel. Netanyahu afirmou que existe uma agenda bilateral \"enorme\" na reunião de hoje, mas a prioridade deve ser \"tomar medidas contra o Irão que ajudem a derrubar o regime\". As declarações do ex-primeiro-ministro israelita foram também mal recebidas pelo titular da diplomacia de Telavive, que acusou Netanyahu de \"prejudicar o Estado de Israel e a sua segurança\", num novo episódio da alta tensão entre o novo Governo e o agora líder da oposição. \"A intifada de Netanyahu continua\", criticou Yair Lapid, observando que \"nunca antes um líder da oposição israelita deu uma entrevista nos Estados Unidos poucas horas antes de o primeiro-ministro se reunir com o Presidente norte-americano\". No mesmo dia, o novo ministro da Defesa israelita, Avigdor Lieberman, admitiu ter cancelado uma ordem de Netanyahu para preparar um ataque contra o Irão antes da transição de poder. Antes da reunião de hoje na Florida, Donald Trump transmitiu ao Axios que se sente otimista e elogiou \"um ambiente muito positivo\" com o novo chefe de Governo israelita. Israel atacou o Irão em junho de 2025 com a cooperação dos Estados Unidos e, em fevereiro passado, os dois países lançaram uma vasta campanha aérea contra a República Islâmica, abrindo um conflito que se alastrou a quase todo o Médio Oriente. Pouco antes da reunião, o gabinete do novo líder de Israel anunciou que Eisenkot oferecerá simbolicamente uma pedra proveniente de Jabalia, no norte da Faixa de Gaza, onde o seu filho Gal morreu em combate em 2023, com uma oliveira esculpida a partir de fragmentos de projéteis disparados pelo grupo islamita Hamas contra território israelita. Leia Também: Mais protestos e violência contra governo e minoria árabe em Israel",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"Simpático\", mas \"bastante duro\". Trump recebe novo líder israelita",
+   "enlace": "https://rr.pt/noticia/mundo/2026/12/23/simpatico-mas-bastante-duro-trump-recebe-novo-lider-israelita/498684/?utm_medium=rss",
+   "publicada": "2026-12-23T00:08+00:00",
+   "vista": "2026-12-23T00:44+00:00",
+   "resumen": "Donald Trump mostra-se otimista quanto à relação com Gadi Eisenkot. Irão e futuro da ajuda militar norte-americana a Israel dominam a agenda do primeiro encontro entre os dois líderes.",
+   "texto": "\"Simpático\", mas \"bastante duro\". Trump recebe novo líder israelita\n23 dez, 2026 - 00:08 • Fábio Monteiro com Lusa\nDonald Trump mostra-se otimista quanto à relação com Gadi Eisenkot. Irão e futuro da ajuda militar norte-americana a Israel dominam a agenda do primeiro encontro entre os dois líderes.\nO Presidente norte-americano, Donald Trump, recebeu esta terça-feira, em Mar-a-Lago, na Florida, o novo primeiro-ministro israelita, Gadi Eisenkot, que descreveu como um homem \"simpático\", mas \"bastante duro\".\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui.\n\"Acredito que nos vamos dar muito bem\", afirmou Trump à imprensa, no início do primeiro encontro com Eisenkot, que tomou posse a 10 de dezembro.\nO novo chefe do Governo israelita procura consolidar a relação com o Presidente norte-americano, que apoiou Benjamin Netanyahu nas eleições israelitas de outubro.\nAntes de partir para os Estados Unidos, Eisenkot identificou o Irão como o principal tema da reunião e descreveu Trump como o \"maior amigo\" de Israel.\n\"A minha posição inabalável durante décadas tem sido a de que o Irão não deve possuir armas nucleares\", afirmou.\nNa agenda está também o fim da ajuda militar e económica norte-americana a Israel, no valor de quatro mil milhões de dólares anuais. Trump anunciou em novembro a intenção de pôr fim a este apoio até ao final de 2026, numa decisão acordada com Netanyahu.\nO encontro decorre num contexto de crescente tensão entre o novo Governo israelita e o anterior primeiro-ministro. Trump acusou esta terça-feira Netanyahu de estar \"a tentar sabotar o novo Governo\", depois de o antigo governante ter defendido, numa entrevista à Fox News, que \"o tempo está a esgotar-se\" para agir contra o Irão.\nNetanyahu defendeu que a prioridade da reunião deveria ser a adoção de medidas que contribuam para derrubar o regime iraniano. O ministro dos Negócios Estrangeiros israelita, Yair Lapid, reagiu, acusando o líder da oposição de \"prejudicar o Estado de Israel e a sua segurança\".\nTambém esta terça-feira, o novo ministro da Defesa israelita, Avigdor Lieberman, admitiu ter cancelado uma ordem de Netanyahu para preparar um ataque contra o Irão antes da transição de poder.\nIsrael atacou o Irão em junho de 2025, com a cooperação dos Estados Unidos. Em fevereiro deste ano, os dois países lançaram uma campanha aérea contra a República Islâmica, dando início a um conflito que se alastrou a quase todo o Médio Oriente.\n- Noticiário das 0h\n- 23 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Mais pessoas viver sozinhas e famílias sem crianças em Portugal",
+   "enlace": "https://rr.pt/noticia/pais/2026/12/23/mais-pessoas-viver-sozinhas-e-familias-sem-criancas-em-portugal/498635/?utm_medium=rss",
+   "publicada": "2026-12-23T00:01+00:00",
+   "vista": "2026-12-23T00:44+00:00",
+   "resumen": "A realidade das famílias em Portugal está a mudar. Há mais pessoas a morarem sozinhas, as famílias são mais pequenas e com menos crianças. O retrato da Fundação Francisco Manuel dos Santos conhecido em vésperas de Natal.",
+   "texto": "Retrato de \"solidão\"\nMais pessoas viver sozinhas e famílias sem crianças em Portugal\n23 dez, 2026 - 00:01 • Isabel Pacheco\nA realidade das famílias em Portugal está a mudar. Há mais pessoas a morarem sozinhas, as famílias são mais pequenas e com menos crianças. O retrato da Fundação Francisco Manuel dos Santos conhecido em vésperas de Natal.\nHá mais 160 mil pessoas idosas a viverem sozinhas em Portugal, desde 2010, uma situação que atinge cada vez mais outras faixas etárias. É o que revela um estudo da Fundação Francisco Manuel dos Santos (FFMS), que analisou os dados estatísticos referentes às famílias portuguesas em 2025.\nLuísa Loura, diretora da Pordata e membro do Conselho de Administração e da comissão executiva da Fundação Francisco Manuel dos Santos, fala de um retrato da “solidão” da população.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\n“É solidão, exatamente”, reconhece Luísa Loura, que admite que o aumento de idosos sozinhos “tem sido um caminho constante”.\n“É uma vaga que vem de há muitos anos, com cada vez mais pessoas de idade a viverem sozinhas. Ou porque já começam a não ter a descendência que vivem com eles, ou porque houve muita emigração durante aqui bastantes anos”, aponta Luísa Loura, admitindo que “pode haver várias causas” que justifiquem a realidade.\nReportagem Renascença\nOs sobreviventes da geração da heroína. “Já perdi tudo o que tinha a perder. Agora é só ganhar”\nNos anos 80 e 90, Portugal enfrentou uma crise de (...)\nUm cenário que a responsável diz “não ter dúvidas” que “justifica uma mudança de políticas sociais”.\n“A previsão é que, cada vez mais, as pessoas tenham menos estrutura de retaguarda familiar. Portanto, daqui a 20, 30 anos, a realidade para a generalidade das pessoas de 60, 70 anos é estarem sozinhas. (…) E essa é uma realidade que o país como um todo tem de ir acautelando”, defende.\nMudança \"histórica\" na sociedade portuguesa\nMas, viver sozinho não é uma realidade apenas entre os mais velhos. Um em cada quatro agregados familiares em Portugal é constituído por uma só pessoa – 1,8 milhões de agregados. Luísa Loura fala de uma mudança histórica na sociedade.\n“É aí que está a principal alteração histórica, digamos”, reconhece. “Há aqui uma vaga de fundo, que é haver mais pessoas idosas a viver sozinhas. A outra, que é um bocadinho novidade, é haver cada vez mais gente nova a viver sozinha”, reconhece a investigadora, especialista em estatística e computação que aponta possíveis causas.\n“Pode ter a ver com o facto de se estarem a casar menos ou, eventualmente, também, por termos muito mais população estrangeira, com maior capacidade económica, que quando chega a Portugal opta por estar a viver sozinha”.\nMais famílias sem crianças\nOutro fenómeno é o aumento do número de famílias sem crianças. Se, em 2010, 67% dos agregados não tinha filhos. Em 2025, em 75% das famílias não havia crianças.\nSegundo o estudo, “os agregados com mais de uma pessoa, apenas 44% é que têm crianças, enquanto, se olhar para a União Europeia, mais de metade desses agregados têm crianças”, nota Luísa Loura, sublinhando o problema de envelhecimento que coloca o nosso país “no topo do ranking europeu atrás da Itália e da Grécia”.\n“Estes dados dos agregados das famílias mostram isso”, remata Luísa Loura, diretora da Pordata.\n- Noticiário das 0h\n- 23 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "SpaceX faz história com primeira recuperação integral de um foguetão orbital",
+   "enlace": "https://rr.pt/noticia/mundo/2026/12/22/spacex-faz-historia-com-primeira-recuperacao-integral-de-um-foguetao-orbital/498683/?utm_medium=rss",
+   "publicada": "2026-12-22T23:27+00:00",
+   "vista": "2026-12-23T00:44+00:00",
+   "resumen": "Starship regressou à Terra após 22 horas em órbita. Elon Musk garante que os dois módulos do foguetão serão reutilizados.",
+   "texto": "SpaceX faz história com primeira recuperação integral de um foguetão orbital\n22 dez, 2026 - 23:27 • Reuters\nStarship regressou à Terra após 22 horas em órbita. Elon Musk garante que os dois módulos do foguetão serão reutilizados.\nA SpaceX conseguiu esta terça-feira, pela primeira vez na história, recuperar integralmente um foguetão orbital, num passo decisivo para reduzir os custos dos lançamentos espaciais.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui.\nA nave Starship regressou à base de lançamento, no Texas, onde foi capturada pelos braços robóticos da torre, após 22 horas em órbita. O propulsor Super Heavy tinha realizado uma manobra idêntica na segunda-feira, seis minutos após a descolagem.\nÉ a primeira vez que a empresa de Elon Musk consegue recuperar os dois componentes do foguetão numa única missão.\n\"Tanto a nave como o propulsor estão em boas condições e voltarão a voar\", escreveu Musk na rede social X.\nAo contrário do Falcon 9, cujo segundo estágio é descartado após cada missão, a Starship foi concebida para ser totalmente reutilizável.\nEste foi o 16.º voo de teste da Starship, que também colocou em órbita novos satélites da rede Starlink.\n- Noticiário das 0h\n- 23 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "RTVC",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Las mejores imágenes de la Lotería de Navidad 2026 | RTVC",
+   "enlace": "https://rtvc.es/loteria-navidad-2026-imagenes/",
+   "publicada": "2026-12-22T11:06+00:00",
+   "vista": "2026-12-23T00:44+00:00",
+   "resumen": "",
+   "texto": "Fotografías y vídeos de la Lotería de Navidad 2026: los preparativos, el sorteo del 22 de diciembre en el Teatro Real y las celebraciones en Canarias. Galería actualizada durante todo el día del sorteo\n22 diciembre\nLas responsables de la administración de loterías número 1 de Benavente (Zamora) colocan este martes el cartel del número 65.539, agraciado con el tercer premio del Sorteo Extraordinario de la Lotería de Navidad. Aunque se ha consignado íntegramente en este despacho, parte del premio se ha repartido también a través de un supermercado de San Pedro de Latarce (Valladolid) y un bar de Valcabado del Páramo (León). EFE/Mariam A. Montesinos\nEl número 09445, agraciado con el quinto de los ocho quintos premios del sorteo extraordinario de la Lotería de Navidad de este martes, ha sido consignado en ocho localidades de Canarias por un importe en premios de 1.956.000 euros, de los que 90.000 corresponden a la gasolinera La Chasnera en Granadilla de Abona. En la imagen, propietarios y empleados de la administración de lotería de la gasolinera “La Chasnera” en Granadilla de Abona (Tenerife) celebran la venta de uno de los quintos premios. EFE/ Ramón De La Rocha\nTrabajadores de la administración de lotería de Doña Manolita celebran entre confeti dorado el reparto de varios premios del Sorteo Extraordinario de la Lotería de Navidad, entre ellos el segundo, correspondiente al número 41.078, este martes en Madrid. EFE/Borja Sánchez-Trillo\nCelebración en Tejina / Efe\nCelebración en Tejina / Efe\nCelebración en Tejina / Efe\nEl número 41078, agraciado con el segundo premio del sorteo extraordinario de la Lotería de Navidad de este martes, ha dejado hasta 78,75 millones de euros en Tejina, en el municipio tinerfeño de La Laguna, donde se han consignado 63 series. En la imagen, trabajadores de la administración y vecinos de esta localidad celebran este martes el segundo premio de la lotería de Navidad. EFE/ Alberto Valdés\nTEJINA (TENERIFE), 22/12/2026.-El número 41078, agraciado con el segundo premio del sorteo extraordinario de la Lotería de Navidad de este martes, ha dejado hasta 78,75 millones de euros en Tejina, en el municipio tinerfeño de La Laguna, donde se han consignado 63 series. En la imagen, trabajadores de la administración y vecinos de esta localidad celebran este martes el segundo premio de la lotería de Navidad. EFE/ Alberto Valdés\nLa alegría ha llegado este martes a Baza (Granada), donde la administración de lotería número 5 ha repartido 11.180.000 euros del número 80.438. / Efe\nCelebración de El Gordo en Málaga / Efe\nCelebración de El Gordo en Cádiz / Efe\nCelebración de El Gordo en Andalucía / Efe\nLa administración de lotería número 1 de San Bartolomé (Lanzarote) ha repartido este martes 1.806.000 euros correspondientes a un quinto premio del sorteo de Navidad del número 09445. En la imagen la responsable de la administración, Saro Martín (i), lo celebra con una empleada. EFE/ Adriel Perdomo\nCelebración del segundo premio, el 41.078 vendido en Tejina, en Tenerife. Imagen/ RTVC/ Ana Albendín\nLa propietaria del Café Lauredal, en el barrio de la Calzada en Gijón, Vanesa Fernández, celebra con una clienta haber vendido 10 series del 09445, agraciado con un quinto premio del Sorteo Extrarorinario de navidad. EFE\nTres administraciones de Bilbao y una de Santurtzi, en Bizkaia, han repartido una serie cada una del segundo premio. Efe\nLa administración ‘La Cereza de Oro’, ubicada en el centro comercial Carrefour de Plasencia (Cáceres), ha vendido un décimo del 11.076. Efe\nLas trabajadoras de la administración de loterías n.º 10 de A Coruña celebran este martes la venta del número 41.078, agraciado con el segundo premio del Sorteo Extraordinario de la Lotería de Navidad y dotado con 1.250.000 euros a la serie. EFE/Cabalar\nUno de los quintos premios del Sorteo de la Lotería Nacional ha dejado 3,6 millones de euros en Berriz (Bizkaia), que corresponden a un total de sesenta serie del número 09445.\nUno de los quintos premios del Sorteo de la Lotería Nacional ha dejado 3,6 millones de euros en Berriz (Bizkaia), que corresponden a un total de sesenta serie del número 09445. EFE/ Miguel Toña\nEmpleados de la administración ‘La Caprichosa’ situada en la calle Comercio, 27, celebran que han vendido el número 41.078 correspondiente al Segundo Premio del Sorteo Extraordinario de la Lotería de Navidad 2026. EP\nEmpleados de la administración ‘La Caprichosa’ situada en la calle Comercio, 27, celebran que han vendido el número 41.078 correspondiente al Segundo Premio del Sorteo Extraordinario de la Lotería de Navidad 2026, a 22 de diciembre de 2026, en Toledo. EP\nResponsables de la administración 51 de Málaga Capital celebran haber vendido parte del quinto quinto premio del Sorteo Extraordinario de la Lotería de Navidad. A 22 de diciembre de 2026 en Málaga (Andalucía, España). El número 9.445 ha resultado agraciado con el quinto quinto premio del Sorteo Extraordinario de Lotería de Navidad, dotado con 60.000 euros a la serie.\nUn hombre descorcha una botella de cava este martes para celebrar a las puertas de la administración ‘Lotería La Caprichosa’ de Toledo la venta del número 09.445, agraciado con otro quinto premio del Sorteo Extraordinario de la Lotería de Navidad, después de haber repartido también el 94.529 en la misma jornada. EFE/Ismael Herrero\nLos propietarios de la administración de loterías número 17, ‘La Uva de la Fortuna’, ubicada en el centro comercial Parque Rioja de Logroño, celebran este martes la venta de las 30 series (300 décimos) del número 46.081, agraciado con el primer quinto premio del Sorteo Extraordinario de Navidad, muy repartidas entre los clientes que adquirieron sus décimos en ventanilla. EFE/Raquel Manzanares\nLa administración Nuestra Señora de Fátima de la capital malagueña celebra que han vendido parte del tercer quinto premio, el 94.529. A 22 de diciembre en Málaga. EP\nUna empleada de la administración de loterías de la calle Cardenal Gil de Albornoz de Cuenca muestra el 94.529, tercero de los quintos premios EFE/Álvaro del Olmo\nUn empleado de la administración de loterías de la calle Cardenal Gil de Albornoz de Cuenca muestra el 94.529. Este número se ha vendido en Miguel Esteban (Toledo), en Toledo capital y en Cuenca capital.- EFE/Álvaro del Olmo\nVarias personas, entre ellas un animador disfrazado de elfo sobre un monociclo (izda) y la mascota del local, celebran este martes a las puertas de la administración ‘Lotería La Caprichosa’ de Toledo la venta de dos series (20 décimos) del número 94.529, agraciado con el tercero de los ocho quintos premios del Sorteo Extraordinario de la Lotería de Navidad y dotado con 60.000 euros a la serie. EFE/Ismael Herrero\nLos niños del colegio de San Idelfonso Fidelia Sañaba y Manuel Djunior Sañaba, que cantan los números y premios de la primera tabla, respectivamente, muestran el quinto premio que corresponde al 46081 dotado de 6000 euros al décimo, durante el sorteo extraordinario de la lotería de Navidad, el Gordo, que se celebra este martes en el Teatro Real, en Madrid. EFE/ Chema Moya\nLos niños del colegio de San Idelfonso que como cada año cantarán los números y los premios del dsorteo extraordinario de la lotería de Navidad, el Gordo, posan poco antes de que dé comienzo el sorteo que se celebra en el Teatro Real, en Madrid. EFE/ Chema Moya\nLos empleados dejan caer las bolas de los premios del sorteo extraordinario de la lotería de Navidad, el Gordo, al bombo dentro de los preparativos para que dé comienzo el sorteo que se celebra en el Teatro Real, en Madrid. EFE\nUn empleado ajusta la tolva al bombo para que caigan las bolas del sorteo extraordinario de la lotería de Navidad, el Gordo, que este año son nuevas, y todo esté listo antes del comienzo el sorteo que se celebra en el Teatro Real, en Madrid. EFE/\nLas bolas con los número del sorteo extraordinario de la lotería de Navidad, el Gordo, que este año son nuevas, caen desde la tolva al bombo para que todo esté listo antes del comienzo el sorteo que se celebra en el Teatro Real, en Madrid. EFE/ Chema Moya\nLos empleados dejan caer las bolas del sorteo extraordinario de la lotería de Navidad, el Gordo, desde las varillas a las tolvas para que dé comienzo el sorteo que se celebra en el Teatro Real, en Madrid. EFE/ Chema Moya.\nLos habituales disfrazados que asisten cada año sin falta al sorteo extraordinario de la lotería de Navidad, el Gordo, ya esperan este martes en comienzo del sorteo que se celebra en el Teatro Real, en Madrid. EFE/ Chema Moya\nLos habituales disfrazados que asisten cada año sin falta al sorteo extraordinario de la lotería de Navidad, el Gordo, ya esperan este martes en comienzo del sorteo que se celebra en el Teatro Real, en Madrid. EFE/ Chema Moya\n21 de diciembre\nColas de compradores en las últimas horas antes del Sorteo Extraordinario de la Lotería de Navidad gasolinera «La Chasnera» de Granadilla de Abona en Tenerife. RTVC.\n20 de diciembre\nColas en la «gasolinera de la suerte» de Granadilla de Abona, en Tenerife, para comprar Lotería de Navidad. RTVC.\n16 de diciembre\n101.807 bolas de madera de boj estrenarán los niños de San Ildefonso el próximo 22 de diciembre /EFE/Kiko Huesca\nLas bolas más deseadas, la de los premios más importantes del Sorteo de Navidad /EFE/Kiko Huesca\nLos bombos de los números y los premios, con sus bombos de reserva llegan al Teatro Real de Madrid /EFE/Kiko Huesca\nLotería de Navidad 2026 en imágenes y vídeos: del Teatro Real a las celebraciones en Canarias\nEsta galería de Radio Televisión Canaria reúne las fotografías y los vídeos del Sorteo Extraordinario de la Lotería de Navidad 2026, que se celebra el 22 de diciembre en el Teatro Real de Madrid. Empieza en los días previos, con los preparativos del sorteo y el ambiente en las administraciones de lotería de las islas, y se actualiza durante toda la jornada del sorteo.\nQué encontrarás en esta galería\n- Los preparativos del sorteo: los bombos, los paraguas con las bolas y el décimo de 2026.\n- Las colas y el ambiente en las administraciones de lotería de Canarias, con imágenes de las distintas islas.\n- Los niños y niñas de la Residencia de San Ildefonso cantando los números y los premios.\n- Las imágenes del Gordo, el segundo premio, el tercero y el resto de premios, según se vayan cantando.\n- Las celebraciones de los afortunados en Canarias, con las administraciones y los municipios donde ha caído la suerte.\nSigue el sorteo y comprueba tu décimo\nSi quieres seguir la Lotería de Navidad 2026 minuto a minuto, entra en nuestro directo del sorteo con todos los números premiados. Para saber si tu décimo tiene premio, usa el comprobador de Lotería de Navidad. También puedes consultar la tabla de premios por décimo, las terminaciones y números premiados y los premios que han caído en Canarias.\nY cuando acabe el sorteo, prepárate para el siguiente: la Lotería del Niño que se celebra el 6 de enero.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "El CD San Andrés celebra la quinta edición de su Torneo Solidario con 10 equipos alevines",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/cd-san-andres-celebra-la-quinta-edicion-de-su-torneo-solidario/",
+   "publicada": "2026-12-23T00:01+00:00",
+   "vista": "2026-12-23T00:44+00:00",
+   "resumen": "El torneo estrenará formato y estará dedicado íntegramente a la categoría alevín de fútbol 7",
+   "texto": "El Club Deportivo San Andrés celebrará el próximo domingo 27 de diciembre, a partir de las 10:00 horas, la quinta edición del Torneo Solidario CD San Andrés , una iniciativa que combina deporte y compromiso social y que tiene como principal finalidad la recogida de juguetes destinados a los niños y niñas de las familias más desfavorecidas del distrito Anaga. En esta edición, el torneo estrenará formato y estará dedicado íntegramente a la categoría alevín de fútbol 7 , con la participación de diez equipos distribuidos en dos grupos de cinco. La competición se desarrollará de manera simultánea en los dos campos habilitados en las instalaciones del CD San Andrés, en una jornada que reunirá a diferentes clubes del fútbol base insular. Los equipos participantes serán el CD San Andrés, la AU Güímar, el Esférico FC, San Roque Tahodio, el CD Valeriana, la UA Fundación Edgar Méndez y el Atlético San Juan . Tanto el conjunto anfitrión como la AU Güímar contarán con dos equipos en el torneo. La fase de grupos comenzará a las 10:00 horas y se prolongará hasta las 15:30 horas, con un descanso para el almuerzo entre las 13:00 y las 14:00 horas. Los dos primeros clasificados de cada grupo accederán a las semifinales, previstas para las 16:00 horas. Posteriormente se disputará el encuentro por el tercer y cuarto puesto, a las 16:45 horas, y la gran final, programada para las 17:30 horas. La jornada concluirá con la entrega de trofeos, prevista para las 18:00 horas aproximadamente. Más allá de la vertiente deportiva, el principal propósito de esta convocatoria volverá a ser conseguir juguetes para que ningún niño de Anaga se quede sin regalo estas Navidades . Para ello, la organización invita a todas las personas que se acerquen al campo a colaborar con la campaña solidaria, cuyas donaciones serán canalizadas a través de la ONG Abrigos y Sonrisas , encargada de hacer llegar los juguetes a las familias que más lo necesitan en la zona. El V Torneo Solidario CD San Andrés cuenta con la colaboración del Ayuntamiento de Santa Cruz de Tenerife, a través del Distrito Anaga y de la Concejalía de Deportes (Santa Cruz Entrena); la ONG Abrigos y Sonrisas, y la Federación Interinsular de Fútbol de Tenerife , entidades que respaldan esta iniciativa. Estas entidades harán posible que también la diversión esté asegurada, ya que durante la jornada estará amenizada con pintacaras y un castillo hinchable que harán las delicias de los más pequeños mientras se disputan los encuentros, que serán arbitrados por colegiados adscritos al CITAF. Desde el CD San Andrés se anima a clubes, familias, aficionados y vecinos a participar en esta jornada, en la que el fútbol base volverá a convertirse en un punto de encuentro y, sobre todo, en una herramienta para fomentar la solidaridad y contribuir a que la ilusión de la Navidad llegue a todos los hogares de Anaga.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Tenerife traza el camino hacia una nueva movilidad con un pacto histórico",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/tenerife-traza-el-camino-hacia-una-nueva-movilidad-con-un-pacto-historico/",
+   "publicada": "2026-12-23T00:01+00:00",
+   "vista": "2026-12-23T00:44+00:00",
+   "resumen": "Más de 50 entidades públicas y privadas suscriben un acuerdo de isla que trasciende legislaturas",
+   "texto": "Tenerife ha alcanzado un acuerdo histórico que marcará el futuro de la movilidad de la isla durante las próximas décadas. Más de 50 entidades representativas de la sociedad tinerfeña han suscrito el Pacto Insular por la Movilidad Sostenible, una alianza que tiene, entre sus principales objetivos, transformar el sistema de transporte de la isla para mejorar la calidad de vida de los residentes, favorecer el desarrollo económico y el empleo y preservar el territorio. El acuerdo es fruto de tres años de trabajo conjunto entre instituciones públicas, organizaciones empresariales, entidades sociales, sector del transporte, colegios profesionales, representantes políticos y comunidad universitaria. A través del pacto, las entidades firmantes se comprometen a impulsar medidas que contribuyan a potenciar el transporte colectivo, reducir la dependencia del vehículo privado, disminuir las emisiones contaminantes y garantizar desplazamientos más eficientes, seguros y accesibles. La presidenta del Cabildo de Tenerife, Rosa Dávila, destaca el valor de haber alcanzado un pacto con vocación de isla que “nace del diálogo y del consenso” y trasciende las legislaturas, lo que permitirá dar continuidad al trabajo desarrollado y seguir avanzando en una misma dirección. “El objetivo es anticiparnos a las necesidades que tendrá Tenerife dentro de veinte años y empezar a trabajar desde hoy en esa dirección. Tenemos que dar respuesta a los problemas actuales, pero también preparar la isla para el futuro, con un sistema de transporte más eficiente, sostenible y limpio”, señala Dávila. En apenas medio siglo, Tenerife ha duplicado su población, pero su territorio sigue siendo el mismo. Con un 50% de su superficie protegida y una elevada dependencia del vehículo privado, la movilidad se ha convertido en uno de los grandes desafíos de la isla. Un reto que exige no solo inversiones en infraestructuras y mejoras en el transporte público, sino también repensar la forma en la que los tinerfeños se desplazan, trabajan y organizan su día a día. “Ninguna administración, ninguna institución y ningún sector puede resolver por sí solo un reto de esta envergadura. Tenemos la responsabilidad de trabajar de la mano. La ciudadanía nos está exigiendo entendernos, alcanzar grandes acuerdos y ofrecer soluciones”, agrega la presidenta. Una hoja de ruta con 92 actuaciones El acuerdo tiene como hoja de ruta el Plan Insular de Movilidad Sostenible de Tenerife (PIMSIT), un documento que establece dos horizontes de planificación, 2035 y 2045, y contempla un total de 92 actuaciones, distribuidas en nueve programas. El Plan cuenta, además, con una ficha financiera que recoge una inversión prevista de 5.097 millones de euros hasta 2035, de los cuales 1.222 millones corresponden al Cabildo de Tenerife, cerca del 24% de la inversión total. El resto de la financiación contempla la participación de otras administraciones y agentes, de acuerdo con sus respectivos ámbitos de competencia. El PIMSIT aborda la movilidad de forma integral, desde las grandes infraestructuras viarias y ferroviarias hasta la mejora del transporte público, la movilidad eléctrica, los desplazamientos a pie, la conexión entre distintos medios de transporte, el transporte de mercancías y la incorporación de nuevas tecnologías. Tal y como explica la consejera insular de Movilidad, Eulalia García, el Plan no parte de cero. Más del 57% de las actuaciones previstas ya están en marcha. En concreto, de las 92 medidas que contempla el PIMSIT, 42 están iniciadas y 11 se encuentran en ejecución. De esta manera, Tenerife avanza en la solución de los problemas actuales mientras planifica las infraestructuras y los servicios que necesitará en el futuro. Un compromiso que implica al conjunto de la sociedad La dimensión del acuerdo se entiende también a través de quienes lo han suscrito. El Gobierno de Canarias, la Universidad de La Laguna, su Consejo Social, la Dirección General de Tráfico, la Policía Canaria, Aena y 20 ayuntamientos de la isla forman parte del Pacto, al que también se han sumado organizaciones empresariales como CEOE Tenerife, la Cámara de Comercio de Santa Cruz de Tenerife, Ashotel, FEPECO, FEMETE y ASINCA. El sector del transporte cuenta igualmente con una amplia representación a través de TITSA, Metrotenerife, la Federación de Empresarios del Transporte, representantes del taxi y empresas y asociaciones del transporte discrecional, entre otros. A ellos se añaden asociaciones empresariales y comerciales, colegios profesionales y los grupos políticos de Coalición Canaria, Partido Popular y Vox. Esta diversidad refleja la propia naturaleza del desafío. Las soluciones a los problemas de movilidad de Tenerife no pasan exclusivamente por la construcción de nuevas infraestructuras, sino también por medidas como la flexibilización de los horarios laborales, el fomento de los desplazamientos compartidos o la adopción de iniciativas que faciliten el uso del transporte colectivo. “Todos somos parte del problema y, por tanto, todos somos parte de la solución”, señala Eulalia García, quien incide en que todas las medidas, independientemente de su dimensión, contribuyen a mejorar la movilidad de la isla. El trabajo desarrollado entre el Cabildo y la Universidad de La Laguna ofrece un ejemplo de cómo esta colaboración puede trasladarse a la vida cotidiana. El escalonamiento de los horarios lectivos ha permitido retrasar una hora la entrada a clase de más de 4.500 estudiantes, contribuyendo a aliviar la congestión viaria en las horas punta. A esta iniciativa se suman las guaguas lanzadera universitarias y la implantación de aparcamientos inteligentes en los campus. Los ayuntamientos desempeñan también un papel fundamental en esta transformación, a través del impulso del transporte público urbano, la implantación de aparcamientos disuasorios y el desarrollo de políticas adaptadas a las necesidades de cada municipio. El Pacto permanecerá abierto a la incorporación de nuevas entidades y contará con una comisión de seguimiento que se reunirá, al menos, una vez al semestre para evaluar los avances y reforzar la coordinación entre los firmantes. Una transformación que ya está en marcha Entre las principales actuaciones impulsadas se encuentran el desarrollo de los terceros carriles de las autopistas del norte y del sur, los proyectos de carriles BUS-VAO en la TF-1 y la TF-5, la pasarela peatonal del Padre Anchieta, el primer tramo del carril preferente para guaguas entre Las Chumberas y el Intercambiador de La Laguna, los aparcamientos disuasorios y el impulso de la primera fase del Tren del Sur. A ellas se suman el transporte a demanda en Arico, Fasnia y Güímar, las guaguas lanzadera hacia los espacios naturales protegidos y la renovación y ampliación de la flota de TITSA, que ha permitido reducir un 15,2% las emisiones de CO₂ por kilómetro entre 2022 y 2025. Transformar la movilidad de Tenerife requiere tiempo, inversiones, planificación, continuidad y, sobre todo, la implicación de quienes viven y desarrollan su actividad en la isla. Con la firma de este pacto histórico, más de medio centenar de entidades asumen el compromiso de trabajar juntas para construir desde hoy la Tenerife de las próximas décadas, una isla mejor conectada, más sostenible y habitable, capaz de ofrecer mayores oportunidades a sus habitantes sin renunciar a sus valores naturales.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "La visita del Sevilla desata la locura y todo apunta a un lleno en el Heliodoro",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/cd-tenerife-visita-sevilla-heliodoro/",
+   "publicada": "2026-12-23T00:00+00:00",
+   "vista": "2026-12-23T00:44+00:00",
+   "resumen": "Desde primera hora de ayer, los aficionados se lanzaron a adquirir sus localidades",
+   "texto": "La visita del Sevilla al Heliodoro, el 7 de enero (19:00 horas), ha desatado la ilusión entre la afición del CD Tenerife . La respuesta de los blanquiazules durante la primera jornada de venta de entradas fue masiva, hasta el punto de que en la noche de ayer el club informó que se habían agotado, por ahora, las entradas generales, a la espera de las que puedan liberar los abonados el 5 de enero. Desde primera hora de ayer, los aficionados se lanzaron a adquirir sus localidades tanto a través de la página web del club como en las taquillas del estadio. La plataforma digital llegó a registrar colas virtuales de más de 1.500 personas esperando su turno, mientras que en los exteriores del estadio se formaron largas filas de seguidores que no querían quedarse sin entrada para una de las citas más atractivas de la temporada. El ritmo de venta fue especialmente intenso en las primeras horas. Al mediodía ya se habían agotado las localidades de Popular, la grada más económica. Posteriormente, fueron desapareciendo las entradas del resto de sectores. Los abonados disponen de un plazo preferente para adquirir su localidad, que permanecerá abierto hasta el próximo cuatro de enero.",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "La magia de Papá Noel recorre por primera vez la capital chicharrera",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/cabalgata-papa-noel-santa-cruz/",
+   "publicada": "2026-12-23T00:00+00:00",
+   "vista": "2026-12-23T00:44+00:00",
+   "resumen": "La cabalgata contó con más de 400 participantes y Santa Claus recibió a los más pequeños en la plaza de La Candelaria",
+   "texto": "Santa Cruz vivió ayer una tarde llena de ilusión, fantasía y espíritu navideño con la celebración de la primera gran cabalgata de Papá Noel , una iniciativa organizada por el área de Fiestas que recorrió las calles del centro de la ciudad. La cabalgata arrancó a las 19.00 horas desde el parque García Sanabria y recorrió la calle de El Pilar, para rodear posteriormente la plaza de España y finalizar en la plaza de La Candelaria, donde tuvo lugar uno de los momentos más esperados: el recibimiento de Papá Noel a los niños y niñas de la ciudad, quienes se sacaron fotos con él y le entregaron sus cartas. El desfile contó con más de 400 participantes, que dieron vida a un espectáculo mágico, con dos grandes carrozas, renos, elfos y muchos personajes infantiles y navideños. Entre ellos destacaron figuras tan conocidas como el Grinch, los personajes de la Patrulla Canina y las galletas de jengibre. Además, en la cabalgata hubo también pasacalles hinchables ambientados en el Polo Norte y coches descapotables con personajes, que consiguieron crear una experiencia única a lo largo de todo el recorrido. Caramelos Uno de los grandes atractivos fue el reparto de 1.000 kilos de caramelos blandos, que llenaron de alegría el desfile y permitieron que los más pequeños disfrutaran de esta cita navideña tan especial. El alcalde de la ciudad, José Manuel Bermúdez, reafirmó que “esta cabalgata fue el comienzo de una tradición que hará que Santa Cruz cada año se llene de ilusión”. Asimismo, subrayó que se trata de “un atractivo más que se suma a un programa que cada año es más completo y que mantiene a la ciudad viva”.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Añaza afronta 2027 con hogares más accesibles, seguros y eficientes",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/anaza-2027-hogares-accesibles-seguros-eficientes/",
+   "publicada": "2026-12-23T00:00+00:00",
+   "vista": "2026-12-23T00:44+00:00",
+   "resumen": "Los vecinos de 97 viviendas rehabilitadas hacen balance de un año de cambios que les permiten disfrutar de una mayor autonomía",
+   "texto": "Para Chelo Placeres, poder salir de casa en su silla de ruedas sin depender de otras personas supone recuperar una parte fundamental de su libertad. Esta vecina de Añaza despide el año con una mayor autonomía gracias a la instalación de una rampa y a la renovación de los ascensores. “Mi vida ahora se basa en una silla y esa rampa me ha salvado”, explica. Su testimonio refleja la dimensión social de las obras de rehabilitación de las 97 viviendas de la comunidad C 13 de Añaza, ejecutadas por VVO Construcciones para el Ayuntamiento de Santa Cruz de Tenerife. Estas mejoras en accesibilidad junto con la modernización de las instalaciones de fontanería, electricidad y telecomunicaciones, el refuerzo del aislamiento térmico y la incorporación de sistemas fotovoltaicos han sido posibles gracias a los fondos europeos NextGenerationEU. José Luis Perdomo, que llegó a sufrir una inundación en su vivienda, celebra la sustitución de las tuberías y la mejora de la iluminación. “La escalera me tenía nervioso porque estaba oscura. Ahora entras y la luz se enciende sola. Está perfecto”. La producción de agua caliente sanitaria mediante energía solar es otro de los avances que valoran los residentes. María del Mar Rodríguez afronta el nuevo año con la tranquilidad que supone contar con unas infraestructuras renovadas y dejar atrás problemas como las filtraciones. “No vamos a tener que estar llamando al administrador cada dos por tres”, señala. Para Juan Manuel Jiménez, vecino de Añaza desde hace más de 30 años, los beneficios trascienden los propios edificios y considera que estos proyectos “mejoran la calidad de vida y, además, embellecen todo el barrio”. La comunidad C-13 cierra así 2026 con unos edificios renovados y una transformación que tiene su reflejo en la vida cotidiana de sus vecinos. El proyecto, impulsado por el Ayuntamiento de Santa Cruz de Tenerife a través del programa de Entornos Residenciales de Rehabilitación Programada (ERRP), está financiado por la Unión Europea – NextGenerationEU, en el marco del Plan de Recuperación, Transformación y Resiliencia.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "6.000 euros de un quinto premio a la ‘buena gente’ de La Esperanza",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/6-000-euros-de-un-quinto-premio-a-la-buena-gente-de-la-esperanza/",
+   "publicada": "2026-12-23T00:00+00:00",
+   "vista": "2026-12-23T00:44+00:00",
+   "resumen": "El número 9445, agraciado con un quinto premio del Sorteo de Navidad",
+   "texto": "El número 9445, agraciado con un quinto premio del Sorteo de Navidad , dejó un décimo en La Esperanza, en el municipio de El Rosario. El cruce de la carretera general con la vía que baja a Llano del Moro se encuentra La Manta Esperancera, administración que tiene pintada en su fachada la imagen de un joven junto a una vaca. María Candelaria Rodríguez, su administradora desde hace 15 meses, se mostraba “muy contenta, feliz y encantada” por haber repartido la fortuna. “Aunque sea un pellizquito, es una alegría, porque ha caído a gente del pueblo y les ayudará a pasar con más alegría estas fiestas”. Yaya desconocía si recayó en un particular o un grupo de familiares o amigos que comparten décimos. Hace 10 días repartió el segundo premio de la Lotería del sábado. Su cliente Federico tiró a la papelera los dos décimos premiados y se llevo en la cartera los viejos. Cuando se percató llamó muy nervioso y la administración rebuscó en la bolsa de basura hasta rescatar los décimos premiados. “A la gente buena tiene que pasarle cosas buenas”, dijo una clienta.",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "La Laguna da un nuevo paso al proyecto del Mercado Agrario del Nordeste",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/la-laguna-mercado-agrario-nordeste/",
+   "publicada": "2026-12-23T00:00+00:00",
+   "vista": "2026-12-23T00:44+00:00",
+   "resumen": "El encargo a Gesplan responde a una cuestión técnica sobre el centro de transformación eléctrica, así como normativa y presupuestaria",
+   "texto": "La Junta de Gobierno del Ayuntamiento de La Laguna aprobó ayer un nuevo encargo a la empresa pública Gesplan, en su condición de medio propio personificado, para la actualización del Proyecto Básico y de Ejecución del Mercado Agrario del Nordeste y un Aula Taller, por importe de 18.594,50 euros (exento de IGIC) y un plazo de tres meses, según recoge el expediente. Esta actualización responde a una cuestión técnica relativa al centro de transformación eléctrica y su integración en el edificio, así como a una actualización de presupuesto y normativa debido al paso del tiempo, según explicaron desde el Ayuntamiento. Además, el expediente incluye instar al órgano de Gestión Económico-Financiero y al Servicio de Presupuestos “a tramitar la incorporación al presupuesto de 2027 de los remanentes de crédito legalmente incorporables, por importe de hasta 146.419,12 euros”, destinados a los encargos a Gesplan de 16 de diciembre de 2021 para la redacción del proyecto (144.005,15 euros), y de 13 de septiembre de 2023 para una modificación del mismo (2.413,97 euros). Cabe recordar que, en abril de 2023, el Ayuntamiento presentó el proyecto redactado por Gesplan para el Mercado Agrario de la Comarca Nordeste, que estará en la Finca La Castellana (Tejina), así como el del Aula taller, que complementa al Mercado como centro de formación para el emprendimiento agroecológico. Según dicho proyecto, el Mercado contará con 59 puestos repartidos en dos plantas, y en la tercera se desarrolla el programa de cafetería con cocina y terraza exterior, entre otros servicios. En aquel entonces se informó de que las obras contarán con financiación del Cabildo, Gobierno de Canarias y el propio Ayuntamiento, y que el presupuesto de licitación del Mercado Agrario se estimaba en 6 millones y el del Aula Taller, en unos dos millones.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Lluvia de millones para una localidad de Tenerife con menos de 9.000 habitantes",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/millones-loteria-navidad-tejina/",
+   "publicada": "2026-12-23T00:00+00:00",
+   "vista": "2026-12-23T00:44+00:00",
+   "resumen": "Mario, expresidente del Casablanca, es el nuevo Rey Mago de Tejina tras regalar dos hojas del número premiado",
+   "texto": "Canarias recibió ayer tres de los trece grandes premios del sorteo , el segundo y dos quintos, mientras que el gordo, el 11076, pasó de largo por el archipiélago por tercer año consecutivo. No obstante, la gran protagonista fue Tejina, localidad de menos de 9.000 habitantes del municipio de La Laguna, donde se vendieron las 63 series consignadas del número 41078, agraciado con el segundo premio, y dotado con 125.000 euros por décimo, lo que tras las retenciones que aplica Hacienda, deja unos 108.000 euros a cada agraciado. Entre los premiados ayer reinaba la alegría, desde la cafetería El Ramal o el Bar Central hasta la ferretería La Castellana Aunque el azar no entiende de rituales ni tradiciones, en ocasiones, la magia de la lotería acaba recompensando a quienes se mantienen fieles a un mismo número . Es el caso de La Charcutería, en Tegueste, que lleva más de veinte años apostando por el 41078 y que distribuyó ayer cerca de diez millones de euros entre sus clientes. “No te sé decir exactamente cuánto hemos vendido, pero más o menos hemos podido repartir entre 70 y 80 décimos”, reconocía Óscar Rodríguez, hijo de los propietarios del establecimiento, todavía abrumado por la noticia y con los nervios a flor de piel. “Es un número que seguimos desde que empecé a jugar al fútbol en la S. D. Casablanca Tejina, con tres años”, explicó. Su padre comenzó a adquirirlo para ayudar al equipo y, tras la desaparición del club, su presidente siguió facilitándoles décimos para mantener la tradición, “por costumbre y para no dejar de jugar siempre al mismo”. Más de dos décadas después, aquella fidelidad tuvo recompensa. Repartir alegría Óscar no ocultaba su alegría al comprobar que el premio había llegado a su entorno más cercano. “Ha sido aquí, en el pueblo, y le ha tocado a gente cercana”, celebró. Algunos de los agraciados se acercaron hasta el establecimiento para compartir la emoción, mientras otros muchos llamaron para felicitar a la familia. “Para todos es una ayuda”, destacó. Dos pellizcos del millonario premio también se quedaron en casa. Sus padres reservaron un décimo y él compartió otro con su hermano. Sobre qué hacer con el dinero, todavía no tiene planes concretos. “De momento, tenerlo ahí como un colchoncito, como una ayuda. Con las cosas como están hoy en día, siempre es un alivio y te permite vivir de otra manera”, señaló. Otros afortunados de este segundo premio que repartió millones por Tejina fueron los dueños y uno de los empleados de la histórica ferretería La Castellana, con 65 años de trayectoria. Su propietario, Juan José García, respiraba tranquilo, pero visiblemente en shock, tras haber sido agraciado por primera vez con un premio tan importante y gracias al abono que mantiene desde hace dos décadas al número 48078, debido al vínculo de su hijo con el club de fútbol Casablanca, otro de los destacados protagonistas de los bombos de la suerte navideña. “Me enteré por un carpintero que me llamó a primera hora y me dijo oye, ¿no te ha tocado? Miré entre los 50 y pico números que jugaba y la alegría y sorpresa fue increíble”. Su plan con este pellizquito de la fortuna es tan sencillo como generoso. “Repartirlo con mis hijos, hacer una buena comida con toda la familia y quizá un viajito”, subrayó Juan José. El Rey Mago Mario Por otra parte, uno de los momentos más conmovedores de la jornada lo protagonizó Mario Hernández, expresidente de la extinta Sociedad Deportiva Casablanca, quien se convirtió en el Rey Mago de un pueblo feliz tras haber regalado dos hojas del número premiado a familiares y amigos. “Prefiero prescindir de la corona y quedarme con lo de mago”, manifestaba entre risas. Aparte de haber resultado agraciado con un pellizco del número afortunado, al igual que sus hermanas y sus dos hijos, este tejinero ha sido el gran embajador de la suerte con su humildad y generosidad. “Si no ayudas a la familia y amigos, nadie lo va a hacer”, comentaba entre lágrimas mientras recibía el aplauso y los abrazos de vecinos a las puertas de la administración Los Corazones y del Bar Central. “Siempre compro dos hojas y las regalo”, afirmaba con humildad, dedicando un cariñoso recuerdo a su médico, cuya madre está ingresada, y a un amigo de Valle de Guerra que tuvo que cerrar su negocio tras una lesión y al que también regaló uno de los décimos afortunados. Cuestionado sobre cómo se enteró de que había sido portador de cientos de euros, Mario indicó que “estaba durmiendo y empezaron a llamar por teléfono. Cuando me enteré de la noticia empecé a saltar en la cama”. Su hija, visiblemente orgullosa, también rompía a llorar de emoción al escucharlo. “Después de todo lo que ha pasado él, de verlo tan mal, estos 125.000 euros son como un gracias que le da la vida. Se merece el cariño de la gente a quien también ha ayudado regalando los décimos premiados. Y todo porque le sale del corazón”. Mario, sin ni siquiera imaginarlo, ha llevado la ilusión hasta muchos rincones de Tejina y Valle Guerra, pues 28 décimos se repartieron en núcleos en los que cuando estaba al frente del club se encargaba de vender participaciones del mismo número en la cantina del campo de fútbol. Mientras, otras dos hojas han sido a familiares y amigos que ayer lloraban de emoción junto al Rey Mago tejinero. Suerte en Bajamar La diosa fortuna también llevó parte de los millones hasta la asociación de mayores de Bajamar, donde su presidente Paulino festejaba con algunos socios el premio. “Llevo 21 años vendiendo este mismo número a beneficio de los socios y vendí 25 hojas, unas 250 participaciones, que han estado muy repartidas entre gente muy necesitada”, explicaba. Aunque todavía tiene que echar cuentas, ya ha prometido organizar una fiesta en el local de la asociación para celebrar un pellizco que, en sus propias palabras, servirá para “tapar agujeritos, pues algunos tenemos más agujeros que dinero”. Paulino se enteró de la noticia cuando lo despertaron a base de WhatsApps y llamadas. “Desde entonces el teléfono no ha parado, todo el mundo está preguntando y, sobre todo, contento”. A su lado, Pilar y Candelaria, hermanas y socias agraciadas ponían el broche de oro a una jornada histórica en Tejina con la ilusión de ayudar a sus hijos con el dinerito. La suerte ha demostrado saber a dónde ir.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "La Guancha “pellizca” parte de un quinto premio y del tercero",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/la-guancha-quinto-premio-loteria/",
+   "publicada": "2026-12-23T00:00+00:00",
+   "vista": "2026-12-23T00:44+00:00",
+   "resumen": "La Administración La Esperanza vende siete décimos del número 94529, mientras que el 30639, del Club de Baloncesto, comparte las dos últimas cifras con el tercero, el 65539",
+   "texto": "La Guancha ha sido de los pocos municipios de Canarias afortunados en el Sorteo Extraordinario de la Lotería de Navidad de este año. El quinto premio vendido por la Administración La Esperanza, agraciado con el número 94529, y dotado con 6.000 euros por décimo, fue de los primeros en conocerse. En total han sido siete décimos (42.000 euros) que se han vendido de manera presencial pero el propietario del establecimiento, Miguel Ángel González de Chávez, no sabía hasta ayer a la tarde si los ganadores son personas que viven en el municipio. “Ha pasado mucha gente por aquí, a cobrar la pedrera y números con cien euros, pero todavía ninguno el quinto premio. Después de Tejina, que ha repartido parte del segundo con el número 41078, creo que somos la segunda administración que más premios importantes hemos dado en Canarias y ese es el mayor orgullo que tiene un administrador, corresponder la ilusión con un premio”, apuntó. No es la primera vez que este establecimiento, ubicado frente al centro comercial y la plaza de Las Ferias reparte importantes premios. En 2022 vendió parte del Gordo de Navidad, correspondiente al número 05.490, así como del segundo premio del Sorteo de El Niño, el 44469. La serie había quedado expuesta en el mostrador del establecimiento, a la espera de algún comprador. Finalmente, la administración vendió un único décimo premiado con 400.000 euros. Un año después, en 2023, la administración volvió a repartir fortuna con tres quintos premios de la Lotería de Navidad: el 45353, el 01568 y el 86007 y ahora, en 2026 suma un nuevo premio a su trayectoria. Por otro lado, el Club Baloncesto Guancha repartió 104.100 euros entre quienes adquirieron sus décimos del número 30639, que resultó agraciado con 100 euros por décimo al compartir las dos últimas cifras con el tercer premio del sorteo, el número 65539. Durante las últimas diez semanas, el club ha desarrollado una campaña navideña protagonizada por tres menores, con la que pretendía recuperar la ilusión entre quienes, año tras año, colaboraban con la entidad adquiriendo su lotería. La suerte ha querido que esta Navidad sean precisamente esas personas, muchas de ellas vinculadas al baloncesto base del municipio, quienes reciban una recompensa económica. La entidad ha tenido un recuerdo especial para quienes compraban su número cada Navidad diciéndoles “dame uno, aunque sea por colaborar con los niños”. “Sabemos que cien euros no cambian una vida, pero poder repartir más de cien mil euros entre tantas familias, precisamente en estas fechas, nos hace inmensamente felices”, expresó el club. Tras 15 años de espera, el Club Baloncesto Guancha celebra una Navidad especialmente afortunada gracias al número que tantos vecinos han adquirido para apoyar al deporte local.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Sergio, el peluquero de Tegueste que repartió 15 millones con la Lotería de Navidad",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/sergio-peluquero-tegueste-loteria-de-navidad/",
+   "publicada": "2026-12-23T00:00+00:00",
+   "vista": "2026-12-23T00:44+00:00",
+   "resumen": "El negocio de Sergio Rodríguez vendió 120 décimos del 41078, agraciado con el segundo premio del sorteo extraordinario",
+   "texto": "Las fechas navideñas suelen traer consigo un trasiego especial en las peluquerías, con clientes que acuden para ponerse a punto de cara a las fiestas. Sin embargo, ayer hubo un establecimiento en Tegueste donde el bullicio fue todavía mayor de lo habitual . Se trata de Sergio Peluqueros, que repartió 120 décimos del número 41078, segundo premio del sorteo extraordinario de la Lotería de Navidad de 2026 . “Todavía no se me ha pasado la sensación que tengo en el cuerpo. No sé ni cómo explicarlo”, reconocía emocionado Sergio Rodríguez, propietario del local. Alegría del pueblo Quince millones de euros -12,96 millones netos tras la retención fiscal- repartió este negocio. Hasta allí se acercaron varios de los premiados, en su mayoría vecinos, asiduos y familiares. “Es gente del pueblo, gente trabajadora y que lo necesita. Verles las caras de alegría te deja muy contento, la verdad”, reconocía Sergio mientras atendía a otro cliente. Y es que, pese a la lluvia de millones, la actividad no se detuvo. “Aquí seguimos, trabajando. Teníamos la agenda llena y en estas fechas no podemos decir que no a la gente”. El 41078 lleva quince años buscando la suerte desde esta peluquería. La tradición comenzó por el vínculo de su propietario con Mario, expresidente de la SD Casablanca de Tejina. “Es amigo mío y yo vendía los décimos para que el beneficio fuera para el club. Cuando se disolvió, seguí con el mismo número y mantuve la tradición”. Una apuesta que, por fin, dio sus frutos. “Este año, gracias a Dios, nos tocó”. Lo ocurrido ayer supuso una experiencia inédita para Sergio, que nunca antes había repartido un premio de semejante cuantía. “Es la primera vez. Alguna vez habrá salido algún premio pequeño, pero uno importante como este, nunca”. La suerte también alcanzó al propio propietario y a sus tres compañeros, que se reservaron uno de los décimos y recibirán 125.000 euros (108.000 netos). “Es una gran ayuda”, aunque todavía no tienen decidido a qué destinarán el dinero. De momento, la celebración continúa. “Seguimos con la alegría en el cuerpo”.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "El segundo premio de la Lotería de Navidad reparte 78 millones en Tejina",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/premio-loteria-de-navidad-tejina/",
+   "publicada": "2026-12-23T00:00+00:00",
+   "vista": "2026-12-23T00:44+00:00",
+   "resumen": "El Gordo se olvida de las Islas, pero la administración tejinera Los Corazones vende 630 décimos del número 41078, muy repartidos entre vecinos, un club de fútbol y una asociación de mayores",
+   "texto": "La tranquilidad habitual del pueblo lagunero de Tejina saltó ayer por los aires cuando, a las 10.12 horas, los niños de San Ildefonso cantaron el segundo premio del Sorteo Extraordinario de Navidad . El número 41078 hizo que la fortuna volara hasta esta localidad de la Isla, donde la administración nº 15 Los Corazones , situada en la plaza Manuel Hernández, dio por primera vez en sus quince años de historia el campanazo, al repartir un gran premio: más de 78 millones de euros que han caído en cascada entre vecinos, familias trabajadoras, bares, el club de fútbol juvenil Casablanca y la asociación de mayores de Bajamar. A las puertas de la administración, el ambiente era de pura ebullición. Abrazos, nervios, lágrimas, risas y brindis improvisados para celebrar una lluvia de millones con alma de pueblo que tenía como banda sonora el sonar de los claxon de los numerosos coches que pasaban por la calle tejinera. Carmelo Hernández , propietario de Los Corazones, y la empleada, Virginia Mocanu , no podían borrar la sonrisa mientras atendían a los medios y a los primeros agraciados que se acercaban a confirmar la noticia. “Estoy más contento por haber repartido el premio que si me hubiera tocado a mí”, aseguraba Carmelo visiblemente emocionado, destacando la labor social que sin querer ha dejado la suerte entre sus clientes. “Teníamos consignadas 63 series del 41078 y, por tanto, ha sido muy repartido. En Bajamar le ha tocado a un centro de la tercera edad, gente mayor, muy humilde, que siempre juega ese mismo número abonado durante años. Ahora toca celebrarlo”. A su lado, Virginia, empleada de la administración desde hace más de diez años, compartía el mismo estado de felicidad absoluta. “Llevamos 15 años aquí y es el primer premio gordo que damos. Está muy repartido, hemos vendido por igual en el centro de mayores de Bajamar y en el club de fútbol Casablanca”, explicaba entre lágrimas de emoción. Por su parte Clara, antigua propietaria de la administración y hermana del actual dueño, Carmelo, también ha sido una de las tantas afortunadas con el número premiado, aunque su felicidad ayer era por partida doble por haber sido el despacho nº 15 el portador de un día que ha pasado a la historia para los tejineros. “Es la primera vez que esta administración ha dado un premio tan importante. Estoy muy contenta porque es un dinero bienvenido que hará que muchas familias puedan pasar unas navidades diferentes y bonitas. Cuando yo estaba al frente de la administración era una ceniza, no daba casi premios. Por eso cuando me enteré de que había caído el segundo de Navidad no me tenía ni en pie por los temblores”. La exdueña mostró su satisfacción tanto por haber resultado premiada como por la cantidad de vecinos entre los que se ha distribuido el número. “Todavía no me lo creo”, señaló. Sin embargo, sí tenía ya en mente a qué destinará parte del dinero: “Mi ilusión es viajar a Madrid, alojarme en un buen hotel y visitar el estadio Santiago Bernabéu. Soy del Real Madrid desde que la televisión era en blanco y negro”, apuntó. Historias felices Si en la administración se respiraba júbilo, las historias personales de muchos de los premiados que, según corría la noticia como la pólvora, iban acercándose a festejar la noticia, convirtieron la jornada en una auténtica montaña rusa de emociones. Así fue el caso de Lidia, quien no hacía sino comprobar su décimo premiado una y otra vez entre nervios y risas. “Este día es muy especial porque también es el cumpleaños de mi hijo y aparte mira, nos toca el segundo premio”. La agraciada afirmó que recibió la noticia en un bar cercano. “Al principio miré el número y dije bah, no es, porque miré el 8 y no me lo creía. Pero una compañera me insistió en que me había tocado el número completo. Vine a preguntar a la administración y cuando me dijeron que sí, me puse hasta sudar”. La misma sorpresa se llevó Adai, un joven vecino de la zona de Los Milanes cuya abuela, recién operada, es la que compró el décimo premiado. “Estaba jugando cuando escuché los chillidos de mi madre y fui corriendo a la sala. Entonces vi que nos había tocado y sentí una mezcla de alegría y diversión a la vez. Mi abuela estaba feliz al igual que toda la familia”, contaba entre risas. Una humilde familia que, además, ya tiene en mente el destino para el pellizco de 125.000 euros netos: “Tenemos el baño medio roto, así que vamos a arreglarlo y reformarlo”.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "La Chasnera rasca un quinto premio de la Lotería de Navidad y estira su idilio con la suerte",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/la-chasnera-loteria-de-navidad-suerte/",
+   "publicada": "2026-12-23T00:00+00:00",
+   "vista": "2026-12-23T00:44+00:00",
+   "resumen": "El surtidor de la suerte, abonado a regar dinero, deja 90.000 euros con quince décimos y suma catorce años con premio; este sin cava",
+   "texto": "Hay años en los que la suerte entra en la gasolinera de La Chasnera como Pedro por su casa, dando un portazo y regando de millones el lugar. A fogonazos, todos a la vez o por entregas. Luego hay otros, atípicos en el kilómetro 54 de la autopista del Sur, en los que apenas asoma la cabeza por la puerta. Este fue de los segundos. Saludó , instaló el procedimental cartel en la ventanilla y se marchó sin quedarse a la fiesta. Tan discreta fue la visita que nadie descorchó el cava. Un selecto Arestel, recién salido del frío, se quedó esperando sobre el mostrador para hacer acto de presencia. No le daban plantón desde que empezó la racha, hace ya 13 años. La imagen de las botellas soltando su néctar al aire frente a la gasolinera, en la autopista en sentido Santa Cruz, a la altura de San Isidro, es tan propia de un 22 de diciembre como los niños de San Ildefonso. Esta vez faltó el premio grande y, con él, el brindis. Eso sí, aunque vengan mal dadas, el dinero se sigue repartiendo como de costumbre. A las 9.26 horas salió el 09445, el quinto de los ocho quintos premios, y quince de sus décimos llevaban el sello del archiconocido Surtidor de la Suerte. A 6.000 euros cada uno, 90.000 euros en total. Una partida con menos cartas La partida particular de todos los años había empezado mucho antes, el 24 de julio, con el verano en marcha y los primeros décimos en la ventanilla. Desde el puente de diciembre volvieron las colas, una estampa que pocos imaginaban cuando José Miguel González, propietario de la estación, empezó a vender lotería con un propósito mucho más doméstico, pagar las cestas de Navidad de sus trabajadores. De aquella idea nació uno de los puntos de venta más conocidos del país. Pero La Chasnera se sentó esta vez a la mesa con menos cartas. El primer año llegó a hacerse con el 43% de los números que se jugaron, una mano casi imbatible. Desde entonces, la cantidad de la que dispone se ha ido recortando edición tras edición y en esta la propiedad aseguró a DIARIO DE AVISOS que perdió por el camino hasta 8.000 números. La clientela, aun así, respondió. Las ventas apenas bajaron un 1%. La mañana tuvo otro pulso. Hubo menos actividad, menos movimiento y una espera más larga de lo habitual. Ni rastro del gallo de la suerte. Los cuatro primeros quintos, ordenados y casi de trámite, pasaron de largo antes de que apareciera el 09445. Con él ya cantado, quedaban en el bombo los cinco premios más grandes y el cava aún tenía motivos para mantenerse frío. Los fue perdiendo uno a uno. A las 10.10 horas salió el segundo premio, el 41078, y se quedó en Tenerife, pero en la otra punta de la Isla. La administración número 15 de La Laguna, en Tejina, tenía 630 décimos, hasta 78,75 millones de euros. El brindis insular, al menos, se mudó al Norte. Catorce minutos después, el Gordo, el 11.076, viajó casi íntegro a Aranda de Duero, en Burgos. Y cuando el tercero, el 65539, apareció a las 11.52 horas en Benavente, en Zamora, ya no quedaba nada por lo que descorchar aquel espumoso. Del estruendo al susurro Los trabajadores coinciden en que “es el año con menos reparto de premios” desde que comenzó la fiebre de la suerte. Los números explican esa sensación. En 2023, el año del último Gordo, la gasolinera repartió 3.046.000 euros. En 2024 fueron 1.552.000, con un tercer premio, dos cuartos y un quinto. El año pasado, siete décimos de otro tercero y uno de un quinto dejaron 356.000 euros en menos de media hora. Ahora fueron 90.000, y eso que los décimos premiados casi se duplicaron, de ocho a quince. El 09.445 llegó, dejó lo suyo y ningún otro de los trece premios mayores volvió a pasar por Granadilla. La vara de medir, eso sí, es muy alta. La fiebre empezó en 2013 con el 79.712, un segundo premio que regó con 200 millones de euros, y siguió con cinco Gordos, en 2017, 2018, 2020, 2022 y 2023. Con ese historial, un quinto por Granadilla sabe a poco. El mismo número, junto a la basílica El 09445 dejó también un guiño en Candelaria, donde se vendió un único décimo, premiado con 6.000 euros. Salió de la administración situada en el número 6 de la plaza de la Patrona de Canarias, a la sombra de la basílica. Al otro lado de la ventanilla lo celebraba Yasmina González, dependienta del establecimiento, porque el premio llega en un momento oportuno. “Nos viene súper bien por las obras, ha bajado bastante la venta”, reconocía. Del afortunado, ni rastro: “Nadie se ha personado aquí”. La fortuna ya conocía el camino hasta esa plaza. La administración repartió otro quinto premio de Navidad en 2024 y un segundo en 2016. Antes, el 6 de enero de 2012, había dado el segundo premio de El Niño. En total, el 09445 dejó en las Islas 1.956.000 euros, la mayor parte en Lanzarote, con otros pellizcos en La Esperanza, Teror y Santa Cruz de La Palma. Otro quinto, el 94529, repartió 42.000 euros en La Guancha. Sumado el segundo de Tejina, el Archipiélago se llevó unos 80,7 millones de euros. Quienes guarden uno de esos quintos en la cartera no tendrán que repartir nada con Hacienda, porque los premios de hasta 40.000 euros están exentos. Los 6.000 euros llegan limpios. A partir de 2.000 euros, el pago se hace en las oficinas de BBVA o CaixaBank, y si el décimo es compartido habrá que identificar a todos los participantes. El plazo termina el 22 de marzo de 2027. Hasta entonces, conviene mirar dos veces en los cajones. En La Chasnera ya saben cómo funciona esto. “Es suerte y al que le toca, le toca”, resume una de sus trabajadoras. Esta vez tocó poco, pero tocó. Son ya catorce sorteos seguidos. El cava, mientras tanto, seguirá en la nevera, a la espera del próximo 22 de diciembre o del Niño. ‘Las chasneritas’, las manos que despachan año a año la fortuna en el surtidor de la suerte El día que la suerte se presentó a lo grande en La Chasnera, Yaiza Toledo dormía. Había entrado en la empresa ese mismo año, 2013, y tenía turno de tarde. Sus compañeros la llamaron para contarle que había tocado la lotería. Hay despertadores peores. Yudelkis González, en la casa desde 2012, se encontraba al pie del cañón. “Aquí no había un alma, estábamos los compañeros nada más”, cuenta. Un confesionario con ventanilla Cuando se cantó el 79712, el compañero que estaba en la pista aseguró que ese número lo tenían ellos. “Que no, que no”, le respondían. “Que sí, que sí lo tenemos”, insistía. Y tenía razón. El número estaba guardado en una caja fuerte. Fue segundo premio y dejó 200 millones de euros. Las Chasneritas, unas experimentadas en este noble arte de vender lotería, aseguran que todo pasa por saber escuchar. “Cada año hay anécdotas nuevas, ilusiones y una fe infranqueable”, explican, con clientes que piden la fecha de un nacimiento o de un momento especial. Otras historias pesan más. “A ver si me dan el premio, que lo perdí todo”, les decían tras la erupción del volcán. ¿El consejo de la casa?, “que nadie elija el número, sino que vengan por ventanilla y elijan al azar”. “Para mí es lo mejor que me ha pasado”, dice Toledo sobre su trabajo. González apunta al equipo. “Siempre nos apoyamos en todo, nos ayudamos, echamos nuestras risas”. Es, resumen, “como una familia”. No imaginan su vida lejos de los décimos. Llevan más de una década repartiendo premios que cobran otros. El suyo parece que fue su trabajo.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "La investigación del caso Míster España en la DGT de La Palma se extiende a la Península",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/investigacion-caso-mister-espana-en-la-dgt-avanza-lejos-de-la-palma/",
+   "publicada": "2026-12-23T00:00+00:00",
+   "vista": "2026-12-23T00:44+00:00",
+   "resumen": "El avance de las pesquisas podría derivar en la inhibición del tribunal palmero en favor de otro peninsular",
+   "texto": "El caso del funcionario de la Dirección General de Tráfico (DGT) encarcelado la semana pasada en La Palma por presuntos amaños en las pruebas de acceso al permiso de conducir apunta hacia la Península, según fuentes conocedores de la investigación, que sigue en curso. Como adelantó DIARIO DE AVISOS , dicho funcionario es Borja Alonso González , un vigués que alcanzó cierta popularidad tras ser elegido Míster España en 2005 y que ya confesó ante el Tribunal de Instancia de la capital palmera que forma parte de una trama. Ahora, el desarrollo de la investigación se centra lejos de la Isla Bonita, a tal punto que ni siquiera se descarta que el aludido juzgado palmero acabe inhibiéndose de la causa sobre el asunto que nos ocupa. Por ahora se sabe que, además del citado Borja Alonso González, hay al menos otros dos detenidos.",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "A los nuevos líderes de la derecha latinoamericana les está costando mucho abrirse camino",
+   "enlace": "https://www.canarias7.es/internacional/nuevos-lideres-derecha-latinoamericana-costando-abrirse-camino-20261223012642-nt.html",
+   "publicada": "2026-12-22T23:26+00:00",
+   "vista": "2026-12-23T00:44+00:00",
+   "resumen": "El presidente ultraconservador de Chile está teniendo un comienzo especialmente accidentado",
+   "texto": "A los nuevos líderes de la derecha latinoamericana les está costando mucho abrirse camino\nEl presidente ultraconservador de Chile está teniendo un comienzo especialmente accidentado\nThe Economist\nLos presentadores de «Animales políticos», un podcast de actualidad, son recibidos con fuertes vítores al subir al escenario. Entretienen a un auditorio repleto en Santiago, ... la capital de Chile, con bromas sobre el presidente, José Antonio Kast. Destacan su índice de popularidad en picado (actualmente en torno al 20%, la creciente tasa de desempleo (10%) y las últimas previsiones de crecimiento económico para 2026 (0%). «No sé si ha sido un gran año para nuestro país», dice Daniel Matamala, que también es un conocido presentador de noticias. «Pero sí ha sido un gran año para nuestro programa».\nKast, un excongresista ultraconservador con nueve hijos, ganó las elecciones hace un año, el 14 de diciembre. Se hizo con casi el 60% de los votos en la segunda vuelta prometiendo tomar medidas drásticas contra las bandas, reactivar la economía, expulsar a 300.000 migrantes indocumentados y, en general, «poner orden» tras los caóticos intentos de los gobiernos anteriores de sustituir la constitución por una carta magna «superprogresista». Su campaña se inspiró en el manual de Donald Trump; prometió construir una valla fronteriza y sus seguidores lucieron gorras rojas con el lema «Make Chile Great Again». Sin embargo, nueve meses después de su toma de posesión, su gobierno ha conseguido enemistarse con personas de todas las tendencias políticas. Y no es el único presidente de la nueva hornada de líderes de derecha de la región al que le está resultando muy difícil gobernar.\nEn parte, el gobierno de Kast se ha visto afectado por acontecimientos que han desconcertado a gobiernos de todo el mundo. A partir de febrero, los ataques estadounidenses contra Irán dispararon los precios del petróleo. El gobierno de Kast llegó a la conclusión de que Chile no podía permitirse mantener íntegramente un mecanismo que estabilizara los precios del combustible (incluso mediante algunas subvenciones directas). Los precios de la gasolina se dispararon, lo que hizo que la inflación anual pasara del 2,8% cuando asumió el cargo en marzo al 4,8% en noviembre. El mes pasado, camioneros furiosos bloquearon las principales carreteras hasta que el gobierno les concedió 500 millones de dólares en congelaciones de precios y devoluciones de impuestos.\nSin embargo, esto no es lo único que ha provocado que los índices de aprobación de Kast se desplomen. Sus seguidores se indignaron cuando admitió que su promesa durante la campaña electoral de llevar a cabo deportaciones masivas de migrantes era una «metáfora» y que, de hecho, las repatriaciones serían principalmente voluntarias —los datos muestran que miles de migrantes están regresando a sus países por voluntad propia—. «Este presidente no ha cambiado nada», se burla Carlos, un conductor venezolano de Uber que cruzó ilegalmente desde Bolivia este año y que planea regresar cuando haya ahorrado dinero para su familia.\nKast ha endurecido las penas para algunos delitos, ha aumentado la presencia policial en las calles y ha creado más celdas en prisiones de máxima seguridad. Los asesinatos y los robos con violencia están disminuyendo. Sin embargo, en mayo tuvo que destituir a un ministro de seguridad que tenía dificultades para explicar la estrategia del gobierno. Y una polémica sobre las liberaciones anticipadas ha ensombrecido sus esfuerzos en materia de seguridad. El gobierno ha puesto en libertad a más de un centenar de narcotraficantes extranjeros, así como a 56 personas condenadas por abusos sexuales a menores. Desde entonces, Kast ha afirmado que se trató de un error «inaceptable» y ha ordenado una revisión caso por caso.\nDebilitada por la subida del precio del combustible, por las inundaciones y por una prolongada recesión en el sector minero —que representa el 60% de las exportaciones—, la economía se estancó en el segundo trimestre y se contrajo en el primero y en el tercero. «¿Cómo es que las cosas han llegado a estar tan mal?», se lamenta Marisol Álvarez, una vendedora ambulante de 56 años de El Monte, una ciudad dormitorio al suroeste de la capital. Afirma que sus ventas de comida para mascotas y juguetes chirriantes se han desplomado. «Me estoy mordiendo la lengua», dice. «Yo lo voté. Si las cosas no mejoran, creo que me arrepentiré».\nAunque las dificultades de Kast son especialmente duras, a otros líderes elegidos en la «ola naranja» de victorias de la derecha alineadas con Trump en América Latina también se les ha acabado pronto la luna de miel. En Perú, Keiko Fujimori, hija de un antiguo líder autoritario, ha visto cómo su índice de aprobación se desplomaba del 60% al 38% en tan solo cuatro meses en el cargo. Rodrigo Paz, el primer líder conservador de Bolivia en décadas, se ha enfrentado a huelgas continuas tras recortar las insostenibles subvenciones al diésel. En Ecuador, el partido del presidente Daniel Noboa ganó el 30% de las prefecturas, pero solo alrededor del 10% de los ayuntamientos en las elecciones del mes pasado.\nEn un intento por hacer frente a las bandas que se disputan el control de sus puertos de contenedores, Chile puso en marcha el Compromiso Regional de Santiago\nLas encuestas muestran que los latinoamericanos, asustados por los problemas de seguridad, siguen siendo más conservadores de lo que han sido en décadas. Así que, aunque los izquierdistas derrocados se regodean, los problemas de los líderes no reflejan un simple caso de «arrepentimiento del comprador». En cambio, la austeridad, la inseguridad, los precios de la gasolina dolorosamente altos y algunos errores políticos de la vieja escuela se han estrellado contra las elevadas expectativas de los votantes. «Las olas ideológicas son espuma», sostiene Andrés Malamud, un politólogo argentino. «En el fondo, la economía es la que decide».\n¿Podrá Kast recuperar su popularidad en los tres años que le quedan de mandato? Sus partidarios afirman que los críticos del presidente están pasando por alto grandes logros. Juan Manuel Carvallo, de Buena Vista Capital, una empresa de gestión de activos, aplaude las reformas que reducirán el impuesto de sociedades del 27% al 23% en los próximos tres años, así como los cambios que garantizarán el acceso a servicios de guardería para todos los padres y las madres que trabajan. Sin embargo, cree que a Kast le cuesta comunicar sus logros. Y afirma que los inversores siguen inquietos por la retórica hostil durante la presidencia del predecesor de izquierdas de Kast, Gabriel Boric. «La gente cree que la presidencia tiene poderes mágicos», suspira Carvallo. «Reactivar la economía lleva tiempo».\n«Después de la juerga viene la resaca», coincide Fernando Barros, ministro de defensa, refiriéndose también a la forma en que los gobiernos anteriores han puesto nerviosos a los líderes empresariales. Afirma que Kast está llevando a cabo un «proyecto de reconstrucción nacional». En mayo, en un intento por hacer frente a las bandas que se disputan el control de sus puertos de contenedores, Chile puso en marcha el Compromiso Regional de Santiago. Se trata de una alianza de siete países sudamericanos que da prioridad al intercambio de información de inteligencia para desarticular las finanzas y la logística de las organizaciones criminales: una versión más técnica del «Escudo de las Américas» de Trump, que se dedica principalmente a hacer que las cosas exploten. Barros afirma que Brasil parece interesado en unirse: «Podría estar operativo pronto en toda la región».\nLos analistas económicos vislumbran brotes de recuperación, sobre todo en el sector de la construcción chileno. Los observadores de su gigantesca industria del cobre se muestran cautelosamente optimistas respecto a los planes para reactivar a la maltrecha empresa estatal líder del país. Ayuda que las condiciones externas puedan ser mejores en 2027 de lo que han sido en los últimos años, afirma Ernesto Revilla, economista del banco Citigroup. «Pero lo que quieren los votantes —crecimiento y orden— tarda mucho tiempo en materializarse».\nLa señora Álvarez, la vendedora del mercado, no ve la hora de que llegue el cambio. Ha recurrido a un antiguo trabajo para complementar sus ingresos: vende chatarra a 120 pesos (0,12 dólares) el kilogramo. Elogia al presidente, que es católico, por haber instalado una capilla en el palacio presidencial. Sin embargo, le preocupan el tráfico de menores y los asesinatos relacionados con las bandas. «Espero que el gobierno dé un giro a la situación».",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Los secretos del zodiaco para el miércoles, 23 de diciembre de 2026: Esto es lo que te depara el destino",
+   "enlace": "https://www.canarias7.es/servicios/horoscopo/sna-horoscopo-signo-zodiaco-amor-salud-dinero-miercoles-23-diciembre-20261223000501-nt.html",
+   "publicada": "2026-12-22T23:05+00:00",
+   "vista": "2026-12-23T00:44+00:00",
+   "resumen": "Descubre qué deparan los astros para tu signo del zodiaco hoy, miércoles, 23 de diciembre de 2026: Aries, Tauro, Géminis, Cáncer, Leo, Virgo, Libra, Escorpio, Sagitario, Capricornio, Acuario y Piscis.",
+   "texto": "Los secretos del zodiaco para el miércoles, 23 de diciembre de 2026: Esto es lo que te depara el destino\nDescubre qué deparan los astros para tu signo del zodiaco hoy, miércoles, 23 de diciembre de 2026: Aries, Tauro, Géminis, Cáncer, Leo, Virgo, Libra, Escorpio, Sagitario, Capricornio, Acuario y Piscis.\nDescubre todo lo que puede pasarte hoy. CANARIAS7 te ofrece la predicción del horóscopo del miércoles 23 de diciembre de 2026, gratis. Así, podrás ... conocer qué te deparan para la jornada de hoy los astros en cuestión de suerte, amor, sexo, dinero y trabajo.\nHoróscopo diario para cada signo\nConsulta aquí el horóscopo en Aries, Tauro, Géminis, Cáncer, Leo, Virgo, Libra, Escorpio, Sagitario, Capricornio, Acuario y Piscis.\n- \n21 marzo a 19 abril ARIES\nConviene actuar con decisión, pero sin precipitación. Antes de responder, revisa el impacto de tus palabras. La firmeza serena suma y evita choques.\n- \n20 abril a 20 mayo TAURO\nEl día favorece consolidar avances sin abrir frentes nuevos. Revisa recursos y tiempos con calma. Sostener lo ganado te fortalece de verdad.\n- \n21 mayo a 20 junio GÉMINIS\nTu mente va rápida y hoy necesita orden para rendir. Anota ideas y prioriza antes de ejecutar. La estructura mejora el resultado final y reduce errores.\n- \n21 junio a 22 julio CÁNCER\nHoy es buen momento para cuidar vínculos cercanos con gestos sencillos. No hace falta explicar de más para estar presente. La cercanía se construye con calma.\n- \n23 julio a 22 agosto LEO\nTu presencia se afirma con coherencia y naturalidad. Evita exagerar para destacar o convencer. La autenticidad te hace más convincente y estable.\n- \n23 agosto a 22 septiembre VIRGO\nLa claridad aumenta cuando reduces exigencias. Prioriza lo importante y suelta lo accesorio. Menos presión, mejores decisiones y más calma.\n- \n23 septiembre a 22 octubre LIBRA\nUna decisión compartida necesita paciencia y escucha. No te apresures por cerrar un acuerdo. El equilibrio se construye paso a paso y con claridad.\n- \n23 octubre a 21 noviembre ESCORPIO\nTu intuición marca un límite necesario y conviene respetarlo. No lo justifiques demasiado ni lo negocies por culpa. La coherencia personal te protege y te fortalece.\n- \n22 noviembre a 21 diciembre SAGITARIO\nEl día invita a mirar el objetivo con más precisión. Ajustar el plan no es renunciar, es afinar. Concretar te hace avanzar más rápido y mejor.\n- \n22 diciembre a 19 enero CAPRICORNIO\nTu disciplina rinde más cuando cuidas el descanso. No todo se resuelve empujando más. La medida también es estrategia y mejora resultados.\n- \n20 enero a 18 febrero ACUARIO\nUna idea original puede crecer si le das continuidad. No la sueltes a mitad de camino. La constancia hace fuerte lo nuevo y lo vuelve viable.\n- \n19 febrero a 20 marzo PISCIS\nLa calma interior te ayuda a integrar lo que pasa. No te exijas respuestas inmediatas. Escucharte ordena la mente con suavidad.\nCANARIAS7 no se hace responsable de ninguna consecuencia relacionada de manera directa o indirecta con cualquier acción u omisión que usted realice en función de la información incluida en el sitio web.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Películas navideñas 2026: amor, risas, terror y Papá Noel Terminator",
+   "enlace": "https://www.canarias7.es/pantallas/cine/peliculas-navidenas-2026-amor-risas-terror-papa-20261222002931-ntrc.html",
+   "publicada": "2026-12-22T22:32+00:00",
+   "vista": "2026-12-23T00:44+00:00",
+   "resumen": "Una selección de estrenos, en salas de cine y en streaming. Aquí está la cosecha de entrañables películas navideñas de 2026, un listado que incluye a Arnold Schwarzenegger ejerciendo de Papá Noel y varias comedias románticas que explotan ideas harto contadas que siguen funcionando para el gran público",
+   "texto": "Películas navideñas 2026: amor, risas, terror y Papá Noel Terminator\nUna selección de estrenos, en salas de cine y en streaming. Aquí está la cosecha de entrañables películas navideñas de 2026, un listado que incluye a Arnold Schwarzenegger ejerciendo de Papá Noel y varias comedias románticas que explotan ideas harto contadas que siguen funcionando para el gran público\nEn estas fechas entrañables, las producciones navideñas florecen en los menús de entretenimiento audiovisual bajo demanda, pero también asoman la cabeza en la cartelera cinematográfica. ... Se adelantó con tiempo, a mediados de noviembre, esperando aguantar en las salas de cine, 'Ebenezer' aka 'Scrooge y los fantasmas de la Navidad', la enésima adaptación del mítico 'Cuento de Navidad' de Charles Dickens, esta vez con un histriónico Johnny Deep ejerciendo de inefable gruñón, enfrentándose a su pasado, presente y futuro en forma de entes sobrenaturales que pasean al atribulado protagonista, caracterizado a conciencia, por una existencia decadente. Todavía colean algunas copias en el circuito de exhibición presencial. Cada temporada navideña no puede faltar una versión personal de un relato con moraleja, mil veces revisitado, que ha calado muy hondo en la cultura popular. La reimaginación macabra que toca este año está dirigida por Ti West, cineasta especializado en el género fantaterrorífico ('La casa del diablo', 'Pearl'), quien opta por ofrecer una mirada diferente aun clásico de la literatura, más tenebrosa, aunque, bajo su disfraz gótico, la materia prima de partida está demasiado manoseada a estas alturas.\nAlgunas multisalas han estrenado hits navideños que pueden rememorarse en pantalla grande, aunque también figuran en más de un catálogo en streaming, como 'The Holiday', un ejemplo de comedia romántica coral que funciona a las mil maravillas. Cameron Diaz, Kate Winslet, Jude Law y Jack Black encabezan un nutrido reparto repleto de caras conocidas. El filme plantea un intercambio de viviendas, por Navidad, entre dos mujeres en una deriva sentimental. Hay quien repite anualmente el visionado de 'Love Actually', o 'Solo en casa', y algunos cines se han animado a programar otros títulos que han pasado a la historia del séptimo arte, entre ellos 'Pesadilla antes de Navidad', 'Eduardo Manostijeras' o 'Polar Express'. Esta última, la del tren y Tom Hanks dirigida por Robert Zemeckis, pudo verse en su día en 3D como un reclamo sin parangón que no funcionó en taquilla como se esperaba. No es un muestra de cine de animación ejemplar, pasado el tiempo. Sin embargo, ha logrado calar en varias generaciones en su vida doméstica, en las televisiones de casa, y cabe la posibilidad de volverla a ver en 4DX, un formato de cine inmersivo que añade efectos físicos y ambientales sincronizados con lo que ocurre frente a nuestros ojos. Las butacas se mueven, hay efectos meteorológicos, luces estroboscópicas y sorpresas que, de momento, solo pueden disfrutarse en algunas salas especializadas.\n'Violent Night 2 (Noche de paz 2)' puede verse en los cines, una segunda entrega que explota los hallazgos de su predecesora, con algunos gags sangrientos originales que «duelen» al ser degustados en el patio de butacas. La icónica figura de Santa Claus siempre ha dado juego en el cine de género. Si en la primera entrega David Harbour ('Stranger Things') se enfrentaba a un grupo de mercenarios en Nochebuena, demostrando su valía como McGyver salvaje machacando villanos con todo tipo de objetos, esta vez toca hacer lo propio en un centro comercial, en un ambiente muy navideño que remite, sin rubor, a 'Solo en casa', pero a lo grande. Papá Noel Terminator pelea contra un ejército de mafiosos que asaltan el lugar y se encuentran con multitud de trampas mortales. Gore para todos los públicos y una buena dosis de humor negro de la mano de Tommy Wirkola. El cineasta noruego no para tras las cámaras. Esta temporada también estrenó 'Embestida' en Netflix, una de tiburones y huracanes, pero en serio, nada que ver con la tronchante y casposa saga 'Sharknado'. Recordemos que este director se dio a conocer de la mano de 'Zombis nazis», donde una cuadrilla de amigos con ganas de pasar unas buenas vacaciones en la montaña, entre la nieve, acababan siendo víctimas de un ataque singular: una jauría de cadáveres andantes en busca de cerebros frescos que en su día obedecían las órdenes del mismísimo Hitler. Los momentos de pasadas de rosca, de pirotecnia cárnica y anatomía desatada, léase desmembramientos porque sí, son lo más destacado de un pastel no apto para todos los públicos.\nPapá Noel exterminador\nEl esparcimiento está asegurado con 'Violent Night 2 (Noche de paz 2)', donde no falta una avalancha de sonoros mamporros, aunque si queremos una versión más amable de un conflicto que transcurre en Navidad que implique una buena dosis de violencia desatada, mejor decantarse por el cine en casa y 'En busca del saco mágico', estrenada directamente en Prime Video sin pasar por la taquilla. Al comprobar quién protagoniza esta comedia de acción, podemos imaginar una ensalada de golpes y tiroteos, pero la iniciativa se queda a medias, a pesar de contar con el ya legendario Arnold Schwarzenegger, action-hero donde los haya, y Alan Ritchson, el rostro -y músculos- de 'Reacher', claro sucesor del protagonista de 'Depredador', al que saca una cabeza (o dos). Un par de montañas de testosterona unidas para la causa navideña, que consiste esta vez en recuperar el famosos saco de regalos de Santa Claus. Una elfa rebelde, a quien encarna la divertida Awkwafina ('Jackpot!'), se lleva el preciado objeto y lo esconde en la cámara acorazada de una suite de lujo en un hotel para millonarios de la ciudad de Nueva York. Robar el preciado tesoro es la meta de un hatajo de perdedores fichados por el repartidor de presentes del Polo Norte, al que se le va acabando la magia según avanza el día sin su macuto fantástico.\nSalvar la Navidad es una premisa harto exprimida que no deja de funcionar a la hora de crear una historia sencilla donde la parafernalia propia de la época brilla especialmente. Schwarzenegger y Ritchson, a priori un dueto protagónico excelso -han tardado en juntarles-, están muy desaprovechados. La producción, con inevitables efectos visuales, busca desesperadamente la etiqueta «para todos los públicos». 'En busca del saco mágico' retoma una idea trillada: un padre de familia debe ayudar a Papá Noel a recuperar el espíritu navideño. No es 'La Navidad en sus manos', con Ernesto Sevilla y Santiago Segura -que cuenta con secuela-, pero comparten un punto de partida similar que ofrece algunas situaciones de comedia efectivas para el gran público. Awkwafina explota su desparpajo para desplegar un sinfín de muecas mientras Mr. Universo, ex-gobernador de California, rey del culturismo e icono del cine de acción made in Hollywood, sonríe sin su habitual puro en la boca y guiña el ojo al espectador bajo el gorrito de Papá Noel.\nSchwarzenegger es un Santa Claus entrañable mientras Ritchson, como si tomara el relevo de héroe embrutecido, se encarga de repartir estopa como cabecilla de la cuadrilla de patéticos mangantes que elaboran un plan imperfecto para hacerse con el mítico saco. Diversión para toda la familia. Siguiendo con los lanzamientos en streaming con motivo de estas señaladas fechas, también hay un hueco para el terror en la misma portada de Prime Video con 'Noche de paz, noche de horror', reinicio del clásico slasher dirigido por Mike P. Nelson ('Los domésticos'). Un pobre niño ve cómo un sujeto vestido de Santa Claus asesina cruelmente a sus padres. Ya en edad adulta, completamente traumatizado, se disfraza con el simbólico traje rojo para cargarse a gente poco amable. Horror fast food, efectivo si hay complicidad frente a la pantalla, con una buena ristra de escenas sanguinolentas no aptas para estómagos sensibles. 'En nombre de otro' es el último thriller laberíntico firmado por Oriol Paulo ('Contratiempo'), especializado en destilar el suspense de Hitchcock y añadir giros impagables en la trama para enganchar a la audiencia. Netflix acoge este estreno directo, un rompecabezas protagonizado por el titán Eduard Fernández, Mario Casas y Blanca Suárez, muy disfrutable si hay suspensión de la incredulidad por parte del espectador. El relato de intriga transcurre en Navidad, con una secuencia de inicio que remite a un crimen macabro con luces de colores.\nRomances navideños\nEn Netflix también podemos encontrar 'Guardaespaldas por Navidad', una propuesta donde quien tiene que proteger a la persona famosa de turno es una mujer, contratada para cubrirle las espaldas a un popular actor en un complejo turístico nevado de Montana. Evidentemente, para pasar desapercibidos, y elevar la temperatura alimentando la tensión sexual, la estrella de cine y la magnolia de acero deben hacerse pasar por una pareja sentimental durante las fiestas, dando pie al enredo. Otro guion que nos suena de algo, al igual que la base argumental de 'El intercambio navideño', otro filme que exhibe sin rubor a dos hermanas, muy diferentes, que deciden intercambiar sus vidas en vísperas de Navidad para escapar de sus problemas. Por supuesto, encuentran el amor donde menos se lo esperan en una rutinaria comedia romántica que llega desde Suecia. En 'Atrapada en las vacaciones' una joven descontenta con su existencia debido a un fracaso amoroso, el colmo de la originalidad, queda atrapada en un bucle temporal que repite las mismas vacaciones navideñas en una cabaña con su familia y amigos. Queda claro que en este tipo de iniciativas audiovisuales prima el aprovechamiento sin decoro de ideas fotocopiadas.\nSeguimos con Netflix y apuntamos 'La razón de estar contigo: Una Navidad perfecta', la mejor de este último lote, con un planteamiento menos desgastado. La historia es narrada desde el punto de vista de un perro que intenta mantener unida a la familia. Dennis Quaid encabeza el reparto de otro título que cumple su función, de usar y tirar, con más energía de la habitual. Por cierto, hay que huir de 'Góspel de Navidad', que la escribe y dirige el estajanovista Tyler Perry, responsable de bodrios como 'Mea culpa' o 'Divorcio sin ataduras'. Regresando a Prime Video, ojo a 'Bronca navidad', una comedia romántica juvenil que parte de otra idea muy explotada: dos personajes antagonistas se quedan atrapados en un aeropuerto, tras una tormenta de nieve, y tienen que compartir un coche de alquiler para llegar a sus respectivos destinos. Efectivamente, cualquier usuario del medio audiovisual cultivado en la materia ya ha visto esta película al menos dieciocho veces en su vida de cinéfago empedernido. Cerramos este repaso navideño con Apple TV, que ofrece algo diferente y suponen un soplo de aire fresco: 'Snoopy presenta: 12 días para Navidad', un especial animado en el que Charlie Brown, Snoopy y toda la pandilla viven diferentes hazañas durante los días previos a la Navidad, y 'Los Fraggle Rock: un regalo navideño', donde los afectuosos Fraggle celebran su tradicional fiesta invernal y descubren el verdadero significado de la Navidad, leáse compartir algo más que los regalos materiales, un mensaje tan sobado como necesario en los tiempos que corren. ¡Feliz atracón navideño!",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Yaiza invierte 287.000 euros en renovar el alumbrado de 22 calles de Playa Blanca",
+   "enlace": "https://www.laprovincia.es/lanzarote/2026/12/23/yaiza-invierte-287-000-euros-137768057.html",
+   "publicada": "2026-12-22T23:59+00:00",
+   "vista": "2026-12-23T00:44+00:00",
+   "resumen": "El Ayuntamiento de Yaiza destinará 287.000 euros a la renovación del alumbrado público del casco antiguo de Playa Blanca. El alcalde del municipio, Óscar Noda, firmó este martes el contrato con la empresa Imesapi S.A., adjudicataria de los trabajos de suministro e instalación de nuevos equipos de iluminación en 22 calles céntricas de la localidad turística.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Evacuadas 20 personas de un tren de Rodalies que chocó contra la catenaria derribada por el viento en Girona",
+   "enlace": "https://www.laprovincia.es/sociedad/2026/12/23/evacuadas-20-personas-tren-rodalies-137770183.html",
+   "publicada": "2026-12-22T23:50+00:00",
+   "vista": "2026-12-23T00:44+00:00",
+   "resumen": "Los Bomberos han evacuado a 18 viajeros y dos trabajadores de un tren de la línea R3 de Rodalies que ha chocado contra parte de la catenaria que ha caído por un árbol derribado por el viento en Ribes de Freser (Girona). La circulación ferroviaria ha quedado interrumpida a raíz del choque y Protección Civil ha activado el plan de emergencias ferroviarias Ferrocat en la fase de prealerta.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Conducción temeraria en Lanzarote: investigan a un conductor que colisionó con tres vehículos y acabó volcando",
+   "enlace": "https://www.eldia.es/sucesos/sucesos-en-canarias/2026/12/23/conduccion-temeraria-lanzarote-investigan-conductor-137770293.html",
+   "publicada": "2026-12-23T00:29+00:00",
+   "vista": "2026-12-23T00:44+00:00",
+   "resumen": "La Guardia Civil ha abierto una investigación contra el presunto responsable de un siniestro vial ocurrido el 10 de noviembre en Playa Honda, en el municipio lanzaroteño de San Bartolomé. Los agentes asistieron a los afectados y procedieron a averiguar la responsabilidad del conductor como presunto autor de un delito contra la seguridad vial.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Santa Cruz prepara su primer gran chapuzón",
+   "enlace": "https://www.eldia.es/deportes-canarias/2026/12/23/santa-cruz-prepara-primer-gran-137770166.html",
+   "publicada": "2026-12-23T00:00+00:00",
+   "vista": "2026-12-23T00:44+00:00",
+   "resumen": "El Ayuntamiento de Santa Cruz de Tenerife ha presentado una nueva edición de la Travesía a Nado San Salitre 2027, una de las citas deportivas tradicionales con las que la capital tinerfeña da la bienvenida al nuevo año. La prueba se celebrará el próximo 1 de enero en la zona de baño de El Bloque, en la playa de Valleseco, y volverá a ofrecer una oportunidad para comenzar el año combinando deporte, convivencia y disfrute del litoral santacrucero.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Femete lleva la innovación a cerca de 500 pymes del metal",
+   "enlace": "https://www.eldia.es/canarias/2026/12/23/femete-lleva-innovacion-cerca-500-137770114.html",
+   "publicada": "2026-12-23T00:00+00:00",
+   "vista": "2026-12-23T00:44+00:00",
+   "resumen": "La Federación Provincial de Empresas del Metal y Nuevas Tecnologías de Santa Cruz de Tenerife (Femete) cumple 20 años en la Red Canaria de Centros de Innovación y Desarrollo Empresarial (Red CIDE), que ofrece información, asesoramiento y acompañamiento gratuito a las empresas para impulsar sus proyectos y mejorar su competitividad.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Quirónsalud Tenerife: especialistas en cirugía de mano y miembro superior",
+   "enlace": "https://www.eldia.es/canarias/2026/12/23/quironsalud-tenerife-especialistas-cirugia-mano-137766063.html",
+   "publicada": "2026-12-22T23:59+00:00",
+   "vista": "2026-12-23T00:44+00:00",
+   "resumen": "Escribir, abrocharse una camisa, conducir, girar una llave o usar el móvil son gestos tan automáticos que casi nadie repara en ellos hasta que fallan. El dolor de muñeca, el hormigueo en los dedos o la pérdida de fuerza en la mano pueden alterar por completo la vida personal y laboral de quien los sufre. La mano, la muñeca, el codo y el hombro forman uno de los engranajes más complejos del cuerpo humano, donde huesos, articulaciones, tendones, ligamentos, nervios y vasos sanguíneos deben trabajar en perfecta coordinación.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Evacuadas 20 personas de un tren de Rodalies que chocó contra la catenaria derribada por el viento en Girona",
+   "enlace": "https://www.eldia.es/sociedad/2026/12/23/evacuadas-20-personas-tren-rodalies-137770182.html",
+   "publicada": "2026-12-22T23:50+00:00",
+   "vista": "2026-12-23T00:44+00:00",
+   "resumen": "Los Bomberos han evacuado a 18 viajeros y dos trabajadores de un tren de la línea R3 de Rodalies que ha chocado contra parte de la catenaria que ha caído por un árbol derribado por el viento en Ribes de Freser (Girona). La circulación ferroviaria ha quedado interrumpida a raíz del choque y Protección Civil ha activado el plan de emergencias ferroviarias Ferrocat en la fase de prealerta.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  }
+ ]
+}
