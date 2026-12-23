@@ -643,6 +643,327 @@
     }
    },
    "noticias_nuevas": 8
+  },
+  {
+   "hora": "2026-12-23T02:46+00:00",
+   "por_fuente": {
+    "Europa Press": 0,
+    "RTP": 0,
+    "Diário de Notícias": 0,
+    "BBC": 0,
+    "Al Jazeera": 2,
+    "DW": 0,
+    "NPR": 0,
+    "Euronews": 0,
+    "Politico Europe": 0,
+    "France 24": 4,
+    "EUobserver": 0,
+    "RTVE": 1,
+    "elDiario.es": 0,
+    "20minutos": 1,
+    "El Confidencial": 0,
+    "The Objective": 0,
+    "SIC Notícias": 0,
+    "CNN Portugal": 0,
+    "Notícias ao Minuto": 3,
+    "Renascença": 2,
+    "Canarias Ahora": 0,
+    "RTVC": 0,
+    "Diario de Avisos": 0,
+    "Canarias7": 0,
+    "La Provincia": 0,
+    "El Día": 0,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "Europa Press",
+     "error": "HTTPError: 403 Client Error: Forbidden!!! for url: https://www.europapress.es/rss/rss.aspx"
+    },
+    {
+     "fuente": "RTP",
+     "error": "ValueError: no se encontraron noticias en la portada"
+    },
+    {
+     "fuente": "Diário de Notícias",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.dn.pt/"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 30,
+     "repetidas": 27,
+     "antiguas": 3,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T01:08+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 23,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T01:49+00:00"
+    },
+    "DW": {
+     "leidas": 132,
+     "repetidas": 28,
+     "antiguas": 104,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T22:22+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T17:51+00:00"
+    },
+    "Euronews": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T23:21+00:00"
+    },
+    "Politico Europe": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T19:36+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T02:22+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 14,
+     "antiguas": 6,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T19:00+00:00"
+    },
+    "RTVE": {
+     "leidas": 51,
+     "repetidas": 31,
+     "antiguas": 16,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 126,
+     "repetidas": 110,
+     "antiguas": 16,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T21:03+00:00"
+    },
+    "20minutos": {
+     "leidas": 200,
+     "repetidas": 177,
+     "antiguas": 21,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T01:53+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 15,
+     "repetidas": 10,
+     "antiguas": 5,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T16:47+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T22:51+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T23:55+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 49,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T01:56+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 697,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T02:11+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 23,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 97,
+     "repetidas": 62,
+     "antiguas": 35,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T20:20+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 37,
+     "antiguas": 13,
+     "descartadas": 0,
+     "no_noticias": 10,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Diario de Avisos": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T00:01+00:00"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 97,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-22T23:28+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T00:19+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 17,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T00:29+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 60,
+     "repetidas": 18,
+     "antiguas": 42,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 48,
+     "repetidas": 15,
+     "antiguas": 32,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 0,
+     "antiguas": 20,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T18:21+00:00"
+    }
+   },
+   "noticias_nuevas": 13
   }
  ],
  "noticias": [
@@ -1352,6 +1673,162 @@
    "vista": "2026-12-23T01:45+00:00",
    "resumen": "&lt;p style=&quot;margin-bottom:11px&quot;&gt;Paulo Fonseca sente que o Sporting tem ainda muito por onde evoluir, mas v&#xea; a equipa a progredir em diversos aspetos, o que abre boas perspetivas para o d&#xe9;rbi na Luz da pr&#xf3;xima jornada da Liga.&lt;/p&gt;",
    "texto": "\"Vamos mais bem preparados para o jogo com o Benfica do que fomos para o do FC Porto\"\n\t                Há 1h e 47min\n\t            \nPaulo Fonseca sente que o Sporting tem ainda muito por onde evoluir, mas vê a equipa a progredir em diversos aspetos, o que abre boas perspetivas para o dérbi na Luz da próxima jornada da Liga.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
+   "enlace": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
+   "publicada": "2026-12-23T01:49+00:00",
+   "vista": "2026-12-23T02:46+00:00",
+   "resumen": "US president meets Israel's Eisenkot in Florida, says he would back Israel if it acts against Hamas for not disarming.",
+   "texto": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran\nUS president meets Israel’s Eisenkot in Florida, says he would back Israel if it acts against Hamas for not disarming.\nUnited States President Donald Trump has said that he has no immediate plan to act against Iran after meeting Israel’s new prime minister, Gadi Eisenkot, at his Mar-a-Lago estate in Florida.\nTrump’s comments on Tuesday came after the two leaders held their first face-to-face meeting since Eisenkot took office on December 10.\nThe Israeli prime minister spoke only briefly and called Trump “the best friend of Israel”. He said they had “a very good meeting” and covered “a lot of issues”.\nTrump said they spoke “obviously about Iran”, along with Hamas in Gaza and Hezbollah in Lebanon.\nOn Iran, he said “there’s no immediate plan” for action.\nHe said that Iran was “doing very poorly”, with a “301 percent inflation rate” and “another week of oil left”. The country’s navy and air force, he added, were “gone”, with its planes “lying all over the runways”.\nTrump said Eisenkot “feels very strongly about Hamas” and that he hoped the Palestinian group would disarm. What happens next will be up to the Israeli leader, Trump said, adding that he would support Israel “going in and taking care of Hamas” if it did not.\nTrump also addressed Israel’s occupation of Syrian territory, saying President Ahmed al-Sharaa’s government had been “very good to Israel”, with “no attacks”.\n“Israel is going to get along well with Syria. I’m quite sure of it,” he said.\nTrump added that Syria would like to see Israel return territory as well.\nWhen asked about continued US funding for Israel, Trump said the country no longer expected it.\n“We paid Israel for many years a lot of money,” he said. “They don’t need it anymore. It’s a very successful country.”\nEisenkot, a former army chief, ousted former Israeli Prime Minister Benjamin Netanyahu after the Knesset approved his minority government by 58 votes to 50, with 11 abstentions.\nTrump had endorsed Netanyahu before Israel’s October election, but has said he is on the “same wavelength” as Eisenkot on Iran.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Anti-Eisenkot government protests in Israel",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss",
+   "publicada": "2026-12-23T01:48+00:00",
+   "vista": "2026-12-23T02:46+00:00",
+   "resumen": "Thousands of Israelis are protesting for another night against Prime Minister Gadi Eisenkot’s government.",
+   "texto": "Anti-Eisenkot government protests in Israel\nNewsFeed\nAnti-Eisenkot government protests in Israel\nThousands of Israelis are protesting for another night against Prime Minister Gadi Eisenkot’s government. Demonstrations have been held almost every night since Eisenkot took power unseating the government of Benjamin Netanyahu.\nPublished On 23 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "France 24",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "US forces conduct military exercises near Cuba as pressure mounts on Havana",
+   "enlace": "https://www.france24.com/en/americas/20261223-us-forces-conduct-military-exercises-near-cuba-as-pressure-mounts-on-havana",
+   "publicada": "2026-12-23T02:22+00:00",
+   "vista": "2026-12-23T02:46+00:00",
+   "resumen": "The US military said Tuesday it was conducting maritime and amphibious exercises near Cuba, as President Donald Trump escalates pressure on the island's communist government and refuses to rule out regime change. Cuban President Miguel Diaz-Canel has warned that any invasion would turn into \"hell on Earth\".",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/americas/20261223-us-forces-conduct-military-exercises-near-cuba-as-pressure-mounts-o"
+  },
+  {
+   "fuente": "France 24",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Hollywood star and Oscar-winning director Clint Eastwood dies at 96",
+   "enlace": "https://www.france24.com/en/culture/20261223-hollywood-star-and-oscar-winning-director-clint-eastwood-dies-at-96",
+   "publicada": "2026-12-23T02:10+00:00",
+   "vista": "2026-12-23T02:46+00:00",
+   "resumen": "",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/culture/20261223-hollywood-star-and-oscar-winning-director-clint-eastwood-dies-at-96"
+  },
+  {
+   "fuente": "France 24",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Senegal secures $2 billion IMF loan as debt restructuring looms",
+   "enlace": "https://www.france24.com/en/africa/20261223-senegal-secures-2-billion-imf-loan-as-debt-restructuring-looms",
+   "publicada": "2026-12-23T01:54+00:00",
+   "vista": "2026-12-23T02:46+00:00",
+   "resumen": "On Monday, Senegal secured a $2 billion IMF rescue programme as it confronts a debt crisis fuelled by years of undisclosed borrowing. The West African nation must now negotiate $6.55 billion in creditor relief to help close an $11.3 billion financing gap and restore debt sustainability.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/africa/20261223-senegal-secures-2-billion-imf-loan-as-debt-restructuring-looms"
+  },
+  {
+   "fuente": "France 24",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Live: Russian ballistic missiles strike Kyiv and Zaporizhzhia ahead of holiday ceasefires",
+   "enlace": "https://www.france24.com/en/europe/20261223-live-russian-ballistic-missiles-strike-kyiv-and-zaporizhzhia-ahead-of-holiday-ceasefires",
+   "publicada": "2026-12-23T00:52+00:00",
+   "vista": "2026-12-23T02:46+00:00",
+   "resumen": "Russian attacks killed nine people in southeastern Ukraine on Tuesday, while ballistic missiles struck Kyiv, damaging homes, a school and critical infrastructure. The strikes came two days before a series of holiday ceasefires is due to begin, with both Moscow and Kyiv pledging to observe the pauses. Follow our liveblog for the latest updates.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/europe/20261223-live-russian-ballistic-missiles-strike-kyiv-and-zaporizhzhia-ahead-of"
+  },
+  {
+   "fuente": "RTVE",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Muere Clint Eastwood, icono eterno del cine, a los 96 años",
+   "enlace": "https://www.rtve.es/noticias/20261223/muere-clint-eastwood/17371681.shtml",
+   "publicada": "2026-12-23T02:37+00:00",
+   "vista": "2026-12-23T02:46+00:00",
+   "resumen": "",
+   "texto": "Muere Clint Eastwood, icono eterno del cine, a los 96 años\n- Ganador de cuatro Premios Oscar, el legendario actor y director estadounidense ha fallecido en su rancho de California\nRTVE Noticias\nEl legendario actor y director estadounidense Clint Eastwood, ganador de cuatro Premios Oscar y rostro inolvidable del wéstern y el cine policiaco, ha muerto este martes por causas naturales en su rancho de California, según confirmó la portavoz de la familia, Susie Arons, en un comunicado remitido a varios medios estadounidenses.\n\"Falleció en paz en su rancho de Carmel, California, rodeado de colinas onduladas y robles centenarios, madroños y pinos\", señala el comunicado difundido en la noche del martes, que repasa una trayectoria de más de siete décadas frente y detrás de las cámaras.\n[HABRÁ AMPLIACIÓN]",
+   "texto_estado": "puede estar incompleto: texto provisional"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Muere Clint Eastwood a los 96 años, leyenda del cine de Hollywood y ganador de cuatro Oscar",
+   "enlace": "https://www.20minutos.es/cinemania/noticias/muere-clint-eastwood-los-96-anos-leyenda-cine-hollywood-ganador-cuatro-oscar_7076958_0.html",
+   "publicada": "2026-12-23T01:53+00:00",
+   "vista": "2026-12-23T02:46+00:00",
+   "resumen": "El actor y director estadounidense saltó a la fama con los westerns de Sergio Leone y la saga de 'Harry el sucio' y se consagró como cineasta con 'Sin perdón' y 'Million Dollar Baby'.",
+   "texto": "El actor y director estadounidense Clint Eastwood , ganador de cuatro premios Oscar y una de las grandes figuras de la historia de Hollywood, ha muerto este martes a los 96 años en su domicilio de Carmel , California, según ha confirmado la portavoz de la familia, Susie Arons, a The New York Times. Con más de siete décadas de trayectoria cinematográfica , Eastwood dirigió alrededor de 40 películas, muchas de ellas también protagonizadas por él. Fue una de las grandes estrellas del cine de acción y se mantuvo profesionalmente activo hasta pasados los 90 años. Su popularidad internacional llegó en los años 60 de la mano del director italiano Sergio Leone, con los westerns Por un puñado de dólares , La muerte tenía un precio y El bueno, el feo y el malo . En 1971 dio vida al inspector de policía Harry Callahan en Harry el sucio , personaje que interpretó en cinco películas. Sus papeles de hombres solitarios , de pocas palabras y de moral ambigua marcaron buena parte de su carrera como actor. Algunos de sus personajes también suscitaron controversia, especialmente por el tratamiento de la violencia y los abusos policiales en sus películas. Su consagración como director llegó en 1992 con Sin perdón , un western que consiguió cuatro premios Oscar, entre ellos los de mejor película y mejor dirección. Eastwood volvió a ganar estos dos galardones con Million Dollar Baby (2004), protagonizada por Hilary Swank y Morgan Freeman. Su filmografía como director incluye también títulos como Los puentes de Madison , Mystic River , Gran Torino , Invictus y El francotirador . Su última película como director fue Jurado n.º 2 , estrenada en 2024, mientras que su última aparición como actor fue en Cry Macho , en 2021. Eastwood también tuvo una breve trayectoria política . Entre 1986 y 1988 fue alcalde de Carmel, la localidad californiana en la que residía y donde pasó buena parte de su vida alejado del foco mediático de Hollywood.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "MNE chinês pede à UE que evite ver a China como adversário",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3104095/mne-chines-pede-a-ue-que-evite-ver-a-china-como-adversario#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-23T02:11+00:00",
+   "vista": "2026-12-23T02:46+00:00",
+   "resumen": "",
+   "texto": "O ministro dos Negócios Estrangeiros (MNE) chinês, Wang Yi, pediu à União Europeia (UE) que mantenha uma visão \"objetiva e racional\" sobre a China e a considere um parceiro, e não um adversário. Durante uma conversa telefónica realizada na terça-feira com a chefe da diplomacia europeia, Kaja Kallas, Wang Yi afirmou que a China mantém uma política externa \"estável e coerente\" em relação à Europa e que considera o continente \"um polo importante\" num mundo multipolar. Segundo um comunicado divulgado pelo Ministério dos Negócios Estrangeiros chinês, Wang assegurou que Pequim apoia a \"autonomia estratégica\" da UE e defendeu que ambas as partes mantenham a cooperação mutuamente benéfica como eixo das suas relações. \"A China é um parceiro da Europa, não um adversário\", sustentou o chefe da diplomacia chinesa, que defendeu o reforço da comunicação estratégica para enfrentar, de forma conjunta, os desafios globais e contribuir para a estabilidade internacional. O ministro dos Negócios Estrangeiros recordou a reunião recentemente realizada em Miami, à margem da cimeira do G20, entre o Presidente chinês, Xi Jinping, e os presidentes da Comissão Europeia, Ursula von der Leyen, e do Conselho Europeu, o português António Costa. Segundo Wang, o encontro foi construtivo e forneceu orientações estratégicas para o desenvolvimento das relações bilaterais. Kallas destacou, de acordo com a versão chinesa, que as relações entre Bruxelas e Pequim mantiveram uma evolução estável este ano, com contactos frequentes a diferentes níveis e avanços nas consultas sobre comércio e investimento. A alta representante manifestou, ainda, disponibilidade para continuar o diálogo e manifestou a expectativa de visitar a China para realizar uma nova ronda de consultas estratégicas de alto nível. Wang e Kallas trocaram ainda opiniões sobre a guerra na Ucrânia e a crise no Médio Oriente, sem que o comunicado chinês oferecesse mais pormenores. A conversa decorre num momento de persistentes atritos comerciais, motivados por desequilíbrios bilaterais, subsídios industriais chineses, restrições à exportação de minerais críticos e barreiras de acesso aos respetivos mercados. Bruxelas apresentou, este mês, novas propostas para reduzir as dependências estratégicas e reforçar os instrumentos de defesa comercial, enquanto Pequim alertou que tais iniciativas podem ser transformadas em medidas protecionistas. Na segunda-feira, a UE iniciou procedimento na Organização Mundial do Comércio para contestar tarifas aduaneiras chinesas sobre certos produtos lácteos europeus. Um dia depois, a China prometeu \"defender firmemente\" os seus interesses. Pequim tinha imposto as tarifas na sequência de uma disputa comercial com Bruxelas. Na altura, os dois gigantes económicos adotaram medidas de retaliação mútua que afetaram uma série de produtos, desde bebidas alcoólicas a veículos elétricos. Leia Também: França diz que Europa não quer guerra comercial com a China",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Hollywood: Clint Eastwood morre aos 96 anos, com mais de 100 filmes",
+   "enlace": "https://www.noticiasaominuto.com/fama/3104094/hollywood-clint-eastwood-morre-aos-96-anos-com-mais-de-100-filmes#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-23T02:10+00:00",
+   "vista": "2026-12-23T02:46+00:00",
+   "resumen": "",
+   "texto": "O ator norte-americano Clint Eastwood, figura de Hollywood conhecida por papéis de 'cowboy', polícia implacável e, mais tarde, de idoso aparentemente misantropo, morreu aos 96 anos, noticiou o New York Times, citando um porta-voz da família. Ator de poucas palavras e realizador prolífico, Clint Eastwood contava com mais de uma centena de filmes no currículo, alguns dos quais conquistaram os mais prestigiados prémios do cinema, como \"Imperdoável\", que venceu os Óscares de Melhor Realizador e Melhor Filme em 1993, e \"Million Dollar Baby\", distinguido nas mesmas categorias em 2005. Leia Também: Morreu o magnata e filantropo Warren Buffett. Tinha 96 anos",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Foro Penal conta 249 presos políticos libertados por indulto na Venezuela",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3104091/foro-penal-conta-249-presos-politicos-libertados-por-indulto-na-venezuela#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-23T01:54+00:00",
+   "vista": "2026-12-23T02:46+00:00",
+   "resumen": "",
+   "texto": "A organização não-governamental (ONG) Foro Penal anunciou ter verificado a libertação de 249 indultados desde 14 de dezembro, quando a presidente interina da Venezuela anunciou um indulto para cerca de 1.200 presos políticos. Num comunicado, a ONG disse que o número total de pessoas libertadas até às 19h:30 de terça-feira (23:30 em Lisboa) inclui 228 venezuelanos, seis colombianos, sete colombo-venezuelanos, dois hispano-venezuelanos, dois italo-venezuelanos, um cubano, outro com nacionalidade cipriota, um guianense e um venezuelano com nacionalidade portuguesa. Em 16 de dezembro, foi anunciada a libertação de Juan Francisco Rodríguez dos Ramos, antigo coronel da Guarda Nacional Bolivariana e cidadão luso-venezuelano com ascendência madeirense ligada à Ponta do Sol, que estava detido desde março de 2019, na sequência do chamado caso \"Drones 2\", ligado a uma alegada tentativa de atentado contra o então presidente Nicolás Maduro, tendo sido condenado a 30 anos de prisão. Pelo menos dez lusodescendentes são abrangidos pelo indulto decretado pela presidente interina da Venezuela, Delcy Rodríguez, de acordo com a lista de 1.007 pessoas divulgada na sexta-feira pelo Governo da Venezuela. Até segunda-feira, a ONG, conhecida pela defesa 'pro bono' de presos políticos, contabilizava 94 reclusos ainda encarcerados, embora tenha alertado que o número poderia ser superior, uma vez que a organização ainda estava a analisar cerca de 200 casos. Em 2026, a Foro Penal contabilizava 1.579 presos políticos libertados: 1.118 referem-se a pessoas que estavam sob medidas cautelares ou outras restrições, 249 por perdão, 188 por amnistia, 20 pelo cumprimento da pena e quatro por arquivamento do processo. O Governo nega a existência de presos políticos na Venezuela, afirmando que se trata de pessoas que cometeram crimes, uma alegação rejeitada por várias ONG e partidos da oposição. No domingo, organizações venezuelanas de direitos humanos denunciaram falhas no indulto anunciado por Delcy Rodríguez, exigindo a libertação de todos os presos políticos e um segundo decreto antes do Natal. \"O regime venezuelano continua a demonstrar com factos que não tem vontade política\", disse a diretora do Comité pela Liberdade dos Presos Políticos (Clippve), Andreína Baduel. A diretora da ONG Justicia y Proceso, Teresly Malavé Huascar, criticou, numa mensagem nas redes sociais, a ausência de \"um critério claro\" no indulto presidencial, apontando cinco beneficiários da medida que já morreram, e a exclusão dos irmãos Rolando, Toniel e Juan Bautista Guevara, presos há 22 anos no Rodeo I, apesar de uma ordem de libertação do Tribunal Interamericano de Direitos Humanos, e do coronel Ovidio Carrasco, último detido do caso Operação Constituição. Leia Também: Foro Penal regista 229 presos políticos libertados na Venezuela desde 2.ª",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Morreu o ator e realizador Clint Eastwood",
+   "enlace": "https://rr.pt/noticia/mundo/2026/12/23/morreu-o-ator-e-realizador-clint-eastwood/498686/?utm_medium=rss",
+   "publicada": "2026-12-23T01:53+00:00",
+   "vista": "2026-12-23T02:46+00:00",
+   "resumen": "Tinha 96 anos. É considerado um dos maiores realizadores da história do cinema, com mais de 20 filmes realizados e quatro Óscares. Na atuação, ficou conhecido pelos westerns.",
+   "texto": "Cinema\nMorreu o ator e realizador Clint Eastwood\n23 dez, 2026 - 01:53 • Rita Vila Real\nTinha 96 anos. É considerado um dos maiores realizadores da história do cinema, com mais de 20 filmes realizados e quatro Óscares. Na atuação, ficou conhecido pelos westerns.\n[Em atualização]\nMorreu o ator e realizador norte-americano Clint Eastwood, aos 96 anos.\nA notícia é avançada pelo jornal norte-americano The New York Times, que cita a a porta-voz da família, Susie Arons. Ainda não é conhecida a causa da morte.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\nClint Eastwood deu os primeiros passos no cinema como ator em Werterns. Ficou conhecido na década de 60 por filmes como \"Por um punhado de dólares\", \"Por uns dólares a mais\" e \" O bom, o mau, e o vilão\", a trilogia do realizador Sergio Leone, onde interpretou a personagem do \"homem sem nome\".\nNa década de 70, deu vida à personagem Harry Callahan na série \"Dirty Harry\".\nNo pequeno ecrã, participou ainda na série western \"Rawhire\", entre 1959 e 1965.\nMais tarde, ingressou na realização, e estreou-se em 1971 com \"Play Misty for Me\", conhecido também por \"Perversa Paixão\".\nCom mais de vinte filmes realizados ao longo da carreira, ganhou quatro Óscares pelos filmes \"Imperdoável\" em 1993, e em 2005 com \"Million Dollar Baby\", nas categorias de melhor filme e melhor realização.\n- Noticiário das 2h\n- 23 dez, 2026",
+   "texto_estado": "puede estar incompleto: texto provisional"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Mais pessoas a viver sozinhas e famílias sem crianças em Portugal",
+   "enlace": "https://rr.pt/noticia/pais/2026/12/23/mais-pessoas-a-viver-sozinhas-e-familias-sem-criancas-em-portugal/498635/?utm_medium=rss",
+   "publicada": "2026-12-23T00:01+00:00",
+   "vista": "2026-12-23T02:46+00:00",
+   "resumen": "A realidade das famílias em Portugal está a mudar. Há mais pessoas a morarem sozinhas, as famílias são mais pequenas e com menos crianças. O retrato da Fundação Francisco Manuel dos Santos conhecido em vésperas de Natal.",
+   "texto": "Retrato de \"solidão\"\nMais pessoas a viver sozinhas e famílias sem crianças em Portugal\n23 dez, 2026 - 00:01 • Isabel Pacheco\nA realidade das famílias em Portugal está a mudar. Há mais pessoas a morarem sozinhas, as famílias são mais pequenas e com menos crianças. O retrato da Fundação Francisco Manuel dos Santos conhecido em vésperas de Natal.\nHá mais 160 mil pessoas idosas a viverem sozinhas em Portugal, desde 2010, uma situação que atinge cada vez mais outras faixas etárias. É o que revela um estudo da Fundação Francisco Manuel dos Santos (FFMS), que analisou os dados estatísticos referentes às famílias portuguesas em 2025.\nLuísa Loura, diretora da Pordata e membro do Conselho de Administração e da comissão executiva da Fundação Francisco Manuel dos Santos, fala de um retrato da “solidão” da população.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\n“É solidão, exatamente”, reconhece Luísa Loura, que admite que o aumento de idosos sozinhos “tem sido um caminho constante”.\n“É uma vaga que vem de há muitos anos, com cada vez mais pessoas de idade a viverem sozinhas. Ou porque já começam a não ter a descendência que vivem com eles, ou porque houve muita emigração durante aqui bastantes anos”, aponta Luísa Loura, admitindo que “pode haver várias causas” que justifiquem a realidade.\nReportagem Renascença\nOs sobreviventes da geração da heroína. “Já perdi tudo o que tinha a perder. Agora é só ganhar”\nNos anos 80 e 90, Portugal enfrentou uma crise de (...)\nUm cenário que a responsável diz “não ter dúvidas” que “justifica uma mudança de políticas sociais”.\n“A previsão é que, cada vez mais, as pessoas tenham menos estrutura de retaguarda familiar. Portanto, daqui a 20, 30 anos, a realidade para a generalidade das pessoas de 60, 70 anos é estarem sozinhas. (…) E essa é uma realidade que o país como um todo tem de ir acautelando”, defende.\nMudança \"histórica\" na sociedade portuguesa\nMas, viver sozinho não é uma realidade apenas entre os mais velhos. Um em cada quatro agregados familiares em Portugal é constituído por uma só pessoa – 1,8 milhões de agregados. Luísa Loura fala de uma mudança histórica na sociedade.\n“É aí que está a principal alteração histórica, digamos”, reconhece. “Há aqui uma vaga de fundo, que é haver mais pessoas idosas a viver sozinhas. A outra, que é um bocadinho novidade, é haver cada vez mais gente nova a viver sozinha”, reconhece a investigadora, especialista em estatística e computação que aponta possíveis causas.\n“Pode ter a ver com o facto de se estarem a casar menos ou, eventualmente, também, por termos muito mais população estrangeira, com maior capacidade económica, que quando chega a Portugal opta por estar a viver sozinha”.\nMais famílias sem crianças\nOutro fenómeno é o aumento do número de famílias sem crianças. Se, em 2010, 67% dos agregados não tinha filhos. Em 2025, em 75% das famílias não havia crianças.\nSegundo o estudo, “os agregados com mais de uma pessoa, apenas 44% é que têm crianças, enquanto, se olhar para a União Europeia, mais de metade desses agregados têm crianças”, nota Luísa Loura, sublinhando o problema de envelhecimento que coloca o nosso país “no topo do ranking europeu atrás da Itália e da Grécia”.\n“Estes dados dos agregados das famílias mostram isso”, remata Luísa Loura, diretora da Pordata.\n- Noticiário das 2h\n- 23 dez, 2026",
    "texto_estado": "descargado"
   }
  ]
