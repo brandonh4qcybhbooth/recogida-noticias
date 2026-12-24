@@ -1270,6 +1270,322 @@
     }
    },
    "noticias_nuevas": 4
+  },
+  {
+   "hora": "2026-12-24T04:05+00:00",
+   "por_fuente": {
+    "Politico Europe": 0,
+    "Europa Press": 0,
+    "RTP": 0,
+    "Diário de Notícias": 0,
+    "BBC": 2,
+    "Al Jazeera": 3,
+    "DW": 1,
+    "NPR": 0,
+    "Euronews": 0,
+    "France 24": 1,
+    "EUobserver": 0,
+    "RTVE": 1,
+    "elDiario.es": 0,
+    "20minutos": 1,
+    "El Confidencial": 1,
+    "The Objective": 0,
+    "SIC Notícias": 0,
+    "CNN Portugal": 0,
+    "Notícias ao Minuto": 5,
+    "Renascença": 0,
+    "Canarias Ahora": 0,
+    "RTVC": 0,
+    "Diario de Avisos": 0,
+    "Canarias7": 0,
+    "La Provincia": 0,
+    "El Día": 0,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "Politico Europe",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/feed/"
+    },
+    {
+     "fuente": "Europa Press",
+     "error": "HTTPError: 403 Client Error: Forbidden!!! for url: https://www.europapress.es/rss/rss.aspx"
+    },
+    {
+     "fuente": "RTP",
+     "error": "ValueError: no se encontraron noticias en la portada"
+    },
+    {
+     "fuente": "Diário de Notícias",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.dn.pt/"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 28,
+     "repetidas": 26,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T03:38+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 22,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T03:46+00:00"
+    },
+    "DW": {
+     "leidas": 130,
+     "repetidas": 27,
+     "antiguas": 102,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T03:37+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T17:19+00:00"
+    },
+    "Euronews": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T22:40+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 23,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T03:31+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 14,
+     "antiguas": 6,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T19:00+00:00"
+    },
+    "RTVE": {
+     "leidas": 60,
+     "repetidas": 46,
+     "antiguas": 10,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 115,
+     "repetidas": 105,
+     "antiguas": 10,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T23:01+00:00"
+    },
+    "20minutos": {
+     "leidas": 194,
+     "repetidas": 168,
+     "antiguas": 24,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T04:00+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 14,
+     "repetidas": 7,
+     "antiguas": 6,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T04:00+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T01:26+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T23:37+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T23:41+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 695,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T04:02+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 25,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 99,
+     "repetidas": 63,
+     "antiguas": 36,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T20:24+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 40,
+     "antiguas": 10,
+     "descartadas": 0,
+     "no_noticias": 10,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Diario de Avisos": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T00:00+00:00"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 97,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T23:05+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 17,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T00:28+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 17,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T00:26+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 54,
+     "repetidas": 19,
+     "antiguas": 35,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 51,
+     "repetidas": 19,
+     "antiguas": 31,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 0,
+     "antiguas": 20,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T18:21+00:00"
+    }
+   },
+   "noticias_nuevas": 15
   }
  ],
  "noticias": [
@@ -2375,6 +2691,186 @@
    "vista": "2026-12-24T03:04+00:00",
    "resumen": "",
    "texto": "Uma explosão atingiu uma fábrica de produtos químicos no norte da China, deixando pelo menos cinco pessoas desaparecidas e uma ferida, avançou hoje a imprensa estatal chinesa, com a emissora CCTV a referir duas vítimas mortais. A explosão ocorreu por volta das 22:10 de quarta-feira (14:10 em Lisboa), numa unidade explorada pela empresa Dexin Chemical Co., na zona de desenvolvimento económico e tecnológico de Xinjiang, na cidade de Yuncheng, província de Shanxi, partindo as janelas de vários edifícios nas imediações. Imagens de videovigilância, transmitidas pela emissora estatal chinesa CCTV, mostraram a explosão a iluminar o céu noturno. Podiam ver-se, à distância, chamas de grandes dimensões e fumo denso. A agência de notícias estatal Xinhua indicou que cinco pessoas estavam desaparecidas e uma sofreu ferimentos ligeiros, enquanto a CCTV avançou que duas pessoas morreram. Nove dos 15 trabalhadores que se encontravam em serviço no momento da explosão foram resgatados, acrescentou a emissora. As operações de busca e salvamento encontram-se em curso e as causas do acidente continuam sob investigação, de acordo com um comunicado das autoridades ds província. Fotografias divulgadas pela Xinhua mostravam vários veículos de bombeiros à entrada da fábrica. As autoridades locais enviaram equipas de socorro adicionais, provenientes das zonas circundantes, para o local. Ao longo dos anos, a China tem procurado melhorar a segurança no trabalho, mas os acidentes industriais com vítimas mortais continuam a ser frequentes. Em maio, a província de Shanxi foi também palco de uma explosão de gás na mina de carvão de Liushenyu, na cidade de Changzhi, que fez pelo menos 90 mortos. Em fevereiro, uma outra explosão numa unidade da empresa Jiapeng Biotechnology, no distrito de Shanyin, na mesma província, resultou em oito mortes. Em 2019, uma explosão numa fábrica de produtos químicos na província de Jiangsu, no leste do país, causou a morte a 78 pessoas. Em 2015, explosões num armazém que armazenava produtos químicos perigosos, na cidade portuária de Tianjin (norte), resultaram em 173 mortos ou desaparecidos. Leia Também: Pelo menos três mortos em incêndio em duas empresas no leste da China",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+   "enlace": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-24T03:20+00:00",
+   "vista": "2026-12-24T04:05+00:00",
+   "resumen": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
+   "texto": "South Korea's 'divorce of the century' closes as court confirms $700m settlement\n- Published\nA bitter divorce battle involving the chairman of one of South Korea's largest firms has come to an end after the country's Supreme Court dismissed his appeal over the settlement with his former wife.\nChey Tae-won, the chairman of the SK Group conglomerate, is set to pay 944bn won (£554m; $706m) to his former wife Roh Soh-yeong in one of the country's most expensive divorce cases.\nDubbed by local media as \"the divorce of the century\", the nine-year legal saga over finances and corporate ownership has gripped South Korea.\nIt comes more than a decade after Chey's marriage to Roh - the daughter of a former president - unravelled following the discovery that he had a child with another woman.\nWhen contacted by the BBC, SK Group said it did not have a statement on the result.\nIt forwarded a statement from the chairman's lawyers, saying Chey \"respects the Supreme Court's judgment and will faithfully fulfil his obligation to divide the marital assets in accordance with the final ruling\".\nChey will \"devote his full efforts\" to the company's competitiveness and \"creating new engines of growth for the South Korean economy\", the lawyers said.\nChey's firm is one of South Korea's chaebols - large, family-controlled corporations that operate across many industries.\nThe group runs SK Hynix, the semiconductor giant that supplies chips to Nvidia and which in July made a record-setting debut on the US stock market.\nChey, who inherited the SK Group from his father, has an estimated net worth of more than $5bn, according to the Bloomberg Billionaires Index. A large portion of his wealth is tied to stakes in SK Inc, the conglomerate's holding firm.\nThe Supreme Court on Thursday upheld a lower court ruling from July, which decided that Roh was entitled to a third of the pair's marital assets.\nThe dispute, which dates back to 2017, concerns whether Chey's company shares were considered to be joint marital property. Roh and Chey were married in 1988.\nIn an earlier part of the trial, Roh's legal team had successfully argued that Chey had received significant help from his ex-wife's father, Roh Tae-woo, who was South Korea's president from 1988 to 1993.\nThe court determined that the former politician had given Chey 30bn Korean won from his slush fund in 1991, and told Chey to pay 1.38tn won to his ex-wife.\nBut that verdict was overturned last year by the Supreme Court, which ruled that the slush funds were illegally obtained and could not be considered part of the couple's assets.\nChey's lawyers previously said the chairman was \"deeply sorry\" for the concern that the proceedings had caused.\nRoh and Chey met while studying at the University of Chicago and have three children.\nSK Group began as a textile firm in 1953 but quickly grew across multiple industries like telecommunications and energy to become one of South Korea's biggest corporations.\nThe group has gained prominence after the artificial intelligence (AI) boom boosted the business of its chip-making subsidiary, SK Hynix.\nRelated topics\n  - Published26 November",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Peru landslide death toll jumps as rescue efforts continue",
+   "enlace": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-24T03:38+00:00",
+   "vista": "2026-12-24T04:05+00:00",
+   "resumen": "Heavy rains linked to El Niño caused a landslide that destroyed homes, wiped out kilometres of a highway and buried vehicles under mud and rock.",
+   "texto": "Peru landslide death toll jumps as rescue efforts continue\n- Published\nAt least 54 people have been killed and 60 are missing after a landslide in Peru buried vehicles and destroyed part of a highway.\nThe devastating landslide hit the country's southern Puno region on Monday after heavy rains linked to the El Niño weather phenomenon, which is already the strongest in decades and possibly centuries.\nRegional authorities updated the death toll on Wednesday as relatives of those missing used picks and shovels to search for survivors among crushed vehicles lying overturned in a riverbed filled with rocks and mud.\n\"The situation is very critical. Several rescue units are being mobilised,\" local emergency operations chief John Ccama said.\nThe avalanche of mud and rock destroyed 19 homes and a 2km stretch of a highway about 1,400km (870 miles) southeast of Lima. Authorities said it struck vehicles, including two buses carrying dozens of passengers.\nVideos and images from the scene appeared to show a bus half-buried by thick mud.\nThe mayor of the nearby town of San Gabán said that 31 bodies had been recovered, among them those of six children.\nJuan Vasquez, a 54-year-old vendor, told the AFP news agency he was aboard one of the buses when it was hit.\n\"I jumped out a window into the mud and started looking for a place to take cover,\" he said. \"Everything was dark. I didn't have a flashlight or a cell phone.\"\nPeru's President Keiko Fujimori said she would not go on an upcoming trip to the US as she needed to \"remain in Peru to directly lead the response and relief efforts for our people\".\nLast week, another landslide buried dozens of homes and killed 25 people in Huancavelica, a city in the centre of the country.\nThis year's El Niño has caused severe rainfall and flooding across Latin America, and there have been more than 100 landslides so far in Peru's mountain regions.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Finland shoots down flying object, probes suspected airspace violation",
+   "enlace": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss",
+   "publicada": "2026-12-24T03:46+00:00",
+   "vista": "2026-12-24T04:05+00:00",
+   "resumen": "Authorities launch probe into suspected territorial violation after shooting down a possible drone or missile.",
+   "texto": "Finland shoots down flying object, probes suspected airspace violation\nAuthorities launch probe into suspected territorial violation after shooting down a possible drone or missile.\nFinnish fighter jets have shot down a suspected drone or missile over central Finland after it crossed the country’s eastern border with Russia, the Finnish military said.\nThe Air Force said on Wednesday that radar imagery showed an unmanned aircraft entering Finnish airspace from the east. It did not say if the object had originated in Russia, with which Finland shares a 1,340km (830-mile) eastern border.\nFighter jets tracked the object for more than 30 minutes before opening fire at 11:55am (09:55 GMT) above Havukkamaki, a sparsely populated area chosen to minimise the risk to people, the Air Force said.\nNo injuries were reported.\nPhotographs released by the air force showed a bright but limited fire in a snow-covered forest, with grey smoke rising.\nThe Air Force commander, Timo Herranen, said at a news conference that it was believed to be the first time Finland had opened fire on a hostile target within its borders since World War II. He said he could not “confirm whether it was a drone or a missile”.\nDefence Minister Antti Hakkanen said the incident was being investigated as a suspected violation of territorial sovereignty. The Finnish Border Guard said it was also investigating, was in contact with its Russian counterpart and would provide an update on Thursday.\nThere was no immediate comment from Russia.\n‘Exceptional event’\nPresident Alexander Stubb said the Air Force had acted “quickly and decisively” and the incident showed Finland was “alert and prepared at all times”.\n“War is being waged close to our borders, and we are feeling the effects,” he wrote on X, speaking of Russia’s war on Ukraine.\nPrime Minister Petteri Orpo said he had spoken with the leaders of Finland’s Nordic and Baltic neighbours. Swedish Prime Minister Ulf Kristersson said his country was “always ready to help”.\nJarno Limnell, a member of the Finnish Parliament’s defence committee, called the incident “an exceptional event” and said it was not the time to speculate about the object’s origin.\nFinland has been wary of possible hybrid or conventional attacks from Russia since Moscow launched its full-scale invasion of Ukraine in 2022. Finland joined NATO in 2023 after decades of military nonalignment.\nDrones have repeatedly strayed into the airspace of countries on NATO’s eastern flank during the war, raising questions about the state of air defences there.\nLast month, two Russian missiles and a suspected jet-powered drone came down in Polish territory during a Russian attack on Ukraine, as European troops were holding military exercises in Poland.\nWarsaw denounced the incident as a provocation and has urged its NATO allies to consider shooting down missiles and drones that threaten the alliance’s territory.\nUkrainian drones have also gone astray this year. In March, Finland said that drones that came down in its southeast, one of them identified as Ukrainian, appeared to be linked to Ukraine’s attacks on Russian targets near the Gulf of Finland.\nUkrainian drones have also crashed into a power plant chimney in Estonia, hit empty fuel tanks in Latvia and been shot down by Romanian fighter jets stationed in Lithuania.\nUkrainian officials apologised, saying the drones had been aimed at military sites in Russia and that Russian electronic interference sent them off course.\nIn November, drones likely launched by Ukraine hit the Sparta II, a Russian cargo ship, in the Gulf of Finland. Finnish authorities said the vessel had links to Russia’s armed forces.\nOn Tuesday, Hakkanen said Finland was joining NATO’s integrated air and missile defence, with surveillance operations to begin in early 2027.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Trump signs $1.4 trillion farm bill into law",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/24/trump-signs-1-4-trillion-farm-bill-into-law?traffic_source=rss",
+   "publicada": "2026-12-24T03:43+00:00",
+   "vista": "2026-12-24T04:05+00:00",
+   "resumen": "US President Donald Trump signed a nearly $1.4 trillion farm bill into law.",
+   "texto": "Trump signs $1.4 trillion farm bill into law\nNewsFeed\nTrump signs $1.4 trillion farm bill into law\nUS President Donald Trump signed a nearly $1.4 trillion farm bill into law on Wednesday providing certainty for farmers and food programs through 2031. Trump hailed the legislation as a historic victory for American farmers and ranchers.\nPublished On 24 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Bolivia floods destroy homes as El Nino brings heavy rains",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-bolivia-floods-el-nino-la-joya?traffic_source=rss",
+   "publicada": "2026-12-24T03:25+00:00",
+   "vista": "2026-12-24T04:05+00:00",
+   "resumen": "Residents in Bolivia's La Joya community are searching through mud and debris after a river overflowed.",
+   "texto": "Bolivia floods destroy homes as El Nino brings heavy rains\nNewsFeed\nBolivia floods destroy homes as El Nino brings heavy rains\nResidents in Bolivia’s La Joya community are searching through mud and debris after a river overflowed and destroyed homes. The flooding comes as heavy rains linked to an exceptionally strong El Nino trigger flash floods and landslides across South America.\nPublished On 24 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "DW",
+   "bloque": "Internacional / Europa",
+   "bloque_principal": "Internacional",
+   "titulo": "US, China extend trade truce by six months amid AI chip tensions",
+   "enlace": "https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-rdf",
+   "publicada": "2026-12-24T03:37+00:00",
+   "vista": "2026-12-24T04:05+00:00",
+   "resumen": "Trump has welcomed the extension of a fragile US-China trade truce. But with Washington seeking to restrict Beijing's access to advanced AI chips, the reprieve hangs by a thin thread.",
+   "texto": "US, China extend trade truce by six months amid AI chip tensions\nDecember 24, 2026\nThe United States and China agreed to extend their trade truce by six months despite the looming shadow of US legislation calling for curbs on the export of AI chips to Beijing.\nUS Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer said on social media on Wednesday that the trade pact will be in effect until July 10, 2027, maintaining existing tariff levels and easing trade restrictions.\n\"This avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries,\" a joint statement by Bessent and Greer said.\n\"We will continue to work with our Chinese counterparts to deliver a trading ‌relationship that brings more production back to the US, while safeguarding our national security.\"\nThe pact was signed in Busan, South Korea, in October 2025, following an escalating tariff war that pushed duties on both sides into triple digits.\nThe agreement was due to expire on January 10.\nCalls for curbs on AI chip exports to China\nThe extension comes amid fresh tensions over Washington's efforts to restrict China's access to advanced artificial intelligence chips and semiconductor manufacturing equipment.\nUS Congress passed legislation this week tightening export controls on advanced chips. However, President Donald Trump has not confirmed if he is going to sign the curbs into law.\nChina has called the restrictions \"egregious in nature,\" with Reuters news agency reporting that Beijing's possible countermeasures could include possible restrictions on rare earth exports.\nEven the European Union has objected to the US legislation that compels its allies to tighten control over the global semiconductor supply chain.\nTrump calls Taiwan-made chips 'made in China'\nThe latest announcement follows a meeting between Trump and Chinese President Xi Jinping on the sidelines of the G20 summit in Florida last week, where the leaders discussed trade and artificial intelligence.\nSpeaking in Florida on Wednesday, he said the extension would help \"avoid further escalation\" and described his relationship with Xi as \"strong.\"\n\"Both sides will avoid further escalation. That means tariffs,\" Trump said.\nChina has not yet officially confirmed the extension.\nLast week, Trump unexpectedly referred to Taiwan-made chips as \"made in China.\"\n\"The chips are made in the country that everyone's talking about. They're made in Taiwan, to be exact — they're made in China,\" Trump said, addressing concerns about US export controls on advanced semiconductors.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "France 24",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Dozens killed by El Niño-fueled heavy rain in Peru",
+   "enlace": "https://www.france24.com/en/americas/20261224-dozens-killed-by-el-ni%C3%B1o-fueled-heavy-rain-in-peru",
+   "publicada": "2026-12-24T03:31+00:00",
+   "vista": "2026-12-24T04:05+00:00",
+   "resumen": "At least 54 people were killed and 60 remain missing after a mud-and-rock avalanche swept across a highway in southeastern Peru, burying vehicles and destroying homes amid heavy rains linked to the El Niño weather phenomenon. Rescue teams and relatives are searching the debris for survivors.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/americas/20261224-dozens-killed-by-el-ni%C3%B1o-fueled-heavy-rain-in-peru"
+  },
+  {
+   "fuente": "RTVE",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "El tiempo hoy 24 de diciembre en España: estable en península y Baleares, con aumento de las temperaturas máximas",
+   "enlace": "https://www.rtve.es/noticias/20261224/tiempo-hoy-espana-24-diciembre/17372650.shtml",
+   "publicada": "2026-12-23T03:00+00:00",
+   "vista": "2026-12-24T04:05+00:00",
+   "resumen": "",
+   "texto": "El tiempo hoy 24 de diciembre en España: estable en península y Baleares, con aumento de las temperaturas máximas\n- Se esperan nieblas con probabilidad de ser densas en el interior de Galicia, meseta norte y depresiones del nordeste\n- Consulta el tiempo y toda la información meteorológica en RTVE.es\nEste jueves, día de Nochebuena, predominará la estabilidad en la península y Baleares, con cielos poco nubosos o con intervalos de nubes altas y ausencia de precipitaciones, salvo con baja probabilidad algún chubasco aislado a primeras horas en el archipiélago. Además, según la predicción de la Agencia Estatal de Meteorología (Aemet), las temperaturas máximas aumentarán en la mayor parte del país y bajarán las mínimas.\nDurante la primera parte del día, en la mitad norte de la península y las islas, así como en el estrecho, se espera abundante nubosidad baja, con formación de brumas y nieblas matinales que es probable sean densas en la meseta norte, interiores de Galicia y en las depresiones del nordeste.\nEn Canarias, se prevén cielos nubosos en las vertientes norte de las islas montañosas y poco nubosos en el resto, con tendencia a que sea despejado de este a oeste y con calima probablemente significativas en las islas orientales.\nSuben las máximas y bajan las mínimas\nLas temperaturas máximas aumentarán en la mayor parte de la península y el archipiélago balear, y notablemente -más de 6 grados-, en entornos de montaña de la mitad norte y del sureste, y exceptuando descensos en la zona de Alborán (Almería) y en las regiones de la meseta norte y de las depresiones del nordeste donde persistan las nieblas.\nRespeto a las mínimas, predominarán los descensos, salvo en los Pirineos, Cataluña y el estrecho, donde se prevén ascensos.\nSe darán heladas débiles en regiones de ambas mesetas y de las depresiones del nordeste, así como en entornos de montaña, moderadas en los Pirineos. Soplará viento fuerte con rachas muy fuertes -la tramontana en Ampurdán- y en el norte de Baleares y el levante en el Estrecho.\n*Sigue las últimas noticias sobre el tiempo y la previsión meteorológica en RTVE.es",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Clint Eastwood, mucho más que el último cowboy de Hollywood",
+   "enlace": "https://www.20minutos.es/cinemania/noticias/clint-eastwood-mucho-mas-que-ultimo-tipo-duro-hollywood_4472994_0.html",
+   "publicada": "2026-12-24T04:00+00:00",
+   "vista": "2026-12-24T04:05+00:00",
+   "resumen": "El actor y director Clint Eastwood, cuyas siete décadas de carrera le coronaron como el último titán del Hollywood clásico, ha fallecido a los 89...",
+   "texto": "El actor y director Clint Eastwood , cuyas siete décadas de carrera le coronaron como el último titán del Hollywood clásico , ha fallecido a los 96 años víctima de un ataque al corazón. Ganador de cuatro Oscar, Eastwood pasó de ser una figura vista casi con rechifla a una de las figuras más respetadas del cine estadounidense gracias a su perseverancia, y también a una saludable indiferencia hacia las tendencias de la industria. Nacido en San Francisco en 1930, y apodado ‘Sansón’ por las enfermeras de la maternidad debido a una estatura ya entonces considerable, Eastwood vivió sus primeros años en el seno de una familia que pasó de la pobreza a la clase media alta. Poco dotado para los estudios y con un considerable lado bandarra, pasó su juventud dando tumbos en empleos temporales hasta ser reclutado para la Guerra de Corea . Por suerte para él, no llegó a pisar el país asiático. Y, por suerte para todos nosotros, un compañero de su acuartelamiento le recomendó que tanteara sus posibilidades en la industria del cine. El resto es historia. Apadrinado por el director y productor Arthur Lubin , Eastwood tuvo sus primeros trabajos como secundario (muchas veces sin acreditar siquiera) en títulos de serie B como Tarántula y La venganza del hombre monstruo . En 1959, una intervención en la serie Maverick le abrió las puertas de su primer rol importante: el del cowboy Rowdy Yates en la serie Cuero crudo . En 1964, tras un lustro años desempeñando ese trabajo, el destino se le apareció en forma de obeso y barbudo director italiano que rodaba westerns en Almería. Conocidas como la ‘ Trilogía del dólar ’, las películas rodadas por Eastwood con Sergio Leone ( Por un puñado de dólares , La muerte tenía un precio y El bueno, el feo y el malo ) cambiaron el western para siempre, y el cine en general. A la altura del tercer filme, el temperamental cineasta y su no menos temperamental estrella partieron peras, con Eastwood convertido ya en una celebridad mundial tan adorada por el público como detestada por la crítica. En 1968, un Clint ya de regreso en Hollywood encontró a su segunda y última pareja creativa: el director Don Siegel , con quien trabajó por primera vez en La jungla humana . Mientras rodaba con su nuevo mentor filmes tan valiosos como El seductor , Harry el sucio y Fuga de Alcatraz , Eastwood tuvo tiempo de debutar tras la cámara con Escalofrío en la noche (1971), un thriller que dejó claras desde el principio sus maneras de cineasta: rodajes rápidos, baratos y sin alardes que le servían para desplegar un lenguaje visual de eficiencia ascética, pero aun así comercial. De esta manera, mientras películas como Duro de pelar o las sucesivas aventuras de Harry Callahan le servían para llenarse los bolsillos, Eastwood se dejaba dirigir por un debutante Michael Cimino ( Un botín de 500.000 dólares ) o empleaba su productora Malpaso para probar suerte con géneros de toda índole: el drama intimista ( Primavera en otoño ), la acción ( Ruta suicida, Licencia para matar ) y, claro, el western. Empuñando de nuevo el revólver, el actor y cineasta entregó Infierno de cobardes y, sobre todo, El fuera de la ley , filme que se ganó encendidos elogios del mismísimo Orson Welles . Llegada la década de 1980, Eastwood ocupaba una posición incómoda. Para sus numerosos detractores, seguía siendo la encarnación de un cierto cine de bajo nivel artístico y bañado, para colmo, en las ideas del conservadurismo estadounidense más rancio. Pero la calidad de trabajos como El aventurero de medianoche (1982) y El jinete pálido (1985) le granjeó el aprecio de la crítica europea, consagrado con Bird (1988) y su nominación a la Palma de Oro en Cannes. La apoteosis de Clint Eastwood llegó en 1992, el año en el que estrenó Sin perdón . Esa reseca deconstrucción de los tropos del western escrita por David Webb Peoples ( Blade Runner ) ganó cuatro Oscar (entre ellos, Mejor director y Mejor película) y le granjeó a su autor su primera nominación al Oscar como Mejor actor principal. A partir de ese momento, su estatus pasó a ser incuestionable: desde el drama romántico ( Los puentes de Madison , 1995) hasta el cuadro costumbrista ( Medianoche en el jardín del bien y del mal , 1997), pasando por el policíaco ( Mystic River , 2003) y la inesperada aventura orbital de Space Cowboys (2000), las películas de Eastwood gozaban de repartos llenos de estrellas ( Meryl Streep, Sean Penn, Tommy Lee Jones… ), funcionaban bien en taquilla eran acogidas calurosamente por los críticos. Million Dollar Baby (2004) consagró este estatus de tesoro nacional con un segundo cuarteto de victorias en las categorías mayores de los Oscar. Tras sorprender de nuevo con la dupla bélica Banderas de nuestros padres y Cartas desde Iwo Jima (2006), Clint Eastwood siguió ofreciendo una producción ecléctica, pero más irregular que en años anteriores. Cuando estrenó Gran Torino (2008), anunció su retirada de la interpretación, promesa felizmente incumplida en Golpe de efecto ( Robert Lorenz , 2012) y en Mula , una película dirigida por él mismo en 2018 que bien podría haberle servido como disculpa hacia su familia, arrastrada siempre por sus arrebatos de ego y su pertinaz infidelidad conyugal. En sus últimos años, Eastwood mantuvo intacta su voluntad de seguir contando historias detrás de las cámaras. Después de títulos como Richard Jewell (2019) y Cry Macho (2021) llegó Jurado n.º 2 (2024), su última película como director. El cineasta se despidió de una trayectoria de más de cinco décadas marcada por la independencia creativa, la sobriedad narrativa y una mirada cada vez más humanista sobre sus personajes. Clint Eastwood deja ocho hijos, entre ellos los actores Alison y Scott Eastwood y el músico Kyle Eastwood . También deja una larguísima filmografía con la que muchos cinéfilos hemos crecido y que acompañará a muchas generaciones en el futuro. Descansa en paz, Hombre Sin Nombre.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "El Confidencial",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "El agujero patrimonial de la Generalitat roza ya los 56.500 millones y evidencia la urgencia de la financiación",
+   "enlace": "https://www.elconfidencial.com/espana/comunidad-valenciana/2026-12-24/agujero-patrimonial-generalitat-56-500-financiacion_4493256/",
+   "publicada": "2026-12-24T04:00+00:00",
+   "vista": "2026-12-24T04:05+00:00",
+   "resumen": "La Sindicatura de Cuentas reclama a la Administración valenciana que promueva \"las medidas legales que procedan\" ante el nuevo Gobierno para reformar el actual sistema de reparto autonómico",
+   "texto": "La situación económico-financiera de la Generalitat valenciana sigue deteriorándose. El patrimonio neto negativo de la Administración autonómica alcanzó los 56.488,6 millones de euros a 31 de diciembre de 2025, frente a los 53.883,3 millones registrados un año antes. Es decir, el agujero se amplió en 2.605,3 millones en apenas doce meses , una evolución que vuelve a poner de manifiesto la dimensión del problema de infrafinanciación que arrastra la Comunitat Valenciana y la dependencia creciente del endeudamiento para sostener los servicios públicos. Así lo recoge el informe de la Sindicatura de Cuentas sobre la Cuenta General de la Generalitat correspondiente a 2025, entregado a las Cortes Valencianas este miércoles. El órgano fiscalizador no se limita a constatar el deterioro de las cuentas, sino que vuelve a reclamar una respuesta política y normativa para corregir sus causas. En sus conclusiones, considera necesario que la Generalitat continúe promoviendo “incluso con las medidas legales que procedan”, la “urgente modificación de los actuales sistemas de financiación autonómica y de compensación de costes de servicios esenciales, como sanidad y servicios sociales”. La Sindicatura considera que las deficiencias del modelo de financiación y de su gestión perjudican de forma muy significativa a la Comunitat Valenciana y reclama que se corrijan para garantizar “los principios de cohesión, equidad y solidaridad”. Una reivindicación que vuelve a situar la financiación autonómica en el centro del debate político valenciano, precisamente cuando la reforma del sistema sigue pendiente y el cambio de gobierno tras las elecciones del 29-N ha dejado en suspenso el escenario político en el que debía abordarse y ha mandado al cajón la propuesta de reforma aprobada por el Gobierno de Pedro Sánchez en el último Consejo de Política Fiscal y Financiera . Aquel modelo que promovía el ahora ministro de Hacienda en funciones, el socialista Arcadi España , contemplaba una mejora de 3.669 millones de euros anuales para la Comunitat Valenciana, pero no llegó a tramitarse en el Congreso. De la financiación a los PGE: el listón pendiente con la Comunitat Valenciana pone deberes a Feijóo y Abascal Víctor Romero. Valencia El PP valenciano ha hecho de los agravios del Gobierno una forma de hacer política en la Generalitat y ayuntamientos. Financiación e inversiones serán las primeras pruebas. La patronal saca la lista Los agentes sociales autonómicos, el presidente de la patronal CEV, Vicente Lafuente, y los secretarios regionales de los sindicatos UGT, Tino Calero, y Ana García, de Comisiónnes Obreras , han reclamado estos días de forma conjunta que el Ejecutivo que surja del probable acuerdo entre el Partido Popular y Vox retome la iniciativa para tramitar un nuevo sistema de reparto de recursos hacia las autonomías. El Consell incumplió la regla de gasto y volvió a situarse por encima en déficit y deuda La magnitud del desequilibrio patrimonial se explica, según señala la Sindicatura, fundamentalmente, por la acumulación de pérdidas de ejercicios anteriores, que ascienden ya a 56.757,3 millones de euros, a las que se suman los números rojos de 2025, con un resultado negativo de 2.671,5 millones . Los ajustes positivos por cambios de criterios contables y corrección de errores, por 41,4 millones, no bastan para compensar ese deterioro. Tampoco el patrimonio aportado, de 2.867 millones, ni otros incrementos patrimoniales pendientes de imputación a resultados, de 31,7 millones. La Sindicatura atribuye el origen de estas pérdidas acumuladas a “la insuficiencia de recursos de la Comunitat Valenciana, principalmente como consecuencia de un sistema de financiación autonómica que la perjudica”, una situación que obliga a cubrir las necesidades de la Administración mediante el recurso al endeudamiento . La deuda financiera no ha dejado de escalar. A cierre de 2025 ascendía a 66.965,9 millones de euros, equivalente al 40,7% del PIB valenciano (la más alta de España) y a cerca de 12.000 euros por habitante. De ese volumen, 55.179,3 millones —el 82,4%— corresponden a préstamos del Estado con cargo al Fondo de Financiación de las Comunidades Autónomas. Se trata de recursos que permiten a la Generalitat atender sus necesidades de financiación, pero que mantienen a la Administración valenciana fuertemente dependiente de los mecanismos extraordinarios de crédito y sometida a su correspondiente coste financiero. La propuesta de quita de deuda autonómica que el Gobierno llevó al Congreso, que eliminaba 11.200 millones del pasivo valenciano, también ha quedado en vía muerta. Illa se predispone a negociar con PP en financiación o infraestructuras pero cierra la puerta a Vox Europa Press El presidente catalán ofrece pactos al PP sobre financiación y Rodalies, aunque excluye a Vox, y anuncia nuevas ayudas para investigadores y un plan universitario lingüístico El programa electoral del PP de Alberto Núñez Feijóo abría una posible “reestructuración” de deuda, pero sin referencias a posibles condonaciones . Vox se opone frontalmente. Ambas formaciones mantienen diferencias sobre el modelo territorial y el alcance de la financiación autonómica. El PP ha defendido una reforma multilateral y un fondo transitorio de nivelación, mientras que Vox apuesta por una mayor centralización de competencias y no ha concretado una alternativa al sistema vigente. En este escenario, el president de la Generalitat, el popular Juanfran Pérez Llorca , ha asegurado que reclamará al futuro Ejecutivo central la reforma del sistema “con la firmeza de siempre” y ha exigido también un fondo transitorio de nivelación mientras no se apruebe un nuevo modelo . El dirigente valenciano ha expresado su confianza en el Gobierno que encabezará Feijóo, aunque la negociación entre populares y Vox y la falta de concreción sobre el calendario de la reforma mantienen abiertas las incógnitas. El resto de indicadores que recoge la auditoría del Síndic de Comptes confirma la fragilidad de las cuentas. El remanente de tesorería no afectado presenta un saldo negativo de 5.391,8 millones de euros, mientras que el fondo de maniobra se sitúa en negativo en 15.559,7 millones. La liquidación presupuestaria arroja un resultado ajustado también negativo, de 50,1 millones de euros. La falta de liquidez, por tanto, no es una dificultad coyuntural, sino un problema estructural que condiciona la capacidad de gestión de la Generalitat. Un plan de ajuste A este desequilibrio se suma el incumplimiento de las reglas fiscales. En 2025, la Comunitat Valenciana incumplió la regla de gasto y volvió a situarse por encima del resto de comunidades autónomas en términos relativos de déficit y deuda. La consecuencia es que debe elaborar un plan económico-financiero y someterlo a la aprobación del Consejo de Política Fiscal y Financiera. Sin embargo, según el informe, a 4 de noviembre de 2026 ese documento todavía no se había presentado. La Sindicatura subraya que no se trata de una anomalía aislada. El incumplimiento de las reglas de estabilidad presupuestaria se ha convertido en una constante desde la entrada en vigor de la normativa que las regula. La Generalitat escala a 2.480 millones al año los pagos tramitados fuera del procedimiento legal de contratación Víctor Romero. Valencia La Sindicatura advierte de que los expedientes por enriquecimiento injusto siguen siendo una \"mala práctica que no se está reduciendo\" y lleva al Tribunal de Cuentas el patrocinio de medio millón de euros de una prueba ciclista en La Nucía El informe también llama la atención sobre la situación del sector público instrumental de la Generalitat, cuya fragilidad financiera puede tener repercusiones adicionales sobre las cuentas de la Administración. La Intervención General advierte de la elevada dependencia financiera de numerosos organismos respecto a la Generalitat, de la existencia de déficits estructurales y de resultados negativos recurrentes que comprometen su viabilidad. En 19 casos propone iniciar procesos de transformación, integración o extinción. A las dificultades estructurales se añaden las necesidades extraordinarias derivadas de la dana. Durante 2025, la Generalitat dispuso de 1.250,3 millones de euros procedentes de dos préstamos extraordinarios destinados a actuaciones relacionadas con la catástrofe, además de 195,2 millones en transferencias, fundamentalmente de fondos europeos. La Sindicatura advierte que las consecuencias económicas de los desastres naturales seguirán generando incertidumbre durante años. El organismo recuerda tanto la dana del 29 de octubre de 2024 como los episodios registrados los días 18 y 19 de octubre de 2026, y señala que ha incorporado a sus planes anuales distintos trabajos de auditoría para fiscalizar las actuaciones relacionadas con estas emergencias.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Tribunal de Hong Kong autoriza 11 ativistas a recorrer de penas",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3104668/tribunal-de-hong-kong-autoriza-11-ativistas-a-recorrer-de-penas#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-24T04:02+00:00",
+   "vista": "2026-12-24T04:05+00:00",
+   "resumen": "",
+   "texto": "O mais alto tribunal de Hong Kong autorizou hoje 11 ativistas pró-democracia a recorrerem das condenações por subversão na região administrativa especial chinesa, com uma audiência marcada para 07 de abril de 2027. \"O comité de recurso concedeu autorização para recorrer relativamente a quatro das cinco questões apresentadas, considerando que levantam questões jurídicas razoavelmente defensáveis e de grande importância geral\", refere o acórdão, redigido pelo juiz lusodescendente Roberto Ribeiro. Os 11 ativistas fazem parte de um grupo de 45 pessoas consideradas culpadas de conspiração para cometer subversão e condenadas a penas de prisão em 2024, ao abrigo da Lei de Segurança Nacional imposta por Pequim. O processo, conhecido como \"Hong Kong 47\", devido ao número de arguidos, foi o maior julgamento por crimes contra a segurança nacional realizado até à data no território. Dois dos 47 arguidos foram absolvidos. O caso teve origem na organização de eleições primárias não oficiais da oposição, em 2020, destinadas a aumentar as possibilidades de o campo pró-democracia conquistar uma maioria parlamentar nas legislativas desse ano. Os ativistas pretendiam utilizar a maioria no Conselho Legislativo para ameaçar vetar os orçamentos do Governo, de forma a pressionar as autoridades a satisfazerem reivindicações políticas, incluindo a introdução do sufrágio universal, e forçar a demissão de Carrie Lam Cheng Yuet-ngor, então chefe do Governo de Hong Kong. Entre as questões jurídicas que o Tribunal de Última Instância aceitou analisar estão a interpretação do conceito de \"meios ilícitos\" previsto na Lei de Segurança Nacional e a determinação de se o plano dos ativistas constituía efetivamente uma tentativa de subversão do poder do Estado por meios ilícitos. Os ativistas foram condenados a penas entre quatro anos e dois meses e dez anos de prisão. Em setembro, 22 arguidos do mesmo processo foram libertados depois de terem cumprido as respetivas penas de prisão. O pedido para contestar as condenações foi analisado pelo Tribunal de Última Instância, num coletivo de três juízes, incluindo Roberto Ribeiro. Entre os 11 ativistas autorizados a recorrer encontram-se os antigos deputados Leung Kwok-hung, Helena Wong, Lam Cheuk-ting e Raymond Chan, a antiga jornalista Gwyneth Ho, o cidadão australiano Gordon Ng, Clarisse Yeung, Owen Chow, Winnie Yu, Cheng Tat-hung e Kalvin Ho. O antigo líder estudantil Joshua Wong, que acaba de completar 30 anos, também fazia parte dos ativistas condenados neste processo, estando previsto que a sua pena de quatro anos e oito meses terminasse em janeiro próximo. No entanto, não deverá ser libertado antes do final de 2036, devido a uma condenação, em novembro, a mais dez anos de prisão por conluio com países estrangeiros, na sequência de um novo julgamento ao abrigo da Lei de Segurança Nacional. Joshua Wong recorreu desta decisão no início do mês. Leia Também: Joshua Wong recorre de condenação a 10 anos por segurança nacional",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Polícia de Singapura abate homem após perseguição com 21 feridos",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3104666/policia-de-singapura-abate-homem-apos-perseguicao-com-21-feridos#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-24T03:49+00:00",
+   "vista": "2026-12-24T04:05+00:00",
+   "resumen": "",
+   "texto": "A polícia de Singapura abateu um motorista que conduziu um autocarro vazio, pertencente à empresa para a qual trabalhava, contra vários veículos em autoestradas da cidade-Estado, provocando 21 feridos e danos em 45 veículos. O homem de 40 anos, que, segundo a polícia, tinha antecedentes de perturbações mentais, morreu hoje no hospital, na sequência dos ferimentos provocados pelos disparos, após o incidente ocorrido na noite de quarta-feira. \"Neste momento, nada indica que este incidente esteja relacionado com um ato terrorista\", afirmou a polícia numa publicação na rede social Facebook, na madrugada de hoje. Segundo as autoridades, o homem apresentava sinais de um \"estado mental alterado\" e representava uma grave ameaça à segurança pública. O incidente desencadeou uma perseguição policial de duas horas pela cidade-Estado, conhecida pelas suas leis rigorosas e pelo elevado nível de segurança pública. Os 21 feridos foram transportados para o hospital com lesões que não colocavam as suas vidas em perigo, indicou a polícia. O ministro da Segurança Nacional de Singapura, K. Shanmugam, defendeu a intervenção policial, afirmando que foi necessária para evitar mais vítimas. \"Disse à polícia que a segurança pública está acima de tudo (...) e que, se alguém ameaçar a segurança pública, a polícia deve recorrer à força letal quando tal for necessário e justificado pela lei\", declarou o governante, no Facebook. O motorista foi \"intimado a parar repetidamente, mas ignorou os avisos\", o que levou a polícia a abrir fogo, acrescentou Shanmugam. Leia Também: Motorista morto em Londres \"não era o alvo\". Polícia oferece recompensa",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Taiwan não vê \"qualquer sinal de abrandamento\" da pressão militar chinesa",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3104664/taiwan-nao-ve-qualquer-sinal-de-abrandamento-da-pressao-militar-chinesa#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-24T03:39+00:00",
+   "vista": "2026-12-24T04:05+00:00",
+   "resumen": "",
+   "texto": "A pressão militar da China sobre Taiwan \"sempre existiu\" e não se registou \"qualquer sinal de abrandamento\" das atividades do Exército chinês em torno da ilha, afirmou hoje o ministro da Defesa taiwanês, Wellington Koo. O Ministério da Defesa Nacional de Taiwan anunciou na quarta-feira que aeronaves e navios de guerra chineses realizaram uma \"patrulha conjunta de preparação para o combate\" nas imediações do território autónomo, a segunda operação deste tipo em apenas dois dias, algo pouco frequente. Segundo o ministério, Pequim efetuou mais de três dezenas de missões aéreas durante as duas patrulhas, recorrendo a caças, aviões de reconhecimento eletrónico e de alerta precoce e aeronaves não tripuladas. Em declarações citadas pela agência de notícias taiwanesa CNA, Koo recordou que já se realizaram no passado missões deste tipo com apenas um dia de intervalo ou mesmo duas no mesmo dia. Segundo o ministro, isto demonstra que \"o assédio e as incursões da China contra Taiwan na 'zona cinzenta', bem como a intimidação militar, sempre existiram, sem que se observe qualquer sinal de abrandamento\". \"O Ministério da Defesa continuará a recorrer de forma coordenada e contínua aos meios de recolha de informações, vigilância e reconhecimento para monitorizar a situação nos espaços marítimo e aéreo e responderá de forma adequada para garantir a segurança nacional\", afirmou. As declarações surgem num ano marcado por uma forte redução das atividades aéreas de Pequim nas imediações de Taiwan: o Ministério da Defesa Nacional registou, nos primeiros 11 meses de 2026, pouco mais de 2.500 aeronaves chinesas, cerca de metade das detetadas no período homólogo do ano anterior. Em contrapartida, a China intensificou significativamente, desde junho, a presença naval nas águas ao largo da costa oriental de Taiwan, uma zona por onde passam rotas essenciais para o comércio mundial. Esta zona constituiria também, segundo analistas de defesa, a via pela qual países como os Estados Unidos e o Japão poderiam prestar auxílio a Taiwan em caso de agressão militar ou bloqueio por parte da China. As autoridades de Pequim consideram Taiwan uma \"parte inalienável\" do território chinês e não excluem o recurso à força para assumir o controlo da ilha, uma posição rejeitada pelo Governo de Taipé, que defende que apenas os 23 milhões de habitantes do território têm o direito de decidir o seu futuro político. Leia Também: Taiwan deteta aumento da atividade militar chinesa a uma semana da APEC",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Pelo menos 25 mineiros resgatados de inundação na Bolívia, diz ministro",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3104662/pelo-menos-25-mineiros-resgatados-de-inundacao-na-bolivia-diz-ministro#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-24T03:19+00:00",
+   "vista": "2026-12-24T04:05+00:00",
+   "resumen": "",
+   "texto": "O exército resgatou pelo menos 25 trabalhadores de uma mina de ouro em Mapiri, no leste da Bolívia, onde estavam presos após uma inundação repentina provocada por chuvas torrenciais, informou o ministro da Defesa. \"Estamos a falar de 25 a 26\" pessoas resgatadas, indicou Ernesto Justiniano. na quarta-feira, num balanço provisório que não regista qualquer morte. O Presidente do país, Rodrigo Paz, afirmou, pouco antes do resgate, que um dos mineiros estava em estado \"delicado\", pelo que as autoridades estavam \"muito atentas à sua situação\". Após o resgate, o chefe de Estado confirmou e lamentou o falecimento de um dos trabalhadores, detalhando que \"as equipas continuam a trabalhar para recuperar o seu corpo e entregá-lo aos seus entes queridos\". Além disso, destacou o \"grande trabalho (...) dos mergulhadores da Marinha, da Polícia Boliviana e de toda a equipa governamental sob a coordenação do ministro da Defesa\", e fez questão de prestar \"um reconhecimento especial ao comandante-chefe das Forças Armadas, vice-almirante Ernesto Alfaro, que desceu pessoalmente para participar no resgate dos mineiros\". Na terça-feira, o Governo tinha informado que 35 mineiros estavam presos na mina, localizada a cerca de 300 quilómetros da capital, La Paz, após inundações repentinas associadas ao fenómeno climático El Niño que causaram pelo menos seis mortos e mais de 450 famílias afetadas. O vice-ministro da Proteção Civil, Roberto Rivero, afirmou que desde 14 de dezembro que o Governo, a Unidade Militar de Emergências e as Forças Armadas têm estado a trabalhar para \"transmitir as primeiras ordens e os primeiros movimentos\", embora tenha lamentado que tem sido difícil aceder a todas as áreas afetadas devido às suas \"características geográficas\". O governador de La Paz, Luis Revilla, declarou ao jornal 'El Deber' que duas pessoas morreram e outra foi dada como desaparecida na comunidade de Joya, no município de Sorata, após inundações que destruíram pontes, danificaram habitações e deixaram comunidades isoladas. No vizinho Paraguai, o Presidente Pedro Alliana decretou na quarta-feira o estado de \"catástrofe climática\" devido a inundações e tempestades, ligadas ao fenómeno El Niño, que fizeram 24 mortos e afetaram pelo menos 160 mil pessoas nas últimas semanas. Em outro país vizinho, o Peru, o Governo também anunciou na quarta-feira a morte de pelo menos 54 pessoas, com mais de 60 ainda desaparecidas, devido a uma nova enxurrada de lama que soterrou vários veículos numa estrada dos Andes, no sudeste do Peru, cinco dias depois de uma primeira enxurrada ter soterrado dezenas de casas na cidade de Huancavelica, mais a oeste, causando 25 mortes. Já no Equador o número de mortos devido às fortes chuvas associadas ao fenómeno de El Niño já ascende a 88, segundo informou na terça-feira a Secretaria Nacional de Gestão de Riscos, que contabiliza os efeitos do evento climático desde 29 de agosto, quando foi declarada a alerta vermelha no país. Leia Também: Pelo menos seis mortos e 35 mineiros presos em inundações na Bolívia",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Senegal investiga após líder da oposição mencionar oferta de dinheiro",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3104660/senegal-investiga-apos-lider-da-oposicao-mencionar-oferta-de-dinheiro#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-24T03:17+00:00",
+   "vista": "2026-12-24T04:05+00:00",
+   "resumen": "",
+   "texto": "O organismo de combate à corrupção no Senegal (Ofnac) abriu uma investigação depois do presidente do parlamento e líder da oposição, Ousmane Sonko, ter mencionado uma oferta de dinheiro quando era primeiro-ministro. O Ofnac informou, num comunicado enviado à agência France-Presse (AFP) na quarta-feira, que \"tomou a iniciativa de abrir dois inquéritos\" sobre dois casos distintos. \"O primeiro refere-se aos factos noticiados publicamente na terça-feira, 22 de dezembro de 2026, pelo presidente da Assembleia Nacional, relativos a uma oferta de dinheiro que lhe terá sido feita quando exercia as funções de primeiro-ministro\", refere o comunicado. O segundo caso está relacionado com um relatório recente sobre as indústrias extrativas no Senegal. Na terça-feira, Sonko disse ter recebido \"inúmeras propostas indecentes\", ao longo das suas diversas funções públicas. Sonko foi nomeado primeiro-ministro pelo Presidente Bassirou Diomaye Faye após a eleição deste último, em abril de 2024, mas foi demitido em maio, na sequência de divergências. Posteriormente, passou a integrar a Assembleia Nacional. \"Alguém contactou-me duas vezes na sede do Governo para me oferecer 200 milhões [de francos CFA, cerca de 308 mil euros] por mês, caso eu aceitasse aprovar uma lei\", relatou Sonko à imprensa na terça-feira, sem fornecer mais pormenores. \"O senhor é um político. Está a preparar-se para as eleições\", terá dito essa pessoa, segundo o relato feito pelo líder dos deputados senegaleses. Sonko denunciou \"lobbies que exercem pressões\" no país, após o acordo assinado entre o Senegal e o Fundo Monetário Internacional (FMI), e jurou sobre o Alcorão, o livro sagrado da religião islâmica, para confirmar a veracidade das declarações. Ao \"tomar nota\" da investigação da Ofnac, Sonko ironizou nas redes sociais sobre \"a extrema rapidez com que este organismo tomou a iniciativa de agir\". Isto \"prova que todo o sistema estava à espreita de um caso para instrumentalizar. Mas quero tranquilizar os meus compatriotas: esta manobra de desvio é uma investigação natimorta\", acrescentou. O líder do partido Patriotas Africanos pela Solidariedade, Trabalho, Ética e Fraternidade, que detém a maioria na Assembleia Nacional, com 130 dos 165 deputados, acusou o Governo de uma estratégia \"para desviar a atenção dos verdadeiros debates que preocupam os senegaleses\" e pediu que o foco seja colocado \"no programa do FMI e, sobretudo, nas suas condições\". O FMI anunciou na segunda-feira a aprovação final de uma ajuda de dois mil milhões de dólares (1,85 mil milhões de euros) para o Senegal, um passo há muito aguardado no país africano altamente endividado. Segundo o comunicado do FMI, a instituição \"aprovou um novo acordo de 36 meses no âmbito da Linha de Crédito Estendida para o Senegal\", abrindo assim caminho para \"o desembolso imediato de aproximadamente 365,6 milhões de dólares (341,32 milhões de euros) para financiar o orçamento\". Esta libertação ocorre uma semana após a promulgação, pelo Presidente senegalês do orçamento para 2027, um tema altamente controverso, mas necessário para a aprovação do FMI. O plano de ajuda foi, no entanto, criticado por uma parte da classe política senegalesa, nomeadamente por Ousmane Sonko. Este mostrou-se hostil à reestruturação da dívida exigida pelo FMI, que, no passado, qualificou de \"vergonha\" e suscetível de comprometer a soberania do Senegal. Na terça-feira, Bassirou Diomaye Faye saudou a aprovação da ajuda pelo FMI, apesar do bloqueio da maioria parlamentar, liderada por Ousmane Sonko, que tem vindo a rejeitar na Assembleia Nacional, desde o final de outubro, todos os textos sobre as finanças públicas apresentados pelo Governo. Leia Também: Presidente do Senegal promulga orçamento de 2027 crucial para ajuda do FMI",
    "texto_estado": "rss"
   }
  ]
