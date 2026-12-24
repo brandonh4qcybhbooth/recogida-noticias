@@ -6983,6 +6983,322 @@
     }
    },
    "noticias_nuevas": 30
+  },
+  {
+   "hora": "2026-12-24T22:17+00:00",
+   "por_fuente": {
+    "Politico Europe": 0,
+    "Europa Press": 0,
+    "Diário de Notícias": 0,
+    "Renascença": 0,
+    "BBC": 5,
+    "Al Jazeera": 1,
+    "DW": 1,
+    "NPR": 1,
+    "Euronews": 0,
+    "France 24": 1,
+    "EUobserver": 0,
+    "RTVE": 0,
+    "elDiario.es": 0,
+    "20minutos": 0,
+    "El Confidencial": 0,
+    "The Objective": 1,
+    "RTP": 3,
+    "SIC Notícias": 1,
+    "CNN Portugal": 4,
+    "Notícias ao Minuto": 2,
+    "Canarias Ahora": 0,
+    "RTVC": 0,
+    "Diario de Avisos": 0,
+    "Canarias7": 0,
+    "La Provincia": 0,
+    "El Día": 0,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "Politico Europe",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/feed/"
+    },
+    {
+     "fuente": "Europa Press",
+     "error": "HTTPError: 403 Client Error: Forbidden!!! for url: https://www.europapress.es/rss/rss.aspx"
+    },
+    {
+     "fuente": "Diário de Notícias",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.dn.pt/"
+    },
+    {
+     "fuente": "Renascença",
+     "error": "ReadTimeout: HTTPSConnectionPool(host='rr.pt', port=443): Read timed out. (read timeout=30)"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 25,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T21:22+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T21:29+00:00"
+    },
+    "DW": {
+     "leidas": 130,
+     "repetidas": 30,
+     "antiguas": 99,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T21:31+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 9,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T21:27+00:00"
+    },
+    "Euronews": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T18:27+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 23,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T21:29+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 15,
+     "antiguas": 5,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T06:00+00:00"
+    },
+    "RTVE": {
+     "leidas": 58,
+     "repetidas": 40,
+     "antiguas": 15,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 99,
+     "repetidas": 90,
+     "antiguas": 9,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T20:13+00:00"
+    },
+    "20minutos": {
+     "leidas": 198,
+     "repetidas": 175,
+     "antiguas": 22,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T21:00+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 15,
+     "repetidas": 9,
+     "antiguas": 6,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T16:55+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 19,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T21:28+00:00"
+    },
+    "RTP": {
+     "leidas": 50,
+     "repetidas": 25,
+     "antiguas": 0,
+     "descartadas": 22,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T22:04+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 9,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T21:21+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 46,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T22:09+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 698,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T22:00+00:00"
+    },
+    "Canarias Ahora": {
+     "leidas": 94,
+     "repetidas": 68,
+     "antiguas": 26,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T15:24+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 45,
+     "antiguas": 5,
+     "descartadas": 0,
+     "no_noticias": 10,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Diario de Avisos": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T20:17+00:00"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 97,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T19:15+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T20:33+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T20:33+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 56,
+     "repetidas": 22,
+     "antiguas": 34,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 51,
+     "repetidas": 21,
+     "antiguas": 29,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 0,
+     "antiguas": 20,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T18:21+00:00"
+    }
+   },
+   "noticias_nuevas": 20
   }
  ],
  "noticias": [
@@ -24109,6 +24425,246 @@
    "resumen": "",
    "texto": null,
    "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+   "enlace": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-24T20:56+00:00",
+   "vista": "2026-12-24T22:17+00:00",
+   "resumen": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+   "texto": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins\n- Published\nIt's the morning of Christmas Eve, hours after the start of a two-day ceasefire between Russia and Ukraine.\nIn a cramped but tidy underground bunker in the forest outside the north-eastern Ukrainian city of Sumy, soldiers of the country's 68th Airmobile Brigade are hunched over computers and scanning wall-mounted screens for any ceasefire violations.\nTheir Russian opponents are moving around in the so-called \"kill zone\" - 25-30km (16-19 miles) of contested ground where troops spend up to months living in small pits known as foxholes, in constant danger of being hunted down by drones.\nAny move towards Ukrainian positions may be interpreted as hostile and a breach of the ceasefire.\nMajor Roman Farat, the 25-year-old battalion commander, says he won't hesitate to act if he feels the Russians are preparing to attack.\nBut for now, all is quiet in his snowbound sector of the front line.\n\"It's silent,\" he tells me. \"At the moment, the enemy is not carrying out any activity on our positions. We haven't observed any significant movement either.\"\nThe first of three short US-brokered truces until 7 January - the date of Orthodox Christmas - took effect at 23:00 on Wednesday (21:00 GMT). So far it has largely held, although both sides have accused each other of violations.\nUkrainian and several European leaders have called for the ceasefires to be extended into a \"full and continuous\" truce between the Christmases.\nShortly before this one started, Russia launched more than 80 missiles and 200 drones, killing a 58-year-old woman in Dnipro and setting the Kyiv offices of the International Committee of the Red Cross (ICRC) on fire.\nNear Sumy, too, the forest was echoing to the sound of bombardment in recent days as Russian troops, some using snowmobiles, attempted to infiltrate through Ukrainian lines.\nThis is no moment to relax.\n\"We remain on constant combat alert here,\" Maj Farat says. \"We carry out continuous surveillance and report any enemy build-up.\"\nAs he speaks, surveillance drones fly along tree lines and open fields, checking for movement.\nThe feed from one briefly zooms into a muddy pit where Russian soldiers are thought to be hiding.\nIn the absence of a ceasefire, anyone rash enough to show himself for more than a few minutes runs the risk of being killed from above.\nMaj Farat smiles at the mention of US President Donald Trump's bold prediction on Truth Social that \"today marks an important step toward PEACE.\"\n\"I am more than convinced that the fighting will continue,\" he says. \"We have no reason to trust the enemy.\"\nFor troops fighting in this brutal, precarious environment, the pause brings relief, Maj Farat says; a chance to evacuate the wounded, recover dead bodies, send ammunition forward and, crucially, rotate soldiers in and out of the kill zone.\nIn another screen in the bunker, the camera moves along a rutted forest track: an unmanned vehicle, tasked with delivering supplies.\n\"It's a useful period,\" Maj Farat says. \"For both sides.\"\nEarlier in the day, Russia and Ukraine swapped soldiers' bodies at a Belarusian border crossing. Kyiv's prisoner-of-war agency said 251 presumed Ukrainian soldiers were returned to Ukraine, while Belarusian state media reported Russia receiving 22 bodies.\nAway from the front line, in Sumy's city centre, there are glimmers of a Christmas spirit.\nAlthough chilly rain, rather than Russian bombs, is keeping people off the street, we find a repurposed ground drone decked out with Christmas lights dispensing pots of kutia – a syrupy, ceremonial grain pudding – to anyone willing to sing a carol.\nThe city's main Christmas tree is decorated but not illuminated. Nearby, a small forest of flags and pictures, surrounded by piles of dirty, melting snow, commemorates some of the city's many fallen soldiers.\nWe drive down main streets draped in netting, which offers a measure of protection against Russian drones, past houses scarred by almost five years of bombardment.\nAt a cottage where windows broken by a nearby explosion in the summer remain boarded up, Yana Lypchenko and her 13-year-old son, Andriy, show me the drone detector they carry when moving around Sumy. Since attacks on the city intensified more than a year ago, the detector, which sends out a warning signal when a drone is less than 4km (2.5 miles) away, has become a vital piece of equipment.\nThere's a Christmas tree by the window, a stack of presents waiting underneath. Andriy is getting a new laptop.\nBut there's little joy this year. Yana's husband, a soldier, died of his injuries back in January.\nAnd the ceasefire just makes Yana nervous.\n\"The silence frightens us,\" she says. \"We're already afraid of the quiet because we understand that after a lull there will be very heavy shelling.\"\nFor those willing to brave the elements on this first evening of the ceasefire, a Christmas concert of traditional Ukrainian music is held in Sumy's Philharmonic Theatre.\nOrganisers said it would have gone ahead, with or without the truce.\n\"You can't postpone Christmas,\" one of the organisers told us.\nThere are no sirens or explosions tonight. Just for a while, Sumy seems at peace.\nRelated topics\n  - Published5 hours ago\n  - Published9 hours ago",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Christmas Eve storms bring flight chaos and flood warnings to US",
+   "enlace": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-24T21:22+00:00",
+   "vista": "2026-12-24T22:17+00:00",
+   "resumen": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+   "texto": "Christmas Eve storms bring flight chaos and flood warnings to US\n- Published\nWinter storms across the US are wreaking havoc on holiday travel as thousands of travellers face delays, cancellations, and ground stops due to inclement weather.\nOver 570 flights within, into, or out of the US were cancelled on Thursday and over 4,800 were delayed, according to the aviation tracking service FlightAware.\nSome of the busiest airports on the East Coast, including John F Kennedy International Airport (JFK) in New York and Newark Liberty International (EWR) in New Jersey, had ground stops due to high winds.\nThe National Weather Service (NWS) also issued flood advisories for parts of the eastern US, and drivers faced flooded streets in parts of Connecticut on Thursday afternoon.\nThe NWS issued a flash flood warning for southwestern Connecticut, as well as coastal parts of the state.\nAbout 250,000 customers across the US had lost power as of 15:00 EST (20:00 GMT), according to Poweroutage.us. More than 44,000 customers in Connecticut were experiencing outages along with 35,000 in New York state.\nThe East Coast endured wet and dreary weather through most of Christmas Eve. New York City's Howard Beach neighourhood, a waterfront neighbourhood in the borough of Queens, saw flooding.\nHigh winds also downed trees in Queens and the borough of Staten Island.\n\"If you live in a basement apartment, move to a higher floor ahead of heavy rain and flooding,\" the New York City Emergency Management Department wrote on X.\nNew Yorkers – and the tourists who visit the city for what is usually a picturesque Christmas – endured gusty wind and relentlessly grey skies for most of the day.\nBut the weather's biggest impact was on travel, as Americans travelled home ahead of Christmas Day on Friday.\nA Delta Air Lines plane carrying 190 passengers slid off an icy taxiway at Minneapolis-St Paul Airport, which has seen snow and blizzard conditions this week. Authorities reported no injuries.\nJohn Welbes, a spokesperson for the airport, told the BBC that police and firefighters responded to the incident and passengers were escorted back to the terminal in buses.\n\"The airport and Delta are assessing the removal of the plane and towing it,\" he said.\n\"We have been open and taking flights through the snowfall,\" he says. \"The airport was operating when this happened, it has continued to operate since the incident took place.\"\nWarnings extended north into Canada, which was bracing for heavy snow in parts of the country.\nEnvironment Canada issued an \"orange\" level winter storm warning for multiple locations within the provinces of Ontario, British Columbia, Manitoba, New Brunswick, Newfoundland and Labrador, Nunavut and Quebec.\n\"Orange\" level alerts indicate severe weather that is likely to cause damage or destruction.\nEnvironment Canada forecast \"persistent blizzard conditions\" for Churchill, Manitoba, with the potential for up to 4in (10cm) of snowfall and \"near-zero visibility.\"\nThere were also warnings of coastal flooding along the BC coast, including in Vancouver, and on the east coast in Nova Scotia.\nToronto, Ontario, experienced strong winds, with gusts of up to 90km/h in areas near the Great Lakes.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+   "enlace": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-24T19:16+00:00",
+   "vista": "2026-12-24T22:17+00:00",
+   "resumen": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+   "texto": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning\n- Published\nSome Canadians have reported trouble withdrawing funds this week after Ottawa told people to keep a \"modest\" amount of cash on hand in case a cyber-attack disrupted online banking.\nCanada's central bank has confirmed an increase in cash demand, while several banks are reassuring customers they can manage any demand fluctuations.\nA series of cyber-attacks and outages have raised concerns in recent weeks over the security of Canadians' financial assets.\nCanadian media outlets have reported that some people have been unable to withdraw the exact amounts they want from their banks, or were told there was not enough cash on hand.\nSome said they were turned away or told that there were not enough small notes available.\nThe Bank of Canada said in a statement to media that demand to withdraw cash has surged \"over and above regular holiday demand\", leading some branches to run short on physical cash.\nIt said it is working to meet the increased demand.\nThe Desjardins Group, a Canadian financial services cooperative, also told the BBC it has seen higher cash demand at certain locations.\nIn its statement, Desjardins likened keeping cash on hand to maintaining a food and water supply in case of a power outage, but said people should \"exercise caution\".\n\"We welcome the federal government's efforts to better prepare Canadians for emergencies, including potential cyber threats,\" Desjardins said, adding it is important to be cautious, as keeping large amounts of cash at home also carries risks, including theft.\n- Why Canada is asking citizens to keep cash on hand \n  - Published2 days ago\nThe Canadian Bankers Association, speaking on behalf of the industry, said that banks routinely forecast customer demand for cash and work to ensure branches and cash machines are adequately stocked, including during periods of higher demand.\n\"This is part of normal banking operations,\" a spokesperson said in a statement to the BBC.\n\"Canadians can be confident that banks have well-established processes in place to manage fluctuations in cash demand and are working to ensure customers continue to have access to cash,\" the spokesperson said.\nFour of Canada's six major banks - Scotiabank, Bank of Montreal, Royal Bank of Canada and Canadian Imperial Bank of Commerce (CIBC) - referred to the industry association's statement when contacted by the BBC.\nCash machine operators have also reported an increase in withdrawals.\nBill Eaton, president of RapidCash, a company that operates around 2,000 cash machines across Canada, told the BBC there has been \"a clear increase\".\n\"This is not a bank run and it is not a solvency issue,\" he said. \"It is a logistics issue.\n\"When millions of people decide at the same time to hold a few days of essential expenses in small bills, branches and ATMs that are stocked for normal demand run short of particular denominations first, especially $5, $10 and $20 bills, and deliveries take time to catch up, particularly in Christmas week.\"\n- We have never seen this many cyber-attacks. This is why they're happening \n  - Published6 days ago\nEconomist Don Drummond told the BBC on Thursday that bank branches and cash machines typically hold a set amount of cash and can sometimes run short.\n\"A small number of people at precise times found cash wasn't there,\" he said.\nLast week, the Canada Deposit Insurance Corporation (CDIC), a government Crown corporation that protects savings up to a set limit if a bank fails, warned that its insurance does not cover losses resulting from fraud, theft or a cyber-attack.\nThe uptick in cash withdrawals came after the statement, which also brought fresh attention to a checklist released this month by Ottawa to help households prepare for a natural disaster or an Artificial Intelligence-enabled digital outage.\nThat list included guidance on digital security and advice to keep some cash, food and water on hand for such events.\nThe CDIC statement heightened concerns among Canadians already worried about possible cyber-attacks. It later issued an apology for \"any confusion it caused\".\n\"Canadians' deposits are safe and CDIC is an important part of that protection. We protect eligible deposits should a member institution become unable to meet its financial obligations, including as a result of a cyberattack,\" it clarified.\nThe first CDIC statement was \"absolutely incompetent on their part\", Drummond said.\n\"They stated something that was true but gave absolutely no context for it.\"\nDrummond expects any cash shortages to be short-lived.\n\"And I suspect the government will clarify things and try to calm people,\" he said.\n[Cash machines] \"will be stuffed with a lot of cash they don't need for a little while\".",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+   "enlace": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-24T20:54+00:00",
+   "vista": "2026-12-24T22:17+00:00",
+   "resumen": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
+   "texto": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station\n- Published\nA Christmas Eve spacewalk meant to replace a faulty pump on the International Space Station (ISS) was derailed by a \"finicky\" connector, Nasa says.\nTwo astronauts floated outside the ISS for the urgent mission on Thursday but could not disconnect one of four ammonia lines on the failing coolant pump, despite using a variety of tools to dislodge it.\nFour hours into the spacewalk, flight controllers decided to delay the repair, opting to try again on Saturday during a previously scheduled second spacewalk.\nThe failed pump \"is in a good safe configuration\" for now, and the crew carried out \"get ahead\" work during the remainder of the walk, Nasa mission commentator Rob Navias said on a livestream.\nNasa astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk began the live-streamed space walk on Thursday to replace one of the space station's two external cooling loops, which help regulate temperatures on the orbiting lab, including dissipating heat generated by the lab's electronics.\nAstronaut Luke Delaney radioed them saying that \"all we want for Christmas is a new pump module\", but that \"we'll settle for removing a failed pump module\" instead, according to the BBC's US media partner CBS News.\nMenon and Kutryk floated out of the airlock during one of several planned spacewalks to remove the failed pump and install a 780lb (353kg) replacement, which is already aboard the complex.\nThe crew successfully removed two of four quick disconnect fluid lines from the failed pump module, which carry ammonia used to help cool space station systems, Nasa said in a blog post. The pump first showed issues on Monday.\nThe agency said that the crew \"ran into some difficulty with a stuck spool positioning device\" - a clamp needed to be removed prior to uninstalling the quick disconnect - during the six-hour and 20 minute spacewalk.\nThe crew did not attempt to remove the fourth quick disconnect, Nasa said.\nThis was the tenth spacewalk of the year and the 287th since ISS assembly began in 1998.\n  - Published7 hours ago\n  - Published7 December",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+   "enlace": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-24T19:53+00:00",
+   "vista": "2026-12-24T22:17+00:00",
+   "resumen": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.",
+   "texto": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians\nThe BBC has visited the city of Sumy as an uneasy calm settles over Ukraine on the first day of a two-day Christmas truce.\nNear the front line, in Sumy, BBC diplomatic correspondent Paul Adams met a family who will be spending their first Christmas without their husband and father Mykola, who was killed in the fighting earlier this year.\n\"The silence frightens us, we're already afraid of the quiet because we understand that after a lull there will be very heavy shelling,\" she said.\nThe leaders of Ukraine and Russia say the current 48-hour Christmas ceasefire appears to be holding despite reports of some violations.\nEuropean leaders joined Ukrainian President Volodymyr Zelensky on Thursday to call on the Kremlin to extend the current ceasefire.\nThe truce is due to end after Christmas Day, with another pause in fighting scheduled to begin ahead of New Year's Day. A third truce is also scheduled for the Orthodox Christmas on 6 January.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "The UN’s blue helmets: Who risks their lives to keep the peace?",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/24/the-uns-blue-helmets-who-risks-their-lives-to-keep-the-peace?traffic_source=rss",
+   "publicada": "2026-12-24T21:29+00:00",
+   "vista": "2026-12-24T22:17+00:00",
+   "resumen": "The top ten contributors to UN peacekeeping missions are all countries from the Global South.",
+   "texto": "The UN’s blue helmets: Who risks their lives to keep the peace?\nNewsFeed\nThe UN’s blue helmets: Who risks their lives to keep the peace?\nThe top ten contributors to UN peacekeeping missions are all countries from the Global South. Al Jazeera’s Ahmed Ghoneim explains who funds these missions and who bears the human cost.\nPublished On 24 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "DW",
+   "bloque": "Internacional / Europa",
+   "bloque_principal": "Internacional",
+   "titulo": "Storms spark US holiday travel chaos",
+   "enlace": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-all-1573-rdf",
+   "publicada": "2026-12-24T21:31+00:00",
+   "vista": "2026-12-24T22:17+00:00",
+   "resumen": "Thousands of flights have been delayed or grounded at one of the busiest times of the year for air travel.",
+   "texto": "Storms spark US holiday travel chaos\nDecember 24, 2026\nThousands of Christmas Eve flights were disrupted as heavy rain, winds and snow hit much of the United States on Thursday.\nThe delays and cancellations come as more than a hundred million Americans prepare to travel over the festive season.\nWhat do we know?\nThe flight-tracking app FlightAware said 563 flights were canceled nationwide, with more than 4,400 others experiencing delays, many of them due to severe weather.\nIn the Northeast, strong winds overnight Thursday caused flooding that grounded dozens of flights at Boston Logan, along with New York's LaGuardia, JFK and Newark airports.\nLaGuardia, the New York area's third-busiest airport, has seen more than a quarter of its flights canceled and delays to nearly 40% of scheduled services.\nFlights bound for Newark were delayed by an average of nearly four hours, while outgoing delays averaged 30 minutes, according to a Federal Aviation Administration (FAA) website.\nNew Jersey Governor Mikie Sherrill called on the public to delay travel plans, writing on X:\n\"The safest option this Christmas Eve is to stay off the roads during the storm. If you can wait until Christmas Day to travel, please do so.\"\nBlizzards to cause other airport delays\nBlizzard conditions were already causing disruption in the state of Iowa and parts of the upper Midwest, with snow falling at up to two inches (five cm) per hour in some places, the National Weather Service reported.\nFederal aviation officials warned of delays at major airports in the central and eastern parts of the country as conditions worsened.\nThe National Weather Service warned of more heavy snow, rain, flooding and strong winds across the Great Lakes and the East through Christmas, with a series of Pacific storms bringing heavy mountain snow to the West into next week.\nUS Transportation Secretary Sean Duffy has said US air travel would see its busiest holiday season in 20 years, with more than 305,000 flights scheduled between December 21 and 27.\nUS motoring association AAA estimated that 121 million Americans would travel at least 50 miles (80 kilometers) from their homes over the festive season.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "NPR",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
+   "enlace": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
+   "publicada": "2026-12-24T21:27+00:00",
+   "vista": "2026-12-24T22:17+00:00",
+   "resumen": "In Nairobi, holiday travel revolves around the organized chaos of Machakos Country Bus Station. There are no planes here, but the station is so busy that it is nicknamed the Machakos \"airport.\"",
+   "texto": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel\nNew York has Grand Central and London has King's Cross, but in Kenya's capital, holiday travel revolves around the organized chaos of Machakos Country Bus Station.\nThe station is so busy that people have nicknamed it the Machakos \"airport.\" But there are no planes here, just endless fleets of buses and minibuses.\nIn the days right before Christmas and New Year holidays, thousands head upcountry, and they take everything with them. I saw mattresses, sofas and live chickens on the roofs of buses, and two goats waiting on a rope.\nI took this photo two days before Christmas, as conductors on the roofs of two buses tied down one more load for the journey home.\nGetting a seat doesn't come cheap. One ticketing agent's message is simple: Pay up to 4,000 shillings, about $30, or forget about traveling. That's more than double the usual fare. For some, that's too much.\nThe station looked packed to me. But to Peter Otieno, an agent who has worked here for 20 years, this is a quiet Christmas, the slowest he has seen. He remembers years when people slept here overnight, waiting for a bus. The station also faces competition from newer and more organized bus lines that promise comfort, safety and reliability — usually at a higher fare.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "France 24",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Trump says weighing whether Cuba military action necessary",
+   "enlace": "https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary",
+   "publicada": "2026-12-24T21:29+00:00",
+   "vista": "2026-12-24T22:17+00:00",
+   "resumen": "US President Donald Trump said Thursday he would decide in the \"next couple of weeks\" whether launching military operations against Cuba was necessary, dampening expectations of a year-end intervention.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary"
+  },
+  {
+   "fuente": "The Objective",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Feijóo celebra el «reconfortante» discurso del Rey frente a las críticas de la izquierda",
+   "enlace": "https://theobjective.com/espana/politica/2026-12-24/feijoo-celebra-reconfortante-discurso-rey-criticas-izquierda/",
+   "publicada": "2026-12-24T21:28+00:00",
+   "vista": "2026-12-24T22:17+00:00",
+   "resumen": "El presidente del Partido Popular, Alberto Núñez Feijóo, ha respaldado este jueves el tradicional discurso de Navidad del rey Felipe VI, que ha calificado de «lúcido […]",
+   "texto": "El presidente del Partido Popular, Alberto Núñez Feijóo , ha respaldado este jueves el tradicional discurso de Navidad del rey Felipe VI , que ha calificado de «lúcido y reconfortante» . El líder de los populares ha destacado especialmente el llamamiento del monarca a la reconciliación entre los españoles, frente a las críticas que han expresado distintos dirigentes de la izquierda y el independentismo. Comparto el lúcido y reconfortante discurso de Felipe VI. Con memoria para las víctimas de Adamuz y Urda, los ceutíes y los afectados por los incendios. Con un diagnóstico certero de lo que preocupa al pueblo español, sobre todo a los jóvenes, en el deterioro de su bienestar.… — Alberto Núñez Feijóo (@NunezFeijoo) December 24, 2026 En un mensaje publicado en su cuenta de X, Feijóo ha valorado el recuerdo del jefe del Estado a las víctimas de los accidentes ferroviarios de Adamuz y Urda, a los ciudadanos de Ceuta y a los afectados por los incendios forestales. También ha destacado el «diagnóstico certero» del monarca sobre las preocupaciones de los españoles, especialmente de los jóvenes, ante el deterioro de su bienestar. El líder del PP ha subrayado, por encima de todo, el «alegato inapelable por la concordia que necesita recuperar la Nación». «Somos un gran equipo que se crece en las dificultades. Seamos parte de ese gran abrazo», ha concluido. El PP respalda el llamamiento a la concordia La nueva presidenta del Congreso de los Diputados, Cayetana Álvarez de Toledo , ha reivindicado «un nuevo abrazo español» en un mensaje publicado en su cuenta de X, que ha concluido con un expresivo «¡Viva el Rey!». Sus palabras llegan apenas un día después de asumir la presidencia de la Cámara Baja. Por un nuevo abrazo español. ¡Viva el Rey! pic.twitter.com/LwZUd2lXAh — Cayetana Álvarez de Toledo (@cayetanaAT) December 24, 2026 Precisamente, esa apelación a la cohesión es la que ha destacado la presidenta de la Comunidad de Madrid, Isabel Díaz Ayuso , quien ha compartido uno de los fragmentos del discurso dirigido a las nuevas generaciones: «Nos lo debemos y os lo debemos a los más jóvenes: no merecéis heredar un país enfadado y dividido, sino una España cohesionada, orgullosa de sus éxitos, consciente de sus capacidades y de su lugar en el mundo». «Nos lo debemos y os lo debemos a los más jóvenes: no merecéis heredar un país enfadado y dividido, sino una España cohesionada, orgullosa de sus éxitos, consciente de sus capacidades y de su lugar en el mundo» – S. M. el Rey pic.twitter.com/KxhmTUF0fU — Isabel Díaz Ayuso (@IdiazAyuso) December 24, 2026 En la misma línea se ha pronunciado el presidente de la Junta de Castilla y León, Alfonso Fernández Mañueco , quien ha defendido que España tiene motivos para afrontar este tiempo de cambio «con esperanza y confianza en la fortaleza de nuestra democracia y nuestro Estado de derecho». Las críticas de la izquierda y el independentismo La ministra de Igualdad en funciones, Ana Redondo , ha lamentado que el jefe del Estado no haya recordado a las mujeres asesinadas por violencia de género ni a las víctimas de la violencia machista, una cuestión que considera «un problema de convivencia de máxima relevancia». Lamento que en su discurso el Rey no haya recordado a las mujeres asesinadas por violencia de género ni a las que han sufrido la violencia machista lo que, sin duda, es un problema de convivencia de máxima relevancia. — Ana Redondo (@_anaredondo_) December 24, 2026 Más contundente se ha mostrado la portavoz del Frente Amplio, Ada Colau , quien ha recurrido al sarcasmo para valorar la intervención del monarca. «Mi enhorabuena a Spielberg por la dirección de hoy», ha escrito. La exalcaldesa de Barcelona ha asegurado que el «actor protagonista» ha estado «un poco forzado» y que el guion era «previsible», aunque ha reconocido que «ha estado entretenido». Asimismo, ha reivindicado la diversidad de España y ha asegurado que derrotarán «a la extrema derecha». Mi enhorabuena a Spielberg por la dirección de hoy. El actor protagonista un poco forzado y el guión previsible, pero ha estado entretenido. Diga lo que diga el rey, somos un país diverso y derrotaremos a la extrema derecha. Felices fiestas a todos — Ada Colau (@AdaColau) December 24, 2026 El portavoz de ERC en el Congreso, Gabriel Rufián , ha comparado el inicio de la intervención de Felipe VI con un anuncio inmobiliario: «El principio ya parece un vídeo de Idealista. Igual es que lo venden». El dirigente independentista también ha cuestionado la referencia del Rey a El abrazo , la emblemática obra de Juan Genovés, recordando su vinculación con la campaña por la amnistía de los presos políticos del franquismo. «No es la historia que te han contado», ha concluido. A todo esto 'El Abrazo' de Juan Genovés es una obra en recuerdo a los presos políticos encarcelados por el franquismo y el propio Genovés estuvo detenido por distribuirlo. Luego serviría de inspiración para recordar a los abogados asesinados en Atocha por el fascismo. No es… — Gabriel Rufián (@gabrielrufian) December 24, 2026 UGT celebra el contenido social del discurso El secretario general de UGT, Pepe Álvarez , se ha distanciado de las críticas al considerar que Felipe VI ha pronunciado un discurso «más necesario que nunca». Desde el respeto a las diferentes formas de entender el Estado, pienso que Felipe VI ha tenido un discurso más necesario que nunca, defendiendo el derecho a la vivienda, mostrando preocupación por el deterioro de los servicios públicos y la pérdida de poder adquisitivo de los… pic.twitter.com/6YYdGwZ1RR — Pepe Álvarez (@SG_UGT) December 24, 2026 El dirigente sindical ha destacado la defensa del derecho a la vivienda, la preocupación del monarca por el deterioro de los servicios públicos y la pérdida de poder adquisitivo de los trabajadores, así como sus referencias a la protección de los derechos de los inmigrantes.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "RTP",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Trump não vai vetar lei que restringe exportações de semicondutores",
+   "enlace": "https://www.rtp.pt/noticias/economia/trump-nao-vai-vetar-lei-que-restringe-exportacoes-de-semicondutores_n1787663",
+   "publicada": "2026-12-24T22:04+00:00",
+   "vista": "2026-12-24T22:17+00:00",
+   "resumen": "O Presidente norte-americano, Donald Trump, anunciou hoje que não vai vetar a legislação aprovada pelo Congresso para reforçar as restrições à exportação de semicondutores para Inteligência Artificial (IA), apesar das reservas que manifestou sobre o diploma.",
+   "texto": "Trump não vai vetar lei que restringe exportações de semicondutores\nO Presidente norte-americano, Donald Trump, anunciou hoje que não vai vetar a legislação aprovada pelo Congresso para reforçar as restrições à exportação de semicondutores para Inteligência Artificial (IA), apesar das reservas que manifestou sobre o diploma.\n\"Considero que é um projeto de lei que pode causar muitos problemas, mas vou promulgá-lo\", declarou Trump, numa entrevista telefónica à NBC News, acrescentando: \"Não vou exercer o meu direito de veto\".\nO Presidente republicano tinha deixado em aberto a possibilidade de vetar a legislação, limitando-se a responder \"vamos ver\", na terça-feira, quando questionado pela imprensa sobre o assunto, e na sequência da reação da China.\nEsta decisão surge num contexto de tensões comerciais entre as duas maiores economias mundiais, apesar da prorrogação da trégua comercial até 10 de julho de 2027, confirmada hoje por Washington e Pequim.\nA China advertiu também hoje que adotará \"contramedidas firmes\" caso os Estados Unidos avancem com a legislação, considerando que esta se afasta dos consensos alcançados entre os dois chefes de Estado e prejudica gravemente as relações bilaterais.\n\"Esperamos que os Estados Unidos avancem na mesma direção que a China (...) e preservem o desenvolvimento estável das relações económicas e comerciais\" entre os dois países, declarou o porta-voz do Ministério dos Negócios Estrangeiros chinês, Guo Jiakun, em conferência de imprensa.\nSegundo o responsável, a entrada em vigor do diploma \"prejudicará gravemente a ordem económica e comercial internacional\", afetará a estabilidade das cadeias mundiais de produção e abastecimento de semicondutores e comprometerá a cooperação internacional para o desenvolvimento da IA.\nA ameaça de Pequim já tinha sido avançada na sequência da aprovação da legislação pelo Congresso norte-americano, esta semana, com o Governo chinês a advertir que adotaria medidas de resposta caso Washington persistisse nesse caminho.\nEstabelecida pelos Presidentes Donald Trump e Xi Jinping em outubro de 2025, na cidade sul-coreana de Busan, a trégua comercial entre os dois países deveria terminar em 10 de janeiro de 2027. As equipas económicas dos dois países acordaram agora prolongá-la por mais seis meses, até 10 de julho.\nTrump atribuiu a prorrogação à \"sólida relação\" que mantém com Xi Jinping, com quem se reuniu quatro vezes este ano, em Pequim, Washington, Shenzhen e Miami. As autoridades chinesas confirmaram igualmente o prolongamento do entendimento.\nAs tensões em torno do acesso chinês aos semicondutores avançados norte-americanos têm marcado as relações entre os dois países, tendo Trump afirmado, na quarta-feira, que os Estados Unidos reservariam para si os processadores \"mais avançados\", mas continuariam a vender ao exterior os de \"nível inferior\".\nO Presidente norte-americano tem manifestado reservas quanto à restrição das exportações de semicondutores, na sequência do escândalo que envolve a empresa Nvidia e o seu presidente executivo, Jensen Huang.\nNuma mensagem enviada hoje ao Wall Street Journal, Trump voltou a criticar a legislação, afirmando que \"o mercado dos semicondutores está a entrar em colapso\" e que o diploma poderia desencadear \"uma guerra comercial em grande escala, e algo pior\".\nA legislação foi aprovada na segunda-feira na Câmara dos Representantes (câmara baixa do Congresso), com uma maioria quase unânime de votos de republicanos e democratas, depois de ter obtido uma ampla maioria no Senado (câmara alta) no dia anterior.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "RTP",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Trump diz que decide nas \"próximas semanas\" eventual intervenção militar em Cuba",
+   "enlace": "https://www.rtp.pt/noticias/mundo/trump-diz-que-decide-nas-proximas-semanas-eventual-intervencao-militar-em-cuba_n1787661",
+   "publicada": "2026-12-24T21:29+00:00",
+   "vista": "2026-12-24T22:17+00:00",
+   "resumen": "O Presidente dos Estados Unidos, Donald Trump, afirmou hoje que decidirá nas \"próximas semanas\" sobre a necessidade de uma intervenção militar em Cuba, num contexto de crescente tensão entre Washington e Havana.",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "RTP",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "21h Pr Marcelo volta à ginjinha do Barreiro e fala do OE",
+   "enlace": "https://www.rtp.pt/noticias/noticiario-antena1/21h-pr-marcelo-volta-a-ginjinha-do-barreiro-e-fala-do-oe_a1_1787675",
+   "publicada": "2026-12-24T21:20+00:00",
+   "vista": "2026-12-24T22:17+00:00",
+   "resumen": "",
+   "texto": null,
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "SIC Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Trump define prazo para decisão sobre (possível) intervenção militar em Cuba",
+   "enlace": "https://sicnoticias.pt/mundo/eua/2026-12-24-donald-trump-diz-que-decide-nas-proximas-semanas-sobre-eventual-intervencao-militar-em-cuba-94771fef",
+   "publicada": "2026-12-24T21:21+00:00",
+   "vista": "2026-12-24T22:17+00:00",
+   "resumen": "O Presidente dos Estados Unidos, Donald Trump, afirmou hoje que decidirá nas \"próximas semanas\" sobre a necessidade de uma intervenção militar em Cuba, num contexto de crescente tensão entre Washington e Havana.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: HTTP Forbidden for url: https://sicnoticias.pt/mundo/eua/2026-12-24-donald-trump-diz-que-decide-nas-proximas-semanas-sobre-eventual-"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Rei Felipe VI alerta para clima de confronto em Espanha e pede serenidade",
+   "enlace": "https://cnnportugal.iol.pt/rei-de-espanha/rei-felipe-vi/rei-felipe-vi-alerta-para-clima-de-confronto-em-espanha-e-pede-serenidade/20261224/6b2d98550cf294b9345ef20d",
+   "publicada": "2026-12-24T22:09+00:00",
+   "vista": "2026-12-24T22:17+00:00",
+   "resumen": "Monarca enviou mensagem &#xe0; popula&#xe7;&#xe3;o esta quinta-feira",
+   "texto": "Monarca enviou mensagem à população esta quinta-feira\nO Rei Felipe VI alertou esta quinta-feira, na tradicional mensagem de Natal, para um \"clima de confronto\" e pediu serenidade em Espanha, quando a direita vai assumir o poder no país previsivelmente com o apoio da extrema-direita.\nReferindo-se às eleições legislativas de 29 de novembro, ganhas pelo Partido Popular (PP, direita), o chefe de Estado espanhol pediu que \"o respeito e a concórdia prevaleçam nesta nova etapa\".\n\"Se banalizarmos o clima de confronto e de divisão, se o considerarmos inevitável ou próprio do nosso tempo, isso significa que, de uma forma ou de outra, falhamos enquanto sociedade\", destacou o monarca numa mensagem transmitida a partir do Palácio Real, em Madrid.\n\"Devemos isso a nós próprios e devemos isso aos mais jovens: vocês não merecem herdar um país enfurecido e dividido, mas sim uma Espanha unida\", afirmou.\nDepois de vencer umas eleições marcadas por uma profunda polarização entre dois blocos, o PP está a negociar o apoio indispensável do partido de extrema-direita Vox para formar um novo Governo, pondo fim a mais de oito nos de executivos liderados pelo socialista Pedro Sánchez.\nUma coligação entre o PP e o Vox irá marcar a entrada da extrema-direita no Governo espanhol pela primeira vez desde a restauração da democracia, há cerca de meio século.\nFelipe VI pediu ainda que o debate sobre a gestão da imigração, que preocupa muitos espanhóis, seja abordado com serenidade e lembrou que é necessário respeitar o quadro jurídico, mas também a dignidade dos imigrantes.\nA migração, tema quente da campanha eleitoral, foi um dos principais pontos de discórdia nas negociações entre o PP e o Vox.\nA extrema-direita defende o que chama de \"remigração\", que consiste em expulsar os migrantes em situação irregular e os estrangeiros que cometem crimes, independentemente da sua situação legal.\nPor seu lado, o PP entende que as expulsões em massa são incompatíveis com a legislação europeia.\nNo seu discurso, o Rei também mencionou as vítimas dos desastres ferroviários ocorridos este ano em Adamuz e Urda, que causaram no total 115 mortos, bem como as pessoas afetadas pela entrada massiva de migrantes em Ceuta, enclave espanhol situado no norte de África, em julho passado e pelos incêndios.\n\"Este sofrimento emocionou-nos a todos. E não esqueceremos a dor e a angústia de que fomos testemunhas\", acrescentou.\nA XVI legislatura espanhola arrancou na quarta-feira com a constituição do novo parlamento.\nSegue-se uma ronda de consultas do Rei Felipe VI com os partidos que elegeram deputados nas eleições de 29 de novembro e o convite formal do chefe de Estado ao presidente do PP, Alberto Núñez Feijóo, para se apresentar ao Congresso como candidato a primeiro-ministro.\nCaberá depois a Feijóo pedir ao parlamento o agendamento do debate e votação da sua investidura como primeiro-ministro, o que ainda não tem data.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Macau para lá das luzes: património, rivalidades e espaços escondidos",
+   "enlace": "https://cnnportugal.iol.pt/cnn-travel/macau/macau-para-la-das-luzes-patrimonio-rivalidades-e-espacos-escondidos/20261224/6b2926f20cf294b9345eea9c",
+   "publicada": "2026-12-24T22:00+00:00",
+   "vista": "2026-12-24T22:17+00:00",
+   "resumen": "A gastronomia macaense &#xe9; amplamente celebrada pelos historiadores da culin&#xe1;ria como uma das primeiras cozinhas de fus&#xe3;o do mundo - e conta tamb&#xe9;m com o reconhecimento da UNESCO",
+   "texto": "A gastronomia macaense é amplamente celebrada pelos historiadores da culinária como uma das primeiras cozinhas de fusão do mundo - e conta também com o reconhecimento da UNESCO\nPara quem nunca visitou Macau, a cidade evoca geralmente imagens de casinos cintilantes e enormes resorts construídos à imagem dos seus congéneres de Las Vegas.\nMas esta antiga colónia portuguesa no sul da China, situada no delta do Rio das Pérolas, mesmo do outro lado da água em relação a Hong Kong, é um dos destinos gastronómicos e culturais mais interessantes da região.\nE é também por isso que continuamos a regressar.\nMacau, uma Região Administrativa Especial (RAE) da China, é o tipo de lugar que se descobre a pé, seja percorrendo as ruelas históricas de fachadas em tons pastel da Vila da Taipa, seja explorando o Centro Histórico de Macau, classificado como Património Mundial pela UNESCO. Em ambos os casos, há restaurantes e cafés por toda a parte, onde os sabores portugueses e cantoneses se encontram.\nAo longo dos anos, a CNN Travel descobriu dezenas de experiências que celebram o passado da cidade, ao mesmo tempo que conheceu habitantes locais criativos que garantem que este destino vibrante mantém os olhos firmemente postos no futuro.\nRecuperar o passado\nAs atrações históricas de Macau sempre foram populares, com as Ruínas de São Paulo a surgirem como cenário em inúmeras fotografias de turistas.\nMas, durante décadas, as antigas estruturas industriais abandonadas de Macau viveram com o futuro incerto, perante o receio de que muitas fossem demolidas para dar lugar a projetos de requalificação urbana modernos.\nHoje, arquitetos e especialistas locais na preservação do património estão a dar uma segunda oportunidade a estes espaços. Através de obras de renovação cuidadosamente executadas, estas estruturas remanescentes - que incluem desde armazéns e fábricas a estaleiros navais e depósitos de gado — foram transformadas em polos culturais, galerias e estúdios de design.\nEntre as mais recentes intervenções de destaque encontram-se a antiga Fábrica de Panchões Iec Long, que alberga agora um parque de zonas húmidas e um museu; o mercado Kam Pek, um espaço de restauração distribuído por vários pisos; e o Tak Seng On, uma antiga casa de penhores que acolhe atualmente um museu dedicado à história desta atividade.\nDescubra a arquitetura: Como os edifícios antigos de Macau estão a ganhar novas vidas através da reutilização adaptativa\nCinco séculos de fusão\nA gastronomia macaense é amplamente celebrada pelos historiadores da culinária como uma das primeiras cozinhas de fusão do mundo - e conta também com o reconhecimento da UNESCO.\nTudo começou há quase 500 anos, quando os marinheiros portugueses navegavam pelas águas de África e da Ásia, recolhendo especiarias e outros ingredientes desconhecidos ao longo das suas viagens. Estes foram combinados com as técnicas tradicionais da cozinha cantonesa.\nO resultado é uma gastronomia aromática que pode ser apreciada em restaurantes por toda a cidade, alguns dos quais elevam os clássicos locais a novos patamares.\nEntre estes contam-se espaços relativamente recentes, como a Casa Maquista, expressão que significa \"casa macaense\" e que abriu portas em 2024. No interior de um edifício verde-menta, na Vila da Taipa, dois chefs nascidos em Portugal e radicados em Macau — que, por acaso, são irmãos - concretizaram a sua visão de um restaurante macaense contemporâneo. Os chefs, Pedro e Mauro Almeida, afirmam que não queriam competir com os muitos restaurantes da Taipa que servem pratos macaenses tradicionais há várias gerações.\n\"Na Casa Maquista, mantemos a essência dos nossos pratos muito fiel à tradição, mas inovamos nos bastidores\", disse recentemente o chef Pedro Almeida à CNN Travel. \"Aperfeiçoamos os métodos de confeção com maior precisão, melhores ingredientes e técnicas mais avançadas, sempre com um profundo respeito pelos sabores tradicionais, mas tornando, ao mesmo tempo, possível fazer os pedidos e desfrutar das refeições com tempos de serviço razoáveis à la carte\".\nE nenhuma peregrinação gastronómica estaria completa sem um pastel de nata. Inspirada no pastel de nata português, a versão macaense apresenta uma massa folhada estaladiça, ao estilo britânico, recheada com um creme de ovos caramelizado. (Há até quem tenha a ousadia de afirmar que é melhor do que o original.)\nAs duas pastelarias mais famosas de Macau, a Lord Stow’s e a Margaret’s Café e Nata, foram fundadas por Andrew Stow e Margaret Wong. O casal, que chegou a ser casado, foi pioneiro na criação do pastel de nata macaense, antes de um divórcio litigioso ter alegadamente levado à separação do negócio.\nMargaret abriu o seu próprio café, onde só se aceita pagamento em dinheiro, numa ruela, dando início a uma guerra entre pastelarias locais. Quem saiu a ganhar? Todos nós, que hoje temos a oportunidade de os provar.\nDesde então, a Lord Stow’s expandiu-se e conta agora com várias lojas, enquanto a Margaret’s Café e Nata continua a funcionar no seu espaço original, na península de Macau.\nO regresso de um marco histórico\nMacau está repleta de cadeias de hotéis e marcas conhecidas, mas a história do Hotel Central parece saída de um filme.\nSituado na San Ma Lo (Avenida de Almeida Ribeiro), perto do Largo do Senado, abriu portas em 1928 e rapidamente se tornou um dos locais de eleição da elite endinheirada. No entanto, à medida que a cidade se modernizava, o edifício entrou em decadência e acabou por ser abandonado.\nSimon Sio, um promotor imobiliário local, tinha uma ligação profundamente pessoal ao edifício. Quando era criança e crescia naquele bairro, foi expulso do átrio do grande hotel por ser considerado um incómodo. A sua reação? Como qualquer criança, jurou que um dia compraria o edifício. Ao contrário da maioria das crianças, acabou mesmo por concretizar esse desejo.\nEm 2016, concluiu um processo de aquisição que durou sete anos e tornou-se oficialmente o novo proprietário do hotel, dando início a um processo de renovação que se prolongou por vários anos, com o objetivo de o devolver ao esplendor original da década de 1920.\n\"Aquele gigante viu-me crescer, como se fosse um ancião, por isso tinha uma ligação emocional muito forte ao edifício\", disse Sio à CNN Travel em 2023. \"No seu auge, era o meu ídolo. À medida que fui crescendo, vê-lo degradar-se causava-me um profundo desconforto\".",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Eurodreams: esta é a chave desta quinta-feira",
+   "enlace": "https://cnnportugal.iol.pt/eurodreams/eurodreams-hoje/eurodreams-esta-e-a-chave-desta-quinta-feira/20261224/6b2d94290cf22114c912c4e7",
+   "publicada": "2026-12-24T21:53+00:00",
+   "vista": "2026-12-24T22:17+00:00",
+   "resumen": "Primeiro pr&#xe9;mio do jogo s&#xe3;o 20 mil euros por m&#xea;s pagos durante 30 anos",
+   "texto": "Primeiro prémio do jogo são 20 mil euros por mês pagos durante 30 anos\nA chave vencedora do Eurodreams desta quinta-feira é composta pelos números 1 - 12 - 13 - 23 - 32 - 40 e pelo Número de Sonho 1.\nO primeiro prémio do jogo são 20 mil euros por mês pagos durante 30 anos.\n(Nota: a presente notícia não dispensa a consulta do resultado no site da Santa Casa)",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Trump não vai vetar lei que restringe exportações de semicondutores",
+   "enlace": "https://cnnportugal.iol.pt/trump/semicondutores/trump-nao-vai-vetar-lei-que-restringe-exportacoes-de-semicondutores/20261224/6b2d8eae0cf29f111c0f8101",
+   "publicada": "2026-12-24T21:32+00:00",
+   "vista": "2026-12-24T22:17+00:00",
+   "resumen": "Donald Trump anunciou que n&#xe3;o vai vetar a legisla&#xe7;&#xe3;o aprovada pelo Congresso norte-americano que refor&#xe7;a as restri&#xe7;&#xf5;es &#xe0; exporta&#xe7;&#xe3;o de semicondutores para intelig&#xea;ncia artificial. A decis&#xe3;o surge num contexto de tens&#xf5;es comerciais entre os Estados Unidos e a China",
+   "texto": "Donald Trump anunciou que não vai vetar a legislação aprovada pelo Congresso norte-americano que reforça as restrições à exportação de semicondutores para inteligência artificial. A decisão surge num contexto de tensões comerciais entre os Estados Unidos e a China\nO Presidente norte-americano, Donald Trump, anunciou esta quinta-feira que não vai vetar a legislação aprovada pelo Congresso para reforçar as restrições à exportação de semicondutores para Inteligência Artificial (IA), apesar das reservas que manifestou sobre o diploma.\n\"Considero que é um projeto de lei que pode causar muitos problemas, mas vou promulgá-lo\", declarou Trump, numa entrevista telefónica à NBC News, acrescentando: \"Não vou exercer o meu direito de veto\".\nO Presidente republicano tinha deixado em aberto a possibilidade de vetar a legislação, limitando-se a responder \"vamos ver\", na terça-feira, quando questionado pela imprensa sobre o assunto, e na sequência da reação da China.\nEsta decisão surge num contexto de tensões comerciais entre as duas maiores economias mundiais, apesar da prorrogação da trégua comercial até 10 de julho de 2027, confirmada hoje por Washington e Pequim.\nA China advertiu também hoje que adotará \"contramedidas firmes\" caso os Estados Unidos avancem com a legislação, considerando que esta se afasta dos consensos alcançados entre os dois chefes de Estado e prejudica gravemente as relações bilaterais.\n\"Esperamos que os Estados Unidos avancem na mesma direção que a China (...) e preservem o desenvolvimento estável das relações económicas e comerciais\" entre os dois países, declarou o porta-voz do Ministério dos Negócios Estrangeiros chinês, Guo Jiakun, em conferência de imprensa.\nSegundo o responsável, a entrada em vigor do diploma \"prejudicará gravemente a ordem económica e comercial internacional\", afetará a estabilidade das cadeias mundiais de produção e abastecimento de semicondutores e comprometerá a cooperação internacional para o desenvolvimento da IA.\nA ameaça de Pequim já tinha sido avançada na sequência da aprovação da legislação pelo Congresso norte-americano, esta semana, com o Governo chinês a advertir que adotaria medidas de resposta caso Washington persistisse nesse caminho.\nEstabelecida pelos Presidentes Donald Trump e Xi Jinping em outubro de 2025, na cidade sul-coreana de Busan, a trégua comercial entre os dois países deveria terminar em 10 de janeiro de 2027. As equipas económicas dos dois países acordaram agora prolongá-la por mais seis meses, até 10 de julho.\nTrump atribuiu a prorrogação à \"sólida relação\" que mantém com Xi Jinping, com quem se reuniu quatro vezes este ano, em Pequim, Washington, Shenzhen e Miami. As autoridades chinesas confirmaram igualmente o prolongamento do entendimento.\nAs tensões em torno do acesso chinês aos semicondutores avançados norte-americanos têm marcado as relações entre os dois países, tendo Trump afirmado, na quarta-feira, que os Estados Unidos reservariam para si os processadores \"mais avançados\", mas continuariam a vender ao exterior os de \"nível inferior\".\nO Presidente norte-americano tem manifestado reservas quanto à restrição das exportações de semicondutores, na sequência do escândalo que envolve a empresa Nvidia e o seu presidente executivo, Jensen Huang.\nNuma mensagem enviada hoje ao Wall Street Journal, Trump voltou a criticar a legislação, afirmando que \"o mercado dos semicondutores está a entrar em colapso\" e que o diploma poderia desencadear \"uma guerra comercial em grande escala, e algo pior\".\nA legislação foi aprovada na segunda-feira na Câmara dos Representantes (câmara baixa do Congresso), com uma maioria quase unânime de votos de republicanos e democratas, depois de ter obtido uma ampla maioria no Senado (câmara alta) no dia anterior.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Natal. Será boa ideia deixar as luzes no exterior ligadas toda a noite?",
+   "enlace": "https://www.noticiasaominuto.com/lifestyle/3104823/natal-sera-boa-ideia-deixar-as-luzes-no-exterior-ligadas-toda-a-noite#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-24T22:00+00:00",
+   "vista": "2026-12-24T22:17+00:00",
+   "resumen": "",
+   "texto": "Nos últimos anos, tem sido cada vez mais comum várias famílias decorarem o exterior das casas com luzes de Natal. Seja nas varandas ou janelas, durante a noite vê-se por esta altura uma espécie de batalha de luzes em várias ruas. Será que é boa ideia deixá-las ligadas durante toda a noite? O website Southern Living tentou perceber se é seguro e recomendado deixar este tipo de luzes ligadas durante vários períodos de tempo. Segundo a The National Fire Protection Association, dos Estados Unidos, todos os anos são dezenas os incêndios que ocorrem devido a este tipo de luzes. Natal. Deve deixar as luzes do exterior ligadas toda a noite? Ao ficarem ligadas durante várias horas e períodos de dias, pode acabar por causar uma sobrecarga e sobreaquecimento à corrente elétrica. Referem que se ficarem acessas entre seis a oito horas não há grande problema. Contudo, deve sempre desligar antes de ir dormir ou se não estiver em casa. Leia Também: É seguro deixar as luzes de Natal ligadas toda a noite? Eis os riscos Por outro lado, apostar em luzes LED pode ajudar a reduzir os riscos. Ainda assim, o conselho é também desligar antes de dormir ou se não estiver em casa. Ao apagar as luzes, está também a fazer com que durem mais. E será boa ideia usar um temporizador? Existe quem opte por usar um temporizador. Será que é boa ideia? Não corre o mesmo tipo de riscos? De acordo com o Southern Living, o temporizador é uma forma de garantir que não ficam ligadas por um longo período de tempo. Ainda assim, deverá optar por um que seja mais adequado para a sua casa, como um que seja resistente à água e adequado para o exterior. Mais dicas paras luzes do exterior O website deixa ainda mais algumas dicas para conseguir usar as luzes do exterior em segurança. Em primeiro lugar, referem que o melhor é mesmo escolher umas luzes que sejam adequadas para o exterior, já que acabam por ter um revestimento diferente. Verifique também se existem luzes que precisem de ser trocadas ou se há fios que estejam mais gastos. Em vez de pregos, deve escolher outro tipo de solução para prender os cabos e fios de forma a que não se estraguem facilmente. Tem cães ou gatos em casa? Veterinária alerta para os perigos do Natal Dos chocolates à própria árvore de Natal, são vários os perigos que esta época pode ter para os animais. Teresa Rousseau, médica veterinária, revela, em entrevista ao Lifestyle ao Minuto, os riscos que cães e gatos podem enfrentar, também devido ao mau tempo no inverno. Adriano Guerreiro | 08:55 - 23/12/2026",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Felipe VI pede serenidade em Espanha e alerta para confronto",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3104890/felipe-vi-pede-serenidade-em-espanha-e-alerta-para-confronto#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-24T21:41+00:00",
+   "vista": "2026-12-24T22:17+00:00",
+   "resumen": "",
+   "texto": "O Rei Felipe VI alertou hoje, na tradicional mensagem de Natal, para um \"clima de confronto\" e pediu serenidade em Espanha, quando a direita vai assumir o poder no país previsivelmente com o apoio da extrema-direita. Referindo-se às eleições legislativas de 29 de novembro, ganhas pelo Partido Popular (PP, direita), o chefe de Estado espanhol pediu que \"o respeito e a concórdia prevaleçam nesta nova etapa\". \"Se banalizarmos o clima de confronto e de divisão, se o considerarmos inevitável ou próprio do nosso tempo, isso significa que, de uma forma ou de outra, falhamos enquanto sociedade\", destacou o monarca numa mensagem transmitida a partir do Palácio Real, em Madrid. \"Devemos isso a nós próprios e devemos isso aos mais jovens: vocês não merecem herdar um país enfurecido e dividido, mas sim uma Espanha unida\", afirmou. Depois de vencer umas eleições marcadas por uma profunda polarização entre dois blocos, o PP está a negociar o apoio indispensável do partido de extrema-direita Vox para formar um novo Governo, pondo fim a mais de oito nos de executivos liderados pelo socialista Pedro Sánchez. Uma coligação entre o PP e o Vox irá marcar a entrada da extrema-direita no Governo espanhol pela primeira vez desde a restauração da democracia, há cerca de meio século. Felipe VI pediu ainda que o debate sobre a gestão da imigração, que preocupa muitos espanhóis, seja abordado com serenidade e lembrou que é necessário respeitar o quadro jurídico, mas também a dignidade dos imigrantes. A migração, tema quente da campanha eleitoral, foi um dos principais pontos de discórdia nas negociações entre o PP e o Vox. A extrema-direita defende o que chama de \"remigração\", que consiste em expulsar os migrantes em situação irregular e os estrangeiros que cometem crimes, independentemente da sua situação legal. Por seu lado, o PP entende que as expulsões em massa são incompatíveis com a legislação europeia. No seu discurso, o Rei também mencionou as vítimas dos desastres ferroviários ocorridos este ano em Adamuz e Urda, que causaram no total 115 mortos, bem como as pessoas afetadas pela entrada massiva de migrantes em Ceuta, enclave espanhol situado no norte de África, em julho passado e pelos incêndios. \"Este sofrimento emocionou-nos a todos. E não esqueceremos a dor e a angústia de que fomos testemunhas\", acrescentou. A XVI legislatura espanhola arrancou na quarta-feira com a constituição do novo parlamento. Segue-se uma ronda de consultas do Rei Felipe VI com os partidos que elegeram deputados nas eleições de 29 de novembro e o convite formal do chefe de Estado ao presidente do PP, Alberto Núñez Feijóo, para se apresentar ao Congresso como candidato a primeiro-ministro. Caberá depois a Feijóo pedir ao parlamento o agendamento do debate e votação da sua investidura como primeiro-ministro, o que ainda não tem data. Leia Também: Espanha: Legislatura arranca dia 23, mas novo governo não tem data",
+   "texto_estado": "rss"
   }
  ]
 }
