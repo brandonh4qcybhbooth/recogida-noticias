@@ -1,0 +1,996 @@
+{
+ "fecha": "2026-12-24",
+ "zona_horaria": "Atlantic/Canary",
+ "recogidas": [
+  {
+   "hora": "2026-12-24T00:03+00:00",
+   "por_fuente": {
+    "Politico Europe": 0,
+    "Europa Press": 0,
+    "RTP": 0,
+    "Diário de Notícias": 0,
+    "BBC": 3,
+    "Al Jazeera": 4,
+    "DW": 1,
+    "NPR": 0,
+    "Euronews": 0,
+    "France 24": 1,
+    "EUobserver": 0,
+    "RTVE": 1,
+    "elDiario.es": 1,
+    "20minutos": 1,
+    "El Confidencial": 0,
+    "The Objective": 0,
+    "SIC Notícias": 3,
+    "CNN Portugal": 2,
+    "Notícias ao Minuto": 11,
+    "Renascença": 2,
+    "Canarias Ahora": 0,
+    "RTVC": 1,
+    "Diario de Avisos": 8,
+    "Canarias7": 12,
+    "La Provincia": 2,
+    "El Día": 3,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "Politico Europe",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/feed/"
+    },
+    {
+     "fuente": "Europa Press",
+     "error": "HTTPError: 403 Client Error: Forbidden!!! for url: https://www.europapress.es/rss/rss.aspx"
+    },
+    {
+     "fuente": "RTP",
+     "error": "ValueError: no se encontraron noticias en la portada"
+    },
+    {
+     "fuente": "Diário de Notícias",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.dn.pt/"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 28,
+     "repetidas": 25,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T23:54+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 21,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T23:37+00:00"
+    },
+    "DW": {
+     "leidas": 130,
+     "repetidas": 27,
+     "antiguas": 102,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T23:04+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T17:19+00:00"
+    },
+    "Euronews": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T22:40+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 23,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T23:38+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 14,
+     "antiguas": 6,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T19:00+00:00"
+    },
+    "RTVE": {
+     "leidas": 60,
+     "repetidas": 45,
+     "antiguas": 11,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 115,
+     "repetidas": 104,
+     "antiguas": 10,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T23:01+00:00"
+    },
+    "20minutos": {
+     "leidas": 194,
+     "repetidas": 168,
+     "antiguas": 24,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T22:19+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 15,
+     "repetidas": 10,
+     "antiguas": 5,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T15:07+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T22:58+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 7,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T23:37+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 48,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T23:41+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 688,
+     "antiguas": 1,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T23:58+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 23,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 99,
+     "repetidas": 63,
+     "antiguas": 36,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T20:24+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 39,
+     "antiguas": 10,
+     "descartadas": 0,
+     "no_noticias": 10,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Diario de Avisos": {
+     "leidas": 20,
+     "repetidas": 12,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T00:00+00:00"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 85,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T22:41+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 17,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T23:27+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 16,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T23:27+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 54,
+     "repetidas": 19,
+     "antiguas": 35,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 51,
+     "repetidas": 19,
+     "antiguas": 31,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 0,
+     "antiguas": 20,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T18:21+00:00"
+    }
+   },
+   "noticias_nuevas": 56
+  }
+ ],
+ "noticias": [
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+   "enlace": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-23T23:54+00:00",
+   "vista": "2026-12-24T00:03+00:00",
+   "resumen": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+   "texto": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use\n- Published\nElon Musk's SpaceX on Wednesday has said it imposed speed limits on ‌its internet satellite service Starlink in Ukraine in October, claiming the country had violated the terms of its contract with the US government.\nThe restrictions remain in place in Ukrainian territories occupied by Russia, according to SpaceX and Ukraine.\nIn a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity during its war with Russia.\nSpaceX said the US Air Force had confirmed that imposing caps on the speed of the service in Ukraine was \"consistent with our contractual obligations,\" a claim the BBC has asked the US Department of Defense to confirm.\nRussia launched its full-scale invasion of Ukraine in February 2022.\nStarlink has become a vital tool for Ukraine's defense. It uses the SpaceX technology for internet access that allows it to fight Russia's jet-powered drones.\nThe Chargé d'Affaires at the Ukrainian Embassy in Washington, Denys Sienik, told the BBC that its understanding had been that \"the use case involving low-speed aerial platforms\" was permitted under its contract. Prior to the speed restrictions, it had received no communications suggesting the systems were being misused.\nUkraine said it has asked SpaceX and the US military for clarity on the issue.\n\"While it is for the US Air Force Programme Office to assess and comment on compliance with the contract between the US Air Force and SpaceX, Ukraine has approached both parties on multiple occasions with a proposal to discuss the matter and seek clarification,\" Sienik said.\n\"The Ukrainian side has also expressed its readiness to engage in immediate consultations should any contractual or technical adjustments be necessary.\"\nThe Department of Defense did not respond to BBC inquiries asking for verification of SpaceX's claim that the throttling of Starlink speeds in Ukraine had been in line with contractual obligations.\nSpaceX said it stopped limiting Ukraine's Starlink usage after it became clear that some of the drone activity was aimed at protecting territory that remains under Ukrainian control.\nIt continues to impose a limit in Russian-controlled parts of Ukraine to try and \"prevent the use of the Starlink network for offensive drone operations,\" the company added.\nSienik said that Russia's occupation does not alter the legal status of those territories as part of Ukraine.\n\"Unfortunately, the introduction of these restrictions coincided with a significant escalation of Russian aerial attacks against Ukraine,\" Sienik said. He cited United Nations data showing more than 14,000 civilian casualties were recorded between June and November 2026 - a 76 percent increase compared with the same period last year.\nIn October, Musk said he restricted Ukraine's access to Starlink on grounds it violated the company's terms of service, which bans its use for military activity. He denied being responsible for a simultaneous issue with its US-run, military-grade counterpart Starshield.\n\"Today's statement by SpaceX shows Musk was being deceptive,\" said Todd Harrison, senior fellow at the American Enterprise Institute, a Washington-based think tank.\nMusk had said in October that Starshield systems are owned and controlled by the US government and that \"any limits on speed or usage are decided by the US military and ultimately POTUS,\" a reference to US President Donald Trump.\nTrump then said he told the Tesla and X owner to \"put it back\", after repeatedly denying that he had instructed Musk to limit the service.\nSpaceX maintains that \"no corporation in the world has done more to support Ukraine.\"\nThe company's briefing on Wednesday comes as Musk and SpaceX prepare for more scrutiny from Congress which will soon be controlled by Democrats.\nIn October, after Ukrainian President Volodymyr Zelensky said the unexpected throttling of service hindered operations for days, Democrat Senator Richard Blumenthal responded by launching an inquiry into the US government's dependence on SpaceX.\nSpaceX said on Wednesday that it \"has fully briefed members of Congress in both chambers and relevant Committees on a bipartisan basis on this matter.\"\nAnd last week, Musk was pictured socialising with Russian Foreign Minister Sergey Lavrov at the G20, hosted by the US at President Donald Trump's Doral resort.\nSign up for our Tech Decoded newsletter to follow the world's top tech stories and trends. Outside the UK? Sign up here.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+   "enlace": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-23T23:00+00:00",
+   "vista": "2026-12-24T00:03+00:00",
+   "resumen": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
+   "texto": "Why Sheikh Hasina's vow to return is dividing Bangladesh\n- Published\nOusted Prime Minister Sheikh Hasina says she is about to return to Bangladesh, where she faces the death sentence over her deadly crackdown on protesters in 2024.\nAuthorities in Dhaka have warned she will be arrested upon arrival. Despite these risks, Hasina has said she will be back in the country between 25-27 December.\nBangladesh's longest-serving prime minister, the 79-year-old fled to India in 2024 after attempts to put down student-led protests by force sparked a mass uprising that toppled her government.\nShe remains a deeply divisive figure and widespread unrest is expected if she returns. Loyal supporters are rooting for her safe arrival, while opponents have called for her execution.\nHere's what to know about the debate surrounding Hasina and her plan to go home.\nWho is Sheikh Hasina?\nSheikh Hasina was born in 1947 to a Muslim family in what was then known as East Bengal - now Bangladesh.\nShe is the daughter of Sheikh Mujibur Rahman, the nationalist leader who led Bangladesh's independence from Pakistan in 1971 and became the country's first president.\nHe was assassinated in a military coup in 1975, along with most members of his family. Hasina and her younger sister, who were abroad at the time, survived.\nIn 1981, after spending years in India, Hasina returned to Bangladesh and became the leader of the Awami League, her father's party.\nShe rose to prominence as a democracy icon, organising marches against the country's military rule, before going on to become Bangladesh's longest-serving prime minister. She led the country for two decades - from 1996 to 2001 and 2009 to 2024 - and was in her fifth term when she fled to India to escape a popular uprising against her government.\nDuring her time in office, Bangladesh made significant economic strides, with millions estimated to have been lifted out of poverty.\nBut Hasina also grew increasingly autocratic, suppressing dissent and jailing rivals. She was accused of numerous politically motivated arrests and extra-judicial killings - charges she denied.\nA commission formed by Bangladesh's interim government recorded more than 1,500 cases of enforced disappearances during her time in power.\nHow was Hasina driven from power?\nBy the time Hasina was ousted as prime minister in 2024, economic and political discontent had long been brewing among Bangladeshis.\nThe simmering tensions came to a boil in the summer of 2024.\nProtests began in early July as peaceful demands from university students to abolish quotas in civil service jobs. Campaigners argued that the quotas, reserved for relatives of independence war veterans, were discriminatory.\nEven after the country's top court scrapped the quotas, the protests did not abate. Instead, they expanded into a wider anti-government movement, driven by cost-of-living woes and allegations of corruption among Hasina's administration.\nAs Dhaka descended into chaos, Hasina ordered a brutal crackdown.\nIn a leaked phone call recording, she was heard authorising security forces to \"use lethal weapons\" against protesters. The UN estimated that as many as 1,400 people died in the weeks-long uprising, most of them shot by security personnel. Thousands more were injured.\nDespite the bloodshed, the unrest only continued to spiral.\nHasina resigned and fled the country as protesters stormed her official residence in Dhaka.\nWhile she was living in India, a special tribunal in Dhaka held a trial in her absence and sentenced her to death for crimes against humanity over the deadly crackdown.\nShe has denied the charges and denounced the trial as politically motivated.\nWhy is Hasina's return causing concern?\nWhile living in exile in India, Hasina has repeatedly vowed to return to Bangladesh - which is now led by Tarique Rahman, the son of her former political rival. His Bangladesh Nationalist Party won elections that were held in February.\nBangladesh has refused to provide Hasina with a passport, instead urging India to extradite her as a fugitive - a demand that has strained relations with India.\nShe faces an uncertain fate if she returns.\nEarlier this month, Bangladesh's law minister Md Asaduzzaman declared at a university event in Dhaka that \"through Sheikh Hasina's execution, the politics of murder and enforced disappearance in Bangladesh will be buried\".\nBut despite calling for Hasina to come back and face her sentence, the prospect of Hasina's return has put Bangladesh's government on edge.\nIt has tightened security along the country's border with India and expanded the authority of its border guards, granting them power to disperse protests and make arrests.\nAlthough authorities have banned Hasina's Awami League party and jailed many of its members, Hasina retains fervent support in parts of the country.\nIn recent weeks, her supporters have taken to the streets and there have been violent protests in parts of the country by supporters demanding her safe return.\nIn one of the worst incidents, at least nine people were killed in clashes between supporters of Hasina and security forces last week in Gopalganj and Madharipur, Awami League strongholds.\nThere are fears that Hasina's arrival will ignite confrontation between her supporters and their political rivals, who want to see her punished for her crackdown in 2024.\nAnd if she were to be executed, there could be international condemnation. Rights groups including Human Rights Watch and Amnesty International have previously flagged fair trial concerns over Hasina being sentenced to death in absentia.\nFacing the prospect of domestic unrest and international criticism, the Bangladeshi government's authority would be seriously tested were Hasina to return.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
+   "enlace": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-23T23:00+00:00",
+   "vista": "2026-12-24T00:03+00:00",
+   "resumen": "Japan has its version of Christmas - with lights, cake and, often, a date",
+   "texto": "Fried chicken, strawberry cake and a date: Christmas, Japanese style\n- Published\nTake a stroll through a busy Tokyo neighbourhood in December and you'll know Christmas is coming.\nLocal flower shops put fresh wreaths with decorative ribbons front and centre. Shops pile limited-edition gifts on shelves and offer red-and-green wrapping. Hotels and restaurants advertise special Christmas dinner menus, taking reservations weeks in advance.\nAt night, hundreds of trees wrapped in lights brighten up the busy shopping districts. Outside fast-food chain KFC, Colonel Sanders smiles at you in a Santa hat.\nIt looks like a full-blown Christmas. But Japan is only about 1% Christian, and December 25 is a work day, not a public holiday.\nThe chicken bucket that won over a nation\nThe fried chicken is the best-known part of Christmas, eaten by millions of Japanese people. It's also the most deliberate.\nKentucky Fried Chicken first opened in Japan in 1970. Four years later it launched its first Christmas campaign, selling a bucket of KFC's original recipe fried chicken with a bottle of wine as a set meal for adults, and families with kids.\nTheir slogan - Kentucky for Christmas - stemmed from the idea that Americans eat chicken for Christmas dinner. Before this, there was not much of a tradition of celebrating Christmas in Japan.\nBut the bucket has won the country over. An estimated 3.6 million families place orders, then line up on pickup day to get their fix. KFC's Christmas Eve sales surge about 10 times the annual average.\nAi Hirai, a 37-year-old high school teacher living in a suburb south of Tokyo, says this is the usual ritual among her friends too.\n\"It's common to buy presents for their children, put up a Christmas tree and celebrate at home with a bucket of KFC chicken, pizza and a big cake.\"\nFrom family to friends\nHirai recalls how her idea of Christmas has evolved - changing as life does - since she was a child celebrating with her parents and younger brother.\nUntil sixth grade, she spent every Christmas with her family.\n\"I remember waking up to find Christmas presents waiting for me. I was always so excited. We'd enjoy a special, elaborate home-cooked meal, followed by some shortcake, spend a relaxing time together at home,\" Hirai says.\nJapanese parents play Santa just like parents elsewhere. But Hirai explains that started to shift as she grew older. From junior high through high school, she would split her time, spending either Christmas Eve or Christmas Day with her family and the other with friends.\n\"When I was with my family, we'd do the same things as before. But when I was with friends, we would have a lively party, often in a private karaoke room or a restaurant. That's where we'd exchange gifts. We'd agree on a price range and take purikura photo booth pictures together.\"\nThe purikura photos were printed on sticker sheets that girls stuck on pencil cases and phones. Parts of this tradition carried into her college years. She would still go see the lit-up holiday displays, make trips to Tokyo Disneyland during Christmas season, and even stay overnight at a hotel with her single friends.\nWhen she was in a relationship, the holiday meant dinner, gifts and Christmas lights again, \"but it's a much more intimate feel\" with her boyfriend.\n\"And, we eat cake.\"\nThe cake Japan loves\nThe classic Japanese Christmas cake has its own origin story, and it's older than the fried chicken.\nIn 1910, cake shop Fujiya sold its first Christmas cake, a sugar-glazed European fruitcake, in Yokohama city near neighbourhoods with foreign residents.\nMore than a decade later, Fujiya's founder tried strawberry shortcake in America, and recreated it using a light sponge base. This shortcake with fresh strawberries and whipped cream took off in post-war Japan, in the late 1950s.\nThe cake's red and white matched the colour combo that Japanese people consider festive.\nToday it's the most popular cake, especially on birthdays and, of course, Christmas. The runner-up is a chocolate log cake with a Santa on top.\nThe 2026 editions include a 54cm tall strawberry shortcake inspired by a reindeer, sold by Palace Hotel Tokyo for 80,000 yen. Another art-like dessert by luxury department store Wako features a chocolate clock-tower with a hidden pistachio-strawberry cake underneath with a price tag of 129,600 yen.\nStill, the humble original - a light sponge cake with cream and strawberries - remains the default.\nChristmas for couples - and singles\nIn much of the world, Christmas means family around a table. In Japan, the big night is Christmas Eve - and for many people it's romantic.\nCouples often book French or Italian restaurants weeks ahead and walk through the winter illuminations afterward. Some say it's the most romantic day of the year, even surpassing Valentine's Day.\nBecause Christmas often falls on a workday, adults meet up with someone in the evening to mark the occasion.\nAlong with the year-end and New Year holidays, it's one of the few times in the year when people deliberately clear their schedules to be with someone, Hirai says.\nHer own celebration is now focused around her husband Takuya's birthday, which falls on 25 December.\nWhen a holiday is this tied to being a night for couples, people who aren't in a relationship either spend it with friends or go at it alone.\nThere's a word for it in Japan: kuri-bocchi. It combines Christmas with being alone, and became popular in the 2010s.\nOne of Hirai's students celebrate on their own. Although the word is casual and playful in tone, Hirai thinks the existence of such a word in itself captures pressure on singles during a holiday increasingly tied to romance.\nSome restaurants even offer a kuri-bocchi Christmas set for one. And convenience stores sell single-serving Christmas cakes.\nOne user on X posted a photo of her Christmas dinner with the caption, \"The convenience store was kind to this exhausted, single woman. I got everything from wine to cake at Seven Eleven! Now it's time for a Netflix binge, the perfect Christmas Eve.\"\nThere's a larger shift at play too. With the rise of people in singlehood and marriage rates falling, spending the holiday alone is becoming more common.\nThe New Year family gathering\nThe holiday where family gathers and that most resembles a Western Christmas is Japanese New Year.\nThis is when people go back to their hometown, eat the traditional New Year's osechi meal, and give kids money in envelopes.\nHirai, who attended Christian schools from kindergarten through university, and now teaches at one, says most Japanese don't view Christmas as a celebration of the birth of Jesus.\nFor most of them, Christmas is a mood: merry lights that go up in November, gifts and a reason to carve out time with someone special, which is arguably the universal spirit of Christmas.\nJapan just serves it with extra whipped cream and buckets of fried chicken.\n  - Published1 September",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Myanmar to pause offensives over Christmas as air strikes continue",
+   "enlace": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue?traffic_source=rss",
+   "publicada": "2026-12-23T23:37+00:00",
+   "vista": "2026-12-24T00:03+00:00",
+   "resumen": "President Min Aung Hlaing says offensives will stop from December 24 to 26. The opposition calls the move untrustworthy.",
+   "texto": "Myanmar to pause offensives over Christmas as air strikes continue\nPresident Min Aung Hlaing’s says offensives will stop from December 24 to 26. The opposition calls the move untrustworthy.\nMyanmar’s military will halt offensive operations for Christmas, President Min Aung Hlaing has announced, as air strikes and fighting continue across the country.\nIn a televised speech on state media on Wednesday, the former army chief and 2021 coup leader said the pause would let Christian communities celebrate the holiday.\nHe hoped all concerned could celebrate “in peace and happiness”.\nMin Aung Hlaing said the 36-hour pause would begin on Thursday and end on Saturday and would not include “self-defence” measures allowing troops to respond if attacked. Because the conditional ceasefire was decided unilaterally, it was unclear whether armed groups would observe it.\nChristmas is not widely observed in Myanmar, a mostly Buddhist country, but several of the major groups the military is fighting have Christian members.\nOpposition response\nNay Phone Latt, a spokesperson for the National Unity Government, which coordinates opposition to military rule, dismissed the announcement as untrustworthy.\nHe said a short ceasefire would not erase “years of daily torture and killings of civilians”.\nMilitary offensives and air strikes are continuing in the front-line states and regions of Rakhine, eastern Shan, Chin, Sagaing and Magway.\nMyanmar Now, an independent news outlet, reported that air strikes killed at least 18 people in Karenni and Rakhine states over the weekend, citing locals and resistance authorities.\nAn earlier unilateral pause did not stop the bombing. A monitoring group, Myanmar Witness, documented 65 military air strikes after the army declared a ceasefire in April 2025 following a major earthquake.\nFive years of war\nMyanmar’s civil war intensified after the military overthrew the elected government in February 2021 and arrested Aung San Suu Kyi. The army is fighting long-established ethnic armies and newer resistance groups formed since the coup.\nThe war has killed more than 100,000 people and displaced 3.8 million.\nMin Aung Hlaing was sworn in as president in April after an election UN experts dismissed as a “sham”. The military has since been regaining ground, helped by conscription, a heavy air campaign and Chinese backing.\nHis government plans a peace conference in the capital, Naypyidaw, from February 5 to 9. Reuters reported on December 14 that a new peace plan could offer economic incentives to armed groups while the military keeps fighting.\nMin Aung Hlaing’s April call for armed groups to join talks within 100 days was rebuffed.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
+   "enlace": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock?traffic_source=rss",
+   "publicada": "2026-12-23T23:36+00:00",
+   "vista": "2026-12-24T00:03+00:00",
+   "resumen": "General Assembly unanimously approves Pollard as caretaker UN chief while Security Council remains split on successor.",
+   "texto": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock\nGeneral Assembly unanimously approves Pollard as caretaker UN chief while Security Council remains split on successor.\nThe United Nations has approved Catherine Pollard to lead the global organisation from January 1, as the Security Council remains deadlocked over deciding the next permanent chief.\nThe 193-member UN General Assembly on Wednesday approved the Security Council’s unanimous recommendation, allowing Pollard, a senior UN official, to lead the body until February 28, after Secretary-General Antonio Guterres completes his 10-year tenure.\nGeneral Assembly President Khalilur Rahman said the caretaker UN chief would have all the authority of the secretary-general during her two-month term. Pollard was approved by “acclamation”, meaning unanimously without a vote.\nRahman, who swore Pollard into office, called her appointment an “exceptional response to exceptional circumstances”.\n“It is a one-time measure. It sets no precedent,” Rahman said in an address to the assembly.\nIt is the first time since 1961 that the UN has failed to choose a new secretary-general, despite 11 rounds of voting since July.\nNone of the final seven candidates was able to secure support from all five veto-wielding permanent Security Council members: China, France, Russia, the United Kingdom and the United States.\n“While this is a period of transition for the leadership of our organisation, it cannot be a period of interruption in our work,” Pollard said after taking the oath of office.\nShe pledged “consistency, stability and service” in her approach as the temporary head of the UN.\nPollard, a diplomat from the South American nation of Guyana, will become the first woman to lead the UN in its 81-year history, however briefly.\nBorn in Georgetown, Guyana, in 1960, she first joined the UN in 1989, serving in largely administrative and financial roles.\nGuterres appointed Pollard in 2019 to her current role as the under-secretary-general for management strategy, policy and compliance, where she oversees the UN’s finances, management policies and personnel.\nGuterres, the outgoing UN chief, told the assembly that Pollard had his “full support to ensure a smooth and seamless transition”.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
+   "publicada": "2026-12-23T23:23+00:00",
+   "vista": "2026-12-24T00:03+00:00",
+   "resumen": "Ukrainian President Volodymyr Zelenskyy condemned Russian missile and drone strikes ahead of the agreed upon ceasefire.",
+   "texto": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire\nNewsFeed\nZelenskyy condemns Russian strikes ahead of Christmas ceasefire\nUkrainian President Volodymyr Zelenskyy condemned Russian missile and drone strikes ahead of the agreed upon Christmas ceasefire. Ukrainian officials said the attacks killed at least 17 people and wounded dozens more.\nPublished On 23 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Baby Jesus painted in a keffiyeh on Bethlehem separation wall",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_baby-jesus-mural-in-bethlehem-231226?traffic_source=rss",
+   "publicada": "2026-12-23T23:08+00:00",
+   "vista": "2026-12-24T00:03+00:00",
+   "resumen": "American artist Maggie Eileen painted a mural of baby Jesus in a Palestinian keffiyeh on Bethlehem's separation wall.",
+   "texto": "Baby Jesus painted in a keffiyeh on Bethlehem separation wall\nNewsFeed\nBaby Jesus painted in a keffiyeh on Bethlehem separation wall\nAmerican artist Maggie Eileen painted a mural of baby Jesus and the Virgin Mary in traditional Palestinian keffiyehs on Israel’s separation wall in Bethlehem in the occupied West Bank. She hopes the artwork draws attention to Palestine’s occupation ahead of Christmas.\nPublished On 23 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "DW",
+   "bloque": "Internacional / Europa",
+   "bloque_principal": "Internacional",
+   "titulo": "Steinmeier: German democracy 'stronger than some believe'",
+   "enlace": "https://www.dw.com/en/steinmeier-german-democracy-stronger-than-some-believe/a-80287059?maca=en-rss-en-all-1573-rdf",
+   "publicada": "2026-12-23T23:04+00:00",
+   "vista": "2026-12-24T00:03+00:00",
+   "resumen": "In his final Christmas address as German president, Frank-Walter Steinmeier expressed his gratitude to those who help others in society and said German democracy is \"stronger\" than some might think.",
+   "texto": "Steinmeier: German democracy 'stronger than some believe'\nDecember 24, 2026\nGerman President Frank-Walter Steinmeier's final Christmas address focused on his \"gratitude\" for all those in society who help others and of his belief that democracy in Germany is \"stronger than some people believe.\"\nSteinmeier, whose second and final term as president will come to an end in March, said he and his fellow citizens could be \"grateful\" for family members who \"stand by us\" and friends who \"guide us through thick and thin throughout our lives.\"\nHe highlighted sports clubs, neighborhood groups, church congregations, choirs, heritage associations, children's programs and elderly care initiatives as examples of things which bring people together.\n\"Everywhere we look, we see people who support, motivate and encourage others. They all give us so many reasons to feel profoundly grateful,\" he said, also singling out doctors, care workers, teachers, police officers and firefighters for praise.\n\"To everyone who is involved in their community, I would like to say: what you do was important yesterday and will remain important tomorrow – regardless of who is in government.\"\nSteinmeier: 'Gratitude is the antidote to hatred'\nIn Germany, the federal president (Bundespräsident) is the official head of state but has a largely ceremonial role, as opposed to the chancellor who is the head of the government of the day.\nA Social Democrat (SPD) politician who previously served as German foreign minister under former Chancellor Angela Merkel (CDU), Steinmeier also turned his attention to the political situation in Germany and Europe as his ten-year presidency nears its end.\n\"We can be grateful that we are valued as a good neighbor and a partner in the heart of Europe,\" he said. \"And we know that this is not a matter of course, but rather the outcome of a long process of reconciliation.\"\nIn December, the far-right Alternative for Germany (AfD) took power in Saxony-Anhalt, the first time that a party with branches classified as right-wing extremist by a domestic intelligence agency has taken charge of a German state since the Nazi period.\n\"To ensure that we do not squander this, it is our wish and our duty to constantly tackle national narrow-mindedness and to work for peace,\" said Steinmeier.\n\"Gratitude is the best antidote to hatred and fury, the antidote to the non-stop indignation, to contempt and shamelessness, which often truly poison the atmosphere in our society.\"\n\"I am firmly convinced, our democracy is stronger than some people believe,\" he concluded.\n\"It is strong because so many people carry it. Diversity is not a burden. It is our strength. What grows there forms the foundation for everything else, namely empathy, responsibility and a willingness to help.\"",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "France 24",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Fragile Christmas truce begins in Ukraine after deadly Russian strikes",
+   "enlace": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes",
+   "publicada": "2026-12-23T23:38+00:00",
+   "vista": "2026-12-24T00:03+00:00",
+   "resumen": "A 48-hour Christmas ceasefire between Russia and Ukraine took effect late Wednesday, following a wave of Russian missile and drone attacks that killed at least 12 people across the country. Both sides have threatened immediate retaliation if the truce is breached.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strike"
+  },
+  {
+   "fuente": "RTVE",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Estados Unidos y China extienden seis meses más su tregua comercial",
+   "enlace": "https://www.rtve.es/noticias/20261224/estados-unidos-china-extienden-tregua-comercial/17373084.shtml",
+   "publicada": "2026-12-23T23:01+00:00",
+   "vista": "2026-12-24T00:03+00:00",
+   "resumen": "",
+   "texto": "Estados Unidos y China extienden seis meses más su tregua comercial\n- La prórroga comercial entre las dos potencias se amplía hasta el 10 de julio de 2027\n- El acuerdo se ha conocido tras el encuentro de Trump y Xi en la cumbre del G20\nLa guerra comercial —ahora en fase de tregua— entre las dos principales economías del mundo suma un nuevo capítulo. Estados Unidos y China han oficializado este miércoles la prórroga de su pacto arancelario por un periodo de seis meses, por lo que este paréntesis se extiende hasta el próximo 10 de julio de 2027.\nEl anuncio llega apenas unos días después de la reunión bilateral que mantuvieron los presidentes Donald Trump y Xi Jinping en Florida. Un encuentro que se celebró al margen de la cumbre del G20.\nCon este movimiento, que se produce a escasas semanas de que expirara el plazo anterior fijado para el 10 de enero de 2027, ambas potencias dan continuidad al denominado acuerdo de Busan —suscrito originalmente a finales de 2025— y evitan una nueva escalada arancelaria con el comienzo del nuevo año.\nDesde Washington, el secretario del Tesoro, Scott Bessent, y el representante de Comercio, Jamieson Greer, han celebrado en un comunicado conjunto que la prórroga \"evita una disrupción innecesaria en la economía\", mientras Estados Unidos trabaja para recuperar sus industrias críticas.\nPor su parte, el Ministerio de Comercio chino ya había respaldado la ampliación tras el encuentro de Florida apelando a la necesidad de dar certidumbre a las empresas, aunque Pekín mantiene su advertencia de aplicar represalias si la Casa Blanca ratifica nuevas restricciones a la venta de chips de inteligencia artificial.\nUn asunto, el de los chips, al que ha hablado en las últimas horas Donald Trump. El inquilino de la Casa Blanca ha asegurado que dejará en el país los de mayor nivel y exportará otros: \"Nuestra política sobre los chips es simple: los vamos a fabricar en Estados Unidos, y vamos a quedarnos con los más avanzados para nosotros, como el Blackwell, etc., mientras exportamos otros chips muy, muy buenos a todo el mundo\", ha declarado el mandatario en un evento en su residencia de Mar-a-Lago aunque sin aclarar si firmará las normas aprobadas por unanimidad el fin de semana pasado en el Congreso norteamericano, que impedirían las exportaciones de los chips de IA más potentes a naciones consideradas rivales como China, Irán, Cuba o Corea del Norte.\nChina y Estados Unidos protagonizan la guerra fría de la Inteligencia Artificial. Una dura competencia geopolítica y tecnológica por dominar los sistemas informáticos avanzados y el mercado ...\nMás allá de ganar tiempo en la mesa de negociación, la extensión busca aportar estabilidad a los mercados internacionales y a las cadenas de suministro globales. El pacto mantiene congeladas las subidas de tarifas sobre bienes estratégicos mientras Washington y Pekín continúan negociando sobre los puntos más sensibles de su relación bilateral: el acceso a los semiconductores avanzados estadounidenses y el suministro de tierras raras y minerales críticos procedentes de China.\nLas claves del acuerdo\n- Mantenimiento de aranceles reducidos. Ambas potencias se comprometen a mantener bajas las tasas arancelarias pactadas en las rondas de negociación previas, evitando regresar a los niveles de la guerra comercial (que llegaron a alcanzar el 145% en Estados Unidos y el 125% en China). Actualmente, las tasas base pactadas bajo el marco de la tregua mantienen un arancel general recíproco del 10% por parte de ambos países, aunque el gravamen efectivo real es mayor debido a otras tasas adicionales y sectoriales que siguen vigentes.\n- Flexibilización de exportaciones de materias primas críticas. El pacto busca aliviar las restricciones comerciales sobre insumos estratégicos. El suministro de tierras raras y minerales críticos por parte de Pekín, junto con los controles de Washington sobre la exportación de semiconductores avanzados, continúan siendo los principales puntos de negociación y fricción entre ambos gobiernos.\n- Estabilidad en los mercados mundiales. La extensión del plazo proporciona certidumbre temporal a las cadenas de suministro globales y a los mercados financieros internacionales al descartar subidas arancelarias inmediatas al inicio de 2027.\nAunque celebrada en el contexto del comercio internacional, la prórroga funciona más como un balón de oxígeno temporal que como una solución definitiva. El verdadero desafío para ambas Administraciones pasa ahora por aprovechar esta ventana de seis meses para alcanzar un acuerdo estructural que evite que el tablero comercial vuelva a tensionarse el próximo verano mientras las dos potencias continúan tomando posiciones en otra carrera que les enfrenta, la de la inteligencia artificial.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "elDiario.es",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "La lista de espera del Plan Auto+ para coches eléctricos sigue creciendo: alcanza ya los 85 millones",
+   "enlace": "https://www.eldiario.es/motor/ecomovilidad/lista-espera-plan-auto-coches-electricos-sigue-creciendo-alcanza-85-millones_1_13752297.html",
+   "publicada": "2026-12-23T23:01+00:00",
+   "vista": "2026-12-24T00:03+00:00",
+   "resumen": "El Ministerio de Industria registra un exceso de demanda por valor de 85 millones entre compradores particulares y autónomos tras el agotamiento de los fondos disponibles La España rural tumba el prejuicio: los coches electrificados triunfan más en los pueblos que en las ciudades La lista de espera de las ayudas a la compra de vehículos electrificados del Plan Auto+ va camino de convertise en una enorme bolsa de nieve. Supera ya los 85 millones de euros, después de que las solicitudes hayan seguido aumentando durante la última semana. El programa, que agotó los fondos disponibles para particul",
+   "texto": "La lista de espera del Plan Auto+ para coches eléctricos sigue creciendo: alcanza ya los 85 millones\nLa lista de espera de las ayudas a la compra de vehículos electrificados del Plan Auto+ va camino de convertise en una enorme bolsa de nieve. Supera ya los 85 millones de euros, después de que las solicitudes hayan seguido aumentando durante la última semana. El programa, que agotó los fondos disponibles para particulares y autónomos a mediados de noviembre, acumula ahora un desfase cada vez mayor entre la demanda de subvenciones y el presupuesto habilitado por el Gobierno.\nLos últimos datos del panel de seguimiento del Ministerio de Industria, actualizados a 18 de diciembre, reflejan que los particulares han presentado solicitudes por valor de 416,22 millones de euros, frente a los 350 millones disponibles para este colectivo. Esto supone un exceso de demanda de 66,22 millones de euros, un 18,9% por encima de la dotación presupuestaria inicial.\nLa situación es todavía más complicada para los trabajadores autónomos. Las peticiones de este colectivo ascienden ya a 26,79 millones de euros, cuando el presupuesto reservado para ellos es de apenas ocho millones. En consecuencia, las solicitudes pendientes de cobertura superan en 18,79 millones los fondos disponibles, más del triple de la cantidad inicialmente asignada.\nEntre particulares y autónomos, el importe de las ayudas solicitadas que excede las partidas presupuestarias alcanza los 85,01 millones de euros. Son 16,5 millones más que los 68,51 millones contabilizados el pasado 11 de diciembre, lo que evidencia que la lista de espera sigue creciendo pese a que el programa lleva varias semanas sin capacidad para atender nuevas solicitudes con cargo a las partidas agotadas.\nEn cambio, las empresas todavía disponen de un pequeño margen para acceder a las ayudas. Este colectivo ha solicitado subvenciones por valor de 39,43 millones de euros, frente a una dotación de 42 millones. Por tanto, conserva únicamente 2,57 millones de euros disponibles, menos de la mitad del colchón presupuestario que tenía una semana antes.\nMás de 147.000 solicitudes\nEl panel de Industria contabiliza ya 132.059 solicitudes en la línea destinada a particulares. De ellas, 83.033 corresponden a vehículos eléctricos puros, el 62,88% del total, mientras que las 49.026 restantes están vinculadas a otros vehículos electrificados, fundamentalmente híbridos enchufables.\nLos turismos concentran prácticamente todas las peticiones, con 128.085 operaciones, el 96,99% del total. A bastante distancia aparecen las motocicletas, con 2.684 solicitudes; los cuadriciclos ligeros, con 742; las furgonetas y camiones ligeros, con 473, y los cuadriciclos pesados, con 75.\nLa evolución mensual muestra que agosto fue el mes de mayor actividad tras la activación del plan con efectos retroactivos desde enero, con 39.416 solicitudes, seguido de septiembre, con 28.245; noviembre, con 26.900, y octubre, con 26.475. En diciembre, el panel ya recoge otras 11.023 peticiones, aunque el periodo contabilizado todavía no había concluido.\nPor su parte, la línea destinada a autónomos y empresas suma 15.527 solicitudes. De ellas, 10.190 corresponden a vehículos eléctricos puros, el 65,63%, mientras que las 5.337 restantes están vinculadas a otros vehículos electrificados.\nLos turismos representan 12.602 solicitudes, el 81,16% del total de esta línea, mientras que las furgonetas y camiones ligeros alcanzan las 2.671 operaciones, el 17,2%. El resto corresponde a motocicletas y cuadriciclos.\nIndustria plantea otros 400 millones para 2027\nEl desbordamiento de la demanda ha reabierto el debate sobre la continuidad de las ayudas a la electrificación del automóvil. El secretario de Estado de Industria en funciones, Jordi García Brustenga, defendió recientemente la necesidad de mantener el programa con el próximo Gobierno y planteó una nueva dotación de al menos 400 millones de euros para 2027.\nAdemás, propuso que los nuevos fondos pudieran aplicarse con carácter retroactivo para atender las solicitudes que hayan quedado pendientes. Una posibilidad que permitiría dar cobertura a parte de los compradores que se han quedado sin subvención después de adquirir un vehículo durante la vigencia del programa.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Javier Fesser sorprende a Broncano al revelar que conoció al hijo de Pablo Escobar: \"¿En qué ámbito?\"",
+   "enlace": "https://www.20minutos.es/television/javier-fesser-sorprende-broncano-revelar-revuelta-que-conocio-hijo-pablo-escobar-que-ambito_7077396_0.html",
+   "publicada": "2026-12-23T22:19+00:00",
+   "vista": "2026-12-24T00:03+00:00",
+   "resumen": "El director de cine visitó el programa de RTVE para presentar 'Perfectos conocidos', película que se estrena el próximo 1 de enero en cines.",
+   "texto": "La Revuelta contó en su último programa del año con doble invitado: Javier Fesser y DJ Barret. El primero de ellos visitó el espacio de David Broncano para presentar Perfectos conocidos , la continuación de la versión española de Perfectos desconocidos , película originalmente italiana ( Perfetti sconosciuti ), que ha dirigido y que se estrena el próximo 1 de enero en cines. Durante la entrevista, el director explicó la importancia de documentarse sobre las erupciones volcánicas para el rodaje de la película, en la que una familia se queda aislada en una isla canaria debido a este fenómeno natural. \"Aunque hagas una comedia, es fundamental documentarte, conocer aquello de lo que hablas. Creo que es el truco para contar algo interesante y no quedarte en la superficie \", señaló. Fue precisamente al hablar de la velocidad a la que avanza la lava cuando Fesser hizo una curiosa comparación. \" Parece que viene despacio como los hipopótamos, pero luego viene más rápido de lo que parece \", bromeó. Un comentario que llevó al presentador a recordar el problema de sobrepoblación de estos animales en Colombia a raíz de los ejemplares que llevó al país Pablo Escobar . Fue entonces cuando el cineasta sorprendió al de Jaén con una inesperada revelación. \"Yo conocí al hijo de Pablo Escobar\" , comenzó a contar antes de que Broncano le interrumpiera para preguntarle, con cierta sorna: \"¿En qué ámbito?\". \"En un festival de cine\", alegó el director, que explicó que en el certamen se proyectaba la película Pecados de mi padre . \"El tío contaba realmente lo que era la infancia suya en la finca con su padre \", recordó Fesser, antes de reproducir las palabras con las que el hijo del narcotraficante describía a su progenitor: \"Mi padre es un señor que me enseñó a montar un elefante\". De vuelta a la conversación sobre los hipopótamos, el director también recordó una experiencia que vivió durante un viaje a Senegal , donde navegó en una pequeña embarcación cerca de uno de estos animales. \"El hipopótamo no dialoga. Escucha, pero luego te arranca la cabeza\", bromeó el invitado, que terminó calificando al animal de \"tramposillo\".",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "SIC Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Acidente no ginásio: antigo campeão europeu dos 800 metros sofre fratura vertebral",
+   "enlace": "https://sicnoticias.pt/desporto/modalidades/2026-12-23-antigo-campeao-europeu-dos-800-metros-sofre-fratura-vertebral-em-acidente-de-treino-f6aa84d6",
+   "publicada": "2026-12-23T23:37+00:00",
+   "vista": "2026-12-24T00:03+00:00",
+   "resumen": "O atleta espanhol Adrián Ben sofreu o acidente no ginásio ao deixar cair 180 quilos em cima do corpo e poderá estar até três meses em correr.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: HTTP Forbidden for url: https://sicnoticias.pt/desporto/modalidades/2026-12-23-antigo-campeao-europeu-dos-800-metros-sofre-fratura-v"
+  },
+  {
+   "fuente": "SIC Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Governo reformula regime de acolhimento familiar para idosos e adultos com deficiência",
+   "enlace": "https://sicnoticias.pt/pais/2026-12-23-governo-reformula-regime-de-acolhimento-familiar-para-idosos-e-adultos-com-deficiencia-556cc783",
+   "publicada": "2026-12-23T23:23+00:00",
+   "vista": "2026-12-24T00:03+00:00",
+   "resumen": "O acolhimento familiar é uma resposta social que consiste em integrar, temporária ou permanentemente, em famílias selecionadas de acordo com os critérios determinados, pessoas com 60 e mais anos ou adultos com deficiência a partir dos 18 anos.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: HTTP Forbidden for url: https://sicnoticias.pt/pais/2026-12-23-governo-reformula-regime-de-acolhimento-familiar-para-idosos-e-adulto"
+  },
+  {
+   "fuente": "SIC Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "SpaceX deteta uso \"não autorizado\" do Starlink por drones ucranianos",
+   "enlace": "https://sicnoticias.pt/especiais/guerra-russia-ucrania/2026-12-23-spacex-deteta-uso-nao-autorizado-do-starlink-por-drones-ucranianos-5c1a76c8",
+   "publicada": "2026-12-23T23:06+00:00",
+   "vista": "2026-12-24T00:03+00:00",
+   "resumen": "A empresa de Elon Musk limitou o acesso devido a potenciais usos militares, mas descobriu um uso generalizado não autorizado nas linhas da frente. As restrições geraram polémica envolvendo Musk, Trump e Zelensky.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: HTTP Forbidden for url: https://sicnoticias.pt/especiais/guerra-russia-ucrania/2026-12-23-spacex-deteta-uso-nao-autorizado-do-starli"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "A Europa perante o desafio de reforçar a segurança após novos ataques na Ucrânia",
+   "enlace": "https://cnnportugal.iol.pt/videos/a-europa-perante-o-desafio-de-reforcar-a-seguranca-apos-novos-ataques-na-ucrania/6b2c56ad0cf2c0fc744badcf",
+   "publicada": "2026-12-23T23:41+00:00",
+   "vista": "2026-12-24T00:03+00:00",
+   "resumen": "&lt;p&gt;Na &quot;Zona de Impacto&quot;, Filipe Caetano analisou a atualidade da guerra da Ucr&#xe2;nia e a possibilidade de uma opera&#xe7;&#xe3;o militar dos EUA em Cuba.&lt;/p&gt;",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"O Presidente da República não explicou quais as dúvidas que tem relativamente à potencial inconstitucionalidade das três normas\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/o-presidente-da-republica-nao-explicou-quais-as-duvidas-que-tem-relativamente-a-potencial-inconstitucionalidade-das-tres-normas/6b2c4f9f0cf294b9345ef044",
+   "publicada": "2026-12-23T23:17+00:00",
+   "vista": "2026-12-24T00:03+00:00",
+   "resumen": "&lt;p&gt;No &quot;Direito ao Assunto&quot; desta semana, Rog&#xe9;rio Alves, especialista em Direito da CNN Portugal analisou a decis&#xe3;o do Presidente da Rep&#xfa;blica, que aprovou o Or&#xe7;amento do Estado enviando tr&#xea;s normas para o Tribunal Constitucional, e as tr&#xe9;guas entre R&#xfa;ssia e Ucr&#xe2;nia.&lt;/p&gt;",
+   "texto": "\"O Presidente da República não explicou quais as dúvidas que tem relativamente à potencial inconstitucionalidade das três normas\"\n\t                Há 45 min\n\t            \nNo \"Direito ao Assunto\" desta semana, Rogério Alves, especialista em Direito da CNN Portugal analisou a decisão do Presidente da República, que aprovou o Orçamento do Estado enviando três normas para o Tribunal Constitucional, e as tréguas entre Rússia e Ucrânia.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Homem de 43 anos morre em despiste de motociclo em Aveiro",
+   "enlace": "https://www.noticiasaominuto.com/pais/3104635/homem-de-43-anos-morre-em-despiste-de-motociclo-em-aveiro#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-23T23:58+00:00",
+   "vista": "2026-12-24T00:03+00:00",
+   "resumen": "",
+   "texto": "Um homem de 43 anos morreu hoje na sequência de um despiste de motociclo em Oliveirinha, concelho de Aveiro, adiantou à Lusa fonte da GNR. O alerta para o acidente foi dado pelas 15:57, para um despiste de um motociclo na freguesia de Oliveirinha, Aveiro. Do acidente resultou uma vítima mortal, um homem de 43 anos, referiu à Lusa fonte da GNR. No local estiveram elementos dos bombeiros, do INEM e da GNR. Leia Também: Homem de 39 anos morre atropelado por camião em Vila Nova de Milfontes",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Ex-PM do Bangladesh pede a apoiantes que se reúnam na fronteira com Índia",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3104634/ex-pm-do-bangladesh-pede-aos-apoiantes-que-se-reunam-na-fronteira-com-india-antes-de-dia-26#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-23T23:58+00:00",
+   "vista": "2026-12-24T00:03+00:00",
+   "resumen": "",
+   "texto": "A ex-primeira-ministra do Bangladesh, Sheikh Hasina, convocou hoje os seus apoiantes para se reunirem perto da fronteira com a Índia antes de 26 de dezembro, num momento de escalada de tensão pelo possível regresso ao país. \"Vou para lá, estarei lá. Todos vós, reúnam-se em Tungipara ou Jessore antes do dia 26. Antes da noite do dia 26, reúnam-se, digam isso. Combinado?\", frisou Hasina na breve gravação fornecida à agência Efe pelo seu assessor, Abu Obaidha Arin. Na gravação, é também possível ouvir a voz de um homem que recebe as instruções de Hasina. Arin explicou à Efe que o desejo da antiga líder, que vive no exílio em Nova Deli, é que os seus apoiantes se concentrem num corredor que liga a principal passagem fronteiriça terrestre com a Índia ao bastião político da antiga mandatária, o distrito de Gopalganj. \"Estamos empenhados em fazer com que isso aconteça. Vamos certamente. Sua Excelência expressou a sua determinação e traçou planos para que as pessoas se reúnam na região fronteiriça de Benapole-Petrapole e nas áreas de Gopalganj, Jessore e Narail antes do seu regresso a casa, até à noite do dia 26\", destacou o assessor. \"Acreditamos que pelo menos 20 milhões de pessoas sairão para lhe dar as boas-vindas\", acrescentou. Nem a ex-governante nem o seu partido especificaram, nesta mensagem, o meio de transporte ou o percurso que utilizaria para a deslocação. O anúncio do regresso de Hasina elevou as tensões políticas no Bangladesh, onde o governo de Tarique Rahman insistiu que a ex-líder só pode regressar ao país através da extradição. O jornal bengali Prothom Alo noticiou hoje que Daca solicitou a Nova Deli a suspensão do tráfego de comboios de mercadorias entre os dois países. Hasina vive exilada na Índia desde que foi deposta na revolta popular de 2024, enfrentando uma sentença de morte, proferida à revelia, por crimes contra a humanidade relacionados com a repressão daqueles protestos. Leia Também: Partido diz que ex-primeira-ministra volta ao Bangladesh até dia 27",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "IA: EUA mantêm chips mais avançados, mas exportar os de \"nível inferior\"",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3104633/eua-vao-manter-chips-mais-avancados-mas-exportar-os-de-nivel-inferior-trump#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-23T23:55+00:00",
+   "vista": "2026-12-24T00:03+00:00",
+   "resumen": "",
+   "texto": "O Presidente norte-americano, Donald Trump, adiantou hoje que os EUA vão manter os chips para inteligência artificial (IA) \"mais avançados\", mas vão continuar a exportar os de \"nível inferior\", sem especificar se vai ratificar as restrições aprovadas pelo Congresso. \"A nossa política sobre os chips é simples: vamos fabricá-los nos Estados Unidos e manter os chips mais avançados para nós, como o Blackwell, enquanto exportamos outros chips muito, muito bons para todo o mundo\", frisou o republicano durante um evento na sua residência de Mar-a-Lago. Apesar das suas declarações, Trump ainda não confirmou se assinará as normas aprovadas por unanimidade no Congresso no último fim de semana, após o escândalo que envolve a empresa Nvidia. As normas aprovadas pretendem impedir a exportação dos chips de IA mais potentes para nações consideradas rivais, como China, Irão, Cuba e Coreia do Norte. O líder da Casa Branca defendeu que os Estados Unidos não podem desperdiçar a sua \"capacidade de fabrico de chips, que é incrível\", uma vez que o país \"lidera o mundo inteiro no setor dos chips\". \"Temos produtos excelentes e estamos muito à frente de todos. Mas exportaremos chips de um nível um pouco inferior; vamos vendê-los pelo mundo todo e ganhar muito dinheiro\", sublinhou Trump. O Congresso aprovou um pacote de leis com restrições depois de o CEO da Nvidia, Jensen Huang, ter confessado ter mantido uma relação com uma ex-executiva de uma empresa cliente da empresa tecnológica, uma mulher que os serviços de informação norte-americanos consideram ser uma espia chinesa. Trump, que apoiou Huang e a sua filosofia de exportação de chips, pode optar por não assinar, ratificar ou vetar a norma, tal como fez recentemente com a lei da transparência para a divulgação de mais documentos sobre o caso de tráfico sexual que envolve Jeffrey Epstein, embora republicanos e democratas se tenham unido para derrubar o seu veto. \"Com sorte, o mundo dependerá de nós, e não de outros países, para o fabrico de chips. Por isso, precisamos de ser inteligentes\", insistiu o chefe de Estado norte-americano. Na terça-feira, Trump tinha apontado que ia analisar a lei, referindo que \"cada palavra é muito importante, uma vez que afeta o comércio com a China\". Trump anunciou também hoje um acordo com a China para prolongar por seis meses, até 10 de julho, a trégua comercial que terminaria no próximo dia 10 de janeiro. \"Damo-nos muito bem, e isso é algo muito positivo\", explicou o Presidente, sublinhando que a China é o \"principal comprador\" das exportações norte-americanas e que, em resultado do acordo, importará bens dos Estados Unidos a níveis recorde. Leia Também: Trump evita comprometer-se com novas restrições à exportação de chips",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Burnham e Eisenkot garantem empenho em construir relação mais construtiva",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3104632/medio-oriente-burnham-e-eisenkot-garantem-empenho-em-construir-relacao-mais-construtiva#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-23T23:51+00:00",
+   "vista": "2026-12-24T00:03+00:00",
+   "resumen": "",
+   "texto": "O primeiro-ministro britânico, Andy Burnham, e o seu homólogo israelita, Gadi Eisenkot, manifestaram hoje o desejo de construir uma relação \"mais construtiva\" entre os dois países, adiantou Downing Street (gabinete do primeiro-ministro britânico). O encontro foi o primeiro entre ambos desde a chegada de Eisenkot ao poder e o governante israelita salientou \"a importância da relação estratégica entre Israel e o Reino Unido, e manifestou a intenção de aprofundar e fortalecer esta relação\", segundo um comunicado divulgado pelos israelitas. As relações entre os dois países deterioraram-se devido à guerra em Gaza e ao aumento da violência cometida pelos colonos na Cisjordânia. Ao tomar posse em Downing Street, em julho, Andy Burnham endureceu ainda mais o tom contra o anterior governo israelita, liderado por Benjamin Netanyahu. Em setembro, Londres decidiu impor sanções ao comércio com os colonatos na Cisjordânia. Em represália, Israel fechou o consulado britânico em Jerusalém Oriental, embora uma pequena equipa diplomática tenha permanecido no local. A eleição de Gadi Eisenkot é vista por Londres como uma oportunidade para iniciar uma \"nova fase\" nas relações bilaterais, um ponto destacado por Andy Burnham em 10 de dezembro, numa mensagem de felicitações enviada logo após a tomada de posse de Eisenkot. Os dois líderes comprometeram-se a \"trabalhar em conjunto para construir uma relação mais construtiva e colaborativa\" entre os seus países, bem como para \"enfrentar a ameaça representada pelo Irão\", indicou Downing Street. Andy Burnham enfatizou \"o compromisso constante do Reino Unido com a segurança de Israel e com uma solução de dois Estados\". O primeiro-ministro enfatizou ainda \"a urgência de responder à situação humanitária crítica em Gaza, de combater a violência dos colonos na Cisjordânia ocupada e de melhorar a situação de segurança no Líbano\". Por sua vez, Gadi Eisenkot assegurou que o seu Governo irá agir \"com determinação\" para erradicar atos classificados como \"criminalidade nacionalista na Judeia e Samaria (Cisjordânia)\", segundo o gabinete do primeiro-ministro israelita. O novo chefe de Governo reiterou ainda a sua determinação em obter \"o desmantelamento das capacidades de governação e militares do Hamas\" e em prevenir qualquer \"ameaça não convencional proveniente do Irão\". Leia Também: Eisenkot promete pôr fim à violência \"nacionalista\" na Cisjordânia",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Talibãs reivindicam ataque de retaliação contra exército paquistanês",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3104630/talibas-afegaos-reivindicam-ataque-de-retaliacao-contra-exercito-paquistanes#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-23T23:47+00:00",
+   "vista": "2026-12-24T00:03+00:00",
+   "resumen": "",
+   "texto": "Os talibãs afegãos anunciaram hoje um ataque contra um centro de informações do Exército paquistanês, que terá feito pelo menos 60 mortos e feridos, em resposta a um bombardeamento anterior das forças paquistanesas na província afegã de Paktika. No contexto de uma nova escalada de hostilidades entre os países vizinhos, o Ministério da Defesa talibã deu conta nas redes sociais de \"um ataque aéreo contra um centro conjunto de inteligência paquistanês\", onde se encontravam também jihadistas do Estado Islâmico, aliados das forças paquistanesas. Cabul costuma acusar o Exército paquistanês de colaborar com os jihadistas para desestabilizar o seu regime no Afeganistão. O Ministério, que não especifica o local nem a hora do ataque, afirma que o centro em causa ficou \"completamente destruído\" e que \"60 membros dos serviços de informações paquistaneses, do Estado Islâmico e de organizações corruptas\" acabaram, na sua maioria, \"feridos ou mortos\". Segundo os talibãs, o centro recolhia coordenadas de \"civis inocentes\" para os ataques aéreos realizados \"pelo regime militar paquistanês no Afeganistão\", além de \"organizar atividades de sabotagem e espionagem para comprometer a segurança no Afeganistão\". Horas antes, o Governo talibã do Afeganistão disse que pelo menos 12 civis morreram, a maioria mulheres e crianças, e cerca de 20 ficaram feridos num ataque aéreo paquistanês contra a província montanhosa de Paktika, no sudeste do país. \"O regime militar paquistanês realizou, mais uma vez, um ataque aéreo contra três residências civis na zona de Dungar Lagaad, no distrito de Barmal, província de Paktika […]. Segundo relatos preliminares, 12 civis foram mortos neste crime atroz contra a humanidade, a maioria deles mulheres e crianças\", declarou na rede social X o porta-voz dos talibãs, Hamdullah Fitrat. O governo do Paquistão confirmou a responsabilidade paquistanesa pelos ataques, argumentando que a ação teve como alvo vários \"esconderijos e refúgios\" utilizados pelos \"terroristas\" do Tehrik-i-Taliban Pakistan (TTP) — grupo conhecido como talibãs paquistaneses. \"Os alvos foram destruídos com precisão e os primeiros relatos indicam a morte de 19 'khawarij' (talibãs paquistaneses), incluindo comandantes que eram procurados\", declarou o ministro da Informação, Attaullah Tarar, na rede social X. Tarar afirmou ainda que os ataques destruíram grandes quantidades de armas e munições que se encontravam armazenadas nesses esconderijos. \"Embora o Paquistão continue empenhado na paz e estabilidade regionais, a proteção dos nossos cidadãos é a nossa prioridade máxima\", disse. \"A utilização persistente de solo afegão como base para o terrorismo transfronteiriço constitui uma ameaça inaceitável\", acrescentou. As hostilidades entre os países vizinhos intensificaram-se desde o início de dezembro, quando um grupo armado atacou Reko Diq, a principal mina de ouro e cobre do Paquistão. O Governo do Paquistão afirmou que o ataque foi planeado em solo afegão e, como retaliação, lançou um bombardeamento contra a província de Nimroz, no sudoeste do Afeganistão, que, segundo Islamabade, resultou na morte de mais de 30 insurgentes. O ministro da Informação paquistanês afirmou que o país teve como alvo um complexo utilizado para planear o atentado contra a mina de Reko Diq, antes de referir que entre os mortos estava um militante a quem atribuiu a autoria do atentado. Os talibãs afegãos anunciaram ter realizado ataques de retaliação em território paquistanês, alegando ter causado cerca de 25 mortos ou feridos entre as forças de segurança vizinhas, que já foi negado pelas autoridades de Islamabade. Em 10 de dezembro, as autoridades talibãs do Afeganistão defenderam o diálogo com o Paquistão para resolver as tensões entre os dois países. As relações entre Islamabade e Cabul mantêm-se tensas desde que os talibãs afegãos regressaram ao poder, em agosto de 2021, após um aumento da violência por parte de grupos insurgentes paquistaneses. Em julho, a Missão de Assistência das Nações Unidas no Afeganistão apresentou um balanço de 499 civis afegãos mortos, incluindo 37 crianças, e mais de 1.200 feridos entre 01 de outubro de 2025 e 30 de junho de 2026, sobretudo em resultado de bombardeamentos paquistaneses. Leia Também: Talibãs levantam restrições a levantamentos em bancos afegãos após 5 anos",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Emocionate. Foi assim que Diogo Leite reagiu ao vencer Supertaça italiana",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3104631/emocionate-foi-assim-que-diogo-leite-reagiu-ao-vencer-supertaca-italiana#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-23T23:38+00:00",
+   "vista": "2026-12-24T00:03+00:00",
+   "resumen": "",
+   "texto": "Diogo Leite foi uma das figuras da conquista da Supertaça italiana por parte da Lazio e teve uma reação que correu mundo devido ao sentimento do defesa central luso. O jogador português não conseguiu conter a emoção e acabou mesmo por desabar em lágrimas de alegria, após o apito final da partida desta terça-feira. De recordar que a Lazio venceu o Inter na final da Supertaça de Itália, por 2-1, e conquistou um troféu sete anos depois do último que ergueu. Confira o vídeo. Leia Também: Lazio acaba jejum de sete anos e vence Inter na Supertaça de Itália",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Tobías Andrada interessa ao Benfica e 'fórmula Enzo' pode ser solução",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3104629/tobias-andrada-interessa-ao-benfica-e-formula-enzo-pode-ser-solucao#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-23T23:16+00:00",
+   "vista": "2026-12-24T00:03+00:00",
+   "resumen": "",
+   "texto": "O Benfica está à procura de uma maneira de contratar o novo médio prodígio da Argentina, com Tobías Andrada a estar nos planos dos encarnados para o mercado de janeiro. A imprensa argentina desta quarta-feira dá conta de que o centrocampista do River Plate está no radar do clube da Luz há alguns meses e uma proposta pode mesmo vir a ser formalizada ao longo do defeso de inverno. As informações adiantadas pelo portal El Crack Deportivo revelam que o emblema das águias tem vindo a estar atento ao desenvolvimento do jogador de 19 anos de idade e que poderá utilizar a mesma fórmula do negócio que levou Enzo Fernández para o Estádio da Luz para convencer o Millonarios a deixar o jovem talento sair. Este método consiste na contratação por um valor inferior ao esperado por parte do Benfica, mas com a equipa de Marco Silva a não ficar com a totalidade do passe de Tobías Andrada, de modo a que, tal como aconteceu com Enzo Fernández, o River Plate possa vir a receber uma verba ainda mais avultada em caso de futura venda. No caso em questão, o clube argentino acabou por receber do Benfica cerca de 10 milhões de euros por 75% do passe do médio, ficando com 25% que acabaram por render, apenas seis meses depois, mais 30 milhões de euros aquando da transferência do campeão do mundo para o Chelsea, por 120 milhões de euros. As relações entre os dois clubes ficaram fortalecidas desde então, e até poderá haver um nome que dê uma 'palavrinha' a Tobías Andrada, já que Nicolás Otamendi esteve no emblema encarnado há pouco tempo, sendo mesmo capitão da equipa das águias. De acordo com a mesma publicação, as negociações entre os dois clubes vão ser iniciadas desde o início do mercado de transferências de inverno, com a 'fórmula Enzo' a estar na mente dos dirigentes dos dois históricos do futebol internacional. Outra das razões apelativas para o médio centro albiceleste querer ingressar no plantel do Benfica pode mesmo ser o contingente de sucesso que os encarnados têm atualmente como ativos. O mais claro é mesmo Gianluca Prestianni, que tem estado num momento de forma impressionante e já reservou o seu futuro ao clube da Luz, ao renovar contrato por mais dois anos, sendo que também Claudio Echeverri, que está emprestado pelo Manchester City até ao fim da época e conta com uma opção de compra avaliada em cerca de 21 milhões de euros, tendo os ingleses reservado o direito a recuperá-lo, no futuro, por 50 milhões de euros. Tobías Andrada realizou um total de 39 partidas pelo River Plate ao longo da temporada de 2026, acumulando cinco golos marcados e ainda outras três assistências em todas as competições. 𝗕𝗘𝗡𝗙𝗜𝗖𝗔 𝗔𝗡𝗔𝗟𝗜𝗭𝗔 𝗛𝗔𝗖𝗘𝗥 𝗨𝗡𝗔 𝗢𝗙𝗘𝗥𝗧𝗔 𝗣𝗢𝗥 𝗧𝗢𝗕Í𝗔𝗦 𝗔𝗡𝗗𝗥𝗔𝗗𝗔 Según pudo averiguar El Crack Deportivo, Benfica tiene en la mira a Tobías Andrada y evalúa presentar una oferta formal por el volante de River, que se convirtió en una pieza clave para Leonardo Ponzio. El conjunto portugués pretende repetir la fórmula que utilizó con Enzo Fernández, adquiriendo la mayoría del pase y dejando al Millonario un porcentaje de una futura venta. https://t.co/PeUtGYQYPP — El Crack Deportivo (@CrackDeportivo_) December 23, 2026 Oficial: Prestianni renova contrato com o Benfica e cláusula dá que falar O Benfica anunciou esta quarta-feira a renovação do contrato de Gianluca Prestianni, com a cláusula de rescisão a ter sido aumentada para os 110 milhões de euros, assim como o salário auferido pelo avançado internacional pela Argentina. O vínculo do camisola 25 foi prolongado até junho de 2031. Davide Rodrigues Araújo | 19:04 - 23/12/2026",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Paraguai decreta \"catástrofe climática\" após 24 mortos ligadas ao El Niño",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3104624/paraguai-decreta-catastrofe-climatica-apos-24-mortos-em-tempestades-el-nino#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-23T23:09+00:00",
+   "vista": "2026-12-24T00:03+00:00",
+   "resumen": "",
+   "texto": "O Presidente do Paraguai, Pedro Alliana, decretou hoje o estado de \"catástrofe climática\" devido a inundações e tempestades, ligadas ao fenómeno El Niño, que fizeram 24 mortos e afetaram pelo menos 160 mil pessoas nas últimas semanas. O estado de catástrofe climática, declarou Alliana em conferência de imprensa, vigorará por 120 dias e poderá ser prorrogado, visando \"mobilizar as forças armadas, com todos os seus meios, para contribuir para as evacuações e operações de resgate, o envio de ajuda\" (...), os cuidados de saúde e a implementação de medidas de proteção contra as cheias\". Esta medida tem como \"único objetivo recorrer às forças armadas\" e \"não implica um estado de exceção nem uma restrição de direitos\", refere o decreto. \"A situação é crítica e obriga-nos a dar um passo em frente\", sublinhou o chefe de Estado ao explicar a sua decisão. \"Infelizmente, as previsões revelaram-se corretas (...) em relação ao fenómeno El Niño\", acrescentou. As inundações, tempestades e outros desastres naturais relacionados fizeram 24 mortos em 11 dias no país sul-americano, segundo o decreto. O El Niño, que aquece as águas de uma parte do Pacífico, provoca ou intensifica secas em algumas regiões do mundo e inundações noutras. O episódio atual é o mais intenso desde o início dos registos modernos, em 1950, afirmou a Organização Meteorológica Mundial, da ONU. Há várias semanas que o Paraguai enfrenta a subida lenta, mas contínua, do nível de vários cursos de água — incluindo os rios Paraguai e Paraná —, em consequência das chuvas intensificadas pelo El Niño. Na capital, Assunção, o rio Paraguai pode, nos próximos dias, superar o seu pico histórico de 9,01 metros, registado em 1983. Na quarta-feira, o nível atingia os 8,82 metros e poderia atingir os 9,50 metros nos primeiros dias de janeiro, segundo as projeções oficiais. \"Não temos um dia preciso, mas sim um intervalo entre 26 de dezembro e 05 de janeiro\", declarou à imprensa Eduardo Mingo, diretor do serviço de Meteorologia e Hidrologia. \"Está previsto um episódio de chuvas para este fim-de-semana\", adiantou, ao lado de Alliana. Segundo dados apresentados à imprensa, em Concepción e Rosario (norte), o Paraguai já ultrapassou as suas cheias históricas — registadas, respetivamente, em 1992 e 1983. No início da semana, um balanço oficial apontava que 160 mil pessoas tinham sido afetadas pelas inundações no Paraguai, grande parte das quais retiradas das suas habitações. Em Assunção, os cais do porto fluvial ficaram submersos, e várias ruas nas imediações da sede do governo tiveram de ser interditadas. O principal aterro sanitário, nos arredores do sul da capital, também está sob ameaça. No dia 08 de dezembro, uma forte tempestade, com ventos até 120 km/h, atingiu Assunção e a sua região, fazendo 12 mortos e deixando sem energia elétrica grande parte deste aglomerado urbano com cerca de dois milhões de habitantes. \"A situação climática não apresenta qualquer melhoria\", sublinha o decreto. Leia Também: Sobe para 88 o número de mortos no Equador devido às chuvas do El Niño",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Polícia detido por alegada posse e distribuição de pornografia infantil",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3104617/policia-detido-por-alegada-posse-e-distribuicao-de-pornografia-infantil#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-23T23:07+00:00",
+   "vista": "2026-12-24T00:03+00:00",
+   "resumen": "",
+   "texto": "Um agente da polícia local do município de Coria, na província espanhola de Cáceres, ficou sujeito a prisão preventiva, em regime de isolamento e sem direito a fiança, por alegados crimes de posse e distribuição de pornografia infantil. A detenção foi levada a cabo pela Polícia Nacional, no decorrer de uma investigação conduzida a partir de Madrid, de acordo com agência EFE. O mesmo meio assinalou que a habitação do suspeito, na localidade de Montehermoso, foi alvo de uma busca domiciliária, na qual foi encontrado material pornográfico, incluindo pornografia infantil. Não foram divulgadas nem a data exata da detenção, nem as circunstâncias dos factos que estão a ser investigados. No entanto, o Tribunal Superior de Justiça da Extremadura (TSJEx) confirmou ao El Periodico Extremadura que o Tribunal n.º 1 de Plasencia autorizou, há cerca de um mês, a entrada e a busca numa residência em Montehermoso. A detenção ocorreu, assim, há cerca de 20 dias. O polícia já terá sido afastado das suas funções pela Câmara Municipal, pelo menos de forma temporária. O processo permanece sob sigilo de instrução e as ações judiciais continuam em curso. Leia Também: Morreu a portuguesa que caiu à água ao entrar em barco de Natal em Vigo",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Líbano pede maior firmeza perante protestos do Hezbollah",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3104584/medio-oriente-pm-libanes-pede-maior-firmeza-perante-protestos-do-hezbollah#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-23T23:02+00:00",
+   "vista": "2026-12-24T00:03+00:00",
+   "resumen": "",
+   "texto": "O primeiro-ministro do Líbano, Nawaf Salam, ordenou às forças de segurança que atuem \"com maior firmeza\" contra os responsáveis pelos distúrbios, na sequência da \"escalada de violência\" na capital, Beirute, nos protestos organizados movimento pró-iraniano Hezbollah nas últimas semanas. \"Dei instruções sobre a necessidade de agir com maior firmeza contra os agitadores e de ser mais rigoroso ao levar os autores à justiça competente, para que recebam a devida punição\", frisou o governante nas redes sociais. Salam fez o anúncio após uma primeira reunião de emergência com os ministros da Defesa, do Interior e da Justiça, Michel Mansa, Ahmad al-Hajjar e Adel Nassar, respetivamente. O encontro foi convocado \"perante a escalada de violência e os bloqueios de estradas\" que ocorreram esta quarta-feira na capital libanesa e no distrito de Metn, na província do Monte Líbano. Horas antes, também através das suas redes sociais, o primeiro-ministro criticou os protestos convocados pelo grupo xiita. \"Fechar as ruas de Beirute, queimar as suas oliveiras e palmeiras, bem como a árvore de Natal no seu centro, não nos devolverá um palmo de terra ocupado, nem reconstruirá uma escola ou uma casa destruída. Pelo contrário, isto semeia, e alimenta, as sementes da discórdia para as quais tanto alertámos\", lamentou. \"Será que alguém vai aprender a lição?\", questionou Salam, perante uma nova ronda de protestos que paralisou a estrada que liga Beirute ao seu aeroporto internacional, num momento de tensões provocadas pela queima de uma árvore de Natal e de oliveiras à margem das manifestações em massa. O caso está já a ser alvo de uma investigação judicial, enquanto o Hezbollah se demarcou do incidente ocorrido na Praça dos Mártires, no coração do centro de Beirute, local habitualmente palco de protestos e manifestações. Meios de comunicação social locais indicaram que o Hezbollah vai terminar o protesto durante a tarde, esperando-se que, com isso, o exército possa reabrir a via de acesso ao aeroporto. A expectativa é que, coincidindo com as festas de Natal, os protestos cessem nos próximos dois dias. Há semanas que o Hezbollah apela aos seus apoiantes para uma série de protestos contra várias decisões do governo libanês. Entre estas, estão a campanha de desarmamento do movimento xiita e a decisão de encaminhar para o conselho judicial do país o caso da apreensão de mais de meia tonelada de explosivos pertencentes ao grupo, um episódio que o partido-milícia considera uma afronta intolerável às suas prerrogativas na área da segurança. Leia Também: Médio Oriente: Rússia defende solução político-diplomática para conflitos",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Já está em vigor a trégua de Natal entre Ucrânia e Rússia",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3104605/ja-esta-em-vigor-a-tregua-de-natal-entre-ucrania-e-russia#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-23T21:20+00:00",
+   "vista": "2026-12-24T00:03+00:00",
+   "resumen": "",
+   "texto": "A primeira de três tréguas de Natal acordadas entre Moscovo e Kyiv com a mediação norte-americana entrou em vigor, após um dia intenso de bombardeamentos russos que resultaram na morte de 17 ucranianos. A trégua entrou em vigor depois da meia-noite (hora local, 21:01 em Portugal continental) e prolonga-se até ao final de dia 25. Foi Kyiv que propôs um cessar-fogo de 48 horas — a 24 e 25 de dezembro — por ocasião do Natal católico, período em que a nova Igreja Ortodoxa Ucraniana celebra, atualmente, o nascimento de Jesus Cristo. Após a hora definida para o início, o Ministério da Defesa russo anunciou o início da primeira das três cessações de hostilidades. \"Em conformidade com a decisão do Comandante Supremo em Chefe das Forças Armadas da Federação Russa, será estabelecido um cessar-fogo na zona da Operação Militar Especial na Ucrânia, a partir das 0h01 (hora de Moscovo) do dia 24 de dezembro até às 0h01 (hora de Moscovo) do dia 26 de dezembro de 2026\", refere o comunicado publicado esta quarta-feira pelo Ministério. A Rússia designa a invasão em grande escala da Ucrânia, iniciada em fevereiro de 2022, de \"Operação Militar Especial\". O Ministério da Defesa russo adiantou que as suas unidades \"cessarão completamente\" os ataques da sua artilharia, mísseis e aviação, bem como o lançamento de armamento de precisão de longo alcance e de drones \"em todo o território da Ucrânia\", tanto na frente como na retaguarda. A trégua não abrange especificamente o Mar Negro, embora o porta-voz do Kremlin, Dmitri Peskov, tenha esclarecido à imprensa, há uma semana, que Moscovo também suspenderá as suas operações nesta região caso Kyiv faça o mesmo. O Ministério da Defesa acrescentou que o Exército russo \"dará uma resposta adequada\" caso o inimigo viole o cessar-fogo ou tente atingir alvos em território nacional. O Presidente dos Estados Unidos, Donald Trump, anunciou, em meados deste mês, ter chegado a acordo com os homólogos russo, Vladimir Putin, e ucraniano, para duas tréguas de 48 horas cada, uma do Ano Novo, entre 31 de dezembro e 01 de janeiro, e outra de 06 a 07 de janeiro, por ocasião do Natal ortodoxo. Kyiv propôs também uma terceira trégua, a 24 e 25 de dezembro, datas em que a nova Igreja Ortodoxa da Ucrânia passou a celebrar o nascimento de Jesus Cristo. O Kremlin, que sustenta que as duas primeiras tréguas foram propostas por Putin a Trump durante uma conversa telefónica entre ambos, ponderou a proposta durante vários dias antes de a aceitar. As negociações de paz entre as duas partes continuam, porém, bloqueadas sobre o futuro das regiões ocupadas pela Rússia após a invasão em grande escala, iniciada em 24 de fevereiro de 2022, e garantias de segurança a Kyiv que previnam uma nova agressão russa. O Presidente ucraniano, Volodymyr Zelensky, ameaçou hoje responder caso a Rússia viole a trégua de 48 horas de Natal. \"Responderemos na mesma moeda se a Rússia violar a trégua\", disse Zelensky no seu discurso diário, transmitido pelas redes sociais, após \"um dos maiores ataques de todo o ano\", num dia de intensos bombardeamentos por parte das forças armadas russas, incluindo na capital, e que resultaram em pelo menos 17 mortes de civis e dezenas de feridos. \"A Ucrânia está pronta para fornecer tudo o que for necessário para a paz. Reagiremos reciprocamente se houver violações por parte da Rússia\", declarou o líder ucraniano. Anteriormente, Moscovo ameaçou igualmente com uma resposta imediata e \"em grande escala\", caso as forças ucranianas violem a trégua de Natal. \"A qualquer tentativa das forças armadas ucranianas de violar o cessar-fogo, os nossos militares reagirão prontamente, como sempre, de forma imediata e em grande escala\", declarou hoje o porta-voz do Kremlin, durante a conferência de imprensa diária por telefone. Dmitri Peskov sublinhou que a Rússia defende a trégua natalícia, apesar dos intensos ataques levados a cabo por ambos os lados nas últimas horas. \"Da parte russa, a trégua entrará em vigor. Se a parte ucraniana também a respeitar, a trégua será cumprida\", acrescentou. Segundo Volodymyr Zelensky, a equipa de negociação de Kyiv esteve hoje em contacto com a mediação norte-americana, confirmando a primeira fase da trégua, que deverá ser sucedida por outras duas por ocasião do Natal Ortodoxo e do Ano Novo. [Notícia atualizada às 22h04] Leia Também: Zelensky avisa Moscovo que responderá a violações do cessar-fogo",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Site e app da Caixa continuam com problemas de acesso",
+   "enlace": "https://rr.pt/noticia/pais/2026/12/23/site-e-app-da-caixa-continuam-com-problemas-de-acesso/498806/?utm_medium=rss",
+   "publicada": "2026-12-23T23:35+00:00",
+   "vista": "2026-12-24T00:03+00:00",
+   "resumen": "Centro Nacional de Cibersegurança previa o restabelecimento dos serviços digitais até esta quarta-feira. Três dias depois do ciberataque, persistem os constrangimentos.",
+   "texto": "Ciberataque\nSite e app da Caixa continuam com problemas de acesso\n23 dez, 2026 - 23:35 • Redação\nCentro Nacional de Cibersegurança previa o restabelecimento dos serviços digitais até esta quarta-feira. Três dias depois do ciberataque, persistem os constrangimentos.\nO site e a aplicação da Caixa Geral de Depósitos (CGD) continuam a apresentar problemas de acesso na noite desta quarta-feira, apesar da previsão de restabelecimento dos serviços digitais até ao final do dia.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui.\nNa segunda-feira, o Centro Nacional de Cibersegurança (CNCS) indicava que era \"expectável que os acessos ao website e à aplicação sejam restabelecidos progressivamente durante os próximos dois dias\".\nContudo, perto do final desta quarta-feira, persistem os constrangimentos no acesso às duas plataformas digitais do maior banco português.\nO ataque informático à Caixa Geral de Depósitos, ocorrido no domingo, levou à suspensão preventiva dos serviços digitais por razões de segurança.\n- Edição da Noite\n- 24 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"Natal de Encontro\": Bispo do Algarve convida à construção \"de esperança\"",
+   "enlace": "https://rr.pt/noticia/religiao/2026/12/23/natal-de-encontro-bispo-do-algarve-convida-a-construcao-de-esperanca/498805/?utm_medium=rss",
+   "publicada": "2026-12-23T23:20+00:00",
+   "vista": "2026-12-24T00:03+00:00",
+   "resumen": "D. Vitorino Soares incentiva diocesanos a serem «promotores de encontros» e lembra idosos, isolados e doentes.",
+   "texto": "D. Vitorino Soares\n\"Natal de Encontro\": Bispo do Algarve convida à construção \"de esperança\"\n23 dez, 2026 - 23:20 • Ecclesia\nD. Vitorino Soares incentiva diocesanos a serem «promotores de encontros» e lembra idosos, isolados e doentes.\nO bispo do Algarve partilha três notas com a diocese na mensagem de Natal que levam ao encontro e apontam para o futuro, inspirados a partir da imagem do farol, “que é luz, estrela, orientação”.\n“Que neste Natal de 26, Deus também nos possa encontrar, mas que também nós possamos ser promotores de encontros com muitos outros, particularmente para aqueles onde esta estrela, este farol ainda não brilha nas suas vidas”, disse D. Vitorino Soares.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\nO bispo do Algarve afirma que o Natal “é sempre” o encontro com o menino Deus, que nesta diocese tem a inspiração a partir da imagem do farol, o símbolo das visitas pastorais, “que é também essa luz, essa estrela, essa orientação”, e segurança.\nNa mensagem intitulada ‘Natal de Encontro’, a primeira nota de D. Vitorino Soares é propor que acolham “a forma de ser Deus também na vida pessoal e na vida comunitária”, e que esse encontro os leve a aproximarem-se dos outros, “aqueles que nem sempre têm capacidade ou possibilidade de usufruir deste encontro”.\nA terceira e última nota, tem a ver com o futuro, e D. Vitorino Soares pedem que sejam “construtores de uma esperança que não é uma ficção”, mas é essa “vida nova” o “menino acaba por gerar”, que permite um renascimento, uma recuperação, e uma renovação.\n“É ele que renova todas as coisas, e é nele também que confiamos para que possa ser elo de esperança num futuro: um futuro de mais fraternidade, um futuro também de mais humanidade, mas sobretudo um futuro também de encontro e de encontros”, explica o bispo do Algarve, na mensagem ‘Natal de Encontro’, gravada junto presépio do Paço Episcopal.\n- Edição da Noite\n- 24 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "RTVC",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "La exposición «Reyes del Mundo» de la RFEF llega a Tenerife",
+   "enlace": "https://rtvc.es/la-exposicion-reyes-del-mundo-de-la-rfef-llega-a-tenerife/",
+   "publicada": "2026-12-22T18:26+00:00",
+   "vista": "2026-12-24T00:03+00:00",
+   "resumen": "",
+   "texto": "Todos los aficionados de la isla de Tenerife podrá visitar la exposición entre los días 27 y 28 de diciembre en la sede del Cabildo\nLa Copa del Mundo conquistada por la Selección española en 2026 llegará a Tenerife los próximos 27 y 28 de diciembre con la exposición itinerante «Reyes del Mundo» organizada por la Real Federación Española de Fútbol (RFEF). La muestra podrá visitarse en la sede del Cabildo de Tenerife, en Santa Cruz, donde los aficionados tendrán la oportunidad de contemplar de cerca el trofeo que acredita el triunfo mundialista.\nTenerife será la última parada de esta gira por distintos territorios de España, que comenzó en octubre y que permitirá acercar a la ciudadanía uno de los grandes acontecimientos deportivos del año. La iniciativa adquiere un significado especial para la Isla por la participación del futbolista tinerfeño Pedri, natural de Tegueste, en la Selección campeona, así como del grancanario Yéremy Pino.\nLa Copa del Mundo podrá visitarse el 27 y 28 de diciembre\nLa exposición abrirá sus puertas el domingo 27 de diciembre, de 10:30 a 19:00 horas, y el lunes 28, de 09:30 a 19:00 horas, en la sede del Cabildo de Tenerife.\nEl acceso será gratuito y se realizará por estricto orden de llegada. Los visitantes deberán registrarse en el propio acceso, siguiendo las indicaciones del personal de la organización de la RFEF, que facilitará un ticket de entrada. No será necesario realizar una inscripción previa y disponer del ticket no supondrá prioridad de acceso.\nLa inauguración institucional tendrá lugar el día 27 a partir de las 09:30 horas, con la participación de representantes del Cabildo, el Ayuntamiento de Santa Cruz de Tenerife y la Federación Interinsular de Fútbol de Tenerife.\nTenerife vuelve a recibir el trofeo mundialista\nLa llegada de la Copa del Mundo supone también un reencuentro con una imagen que ya forma parte de la memoria deportiva de la Isla. El alcalde de Santa Cruz de Tenerife, José Manuel Bermúdez, recordó que la capital tinerfeña ya acogió el trofeo en 2010, después de que España conquistara su primera estrella mundialista.\nPor su parte, el vicepresidente del Cabildo, Lope Afonso, animó a las familias y especialmente a los más jóvenes a visitar la muestra, que también incluirá imágenes del recorrido de la Selección española hasta alcanzar el título y objetos de los jugadores.\nLa iniciativa está organizada por la RFEF con la colaboración del Cabildo de Tenerife y la Federación Interinsular de Fútbol de Tenerife, cuyo presidente, Alejandro Morales Mansito, destacó que la Isla será el destino que pondrá el broche final a esta gira nacional.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "El centro de La Laguna brilla con la visita de Papá Noel",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/cabalgata-papa-noel-en-la-laguna/",
+   "publicada": "2026-12-24T00:00+00:00",
+   "vista": "2026-12-24T00:03+00:00",
+   "resumen": "Santa Claus recorrió el casco histórico en una cabalgata con carrozas, música, personajes y cargada de miles de caramelos y de 5.000 peluches para los más pequeños de la casa",
+   "texto": "El centro histórico de La Laguna se transformó ayer por la noche en un gran escenario navideño a cielo abierto para recibir a Papá Noel, en la que ya se consolida como la cabalgata más espectacular de Canarias de este final de año , destacaron desde el Ayuntamiento. Así, desde las 19.00 horas, miles de personas abarrotaron las calles de la ciudad generando una atmósfera festiva y familiar en cada metro del recorrido. El desfile contó con varias carrozas temáticas cargadas de luz, color y sonido, además de numerosos iconos y figuras representativas de estas fechas, tales como los elfos, las galletas adornadas y los renos, entre otros ayudantes mágicos. Tampoco faltaron los hinchables de grandes dimensiones dedicados a superhéroes, un tren de fantasía y siete vehículos engalanados con una amplia representación de los grandes clásicos del cine infantil, entre los que se encontraban personajes que nunca antes habían desfilado en el Archipiélago, apuntaron. Todo el trayecto se aderezó con la música de bandas y fanfarrias que levantaron al público lagunero al ritmo de villancicos y temas reconocibles por todos los miembros de la familia, como preludio al gran cierre que protagonizó el propio Papá Noel, quien repartió por primera vez 5.000 peluches entre los niños y niñas que se dieron cita en la ciudad para verlo, además de miles de caramelos sin gluten. Navidad lagunera Al término de la comitiva, el alcalde de La Laguna, Luis Yeray Gutiérrez, subrayó “el orgullo que supone ver un espacio tan único como nuestro casco histórico, bajo las luces del encendido navideño, brillar nuevamente con una noche cargada de emociones y pensada para todos los públicos y sin ningún tipo de excepciones, gracias al tramo sin ruido y al puesto adaptado para personas con discapacidad”. Mientras, el concejal de Fiestas, Dailos González, aludió también al gran ambiente que se vivió en las calles de la zona centro, “en una de esas grandes veladas que quedan grabadas en la memoria de grandes y pequeños y en el álbum de recuerdos de esta mágica Navidad lagunera, que ha atraído a personas de todos los rincones de Canarias para vibrar con propuestas tan atractivas como esta primera gran cabalgata, el Campamento Real o la Plaza de la Navidad”.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "La ampliación del centro de salud de Tacoronte, en riesgo de sufrir un nuevo retraso por falta de presupuesto",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/retraso-obras-centro-de-salud-tacoronte/",
+   "publicada": "2026-12-24T00:00+00:00",
+   "vista": "2026-12-24T00:03+00:00",
+   "resumen": "La Asociación de Usuarios confirma que la actuación no está contemplada en los presupuestos generales del próximo año",
+   "texto": "La Asociación de Usuarios del Centro de Salud de Tacoronte advierte de un posible nuevo retraso en la obra de ampliación tras la reunión mantenida ayer con el gerente de Atención Primaria de Tenerife, Juan José Afonso, para confirmar si los Presupuestos Generales de Canarias del próximo año contemplaban una partida para esta actuación. El presidente de la citada asociación, José Ángel Amador, y los otros dos representantes de la asociación que asistieron al encuentro confirmaron “que no hay dinero presupuestado para la reforma pese a que estaba contemplado en las cuentas de 2018 y se dispone del remanente de 1,2 millones de euros del año pasado que no se gastó, a no ser que se lo hayan llevado para otra isla”, matiza. Según Amador, el gerente les trasladó que, “a pesar de la reducción de las partidas presupuestarias destinadas a Atención Primaria de Tenerife para 2027, el Servicio Canario de la Salud (SCS) mantiene su compromiso de ejecutar las obras del centro de salud de Tacoronte”. Por lo tanto, añade, “se vuelve a crear una situación grave de incertidumbre y después de tantas promesas incumplidas nos cuesta creer cualquier compromiso que venga de la Consejería de Sanidad”, confiesa el presidente. En este sentido, considera que “tiene que haber una involucración por parte del Ayuntamiento en su globalidad y de los concejales en particular, una presión real que hasta ahora no ha existido” y propone aunar fuerzas y crear un grupo institucional de trabajo para vigilar los plazos, las obras y las carencias del servicio. Durante el encuentro, también se les informó que la licitación de la fase I está prevista para enero de 2027,y duración será de ocho meses, un plazo que piden reducir. Asimismo, se les comunicó que el 11 de noviembre salió a licitación la redacción del proyecto del transformador eléctrico para el centro y que se está gestionando la cesión, por parte del Ayuntamiento al Servicio SCS, de una parcela en la cabecera del aparcamiento para instalar un ascensor de acceso.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "El Cabildo impone por decreto a los trabajadores el servicio de tranvía en Navidad",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/tranvia-de-tenerife-servicio-suspendido/",
+   "publicada": "2026-12-24T00:00+00:00",
+   "vista": "2026-12-24T00:03+00:00",
+   "resumen": "El decreto aprobado posibilita a Metropolitano exigir a los trabajadores realizar horas extras obligatorias, lo que ha generado entre los sindicatos dudas legales y operativas",
+   "texto": "Tras un nuevo corte ayer del servicio del tranvía entre las 14.20 y las 18.30 horas, sumando ya un total de más de 40 horas en lo que va de mes, la presidenta del Cabildo, Rosa Dávila, ha impuesto por decreto la obligación a Metropolitano , empresa gestora del servicio, de garantizar la prestación íntegra del tranvía durante todas las fiestas navideñas, hasta el próximo 6 de enero, lo que le permite acudir a medidas extraordinarias como la prestación obligatoria de los servicios. Así, dicho decreto determina el carácter “extraordinario” de la situación de orden público y proporciona a Metropolitano la cobertura jurídico-administrativa necesaria para exigir la realización de las horas extraordinarias que resulten imprescindibles, incluso cuando no sean voluntarias, dentro de los supuestos previstos en el Estatuto de los Trabajadores. Esta decisión se adoptó ayer tras la última reunión celebrada entre Cabildo, Metropolitano y el comité de empresa para tratar de desbloquear la crisis que atraviesa el servicio. En concreto, el decreto recoge que se constata “la existencia de un riesgo de daño extraordinario y desproporcionado por la situación de interrupción del servicio público esencial del transporte colectivo de viajeros de metro ligero” entre los municipios de Santa Cruz y La Laguna durante el período navideño, es decir, desde hoy y hasta el 6 de enero de 2027, ambos inclusive. Por lo que en el decreto se insta a Metropolitano a que adopte “las medidas organizativas necesarias para el correcto cumplimiento de la planificación íntegra de los servicios durante las fiestas de Navidad-Reyes, eliminando o minimizando, en su caso, las disfunciones que se han venido produciendo y que se prevén, nuevamente, que se puedan producir”. “Metropolitano va a tener que aplicar el decreto dado que estamos en una situación que requiere garantizar el orden público, el orden ciudadano y la movilidad natural de las personas”, manifestó el vicepresidente segundo del Cabildo, José Miguel Ruano. Argumentó que el tranvía desempeña un papel relevante en la movilidad metropolitana con más de 80.000 viajes diarios y, en caso de interrupción total, el trasvase hacia el vehículo privado supondría llevar a las carreteras un incremento de más de cerca de 16.000 desplazamientos adicionales, empeorando las colas e incrementando la siniestralidad. “El decreto va a dar título jurídico-administrativo a la empresa para que, si es necesario que algunas personas realicen algunas horas extras, tengan que hacerlas y no sea voluntario decidir hacerlas o no”, enfatizó. Ruano insistió en que la realización de estas horas extraordinarias necesarias no puede quedar exclusivamente a voluntad de los trabajadores porque es un “servicio público”. De hecho, Ruano puso como ejemplo cuando un agente de medio ambiente ha superado ya sus 80 horas extras y ocurre un incendio forestal, “pues tendrá que acudir al incendio y ya después se verá cómo se compensa”, indicó. “Pues esto es lo mismo, este no es un momento ordinario del año y presenta un escenario de orden público que es necesario preservar”, argumentó. Asimismo, fue tajante al señalar que mientras no se recupere la normalidad del servicio, “la negociación del convenio colectivo con los trabajadores del tranvía queda suspendida”. Desde la parte sindical, tanto CC.OO. como USO-Canarias manifestaron su sorpresa ante este decreto y sus dudas respecto a cómo Metropolitano va a aplicarlo y su legalidad, ya que hasta la tarde ayer desde la empresa aún no les habían comunicado nada al respecto. CC.OO. y USO “¿Hasta cuándo me voy a tener que quedar y cómo? Yo tengo un horario y si me encuentro fatigado no puedo seguir conduciendo. Y el servicio se está parando no por los conductores, sino porque faltan reguladores. Y los compañeros que tienen que trabajar ya lo están haciendo, y nosotros no podemos doblar turnos. Tenemos que preguntar a un abogado”, manifestaba ayer Javier López, representante de CC.OO. en el comité de empresa, que valoró la obligatoriedad de las horas extras como “muy peligroso”, por motivos “de seguridad”. Además, mostró su sorpresa ante el anuncio del decreto ya que durante la reunión de ayer no se habló “nada” al respecto. “Y lo que también nos choca es como nadie de la organización de la empresa se hace responsable de nada, cuando llevamos meses diciendo que esto iba a pasar”, enfatizó. Por su parte, Antonio Perdomo, secretario de Acción Sindical de USO-Canarias, trasladó también sus dudas respecto al decreto y “cómo van a obligar a cubrir los servicios”: “Estaremos vigilantes para que cualquier medida adoptada respete la legislación laboral, el derecho al descanso y la seguridad y salud de los trabajadores y usuarios. Garantizar un servicio público no puede hacerse a costa de los derechos de quienes lo prestan”. Y recordó que desde USO-Canarias comparten la necesidad de garantizar un transporte público seguro, regular y de calidad, pero que llevan meses advirtiendo, tanto públicamente como ante la Inspección de Trabajo, de los problemas estructurales en Metropolitano. Además, apuntó que los parones del servicio se están produciendo por un problema de falta de plantilla y que no son una “medida de presión” para la negociación que se viene realizando desde enero sobre el convenio colectivo, aunque desde el Cabildo estén mezclando ambos temas.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Más de 100 coches abandonados en Santa Cruz acaban en la chatarra",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/coches-abandonado-en-santa-cruz/",
+   "publicada": "2026-12-24T00:00+00:00",
+   "vista": "2026-12-24T00:03+00:00",
+   "resumen": "El Ayuntamiento implanta nuevas medidas para poder acelerar la retirada de vehículos sin movilidad que ocupan aparcamientos en las calles, acelerando los traslados al depósito",
+   "texto": "Los vehículos abandonados en Santa Cruz centraron ayer el último pleno municipal del año. El concejal del PSOE, Florentino Guzmán, presentó una moción, que finalmente fue rechazada, para reclamar un refuerzo del servicio policial y una mayor transparencia en los datos del Ayuntamiento capitalino. Al respecto, la concejala de Seguridad, Gladis de León, defendió la gestión realizada por la Policía Local en este año, que ahora cuenta con el refuerzo de la Unipol en estas labores, para erradicar este problema en la ciudad. Para ello, anunció que en el último semestre se han compactado más de 100 coches e implantado nuevas medidas como inspecciones permanentes, la notificación directa a los propietarios o el traslado al depósito de coches antes de colocar la tarjeta verde. La edil afirmó que las nuevas actuaciones han permitido reducir plazos y duplicar el número de coches retirados en las calles. En este sentido, dijo que en el último semestre el Ayuntamiento ha incoado 414 expedientes; ha finalizado otros 227 tras la retirada del vehículo por parte de la Policía Local o por el propio titular; ha gestionado 187 expedientes en fase de seguimiento y ha trasladado al depósito municipal 85 vehículos por abandono, de los que 23 permanecen aún en dicha instalación. En cuanto al destino final de los vehículos, precisó que en los primeros seis meses del año se compactaron 37 vehículos, y en el segundo semestre han sido 65 los enviados al Centro Autorizado de Tratamiento. “Más de 100 coches se han compactado en 2026”, recalcó. Respecto a las nuevas medidas, De León destacó la notificación directa a los propietarios por parte de la Policía Local. “Lo que antes requería tres meses ahora se resuelve en uno o dos días”. En este sentido, desde el pasado 1 de noviembre se han realizado 22 notificaciones administrativas por coches abandonados en vías públicas. Otra novedad es que ahora los vehículos se trasladan al depósito antes de finalizar el proceso administrativo. “Al detectarse un coche abandonado, la Policía coloca una tarjeta roja y, después de un mes, se sustituye por una verde que avisa de que la notificación se va a efectuar. Lo que ocurría es que los dueños movían entonces el vehículo a otro lugar, generando que todo el procedimiento tuviera que repetirse. Esto se ha agilizado y en aquellos vehículos con problemas de salubridad la orden es trasladarlos de manera inmediata al depósito”, explicó. Por su parte, Guzmán reclamó una planificación más estricta y con plazos definidos para los cinco distritos, haciendo hincapié en los núcleos rurales de Anaga. Gemelo Digital El Pleno también abordó, a raíz de una moción del PSOE, la implantación de un Gemelo Digital de ciudad, un modelo virtual para predecir riesgos en caso de inundaciones, mejoras en movilidad o en planificación con “datos y no a ciegas”. Al respecto, la consejera de la Sociedad de Desarrollo, Carmen Pérez, afirmó que “desde 2022 el Ayuntamiento avanza en la transformación digital del municipio y ya se trabaja en la migración de datos de 235 elementos patrimoniales, con una inversión de 539.000 euros, a la que seguirán otras actuaciones”. Mientras, la edil de Movilidad, Evelyn Alonso, anunció que su área también contará con un Gemelo Digital para el control del tráfico y aparcamientos en la ciudad, el cual estará integrado en el Centro de Control de la Movilidad que se inaugurará en febrero. También se aprobó, con el rechazo del PSOE y Vox, que los cargos directivos municipales accedan el premio económico de jubilación de los funcionarios; además del convenio para más ayudas al refugio de Valle Colino.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Mil personas al mes dependen de una despensa solidaria ante los precios del alquiler en el sur de Tenerife",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/personas-dependen-despensa-solidaria-tenerife-sur/",
+   "publicada": "2026-12-24T00:00+00:00",
+   "vista": "2026-12-24T00:03+00:00",
+   "resumen": "Solidaridad Esperanza de los Pueblos, ONG nacida como respuesta de urgencia en la pandemia, asegura que las solicitudes de familias han crecido un 300% desde 2024",
+   "texto": "Primero se paga el alquiler . Después, si queda algo, se hace la compra. En esa cuenta se halla la explicación de buena parte de las bolsas que los voluntarios de Solidaridad Esperanza de los Pueblos (SEP) reparten en su local de Adeje. Por allí pasan de media unas 300 familias al mes, alrededor de mil personas, y cerca del 45% son menores de edad. Para atenderlas, la ONG mueve cada mes unas 20 toneladas de alimentos. “Hay dos cosas fundamentales, techo y alimentación”, resume su presidente, Jordi Esplugas. Y la primera está dejando a muchas familias sin la segunda. Algunas de las que llaman a su puerta, asegura, dedican más del 80% de lo que ingresan a la vivienda. Entre ellas hay personas mayores que pagan el alquiler y que, sin la despensa, no podrían alimentarse: “Son pensionistas que han trabajado toda su vida y que ahora ven que se pueden quedar sin comer”. Entre 2024 y 2026, las peticiones de ayuda han aumentado un 300%, según los datos de la entidad. Cada miércoles y cada viernes de reparto pasan por el local unas 30 familias. En una sola de esas jornadas se atiende a 92 personas, entre ellas 42 niños y cuatro bebés. Acuden madres solas, personas con discapacidad, pensionistas y migrantes recién llegados, pero también canarios. La ONG no precisa cuántos son sobre el total, aunque avanzan que el dato “sorprendería a más de uno”. “Son gente que quizás no tiene solución y otros que están en un bache”, describe. En los casos más extremos, lamenta, “hay quien duerme al raso o se acuesta con hambre”. En abril de 2020, con los hoteles cerrados y los servicios sociales desbordados, había familias que esperaban entre una y dos semanas sin comida en casa. El Rotary Club Tenerife Sur reaccionó. “Nos pusimos manos a la obra”. El plan era cerrar al acabar el confinamiento. Fueron “ingenuos”, certifica. En el verano de 2021 el proyecto ya había servido 22.000 platos y movido unas 450 toneladas de alimentos y productos de higiene. La pandemia pasó, pero las familias siguieron llamando. En 2023, socios de Rotary y la Asociación Virgen de la Esperanza, afincada en San Isidro para auxiliar a los golpeados por la crisis de 2008, fundaron la ONG que configuró la Despensa Solidaria afincada en Adeje. El Ayuntamiento local cede a “un precio irrisorio” dicho local. Las familias llegan derivadas por los servicios sociales, principalmente de Arona, Guía de Isora, Adeje y San Miguel. Desde ese momento, la ayuda no tarda más de 48 horas y, si hay niños, “incluso antes”. Si la cita municipal se demora y el caso es urgente, recibe alimentos mientras. Esplugas explica que “no existimos para sustituir las estructuras de asuntos sociales municipales”, sino que más bien “queremos ser ese eslabón que una a familias que no tengan nada que poner en la mesa”. La cesta incluye pasta, arroz, aceite, huevos, pollo congelado, frutas y verduras (procedentes del bosque productivo de Las Nieves), además de productos de higiene y limpieza. Lleva diez litros de leche y suma cuatro más por cada niño. Si hay bebés, se añaden pañales. La vergüenza Cada familia acude cada 30 días. Recibe un día y una hora, de forma escalonada. “La gente que viene por primera vez viene con vergüenza, y le intentamos quitar hierro al asunto”, explica Esplugas. Otros prefieren ser “invisibles”, hasta que “cuando las tripas suenan y ya no pueden más”. Muchas veces, añade, “lo que necesitan es un trato cercano y humano”. En vísperas de Nochebuena, la jornada de ayer tuvo sabor a chocolate y a turrón de Jijona. Un compañero entrega a una madre un bono para comprar juguetes. A ella, sin quererlo, se le escapan las lágrimas. En la jornada también se entregaron regalos, todos nuevos y escogidos según la edad de cada niño. Esplugas se declara “triste, en shock y avergonzado” de que coexistan estas realidades en un lugar con “tal afluencia turística”. SEP se sostiene con notarios, abogados y camareros que comparten turno. En enero estrenarán un programa que automatizará derivaciones, listados y avisos, trabajo que puede ocupar los responsables unas 30 horas semanales.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Tenerife invertirá 11,4 millones en mejorar playas, aparcamientos y espacios turísticos",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/tenerife-mejora-zonas-turisticas/",
+   "publicada": "2026-12-24T00:00+00:00",
+   "vista": "2026-12-24T00:03+00:00",
+   "resumen": "La partida, cofinanciada por Cabildo y Gobierno, permitirá actuar en el aparcamiento bajo la plaza de Europa o la playa de Las Caletillas",
+   "texto": "El Consejo de Gobierno del Cabildo aprobó ayer el convenio con el Gobierno de Canarias por el que la Corporación insular recibirá una subvención directa de 5.722.665 euros para ejecutar nueve actuaciones de infraestructura turística en la Isla , aportando el Cabildo la misma cuantía, con lo que la inversión global ascenderá a 11.445.330 euros. La actuación de mayor presupuesto será la reparación de patologías e instalaciones del aparcamiento situado bajo la plaza de Europa, en Puerto de la Cruz, con una inversión de 4.952.147 euros. También destacan la intervención en la ensenada de La Rueda, con 1.311.001 euros; la regeneración de la playa de Las Caletillas (Candelaria), con 1.045.067 euros, y el sendero peatonal del hotel Bahía Príncipe Fantasía, con 1.018.771 euros. El plazo de ejecución será de cuatro años desde la firma del convenio, con posibilidad de ampliación hasta la finalización de las actuaciones. La primera anualidad, correspondiente a 2026, se abonará anticipadamente a petición del Cabildo, con 1,2 millones para facilitar el inicio de los proyectos. El vicepresidente insular, Lope Afonso, destacó que este acuerdo “nos permite avanzar en la mejora y modernización de las infraestructuras turísticas de Tenerife, con actuaciones concretas que repercutirán directamente en la calidad de nuestros espacios públicos, nuestras playas y nuestros destinos”. Por otra parte, el Consejo también dio ayer luz verde a la adquisición del antiguo Mesón Teide, inmueble que se ubica en el Portillo de la Villa (La Orotava). El Cabildo suma a su patrimonio dicha construcción que se encuentra en el corazón del Parque Nacional del Teide tras aprobar su adquisición por un total de 731.028 euros mediante un acuerdo amistoso con la propiedad (Llanos Luis SA). El inmueble se destinará a atender las necesidades relacionadas con la gestión del parque nacional, albergando diferentes oficinas y servicios.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Pedro Suárez, el calvo de la Navidad lagunera",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/pedro-suarez-calvo-de-la-navidad-lagunera/",
+   "publicada": "2026-12-24T00:00+00:00",
+   "vista": "2026-12-24T00:03+00:00",
+   "resumen": "Pedro Suárez preside la Autoridad Portuaria y aspira a convertirse en alcalde de La Laguna",
+   "texto": "La Navidad ha resucitado al mítico calvo de la Lotería. Solo que esta vez no viene a repartir suerte, sino intenciones políticas. Se llama PEDRO SUÁREZ, preside la Autoridad Portuaria y aspira a convertirse en alcalde de La Laguna . Con una brillante puesta en escena que recuerda al célebre anuncio navideño, se pasea por distintas localizaciones laguneras desplegando su particular magia para recuperar aquello que, a su juicio, la ciudad necesita. Sin pronunciar una sola palabra, con una música acorde a las fiestas y bastante mensaje. Porque hay quien aprovecha la Navidad para pedir deseos y quien, como PEDRO, empieza a ensayar cómo hacerlos realidad. La campaña electoral también tiene su particular espíritu navideño.",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Aparcamiento gratis en Santa Cruz por Navidad: fechas, ubicación y horarios",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/aparcamiento-gratis-santa-cruz/",
+   "publicada": "2026-12-24T00:00+00:00",
+   "vista": "2026-12-24T00:03+00:00",
+   "resumen": "El estacionamiento público, junto al Auditorio, abrirá del 29 de diciembre al 17 de enero, de 07.00 a 02.00 horas, para facilitar las compras durante las fiestas y el periodo de rebajas",
+   "texto": "La Sociedad de Desarrollo de Santa Cruz , junto a la Autoridad Portuaria, habilitará, del 29 de diciembre al 17 de enero, un aparcamiento público y gratuito que abrirá de 07.00 a 02.00 horas, en la zona portuaria para impulsar el comercio local durante las fiestas . Así lo comunicó el alcalde, José Manuel Bermúdez, quien destacó que “con esta iniciativa queremos responder al notable incremento de vehículos y visitantes que recibe la capital durante la campaña comercial de invierno, que incluye Navidades y Reyes, y el posterior arranque del periodo de rebajas”. El regidor añadió que “el espacio de estacionamiento estará ubicado en el entorno portuario con acceso directo por la avenida de la Constitución, junto al Auditorio. Un recinto que dispondrá de una superficie superior a los 3.200 metros cuadrados y estará destinado únicamente a turismos”. Bermúdez indicó que “desde el Consistorio somos conscientes de la importancia de las compras navideñas para la población, no solo de Santa Cruz, sino también de quienes llegan desde otros puntos de la isla atraídos por nuestro motor comercial”. Por su parte, la consejera delegada del área, Carmen Pérez, señaló que “el pilar clave del servicio es garantizar la máxima accesibilidad y comodidad, por lo que se ha dispuesto que la instalación permanezca operativa en una amplia franja horaria para facilitar la movilidad de los compradores al tiempo que impulsa al tejido comercial y hostelero de la zona”. La iniciativa se alinea estratégicamente con el Plan Director de Comercio (2023-2028) y el programa de dinamización comercial de la ciudad con la finalidad de absorber la demanda extraordinaria de estacionamiento y descongestionar la circulación en el centro urbano. La medida busca eliminar las dificultades de aparcamiento durante las fechas de mayor afluencia, para favorecer de forma directa la actividad del comercio de proximidad y la restauración, estimulando el consumo en las pymes y microempresas locales que constituyen el motor del empleo municipal. La organización ha articulado un despliegue integral para garantizar la seguridad y el correcto funcionamiento del espacio durante la apertura. El operativo incluye custodia y vigilancia privada, control de accesos, cabinas higiénicas adaptadas con módulo específico para personas con movilidad reducida, servicio regular de barrido y recogida selectiva de residuos, señalización y un teléfono de atención de incidencias.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Discursos de Navidad sin «dios» ni «patria»: el laicismo y los idiomas separan a Felipe VI de su padre",
+   "enlace": "https://www.canarias7.es/nacional/discursos-navidad-dios-patria-laicismo-idiomas-separan-20261224000709-ntrc.html",
+   "publicada": "2026-12-23T22:41+00:00",
+   "vista": "2026-12-24T00:03+00:00",
+   "resumen": "El rey actual prioriza más a la reina y a sus hijas en los mensajes de Nochebuena, el «terrorismo» pierde peso y lo ganan nuevos temas de la agenda",
+   "texto": "En datos\nDiscursos de Navidad sin «dios» ni «patria»: el laicismo y los idiomas separan a Felipe VI de su padre\nEl rey actual prioriza más a la reina y a sus hijas en los mensajes de Nochebuena, el «terrorismo» pierde peso y lo ganan nuevos temas de la agenda\nQue «España» o «español» estén en todos los discursos de Nochebuena del Rey desde 1975 hasta 2025 no es un gran descubrimiento. Pero que en ... estos 51 discursos solo hayan fallado en una ocasión tres palabras, algunas no tan evidentes, sí da cuenta de la selección intencionada del vocabulario del Jefe de Estado en su cita esperada con la ciudadanía española. La única vez sin «futuro» fue en 1983, y la única sin «familia» en 2025, además de «año», presente en todos pero solo como coletilla («Feliz Año») en 2024.\nFelipe VI llega en 2026 a su discurso de Navidad número 13, un tercio de los 39 de su padre. A falta de 26 para igualarlo, de momento lleva una lista más larga de palabras a repetir. Entre otras, «convivencia», también preferida en su momento por el Rey Emérito (89,7% de los mensajes), pero también «confianza» y «joven», que no ha estado en todos los mensajes de su padre sino en dos terceras partes del total. Son los ingredientes fijos del actual monarca pese a que antes de 2014 la tradición no los marcara.\nPalabras como «voluntad» o «progreso», sin aparecer en todos los discursos, también son favoritas para padre e hijo. Ya el ranking de palabras repetidas muestra en lo alto los puntos de desencuentro entre ambos: la «paz» destaca entre los discursos (en 43 de 51, el 84,3%) gracias al emérito, no por Felipe VI, que ha usado esta palabra solo la mitad de las veces.\nPalabras silenciadas por uno y recurrentes en el otro\nEste diario ha analizado las palabras presentes en un rey y ausentes en el otro para comprobar las mayores diferencias. Entre las 'vetadas' por el rey emérito están las lenguas cooficiales: «Eguberri on» o «Bon Nadal», además de «boas festas», no existen en los mensajes del Rey Juan Carlos pero sí en todos los del monarca actual.\nPero Felipe VI jamás ha pronunciado las palabras «dios» y «patria», presentes en los discursos de su padre en el siglo pasado y alguna vez en los 2000. Aunque es un punto de inflexión respecto a la simbología previa, el monarca actual también se desmarca de otros términos que puedan acercarse a la religión («Cristo» o «navideño» como adjetivo, entre otros). Sí usa «fe», pero no desde la asociación cristiana, como se hacía antes.\nEl rey actual nombra más a los suyos, en un guiño por norma a la dinastía y la sucesión: «princesa» e «infanta» aparecen en unos nueve de cada diez discursos, «Leonor», e «hija» en dos de cada tres. No son, en absoluto, las mismas frecuencias de la palabra «Felipe» por su padre (7,7%) o las de «príncipe» (30,8%), pese a que ambos se refieran a la «familia» en general. «Reina» aparece en nueve de cada diez discursos de Felipe VI, pero en menos de la mitad de los del emérito. Palabras como «corona» ya no pesan tanto.\nEl rechazo a los conflictos violentos y armados ya no es tan crucial en estos textos. El «terrorismo» ha pasado de aparecer en el 69,2% de los discursos del emérito a una cuarta parte de los de su hijo. Sucede lo mismo con las palabras «violencia» y «dolor», además de «paz», ya mencionada. Ahora encontramos otras palabras como «climático», en más de la mitad de los discursos del vigente Jefe del Estado y solo una vez en los de su predecesor. No hay tanta diferencia en la «vivienda», en una cuarta parte de los discursos de Felipe VI (los tres últimos) y en torno a una quinta parte de su progenitor.\nAhora palabras como «cohesión» y «división», no tan usadas antes en proporción, defienden la unidad y la convivencia en sociedad, y otras como «cívico» o «incertidumbre» también introducen las bondades y fricciones del presente. Hay también un viraje en palabras como «justicia», «felicidad» y «cooperación», preferidas por el padre, y «coraje», «riesgo» y «gracias», predilectas del hijo.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Del final de 'Emily in Paris' al regreso a Hogwarts, entre los estrenos más potentes en Navidad",
+   "enlace": "https://www.canarias7.es/pantallas/series/series-navidad-final-emily-paris-regreso-hogwarts-estrenos-potentes-20261226002404-ntrc.html",
+   "publicada": "2026-12-23T22:25+00:00",
+   "vista": "2026-12-24T00:03+00:00",
+   "resumen": "Las plataformas sirven los especiales navideños de 'La otra hermana Bennet' y suman la temporada 38 de 'Los Simpson",
+   "texto": "Del final de 'Emily in Paris' al regreso a Hogwarts, entre los estrenos más potentes en Navidad\nLas plataformas sirven los especiales navideños de 'La otra hermana Bennet' y suman la temporada 38 de 'Los Simpson\nMaría Gardó\nValencia\nLas plataformas afinan su catálogo para las vacaciones navideñas con lanzamientos escalonados entre el 24 y el 30 de diciembre, encabezados por dos estrenos muy ... esperados: el cierre definitivo de 'Emily in Paris' en Netflix (24 de diciembre) y el desembarco de la nueva serie de 'Harry Potter y la piedra filosofal' en HBO Max (25 de diciembre).\nMás allá de estos dos reclamos, llegan los regresos de 'Verdades ocultas', 'Los crímenes de Are' y los especiales navideños de 'La otra hermana Bennet'. Además, se suma la temporada 38 de 'Los Simpson'.\nEstas son las series que se estrenan esta semana:\n- \nJueves, 24 de diciembre Netflix1 'Emily in Paris' (temporada 6 y última)\nLos seguidores de 'Emily in Paris' podrán conocer el esperado final de la serie desde el día de Nichebuena. Este 24 de diciembre ve la luz la temporada final.\nTras su aventura italiana, Emily regresa a París al lado de Sylvie, con quien parece haber superado sus diferencias. En el terreno amoroso, la protagonista también ha terminado su relación con Marcello. Mientras, Gabriel había dejado su propio restaurante para probar suerte como chef de un multimillonario. El arranque de la temporada trasladará a los personajes a Grecia, donde Gabriel se encuentra con el barco de su jefe.\n- \nJueves, 25 de diciembre HBO Max2 'Harry Potter y la piedra filosofal'\nLa Navidad trae un regalo muy especial para los fans de Harry Potter. HBO Max se atreve con una nueva adaptación de la exitosa saga de novelas de J. K. Rowling, que además es productora ejecutiva de la nueva serie.\nCon el fin de llegar a las nuevas generaciones que no vivieron los lanzamientos de las novelas y el boom de las películas, la ficción volverá a contar la historia del niño huérfano de 11 años que desconoce que es mago, criado por sus tíos y obligado a vivir en el hueco de la escalera. Todo cambia cuando recibe una carta para unirse al prestigioso Colegio Hogwarts de Magia y Hechicería, donde conocerá a sus dos mejores amigos y tendrá un primer contacto con el asesino de sus padres.\nLa producción está escrita por Francesca Gardiner ('Succession') y Mark Mylod dirige algunos de los episodios.\nLos dos primeros episodios estarán disponibles a las 9.00 horas del día de Navidad. El lanzamiento será simultáneo en todo el mundo. El siguiente episodio verá la luz el lunes 4 de enero y a partir de entonces llegará un nuevo capítulo cada lunes hasta el 8 de febrero, cuando se emitirá el octavo y último.\n- \nSábado, 26 de diciembre Disney+3 'Verdades ocultas' (temporada 2)\nLa segunda temporada de 'Verdades ocultas' gira en torno a un nuevo encargo de investigación para Lee Raybon (Ethan Hawke), el librero de Arizona que se convierte en periodista de investigación para destapar la corrupción local.\nEn esta ocasión deberá buscar a un cliente que ha desaparecido de una prisión estatal en un caso que le llevará a indagar en la corrupción entre los más ricos de Tulsa.\nEn España llega a Disney+ el 26 de diciembre de 2026.\n- \nDomingo, 27 de diciembre Netflix4 'Los crímenes de Are' (temporada 2)\nLa nueva temporada de este thriller sueco adapta dos novelas de Viveca Sten: 'Hidden in Memories' y 'Hidden in Lies'. Carla Sehn y Kardo Razzazi regresan como los detectives Hanna Ahlander y Daniel Lindskog. La historia se sitúa un año después de la primera temporada, cuando dos nuevas investigaciones los vuelven a reunir en la localidad de Are. Simon J. Berger se incorpora al reparto como Henry Sylvester. Netflix sitúa las investigaciones en vísperas de Navidad: una empieza en un hotel de montaña y la otra lleva a los detectives a indagar en el entorno de los trabajadores de temporada.\nLa segunda temporada consta de seis episodios.\n- \nLunes, 28 de diciembre Movistar Plus5 'La otra hermana Bennet' (Especiales de Navidad)\nEntre la comedia y el drama romántico, esta serie adapta la novela superventas de Janice Hadlow ambientada en el universo de 'Orgullo y prejuicio', de Jane Austen, y que se narra desde el punto de vista de Mary Bennet, la hermana olvidada.\nEn los especiales de Navidad, la joven que durante tanto tiempo permaneció a la sombra de sus hermanas deberá adaptarse ahora a la condición de mujer casada.\n- \nMartes, 29 de diciembre Movistar Plus6 'Los amos de la ciudad' (temporada 2)\nEl aclamado drama mafioso ambientado en Liverpool estrena su segunda temporada a las puertas del nuevo año. Michael (James Nelson-Joyce), mano derecha del capo Ronnie Phelan (Sean Bean), ha dedicado toda su vida al crimen organizado. Tras enamorarse de Diana (Hannah Onslow), sopesa la posibilidad de un futuro fuera del negocio. Pero cuando un importante alijo de droga desaparece y Ronnie insinúa su retiro, el trono queda vacante y el hijo biológico de Ronnie, Jamie (Jack McMullen), decide reclamarlo.\nComo novedad de los nuevos episodios, el actor español Álvaro Morte se une al reparto como Felipe Guzmán, miembro del cartel colombiano y hermano menor de Ricardo.\n- \nMiércoles, 30 de diciembre Disney+7 'Los Simpson' (temporada 38)\nLa comedia de animación por excelencia creada por Matt Groening encara ya su temporada 38. En el primer episodio, la visita de una autora británica a Springfield se complica cuando Homer la recoge en el aeropuerto.\nEn el especial de este año de 'La casa árbol del terror', Marge descubre una nueva y horrible perspectiva del matrimonio; Bart y Pequeño Ayudante de Santa Claus se embarcan en una escalofriante aventura con intercambio de cuerpos, y Homer se queda atrapado en la dimensión más terrorífica de todas: la autoescuela.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "«Celebrar 25 años de Grupo MBC no significa mirar únicamente al pasado, sino sentir la responsabilidad de seguir creciendo»",
+   "enlace": "https://www.canarias7.es/canarias/celebrar-anos-grupo-mbc-significa-mirar-unicamente-20261224232420-nt.html",
+   "publicada": "2026-12-23T22:24+00:00",
+   "vista": "2026-12-24T00:03+00:00",
+   "resumen": "Nuestro compromiso sigue siendo el mismo que en 2001: formar para transformar",
+   "texto": "Carlos Nöbauer Sánchez. Director General de Grupo MBC\n«Celebrar 25 años de Grupo MBC no significa mirar únicamente al pasado, sino sentir la responsabilidad de seguir creciendo»\nNuestro compromiso sigue siendo el mismo que en 2001: formar para transformar\n–En noviembre de este 2026 Grupo MBC cumplió 25 años de trayectoria en el sector formativo. Cuando echa la vista atrás hacia aquel inicio ... en el año 2001, ¿qué balance hace de este cuarto de siglo y cuál diría que ha sido la clave para consolidarse como un referente en Canarias?\n–El balance es extraordinariamente positivo, sobre todo por lo que hay detrás de estos 25 años: miles de personas que han pasado por nuestras aulas, profesionales que han mejorado sus oportunidades laborales y empresas que han confiado en nosotros para formar a sus equipos.\nCuando comenzamos en 2001, lo hicimos con una convicción muy clara: la formación es una herramienta fundamental para transformar vidas y contribuir al desarrollo económico de nuestra sociedad. Veinticinco años después, seguimos manteniendo esa misma filosofía.\nLa clave de nuestra consolidación ha sido combinar experiencia, capacidad de adaptación y compromiso con la calidad. Nunca hemos entendido la formación como una actividad aislada, sino como un servicio que debe responder a las necesidades reales del mercado laboral. También ha sido fundamental el equipo humano, nuestros docentes, colaboradores y empresas, que han contribuido a construir este proyecto.\nCelebrar 25 años no significa mirar únicamente al pasado, sino sentir la responsabilidad de seguir creciendo y afrontar con ilusión los próximos 25.\n–En estos 25 años, el mercado laboral y la forma de enseñar han dado un giro radical, pasando de las aulas tradicionales a la digitalización y las nuevas competencias tecnológicas. ¿Cómo ha vivido Grupo MBC esa transformación para seguir a la vanguardia?\n–Hemos vivido esta transformación como una necesidad y, al mismo tiempo, como una oportunidad. El mundo de la formación ha cambiado profundamente: han aparecido nuevas tecnologías, aceleradas de una forma exponencial desde 2020 con la pandemia COVID19, nuevas profesiones y nuevas formas de acceder al conocimiento, y dicha transición nos ha exigido rediseñar la metodología de enseñanza, no solo cambiando los recursos como en la tecnología, sino también en el rol tanto de la docencia como del alumnado.\nEn Grupo MBC hemos apostado por incorporar progresivamente herramientas digitales, plataformas de teleformación y metodologías que permiten ofrecer una formación más flexible, accesible y adaptada a cada alumno.\nNuestra filosofía es que la tecnología debe estar al servicio de las personas. No sustituye el valor del docente ni la experiencia práctica, sino que los complementa y multiplica sus posibilidades.\n–En un motor económico tan vital para Canarias como el turismo y la gastronomía, la Escuela de Hostelería de Las Palmas acaba de estrenar ubicación tras la adquisición de unas nuevas y modernas instalaciones. ¿Qué supone esta apuesta estratégica para el grupo y para Gran Canaria?\n–Supone uno de los proyectos más importantes de nuestra trayectoria empresarial y una apuesta decidida por el futuro de la formación hostelera en Gran Canaria.\nLa adquisición de estas nuevas instalaciones, con más de 1000 m2 de formación relacionada con el turismo y hostelería, responde a nuestra voluntad de dar un salto cualitativo. Queremos que la Escuela de Hostelería de Las Palmas sea un espacio de referencia, tanto por la calidad de su formación como por su capacidad para conectar con las necesidades de hoteles, restaurantes y empresas turísticas.\nCanarias vive del turismo y necesitamos que esa industria siga evolucionando hacia un modelo basado en la excelencia, la profesionalización y la diferenciación. Para ello hacen falta infraestructuras adecuadas y profesionales cada vez mejor preparados.\nEsta inversión representa nuestra confianza en Gran Canaria, en su tejido empresarial y en el potencial de la gastronomía como elemento diferenciador de nuestro destino turístico.\n–Con 25 años de experiencia acumulada y estas nuevas instalaciones recién inauguradas, ¿cuáles son los principales objetivos y líneas de crecimiento que se marca Grupo MBC para este próximo año 2027?\n–Nuestro principal objetivo para 2027 es consolidar el crecimiento de Grupo MBC y aprovechar estos 25 años de experiencia para afrontar una nueva etapa de desarrollo.\nTenemos varias líneas estratégicas. En primer lugar, impulsar la Escuela de Hostelería de Las Palmas y convertir sus nuevas instalaciones en un referente de formación especializada para el sector turístico y gastronómico.\nEn segundo lugar, continuar ampliando nuestra oferta formativa para personas desempleadas y ocupadas, reforzando especialmente aquellas áreas profesionales con mayor demanda empresarial.\nTambién queremos potenciar la formación privada y los programas a medida para empresas, porque creemos que existe una oportunidad importante para ofrecer formación especializada y de alto valor añadido a hoteles, restaurantes y otras organizaciones.\nPor último, seguiremos apostando por el desarrollo de nuestra formación online, la inteligencia artificial y la innovación metodológica. Queremos que Grupo MBC sea una organización cada vez más eficiente, moderna y preparada para anticiparse a los cambios del mercado.\nNuestro propósito es crecer, pero hacerlo manteniendo nuestra identidad: formar personas, generar oportunidades y contribuir al desarrollo de Canarias.\n–Para cerrar esta entrevista en un día tan especial como hoy, 24 de diciembre, ¿qué deseo le gustaría compartir con los alumnos, el equipo docente, las empresas colaboradoras y los lectores de Canarias7 para esta Navidad y el año que comienza?\n–En estas fechas tan especiales, me gustaría que mi mensaje fuera, ante todo, de agradecimiento. Detrás de estos 25 años de Grupo MBC hay mucho trabajo, esfuerzo, decisiones difíciles y, sobre todo, muchas personas que han confiado en nosotros y nos han acompañado en el camino.\nQuiero agradecer especialmente a nuestros alumnos, por confiar en nosotros para construir su futuro; a nuestro equipo docente y a todos los profesionales de Grupo MBC, por su dedicación y compromiso; y a las empresas colaboradoras, por ayudarnos a entender las necesidades del mercado y crecer juntos.\nPero también quiero reservar unas palabras para mi familia. A mi mujer, Ana, por su apoyo incondicional, por estar a mi lado en los momentos buenos y en los más difíciles, y por compartir conmigo tantos años de esfuerzo e ilusiones. Y a mi hijo Carlos, porque representa una de las mayores motivaciones para seguir creciendo, afrontar nuevos retos y mirar al futuro con ilusión. Ellos son, sin duda, una parte fundamental de todo lo que hay detrás de este proyecto.\nA todos los lectores de Canarias7, les deseo una Feliz Navidad y un 2027 lleno de salud, felicidad y oportunidades. Que no nos falten los proyectos, las ganas de aprender y, sobre todo, la ilusión por seguir construyendo un futuro mejor.\nComenzamos una nueva etapa para Grupo MBC, con 25 años de experiencia y muchos sueños todavía por cumplir. Seguiremos apostando por Canarias, por su gente y por el talento de las personas.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Descargue el Especial Feliz Navidad",
+   "enlace": "https://www.canarias7.es/canarias/especial-feliz-navidad-20261224000000-nt.html",
+   "publicada": "2026-12-23T22:20+00:00",
+   "vista": "2026-12-24T00:03+00:00",
+   "resumen": "Las fiestas, con nombre propio. Una veintena de retratos con el trasfondo navideño y muchas ideas para estos días",
+   "texto": "Suplemento especial\nDescargue el Especial Feliz Navidad\nLas fiestas, con nombre propio. Una veintena de retratos con el trasfondo navideño y muchas ideas para estos días\nLas Palmas de Gran Canaria\nLas fiestas, con nombre propio. Una veintena de retratos con el trasfondo navideño y muchas ideas para estos días.\nLas islas también han sucumbido a ... ese traslado marciano desde unas fiestas austeras hasta la explotación lumínica de sus ciudades y pueblos.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Seis frases 'navideñas' que dinamitan parejas (y qué se esconde detrás de ellas)",
+   "enlace": "https://www.canarias7.es/vivir/love-sex/seis-frases-navidenas-dinamitan-parejas-esconde-detras-20261224000522-ntrc.html",
+   "publicada": "2026-12-23T22:09+00:00",
+   "vista": "2026-12-24T00:03+00:00",
+   "resumen": "Contabilidad de visitas familiares, invalidación emocional... qué hay detrás de estos choques y cómo actuar si sube la tensión en la mesa",
+   "texto": "Seis frases 'navideñas' que dinamitan parejas (y qué se esconde detrás de ellas)\nContabilidad de visitas familiares, invalidación emocional... qué hay detrás de estos choques y cómo actuar si sube la tensión en la mesa\nAy, nos encanta el amor y nos encanta la Navidad. ¡Somos taaaaan moñas! Por eso estos días nos chifla volver a ver comedias románticas navideñas, ... tipo 'Love Actually', donde todo acaba bien con unos besos bajo el muérdago, con abrazos de reconciliación en medio de una nevada y con cenas familiares –de esas con mesas cuquis y pavos asados doraditos y gordotes– donde todo el mundo sonríe y parece estar encantado... Qué bonito todo. Solo que si pensamos en la vida real... estas escenas son más de ciencia ficción que los gusanos gigantes de 'Dune'.\nPorque resulta que en estas fechas, con tanto compromiso, tanto regalo y tanto gasto, lo que les pasa a las parejas ya con cierta andadura –los recién enamorados quedan fuera– es que discuten como bestias. Y, de hecho, estas fiestas son la puntilla para muchas relaciones, como lo demuestran los estratosféricos datos de divorcios de todos los meses de enero.\nNereida Ferrer Lucas, directora del máster de sexología y terapia de pareja de APIR, nos revela qué seis frases debemos evitar estos días con nuestra pareja si queremos pasar las fiestas (más o menos) en paz. «Más que prohibirlas, debemos entender qué mecanismo psicológico se esconde detrás de ellas y por qué pueden resultar tan dañinas para la relación», aclara. Empecemos.\n1. «El año pasado ya fuimos a casa de los tuyos»\n¿Por qué evitarla? «Porque convierte la relación en una contabilidad emocional en la que cada concesión genera una deuda». Según Ferrer, esto ocurre cuando dejamos de buscar una solución que satisfaga a ambos para centrarnos en quién ha cedido más, quién tiene razón o a quién le corresponde ganar esta vez... La pareja deja de funcionar como un equipo «y se convierte en dos bandos enfrentados». Podemos cambiarla por algo así como 'para mí también es importante pasar tiempo con mi familia', por ejemplo.\n2. «Tu madre/hermano siempre tiene que dar la nota»\n¿Por qué evitarla? «Porque cuando atacamos directamente a la familia de nuestra pareja, es fácil que esta se coloque automáticamente en una posición defensiva, incluso aunque comparta nuestra opinión», alerta Ferrer. Además, las generalizaciones como 'siempre' o 'nunca' dificultan que podamos hablar de una conducta concreta y buscar una solución.\n3. «Todo lo que he organizado yo...»\n¿Por qué evitarla? «Porque transforma el esfuerzo realizado en un instrumento de reproche y culpabilización», indica la especialista. Detrás de esta frase suele existir una necesidad de reconocimiento, descanso o corresponsabilidad, «pero expresarla mediante una acusación dificulta que el otro pueda escucharla sin ponerse a la defensiva». Decir 'necesito que repartamos mejor las responsabilidades y que yo también pueda disfrutar de estos días' es expresar lo mismo... pero sin veneno.\n4. «Pues en mi casa esto siempre se ha hecho así»\n¿Por qué evitarla? «Porque transmite que las costumbres de nuestra familia de origen tienen más legitimidad que las de nuestra pareja», apunta la terapeuta. Construir una relación implica negociar e integrar dos historias familiares diferentes... «No podemos esperar que nuestra pareja se incorpore a nuestra familia renunciando a sus propias tradiciones», recalca Ferrer.\n5. «No exageres, tampoco es para tanto»\n¿Por qué evitarla? «Porque es una frase de invalidación emocional». Además, cuando soltamos esa frase delante de otras personas, podemos sumar a ese malestar una sensación de humillación, desprotección o falta de complicidad.\n6. «En Navidad hay que hacer el esfuerzo, es solo un día»\n¿Por qué evitarla? «Porque puede transmitir que las necesidades emocionales y los límites personales deben quedar suspendidos para satisfacer las expectativas familiares», explica la experta. Cuando existen relaciones familiares complicadas, lo que para una persona supone un pequeño esfuerzo puede representar para la otra una exposición emocional considerable. «Y el calendario no convierte en aceptable aquello que nos hace daño durante el resto del año», recuerda Ferrer. Decirle a la pareja 'entiendo que esta situación no es fácil para ti' o '¿qué podemos hacer para que los dos nos sintamos cómodos?' ayudará mucho, al igual que consensuar de antemano cuándo os vais a ir a vuestra casa, por ejemplo.\nNereida Ferrer Lucas\n«Aplazar una conversación no significa evitarla»\nNereida Ferrer Lucas, directora del máster de sexología y terapia de pareja de APIR, nos cuenta cómo salir airosos cuando el 'termómetro del peligro' se dispare. Que lo hará...\n– ¿Cuál es esa señal en la mirada…?\n– Más que una señal universal, debemos prestar atención a los cambios en la forma habitual de comunicarnos: respuestas cortantes, comentarios sarcásticos, silencios tensos, miradas de desaprobación o una retirada repentina del contacto. Resulta especialmente preocupante cuando empezamos a utilizar el sarcasmo o la ridiculización para expresar nuestro malestar delante de otras personas. En ese momento, ya no estamos gestionando el conflicto, sino deteriorando la complicidad.\n– Supervivencia en la mesa. Hagamos una guía práctica.\n– Recomendaría pactar previamente una señal de complicidad: una palabra, un gesto o una mirada que signifique 'esto me está incomodando, necesito que estés de mi lado'. Si la tensión ya ha aparecido, podemos acercarnos discretamente y decir: 'Sé que algo te ha molestado, lo hablaremos después con calma'. Aplazar una conversación no significa evitarla, sino elegir un contexto más adecuado para resolverla.\n– Tu consejo de cabecera: ¿cuál sería la regla de oro antes del 24 de diciembre?\n– Antes de intentar que toda la familia esté contenta, aseguraos de que ninguno de los dos se siente sacrificado. Recordad que sois un equipo y que no deberíais enfrentaros entre vosotros para satisfacer las expectativas de los demás.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "El error de aclarar los platos antes del lavavajillas",
+   "enlace": "https://www.canarias7.es/vivir/habitos/error-aclarar-platos-lavavajillas-20261224000629-ntrc.html",
+   "publicada": "2026-12-23T22:08+00:00",
+   "vista": "2026-12-24T00:03+00:00",
+   "resumen": "El tipo de suciedad y el tiempo de espera determinan cuánto trabajo dejarle a la máquina sin enjuagar, una costumbre que malgasta agua y empeora el resultado final",
+   "texto": "El error de aclarar los platos antes del lavavajillas\nEl tipo de suciedad y el tiempo de espera determinan cuánto trabajo dejarle a la máquina sin enjuagar, una costumbre que malgasta agua y empeora el resultado final\nEn casa, la discusión se repite cada vez que se recoge la mesa. Uno insiste en enjuagar los platos. El otro retira los restos con ... el tenedor sobre el cubo y los coloca en el lavavajillas. «Ese tiene huevo pegado, acláralo», le advierte el primero. «No hace falta», responde. Como la máquina está a medias, la puesta en marcha queda para el día siguiente. Al vaciarla, la costra que se formó durante la noche sigue ahí. «¿Ves? Te dije que le dieras un agua». ¿Habría bastado con eso? ¿Qué cambia si se espera a completar la carga? Tener claras estas pautas es clave ahora que llega el maratón navideño.\nLos restos que hay que retirar en seco\n«La vajilla no necesita un aclarado previo bajo el grifo». Así de rotunda se muestra la Organización de Consumidores y Usuarios (OCU). Siguiendo su recomendación, tras terminar de comer bastaría con quitar los trozos sólidos «con una servilleta usada, papel de cocina o una esponja húmeda». Este paso «es esencial para evitar el bloqueo de filtros del lavavajillas», advierte José María Vicaria, profesor de Ingeniería Química de la Universidad de Granada e investigador principal del proyecto Greendisall sobre detergentes ecológicos.\nAclarar los platos por costumbre antes de meterlos al lavavajillas «no solo supone un gasto innecesario de agua, sino que puede reducir la eficacia de la pastilla, que necesita actuar sobre la suciedad para rendir al máximo», sostiene la OCU. Tampoco hace falta dejarlos cargados de restos de comida a propósito. «Los detergentes actúan sobre la suciedad que haya presente en la vajilla, independientemente de que sea pequeña o grande», aclara Vicaria. ¿Y si hay mucha grasa, por ejemplo, en una fuente de asado? El experto vuelve a aconsejar pasar un papel porque este exceso dificulta el trabajo del detergente y llega a dejar «películas aceitosas sobre la cristalería».\nCómo actuar con la comida que ha quedado pegada\nCon el huevo reseco, el arroz adherido o el queso requemado cambia la preparación de la vajilla. «En estos casos, la suciedad ha sufrido cambios químicos importantes y a pesar de que los lavavajillas incorporan funciones de prelavado, estos restos son difíciles de eliminar sin una presión mecánica previa», detalla Vicaria.\nEl docente e investigador propone un «tratamiento localizado» que consiste en aplicar una gota de detergente concentrado –o productos específicos para incrustaciones– con agua caliente. «Posteriormente, se deja actuar unos minutos y se frota de manera puntual con un cepillo de cocina». Así se desprende la suciedad más resistente antes de meter la pieza en el electrodoméstico.\nLos efectos de aplazar el ciclo de limpieza\nSi la máquina está a medias y vamos a esperar al día siguiente para ponerla en marcha, la OCU insiste en quitar los restos sólidos «para evitar que se resequen o produzcan olores, pero sin aclarar completamente». Recuerda asimismo que en muchos modelos de lavavajillas puede usarse el programa de enjuague o espera si está disponible.\n«Una servilleta usada, papel de cocina o una esponja húmeda» bastan para quitar los restos sólidos y proteger el filtro\n«La idea es evitar la acumulación de residuos, no dejar los platos prácticamente limpios antes del lavado», sostiene el organismo. Al respecto, Vicaria añade una precisión técnica interesante: «Aclarar los platos bajo el grifo si no se hace de manera cuidadosa puede desorientar a los sensores de turbidez, haciendo que el electrodoméstico reduzca automáticamente la temperatura y la duración del ciclo al detectar agua limpia».\nPor esa razón, la oficina de consumo insiste en que el enjuague previo solo puede tener sentido «de forma excepcional, cuando hay restos muy abundantes o especialmente problemáticos que podrían obstruir los filtros o secarse durante muchas horas».\nLa elección del programa adecuado\nLa OCU señala que se puede optar por un programa intensivo o de mayor temperatura si hay varias piezas como ollas, sartenes y platos «con restos resecos o grasa abundante». Para cargas ligeras o poco sucias, aconseja uno corto o de media carga, si el aparato dispone de él. Para el resto del menaje con suciedad normal basta con el modo ECO o el estándar.\nQué revisar si los platos y cubiertos siguen sucios\nSi encontramos restos de comida en la vajilla, lo primero que debemos ver es dónde quedaron colocados. Una fuente que tapa varios platos deja parte de la carga fuera del agua. Un mango que sobresale es suficiente para frenar un aspa. Por esa razón, la oficina de consumo recomienda aprovechar al máximo la capacidad del aparato, pero sin amontonar las piezas y comprobar que el filtro esté limpio.\nVicaria precisa que si aparecen manchas de cal en la cristalería, lo más probable es que sea señal de que la sal que usa la máquina «se ha agotado» y toca «rellenar de nuevo el depósito». También recuerda que cuando la «dureza del agua es alta», por la presencia de calcio y magnesio, «se puede reducir la eficacia del detergente». Si además queremos que todo salga reluciente, la OCU aconseja añadir abrillantador, ya que incluso las pastillas 'todo en uno' suelen traer una cantidad insuficiente.\n- Dónde va cada pieza\n  - Cesta inferior. Pon los platos y las tapas en vertical, separados entre sí. Coloca las ollas y las fuentes boca abajo, con una ligera inclinación para que escurran.\n  - Bandeja superior. Coloca vasos, tazas y cuencos boca abajo. Pon también aquí los táperes aptos para lavavajillas y sujétalos bien para que el chorro no los vuelque.\n  - Cubiertos. Repártelos sin amontonarlos. Si hay una bandeja, ponlos de lado y separados. En el cestillo, coloca los cuchillos afilados con la punta hacia abajo.\n  - Antes de cerrar. Gira las aspas con la mano. Comprueba que ningún mango las frena y que una fuente grande no tapa las piezas de al lado.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Dalí y su surrealista manera de felicitar las navidades",
+   "enlace": "https://www.canarias7.es/cultura/dali-surrealista-manera-felicitar-navidades-20261224000416-ntrc.html",
+   "publicada": "2026-12-23T22:07+00:00",
+   "vista": "2026-12-24T00:03+00:00",
+   "resumen": "El artista diseñó durante casi dos décadas las postales de la farmacéutica Hoechst Ibérica, que sirven de inspiración para las luces de Figueres",
+   "texto": "Dalí y su surrealista manera de felicitar las navidades\nEl artista diseñó durante casi dos décadas las postales de la farmacéutica Hoechst Ibérica, que sirven de inspiración para las luces de Figueres\nDesde hace más de veinte años, las calles de Figueres se iluminan con luces navideñas inspiradas en una serie de postales que Salvador Dalí realizó ... entre 1958 y 1976 para la empresa Hoechst Ibérica. 19 tarjetas, con dedicatoria manuscrita del artista, dirigidas a médicos y farmacéuticos españoles en las que se descubren muchas de las obsesiones y elementos reconocibles de su universo creativo.\nEl abeto es el gran protagonista de estas acuarelas. Dalí lo transforma a su antojo, aunque sigue siendo perfectamente reconocible. A partir de este elemento tradicional, construye un imaginario en el que aparecen alas, corazones, mariposas, figuras femeninas, caracolas, corales y referencias a la historia del arte. Una reinterpretación surrealista de la Navidad que va mucho más allá de la iconografía habitual y que refleja su particular manera de entender el mundo. «En estas postales el público puede descubrir a este Dalí humanista, al que le interesa absolutamente todo: desde una operación de corazón abierto hasta la llegada del hombre a la Luna, pasando por la historia del arte, la arquitectura o la perspectiva», explica Montse Aguer, directora de los museos de la Fundación Gala-Salvador Dalí.\nEl encargo de Hoechst Ibérica probablemente surgió por los trabajos navideños que Dalí realizó durante los ocho años que vivió en Estados Unidos. En 1946 diseñó la portada del número de Navidad de 'Vogue' y, luego, firmó diseños navideños para Hallmark Cards. Entendió pronto que el arte podía (y debía) trascender los museos y llegar al gran público a través de la publicidad y los medios de comunicación. Sin embargo, las postales que diseñó para Hallmark en 1948 no tuvieron el éxito que se esperaba, a diferencia de las que creó años más tarde para la empresa farmacéutica. En Estados Unidos se invitó a cincuenta artistas –entre ellos Norman Rockwell– a participar en el proyecto, mientras que en la colaboración española Dalí «tenía el protagonismo absoluto».\nSu interés por la Navidad venía de mucho antes. Con tan solo dieciséis años, en 1921, Dalí y su amigo y mentor Joan Subias diseñaron la carroza de Reyes de Figueres. También una de sus primeras obras fue 'El primer torró' (el primer turrón), una clara referencia al dulce que no faltaba en las tradicionales comidas navideñas en casa de su familia, donde era habitual recibir por estas fechas cajas de turrón de Jijona. «La Navidad siempre la tuvo muy presente, supongo que como recuerdo de infancia, pero también como una iconografía que le daba mucho juego», explica Aguer. Eso sí, su aproximación a esta tradición «era más espiritual y estética» que estrictamente religiosa.\nVelázquez fue uno de sus grandes referentes, junto a Vermeer y Rafael. Existe el debate, incluso, de si el bigote del catalán era un homenaje exagerado al que lucía el maestro sevillano. Durante sus años de formación en la Academia de Bellas Artes de Madrid, Dalí visitaba frecuentemente el Museo del Prado para contemplar 'Las meninas'. Su admiración se trasladó a una de las postales de Hoechst al dedicar a la Infanta de Velázquez la felicitación de 1961. Otro personaje icónico de la cultura española, Don Quijote, protagonizó la del año anterior, en la que escribió en el reverso: «Frente a la desintegradora ofensiva del materialismo, Don Quijote se erige en tronco y coraza del árbol de Navidad».\n«Son muy dalinianas, muy fieles a su espíritu. Coge un encargo y lo personaliza, diciendo: me encargáis esto, pero yo seguiré con mi mundo y mis obsesiones». Una de ellas era que todo en la realidad era maleable, que se podía transformar. Los abetos no son solo abetos. Las mariposas, que aparecen de manera recurrente, remiten a esta idea de metamorfosis. Las alas, además, conectan con la presencia de los ángeles, esos «seres situados entre dos mundos, entre la tierra y el cielo», que eran personajes habituales en su universo. Asimismo, incorporó referencias a la primera operación de trasplante de corazón realizada en 1968 por Christiaan Barnard y a la llegada de los astronautas del Apolo 11 a la Luna, en 1969. «La huella humana fertilizando las entrañas de Selene hace surgir de su pétreo regazo vivificado las raíces del Árbol de Navidades», expresaba en la postal titulada 'Embrión de Luna'.\nLas postales originales no pertenecen a la Fundación Gala-Salvador Dalí. La empresa farmacéutica las cedió temporalmente para que pudieran ser custodiadas y exhibidas, pero posteriormente reclamó su devolución. Aun así, aunque estuvieran en Figueres, su exhibición permanente tampoco sería posible por motivos de conservación. «Hay un término artístico que es 'descansar' y en este tipo de obras sobre papel se recomienda limitar los periodos de exposición, habitualmente a unos seis meses, para evitar su deterioro», explica la especialista. Una circunstancia que hace difícil que el público pueda acercarse a esta faceta menos conocida del artista. Por ello, el ayuntamiento de la ciudad natal del pintor recurrió en 2001 a la fundación para decorar las calles durante estas fechas con luces dalinianas, que año tras año siguen sorprendiendo a los admiradores del vecino más universal de Figueres.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "RTVE repite con sus clásicos frente a una apuesta más contenida de las televisiones privadas",
+   "enlace": "https://www.canarias7.es/revista-c7/tv/rtve-repite-clasicos-frente-apuesta-contenida-televisiones-20261224000330-ntrc.html",
+   "publicada": "2026-12-23T22:05+00:00",
+   "vista": "2026-12-24T00:03+00:00",
+   "resumen": "Música y nostalgia en La 1 y La 2; Mediaset apuesta por 'First Dates' y cine de estreno, mientras Atresmedia combina recopilatorios, humor y cine",
+   "texto": "RTVE repite con sus clásicos frente a una apuesta más contenida de las televisiones privadas\nMúsica y nostalgia en La 1 y La 2; Mediaset apuesta por 'First Dates' y cine de estreno, mientras Atresmedia combina recopilatorios, humor y cine\nLa Nochebuena televisiva recupera este jueves su combinación más repetida: 'Telepasión' y Raphael. Hace más de un cuarto de siglo ambos ya compartían la programación ... de La 1, y RTVE vuelve a reunirlos ahora con una nueva edición del tradicional espectáculo musical y un nuevo especial del cantante de Linares. Raphael protagoniza programas de Navidad desde 1965 y 'Telepasión' se emite desde 1990.\nLa programación de Nochebuena comenzará con los informativos de las principales cadenas, adelantados a las 20.30 horas, y el mensaje del rey, previsto para las 21.00, que emitirán todas las cadenas salvo la catalana TV3 y la vasca ETB.\nLa 1 abrirá su oferta posterior con 'Todo por Telepasión 2026' (21.15 horas), una nueva entrega del formato que este año tiene a Paula Vázquez, Javi Hoyos y Aitor Albizua como protagonistas. La historia se desarrolla en el hotel Villa Telepasión y reúne catorce números musicales y más de un centenar de profesionales y rostros de TVE, RTVE Play y RNE.\nLa edición supone el estreno de Paula Vázquez al frente de uno de los formatos más tradicionales de la Navidad televisiva. La presentadora afronta el encargo con especial ilusión y destaca el significado de incorporarse a un programa con más de tres décadas de historia. «Este año 'Telepasión' es muy especial. Es un formato con más de 30 años, es una leyenda, algo único», explica a este periódico. Vázquez recuerda que se lo pasó «bomba» durante el trabajo y destaca al equipo. «Ha sido una experiencia increíble y espero que al público le llegue la alegría con la que lo trabajamos», asegura.\nLa presentadora pone también el acento en la dimensión de una producción que ha reunido a más de un centenar de profesionales de RTVE. «Lo hablé con el productor, Carlos Boserman, y fue un subidón increíble. Durante dos años pude hacerlo como invitada y que ahora me deleguen una labor tan institucional es una ilusión enorme», señala. Pese a la magnitud del proyecto, destaca que el trabajo resultó muy sencillo gracias al equipo y a la directora, Gabriela Ventura, que también se estrena al frente del formato. «La forma de trabajar del equipo ha sido increíble», resume.\nVázquez reivindica además una manera de entender la televisión que le recuerda a sus propios comienzos profesionales. «Vuelve a ser la televisión que aprendí, la televisión antigua en el mejor sentido. Antes las cosas se ensayaban, no todo valía. Eso es una gozada, la verdad», afirma. Las grabaciones se prolongaron durante más de un mes, aunque los presentadores estuvieron cuatro días.\nA las 22.20 horas llegará 'Yo sigo siendo aquel', el especial con el que Raphael regresa esta Navidad a TVE. La cita coincide con el 60 aniversario de su participación en el Festival de Eurovisión y permitirá repasar sus grandes éxitos y algunos de los clásicos navideños de su repertorio. El cantante estará acompañado por artistas de distintas generaciones, entre ellos Ana Belén, Melendi, Arde Bogotá, David Bisbal, Vanesa Martín, Rigoberta Bandini y Juanjo Bona.\nLa música continuará a las 23.20 horas con 'Noche de cuentos', un especial protagonizado por Camilo. El artista colombiano ofrecerá una velada centrada en el amor, los recuerdos y algunos de los temas más populares de su carrera. Además de interpretar canciones propias, recibirá a invitados como Dani Martín, Manuel Carrasco, Mau y Ricky, Vanesa Martín, La Mari, de Chambao, Javi Medina y Eva Luna.\nLa 1 cerrará la noche musical con el espacio nostálgico de zapping 'Viaje al centro de la tele', que celebrará los 70 años de TVE. Su entrega, titulada '70 superestrellas', reunirá a grandes figuras de la música y más de dos horas de imágenes de archivo en formato karaoke. La emisión comenzará a las 00.30 horas y dará paso a reposiciones hasta las 5.15.\nLa 2 también se suma a la programación especial, aunque con una combinación de música clásica y humor. A las 20.00 horas ofrecerá 'Música en Navidad desde el Palacio Real', grabado en la Real Capilla con la Orquesta Sinfónica y Coro RTVE bajo la dirección de Tomislav Facini. Tras el mensaje del rey, la cadena ofrecerá una doble entrega de 'Cifras y letras' antes de recuperar 'Cómo nos reímos' a partir de las 22.20 horas.\nEl programa dedicará un maratón titulado '70 años de sonrisas' al archivo humorístico de RTVE. La emisión se prolongará hasta la 1.20 horas y continuará después con reposiciones hasta las 4.40. La programación incluirá especiales dedicados a Gila y Eugenio, este último con motivo del 25 aniversario de su fallecimiento.\nCine, amor y refritos\nLas cadenas privadas presentan una oferta menos ambiciosa. Antena 3 apostará a partir de las 21.15 horas por 'Lo mejor de cada casa', un recopilatorio con algunos de los momentos más destacados de la temporada en programas como 'Espejo Público', 'Y ahora Sonsoles' y 'La ruleta de la suerte'. A las 23.30 horas, la cadena recuperará una segunda selección de actuaciones de 'Tu cara me suena'. En La Sexta, la programación comenzará a las 21.15 horas con 'El Intermedio Christmas Edition', una entrega especial que dará paso a las 23.00 horas a la película 'Horizon'.\nTelecinco, por su parte, confía su programación central a 'First Dates Nochebuena', que ocupará la franja de 21.15 a 1.15 horas. El programa de citas presentado por Carlos Sobera trasladará su habitual restaurante a una edición especial navideña.\nEn Cuatro, la oferta combina cine familiar y aventura. La cadena estrena a las 21.15 horas 'Amigos imaginarios', una película sobre una niña que comienza a ver a los amigos imaginarios que otros niños han dejado atrás al crecer. A las 23.15 horas toma el relevo 'Sáhara', protagonizada por Dirk Pitt, un explorador que emprende una expedición por el oeste de África en busca de un tesoro conocido como 'El barco de la muerte'.\nLa diferencia entre las estrategias de las cadenas también se refleja en los resultados de la Nochebuena anterior. En 2025, 'Telepasión: Mi gran noche' lideró la oferta de entretenimiento con un 23,6% de cuota y 2.099.000 espectadores. La 1 mantuvo después buenos resultados con los especiales de Dani Fernández y Abraham Mateo, que alcanzaron respectivamente un 20,3% y un 19,2%. Antena 3 consiguió un 13,1% con 'Lo mejor de cada casa' y Telecinco obtuvo un discreto 5,5% con un especial de 'Bailando con las estrellas'.\nNavidad: cine, música y entretenimiento en las cadenas\nEl día de Navidad, La 1 estrenará en abierto 'Mufasa: el rey león' a las 22.00 horas. La 2 concentrará su oferta especial en la música: a las 12.30 horas emitirá el Concierto de Navidad de la Orquesta Sinfónica y Coro RTVE, desde el Teatro Monumental, y a las 20.00 ofrecerá el Concierto de Navidad desde Tenerife. La cadena también incluirá un especial navideño de 'Cifras y letras' con Pablo López y Marta Hazas.\nCuatro celebrará la Navidad con una edición especial de 'Lo sabe, no lo sabe' en horario de máxima audiencia, con los protagonistas de las Campanadas de este año en el grupo, Ion Aramendi y María Lamela, como concursantes y Xuso Jones al frente del recorrido por la Plaza Mayor de Madrid.\nAntena 3 apostará por el séptimo arte con 'Multicine' a las 16.00, 17.45 y 19.20 horas y 'El Peliculón' a las 22.10. Telecinco ofrecerá '¡De viernes!' a las 23.00 horas, precedido por 'First Dates', previsto a las 21.50. La Sexta, por su parte, programará reposiciones de 'Equipo de investigación'.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "La cocina cierra por Navidad: la comida preparada gana terreno en plena escalada de los frescos",
+   "enlace": "https://www.canarias7.es/economia/cocina-cierra-navidad-comida-preparada-gana-terreno-20261224000451-ntrc.html",
+   "publicada": "2026-12-23T22:04+00:00",
+   "vista": "2026-12-24T00:03+00:00",
+   "resumen": "Los platos industriales suponen ya el 17,9% de lo que se sirve en los hogares durante las fiestas, mientras los productos típicos de estas fechas suben un 8,6%, el mayor alza desde 2018",
+   "texto": "La cocina cierra por Navidad: la comida preparada gana terreno en plena escalada de los frescos\nLos platos industriales suponen ya el 17,9% de lo que se sirve en los hogares durante las fiestas, mientras los productos típicos de estas fechas suben un 8,6%, el mayor alza desde 2018\nDurante décadas, las fiestas navideñas fueron la época del año en la que los españoles más horas pasaban en la cocina. Ya no. Según Worldpanel ... by Numerator, los platos preparados industriales representaron el 17,9% de los que se sirvieron en los hogares españoles durante la pasada Navidad, frente al 16% de dos campañas antes, mientras que los alimentos caseros retrocedieron del 69,8% al 68,4%. La comida ya hecha gana terreno durante todo el año, pero en las fiestas lo hace más deprisa: hace dos ejercicios, en estas fechas se recurría a ella algo menos que la media, y hoy es el momento del calendario en el que más se consume.\nSegún el último anuario Alimentación en España de Mercasa, cada español gastó en 2025 103,3 euros en platos preparados, un 38% más que en 2021, para comprar apenas 1,3 kilos más. Los hogares destinan ya 4.841 millones de euros a estos productos, más de lo que gastan en pan. El informe lo atribuye sobre todo a la búsqueda de comodidad y a que se dedica menos tiempo a cocinar: el 71% de las cenas en casa son ya de plato único.\nA esa falta de tiempo se suma la improvisación. Una encuesta del fabricante Samsung señala que solo el 18,8% de los españoles planifica el menú de toda la semana y que más de la mitad decide sobre la marcha qué comprar. Para el 53,2%, pensar cada día qué cocinar es una fuente de estrés. La compañía, que vende electrodomésticos conectados, ve ahí un mercado: tres de cada cuatro encuestados creen que la inteligencia artificial puede ayudarles a organizarse y el 73,5% cree que planificar les ahorraría dinero.\nEl auge coincide con una cesta navideña cada vez más cara. El observatorio de precios de la OCU calcula que los productos frescos típicos de estas fechas cuestan un 8,6% más que hace un año, la mayor subida desde 2018. El jamón ibérico, los langostinos, la lubina y el redondo de ternera se han encarecido entre un 4% y un 15%, y la pularda, un 72%. Las almejas y el besugo cuestan ya más del doble que hace una década.\nLa falta de tiempo y el estrés empujan a los hogares a delegar el menú navideño\nLa escalada contrasta con la moderación general: según el INE, la inflación bajó en noviembre al 4% y los alimentos subieron de media un 2,1%, aunque las hortalizas (12,3%), los frutos rojos (61%) y el cordero (8,6%) siguen disparados.\nLos hogares llevan tiempo ajustando la compra a los precios. Mercasa constata que en 2025 se gastó un 4,8% más en alimentación para llevarse a casa apenas un 0,8% más de producto, y que el consumo en bares y restaurantes cayó un 2,5%. El anuario apunta que parte de la demanda de comida preparada podría responder a la búsqueda de alternativas más baratas que comer fuera, aunque no cuantifica este fenómeno.\nUn negocio en disputa\nPara la distribución, ese gasto que se escapa de los restaurantes es una oportunidad, y la competencia se libra en todos los tramos de precio. En la parte alta, El Corte Inglés, que lleva más de medio siglo elaborando platos preparados, prevé producir esta campaña unos 500.000 kilos, alrededor de 1,5 millones de raciones. La cadena, cuyas ventas de platos preparados han crecido un 10% este año, cifra en 30.000 las familias que han realizado encargos navideños, frente a las 26.000 del ejercicio anterior, con pedidos medios superiores a los 100 euros.\nCon los precios de su catálogo, una cena para dos con canelones de pato, consomé, verduras asadas y postre ronda los 58 euros, mientras que una para cuatro con pularda rellena, croquetas de carabineros, guarnición y postre alcanza los 93, sin pan ni bebida.\n5.000\nmillones de euros\nes el gasto que rozan los hogares en platos preparados\nLa comodidad, sin embargo, no está reñida con la tradición. La compañía detecta que incluso los consumidores más jóvenes demandan las recetas de toda la vida, aunque deleguen su elaboración. El Corte Inglés reivindica la producción propia como elemento diferenciador, pese a la complejidad que supone formar al personal de cocina. Las croquetas siguen siendo, año tras año, su plato más vendido. La oferta permite también resolver solo una parte del menú, encargando las elaboraciones más laboriosas y preparando en casa los entrantes o las guarniciones.\nMercadona concentra su menú navideño en solo cuatro días, el 23, 24, 30 y 31 de diciembre, con platos de entre 15 y 50 euros que, en su mayoría, sirven a una o dos personas. En el extremo opuesto, Aldi presume de que el 70% de su gama navideña cuesta menos de cinco euros, y Dia suma 300 productos pensados para calentar en minutos.\nLa apuesta tiene un coste. Buena parte de la comida preparada se vende en bandejas, films y envases de plástico, cuyas materias primas se encarecieron un 35,3% interanual en noviembre por la guerra en Oriente Medio, según la patronal Asedas. Las cadenas lo pagan dos veces: por sus propios embalajes y por los de sus proveedores. Por ahora no han trasladado ese sobrecoste al consumidor; la incógnita es cuánto tiempo podrán absorberlo.\nEl pedido a domicilio es otra vía en auge: según Worldpanel, el menú de restaurante para llevar o a domicilio creció un 11% en el último año. Pero quien piense recurrir a él el 25 de diciembre o el 1 de enero, dos de los días con más pedidos, puede encontrarse sin cena: CC OO mantiene convocada para esas fechas una huelga de los repartidores de Glovo, Just Eat y Uber Eats por el bloqueo de la negociación de su convenio.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Bogavantes y langostas",
+   "enlace": "https://www.canarias7.es/opinion/rosa-belmonte-bogavantes-langostas-20261224000110-ntrc.html",
+   "publicada": "2026-12-23T22:01+00:00",
+   "vista": "2026-12-24T00:03+00:00",
+   "resumen": "Ada Colau llamó ayer a Cayetana Álvarez de Toledo aristócrata, clasista y racista",
+   "texto": "En diagonal\nBogavantes y langostas\nAda Colau llamó ayer a Cayetana Álvarez de Toledo aristócrata, clasista y racista\nRosa Belmonte\nAda Colau llamó ayer a Cayetana Álvarez de Toledo aristócrata, clasista y racista. Fue antes de entrar en el hemiciclo, sabiendo que la diputada del ... PP iba a ser la presidenta del Congreso. Le faltó llevar una guillotina portátil al escaño, como Rufián la impresora. Que Francina Armengol califique a su sucesora como radical hasta parece un elogio. Cayetana se vistió de blanco, como su amiga María Corina Machado. Si el nombramiento de Cayetana por Feijóo es un mensaje, el traje blanco de Cayetana también podría serlo. De primera comunión. Ada Colau y su grupo acabaron en el gallinero por llegar más tarde de la hora a la que estaban citados (las ocho). Así, el quinto grupo parlamentario terminó en todo lo alto. La tardanza no sería por pararse a llamar a Cayetana aristócrata, clasista y racista. Colau es un bogavante. Pla: «Al lado del bogavante, un monstruo permanentemente crispado, la langosta parece una niña en su primera comunión».",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Monstruo inhumano",
+   "enlace": "https://www.canarias7.es/opinion/juan-bas-monstruo-inhumano-20261224000052-ntrc.html",
+   "publicada": "2026-12-23T22:00+00:00",
+   "vista": "2026-12-24T00:03+00:00",
+   "resumen": "Si no nos mata el calor y la falta de agua lo hará la máquina cuando se vuelva 'Terminator'",
+   "texto": "Monstruo inhumano\nSi no nos mata el calor y la falta de agua lo hará la máquina cuando se vuelva 'Terminator'\nJuan Bas\nEscribía Isabel Coixet en un artículo del pasado noviembre en XL SEMANAL que había ido a un festival de series de televisión porque presentaba una ... suya: 'Alguien debería prohibir los domingos por la tarde' (buen título para una comedia, suponiendo que lo sea). La entrevistaron para un canal de televisión. Tras una serie de preguntas al uso, el entrevistador, tras consultar una ficha, le dice que su cine, su manera de contar, están muy influenciados por Chéjov. A Isabel jamás se le había ocurrido. Y luego, que también se aprecia la huella de O'Neill por la fuerza de sus personajes. Otro halago comparativo insospechado y de altura que la dejó perpleja, fuera de juego.\nDespués, en el coche que la llevaba al aeropuerto, se le encendió la bombilla. ¿Y si esas preguntas no eran de procedencia humana? ¿Si le habían pedido a ChatGPT a ver qué podían decir de las películas de la Coixet? Lo comprobó preguntando a su vez a la máquina. Y efectivamente, allí citaba el artefacto, de ocurrencias en este caso estrambóticas (como al parecer es frecuente), a Chéjov y O'Neill relacionándolos con ella. Isabel escribe que, más allá de la pobreza profesional del entrevistador, le resultó inquietante. Desde luego. Y a mí leerlo.\nLa inhumanidad de la máquina, su falta absoluta de motivos personales para darte un buen consejo médico, contarte una patraña pelotillera o dar tus claves bancarias al que te robará, me asusta. Hasta 'Alien', que no era de este mundo, resulta más humano que la IA. Comparativamente, qué entrañables, románticos y de andar por casa resultan monstruos clásicos como el de Frankenstein o el conde Drácula, que a un niño avezado en internet y con IA es probable que le den risa.\nYa desde HAL 9000 en '2001: Una odisea del espacio', hemos sabido (todavía en la ficción) que la IA no cumple la esencial ley de la robótica que estableció Isaac Asimov. A saber: que un robot jamás, bajo ninguna circunstancia, puede dañar a un ser humano. HAL se cargaba al astronauta Poole cuando la prioridad del cumplimiento de su auténtica misión entraba en colisión con su vida. La aterradora paradoja con la IA en nuestra realidad presente, y anunciada de alto riesgo en un futuro próximo, es que la codicia humana ha puesto en marcha un monstruo inhumano que puede acabar con nosotros. Pero eso no importa para la cuenta de resultados actual. Es una irresponsabilidad suicida semejante a la de las prácticas que han acelerado ya sin remedio el cambio climático. Si no nos mata el calor y la falta de agua lo hará la máquina cuando haga realidad 'Terminator'. Pero a los monstruos humanos del patrón de Trump, que son los que manejan el mundo, solo les importa lo que sucede en el abanico de años que abarca su miserable existencia.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "HBO Max reescribe el fenómeno 'Harry Potter': pros y contras de la nueva serie del universo de J.K. Rowling",
+   "enlace": "https://www.canarias7.es/pantallas/series/hbo-max-reescribe-fenomeno-harry-potter-pros-20261224235550-ntrc.html",
+   "publicada": "2026-12-23T21:55+00:00",
+   "vista": "2026-12-24T00:03+00:00",
+   "resumen": "La plataforma apuesta sobre seguro y revisita la historia del mago más famoso para dar con su nueva producción estrella, que divide al público antes de su estreno",
+   "texto": "HBO Max reescribe el fenómeno 'Harry Potter': pros y contras de la nueva serie del universo de J.K. Rowling\nLa plataforma apuesta sobre seguro y revisita la historia del mago más famoso para dar con su nueva producción estrella, que divide al público antes de su estreno\nTamara Villena\nValencia\nPocas sagas son capaces de dejar una huella intrageneracional tan profunda como la del universo creado por J.K. Rowling. La magia de Harry Potter ... transportó a niños que ahora son adultos a las entrañas de Hogwarts, donde ahora volveremos a viajar gracias a la nueva apuesta de HBO Max, una serie que desgrana al detalle el trabajo literario de la escritora británica y se estrena este 25 de diciembre.\nLa plataforma apuesta sobre seguro y reescribe la historia de Potter para dar con su nueva serie estrella, capaz de arrastrar a un «fandom» tan fiel como «Juego de tronos». La trama del joven mago sigue siendo, 29 años después de la publicación de su primer libro, la gallina de los huevos de oro que parece no tener fin: al 'merchandising' de todo tipo se suma la secuela teatral 'Harry Potter y el legado maldito', ambientada 19 años después del final, y la saga precuela 'Animales fantásticos'. Ahora, la nueva producción de HBO Max busca convertirse en referente para una nueva generación de niños y convencer a los que ya tienen en mente las películas de Warner Bros.\nDaniel Radcliffe, Rupert Grint y Emma Watson dan paso a Dominic McLaughlin, Alastair Stout y Arabella Stanton como Harry, Ron y Hermione, elegidos tras un casting multitudinario con 40.000 aspirantes. Un proyecto al que entran con 12 años y saldrán pasada la adolescencia, ya que esta adaptación de largo recorrido está planteada en una década, para plasmar un libro por temporada. La idea, además de volver a explotar el fenómeno Potter al máximo, es ofrecer a los seguidores una experiencia más completa que la que pudieron disfrutar en el cine.\nLa serie corre a cargo de la 'showrunner' Francesca Gardiner y Mark Mylod como director y productor ejecutivo, ambos parte del equipo de otra de las grandes joyas de HBO Max, «Succession'. Mylod, además, también estuvo al frente de seis episodios de 'Juego de Tronos', un perfil con el que la plataforma parece tener muy claro qué tipo de adaptación busca.\nLa primera temporada nos adentrará en 'La piedra filosofal', el libro con el que conocimos a 'el niño que sobrevivió' y a su némesis, Lord Voldemort. Lo hará en ocho episodios que seguirán un enfoque más amplio que las películas y, según palabras de la propia J.K. Rowling al medio especializado Deadline, de una forma más «fiel» a lo que ella escribió. «Me di cuenta de que los libros habían sido su principal fuente de inspiración, y me encantó», confesaba. El reto ahora son los fans, entre los que hay división de opiniones desde su anuncio: de la ilusión al rechazo rotundo.\nSe trata de un proyecto en colaboración con Warner Bros, y aunque la nueva serie mantendrá algunos elementos reconocibles de las producciones protagonizadas por Daniel Radcliffe, Emma Watson y Rupert Grint, su principal referencia serán los libros originales. Eso nos deja su lado bueno y malo, así que repasamos los pros y contras del nuevo lanzamiento de HBO Max:\nA favor\n- La banda sonora: es lo que más van a tomar 'prestado' de las películas. De hecho, Mark Mylod, productor ejecutivo, ha confirmado que la ficción recuperará «Hedwig's Theme», la conocida melodía de John Williams que se convirtió en uno de los símbolos musicales de la saga cinematográfica. La intención es conservar parte de la conexión emocional que el público mantiene con las películas, pero ofreciendo al mismo tiempo una interpretación más cercana al universo literario. Además, la música la firma Hans Zimmer, uno de los mayores pros a favor de la producción. Según comentó el propio músico, su objetivo es rendir homenaje al legado de Williams pero «encontrar su propia voz».\n- Los escenarios: la dirección de arte busca reproducir con mayor fidelidad las descripciones de las novelas y contarán con la supervisión de la propia J. K. Rowling. Además, los responsables de la serie han diseñado algunos espacios teniendo en cuenta acontecimientos que tendrán lugar en temporadas posteriores. Una decisión que demuestra que el proyecto se está construyendo con una visión global de toda la historia. Y eso siempre es un plus para aportar coherencia estética y contextual.\n- Rodaje: se ha centrado en gran parte en los estudios Warner Bros de Leavesden (Reino Unido), el mismo complejo donde se filmaron las películas originales. Ha sido la base principal para acoger los platós interiores y las infraestructuras de producción de la serie, con ampliaciones y construcciones específicas para el proyecto. La producción también ha salido de estudio para rodar en exteriores, en localizaciones naturales e históricas como Ashridge, Skipton, Carnglaze Caverns o Kynance Cove.\n- Espacios inéditos: además de reinterpretar escenarios clásicos, el equipo ha adelantado espacios inéditos de Hogwarts que los fans nunca han visto y que tampoco aparecen en los libros, como una sala de profesores.\n- Más detalles de los libros: la extensión del metraje favorece un mayor desarrollo de la historia, mostrando más detalles de la misma y sus personajes. Por ejemplo, habrá un mayor peso de personajes como Neville Longbottom, los Dursley o conoceremos más sobre los asuntos personales de la profesora Minerva McGonagall.\nEn contra\n- Reboot ¿demasiado pronto? Más allá de los detalles técnicos, persiste el debate sobre si tiene sentido rehacer una saga cinematográfica tan reciente e icónica mientras el público aún asocia de forma muy estrecha a los personajes con el elenco original.\n- Polémica: el proyecto llega envuelto en polémica por el boicot ligado a las posturas de J.K. Rowling sobre las personas trans, después de que la autora comenzase a finales de 2019 a hacer declaraciones defendiendo la inmutabilidad del sexo biológico y ejerciendo, al más puro estilo Voldemort, una cruzada personal contra los derechos de las personas trans.\n- Nuevo diseño: hay varios rediseños del Colegio Hogwarts de Magia y Hechicería, como por ejemplo una versión mucho más sencilla y minimalista de los escudos de las casas, que no han terminado de gustar al público de la franquicia. También las varitas y las túnicas tienen un nuevo estilo, innovaciones que pueden ser todo un acierto o hacer que el espectador no acabe de resituarse en el universo.\n- Colorimetría: las primeras imágenes de la serie despertaron la indignación en buena parte del «fandom» por una elección de fotografía con colores fríos y mucho menos vivos que en las películas, una elección que para muchos restaba parte del encanto del mundo mágico. Desde HBO parecen haber escuchado las quejas y el último tráiler de la producción ya mostraba una corrección de color importante con tonos más saturados y cálidos, que cambia notablemente la sensación que transmite el material. Habrá que comprobar si han dado con la tecla para conseguir transmitir la magia del universo.\n- Referencia al mundo real: otro de los puntos más controvertidos de la serie es la licencia creativa de referenciar el mundo real para remarcar que la historia ocurre durante los años 90. Una de las decisiones más llamativas y cuestionadas es la de reinterpretar a figuras tan célebres como David Bowie, Dolly Parton y Prince, convirtiéndolos en magos y brujas como miembros secretos del universo mágico. Según adelantaba el medio Variety, también habrá otras referencias a la época como un póster de Nirvana frente al Caldero Chorreante y un tío Vernon que lee el Daily Mail.\nSerá este 25 de diciembre cuando salgamos de dudas. Aprovechando el tirón navideño y la ambientación de la serie, HBO Max emite esta Navidad los dos primeros episodios y después estrenará uno por semana hasta el 8 de febrero. De hecho, solo el primer capítulo ya ronda la hora y diez minutos, centrándose en exclusiva en la vida de Harry antes de Hogwarts. El resto duran cerca de una hora y exploran más el día a día y las tramas secundarias de esta parte de la historia.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "'El Hormiguero' despide con emoción a su histórico director, que abandona el programa tras 19 años: \"Ha sido un honor\"",
+   "enlace": "https://www.laprovincia.es/ocio/tv/2026/12/24/el-hormiguero-despide-emocion-historico-director-19-anos-137805176.html",
+   "publicada": "2026-12-23T23:27+00:00",
+   "vista": "2026-12-24T00:03+00:00",
+   "resumen": "El último programa del año en 'El Hormiguero' dejó espacio para la emoción más allá de los focos y el entretenimiento habitual. Pablo Motos quiso aprovechar el cierre de temporada de 2026 para dedicar uno de los momentos más especiales de la noche a una figura fundamental en el engranaje del espacio: Jorge Ventosa, director de producción del formato.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Catherine Pollard jura su cargo como primera secretaria general en funciones de la ONU",
+   "enlace": "https://www.laprovincia.es/videos/internacional/2026/12/24/catherine-pollard-jura-cargo-primera-137804905.html",
+   "publicada": "2026-12-23T23:04+00:00",
+   "vista": "2026-12-24T00:03+00:00",
+   "resumen": "La diplomática guyanesa Catherine Pollard se ha convertido en la primera mujer en dirigir Naciones Unidas en toda la historia de la institución, tras su nombramiento por la Asamblea General como secretaria general en funciones durante dos meses, a partir del 1 de enero de 2027, hasta el 28 de febrero.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "'El Hormiguero' despide con emoción a su histórico director, que abandona el programa tras 19 años: \"Ha sido un honor\"",
+   "enlace": "https://www.eldia.es/ocio/tv/2026/12/24/el-hormiguero-despide-emocion-historico-director-19-anos-137805170.html",
+   "publicada": "2026-12-23T23:27+00:00",
+   "vista": "2026-12-24T00:03+00:00",
+   "resumen": "El último programa del año en 'El Hormiguero' dejó espacio para la emoción más allá de los focos y el entretenimiento habitual. Pablo Motos quiso aprovechar el cierre de temporada de 2026 para dedicar uno de los momentos más especiales de la noche a una figura fundamental en el engranaje del espacio: Jorge Ventosa, director de producción del formato.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Catherine Pollard jura su cargo como primera secretaria general en funciones de la ONU",
+   "enlace": "https://www.eldia.es/videos/internacional/2026/12/24/catherine-pollard-jura-cargo-primera-137804918.html",
+   "publicada": "2026-12-23T23:04+00:00",
+   "vista": "2026-12-24T00:03+00:00",
+   "resumen": "La diplomática guyanesa Catherine Pollard se ha convertido en la primera mujer en dirigir Naciones Unidas en toda la historia de la institución, tras su nombramiento por la Asamblea General como secretaria general en funciones durante dos meses, a partir del 1 de enero de 2027, hasta el 28 de febrero.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Diluvio de millones para cambiar la Isla Bonita en la próxima década",
+   "enlace": "https://www.eldia.es/la-palma/2026/12/24/diluvio-millones-cambiar-isla-bonita-137804828.html",
+   "publicada": "2026-12-23T23:01+00:00",
+   "vista": "2026-12-24T00:03+00:00",
+   "resumen": "El presidente del Cabildo de La Palma, Sergio Rodríguez, firmó ayer el nuevo acuerdo del Fondo de Desarrollo de Canarias (Fdcan), un instrumento estratégico que garantiza a la isla una inversión de 164 millones de euros durante los próximos diez años y que permitirá seguir impulsando proyectos clave para su desarrollo económico, social y territorial. La firma del acuerdo, junto al presidente del Gobierno de Canarias, Fernando Clavijo, reafirma el compromiso del Ejecutivo autonómico con el desarrollo equilibrado de las ocho islas y con la financiación de actuaciones capaces de generar oportunid",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  }
+ ]
+}
