@@ -954,6 +954,322 @@
     }
    },
    "noticias_nuevas": 21
+  },
+  {
+   "hora": "2026-12-24T03:04+00:00",
+   "por_fuente": {
+    "Politico Europe": 0,
+    "Europa Press": 0,
+    "RTP": 0,
+    "Diário de Notícias": 0,
+    "BBC": 0,
+    "Al Jazeera": 2,
+    "DW": 0,
+    "NPR": 0,
+    "Euronews": 0,
+    "France 24": 0,
+    "EUobserver": 0,
+    "RTVE": 0,
+    "elDiario.es": 0,
+    "20minutos": 0,
+    "El Confidencial": 1,
+    "The Objective": 0,
+    "SIC Notícias": 0,
+    "CNN Portugal": 0,
+    "Notícias ao Minuto": 1,
+    "Renascença": 0,
+    "Canarias Ahora": 0,
+    "RTVC": 0,
+    "Diario de Avisos": 0,
+    "Canarias7": 0,
+    "La Provincia": 0,
+    "El Día": 0,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "Politico Europe",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/feed/"
+    },
+    {
+     "fuente": "Europa Press",
+     "error": "HTTPError: 403 Client Error: Forbidden!!! for url: https://www.europapress.es/rss/rss.aspx"
+    },
+    {
+     "fuente": "RTP",
+     "error": "ValueError: no se encontraron noticias en la portada"
+    },
+    {
+     "fuente": "Diário de Notícias",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.dn.pt/"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 28,
+     "repetidas": 28,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T01:46+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 23,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T02:33+00:00"
+    },
+    "DW": {
+     "leidas": 130,
+     "repetidas": 28,
+     "antiguas": 102,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T00:11+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T17:19+00:00"
+    },
+    "Euronews": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T22:40+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T00:54+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 14,
+     "antiguas": 6,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T19:00+00:00"
+    },
+    "RTVE": {
+     "leidas": 60,
+     "repetidas": 47,
+     "antiguas": 10,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 115,
+     "repetidas": 105,
+     "antiguas": 10,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T23:01+00:00"
+    },
+    "20minutos": {
+     "leidas": 194,
+     "repetidas": 169,
+     "antiguas": 24,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T22:19+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 15,
+     "repetidas": 9,
+     "antiguas": 5,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T03:00+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T01:26+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T23:37+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T23:41+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 699,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T02:20+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 25,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 99,
+     "repetidas": 63,
+     "antiguas": 36,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T20:24+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 40,
+     "antiguas": 10,
+     "descartadas": 0,
+     "no_noticias": 10,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Diario de Avisos": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T00:00+00:00"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 97,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T23:05+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 17,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T00:28+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 17,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T00:26+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 54,
+     "repetidas": 19,
+     "antiguas": 35,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 51,
+     "repetidas": 19,
+     "antiguas": 31,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 0,
+     "antiguas": 20,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T18:21+00:00"
+    }
+   },
+   "noticias_nuevas": 4
   }
  ],
  "noticias": [
@@ -2012,6 +2328,54 @@
    "resumen": "",
    "texto": "O parlamento do Japão aprovou uma reforma que reduzirá de 465 para 434 o número de lugares na câmara baixa, cumprindo um dos principais compromissos da coligação governamental, apesar das críticas da oposição.\nA medida recebeu 145 votos a favor e 99 contra na câmara alta, pouco antes do encerramento da sessão extraordinária de 80 dias da Dieta (Parlamento japonês), na noite de quarta-feira.\nTrata-se do maior corte desde o final da Segunda Guerra Mundial (1939-1945), segundo informou a agência de notícias japonesa Kyodo.\n\"Expresso o meu reconhecimento aos partidos e grupos parlamentares por terem debatido a fundo e chegado a uma conclusão sobre uma questão que afeta os fundamentos da democracia\", declarou a primeira-ministra, Sanae Takaichi, numa declaração à imprensa após o término da sessão parlamentar.\nA reforma, que contou com o apoio do Partido Democrático pelo Povo (oposição) e tem entrada em vigor prevista para 2027, reduz de 176 para 145 os lugares destinados à representação proporcional, mantendo os 289 correspondentes a círculos eleitorais uninominais.\nO Partido Liberal Democrático, no poder, e o parceiro de coligação, o Partido da Inovação, tinham acordado, em dezembro de 2025, reduzir em aproximadamente 10% o número de lugares na câmara baixa, uma percentagem superior aos 6,7% que acabaram por ser aprovados.\nOs defensores da reforma justificam a redução citando as previsões de declínio demográfico no país asiático, enquanto outros partidos da oposição alertaram que a medida poderia dificultar a representação da diversidade de opiniões do eleitorado.\nLeia Também: Modi consegue ampliação histórica da câmara baixa do Parlamento indiano",
    "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Can West Africa stay economically united after the Sahel split?",
+   "enlace": "https://www.aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split?traffic_source=rss",
+   "publicada": "2026-12-24T02:33+00:00",
+   "vista": "2026-12-24T03:04+00:00",
+   "resumen": "Trade and transport links still bind the Sahel states to their former ECOWAS partners.",
+   "texto": "Can West Africa stay economically united after the Sahel split?\nTrade and transport links still bind the Sahel states to their former ECOWAS partners.\nDakar, Senegal – Burkina Faso, Mali and Niger have left West Africa’s main regional bloc, but the traders, businesses and communities connecting them to their neighbours cannot simply walk away.\nThe three landlocked countries depend on coastal states for access to seaports, imports and export routes. Their economies remain tied to trade corridors that cross borders, even as governments on either side of the political divide build separate institutions.\nThat tension was at the centre of a meeting in Burkina Faso’s capital, Ouagadougou, where the leaders of the Confederation of Sahel States (AES) gathered to review their alliance and set its priorities.\nThe three military leaders, Burkina Faso’s Captain Ibrahim Traore, Mali’s General Assimi Goita and Niger’s General Abdourahamane Tchiani, met for the third ordinary session of their heads-of-state collegium. They discussed security, diplomacy and development.\nThe AES says it has established a 45-member confederal parliament, introduced a biometric identity card and confederal passport, and set up a Confederal Bank for Investment and Development with an announced initial capital of 500 billion CFA francs ($814.7m).\nIn January 2025, the three countries formally withdrew from the Economic Community of West African States (ECOWAS), the regional bloc that had brought them together with 12 other countries.\nBut while the political break is clear, the economic separation is not.\nWhat economic ties survived the split?\nMali, Burkina Faso and Niger rely on coastal neighbours, including Ghana, Togo, Ivory Coast and Senegal, for access to seaports through which fuel, manufactured goods and mineral exports move – trade corridors that have been built over decades.\nThe movement of traders, herders, students and families has also continued across national borders.\nSpeaking to Al Jazeera from Ouagadougou, Arsene Ousmane, a fintech entrepreneur working across the region, said the economic separation was largely fictional.\n“I personally still travel freely across borders with my ECOWAS passport, and I work alongside colleagues travelling on the new AES passports. Both blocs clearly understand the stakes: Businesses, traders, and ordinary citizens still depend on regional corridors, coastal ports, and shared monetary ties like UEMOA [the West African Economic and Monetary Union]. Trade, people, and geography move faster than politics,” Ousmane said.\nUEMOA and other economic frameworks continue to connect the AES countries with several of their coastal neighbours.\n“On the ground, there has been no economic divorce,” Ousmane said.\nHow secure is freedom of movement?\nBut continued movement does not mean cross-border arrangements are secure.\nThe 1979 ECOWAS Protocol on Free Movement remains theoretically in force, but its implementation has become less predictable following the withdrawal. The AES has declared its territory visa-free for ECOWAS nationals and recognised their rights of entry, circulation and residence. These measures have helped limit disruption, but they do not amount to a permanent agreement between the two blocs.\nFor Nigerian investigative journalist Juliana Ebere Francis, the problems facing regional integration go beyond the AES withdrawal. She believes ECOWAS had been weakening for years.\n“The unity has become very, very frayed,” she told Al Jazeera. “They are more like brothers living in a house and having a cold war.”\nFrancis sees little prospect of progress on the proposed single regional currency, the Eco, while trust between member states remains weak.\n“Even talking about them using a single uniform currency like the Eco is something that is far-fetched now,” she said.\nShe pointed to coups, cross-border violent groups and a lack of confidence between governments as obstacles to deeper economic cooperation.\n“If the unity is not even there, how can we start talking about them being integrated in their businesses or economy?”\nHer assessment is blunt: “The centre can no longer hold.”\nAre neighbours finding ways to keep trading?\nDespite the political rupture, neighbouring governments have sought to maintain bilateral relationships with the AES countries.\nNaazia Ibrahim, deputy secretary-general for operations at the UNESCO Ghana Commission, believes West Africa can remain economically integrated despite the divisions. Speaking to Al Jazeera, she pointed to continuing trade, migration and shared infrastructure.\n“Ghana signed a defence cooperation agreement with Burkina Faso in August 2026, establishing joint military escorts along cross-border trade corridors. Senegal has explored pragmatic cooperation with Mali, while Nigeria has engaged Niger diplomatically. Ivory Coast and Mali have also maintained relations despite continuing tensions,” Ibrahim told Al Jazeera.\nFor Ibrahim, the economic relationships between West African countries rest on connections that go beyond membership of a regional organisation.\n“The identity of Africa remains a unifying force that will turn challenges into opportunities,” she said.\nECOWAS has also shifted its approach towards the three departing states. Rather than making their return the immediate priority, the bloc has focused on maintaining workable relations between neighbours.\nAt its 70th summit in Abuja on December 13, ECOWAS Commission President Birame Diop said the priority was to preserve those relationships, including regional economic integration.\n“We are not talking about AES coming back. We are talking about how we can maintain the best relationship possible as neighbours,” he said.\nThe summit renewed the mandate of ECOWAS’s chief negotiator, with a second round of talks expected in the first quarter of 2027.\nCan bilateral deals replace regional cooperation?\nFor Hon Andy Appiah Kubi, a senior lawyer, businessman and former member of parliament for Asante Akyem North in Ghana, the crisis should also prompt ECOWAS to examine its own shortcomings.\n“ECOWAS must look at its internal structures and see how to improve,” he told Al Jazeera.\nAppiah Kubi, who served for 10 years as director of Ghana’s Free Zones Authority, argued that trade within the region had not always delivered equal benefits to West African countries.\n“Trade should be mutually beneficial, not exploitative. Once the market is there, everyone must be able to enjoy it genuinely,” he said.\nHe pointed to Ghanaian President John Mahama’s December visit to Burkina Faso as an example of practical cooperation continuing despite political differences.\nMahama said that formal trade between Ghana and Burkina Faso was estimated at between $800m and $1bn in 2025, with informal trade suggesting a higher level of activity.\nThe visit produced agreements on a dedicated inland container terminal in northern Ghana, the use of Lake Volta for transiting goods and expanded electricity exports to Burkina Faso.\nFor landlocked Burkina Faso, access to coastal ports is essential for its imports and exports. For Ghana, maintaining trade with its neighbour offers an important economic relationship.\nThe agreements show how individual countries can keep economic channels open despite political disagreements. But bilateral deals cannot provide the region-wide rules and predictability that broader integration is meant to deliver.\nThe AES is continuing to develop its own institutions, including its confederal unified force and investment bank. But building a common framework among its three members does not resolve how they will maintain relations with the wider West African economy.\nA ministerial meeting in Dakar in October 2026 established joint working groups on trade, the movement of people and security. The initiative offers a channel for discussions between the two sides, although a permanent agreement and its implementation remain outstanding.\nFor businesses operating across the region, the central concern is whether they can rely on predictable rules for crossing borders, moving goods and conducting commercial activities. Political disagreements may divide governments, but uncertainty over those arrangements can affect the people and businesses whose livelihoods depend on regional trade.\nOusmane believes that uncertainty, rather than the political split itself, poses the greatest risk.\n“The real challenge isn’t the political split; it’s the uncertainty of leaving cross-border movement and trade on temporary arrangements,” he told Al Jazeera.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
+   "enlace": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
+   "publicada": "2026-12-24T02:10+00:00",
+   "vista": "2026-12-24T03:04+00:00",
+   "resumen": "Elon Musk's company says Ukraine violated contractual terms, but Kyiv says it was never told it misused the service.",
+   "texto": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’\nElon Musk’s company says Ukraine violated contractual terms, but Kyiv says it was never told it misused the service.\nSpaceX, the United States aerospace company, has acknowledged for the first time that it imposed speed limits on Ukraine’s use of its Starlink satellite internet service in October, saying that Kyiv did not have permission to use the network for drone warfare.\nThe company, which is owned by Elon Musk, said in a statement on Wednesday that it had acted after learning that satellite connections supplied under a US Air Force contract were possibly being used for drone operations.\nThe agreement, it said, “explicitly” prohibited such use.\nThe statement was SpaceX’s first formal account of a slowdown that Ukrainian officials say disrupted military operations against Russia. The episode set off a dispute involving Ukraine’s President Volodymyr Zelenskyy, the White House and Musk.\nUkraine rejected SpaceX’s explanation, saying that drones had been incorporated into its contracts and that it had never been told it was misusing the service.\nStarlink has transformed modern warfare since its deployment in Ukraine following Russia’s full-scale invasion in 2022, providing communications that are resistant to Russian jamming and allowing Ukrainian forces to remotely guide drones against enemy targets.\nWhen the speed restrictions emerged in mid-October, Ukraine’s drones became too slow to intercept jet-powered Russian drones and its slower-flying attack drones became easier targets for Russian defences.\nThe limits took hold around the time that Ukraine said it had stopped receiving the usual advance warnings of missile attacks from its partners.\nUS President Donald Trump said that Washington had not stopped sharing intelligence. But the developments frustrated the Ukrainian military and sent relations between Kyiv and Washington to a new low.\nMusk, an ally of Trump and one of the Republican Party’s biggest donors, addressed the issue later in October.\n“Using Starlink, a civilian commercial service, for offensive drone strikes to kill people has never been allowed, nor should it be,” Musk wrote in a post on X. “Ukraine military violated Starlink terms of service and used it for offensive drone strikes to kill people.”\nSpaceX laid out similar explanations in its statement.\nIt said Starlink bars military uses on its civilian network, while Starshield, its military-grade service, supports Ukrainian operations on land and at sea. The contract, it said, “states explicitly that service ‘is not available for use on aircraft'”.\n“To prevent misuse, SpaceX changed the speed of all Starlink-based communications in Ukraine, setting the default at 80 mph [129 kilometres per hour], Ukraine’s highest road speed limit,” the company said, adding that it made minor adjustments to civilian services already limited to 56km/h (35mph).\nSpaceX said the US Air Force had confirmed the restrictions were consistent with its contract.\n“Following these changes, SpaceX discovered that unauthorized drone use on the lines had been extensive,” the company said.\nMuch of that activity involved commercial Starlink “minis” purchased at retail stores rather than military terminals authorised under the Air Force contract, it said.\nSpaceX said it subsequently lifted the 80mph restriction on the contracted connections in Ukrainian-controlled territory to protect civilians, despite having no contractual obligation to support drone operations. The restriction remains in Russian-controlled Ukraine to prevent offensive drone operations, it said.\nThe company did not specify when it lifted the restrictions or whether they had subsequently been reinstated in Ukrainian-controlled territory.\nDenys Sienik, the chargé d’affaires at the Ukrainian embassy in Washington, DC, pushed back against SpaceX’s claims in his own statement, saying that “low-speed aerial platforms” have been incorporated into the contract.\nHe said that Ukraine has approached the US military and SpaceX multiple times “with a proposal to discuss the matter and seek clarification”.\n“Ukraine has had uninterrupted access to Starshield services since their initial deployment,” he said.\n“Prior to SpaceX introducing speed-related restrictions, the Ukrainian side had never received any communication indicating that Starlink-based communications were being misused in Ukraine,” he added.\nDemocratic lawmakers meanwhile have signalled that they may investigate the disruption when their party takes control of both chambers of Congress in January. Last month, Democratic senators urged Musk to preserve all records relating to SpaceX’s restrictions on Ukraine’s use of Starlink and Starshield.\nSpaceX said it had “fully briefed” lawmakers in both chambers and the relevant committees on a bipartisan basis.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "El Confidencial",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "La palabra aragonesa que se usa cuando hiela y que solo se entiende en Aragón: viene del cruce de \"esbarar\" y \"deslizar\"",
+   "enlace": "https://www.elconfidencial.com/espana/aragon/2026-12-24/palabra-aragonesa-esbarizar-resbalar-hielo-significado_4489021/",
+   "publicada": "2026-12-24T03:00+00:00",
+   "vista": "2026-12-24T03:04+00:00",
+   "resumen": "Su significado es muy amplio y se aplica a la acción de perder el equilibrio o deslizarse sobre una superficie, ya sea por la lluvia, el barro o cualquier otro elemento que dificulte el paso",
+   "texto": "Cuando las temperaturas caen por debajo de cero y las calles amanecen cubiertas por una fina capa de hielo , caminar puede convertirse en una pequeña aventura. En Aragón , para advertir de ese peligro o describir un traspié sobre una superficie resbaladiza, existe un verbo con personalidad propia: esbarizar . La palabra equivale a resbalar , pero tiene un origen mucho más curioso que el de su sinónimo castellano. No es una voz inventada por el habla popular ni una expresión pasajera: aparece recogida en el diccionario académico con la marca geográfica de Aragón . Su particularidad está en su propia construcción. Según explica la Real Academia Española , esbarizar nació del cruce de dos verbos: esbarar y deslizar . El resultado es una forma híbrida que conserva parte de ambos términos y que ha terminado por convertirse en uno de esos rasgos léxicos que distinguen el habla aragonesa . Así, mientras en buena parte del país alguien puede decir que ha resbalado al pisar una placa de hielo, en Aragón también puede contar que se ha esbarizado . Agustina de Aragón y las heroínas olvidadas de Zaragoza: las mujeres que frenaron a Napoleón Álvaro Van den BruleUn verbo con familia propia La voz no se limita, sin embargo, a los episodios de frío intenso. Su significado es más amplio y se aplica a la acción de perder el equilibrio o deslizarse sobre una superficie , ya sea por la lluvia, el barro o cualquier otro elemento que dificulte el paso. El Aragonario , el diccionario de referencia para consultar el vocabulario de esta lengua , recoge esbarizar-se entre las formas equivalentes a resbalar y muestra que su uso se concentra en distintas variedades del territorio . También aparecen alternativas como esbarar-se, eslizar-se o eslenar-se, según la zona. La riqueza de esta palabra no termina en el verbo. En el vocabulario aragonés existe también esbarizaculos, un sustantivo que designa el tobogán : ese plano inclinado por el que los niños se deslizan sentados . La denominación resulta bastante gráfica, porque une la raíz de esbarizar con el término \"culo\" y describe, sin rodeos, el movimiento que se realiza al bajar por la rampa. El Dizionario breu de a luenga aragonesa incluye esta voz y ofrece incluso un ejemplo de uso relacionado con la instalación de un tobogán en un parque infantil. El refugio de Guitarricadelafuente, nominado al Goya por su papel en 'La bola negra': en Aragón, declarado BIC y con un conjunto histórico único El Confidencial La presencia de esbarizar en los repertorios lingüísticos también permite asomarse a la diversidad del español que se habla en Aragón . Un estudio de la filóloga María Luisa Arnal Purroy publicado en el Archivo de Filología Aragonesa de la Institución Fernando el Católico analiza los aragonesismos incluidos en el diccionario académico y cita expresamente este verbo como una de las voces cuya base léxica se aparta de la utilizada en el español estándar . La investigación recuerda que el vocabulario regional no se limita a palabras antiguas o ligadas al campo : también conserva términos cotidianos para describir acciones tan comunes como perder pie. Aunque el diccionario de la RAE permite reconocer su significado, los repertorios locales muestran que la forma puede variar de un valle a otro . En el Alto Gállego se documenta esbarizar-se; en el habla de Sobrepuerto también aparece junto a eslizar y esbalizar, mientras que en los somontanos se registra igualmente esta voz. El mapa lingüístico del Aragonario recoge, además, otras soluciones para expresar la misma acción en zonas como la Jacetania, Ribagorza o Sobrarbe . Una muestra de que, incluso para describir un resbalón, Aragón cuenta con un vocabulario mucho más diverso de lo que podría parecer.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Explosão em fábrica química na China deixa cinco desaparecidos",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3104658/explosao-em-fabrica-quimica-na-china-deixa-cinco-desaparecidos#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-24T02:20+00:00",
+   "vista": "2026-12-24T03:04+00:00",
+   "resumen": "",
+   "texto": "Uma explosão atingiu uma fábrica de produtos químicos no norte da China, deixando pelo menos cinco pessoas desaparecidas e uma ferida, avançou hoje a imprensa estatal chinesa, com a emissora CCTV a referir duas vítimas mortais. A explosão ocorreu por volta das 22:10 de quarta-feira (14:10 em Lisboa), numa unidade explorada pela empresa Dexin Chemical Co., na zona de desenvolvimento económico e tecnológico de Xinjiang, na cidade de Yuncheng, província de Shanxi, partindo as janelas de vários edifícios nas imediações. Imagens de videovigilância, transmitidas pela emissora estatal chinesa CCTV, mostraram a explosão a iluminar o céu noturno. Podiam ver-se, à distância, chamas de grandes dimensões e fumo denso. A agência de notícias estatal Xinhua indicou que cinco pessoas estavam desaparecidas e uma sofreu ferimentos ligeiros, enquanto a CCTV avançou que duas pessoas morreram. Nove dos 15 trabalhadores que se encontravam em serviço no momento da explosão foram resgatados, acrescentou a emissora. As operações de busca e salvamento encontram-se em curso e as causas do acidente continuam sob investigação, de acordo com um comunicado das autoridades ds província. Fotografias divulgadas pela Xinhua mostravam vários veículos de bombeiros à entrada da fábrica. As autoridades locais enviaram equipas de socorro adicionais, provenientes das zonas circundantes, para o local. Ao longo dos anos, a China tem procurado melhorar a segurança no trabalho, mas os acidentes industriais com vítimas mortais continuam a ser frequentes. Em maio, a província de Shanxi foi também palco de uma explosão de gás na mina de carvão de Liushenyu, na cidade de Changzhi, que fez pelo menos 90 mortos. Em fevereiro, uma outra explosão numa unidade da empresa Jiapeng Biotechnology, no distrito de Shanyin, na mesma província, resultou em oito mortes. Em 2019, uma explosão numa fábrica de produtos químicos na província de Jiangsu, no leste do país, causou a morte a 78 pessoas. Em 2015, explosões num armazém que armazenava produtos químicos perigosos, na cidade portuária de Tianjin (norte), resultaram em 173 mortos ou desaparecidos. Leia Também: Pelo menos três mortos em incêndio em duas empresas no leste da China",
+   "texto_estado": "rss"
   }
  ]
 }
