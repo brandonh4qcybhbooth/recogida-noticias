@@ -317,6 +317,322 @@
     }
    },
    "noticias_nuevas": 56
+  },
+  {
+   "hora": "2026-12-24T01:02+00:00",
+   "por_fuente": {
+    "Politico Europe": 0,
+    "Europa Press": 0,
+    "RTP": 0,
+    "Diário de Notícias": 0,
+    "BBC": 0,
+    "Al Jazeera": 4,
+    "DW": 1,
+    "NPR": 0,
+    "Euronews": 0,
+    "France 24": 1,
+    "EUobserver": 0,
+    "RTVE": 0,
+    "elDiario.es": 0,
+    "20minutos": 0,
+    "El Confidencial": 0,
+    "The Objective": 0,
+    "SIC Notícias": 0,
+    "CNN Portugal": 0,
+    "Notícias ao Minuto": 1,
+    "Renascença": 2,
+    "Canarias Ahora": 0,
+    "RTVC": 0,
+    "Diario de Avisos": 0,
+    "Canarias7": 2,
+    "La Provincia": 0,
+    "El Día": 0,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "Politico Europe",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/feed/"
+    },
+    {
+     "fuente": "Europa Press",
+     "error": "HTTPError: 403 Client Error: Forbidden!!! for url: https://www.europapress.es/rss/rss.aspx"
+    },
+    {
+     "fuente": "RTP",
+     "error": "ValueError: no se encontraron noticias en la portada"
+    },
+    {
+     "fuente": "Diário de Notícias",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.dn.pt/"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 28,
+     "repetidas": 28,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T23:54+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 21,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T00:40+00:00"
+    },
+    "DW": {
+     "leidas": 130,
+     "repetidas": 27,
+     "antiguas": 102,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T00:11+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T17:19+00:00"
+    },
+    "Euronews": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T22:40+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 23,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T00:54+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 14,
+     "antiguas": 6,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T19:00+00:00"
+    },
+    "RTVE": {
+     "leidas": 60,
+     "repetidas": 46,
+     "antiguas": 11,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 115,
+     "repetidas": 105,
+     "antiguas": 10,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T23:01+00:00"
+    },
+    "20minutos": {
+     "leidas": 194,
+     "repetidas": 169,
+     "antiguas": 24,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T22:19+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 15,
+     "repetidas": 10,
+     "antiguas": 5,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T15:07+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T22:58+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T23:37+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T23:41+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 698,
+     "antiguas": 1,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T00:01+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 23,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 99,
+     "repetidas": 63,
+     "antiguas": 36,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T20:24+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 40,
+     "antiguas": 10,
+     "descartadas": 0,
+     "no_noticias": 10,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Diario de Avisos": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T00:00+00:00"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 95,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-23T23:05+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 17,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T00:28+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 17,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T00:26+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 54,
+     "repetidas": 19,
+     "antiguas": 35,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 51,
+     "repetidas": 19,
+     "antiguas": 31,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 0,
+     "antiguas": 20,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T18:21+00:00"
+    }
+   },
+   "noticias_nuevas": 11
   }
  ],
  "noticias": [
@@ -991,6 +1307,138 @@
    "resumen": "El presidente del Cabildo de La Palma, Sergio Rodríguez, firmó ayer el nuevo acuerdo del Fondo de Desarrollo de Canarias (Fdcan), un instrumento estratégico que garantiza a la isla una inversión de 164 millones de euros durante los próximos diez años y que permitirá seguir impulsando proyectos clave para su desarrollo económico, social y territorial. La firma del acuerdo, junto al presidente del Gobierno de Canarias, Fernando Clavijo, reafirma el compromiso del Ejecutivo autonómico con el desarrollo equilibrado de las ocho islas y con la financiación de actuaciones capaces de generar oportunid",
    "texto": null,
    "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Catherine Pollard becomes first woman to lead UN on interim basis",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss",
+   "publicada": "2026-12-24T00:40+00:00",
+   "vista": "2026-12-24T01:02+00:00",
+   "resumen": "The United Nations has appointed Catherine Pollard of Guyana as caretaker secretary-general.",
+   "texto": "Catherine Pollard becomes first woman to lead UN on interim basis\nNewsFeed\nCatherine Pollard becomes first woman to lead UN on interim basis\nThe United Nations has appointed Catherine Pollard of Guyana as caretaker secretary-general, making her the first woman to lead the organisation. She will serve for two months after the Security Council failed to agree on a permanent successor to Antonio Guterres.\nPublished On 24 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "US and China extend trade truce by 6 months, Trump administration says",
+   "enlace": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
+   "publicada": "2026-12-24T00:30+00:00",
+   "vista": "2026-12-24T01:02+00:00",
+   "resumen": "US Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer say pause will extend to July 10, 2027.",
+   "texto": "US and China extend trade truce by 6 months, Trump administration says\nUS Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer say pause will extend to July 10, 2027.\nThe United States and China have agreed to a six-month extension of their trade truce, the administration of US President Donald Trump has announced.\nUS Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer announced the extension in a joint statement on Wednesday.\n“This avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries,” they said.\n“Our priority will always remain the security of the United States, the resilience of our supply chains and the economic prosperity of our citizens, which are advanced by ensuring strategic stability, balance and fairness in the US-China relationship.”\nBessent and Greer added that the Trump administration would continue to work with China to “deliver a trading relationship that brings more production back to the US, while safeguarding our national security”.\nChina has yet to confirm the extension. The Chinese embassy in Washington, DC, did not immediately respond to a request for comment.\nThe announcement comes after Trump and Chinese President Xi Jinping left last week’s G20 summit in Florida without agreeing to extend the truce beyond its scheduled expiry on January 10.\nXi and Trump agreed to the current truce in the US-China trade war in October last year during a meeting on the sidelines of the APEC summit in South Korea.\nIt followed an earlier pause in May last year, when Washington slashed the general tariff rate on Chinese imports from 145 percent to 30 percent, while Beijing cut its tariff rate from 125 percent to 10 percent.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead",
+   "enlace": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss",
+   "publicada": "2026-12-24T00:01+00:00",
+   "vista": "2026-12-24T01:02+00:00",
+   "resumen": "Anwar Ibrahim clings on to power after Barisan Nasional quits, but faces turbulent months and a tough election by 2028.",
+   "texto": "Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead\nAnwar Ibrahim clings on to power after Barisan Nasional quits, but faces turbulent months and a tough election by 2028.\nKuala Lumpur, Malaysia – Malaysia’s Prime Minister Anwar Ibrahim has held on to his parliamentary majority despite the exit of a key coalition partner, with allies from the Borneo states of Sabah and Sarawak pledging to keep him in power.\nHis government appears safe for now. But analysts expect the ally that walked out – Barisan Nasional – to make the months ahead turbulent, and say winning the next election, due by February 2028, will be harder still.\n“I don’t think Anwar should be too confident,” said Aira Azhari, the chief executive officer of IDEAS, a Malaysian think tank. “Things are still quite unstable.”\nThe crisis erupted on Monday when Barisan Nasional said that it had lost confidence in Anwar and announced that its ministers would resign. It also renewed its call for an early election.\nThe bloc’s chairman, Ahmad Zahid Hamidi, accused Anwar of trying to replace him as deputy prime minister with another leader of his own party, the United Malays National Organisation (UMNO). Zahid called it an attempt to split the party.\nFor his part, Anwar had claimed last week that there had been a plot to “bring down” his government”, but that it had “failed”. He did not say who was behind the plot, but an aide pointed to “certain quarters within UMNO”, according to the news site Malaysiakini.\nSabah and Sarawak\nThe confrontation marks the most serious challenge to Anwar since he took office at the helm of a unity government in November 2022. On Tuesday, he said that 126 of the 218 sitting lawmakers had assured him of their support, 16 more than he needs for a simple majority. Before Barisan Nasional’s exit, he had a supermajority of 156.\nAnwar insisted he can serve out his term, telling reporters he saw “greater scope” to advance his legislative agenda “comprehensively and swiftly”.\nAnwar’s own alliance, Pakatan Harapan, holds 75 seats. The rest of his support comes from smaller partners, chiefly two blocs in Sabah and Sarawak that hold 30 seats between them.\nLawmakers from the resource-rich states, who have been negotiating for greater autonomy, “are crucial” to keeping Anwar in office, said James Chin, a professor of Asian studies at the University of Tasmania in Australia. “Anwar has been playing ball with them … granting concessions to them and giving them special grants,” said Chin. “He is sort of buying their loyalty.”\nFor Sabah, its special grant this year rose to 1.5 billion ringgit ($360m) from 600 million ($144m) the previous year, while talks continue over its claim to a larger share of federal revenue. Sarawak, meanwhile, is seeking greater control over its oil and gas.\nBoth blocs say they are standing by Anwar.\nMasidi Manjun, deputy chairman of the Sabah coalition, Gabungan Rakyat Sabah (GRS), said it would back the government until the end of its term. “Our overriding consideration has always been political stability,” he told Al Jazeera.\nAnwar “deserves to be given the space and support to complete his current term of office”, he added.\nGabungan Parti Sarawak (GPS), which governs Sarawak, has also reaffirmed its support.\nAsrul Hadi Abdullah Sani, an associate vice president at the Asia Group, an advisory firm, said the backing of the two blocs is “ultimately transactional rather than a personal commitment to Anwar”. Still, he said he expects Anwar to remain in office until 2028, noting that previous governments had survived with smaller majorities.\nAnwar “still has the numbers”, Asrul said.\nUneasy alliance\nThe partnership between Anwar and Zahid’s Barisan Nasional was uneasy from the start.\nUMNO, the dominant party in Barisan Nasional, had led Malaysia’s government from independence in 1957 until 2018, when voters ousted it over a massive corruption scandal involving Najib Razak, then the prime minister and party president. He is now serving a sentence for corruption under house arrest.\nYears of instability followed, with three prime ministers in four years. Then the election in 2022 produced the first hung parliament in Malaysia’s history. Anwar’s alliance, Pakatan Harapan, came first but fell 30 seats short of a majority. Barisan Nasional had exactly 30.\nAfter Malaysia’s king urged unity, Anwar struck a deal with Zahid, making him one of two deputy prime ministers. At the time, Zahid faced 47 corruption-related charges. Prosecutors halted the case in 2023, and the attorney general’s office closed it this January, citing insufficient evidence.\nThis year, their arrangement came apart. Barisan Nasional ran against Anwar’s alliance in state elections in Johor, Negeri Sembilan and Malacca, and won all three with varying degrees of help from the opposition Parti Islam Se-Malaysia (PAS).\nUMNO and PAS, the country’s two largest ethnic Malay parties, leaned into themes of Malay unity during their campaigns. Malays make up nearly 60 percent of Malaysia’s 34 million people.\nMalay voters\nThe election defeats have come even as Anwar’s popularity has risen.\nA Merdeka Center poll released last week put his approval rating at 56 percent, up from 50 percent in August. Zahid’s was the lowest among five leaders, at 22 percent.\nIbrahim Suffian, co-founder of the Merdeka Center, described Anwar’s rating as “reasonably decent” for a Malaysian prime minister.\n“People like what he’s doing,” he said. “The economy is doing well at the macro level compared to other countries in the region. And he’s done a lot for individual households to ease their cost of living pressure, including providing subsidies.”\nSuffian attributed the state losses to Anwar’s limited local presence, saying his “grassroots machinery is small on the ground”, while Barisan Nasional and PAS had worked together to win over Malay Muslim voters. With both now in opposition, he expects “more friction along the lines of identity politics”.\nThe Merdeka Center poll showed the scale of the problem. Among Malays, 48 percent were satisfied with Anwar’s performance, while 50 percent were dissatisfied.\nAsrul of Asia Group believes Anwar’s biggest challenge will be translating his personal support into electoral gains for his coalition.\nThe bloc “must become more competitive in Malay-majority constituencies if they want to retain power”, he said. “Their ability to win back Malay voters, particularly younger voters, will be critical. Without making meaningful inroads in these constituencies, [Pakatan Harapan] will find it difficult to secure another electoral mandate.”\nAnwar has a little over a year to turn that around. Much will depend on how well his government implements its ambitious budget for next year, and whether it can deliver promised reforms.\nTwo of them, a limit on prime ministers’ time in office and the separation of the roles of attorney general and public prosecutor, need a two-thirds majority, which he no longer has. The term limit fell two votes short in March, even with Barisan Nasional in the government.\nChin of the University of Tasmania said Anwar may be better off without Barisan Nasional because “there is nobody to sabotage you inside the government all the time”.\nBut he expects Zahid to keep up the attacks, emboldened by his ties to PAS.\n“UMNO under Zahid will not rest until they can pull Anwar down,” Chin said. “Unless Anwar can charm PAS … he will have trouble from Zahid and gang until the end of his term. There will be trouble even in the next general election.”",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
+   "enlace": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
+   "publicada": "2026-12-24T00:00+00:00",
+   "vista": "2026-12-24T01:02+00:00",
+   "resumen": "Saudi-led coalition downs four Houthi drones launched at Riyadh as Iran says four oil tankers hit sea mines in Hormuz.",
+   "texto": "Live updatesLive updates, \nIran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz\nPublished On 24 Dec 2026\n- The Saudi-led coalition says it has intercepted and destroyed four Houthi drones launched towards the Riyadh region, while Iran says at least four oil tankers have hit sea mines and caught fire trying to cross the Strait of Hormuz on Wednesday.\n- Three oil tankers have been attacked by drones near the Basra port in southern Iraq, an Iraqi security official told Al Jazeera.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "DW",
+   "bloque": "Internacional / Europa",
+   "bloque_principal": "Internacional",
+   "titulo": "Catherine Pollard sworn in as UN's first female interim leader",
+   "enlace": "https://www.dw.com/en/catherine-pollard-sworn-in-as-un-s-first-female-interim-leader/a-80290283?maca=en-rss-en-all-1573-rdf",
+   "publicada": "2026-12-24T00:11+00:00",
+   "vista": "2026-12-24T01:02+00:00",
+   "resumen": "The temporary appointment came after the world's most powerful nations failed to agree on a UN chief ⁠despite months ⁠of diplomatic negotiations.",
+   "texto": "Catherine Pollard sworn in as UN's first female interim leader\nDecember 24, 2026\nGuyanese diplomat Catherine Pollard was sworn in as the United Nations' interim leader on Wednesday to oversee the organization for the next two months.\nShe will take over after outgoing Secretary-General Antonio Guterres' term ends on December 31.\nThe temporary appointment came after the world's most powerful nations failed to agree on a UN chief despite months of diplomatic negotiations.\nIn a speech after taking the oath, Pollard said it was with \"a profound sense of humility\" that she will lead the United Nations.\n\"I am mindful of the distinctive nature of my appointment. While this is a period of transition for the leadership of our organization, it cannot be a period of interruption in our work,\" she said following her swearing-in.\n\"My aim is to ensure that the next secretary-general inherits an organization that is fully functioning, firmly focused on its mission, and ready to meet the challenges ahead,\" she told the 193-member General Assembly.\nGeneral Assembly President Khalilur Rahman, who swore her in, stressed that Pollard's selection is \"purely an interim arrangement\" and urged the organization to pick its next leader before Pollard's term runs out.\nHe added, however, that during her two-month term, Pollard would have all the authorities of the secretary-general.\nWho's Catherine Pollard?\nPollard, 66, is a diplomat from the South American nation of Guyana.\nShe joined the UN in 1989 and worked her way up, with stints at the UN development agency and its peacekeeping department.\nShe has held senior positions overseeing budgets and finance.\nIn 2015, she was appointed undersecretary-general for General Assembly affairs and conference management.\nSince 2019, Pollard has been serving as the undersecretary-general for management strategy, policy and compliance and in charge of the UN's budget.\nShe will now be the first woman to lead the organization in its 81-year history, however briefly.\nWill world powers agree on a new UN chief?\nThe UN Security Council has so far been unable to select a new secretary-general for the regular five-year term.\nIn 11 informal polls carried out since the summer, the body's 15 member countries could not agree on who should succeed Guterres.\nFurthermore, no candidate has managed to win over all five veto-wielding permanent members: the United States, Russia, China, Britain and France.\nThe UN Charter is silent on how to handle a leadership vacancy.\nThe deadlock underscores the depth of the crisis at the world body.\nThe United Nations is currently facing a crisis of legitimacy as it has been sidelined in peacemaking efforts in several major wars.\nThe body has also suffered severe budget cuts, particularly from the United States, hampering its ability to carry out its mandate.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "France 24",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "US and China extend trade truce by six months, freezing tariffs until July",
+   "enlace": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july",
+   "publicada": "2026-12-24T00:54+00:00",
+   "vista": "2026-12-24T01:02+00:00",
+   "resumen": "The United States and China have agreed to extend their trade truce by six months, keeping tariffs at current levels until 10 July and averting a fresh escalation between the world's two largest economies, US President Donald Trump said Wednesday.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-unti"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Greve de trabalhadores de recolha de lixo afeta 5 concelhos de Bragança",
+   "enlace": "https://www.noticiasaominuto.com/pais/3104638/greve-de-trabalhadores-de-recolha-de-lixo-afeta-hoje-cinco-concelhos-de-braganca#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-24T00:01+00:00",
+   "vista": "2026-12-24T01:02+00:00",
+   "resumen": "",
+   "texto": "Os trabalhadores da Terra Quente Transmontana ACE, responsável pela recolha de lixo para a Resíduos do Nordeste, estão hoje em greve por melhores condições de trabalho, podendo esta afetar cinco concelhos do distrito de Bragança, anunciou o sindicato. A greve, que começou hoje às 00:00 e que está também marcada para sábado, pode iniviabilizar a recolha de lixo nos concelhos de Alfândega da Fé, Carrazeda de Ansiães, Macedo de Cavaleiros, Mirandela e Vila Flor, no distrito de Bragança, onde o consórcio Terra Quente Transmontana ACE, subcontratado pela Resíduos do Nordeste, presta aquele serviço. De acordo com o Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins (STAL), o que está em causa é \"a falta de condições de 30 a 40 colaboradores\" deste consórcio, com instalações em Vila Flor, e que detém as empresas Ecoambiente e Residel. Segundo o coordenador da STAL, Francisco Marcos, os trabalhadores não têm casas de banho, nem vestiário e as viaturas de recolha de lixo apresentam problemas de \"falta de manutenção\", situação que já foi comunicada à Autoridade para as Condições do Trabalho (ACT) e que resultou em \"inspeções\", mas, apesar disso, nada foi feito até agora. Além das melhorias das condições de trabalho, os trabalhadores reivindicam ainda aumentos salariais e valorização das categoriais profissionais, bem como um suplemento de proteção da saúde e segurança face às \"condições penosas, insalubres e de risco a que estão sujeitos\". A Terra Quente Transmontana é um agrupamento complementar de empresas subcontratado pela empresa intermunicipal Resíduos do Nordeste, responsável pela recolha e tratamento de lixo nos 12 concelhos do distrito de Bragança e ainda no concelho de Vila Nova de Foz Côa, no distrito da Guarda. Leia Também: Moedas diz estar \"muito preocupado\" com falta de recolha de lixo no Natal",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "China pondera proibir exportações de terras raras em resposta aos EUA",
+   "enlace": "https://rr.pt/noticia/mundo/2026/12/24/china-pondera-proibir-exportacoes-de-terras-raras-em-resposta-aos-eua/498809/?utm_medium=rss",
+   "publicada": "2026-12-24T00:45+00:00",
+   "vista": "2026-12-24T01:02+00:00",
+   "resumen": "Pequim admite proibir totalmente a exportação de terras raras em resposta à legislação norte-americana que limita o acesso chinês a semicondutores avançados. Medidas poderão afetar fabricantes de chips em todo o mundo.",
+   "texto": "China pondera proibir exportações de terras raras em resposta aos EUA\n24 dez, 2026 - 00:45 • Reuters\nPequim admite proibir totalmente a exportação de terras raras em resposta à legislação norte-americana que limita o acesso chinês a semicondutores avançados. Medidas poderão afetar fabricantes de chips em todo o mundo.\nA China está a ponderar novas restrições à exportação de terras raras, incluindo uma eventual proibição total, em resposta à legislação aprovada pelo Congresso dos Estados Unidos que limita o acesso chinês a semicondutores avançados e a equipamentos para o seu fabrico.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui.\nSegundo fontes ouvidas pela \"Reuters\", Pequim admite também alargar as restrições a equipamentos fabricados no estrangeiro que incorporem terras raras de origem chinesa.\nA legislação aprovada na segunda-feira pelo Congresso norte-americano procura pressionar países aliados, como os Países Baixos e o Japão, a restringir a venda à China de equipamentos para o fabrico de semicondutores.\nO Presidente Donald Trump ainda não esclareceu se vai promulgar o diploma.\nA China é responsável por 91% da produção mundial de terras raras refinadas utilizadas em ímanes e por 94% da produção de ímanes permanentes sinterizados de alto desempenho, segundo dados de 2024 da Agência Internacional de Energia.\nPequim já exige licenças para a exportação de sete dos 17 elementos classificados como terras raras.\n- Noticiário das 24h\n- 24 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Homem de 43 anos morre em despiste de motociclo em Aveiro",
+   "enlace": "https://rr.pt/noticia/pais/2026/12/24/homem-de-43-anos-morre-em-despiste-de-motociclo-em-aveiro/498808/?utm_medium=rss",
+   "publicada": "2026-12-24T00:26+00:00",
+   "vista": "2026-12-24T01:02+00:00",
+   "resumen": "O acidente ocorreu na freguesia de Oliveirinha, Aveiro.",
+   "texto": "Homem de 43 anos morre em despiste de motociclo em Aveiro\n24 dez, 2026 - 00:26 • Lusa\nO acidente ocorreu na freguesia de Oliveirinha, Aveiro.\nUm homem de 43 anos morreu hoje na sequência de um despiste de motociclo em Oliveirinha, concelho de Aveiro, adiantou à Lusa fonte da GNR.\nO alerta para o acidente foi dado pelas 15:57, para um despiste de um motociclo na freguesia de Oliveirinha, Aveiro.\nDo acidente resultou uma vítima mortal, um homem de 43 anos, referiu à Lusa fonte da GNR.\nNo local estiveram elementos dos bombeiros, do INEM e da GNR.\nTópicos\n- Noticiário das 24h\n- 24 dez, 2026\nComentários",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Los tratamientos para la longevidad dejarán de ser una opción marginal",
+   "enlace": "https://www.canarias7.es/sociedad/tratamientos-longevidad-dejaran-opcion-marginal-20261224010407-nt.html",
+   "publicada": "2026-12-23T23:05+00:00",
+   "vista": "2026-12-24T01:02+00:00",
+   "resumen": "Varias iniciativas destinadas a ralentizar el envejecimiento humano comenzarán a someterse a pruebas rigurosas",
+   "texto": "Los tratamientos para la longevidad dejarán de ser una opción marginal\nVarias iniciativas destinadas a ralentizar el envejecimiento humano comenzarán a someterse a pruebas rigurosas\nThe Economist\nEl camino hacia una vida humana más larga podría pasar por el mejor amigo del hombre. Loyal, una startup con sede en San Francisco, está ... desarrollando medicamentos para prolongar la esperanza de vida de los perros mayores. En 2027, la empresa espera obtener la autorización de las autoridades reguladoras estadounidenses para comercializar su principal candidato, una pastilla diaria diseñada para imitar algunos de los efectos de la restricción calórica que prolongan la vida, sin provocar pérdida de peso ni suprimir el apetito. El próximo año también podría ser importante para los seres humanos que esperan vivir más tiempo, ya que los tratamientos para la longevidad —que durante mucho tiempo han sido coto privado de los ricos y los excéntricos (que a veces son lo mismo)— empiezan a generalizarse.\nNo existe una definición fija de lo que es un fármaco para la longevidad. En términos generales, se trata de un fármaco que actúa sobre una causa biológica del envejecimiento o que ayuda a prevenir varias enfermedades relacionadas con la edad a la vez, prolongando la «esperanza de vida saludable» (los años que una persona pasa gozando de buena salud). La Administración de Alimentos y Medicamentos (FDA), el organismo regulador de medicamentos de Estados Unidos, no clasifica el envejecimiento como una enfermedad. Por tanto, los fármacos para la longevidad deben someterse a ensayos clínicos para tratar afecciones específicas relacionadas con la edad, y no el envejecimiento en general.\nEn algunos casos, se trata de medicamentos que ya existen. Los fármacos GLP-1, utilizados para tratar la diabetes y la obesidad, regulan el azúcar en sangre y la insulina. Sin embargo, los investigadores han descubierto que también pueden ayudar a pacientes con enfermedades cardíacas, apnea del sueño y problemas renales y hepáticos. Dado que muchas de estas afecciones se vuelven más frecuentes con la edad y contribuyen a la muerte prematura, algunos investigadores ya consideran los fármacos GLP-1 medicamentos para la longevidad.\nEstudios recientes lo demuestran de forma más directa. En mayo de 2026, unos investigadores publicaron en Nature Communications un análisis post hoc de un ensayo en el que personas con VIH y lipohipertrofia —una afección en la que se acumula un exceso de grasa alrededor del abdomen— tomaron semaglutida (comercializada como Ozempic por Novo, una empresa danesa). Al cabo de unos siete meses, las personas que tomaban el fármaco mostraron signos de un envejecimiento biológico más lento, según las mediciones de los «relojes epigenéticos», unas pruebas que estiman la edad biológica en lugar de la cronológica. El fármaco parece actuar reduciendo la inflamación persistente, que acelera el envejecimiento en las personas con VIH.\nUn segundo estudio, realizado con ratones y publicado en septiembre de 2026, va más allá. Investigadores de la Universidad de California en Berkeley inyectaron semaglutida a ratones hembras de edad avanzada durante el resto de sus vidas. Su esperanza de vida mediana fue aproximadamente un 12 % mayor que la de los ratones que recibieron un placebo. Ambos hallazgos son preliminares y ninguno demuestra que los fármacos GLP-1 ralenticen realmente el envejecimiento en los seres humanos. No obstante, justifican la realización de estudios de seguimiento.\nAlgunos están incorporando la biología del envejecimiento en el descubrimiento de fármacos desde el principio. Insilico Medicine, una startup que cotiza en la bolsa de Hong Kong y que utiliza IA para desarrollar fármacos, está probando un medicamento para la fibrosis pulmonar idiopática, una enfermedad que provoca cicatrices en los pulmones. La empresa afirma que el fármaco también podría actuar sobre el envejecimiento. En un análisis de 42 pacientes de un ensayo en fase inicial, seis «relojes proteómicos» —que estiman la edad biológica a partir de las proteínas circulantes— situaron a los pacientes tratados en una edad biológica más baja tras 12 semanas. En 2027 se llevarán a cabo ensayos a mayor escala.\nOtras empresas están explorando un enfoque denominado «reprogramación epigenética», cuyo objetivo es revertir los cambios relacionados con la edad en el epigenoma, es decir, los marcadores químicos del ADN que controlan qué genes se activan o se desactivan. La idea está pasando ahora a la fase de ensayos en humanos. NewLimit, una startup de Silicon Valley, tiene previsto iniciar en 2027 los ensayos clínicos de una terapia de reprogramación epigenética destinada a revertir el envejecimiento celular en el hígado. Life Biosciences, una startup rival cofundada por David Sinclair, de la Universidad de Harvard, administró la primera dosis a un paciente en junio en un ensayo de seguridad de una terapia que reprograma parcialmente las células del ojo. Está probando su tratamiento contra el glaucoma y una forma repentina de daño en el nervio óptico.\nEl tratamiento del envejecimiento, que en su día se descartó como una actividad marginal, bien podría ser la mejor oportunidad que tiene el sector\nDespués de que, hace 15 años, el gran interés por los fármacos para la longevidad se esfumara, los inversores y las empresas farmacéuticas habían evitado durante mucho tiempo este campo por considerarlo de escasa credibilidad científica. El éxito de los fármacos GLP-1 ha contribuido a cambiar esa percepción y, de manera bastante acertada, ha dado un nuevo impulso al sector. NewLimit recaudó 435 millones de dólares en financiación en junio. Eli Lilly, un gigante del sector, ha anunciado una alianza con Insilico Medicine por un valor de hasta 2750 millones de dólares. Novartis, otro gigante, se ha asociado con BioAge Labs, una startup especializada en enfermedades relacionadas con la edad, en un acuerdo por un valor de hasta 550 millones de dólares.\nLas empresas farmacéuticas tienen otra razón para apostar por este nuevo mercado. Iqvia, un proveedor de datos, estima que los medicamentos de marca, con unas ventas anuales de 230 000 millones de dólares, se enfrentarán a la competencia de versiones genéricas o biosimilares para 2030, a medida que expiren las patentes. El tratamiento del envejecimiento, que en su día se descartó como una actividad marginal, bien podría ser la mejor oportunidad que tiene el sector para reemplazar esos ingresos.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Guía astrológica para el jueves, 24 de diciembre de 2026: Prepárate con la energía de los signos",
+   "enlace": "https://www.canarias7.es/servicios/horoscopo/sna-horoscopo-signo-zodiaco-amor-salud-dinero-jueves-24-diciembre-20261224000501-nt.html",
+   "publicada": "2026-12-23T23:05+00:00",
+   "vista": "2026-12-24T01:02+00:00",
+   "resumen": "Descubre qué deparan los astros para tu signo del zodiaco hoy, jueves, 24 de diciembre de 2026: Aries, Tauro, Géminis, Cáncer, Leo, Virgo, Libra, Escorpio, Sagitario, Capricornio, Acuario y Piscis.",
+   "texto": "Guía astrológica para el jueves, 24 de diciembre de 2026: Prepárate con la energía de los signos\nDescubre qué deparan los astros para tu signo del zodiaco hoy, jueves, 24 de diciembre de 2026: Aries, Tauro, Géminis, Cáncer, Leo, Virgo, Libra, Escorpio, Sagitario, Capricornio, Acuario y Piscis.\nDescubre todo lo que puede pasarte hoy. CANARIAS7 te ofrece la predicción del horóscopo del jueves 24 de diciembre de 2026, gratis. Así, podrás ... conocer qué te deparan para la jornada de hoy los astros en cuestión de suerte, amor, sexo, dinero y trabajo.\nHoróscopo diario para cada signo\nConsulta aquí el horóscopo en Aries, Tauro, Géminis, Cáncer, Leo, Virgo, Libra, Escorpio, Sagitario, Capricornio, Acuario y Piscis.\n- \n21 marzo a 19 abril ARIES\nEl día pide bajar el ritmo sin perder claridad. Elige lo esencial y no intentes abarcar todo. La calma te ayuda a decidir mejor y a disfrutar.\n- \n20 abril a 20 mayo TAURO\nConviene sostener un ritmo sereno y cuidar lo práctico. Ajusta tiempos con realismo para evitar tensión. La previsión te da tranquilidad y margen.\n- \n21 mayo a 20 junio GÉMINIS\nTu mente necesita orden para no dispersarse con estímulos. Prioriza conversaciones útiles y evita sobrecarga. La claridad se construye filtrando bien.\n- \n21 junio a 22 julio CÁNCER\nLa sensibilidad está alta y conviene protegerla con límites. Rodéate de personas que aporten calma. Sentirte en paz te orienta y te equilibra.\n- \n23 julio a 22 agosto LEO\nTu presencia brilla cuando actúas con generosidad y sencillez. No necesitas demostrar nada para destacar. La autenticidad fortalece vínculos y ánimo.\n- \n23 agosto a 22 septiembre VIRGO\nHoy conviene soltar un poco la autoexigencia. No todo necesita estar perfecto para ser valioso. La flexibilidad te devuelve bienestar y ligereza.\n- \n23 septiembre a 22 octubre LIBRA\nEl equilibrio se refuerza con gestos claros y amables. Hablar con honestidad evita confusiones. La armonía se cuida con claridad y tacto.\n- \n23 octubre a 21 noviembre ESCORPIO\nTu intuición te pide calma y profundidad, no prisa. Evita tensiones innecesarias y elige bien tus palabras. La serenidad te protege y te fortalece.\n- \n22 noviembre a 21 diciembre SAGITARIO\nDisfrutar del presente mejora tu energía y tu enfoque. No planifiques en exceso ni quieras cerrar todo hoy. La ligereza también ordena y renueva.\n- \n22 diciembre a 19 enero CAPRICORNIO\nPermítete una pausa real sin sensación de culpa. Descansar también sostiene tus objetivos y tu criterio. El equilibrio te fortalece a largo plazo.\n- \n20 enero a 18 febrero ACUARIO\nComparte desde la autenticidad y sin forzar discursos. La cercanía sencilla genera conexión real. Hoy menos teoría y más presencia consciente.\n- \n19 febrero a 20 marzo PISCIS\nLa sensibilidad se expresa con ternura si te das espacio. No sobreanalices lo emocional ni lo fuerces. El disfrute sereno te recarga y te centra.\nCANARIAS7 no se hace responsable de ninguna consecuencia relacionada de manera directa o indirecta con cualquier acción u omisión que usted realice en función de la información incluida en el sitio web.",
+   "texto_estado": "descargado"
   }
  ]
 }
