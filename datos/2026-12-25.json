@@ -5109,6 +5109,322 @@
     }
    },
    "noticias_nuevas": 51
+  },
+  {
+   "hora": "2026-12-25T16:27+00:00",
+   "por_fuente": {
+    "Politico Europe": 0,
+    "Europa Press": 0,
+    "RTP": 0,
+    "Diário de Notícias": 0,
+    "BBC": 2,
+    "Al Jazeera": 3,
+    "DW": 0,
+    "NPR": 0,
+    "Euronews": 2,
+    "France 24": 2,
+    "EUobserver": 0,
+    "RTVE": 2,
+    "elDiario.es": 1,
+    "20minutos": 4,
+    "El Confidencial": 1,
+    "The Objective": 1,
+    "SIC Notícias": 3,
+    "CNN Portugal": 5,
+    "Notícias ao Minuto": 12,
+    "Renascença": 4,
+    "Canarias Ahora": 2,
+    "RTVC": 1,
+    "Diario de Avisos": 2,
+    "Canarias7": 2,
+    "La Provincia": 4,
+    "El Día": 2,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "Politico Europe",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/feed/"
+    },
+    {
+     "fuente": "Europa Press",
+     "error": "HTTPError: 403 Client Error: Forbidden!!! for url: https://www.europapress.es/rss/rss.aspx"
+    },
+    {
+     "fuente": "RTP",
+     "error": "ValueError: no se encontraron noticias en la portada"
+    },
+    {
+     "fuente": "Diário de Notícias",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.dn.pt/"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 27,
+     "repetidas": 25,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T16:19+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 22,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T15:11+00:00"
+    },
+    "DW": {
+     "leidas": 128,
+     "repetidas": 27,
+     "antiguas": 101,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T15:42+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T12:21+00:00"
+    },
+    "Euronews": {
+     "leidas": 50,
+     "repetidas": 48,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T16:26+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 22,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T14:50+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 8,
+     "antiguas": 12,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T06:00+00:00"
+    },
+    "RTVE": {
+     "leidas": 54,
+     "repetidas": 35,
+     "antiguas": 14,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 94,
+     "repetidas": 82,
+     "antiguas": 11,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T15:00+00:00"
+    },
+    "20minutos": {
+     "leidas": 194,
+     "repetidas": 161,
+     "antiguas": 28,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T16:12+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 15,
+     "repetidas": 10,
+     "antiguas": 4,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T15:45+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 19,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T15:50+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 7,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T16:18+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 45,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T16:19+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 597,
+     "antiguas": 91,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T16:15+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 21,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 90,
+     "repetidas": 59,
+     "antiguas": 29,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T16:09+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 41,
+     "antiguas": 8,
+     "descartadas": 0,
+     "no_noticias": 10,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Diario de Avisos": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T16:02+00:00"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 95,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T15:20+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 16,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T16:21+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T16:11+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 57,
+     "repetidas": 14,
+     "antiguas": 43,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 51,
+     "repetidas": 18,
+     "antiguas": 32,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 0,
+     "antiguas": 20,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T18:21+00:00"
+    }
+   },
+   "noticias_nuevas": 55
   }
  ],
  "noticias": [
@@ -13365,6 +13681,666 @@
    "publicada": "2026-12-25T14:28+00:00",
    "vista": "2026-12-25T15:26+00:00",
    "resumen": "Un avión que cubría la ruta entre Tenerife y Budapest se vio obligado a realizar un aterrizaje de emergencia en el aeropuerto de Málaga-Costa del Sol tras sufrir un fallo motor en pleno vuelo. La tripulación, que se encontraba en contacto con el Centro de Control de Sevilla, declaró inicialmente una alerta pan-pan y solicitó el desvío inmediato hacia el aeródromo malagueño ante un posible problema en uno de los motores.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+   "enlace": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-25T16:09+00:00",
+   "vista": "2026-12-25T16:27+00:00",
+   "resumen": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
+   "texto": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing\n- Published\nPope Leo XIV has highlighted the suffering of children in Gaza, Ukraine and Sudan in his annual Christmas Day blessing at the Vatican, saying the message of Christ's birth is a \"wake-up call\" to \"act with humanity\".\n\"The baby Jesus is born in the gloom of the night to illumine the darkness of our world... Yet how resistant the darkness is, how much it still surrounds us,\" the Pope said.\nHe spoke of the darkness of youth violence and \"societies driven more by the thirst for profit\", as well as that felt by the lonely and homeless.\n\"The age in which we live, marked by extraordinary technological advances but also by so many contradictions, demands an awakening of our conscience,\" he said.\nThe Pope told those assembled to hear him at St Peter's Basilica on Friday that \"insufficient\" humanitarian aid had been delivered to Gaza and that the \"plight\" of children there \"has been made worse by insufficient humanitarian aid and the rains of recent months\".\nMost of Gaza's population is displaced and an estimated 1.4 million people are currently living in tents or makeshift shelters that offer little protection from the cold, rain and wind. Flooding has made conditions even worse recently.\nThe Israeli defence ministry unit responsible for controlling access to Gaza said on Friday it remained committed to coordinating aid for the territory, in the face of increased international pressure, to boost food, shelter and medical supplies.\nMeanwhile, Israeli attacks on Gaza have continued. At least seven Palestinians were killed earlier this week, according to first responders and health officials. The Israeli military said the strikes were targeting Hamas fighters.\nGaza's health ministry says more than 74,940 people have been killed in Israeli attacks in the territory since the conflict was triggered by the Hamas-led attack on southern Israel on 7 October 2023, when about 1,200 people were killed and 251 others were taken hostage.\nThe Pope also spoke about the war in Ukraine and the \"darkness and cold that children are enduring\" and \"where civilian casualties are becoming even more numerous\".\nA 48-hour Christmas ceasefire between Russia and Ukraine is due to expire at 21:01 GMT on Friday, with both sides saying the truce is holding despite mutual accusations of numerous violations.\nOn Sudan, which the UN has described the conflict as the world's largest humanitarian crisis, the Pope said: \"It is the darkness and hunger experienced by the children of Sudan, a country ravaged by a seemingly endless war and a humanitarian crisis that has left millions of people without food or medicine.\"\nMore than 150,000 people have died in the country, and more than 12 million have been displaced, after civil war broke out in 2023.\n\"It is the darkness of the many conflicts being fought around the world at this moment in which grave violations of humanitarian international of war are also taking place,\" Pope Leo said.\nThe pontiff's remarks on technological advances follow a year of international debate over the growing power of artificial intelligence (AI), something he himself has weighed in on.\nDespite much of his speech focusing on darkness, Pope Leo also struck a lighter note, saying: \"Yet in the darkness a star shines, inviting us to reawaken, and to look beyond the gloom.\"\n\"We are grateful for the good things we receive. We are grateful to those who bring us comfort, to those who protect our cities, and to those who care for the sick, the poor, the marginalised and migrants,\" he added.\n\"We are grateful to all men and women of goodwill, to those who work for peace, to all who tirelessly strive to foster harmony and heal divisions, to those who believe in the power of law and not in the law of power.\"\nRelated topics\n  - Published16 November\n  - Published15 November\n  - Published15 November",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Why are tensions high between the US and Cuba right now?",
+   "enlace": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-25T14:55+00:00",
+   "vista": "2026-12-25T16:27+00:00",
+   "resumen": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+   "texto": "Why are tensions high between the US and Cuba right now?\n- Published\nUS President Donald Trump has repeatedly suggested the possibility of military action to topple the communist government of Cuba, a country that his administration portrays as a national security threat to the United States.\nWashington's \"maximum pressure\" campaign against its Caribbean neighbour, including an oil blockade imposed in January, has plunged the island nation's economy further into crisis.\nOn 22 December, Trump told Politico there was no \"immediate situation\" that would require military action in the country but suggested plans could change.\nTwo days later, he told NBC News that he would review whether there was a need for action and decide \"over the next couple of weeks\".\nSpeculation over what other steps the US might take has intensified, particularly following reports in late December that the US military was conducting a series of training exercises near Cuban waters.\nTrump's repeated threats have drawn renewed attention, particularly after his administration seized Venezuelan President Nicolás Maduro from inside his compound in Caracas in January.\nHere's a look at what is driving the escalating tensions between the two neighbours.\nWhy is Trump suggesting action in Cuba?\nThe Trump administration accuses Cuba of posing a national security threat to the US.\nIn an executive order in January, Trump alleged that Havana was supporting hostile governments, including Russia and Iran, and sharing defence and intelligence capabilities with China.\nSince then, Trump has repeatedly threatened the island nation, leaving open the possibility of military action.\n\"They have no money,\" Trump said in February. \"They have no anything right now, but they're talking with us, and maybe we'll have a friendly takeover of Cuba.\"\nA month later, the president suggested \"it may not be a friendly takeover\".\nThe rhetoric has since hardened, alongside the imposition of further US sanctions.\nOn 18 December, he said \"something very dramatic and positive\" could happen in Cuba within the next two years.\n\"I don't want to be talking about toppling a regime or anybody else right now, but there are some that are going to topple. They're not going to have a choice but to topple,\" he said.\nIn his remarks to Politico, external, Trump said that for now, US engagement with Cuba is solely \"diplomatic\".\n\"We have to see whether or not they have weapons,\" he said. \"Some people are saying they do, some people are saying they don't. If they have weapons of any kind, we'd probably do something, but we'll have to see that. We don't know that for a fact yet ... but we'll figure it out.\"\nSecretary of State Marco Rubio, who is of Cuban descent, has also pushed for political change, accusing Havana of corruption.\n\"It's a failed state, and it has to change,\" Rubio told Fox News. \"Our hope is that they'll do it now. We're going to do everything we can to accelerate that.\"\nWhether the US could pursue an operation targeting Cuba's leadership, as it did in Venezuela, where it seized President Maduro and his wife, remains to be seen.\n\"Cuba is next,\" Trump teased during a speech in Miami in March, after touting the US's military action in Venezuela and Iran.\n- Top Democrat says a US invasion of Cuba would be an 'invitation to disaster' \n  - Published3 days ago\nWhat has the US been doing in the region?\nWashington has enforced an oil blockade against Cuba since January, threatening tariffs on countries that supply the island with fuel.\nIt has also imposed additional sanctions on Cuban officials and businesses linked to the government.\nBeyond economic pressure, there are growing concerns about possible US military action.\nBBC Verify has found no obvious build-up of US ships or aircraft on publicly available tracking sites.\nBut a US Southern Command spokesperson told the BBC in late December that US forces were conducting training exercises near Cuban waters.\nThe training included exercises to strengthen the military's ability to \"operate across a range of maritime and amphibious operations\", the spokesperson said.\nThe scale and duration of these exercises was not immediately clear.\nThe New York Times , externaland CNN both reported, citing sources, that military planning was under way for a potential US operation, with CNN reporting the use of special operations forces, external being considered.\nUS media are also reporting that US Marines were being sent to the country's base at Guantanamo Bay for training exercises.\nIn recent months, several US Navy and Coast Guard vessels have rotated through the region. Washington has also maintained a permanent military base at Cuba's Guantanamo Bay since 1903.\nAlso, in May the Department of Justice charged Raúl Castro, Cuba's former president and brother of longtime leader Fidel Castro, with murder for his alleged role in a 1996 attack on two humanitarian planes.\nThe indictment was widely viewed as potentially laying the groundwork for a law enforcement operation to arrest Castro. The US took a similar approach ahead of the raid in which Maduro was seized in January.\nWhat has Cuba said?\nCuba's government and state media have accused the US of waging a \"psychological war\" against the island, pointing to persistent US media reports announcing Washington's plans for some kind of military action.\nPresident Miguel Díaz-Canel has promised to meet any potential attack with fierce resistance, saying that any invader would face \"hell on earth\".\nCuba's Revolutionary Armed Forces Ministry (Minfar) also struck a defiant note, posting on X a quote attributed to Díaz-Canel, external in which he said that \"if what they are seeking is to intimidate us as a people or to make the leadership of the Revolution weaken in their resolve, then they should accept that they have not achieved this, nor will they\". The post was illustrated with a photo of Cuban militia troops firing AK automatic rifles.\nCuban leaders have also been emphasising their own military defence plans and preparations, based on the Cuban Revolution's war-of-all-the-people concept, which foresees a guerrilla-war response to an external invasion.\nA 13 December analysis published by website Razones de Cuba, which is believed to be closely affiliated to the Cuban security services, acknowledged that the US armed forces had \"indisputable\" military superiority over their Cuban counterparts. But the outlet argued that the \"material superiority\" of the US would not necessarily be equivalent to \"victory\" and it predicted a \"military, political and global cost\" if Washington decided to attack Cuba.\n\"The US air and naval superiority would destroy the Cuban navy and air force in hours. This is not in discussion. The problem is not winning the initial battle, but winning the following peace,\" Razones de Cuba said. It added that, faced with Cuban war-of-all-the-people guerrilla resistance, \"the US army would have to confront a massive and diffuse insurgency in every city and every field\".\nRazones de Cuba argued that the Trump administration would have \"more to lose than to gain\" in launching an attack on Cuba.\nCuba's ambassador to the UN, Ernesto Soberón Guzmán, told CBS News on 24 December that he did not believe the US would intervene in Cuba soon.\n\"I really doubt it seems so,\" he said. \"We are here, and we are planning to be here for a long, long time.\"\nHe added that the US government should understand that \"Cuba is an independent country and sovereign country, and they don't have the right to tell us what we have to do\".\nGuzmán told Fox News on 20 December that Cubans are \"ready, all of us, to defend our sovereignty, our independence and the territorial integrity of our homeland\".\n- Cubans' mental health at breaking point as US blockade bites \n  - Published11 December\nWhat are the political risks for Trump?\nAny US military action in Cuba carries significant political risks for Trump as he enters the final two years of his presidency.\nTrump began his second term promising no new wars. Yet in 2026 alone, he launched a raid to seize Venezuela's Nicolás Maduro and started a war with Iran that has no end in sight - costing Republicans dearly in the midterm elections.\nAn intervention in Cuba, even a limited one, could deepen division within Trump's Maga base. It could also spark an outcry from Democrats if the president intervenes in Cuba without seeking congressional authorisation.\nThe backlash could grow if a regime change operation in Cuba leads to a prolonged conflict. Experts warn that a swift, Venezuela-style raid would be far harder to execute in Cuba, and could trigger a humanitarian crisis.\nThe island is already grappling with crippling US sanctions, economic collapse and widespread power outages.\nWashington could also face challenges in replacing Cuba's existing regime with new, democratic leadership after nearly 70 years of Communist rule. There is no clear successor who could step in and deliver the political and economic reforms the US is seeking.\nWith additional reporting from Joshua Cheetham\nRelated topics\n  - Published3 days ago\n  - Published4 December\n  - Published21 August",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Europe’s far right says it is saving Christmas; but from whom?",
+   "enlace": "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss",
+   "publicada": "2026-12-25T15:11+00:00",
+   "vista": "2026-12-25T16:27+00:00",
+   "resumen": "From carols to nativity scenes, Christian symbols are being turned into a political badge, analysts say.",
+   "texto": "Europe’s far right says it is saving Christmas; but from whom?\nFrom carols to nativity scenes, Christian symbols are being turned into a political badge, analysts say.\nTommy Robinson, the combative Luton-born far-right anti-Islam activist, has been on a mission in recent weeks: to “put Christ back into Christmas”.\nThe “Islamification of Christmas”, he argues, is eroding Western festive traditions, and Christ, the son of God in the Bible and a figure revered by Muslims as a prophet, must be brought back into celebrations.\nHis campaign began within months of his professed conversion to Christianity in prison last year.\nIn December 2025, he held an outdoor carol concert in Whitehall, central London, which drew about 1,000 people, with a second held this month.\nOn social media, he lambasted Irish President Catherine Connolly, who he said “harps on about ‘refugees'” in her Christmas message and did not mention Jesus, calling it the “absolute suicide of a nation”.\nBut his message seems at odds with what some senior Christian figures in his own country believe.\n“Jesus was a child refugee,” Anderson Jeremiah, the Anglican bishop of Edmonton in London, said in a statement published by the Diocese of London before Robinson’s carol concert this month.\nOn November 25, Robinson claimed that the Church of England was joining the event. Two days later, five of its bishops said it was not, warning that such events “misuse Christian symbols and corrupt the core message of our faith”.\nRobinson is not alone. Across Europe, far-right figures are evoking a sense that Christmas is under threat.\nWhen the far-right League proposed funding nativity scenes in schools in Italy’s Piedmont region, Cardinal Roberto Repole, the archbishop of Turin, defended displaying Christian symbols but said he had “never seen any Muslims complain because I celebrate Christmas”, according to the local news site Il Torinese.\nSo, if many church leaders are distancing themselves from the message, and Christmas is going ahead as usual, who is the far right really protecting?\n‘No respect for Christianity’\nIn Germany, the far-right Alternative for Germany (AfD) took the issue to the Bundestag, the lower house of parliament.\nIn a motion debated on December 17, the party said the retreat of traditional customs was being accelerated by continued immigration, “especially from countries of origin shaped by Islam”.\nIt also cited the threat of attacks on Christmas markets.\nThat danger is real; in December 2016, an attacker drove a truck into a Christmas market in Berlin, killing 13 people, in an attack claimed by ISIL (ISIS).\nBut such attacks are the work of a few extremists, and Germany’s Muslim organisations have strongly condemned them.\nStill, not every attack fits the far right’s account; the man jailed for life in June for killing six people at Magdeburg’s Christmas market in 2024 described himself as an ex-Muslim critical of Islam, and had voiced support for the far right online.\nIn November, the AfD’s online shop offered a chocolate Saint Nicholas, the 4th-century bishop who inspired the story of Santa Claus, holding a book with the party’s logo.\nThe move showed that the party has “no respect for Christianity”, Johann Hinrich Claussen, culture commissioner of the Evangelical Church in Germany, the main Protestant body, argued to the epd news agency.\n“The AfD knows little about what Christians consider sacred. Otherwise, they would know that Bishop Nicholas of Myra, in present-day Demre, Turkiye, very impressively connected East and West,” he is quoted as saying.\nA ‘cultural and identity-based marker’\nIn Spain, the far-right Vox has long rallied supporters around the idea that Christian traditions are under threat.\nOn Monday the party put up its own nativity scene outside Barcelona’s City Hall after the council kept the official one indoors. It was “a containing wall” against a more dangerous political project, Joan Garriga, the party’s spokesman in the Catalan parliament, said.\nYet Vox is not the first choice of Spain’s most devout voters.\nAbout 25 percent of its supporters describe themselves as practising Catholics, compared with 32 percent for the conservative People’s Party (PP), according to figures from Spain’s Sociological Research Centre cited by Victor Albert Blanco, a sociologist at the Universitat Oberta de Catalunya (UOC).\n“Vox’s religious rhetoric operates more as a cultural and identity-based marker than an indicator of strict religious practice,” he told Al Jazeera.\nWhen Vox talks about a Christian Spain, it means “mainly a cultural sense of religion, which ties the identity of Spain to Christendom”, Rafael Ruiz Andres, a sociologist at the Complutense University of Madrid told Al Jazeera.\nHostility to Islam is an important part of that rhetoric, Albert Blanco said, adding that the party draws on “a specific historical mythology surrounding the ‘Reconquista’ and Spain’s supposed Christian essence”.\n“Beyond its practical consequences in terms of potential discrimination for religious minorities, this narrative draws on a questionable historical account, as it erases the expressions of religious diversity that have existed in Spain over time,” he said.\nKnights and crosses\nMedieval Christian imagery is an increasingly common sight at far-right rallies in Europe, with crusader costumes and wooden crosses appearing at Robinson’s rallies in the UK.\nSuch themes are used to create “a sense of rootedness in a past, as well as identify Muslims as an enemy”, Paul Jackson, a professor at the University of Northampton who studies the far right, told Al Jazeera.\nMany on the far right take their understanding of the Middle Ages from Ridley Scott’s film Kingdom of Heaven, said Matthew Gabriele, a professor of medieval studies at Virginia Tech.\nThe meaning becomes clear, he said, when “you put together the anti-Islamic rhetoric with these symbols”.\n‘We have never asked’\nDespite the messaging, major Muslim organisations have said they have no problem with Christmas.\n“We have never asked for the nativity scene to be removed,” Yassine Baradai, president of the Union of Islamic Communities of Italy, said this month, amid a row over displays in schools, according to the newspaper Liberta.\nSome go further. “A lot of Muslims [including me] want more Christianity in Christmas, not less,” the British author Shelina Janmohamed wrote in an opinion piece for Al Jazeera this month.\nShe wants “more of the values”, pointing to the nativity as a story about welcoming the stranger, and to the reverence for Jesus that Muslims and Christians share.\nA new burden\nMuslims in Europe have long been expected to answer for the actions of a violent few.\n“We are asked not only to condemn, but to distance ourselves, as if there were a connection to these perpetrators,” Abdassamad El-Yazidi, then interim chairman of Germany’s Central Council of Muslims, told the Catholic broadcaster Domradio days after the Magdeburg attack in 2024.\nHowever, now some Christian leaders find themselves explaining what is not being done in their name.\n“The far right has often sought to wrap itself in flags or symbols, which belong to us all, and now they are seeking to do it with Christmas,” Arun Arora, the Anglican bishop of Kirkstall in England, said before Robinson’s first carol concert last year, according to The Church Times, which covers news from the Church of England.\nIn Austria, Josef Grunwidl, the Catholic archbishop of Vienna, told Der Standard newspaper that right-wing populists who claim Christian symbols for themselves hold positions, including racism, that are not compatible with Christianity.\nIn Spain, the clearest confrontations between Vox and the Church have been over migration, Ruiz Andres said.\nHe pointed to Jumilla, a town in the southeast, where the council tried to stop Muslims celebrating Islamic festivals in a municipal pavilion.\n“The bishops spoke out against it,” he said, “in line with the Islamic Commission of Spain.”",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Finland says it likely shot down an armed Russian cruise missile",
+   "enlace": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
+   "publicada": "2026-12-25T15:10+00:00",
+   "vista": "2026-12-25T16:27+00:00",
+   "resumen": "Finland summons Russia’s ambassador as its president says there is no evidence the country was deliberately targeted.",
+   "texto": "Finland says it likely shot down an armed Russian cruise missile\nFinland summons Russia’s ambassador as its president says there is no evidence the country was deliberately targeted.\nFinnish President Alexander Stubb says an object shot down by his country’s air force was “highly likely” to have been an armed Russian air-launched cruise missile.\nThe object was brought down on Wednesday in a remote part of central Finland. If confirmed, the incident would mark the first interception of a Russian cruise missile in the Nordic and Baltic region since Russia launched its full-scale invasion of Ukraine in February 2022.\nFinnish authorities told reporters in Helsinki on Friday that they had received a warning from Russian air traffic controllers in St Petersburg that an object was approaching Finnish airspace.\nFinland’s Foreign Minister Elina Valtonen announced on X on Friday that her ministry had summoned Russia’s ambassador to demand an explanation from Moscow.\nStubb said at the news conference that nothing so far indicated Russia had intentionally targeted Finland, adding that the Nordic nation “is not facing a direct military threat”, while stressing the seriousness of the incident.\nAccording to the Finnish Border Guard, the object remained in Finnish airspace for about 35 minutes. It entered from Russia before being intercepted and shot down by Finnish air force jets over a forest in central Finland. Nobody was injured.\nStubb identified the suspected missile as a Kh-101, a missile launched from a strategic bomber that flies at low altitude to avoid detection. It can carry a 450-kilogramme (1,000-pound) warhead and has been extensively used in Russian attacks on Ukrainian cities and energy infrastructure.\nFinnish air force commander Timo Herranen said on Wednesday the interception was believed to be the country’s first military engagement with a hostile target on Finnish territory since World War II, The Associated Press news agency reported.\nKremlin spokesman Dmitry Peskov told the AFP news agency on Thursday that he would await an investigation before commenting.\nMark Rutte, secretary-general of NATO, a military alliance of European and North American countries, blamed the incident on Russia’s war in Ukraine, while European Union foreign policy chief Kaja Kallas also condemned Moscow’s actions, writing on social media that “any threat to Finland’s security concerns us all and Helsinki can count on our full support”.\nFinland, which shares a 1,340km (830-mile) border with Russia, joined NATO in 2023.\nPoland has urged fellow NATO members to consider intercepting drones and missiles threatening their territory after Russian missiles landed in the country last month.\nUkrainian drones have also gone astray in Finland and the Baltic states of Estonia, Latvia and Lithuania this year, with Ukrainian officials blaming Russian electronic interference.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Supply chain ‘chaos’: China warns US against signing export bill",
+   "enlace": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss",
+   "publicada": "2026-12-25T15:02+00:00",
+   "vista": "2026-12-25T16:27+00:00",
+   "resumen": "Beijing says the US export control bill risks creating chaos in international industrial and supply chains.",
+   "texto": "Supply chain ‘chaos’: China warns US against signing export bill\nBeijing says the US export control bill risks creating chaos in international industrial and supply chains.\nChina is pushing back as the United States moves to tighten Beijing’s access to advanced American technology, warning that a new US export control bill could send shockwaves through global supply chains if President Donald Trump signs it into law.\nBeijing warned on Friday that the legislation would create “enormous shocks and chaos in international industrial and supply chains”, echoing concerns raised by China’s Ministry of Commerce on Wednesday following the bill’s passage through the US Congress on Monday.\n“The unilateral regulatory measures in the US bill forcibly sever the supply chain, directly leading to global capacity mismatch, increased corporate costs, and disruption of collaborative research,” China’s commerce minister told reporters.\nThe remarks come a day after Trump pledged to sign the legislation into law, raising the stakes in the technological tug-of-war between the world’s two largest economies by tightening restrictions on exports of advanced artificial intelligence (AI) chips to China.\nBeyond adding more roadblocks to Beijing’s path to acquiring US chips, the legislation seeks to close loopholes that let Chinese companies tap American computing power remotely through overseas data centres.\nThe bill would also extend Washington’s regulatory reach by giving it greater authority to restrict sales of semiconductor manufacturing equipment by foreign companies whose governments fail to adopt comparable export restrictions.\nThe legislation comes as Congress turns up the heat on both the Trump administration and Silicon Valley over China’s access to advanced US technology. Earlier this month, Commerce Secretary Howard Lutnick was grilled before the Senate Banking Committee over his approach to export controls, following similar congressional scrutiny of Nvidia CEO Jensen Huang.\n“Bipartisan support for tougher controls has been building since the Megaspeed smuggling allegations surfaced and hardened after Jensen Huang conceded under oath earlier this month that computers carrying Nvidia chips are being smuggled into China,” Dan Ives, managing partner at Yorkville Ives, said in a note on Tuesday.\nMeanwhile, Nvidia’s shares were feeling the pinch, slipping 0.7 percent in after-hours trading and erasing gains made during Thursday’s trading session. US markets are closed on Friday for the Christmas holiday.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Euronews",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Iberia cyberattack exposes passenger data in lost luggage system breach",
+   "enlace": "https://www.euronews.com/2026/12/25/iberia-cyberattack-exposes-passenger-data-in-lost-luggage-system-breach",
+   "publicada": "2026-12-25T16:26+00:00",
+   "vista": "2026-12-25T16:27+00:00",
+   "resumen": "The cyberattack on Iberia has exposed phone numbers, ticket numbers and baggage delivery addresses of some passengers. The airline says no passwords or payment cards were compromised.",
+   "texto": "The cyberattack on Iberia has exposed phone numbers, ticket numbers and baggage delivery addresses of some passengers. The airline says no passwords or payment cards were compromised.\nLost suitcases were the entry point for the latest cyberattack on Iberia. The airline has informed some customers that someone gained access without authorisation to the system it uses to manage lost luggage and that some of their personal data has been exposed.\nThe company maintains that the incident \"has not been large-scale\" and that it affects very few people, although it does not give a figure. Emails to potentially affected customers began going out on Christmas Eve.\nWhat data the cyberattack on Iberia has exposed\nThe list is long. It includes first and last name, email address, phone number, passenger identifier and ticket number. On top of that come the flight's origin and destination, the baggage tags and the place where the suitcases were to be delivered.\nBased on the information it has so far, Iberia rules out that the attackers reached account login details, passwords or card data.\nThe company says that it has activated its security protocols to contain the intrusion. It is also tightening access controls for the baggage system, monitoring for possible suspicious activity and has reported the case to the data protection authority.\nThe most immediate risk for passengers is fraud. Iberia warns of possible phishing attempts and spam emails, and urges people to check who is sending any message that appears to come in its name. Anyone with a traveller's ticket number and route can craft a fairly convincing scam.\nThe airline already suffered a breach in 2025\nJust over a year ago, in November 2025, Iberia reported another incident, that time following an attack on one of its suppliers. That time, the data compromised included names, email addresses and loyalty card numbers for some of its customers.\nThe company is also still dealing with a recent penalty. In March 2026, the Spanish Data Protection Agency imposed a fine of 650,000 euros on it for insufficient security measures, in a case that predates this attack.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Euronews",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Spain's food delivery strike hits Glovo, Uber Eats and Just Eat at Christmas, threatens New Year",
+   "enlace": "https://www.euronews.com/2026/12/25/spains-food-delivery-strike-hits-glovo-uber-eats-and-just-eat-at-christmas-threatens-new-y",
+   "publicada": "2026-12-25T15:46+00:00",
+   "vista": "2026-12-25T16:27+00:00",
+   "resumen": "Home delivery companies have warned customers and businesses of possible disruption to services due to the 25 December strike, which the union plans to repeat at New Year.",
+   "texto": "Home delivery companies have warned customers and businesses of possible disruption to services due to the 25 December strike, which the union plans to repeat at New Year.\nDelivery riders' strike called for this Christmas Day has led food delivery platforms to warn customers and restaurants about possible disruptions. The stoppage affects companies such as Glovo, Uber Eats and Just Eat and lasts 33 hours, from midnight until 09:00 on Saturday.\nCC.OO., the union that called the action, says that Glovo has gone beyond issuing warnings and has suspended its service in some areas, a move it describes as a lockout. It has also filed complaints with the labour inspectorate over that lockout and over the financial incentives that, it says, some subcontractors have offered to counter the protest.\nThe union is demanding pay rises and for the full distance of each order to be paid, at 0.26 euros per kilometre. It is also calling for extra pay for working at night, for bad weather, for dangerous conditions and for handling cash, and an additional payment for deliveries in buildings without a lift.\nCC.OO. maintains that the call to strike covers more than 45,000 workers and that early data suggest the stoppage is affecting operations.\nThe protest will return on 1 January and will continue until 09:00 on the 2nd. The union is calling on consumers not to place orders with these platforms on either of the two dates.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "France 24",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Myanmar: Tense Christmas in Karen region",
+   "enlace": "https://www.france24.com/en/myanmar-tense-christmas-in-karen-region",
+   "publicada": "2026-12-25T14:50+00:00",
+   "vista": "2026-12-25T16:27+00:00",
+   "resumen": "Myanmar has been gripped by civil war since a military coup in 2021, with civilians bearing the brunt of the violence. In the predominantly Buddhist country, Christian communities are particularly vulnerable. For them, Christmas Eve is a time of celebration but also fear, as the conflict continues to threaten their safety. South-East Asia correspondent Alix Ostian reports, with translation by Justin McCurry.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/myanmar-tense-christmas-in-karen-region"
+  },
+  {
+   "fuente": "France 24",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Hundreds of flights cancelled as wretched US weather sparks holiday travel chaos",
+   "enlace": "https://www.france24.com/en/americas/20261225-wretched-us-weather-prompts-holiday-travel-chaos",
+   "publicada": "2026-12-25T10:09+00:00",
+   "vista": "2026-12-25T16:27+00:00",
+   "resumen": "A powerful winter storm threatened to disrupt holiday celebrations in the United States after heavy rain, snow and winds caused more than 700 flight cancellations so far on Friday. Some 239,000 households lost power on Christmas Day, mainly on the East Coast.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/americas/20261225-wretched-us-weather-prompts-holiday-travel-chaos"
+  },
+  {
+   "fuente": "RTVE",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Un viaje al pasado a través de los sabores: recetas que nos devuelven a quienes ya no están",
+   "enlace": "https://www.rtve.es/noticias/20261225/viaje-pasado-sabores-recetas-devuelven-quienes-ya-no-estan/17373394.shtml",
+   "publicada": "2026-12-25T15:48+00:00",
+   "vista": "2026-12-25T16:27+00:00",
+   "resumen": "",
+   "texto": "Un viaje al pasado a través de los sabores: recetas que nos devuelven a quienes ya no están\n- Los aromas despiertan recuerdos ligados a nuestros seres queridos y a momentos compartidos con ellos\n- La ciencia denomina \"efecto Proust\" al fenómeno que vincula estímulos sensoriales con emociones\nHay sabores que nos transportan a la infancia, olores que nos devuelven a la cocina de nuestros abueloso de nuestros tíos y recetas que nos acercan a quienes ya no están con nosotros. Más allá de su valor gastronómico, la comida tiene la capacidad de evocar momentos, lugares y personas que forman parte de nuestra historia.\nLeandro conserva en su memoria la receta de cardo que preparaba su abuela y que ahora reproduce en una cocina profesional. Aunque conoce los ingredientes y los tiempos de cocción, reconoce que hay algo imposible de recuperar por completo. \"Sí que se puede igualar la receta lo más parecido posible, pero el sentimiento no se puede igualar\", explica.\nLos recuerdos afloran incluso antes de encender el fuego, mientras prepara los ingredientes. Todavía recuerda cómo su abuela le enseñaba a pelar las verduras y aquel cuchillo que utilizaba exclusivamente para esta tarea. \"Nunca lo afilaba y siempre cortaba, la verdad que eso lo tengo ahí memorizado\", añade.\nEl poder de la memoria sensorial\nLa capacidad de los olores y sabores para despertar recuerdos autobiográficos se conoce como el \"efecto Proust\", en referencia al escritor francés Marcel Proust, que describió en su libro Por el camino de Swann como el sabor de una magdalena mojada en té le devolvía a su infancia.\nUna investigación de la Universidad Northwestern, en Estados Unidos, constató que el olfato presenta una conexión más estrecha con el hipocampo, una región cerebral fundamental para la memoria, que otros sentidos como la vista, el oído o el tacto.\nEs por eso que en fechas especiales, muchas personas se transportan a otras épocas de su vida gracias a volver a saborear un caldo de pollo, beber un vino concreto u oler un perfume especial. \"Te recuerda a esa época, a esa situación, a esa persona que a lo mejor no está. Hay un lado sentimental ahí\", asegura Leandro.\nUn legado que se transmite entre generaciones\nPara Ofelia Barbed, de 74 años, ese viaje al pasado comienza con un caldo de aceite de ajos. Una receta que preparaba su madre y cuyo sabor sigue asociando a las cenas de su infancia.\nEn fechas como la Navidad, cuando las reuniones familiares cobran especial protagonismo, estas elaboraciones adquieren un significado que va más allá de lo culinario. Preparar los platos de quienes ya no están es también una manera de mantener vivo su recuerdo y transmitirlo a las siguientes generaciones. Porque, a veces, basta con volver a cocinar una receta de toda la vida para sentir un poco más cerca a quienes nos enseñaron a prepararla.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "RTVE",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Carlos III del Reino Unido advierte contra los peligros de la IA en su mensaje navideño",
+   "enlace": "https://www.rtve.es/noticias/20261225/rey-carlos-iii-inglaterra-mensaje-navidad-2026/17374349.shtml",
+   "publicada": "2026-12-25T15:29+00:00",
+   "vista": "2026-12-25T16:27+00:00",
+   "resumen": "",
+   "texto": "Carlos III del Reino Unido advierte contra los peligros de la IA en su mensaje navideño\n- \"Su potencial es casi ilimitado, tanto para un bien tremendo como para un gran daño\"\n- Anteriormente, Carlos ha participado en la tradicional misa de Navidad\nCarlos III, rey del Reino Unido, ha ofrecido este viernes por la tarde su tradicional mensaje de Navidad, en el que ha dedicado varios párrafos a los peligros de la Inteligencia Artificial (IA).\n\"A veces, a medida que el ritmo del cambio se acelera y nuestras comunidades evolucionan a nuestro alrededor, puede ser demasiado fácil sentirse inquieto, incluso atemorizado, y perder de vista aquello que nos une\", ha dicho Carlos III en su mensaje. El discurso fue grabado en su residencia privada de Highgrove, en Gloucestershire, cuyos terrenos se han trabajado según los principios de jardinería ecológica y sostenible que defiende el rey, según informa Efe.\n\"Las nuevas tecnologías se desarrollan a una velocidad cada vez mayor, una que tiene el poder de revolucionar el mundo de maneras mucho más profundas de lo que nunca habíamos conocido. Su potencial es casi ilimitado, tanto para un bien tremendo como para un gran daño\", ha advertido.\n\"Como nos recuerda la historia de la Navidad, la humanidad es imperfecta - ha afirmado el rey británico -. Sin embargo, a través de la vida y las enseñanzas de Jesús, contamos con un modelo a seguir en las decisiones que tomamos. Esto es lo que distingue al ser humano de la máquina\".\n\"Al mismo tiempo que el brillante fulgor de la tecnología arde con más fuerza, no debemos por tanto permitir nunca que eclipse la llama más brillante de todas: la luz de la humanidad dentro de nosotros\", ha pedido.\nEn su quinto discurso como monarca del Reino Unido, Carlos III ha mencionado su viaje a EE.UU. este año, y también ha agradecido el préstamo por Francia del Tapiz de Bayeux, que se exhibe en el Museo Británico, y que el rey ha considerado un \"símbolo de amistad internacional\".\n\"Busquemos cada uno de nosotros esos hilos sagrados que no sólo nos unen en el rico y colorido tapiz de nuestro mundo moderno, sino también nos unen con nuestro lugar en la gran armonía de la naturaleza, y para dar servicio con amor desinteresado a quienes se enfrentan a la hostilidad, la adversidad o el aislamiento\".\nMisa de Navidad sin la reina Camilla\nAnteriormente, Carlos ha participado en la tradicional misa de Navidad en la Iglesia de Santa María Magdalena en Sandringham, en el este de Inglaterra. Cientos de personas han acudido hasta Sandringham para ver a la familia real, algunos con regalos y flores para sus miembros, informa Efe.\nEl rey ha estado acompañado de su hijo el príncipe Guillermo, la princesa Kate y sus tres hijos. La reina, Camilla, no ha asistido porque se está recuperando de una gripe, según ha anunciado el palacio de Buckingham, informa Reuters.\nTampoco han asistido el hijo más joven del rey, Enrique, ni su esposa Meghan, que mantiene mala relación con el resto de la familia real británica y pasan la Navidad en los Estados Unidos.\nTampoco ha asistido el expríncipe Andrés Mountbatten-Windsor, aunque actualmente vive dentro de la misma finca de Sandringham, a unos cinco kilómetros de la residencia principal.\nDespués de que Carlos III le retirase todos sus títulos y honores en octubre de 2025 por sus vínculos con el pederasta convicto Jeffrey Epstein, se ha mantenido al margen de cualquier acto público de la familia real.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "elDiario.es",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "El PNV dice que al rey se le olvida la necesidad de \"reconocer el derecho a decidir de naciones como Euskadi\"",
+   "enlace": "https://www.eldiario.es/euskadi/pnv-dice-rey-le-olvida-necesidad-reconocer-derecho-decidir-naciones-euskadi_1_13759002.html",
+   "publicada": "2026-12-25T10:35+00:00",
+   "vista": "2026-12-25T16:27+00:00",
+   "resumen": "La portavoz Maribel Vaquero cree que reivindicar ese derecho es ahora más importante en \"este clima de amenaza de imponer la uniformidad\" en nombre de la unidad y la convivencia La portavoz del PNV en el Congreso, Maribel Vaquero, ha señalado al rey Felipe VI que “con la unidad y la convivencia de 1978 en la boca, se le olvida, una vez más, la necesidad de esclarecer lo ocurrido durante la transición y de reconocer el derecho a decidir de naciones como Euskadi. Y más aún en este clima de amenaza de imponer la uniformidad en nombre de esa unidad”. De esta forma se ha referido en la red social X",
+   "texto": "El PNV dice que al rey se le olvida la necesidad de “reconocer el derecho a decidir de naciones como Euskadi”\n2\nLa portavoz del PNV en el Congreso, Maribel Vaquero, ha señalado al rey Felipe VI que “con la unidad y la convivencia de 1978 en la boca, se le olvida, una vez más, la necesidad de esclarecer lo ocurrido durante la transición y de reconocer el derecho a decidir de naciones como Euskadi. Y más aún en este clima de amenaza de imponer la uniformidad en nombre de esa unidad”.\nDe esta forma se ha referido en la red social X la portavoz jeltzale al discurso de Nochebuena de Felipe VI, en el que este ha hecho un llamamiento a la clase política ante el cambio de ciclo que han traído consigo las elecciones del 29 de noviembre, apelando a que no se normalice “el clima de enfrentamiento y división” y a que se imponga “la concordia y el respeto” en la contienda política consustancial al pluralismo de una democracia como España.\n“Creo que todos estamos pensando en lo mismo: que en esta etapa prevalezcan el respeto y la concordia, sin renunciar al debate de ideas ni a la legítima contienda política, que son consustanciales al pluralismo democrático”, ha sostenido Felipe VI, tras apuntar que en junio se conmemorará el 50 aniversario de las primeras elecciones de la democracia. “Lo de siempre”, ha lamentado la diputada del PNV.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Conmoción en el atletismo por la muerte de Clarence Munyai, velocista de 28 años",
+   "enlace": "https://www.20minutos.es/deportes/conmocion-atletismo-por-muerte-clarence-munyai-velocista-28-anos-fue-un-talento-excepcional-deja-un-gran-vacio_7077750_0.html",
+   "publicada": "2026-12-25T15:16+00:00",
+   "vista": "2026-12-25T16:27+00:00",
+   "resumen": "El joven representó a Sudáfrica en los Juegos Olímpicos de Río de Janeiro 2016 y Tokio 2020.",
+   "texto": "El mundo del atletismo está de luto. El velocista sudafricano Clarence Munyai, que representó a su país en los Juegos Olímpicos de Río de Janeiro 2016 y Tokio 2020, ha muerto a la edad de 28 años, informó este viernes su familia. \"Como familia, estamos de luto y profundamente devastados por esta pérdida\" , señaló la familia en un comunicado publicado en medios locales, al precisar que Munyai falleció este jueves pero sin aclarar la causa del deceso. \"Clarence era un hijo, hermano y familiar muy querido, y su partida ha dejado un gran vacío en nuestros corazones . Agradecemos a todos por sus mensajes de apoyo, oraciones y condolencias\", añadieron los familiares. La Federación de Atletismo de Sudáfrica (ASA, en inglés) también confirmó la muerte del deportista. \" Clarence fue un talento excepcional que representó a nuestro país con distinción. Su velocidad, su determinación y su contribución al atletismo sudafricano permanecerán como parte de nuestra historia deportiva\", señaló su presidente, Jean Verster. \"Más allá de sus logros en la pista, su fallecimiento deja un vacío doloroso entre quienes lo conocieron , compitieron a su lado y apoyaron su trayectoria\", añadió Verster en un comunicado, al trasladar sus \"sinceras condolencias\" a la familia de Munyai. \"Compartimos su dolor en estos momentos tan difíciles y deseamos a la familia fortaleza y consuelo mientras asimilan esta pérdida desgarradora \", subrayó el presidente en funciones, quien pidió que \"se respete la privacidad de la familia mientras atraviesan el duelo por Clarence y realizan los preparativos funerarios necesarios\". Munyai hizo su debut olímpico en los Juegos de Río 2016 y, posteriormente, representó a Sudáfrica en los Juegos de Tokio 2020 y en varios Campeonatos Mundiales de Atletismo. El deportista fue uno de los talentos más destacados del atletismo de velocidad en Sudáfrica , dejando su huella en el escenario internacional gracias a sus actuaciones en la prueba de los 200 metros. Grabó su nombre en la historia del atletismo de su país al registrar en Pretoria en 2018 un tiempo de 19,69 segundos, estableciendo así el récord nacional sudafricano en los 200 metros. Esa plusmarca consolidó su posición entre los corredores más rápidos de Sudáfrica y evidenció su potencial a nivel mundial. También ganó la medalla de bronce en los 200 metros durante el Campeonato Africano de 2022, celebrado en Mauricio, entre otros logros.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Eisenkot reúne a su Consejo de Seguridad ante la violencia antiárabe en Israel y carga contra Netanyahu",
+   "enlace": "https://www.20minutos.es/internacional/eisenkot-reune-su-consejo-seguridad-ante-violencia-antiarabe-israel-carga-contra-netanyahu_7077760_0.html",
+   "publicada": "2026-12-25T16:12+00:00",
+   "vista": "2026-12-25T16:27+00:00",
+   "resumen": "El primer ministro israelí pide que las manifestaciones contra su Gobierno previstas para este sábado no deriven en \"disturbios violentos y racistas\".",
+   "texto": "El primer ministro de Israel, Gadi Eisenkot , ha anunciado este viernes la convocatoria para el domingo de una reunión extraordinaria del Consejo de Seguridad Nacional para abordar la escalada de violencia contra los ciudadanos árabes del país. El mandatario ha lanzado además una crítica velada a su predecesor, Benjamín Netanyahu , al advertir de que \"no se puede intentar apagar un fuego con una mano mientras se sigue avivando con la otra\". \"Los llamamientos vacíos a poner fin a la violencia no tienen ningún peso si van seguidos inmediatamente de la difusión de falsedades y viles expresiones de odio\", ha señalado Eisenkot en un mensaje publicado en la red social X. Sus declaraciones llegan un día después de que Netanyahu pidiera por primera vez de forma explícita a sus seguidores que no griten \"muerte a los árabes\" . En esa misma comparecencia, sin embargo, el ex primer ministro calificó al Ejecutivo de \"Gobierno peligroso que depende completamente de partidarios del terrorismo y enemigos de Israel\". Eisenkot ha defendido que la situación requiere un esfuerzo coordinado y a largo plazo de todos los ministerios, incluido el de Educación, y que no puede abordarse exclusivamente desde el ámbito policial. Ante las nuevas manifestaciones contra su Gobierno previstas para este sábado, el primer ministro ha pedido que las protestas no \"deriven en disturbios violentos y racistas\". \"Los niños y los jóvenes nos están mirando\", ha recordado. \" Debemos adoptar una posición clara, firme e inequívoca contra el racismo y la violencia dirigidos contra cualquier sector de la sociedad israelí\", ha añadido. Las protestas de la derecha israelí contra el Ejecutivo de Eisenkot por sustentarse en el apoyo parlamentario de los partidos árabes Raam y la Lista Conjunta han estado marcadas por cánticos racistas y agresiones contra ciudadanos árabes, policías y periodistas. El último episodio de violencia, registrado este jueves en los accesos a Jerusalén, se ha saldado con 13 detenidos.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Israel lanza nuevos ataques contra el sur de Líbano para destruir cinco túneles de Hezbolá",
+   "enlace": "https://www.20minutos.es/internacional/israel-lanza-nuevos-ataques-contra-sur-libano-para-destruir-cinco-tuneles-hezbola_7077759_0.html",
+   "publicada": "2026-12-25T15:51+00:00",
+   "vista": "2026-12-25T16:27+00:00",
+   "resumen": "El Ejército israelí asegura haber localizado varias infraestructuras de la milicia chií en las inmediaciones de la ciudad de Tiro.",
+   "texto": "Israel lanza nuevos ataques contra el sur de Líbano para destruir cinco túneles de Hezbolá\nBasado en hechos observados y verificados directamente por nuestros periodistas o por fuentes informadas.\nElígenos como tu fuente preferida en Google.\nEl Ejército israelí asegura haber localizado varias infraestructuras de la milicia chií en las inmediaciones de la ciudad de Tiro.\nEl Ejército de Israel ha anunciado este viernes una nueva oleada de ataques contra el sur de Líbano, que mantiene parcialmente ocupado, con el objetivo de destruir cinco túneles pertenecientes a la milicia chií Hezbolá. Por el momento, no se ha informado de víctimas.\nEn un comunicado, las Fuerzas de Defensa de Israel (FDI) han informado de varios bombardeos en la zona de Wadi Zibqin, en el distrito de Tiro, tras localizar cinco túneles subterráneos que, según aseguran, sumaban varios cientos de metros de longitud y albergaban distintas dependencias y material médico.\nLas tropas israelíes aseguran haber localizado también diversas posiciones de combate, armamento y material militar en la zona.\nPor su parte, el diario libanés L'Orient-Le Jour ha informado de una serie de bombardeos israelíes desde primera hora de este viernes, tanto en las inmediaciones de Tiro como en la zona de Nabatiye, concretamente en la localidad de Sawwan.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Guillem Pujol y Laura Rodríguez alargan su dominio en la Copa Nadal",
+   "enlace": "https://www.20minutos.es/deportes/guillem-pujol-laura-rodriguez-alargan-su-dominio-tradicional-copa-nadal_7077754_0.html",
+   "publicada": "2026-12-25T15:35+00:00",
+   "vista": "2026-12-25T16:27+00:00",
+   "resumen": "El catalán se ha quedado esta vez lejos del 1:48 que firmó el año pasado, mientras que Rodríguez ha arrasado para sumar su séptima victoria.",
+   "texto": "El plusmarquista Guillem Pujol (CN Mataró) tuvo que emplearse a fondo este viernes para conquistar su decimotercera Copa Nadal consecutiva, mientras que Laura Rodríguez (CN Barcelona) se impuso con autoridad para sumar su séptima victoria, en la 117.ª edición de la travesía de natación en aguas abiertas más antigua de España. La victoria de Pujol estuvo lejos de ser un paseo. El nadador catalán, que posee tanto el récord de triunfos como la mejor marca absoluta de la prueba, se ha quedado esta vez lejos del 1:48 que firmó el año pasado y que constituye el mejor registro histórico de la competición. En esta ocasión, ha necesitado 2:17 para hacerse con el triunfo. Muy cerca acabó Oliver Roch (CN Terrassa), que aspiraba a poner fin a la hegemonía de Pujol, vigente desde 2013, pero ha tenido que conformarse con la segunda posición, a tres segundos del vencedor , con un tiempo de 2:20. Eric Casals (CN Barcelona) ha completado el podio con 2:21. Con este nuevo triunfo, Pujol alcanza las trece victorias consecutivas y amplía su propio récord histórico, dejando atrás definitivamente al olímpico Dani Serra, que acumuló diez triunfos entre 1984 y 2013. En categoría femenina, en cambio, Laura Rodríguez no dio opción a sus rivales. La nadadora del CN Barcelona se ha impuesto con un tiempo de 2:22, aunque esta vez no pudo acercarse al récord que estableció el año pasado, cuando detuvo el cronómetro en 2:02 para firmar la mejor marca histórica de la prueba. La segunda clasificada fue sido Alba Maestro (CN Atlètic-Barceloneta), que cruzó la meta en 2:51, a casi treinta segundos de la vencedora. Su compañera de club Laia Canadell ha completado el podio con un registro de 2:56. Mucha presencia femenina Más allá de los resultados deportivos, la 117ª edición destacó por el crecimiento de la participación femenina. De los 414 nadadores participantes, 162 fueron mujeres, un 18,2 % más que en la edición anterior. Esta cifra convierte la convocatoria en la segunda con mayor presencia femenina de las últimas cinco ediciones y sitúa su representación por encima del 39 % del total. La serie popular ha vuelto a ser otro de los grandes atractivos de la jornada, con 277 inscritos, 25 más que en 2025, lo que supone un incremento cercano al 10 % y refuerza el carácter participativo de una cita que trasciende el ámbito de la competición. Entre los participantes populares sobresalió Jordi Casas, que a sus 85 años afrontó el reto de completar su 73.ª participación consecutiva y ampliar así su propio récord histórico de presencias en la Copa Nadal.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "El Confidencial",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "La Guardia Civil investiga la muerte de un hombre que cayó al mar en la zona del Faro de San Juan (Gozón)",
+   "enlace": "https://www.elconfidencial.com/espana/2026-12-25/cuerpo-mar-faro-san-juan-gozon-1tna-1tps_4494054/",
+   "publicada": "2026-12-25T15:45+00:00",
+   "vista": "2026-12-25T16:27+00:00",
+   "resumen": "Fue una patrulla de Salvamento Marítimo de Gijón la que localizó el cuerpo y lo trasladó, en helicóptero, hasta el Puerto de El Musel, en Gijón",
+   "texto": "La Guardia Civil investiga la muerte de un hombre que cayó al mar en la zona del Faro de San Juan (Gozón)\nFue una patrulla de Salvamento Marítimo de Gijón la que localizó el cuerpo y lo trasladó, en helicóptero, hasta el Puerto de El Musel, en Gijón\nLa Guardia Civil investiga el hallazgo de un cuerpo sin vida en el mar, en la zona del Faro San Juan, en Gozón. Según ha informado el Instituto Armado en nota de prensa, el 112 de Asturias comunicó a la Central Operativa de Servicios COS de la Guardia Civil el avistamiento de una persona flotando en el mar en la zona del Faro de San Juan en torno a las 11.44 horas.\nEn ese momento se movilizó al Grupo de Rescate y Bomberos de Avilés y a Salvamento Marítimo. La Guardia Civil trasladó a dos patrullas de Seguridad Ciudadana. Fue una patrulla de Salvamento Marítimo de Gijón la que localizó el cuerpo y lo trasladó, en helicóptero, hasta el Puerto de El Musel, en Gijón.\nAl lugar se trasladó personal del Equipo de Policía Judicial de la Guardia Civil de Avilés y a las 12.40 horas, los servicios médicos del Musel confirmaron el fallecimiento por ahogamiento de un varón. La Guardia Civil está realizando las gestiones para conocer la identidad del fallecido, que no portaba ninguna documentación, y se ha hecho cargo de la investigación y la instrucción de diligencias.\nLa Guardia Civil investiga el hallazgo de un cuerpo sin vida en el mar, en la zona del Faro San Juan, en Gozón. Según ha informado el Instituto Armado en nota de prensa, el 112 de Asturias comunicó a la Central Operativa de Servicios COS de la Guardia Civil el avistamiento de una persona flotando en el mar en la zona del Faro de San Juan en torno a las 11.44 horas.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "The Objective",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Iberia sufre un ciberataque que compromete datos personales de sus clientes",
+   "enlace": "https://theobjective.com/economia/2026-12-25/iberia-ciberataque-datos-personales-clientes/",
+   "publicada": "2026-12-25T15:50+00:00",
+   "vista": "2026-12-25T16:27+00:00",
+   "resumen": "La compañía aérea Iberia ha informado a sus clientes de un incidente de seguridad relacionado con un acceso no autorizado a su sistema de gestión de […]",
+   "texto": "La compañía aérea Iberia ha informado a sus clientes de un incidente de seguridad relacionado con un acceso no autorizado a su sistema de gestión de equipaje extraviado , comprometiendo la confidencialidad de ciertos datos. Fuentes de la compañía han confirmado este viernes a EFE de que el incidente de seguridad « no ha sido masivo » y que el número de clientes afectados ha sido « muy limitado ». En concreto, se habrían filtrado datos personales de sus clientes, como nombre y apellidos, correo electrónico, teléfono, identificador de pasajero, número de billete, datos de origen y destino del vuelo, dirección de entrega de equipaje y etiquetas de equipaje. «Con la información disponible en este momento, les podemos confirmar que en ningún caso se han visto comprometidos sus datos de acceso a las cuentas de Iberia ni sus contraseñas ni la información de sus tarjetas bancarias », añade la comunicación remitida a sus clientes. Empresarios denuncian tarifas «desorbitadas» de Iberia entre Andalucía y Madrid THE OBJECTIVE Iberia ha activado su protocolo y procedimientos de seguridad y ha adoptado «todas las medidas técnicas y organizativas necesarias para contenerlo, mitigar sus efectos y evitar que se repita en el futuro». Entre otras cosas, vigilará el entorno digital de Iberia , y en paralelo, reforzará el control de accesos y las medidas de seguridad de los sistemas de equipaje extraviado para garantizar la protección de sus clientes y de su información. También monitorizará sus sistemas para detectar actividades sospechosas , además de haber notificado el incidente a la autoridad de protección de datos competente, en cumplimiento de la normativa vigente . Iberia advierte a sus clientes de que podrían llegar a sufrir algún inconveniente, como ser víctimas de campañas de engaño (phishing) o de envío masivo de correos (spamming) , entre otros perjuicios. Debate interno en Iberia ante la exigencia de Elon Musk de dar wifi gratis en los aviones Marcos Sierra Por ello, recomienda a sus clientes que guarden especial cuidado y presten atención a posibles comunicaciones sospechosas que pudieran recibir y que verifiquen cuidadosamente el remitente y la autenticidad de cualquier comunicación que afirme proceder de Iberia .",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "SIC Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Velocista sul-africano Clarence Munyai morre aos 28 anos",
+   "enlace": "https://sicnoticias.pt/desporto/modalidades/2026-12-25-velocista-sul-africano-clarence-munyai-morre-aos-28-anos-3a3b33ab",
+   "publicada": "2026-12-25T16:18+00:00",
+   "vista": "2026-12-25T16:27+00:00",
+   "resumen": "“Estamos de luto e profundamente devastados”, anunciou a família do velocista . Clarence Munyai representou a África do Sul nos Jogos Olímpicos de 2016 e 2020.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: HTTP Forbidden for url: https://sicnoticias.pt/desporto/modalidades/2026-12-25-velocista-sul-africano-clarence-munyai-morre-aos-28-a"
+  },
+  {
+   "fuente": "SIC Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Jovem desaparecido no mar da Póvoa de Varzim",
+   "enlace": "https://sicnoticias.pt/pais/2026-12-25-jovem-desaparecido-no-mar-da-povoa-de-varzim-bb860668",
+   "publicada": "2026-12-25T15:45+00:00",
+   "vista": "2026-12-25T16:27+00:00",
+   "resumen": "A lerta dava conta de dois jovens que estariam \"em dificuldades\" no mar, sendo que um já foi resgatado e transportado para uma unidade hospital.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: HTTP Forbidden for url: https://sicnoticias.pt/pais/2026-12-25-jovem-desaparecido-no-mar-da-povoa-de-varzim-bb860668"
+  },
+  {
+   "fuente": "SIC Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Rússia e Ucrânia trocam acusações de violações do cessar-fogo",
+   "enlace": "https://sicnoticias.pt/especiais/guerra-russia-ucrania/2026-12-25-video-russia-e-ucrania-trocam-acusacoes-de-violacoes-do-cessar-fogo-ce8ea2f2",
+   "publicada": "2026-12-25T09:20+00:00",
+   "vista": "2026-12-25T16:27+00:00",
+   "resumen": "Moscovo contabiliza 3.210 violações ucranianas nas primeiras 24 horas. Kiev também denuncia ataques russos, incluindo um em Zaporíjia que fez pelo menos quatro feridos.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: HTTP Forbidden for url: https://sicnoticias.pt/especiais/guerra-russia-ucrania/2026-12-25-video-russia-e-ucrania-trocam-acusacoes-de"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Trump está a contribuir para o fim da guerra \"da forma que nós não gostaríamos, ajundando Putin a saturar a Ucrânia\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/trump-esta-a-contribuir-para-o-fim-da-guerra-da-forma-que-nos-nao-gostariamos-ajundando-putin-a-saturar-a-ucrania/6b2e8d090cf294b9345ef25c",
+   "publicada": "2026-12-25T16:19+00:00",
+   "vista": "2026-12-25T16:27+00:00",
+   "resumen": "&lt;p&gt;A analista de assuntos internacionais Diana Soller faz o balan&#xe7;o da primeira tr&#xe9;gua festiva entre R&#xfa;ssia e Ucr&#xe2;nia.&lt;/p&gt;",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Polícia marítima realiza buscas por jovem desaparecido em praia na Póvoa de Varzim",
+   "enlace": "https://cnnportugal.iol.pt/povoa-de-varzim/jovem-desaparecido/policia-maritima-realiza-buscas-por-jovem-desaparecido-em-praia-na-povoa-de-varzim/20261225/6b2e93890cf294b9345ef264",
+   "publicada": "2026-12-25T16:02+00:00",
+   "vista": "2026-12-25T16:27+00:00",
+   "resumen": "Dois jovens estariam &quot;em dificuldades&quot; no mar, tendo um sido resgatado e transportado para uma unidade hospitalar",
+   "texto": "Dois jovens estariam \"em dificuldades\" no mar, tendo um sido resgatado e transportado para uma unidade hospitalar\nA polícia marítima está a efetuar buscas para encontrar um jovem que terá entrado em dificuldades no mar numa praia da Póvoa de Varzim, disse à Lusa fonte da Proteção Civil.\nDe acordo com a mesma fonte, o alerta dava conta de dois jovens que estariam \"em dificuldades\" no mar, sendo que um já foi resgatado e transportado para uma unidade hospitalar.\nO alerta foi dado pelas 13:56 e a polícia marítima tomou conta da ocorrência.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Balanço do ano. Megainvestimento na Defesa começou a ganhar forma com novos caças no horizonte",
+   "enlace": "https://cnnportugal.iol.pt/defesa/defesa-portugal/balanco-do-ano-megainvestimento-na-defesa-comecou-a-ganhar-forma-com-novos-cacas-no-horizonte/20261225/6b16777f0cf29f111c0f5fec",
+   "publicada": "2026-12-25T16:00+00:00",
+   "vista": "2026-12-25T16:27+00:00",
+   "resumen": "O maior investimento das &#xfa;ltimas d&#xe9;cadas em Defesa Nacional no pa&#xed;s come&#xe7;ou a ganhar forma este ano, com an&#xfa;ncios sobre a aquisi&#xe7;&#xe3;o de fragatas e produ&#xe7;&#xe3;o de sat&#xe9;lites e muni&#xe7;&#xf5;es, mantendo-se a expectativa sobre a substitui&#xe7;&#xe3;o dos ca&#xe7;as F-16",
+   "texto": "O maior investimento das últimas décadas em Defesa Nacional no país começou a ganhar forma este ano, com anúncios sobre a aquisição de fragatas e produção de satélites e munições, mantendo-se a expectativa sobre a substituição dos caças F-16\nHá um ano, o ministro da Defesa Nacional, Nuno Melo, começava a desvendar as primeiras pistas sobre que equipamentos estariam incluídos nos empréstimos europeus do Instrumento de Ação para a Segurança da Europa (SAFE): fragatas, blindados, munições, satélites e drones.\nO plano português de 5,8 mil milhões de euros, a executar até 2030, reservou a fatia mais significativa para a Marinha, com a aquisição de três fragatas de nova geração à italiana Fincantieri, por 3,9 mil milhões de euros.\nO negócio esteve envolto em polémica durante o verão depois de ter sido noticiado um alegado afastamento da NTGroup, que participaria como empresa intermediária, algo negado pelo Ministério da Defesa, que frisou que o SAFE assenta no relacionamento entre países.\nContudo, o caso serviu para que a oposição, nomeadamente Chega e PS, levantasse dúvidas sobre a condução do programa, exigindo maior transparência. Nuno Melo rejeitou sempre acusações de opacidade, apontando que o executivo criou duas comissões, uma de acompanhamento e outra de auditoria.\n\"Não quero passar os meus próximos 30 anos em comissões de inquérito\", afirmou o ministro, no parlamento.\nAlém das fragatas, no âmbito do SAFE, está prevista a aquisição a Espanha de 75 viaturas táticas para a Marinha, com entregas entre 2027 e 2029, e de 72 veículos blindados Boxer à Alemanha, para o Exército, negócio que inclui também a capacidade de produção e manutenção dos veículos em território nacional.\nCom a Bélgica, a parceria passa pela construção de uma fábrica de munições de pequeno calibre em Portugal, que deverá estar operacional em 2029 e na qual o Estado português terá uma posição minoritária, recuperando uma capacidade perdida há mais de 20 anos.\nNo âmbito espacial, a nova fábrica de satélites, em Alverca, financiada pelo PRR, vai ser inaugurada ainda este ano e começar a produzir unidades previstas no SAFE numa parceria com a Finlândia, com potencial de exportação.\nEm paralelo, até ao final do ano está prevista a revisão da Lei de Programação Militar (LPM), que vai incluir mais um submarino para a Marinha.\nApesar de o processo oficial ainda não ter arrancado, houve um investimento que esteve sempre presente nos debates da Defesa em 2026: a substituição dos caças F-16 da Força Aérea, disputada entre os norte-americanos da Lockheed Martin (F-35), os suecos da Saab (Gripen E), o consórcio europeu que inclui a Airbus (Eurofighter Typhoon) e os franceses da Dassault Aviation (Rafale).\nA corrida comercial intensificou-se, com as empresas a posicionarem-se, e a pressão diplomática também. Em outubro, durante uma visita a Lisboa, o chefe da diplomacia dos Estados Unidos, Marco Rubio, promoveu diretamente o F-35, afirmando que o seu país pretende uma \"oportunidade justa\" para apresentar uma proposta competitiva.\nO Presidente da República e Comandante Supremo das Forças Armadas, António José Seguro, tem defendido que a União Europeia deve reforçar a sua autonomia em matéria de Defesa, e no dia da visita de Rubio sugeriu uma concertação europeia sobre as escolhas de equipamentos, nomeadamente sobre modelos de aviões.\nMesmo sendo conhecido que a preferência da Força Aérea recai nos F-35, Nuno Melo tem insistido que o processo ainda não está aberto, remetendo uma das decisões mais importantes e politicamente sensíveis para depois da discussão da LPM.\nResta saber se o número de efetivos acompanhará a chegada dos novos meios. O tema do recrutamento também marcou o ano, com PSD e CDS-PP a proporem um programa de voluntariado cívico-militar que permitia, entre outros incentivos, a oferta da carta de condução a jovens.\nNuno Melo tem insistido que o Governo já conseguiu inverter o ciclo de queda de militares nas fileiras, mas a leitura não é unânime: no final do ano, o Grupo de Reflexão Estratégica Independente (GREI), que reúne vários ex-chefes militares, alertou para um \"panorama sombrio e preocupante\" de falta de efetivos.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Mensagem de Leão XIV trouxe uma \"novidade em relação a outros papas\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/mensagem-de-leao-xiv-trouxe-uma-novidade-em-relacao-a-outros-papas/6b2e891a0cf2c0fc744bb03f",
+   "publicada": "2026-12-25T15:57+00:00",
+   "vista": "2026-12-25T16:27+00:00",
+   "resumen": "&lt;p&gt;Rui Saraiva, comentador de assuntos religiosos, analisa a mensagem de Natal do Papa Le&#xe3;o XIV.&lt;/p&gt;",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"Na linha da frente, há tropas que estão separadas por meia dúzia de quilómetros. É onde é mais difícil criar um cessar-fogo\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/na-linha-da-frente-ha-tropas-que-estao-separadas-por-meia-duzia-de-quilometros-e-onde-e-mais-dificil-criar-um-cessar-fogo/6b2e8a140cf2c0fc744bb040",
+   "publicada": "2026-12-25T15:51+00:00",
+   "vista": "2026-12-25T16:27+00:00",
+   "resumen": "&lt;p&gt;Miguel Baumgartner, analista de assuntos internacionais, faz a leitura das recentes viola&#xe7;&#xf5;es do cessar-fogo de Natal entre R&#xfa;ssia e Ucr&#xe2;nia.&lt;/p&gt;",
+   "texto": "\"Na linha da frente, há tropas que estão separadas por meia dúzia de quilómetros. É onde é mais difícil criar um cessar-fogo\"\n\t                Há 32 min\n\t            \nMiguel Baumgartner, analista de assuntos internacionais, faz a leitura das recentes violações do cessar-fogo de Natal entre Rússia e Ucrânia.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Pelo menos 19 mortos por esmagamento em evento de Natal na Nigéria",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3104999/pelo-menos-19-mortos-por-esmagamento-em-evento-solidario-de-natal-na-nigeria#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-25T16:15+00:00",
+   "vista": "2026-12-25T16:27+00:00",
+   "resumen": "",
+   "texto": "Pelo menos 19 pessoas morreram hoje no sul da Nigéria, na sequência de um esmagamento ocorrido quando uma multidão se juntou para recolher alimentos e outros bens numa ação de solidariedade de Natal, informou a polícia. Outras 12 pessoas ficaram feridas no evento organizado por um senador nas instalações do 'City Boy Movement', em Calabar, a capital do estado de Cross River, disse à Associated Press o porta-voz da polícia, Sunday Eitokpah. O 'City Boy Movement' é um movimento de jovens que defende a reeleição do Presidente Bola Tinubu nas eleições de janeiro. Não se sabe, para já, o que causou o esmagamento. O porta-voz da polícia referiu que familiares se deslocaram ao hospital para identificar as vítimas. A secção nigeriana da Amnistia Internacional afirmou que a tragédia constitui um \"lembrete arrepiante de como a atual crise económica agravou a insegurança alimentar entre aqueles que vivem na pobreza\". Um porta-voz do 'City Boy Movement' declarou que, embora as instalações do grupo tenham sido utilizadas para o evento, este não foi organizado pela organização. Leia Também: Pelo menos 17 mortos após ataque atribuído ao Boko Haram no Chade",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Carlos III pede que não se deixe a IA ofuscar \"a luz da humanidade\"",
+   "enlace": "https://www.noticiasaominuto.com/fama/3104998/rei-carlos-iii-pede-que-nao-se-deixe-a-ia-ofuscar-humanidade#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-25T16:10+00:00",
+   "vista": "2026-12-25T16:27+00:00",
+   "resumen": "",
+   "texto": "O rei de Inglaterra apelou hoje a que não se deixe que os avanços tecnológicos \"ofusquem\" a humanidade, numa mensagem de Natal em que abordou as mudanças provocadas pela inteligência artificial (IA) e as preocupações que suscitam. \"As novas tecnologias estão a desenvolver-se a um ritmo cada vez mais acelerado e têm o poder de revolucionar o mundo\", com \"um poder quase ilimitado, capaz de fazer imenso bem, mas também muito mal\", sublinhou o rei Carlos III, sem referir explicitamente a inteligência artificial. Numa mensagem pré-gravada, citada pela agência de notícias AFP, o monarca considerou que \"à medida que o brilho branco da tecnologia resplandece cada vez com mais intensidade, não se deve permitir que ele ofusque a chama mais brilhante de todas: a luz da humanidade que há em nós\". Na mensagem com mais de seis minutos, Carlos III elogiou igualmente as qualidades humanas que, para si, \"não podem ser inscritas num código informático nem gravadas em 'chips' eletrónicos\": como \"a força fundamental da compaixão e da generosidade, ensinada por todas as grandes religiões\" ou \"o desejo de ajudar aqueles que precisam\". O líder da monarquia mais famosa do mundo tem demonstrado, nos últimos meses, que acompanha de perto os desenvolvimentos da inteligência artificial. Em setembro, reuniu figuras de destaque do setor na sua propriedade escocesa de Dumfries House, para pedir que estas tecnologias permaneçam \"ao serviço da humanidade\". Esta reunião resultou, no início de dezembro, em 10 princípios destinados a enquadrar melhor a IA. Feitos em colaboração com a OpenAI, a Google, a DeepMind e a Nvidia, constituem um quadro não vinculativo que pretende promover uma IA \"centrada no ser humano\". Após uma série de alertas de especialistas sobre o risco \"existencial\" que a IA poderia representar para a humanidade, o primeiro-ministro britânico Andy Burnham comprometeu-se a tornar a segurança da inteligência artificial uma \"prioridade urgente\" da sua presidência do G20 em 2027. A mensagem do rei, gravada pela primeira vez a partir da sua residência privada em Highgrove, a 160 quilómetros de Londres, e transmitida pelos principais canais de televisão britânicos, é acompanhada por imagens de membros ativos da família real em eventos oficiais. Vídeo: Os primeiros registos de Natal na casa de Harry e Meghan Markle Meghan Markle e o príncipe Harry partilharam um vídeo de Natal na página da marca As Ever, mostrando a decoração da casa no Reino Unido e momentos de brincadeira com a filha Lilibet. A publicação destaca a vida familiar dos duques após o regresso ao país em agosto. Notícias ao Minuto | 15:00 - 24/12/2026",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Em nove anos, as exportações alimentares portuguesas aumentaram 86%",
+   "enlace": "https://www.noticiasaominuto.com/economia/3104261/em-nove-anos-as-exportacoes-alimentares-portuguesas-aumentaram-86#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-25T16:04+00:00",
+   "vista": "2026-12-25T16:27+00:00",
+   "resumen": "",
+   "texto": "As exportações alimentares portuguesas atingiram os 11,07 mil milhões de dólares em 2025, traduzindo-se num crescimento nominal anual de 6,15% face ao ano anterior. A novidade foi revelada pelo Observatório Internacional do Comércio Alimentar, promovido pela Fiere di Parma e pela TUTTOFOOD, dando conta de que \"entre 2016 e 2025, o valor das exportações aumentou 85,83%, superando significativamente o crescimento de aproximadamente 59% registado na Europa a nível mundial\". \"A análise comparativa entre países evidencia também o forte desempenho das exportações portuguesas no setor alimentar europeu. Embora o valor absoluto das exportações nacionais continue a ser inferior ao de países como a Alemanha, Espanha, Itália ou Polónia, Portugal registou um crescimento de 85,8% entre 2016 e 2025, bastante acima das médias europeia e mundial, posicionando-se entre os países analisados com maior crescimento das exportações\", refere o relatório. Acrescenta ainda que \"os produtos alimentares representam 12,37% do total das exportações portuguesas em 2025. As gorduras e os óleos constituem a principal categoria (15,21%), seguindo-se as bebidas, bebidas espirituosas e vinagres (14,11%), os frutos e as fruta de casa rija (12,37%) e o peixe e produtos do mar (10,96%)\". Nesta linha, explica o relatório que \"a categoria dos frutos e das frutas de casca rija registou um crescimento particularmente expressivo, com as exportações a aumentarem 150,80% entre 2016 e 2025 e 24,05% no último ano\". Por sua vez, \"as gorduras e os óleos mais do que duplicaram ao longo da década (+153,93%), enquanto as bebidas e bebidas espirituosas e o peixe e os produtos do mar cresceram 40,28% e 47,60%, respetivamente\". \"Entre todas as categorias, o cacau e as preparações à base de cacau registaram o maior crescimento a longo prazo, com as exportações a aumentarem 620,33%\", salienta ainda. Quais são os principais destinos das exportações portuguesas? Segundo o mesmo relatório, \"Espanha mantém-se como o principal destino das exportações alimentares portuguesas, absorvendo 41,30% do total. França ocupa a segunda posição (9,29%), seguida do Brasil (5,96%)\". \"A Europa continua a dominar a distribuição geográfica das exportações, com oito países europeus entre os dez principais mercados de Portugal. O Brasil e os Estados Unidos são os únicos destinos não europeus a integrar este top 10\", pode ler-se. Para o CEO da Fiere di Parma, Antonio Cellie, \"o estudo demonstra como as exportações alimentares estão a evoluir de forma distinta consoante os países, as categorias de produtos e os mercados de destino\". \"Para as empresas que planeiam a sua expansão internacional, estas diferenças constituem um contexto relevante para definir onde concentrar os seus esforços comerciais\", afirmou, citado em nota de imprensa. Leia Também: Governo angolano aprova aumento de 10% na função pública a partir de 2027",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"Luto não tira férias no Natal\". Como lidar com a perda nesta quadra",
+   "enlace": "https://www.noticiasaominuto.com/lifestyle/3101865/luto-nao-tira-ferias-no-natal-como-lidar-com-a-perda-nesta-quadra#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-25T16:00+00:00",
+   "vista": "2026-12-25T16:27+00:00",
+   "resumen": "",
+   "texto": "A quadra natalícia nem sempre é motivo de festa e alegria. O Natal é um momento de celebração em família, mas também uma altura em que se recordam os momentos com quem, infelizmente, já não se pode voltar a estar à mesa. Como conseguir lidar com o luto nesta altura? Diogo Coelho é hipnoterapeuta especializado em ansiedade, depressão e pânico e revelou algumas formas de conseguir lidar com o luto e com a perda de um ente querido nesta altura do ano. O luto durante a época natalícia Acaba por ser uma época emotiva e por lembrar-se de momentos felizes passados. “ Costumo dizer que o luto não tira férias no Natal. Pelo contrário, as festas são feitas de rituais, e cada ritual lembra quem já não está ”, começou por dizer Diogo Coelho. “A ceia, a troca de prendas, a fotografia de família, tudo o que era partilhado passa a sublinhar a ausência. Sentir esta ausência não significa fraqueza, nem há a intenção de estragar a festa a alguém, é simplesmente o amor a continuar a procurar a pessoa”, explica. Negação, raiva, negociação interior e tristeza são algumas das fases do luto pelas quais se passa. Pode tudo voltar nesta altura do ano e é importante conseguir lidar da melhor forma. Por vezes, pode sentir-se culpado por não estar a conseguir estar feliz ao mesmo tempo que os outros à sua volta continuam felizes. Existe por vezes também alguma pressão na família para estar bem, algo que pode também levar a esse sentimento de culpa. “ A essa culpa, junta-se muitas vezes a de não ter ajudado o suficiente, a de uma promessa que ficou por cumprir, a de tudo o que ficou por dizer. Muita gente diz-me nas consultas: ‘não quero estragar o Natal aos outros’ ”, comenta o hipnoterapeuta. Leia Também: Morte de Judite de Sousa. O luto de quem tem a missão de informar Esta forma de agir pode fazer com que esteja a esconder aquilo que sente. “Engole a tristeza, sorri para a fotografia e chora depois na cama, sozinha. Esse esforço de esconder o que se sente é, muitas vezes, o que mais cansa.” Natal: Como lidar com o luto O especialista deixa ainda alguns gestos que pode colocar em prática para atravessar esta quadra e ajudá-lo a lidar com o luto. Uma delas consiste em dar um lugar à ausência. “ Em vez de fingir que a cadeira não está vazia, nomeá-la: acender uma vela, pôr uma fotografia, brindar ‘a quem nos faz falta’, contar uma história boa de quem partiu. Recordar os melhores tempos e agradecer o que foi vivido faz crescer o amor e alivia a saudade. O que se nomeia pesa menos do que o que se esconde.” Por outro lado, pode simplificar e respeitar os próprios limites. “Não tem de ser o Natal de sempre. Menos pratos, menos visitas, menos horas. Adaptar a festa ao que se consegue dar este ano não é falhar a tradição, é cuidar de quem ficou. Ter um plano simples, uma volta ao quarteirão, um telefonema combinado, a possibilidade de sair mais cedo, devolve a sensação de controlo que o luto tira.” Deve também permitir que a alegria e a tristeza possam existir em simultâneo, diz o especialista. “ É possível rir de uma história antiga e chorar dez minutos depois. Alegria e tristeza podem sentar-se à mesma mesa; nenhuma anula a outra. Voltar a rir não é trair quem partiu, e continuar a viver não é esquecer. ” Escrever, em especial o que ficou por dizer, é mais uma forma de lidar. “Uma carta que não se envia, só para pôr em palavras a gratidão, o pedido de desculpa, a promessa que ficou por cumprir ou simplesmente a saudade. Quem não gostaria de dizer tudo o que ficou por dizer? Escrever ajuda a fechar, por dentro, conversas que ficaram a meio.” Por fim, pode pedir companhia, mas não conselhos. “Dizer a alguém de confiança ‘não precisas de dizer nada, fica só aqui comigo um bocado’ costuma ajudar mais do que qualquer frase de consolo.” Diogo Coelho deixa ainda uma mensagem para quem convive com alguém que esteja a passar por um processo de luto mais doloroso nesta altura do ano. “ Quem acompanha alguém em luto, também tem um papel importante. Não tente resolver a tristeza da pessoa, nem apressar o que ela sente. Evite o ‘já passou tempo suficiente’. Pergunte pela pessoa que morreu, diga o nome dela. Quem perdeu alguém tem muitas vezes medo de que o mundo a esqueça. Ouvir o nome, dito em voz alta, com carinho, é um presente.” Precisa de ajuda? Precisa de falar com alguém? Está a viver uma situação de sofrimento emocional, violência física ou psicológica? Ou conhece alguém que possa estar em perigo? Reunimos aqui todos os contactos de apoio, gratuitos e confidenciais, para pedir ajuda ou orientar quem precisa Luto por um filho. \"O mais terrível e inimaginável dos acontecimentos\" Como lidar com a perda de um filho? O luto é um processo muito pessoal, mas quando se junta a figura de um filho tudo pode mudar. A Ordem dos Psicólogos refere mesmo que é “o mais terrível e inimaginável dos acontecimentos.” O recente caso de Judite Sousa deixa o alerta para a situação em que o luto pode tornar-se uma doença psicológica. Adriano Guerreiro | 08:18 - 18/12/2026",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"Estávamos preocupadas que fosse o Natal mais triste. Foi super giro\"",
+   "enlace": "https://www.noticiasaominuto.com/fama/3101258/estavamos-preocupadas-que-fosse-o-natal-mais-triste-foi-super-giro#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-25T16:00+00:00",
+   "vista": "2026-12-25T16:27+00:00",
+   "resumen": "",
+   "texto": "A família \"ganhou uma dimensão ainda maior na vida\" de Olívia Ortiz sobretudo depois da morte da mãe, em 2019. Em conversa com o Notícias ao Minuto na apresentação do novo portátil ASUS Zenbook 14, no passado mês de outubro, em Oeiras, a criadora de conteúdos digitais falou abertamente sobre esta quadra festiva, que este ano é vivida de uma forma especial porque a irmã está prestes a ser mãe. \"Ligo muito à família, mas, obviamente, pelo meu quadro familiar, a família ganhou uma dimensão ainda maior na minha vida. Sem a minha mãe, sem pai... A minha irmã acaba por ser mais do que uma irmã. É a pessoa mais importante da minha vida neste momento. É o meu porto de abrigo, o meu pilar. E acho que sou o dela\" , partilhou. \"Temos uma relação muito unida, sobretudo depois da partida da minha mãe. E está grávida agora. Está no término da gestação\", acrescentou na altura, explicando que o Natal ou será celebrado com \"um presente para todos\", se o bebé nascer antes, ou irão ficar na \"ansiedade\" para o grande dia. Questionada sobre tradições que cumpram no que diz respeito à gastronomia, detalhou: \"Nós somos das beiras, a minha mãe era de Mata de Lobos, Figueira Castelo Rodrigo, portanto temos muita comida de tacho. O bacalhau tem de ter presença na mesa, bacalhau com todos. A minha irmã ia dizer-te que odeia, porque se ela tiver alternativa, [prefere].\" \"Temos o arroz de polvo, polvo frito para acompanhar, que é mais pensado para a minha irmã. E no dia a seguir temos o cabrito, carne estufada, e no fim o farrapo velho, que é a melhor parte do Natal para mim. Quando estás cansada de comer, enroscada no sofá com manta, com as salamandras/lareira acesa, os pijamas polares, grandes… Até temos pijamas iguais.\" Ainda em conversa com o Notícias ao Minuto, Olívia Ortiz falou também de um Natal que \"guarda com grande carinho\". \"Um dos Natais que mais me marcou foi quando passei sozinha com a minha irmã. As duas estávamos preocupadas que fosse o Natal mais triste e não queríamos estar em casa sozinhas\" , lembrou, contando que decidiram fazer um cruzeiro na altura do Natal. \" Acabou por ser das experiências mais ricas. Nunca tínhamos viajado muito antes e estivemos oito dias juntas no cruzeiro com programação cheia, passámos por várias cidades, tínhamos os espetáculos de Natal, teatro… Foi super giro. Acho que é, se calhar, um dos que guardo com mais carinho\" , rematou. Leia Também: \"Integro a IA em tudo no dia a dia, seja âmbito pessoal ou profissional\"",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Incêndio em habitação de madeira faz 2 desalojados no concelho de Almada",
+   "enlace": "https://www.noticiasaominuto.com/pais/3104997/incendio-em-habitacao-de-madeira-faz-dois-desalojados-no-concelho-de-almada#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-25T15:58+00:00",
+   "vista": "2026-12-25T16:27+00:00",
+   "resumen": "",
+   "texto": "Duas pessoas ficaram hoje desalojadas na sequência de um incêndio que deflagrou na casa onde viviam na Charneca da Caparica, no concelho de Almada, distrito de Setúbal, informou fonte da Proteção Civil. A fonte do Comando Sub-regional de Emergência e Proteção Civil da Península de Setúbal indicou à agência Lusa que o fogo, para o qual foi dado alerta às 13:14, eclodiu numa casa situada na Estrada Pinhal d'el Rey, na Charneca da Caparica. Segundo a mesma fonte, os dois moradores da casa, cujo género e idades não soube precisar, ficaram desalojados, uma vez que a casa em madeira ficou sem condições de habitabilidade. As vítimas foram transportadas pelos bombeiros para as urgências do Hospital Garcia de Orta, em Almada, uma delas por inalação de fumo e a outra devido a um ataque de ansiedade, adiantou. A Proteção Civil realçou que o incêndio foi dado como dominado às 14:11 e que, por volta das 15:30, ainda decorriam trabalhos de rescaldo. As operações de socorro mobilizaram um total de 25 operacionais dos Bombeiros de Cacilhas e Seixal, do Instituto Nacional de Emergência Médica (INEM) e da GNR, apoiados por nove viaturas. A Polícia Judiciária também se deslocou ao local para investigar a origem do incêndio. Leia Também: Força Aérea divulga vídeo de Natal: \"Missão diferente e muito especial\"",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Clarence Munyai, velocista sul-africano, morre aos 28 anos",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3104996/clarence-munyai-velocista-sul-africano-morre-aos-28-anos#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-25T15:54+00:00",
+   "vista": "2026-12-25T16:27+00:00",
+   "resumen": "",
+   "texto": "O velocista sul-africano Clarence Munyai, que representou o seu país nos Jogos Olímpicos Rio2016 e Tóquio2020, morreu aos 28 anos, anunciou hoje a sua família, sem esclarecer as causas do óbito declarado na quinta-feira. \"Estamos de luto e profundamente devastados por esta perda. Clarence era um filho, irmão e membro da família muito amado. O seu falecimento deixou um enorme vazio nos nossos corações\", informaram os familiares, em comunicado, agradecendo a todos pelas mensagens de condolências. Munyai destacou-se em provas de velocidade e bateu o recorde da África do Sul nos 200 metros em 2018, com 19,69 segundos, quatro anos antes de conquistar a medalha de bronze na mesma distância nos Campeonatos Africanos. A federação sul-africana de atletismo (ASA) também lamentou a morte do velocista, integrante da estafeta nacional de 4x100 metros que, nos Mundiais Doha2019, estabeleceu o então recorde de África, com 37,65 segundos, marca que só seria batida nos Jogos Olímpicos Paris2024. \"Munyai será recordado como um dos talentos mais notáveis da velocidade na África do Sul. As suas exibições encheram o país de orgulho e colocaram-no entre os melhores atletas mundiais nos 200 metros\", referiu o organismo, lembrando os principais feitos da carreira do corredor olímpico. O presidente interino da ASA, Jean Verster, apresentou as condolências e descreveu Clarence Munyai como um \"talento excecional\", que representou a África do Sul com distinção e cujo falecimento deixa um \"vazio doloroso\". \"Partilhamos a dor da família neste momento extremamente difícil e desejamos-lhe força e conforto para enfrentar esta perda devastadora. Pedimos também que a privacidade da família seja respeitada, enquanto vivem o luto e tratam dos preparativos fúnebres. O seu contributo para a nossa modalidade não será esquecido\", enfatizou. Tiago Luís Pereira, bronze nos Mundiais indoor, reforça Barcelona Tiago Luís Pereira, medalha de bronze no triplo nos Mundiais de pista curta de 2024, foi hoje anunciado como reforço da equipa de atletismo do FC Barcelona. O atleta de 33 anos, que tem recorde pessoal de 17,11 metros, deixa o Sporting para integrar o clube catalão. Lusa | 19:07 - 24/12/2026",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"Bebé Natal\" do Alto Minho chama-se Vicente. \"Escolheu momento especial\"",
+   "enlace": "https://www.noticiasaominuto.com/pais/3104995/bebe-natal-do-alto-minho-chama-se-vicente-escolheu-momento-especial#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-25T15:49+00:00",
+   "vista": "2026-12-25T16:27+00:00",
+   "resumen": "",
+   "texto": "O primeiro bebé a nascer na Unidade Local de Saúde do Alto Minho (ULSAM) chama-se Vicente, tendo vindo ao mundo às 00h54 deste dia 25 de dezembro. “O Bebé Natal da ULSAM é o Vicente! O Vicente escolheu um momento muito especial para chegar ao mundo: nasceu às 00h54 deste dia 25 de dezembro, com 2300 gramas, por parto espontâneo”, assinalou a instituição de saúde, numa publicação divulgada esta sexta-feira na rede social Facebook. De acordo com a mesma nota, “o parto correu bem e mãe e bebé estão bem”. Vicente é filho de Liliana e Nuno Valentim e é natural de Foutoura, em Valença. “A ULSAM dá as boas-vindas ao Vicente e deseja-lhe uma vida muito feliz, cheia de amor e de momentos especiais. Parabéns aos papás!”, rematou. Leia Também: Camila foi a primeira bebé a nascer no dia de Natal na ULS Braga",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Jovem desaparecido no mar em praia na Póvoa de Varzim. Buscas decorrem",
+   "enlace": "https://www.noticiasaominuto.com/pais/3104992/jovem-desaparecido-no-mar-em-praia-na-povoa-de-varzim-buscas-decorrem#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-25T15:38+00:00",
+   "vista": "2026-12-25T16:27+00:00",
+   "resumen": "",
+   "texto": "A polícia marítima está a efetuar buscas para encontrar um jovem que terá entrado em dificuldades no mar numa praia da Póvoa de Varzim, disse hoje à Lusa fonte da Proteção Civil. De acordo com a mesma fonte, o alerta dava conta de dois jovens que estariam \"em dificuldades\" no mar, sendo que um já foi resgatado e transportado para uma unidade hospital. O alerta foi dado pelas 13:56 e a polícia marítima tomou conta da ocorrência. Leia Também: Idosa desaparecida na Trofa encontrada caída em zona de vegetação",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Tesla entrega 1.º Cybercab sem volante nem pedais a cliente particular",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3104645/tesla-entrega-primeiro-cybercab-sem-volante-nem-pedais-a-cliente-particular#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-25T15:38+00:00",
+   "vista": "2026-12-25T16:27+00:00",
+   "resumen": "",
+   "texto": "A fabricante automóvel norte-americana Tesla entregou na quarta-feira o seu primeiro Cybercab, automóvel elétrico de condução autónoma, sem volante nem pedais, a um cliente particular nos Estados Unidos. O CEO da Tesla, Elon Musk, confirmou a entrega através da rede social X e afirmou que o veículo se deslocou de forma autónoma até à residência do seu comprador, Matt Holm, agente imobiliário e presidente do clube de proprietários da Tesla em Austin, no Texas. O Cybercab, um veículo de dois lugares concebido exclusivamente para a condução autónoma, tem um preço de 29.990 dólares (28 mil euros), antes de impostos. A este valor acresce uma assinatura mensal obrigatória de 299 dólares (280 euros) para a utilização do sistema de condução, sem a qual o veículo não pode circular. Por enquanto, a sua circulação está restrita a áreas geográficas onde a Tesla opera o seu serviço de \"robotáxis\", que incluem várias cidades no Texas e na Florida. Além disso, as condições de venda impedem, atualmente, os particulares de utilizarem o veículo para fins comerciais. A Administração Nacional de Segurança do Tráfego Rodoviário dos Estados Unidos (NHTSA, na sigla em inglês) abriu, em setembro, uma investigação para determinar como é que a Tesla certificou que o Cybercab cumpre as normas federais de segurança, apesar de não possuir elementos obrigatórios como o pedal do travão, o volante e os espelhos. A Tesla começou a incorporar o Cybercab na sua frota de \"robotáxis\" em setembro e, em novembro, abriu as encomendas a um grupo restrito de clientes. No início de dezembro, Musk avançou que a Tesla iria entregar algumas unidades antes do final do ano e alargar a comercialização em 2027, embora a empresa preveja destinar a grande maioria dos veículos à sua própria frota. Em junho de 2025, a Tesla anunciou a entrega autónoma de um Model Y, partindo da sua fábrica no Texas até à residência de um cliente, uma iniciativa que, desde então, não se generalizou. Teslas viram power bank sobre rodas: Powershare chega a Portugal Os Tesla Model 3 e Model Y passam a poder alimentar dispositivos eletrónicos externos com a sua própria energia. A função bidirecional do fabricante americano, Powershare, chegou agora a Portugal. Bernardo Matias | 18:00 - 23/12/2026",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Camila foi a primeira bebé a nascer no dia de Natal na ULS Braga",
+   "enlace": "https://www.noticiasaominuto.com/pais/3104991/camila-foi-a-primeira-bebe-a-nascer-no-dia-de-natal-na-uls-braga#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-25T15:33+00:00",
+   "vista": "2026-12-25T16:27+00:00",
+   "resumen": "",
+   "texto": "A primeira bebé a nascer na Unidade Local de Saúde de Braga (ULS Braga), esta sexta-feira, dia 25 de dezembro, chama-se Camila e veio ao mundo de madrugada. Camila da Silva Azevedo, que nasceu de parto normal às 3h32 de hoje, esteve 39 semanas e 4 dias na barriga da mãe, Liliana da Silva Macedo, de 27 anos. As informações foram disponibilizadas pela instituição de saúde, que assinalou que a 'bebé do Natal' pesava 3,380g e tinha 49,2 centímetros. A recém-nascida é a primeira filha de Liliana e de Rúben Filipe Gomes Azevedo, de 28 anos. O casal é de Carapeços, em Barcelos. Leia Também: \"Natal inesquecível\". Bebé nasce em ambulância dos bombeiros de Cacilhas",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Pai Natal foi ao treino do Real Madrid e prenda de Mbappé dá que falar",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3104985/pai-natal-foi-ao-treino-do-real-madrid-e-prenda-de-mbappe-da-que-falar#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-25T15:25+00:00",
+   "vista": "2026-12-25T16:27+00:00",
+   "resumen": "",
+   "texto": "Pai Natal foi ao treino do Real Madrid e prenda de Mbappé dá que falar\nA direção do Real Madrid teve um pequeno gesto com cada um dos jogadores, oferecendo prendas de Natal a cada um. A reação de Mbappé é a de uma criança pequena.\nPai Natal foi ao treino do Real Madrid e prenda de Mbappé dá que falar\nA direção do Real Madrid teve um pequeno gesto com cada um dos jogadores, oferecendo prendas de Natal a cada um. A reação de Mbappé é a de uma criança pequena.\nO Real Madrid partilhou na quinta-feira, através das suas redes sociais, as imagens de uma iniciativa natalícia para com o plantel liderado por José Mourinho.\nA direção dos merengues teve um pequeno gesto com cada um dos jogadores, oferecendo prendas de Natal a cada um.\nKylian Mbappé recebeu uma harmónica e a reação do avançado francês quase pareceu a de uma criança pequena que tinha acabado de receber o presente que mais queria.\nFernando Hierro mostra-se confiante que Mourinho conseguirá encontrar o equilíbrio certo para aliar a qualidade dos jogadores do Real Madrid ao espírito coletivo, comentando a gestão de Vinícius Júnior, que perdeu influência com o técnico português.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Rei Carlos III pede que não se deixe a IA ofuscar humanidade",
+   "enlace": "https://rr.pt/noticia/mundo/2026/12/25/rei-carlos-iii-pede-que-nao-se-deixe-a-ia-ofuscar-humanidade/498889/?utm_medium=rss",
+   "publicada": "2026-12-25T16:20+00:00",
+   "vista": "2026-12-25T16:27+00:00",
+   "resumen": "\"As novas tecnologias estão a desenvolver-se a um ritmo cada vez mais acelerado e têm o poder de revolucionar o mundo\", com \"um poder quase ilimitado, capaz de fazer imenso bem, mas também muito mal\", sublinhou o rei Carlos III, sem referir explicitamente a inteligência artificial.",
+   "texto": "Reino Unido\nRei Carlos III pede que não se deixe a IA ofuscar humanidade\n25 dez, 2026 - 16:20 • Lusa\n\"As novas tecnologias estão a desenvolver-se a um ritmo cada vez mais acelerado e têm o poder de revolucionar o mundo\", com \"um poder quase ilimitado, capaz de fazer imenso bem, mas também muito mal\", sublinhou o rei Carlos III, sem referir explicitamente a inteligência artificial.\nO rei de Inglaterra apelou esta sexta-feira a que não se deixe que os avanços tecnológicos \"ofusquem\" a humanidade, numa mensagem de Natal em que abordou as mudanças provocadas pela inteligência artificial (IA) e as preocupações que suscitam.\n\"As novas tecnologias estão a desenvolver-se a um ritmo cada vez mais acelerado e têm o poder de revolucionar o mundo\", com \"um poder quase ilimitado, capaz de fazer imenso bem, mas também muito mal\", sublinhou o rei Carlos III, sem referir explicitamente a inteligência artificial.\nNuma mensagem pré-gravada, citada pela agência de notícias AFP, o monarca considerou que \"à medida que o brilho branco da tecnologia resplandece cada vez com mais intensidade, não se deve permitir que ele ofusque a chama mais brilhante de todas: a luz da humanidade que há em nós\".\nNa mensagem com mais de seis minutos, Carlos III elogiou igualmente as qualidades humanas que, para si, \"não podem ser inscritas num código informático nem gravadas em \"chips\" eletrónicos\": como \"a força fundamental da compaixão e da generosidade, ensinada por todas as grandes religiões\" ou \"o desejo de ajudar aqueles que precisam\".\nO líder da monarquia mais famosa do mundo tem demonstrado, nos últimos meses, que acompanha de perto os desenvolvimentos da inteligência artificial.\nEm setembro, reuniu figuras de destaque do setor na sua propriedade escocesa de Dumfries House, para pedir que estas tecnologias permaneçam \"ao serviço da humanidade\".\nEsta reunião resultou, no início de dezembro, em 10 princípios destinados a enquadrar melhor a IA. Feitos em colaboração com a OpenAI, a Google, a DeepMind e a Nvidia, constituem um quadro não vinculativo que pretende promover uma IA \"centrada no ser humano\".\nApós uma série de alertas de especialistas sobre o risco \"existencial\" que a IA poderia representar para a humanidade, o primeiro-ministro britânico Andy Burnham comprometeu-se a tornar a segurança da inteligência artificial uma \"prioridade urgente\" da sua presidência do G20 em 2027.\nA mensagem do rei, gravada pela primeira vez a partir da sua residência privada em Highgrove, a 160 quilómetros de Londres, e transmitida pelos principais canais de televisão britânicos, é acompanhada por imagens de membros ativos da família real em eventos oficiais.\n- Noticiário das 16h\n- 25 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Incêndio em habitação de madeira faz dois desalojados no concelho de Almada",
+   "enlace": "https://rr.pt/noticia/pais/2026/12/25/incendio-em-habitacao-de-madeira-faz-dois-desalojados-no-concelho-de-almada/498887/?utm_medium=rss",
+   "publicada": "2026-12-25T16:03+00:00",
+   "vista": "2026-12-25T16:27+00:00",
+   "resumen": "As vítimas foram transportadas pelos bombeiros para as urgências do Hospital Garcia de Orta, em Almada, uma delas por inalação de fumo e a outra devido a um ataque de ansiedade, adiantou fonte da proteção civil.",
+   "texto": "Incêndio em habitação de madeira faz dois desalojados no concelho de Almada\n25 dez, 2026 - 16:03 • Lusa\nAs vítimas foram transportadas pelos bombeiros para as urgências do Hospital Garcia de Orta, em Almada, uma delas por inalação de fumo e a outra devido a um ataque de ansiedade, adiantou fonte da proteção civil.\nDuas pessoas ficaram desalojadas esta sexta-feira na sequência de um incêndio que deflagrou na casa onde viviam na Charneca da Caparica, no concelho de Almada, distrito de Setúbal, informou fonte da Proteção Civil.\nA fonte do Comando Sub-regional de Emergência e Proteção Civil da Península de Setúbal indicou à Lusa que o fogo, para o qual foi dado alerta às 13:14, eclodiu numa casa situada na Estrada Pinhal d\"el Rey, na Charneca da Caparica.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\nSegundo a mesma fonte, os dois moradores da casa, cujo género e idades não soube precisar, ficaram desalojados, uma vez que a casa em madeira ficou sem condições de habitabilidade.\nAs vítimas foram transportadas pelos bombeiros para as urgências do Hospital Garcia de Orta, em Almada, uma delas por inalação de fumo e a outra devido a um ataque de ansiedade, adiantou fonte da proteção civil.\nA Proteção Civil realçou que o incêndio foi dado como dominado às 14:11 e que, por volta das 15:30, ainda decorriam trabalhos de rescaldo.\nAs operações de socorro mobilizaram um total de 25 operacionais dos Bombeiros de Cacilhas e Seixal, do Instituto Nacional de Emergência Médica (INEM) e da GNR, apoiados por nove viaturas.\nA Polícia Judiciária também se deslocou ao local para investigar a origem do incêndio.\n- Noticiário das 16h\n- 25 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "IPMA eleva para laranja aviso de chuva forte em São Miguel e Santa Maria",
+   "enlace": "https://rr.pt/noticia/pais/2026/12/25/ipma-eleva-para-laranja-aviso-de-chuva-forte-em-sao-miguel-e-santa-maria/498885/?utm_medium=rss",
+   "publicada": "2026-12-25T15:48+00:00",
+   "vista": "2026-12-25T16:27+00:00",
+   "resumen": "O Instituto Português do Mar e da Atmosfera wlevou para laranja o aviso para as ilhas do grupo Oriental dos Açores, devido à previsão de chuva forte.",
+   "texto": "Mau tempo\nIPMA eleva para laranja aviso de chuva forte em São Miguel e Santa Maria\n25 dez, 2026 - 15:48\nO Instituto Português do Mar e da Atmosfera wlevou para laranja o aviso para as ilhas do grupo Oriental dos Açores, devido à previsão de chuva forte.\nO Instituto Português do Mar e da Atmosfera (IPMA) elevou, esta sexta-feira, para laranja o aviso para as ilhas do grupo Oriental dos Açores, devido à previsão de chuva forte.\nO IPMA já tinha emitido aviso amarelo para São Miguel e Santa Maria, tendo em conta as previsões de precipitação por vezes forte até às 23:00 locais deste dia de Natal (00:00 em Lisboa), mas elevou para laranja, o segundo mais grave, o aviso emitido para aquelas duas ilhas do grupo Oriental.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\nO aviso laranja, que já está em vigor, vai manter-se até às 23:00, na sequência da previsão de \"precipitação forte\".\nA partir das 23:00 locais desta sexta-feira, e entre as 08:00 locais de sábado, as duas ilhas ficarão sob aviso amarelo, o menos grave de uma escala de três, devido a \"precipitação por vezes forte\".\nO IPMA emitiu ainda aviso amarelo para as ilhas do grupo Central (Terceira, São Jorge, Pico, Faial e Graciosa), que está em vigor até às 23:00 locais desta sexta-feira.\n- Noticiário das 16h\n- 25 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Buscas por jovem desaparecido em praia na Póvoa de Varzim",
+   "enlace": "https://rr.pt/noticia/pais/2026/12/25/buscas-por-jovem-desaparecido-em-praia-na-povoa-de-varzim/498884/?utm_medium=rss",
+   "publicada": "2026-12-25T15:43+00:00",
+   "vista": "2026-12-25T16:27+00:00",
+   "resumen": "A polícia marítima está a efetuar buscas para encontrar um jovem que terá entrado em dificuldades no mar numa praia da Póvoa de Varzim, disse hoje à Lusa fonte da Proteção Civil.",
+   "texto": "Buscas por jovem desaparecido em praia na Póvoa de Varzim\n25 dez, 2026 - 15:43 • Lusa\nA polícia marítima está a efetuar buscas para encontrar um jovem que terá entrado em dificuldades no mar numa praia da Póvoa de Varzim, disse hoje à Lusa fonte da Proteção Civil.\nA polícia marítima está a efetuar buscas para encontrar um jovem que terá entrado em dificuldades no mar numa praia da Póvoa de Varzim, disse à Lusa fonte da Proteção Civil.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\nDe acordo com a mesma fonte, o alerta dava conta de dois jovens que estariam \"em dificuldades\" no mar, sendo que um já foi resgatado e transportado para uma unidade hospital. .\nO alerta foi dado pelas 13:56 e a polícia marítima tomou conta da ocorrência.\nTópicos\n- Noticiário das 16h\n- 25 dez, 2026\nComentários",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias Ahora",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Toda Canarias sigue en prealerta por fuertes vientos",
+   "enlace": "https://www.eldiario.es/canariasahora/tiempo-canarias/canarias-sigue-prealerta-fuertes-vientos_1_13759368.html",
+   "publicada": "2026-12-25T16:09+00:00",
+   "vista": "2026-12-25T16:27+00:00",
+   "resumen": "El viento, de componente este y sureste, puede dejar rachas de entre 70 y 90 km/h en zonas donde el relieve favorece su aceleración. En El Hierro se espera que pierda intensidad a primeras horas de la tarde El Hierro, en aviso naranja por viento en una Navidad con avisos por calima en toda Canarias que se extienden a este sábado El Gobierno de Canarias ha actualizado la situación por viento y mantiene en prealerta a todo el archipiélago desde las 16:00 horas de este viernes, 25 de diciembre. El cambio afecta a El Hierro, que estaba en alerta desde las 03:00 horas. El resto de las islas ya se e",
+   "texto": "Toda Canarias sigue en prealerta por fuertes vientos\n0\nEl Gobierno de Canarias ha actualizado la situación por viento y mantiene en prealerta a todo el archipiélago desde las 16:00 horas de este viernes, 25 de diciembre. El cambio afecta a El Hierro, que estaba en alerta desde las 03:00 horas. El resto de las islas ya se encontraba en prealerta.\nLa Dirección General de Emergencias ha tomado la decisión a partir de la información de la Agencia Estatal de Meteorología (Aemet) y otras fuentes, en aplicación del plan autonómico por fenómenos meteorológicos adversos (PEFMA).\nEl viento, de componente este y sureste, puede dejar rachas de entre 70 y 90 km/h en zonas donde el relieve favorece su aceleración. En El Hierro se espera que pierda intensidad a primeras horas de la tarde, aunque no se descartan rachas de 90 km/h, sobre todo en zonas bajas del norte.\nDurante este viernes también pueden registrarse rachas muy fuertes en el interior y las costas del oeste de Lanzarote y Fuerteventura, el norte de Anaga, en Tenerife, las vertientes norte y oeste de La Gomera y el este de La Palma. En las cumbres y laderas del oeste de Gran Canaria, la probabilidad es menor.\nPrevisión para el sábado\n- El Hierro: por la mañana podrían superarse localmente los 90 km/h, principalmente en medianías y zonas bajas del norte.\n- La Palma: rachas muy fuertes desde la tarde en los extremos norte y sur, las cumbres y las medianías del oeste. En El Paso podrían alcanzar los 90 km/h a últimas horas.\n- Tenerife: desde la tarde, hasta 90 km/h en las cumbres centrales, la dorsal y las zonas altas a sotavento.\n- Gran Canaria: posibles rachas muy fuertes desde la tarde en cumbres y medianías del noroeste.\n- La Gomera: posibles rachas muy fuertes en el norte y el oeste durante la madrugada y las primeras horas del día.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias Ahora",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Dos embarcaciones fondeadas en las costas de Canarias terminan varadas sin daños personales",
+   "enlace": "https://www.eldiario.es/canariasahora/sociedad/embarcaciones-fondeadas-costas-canarias-terminan-varadas-danos-personales_1_13759363.html",
+   "publicada": "2026-12-25T15:58+00:00",
+   "vista": "2026-12-25T16:27+00:00",
+   "resumen": "Salvamento Marítimo ha señalado que la maniobra de fondeo del ancla \"es delicada\" porque debe garantizar que la embarcación no se desplace Salvamento Marítimo ha informado que durante la noche de este jueves y la mañana de este viernes dos embarcaciones fondeadas en diferentes zonas de las costas de Canarias han acabado varadas en el archipiélago, que se encuentra en prealerta por viento. La primera de las embarcaciones ha varado después de que se le rompieran las amarras, mientras que la segunda ha garreado hasta la costa. En ambas había personas a bordo, que se encuentran en buen estado. Sal",
+   "texto": "Dos embarcaciones fondeadas en las costas de Canarias terminan varadas sin daños personales\n0\nSalvamento Marítimo ha informado que durante la noche de este jueves y la mañana de este viernes dos embarcaciones fondeadas en diferentes zonas de las costas de Canarias han acabado varadas en el archipiélago, que se encuentra en prealerta por viento.\nLa primera de las embarcaciones ha varado después de que se le rompieran las amarras, mientras que la segunda ha garreado hasta la costa. En ambas había personas a bordo, que se encuentran en buen estado.\nSalvamento Marítimo ha señalado, según expone en su cuenta oficial de 'X' y recoge Europa Press, que la maniobra de fondeo del ancla “es delicada” porque debe garantizar que la embarcación no se desplace. Por ello, aconseja indagar la naturaleza de los fondos previamente, ya que hay que tener en cuenta una longitud mínima de cadena “tres veces la profundidad o cinco veces la eslora” de la embarcación.\nAsimismo señala que, una vez fondeado, se recomienda comprobar con marcas en la costa que la embarcación no garrea y que el posible borneo no encuentra obstáculos.\nPor último, indica que si la embarcación supera los nueve metros de eslora debe de llevar a bordo dos anclas. Además aconseja utilizar guantes y calzado resistente para las maniobra de fondeo, así como alejar a los menores.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "RTVC",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Mensaje de Navidad del papa León XIV: denuncia el sufrimiento de los niños en las guerras",
+   "enlace": "https://rtvc.es/mensaje-navidad-papa-leon-xiv-urbi-et-orbi-25-diciembre-2026/",
+   "publicada": "2026-12-25T15:56+00:00",
+   "vista": "2026-12-25T16:27+00:00",
+   "resumen": "",
+   "texto": "El pontífice reclama un despertar de las conciencias y condena las violaciones del derecho humanitario durante su tradicional bendición Urbi et Orbi ante miles de personas en la plaza de San Pedro\nEl papa León XIV ha aprovechado su tradicional mensaje de Navidad, pronunciado durante la bendición Urbi et Orbi, para denunciar las graves violaciones del derecho humanitario en los conflictos armados y reclamar un despertar de las conciencias ante el sufrimiento de la población más vulnerable.\nAnte más de 6.000 personas congregadas en la plaza de San Pedro, el pontífice ha puesto especial atención en la situación de los niños en Gaza, Ucrania y Sudán donde la guerra, el frío, el hambre y la falta de ayuda humanitaria agravan las condiciones de vida de miles de menores.\nLeón XIV ha insistido en la necesidad de no permanecer indiferentes ante estas situaciones y ha apelado a la responsabilidad de la comunidad internacional para proteger la dignidad humana y garantizar la asistencia a quienes más lo necesitan.\nAntes de impartir la tradicional bendición, el papa ha felicitado la Navidad por segundo año consecutivo en varios idiomas, entre ellos el español, en un mensaje dirigido a los fieles de todo el mundo.\nUna misa de Navidad centrada en la dignidad humana\nEl mensaje Urbi et Orbi ha llegado después de la tradicional misa de Navidad celebrada en la basílica de San Pedro del Vaticano, donde León XIV ya había denunciado que la raíz de las guerras es el «desprecio de la persona» y la negación de su dignidad.\nDurante la homilía, el pontífice también había advertido sobre los riesgos de someter al ser humano a intereses económicos y de dominio, en un contexto marcado por los avances tecnológicos y la inteligencia artificial.\nLeón XIV, que celebra su segunda Navidad como pontífice, ha reivindicado este viernes el valor de esta celebración para defender lo humano frente a los intereses que hoy en día amenazan al mundo.\n«En el tiempo que estamos viviendo, mientras los desafíos que plantea la inteligencia artificial y el progreso tecnológico se hacen cada vez más complejos y urgentes, resuena con renovada y verdadera fuerza el anuncio del Dios encarnado», aseveró.\nPor ello, el pontífice estadounidense alegó que el valor de la Navidad, que conmemora la ‘encarnación’ de Dios en un Niño, en Jesucristo, muestra «una dirección opuesta» frente a «la pretensión de doblegar lo humano a lógicas económicas y de dominio».\n«Contemplemos al niño Jesús: en Él, el Creador omnipotente viene a nosotros como criatura frágil, dependiente y necesitada en todo de nuestro cuidado y, sin embargo, precisamente por eso, libre de toda lógica de poder y de utilitarismo», subrayó.\nEn este sentido, defendió que solo podemos considerar como tal el progreso tecnológico y científico si «reconoce en lo humano el criterio del propio desarrollo».",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Uno de cada cuatro españoles admite que la política ha afectado a sus relaciones personales",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/politica-navidad-reuniones-familiares/",
+   "publicada": "2026-12-25T16:02+00:00",
+   "vista": "2026-12-25T16:27+00:00",
+   "resumen": "Casi la mitad de los ciudadanos prefiere evitar determinados temas durante las reuniones navideñas, con la política como principal motivo de discordia",
+   "texto": "La política es el tema de conversación que más españoles prefieren evitar durante las comidas y cenas de Navidad. El 45% de los ciudadanos considera conveniente dejar determinados asuntos fuera de las reuniones navideñas y, dentro de este grupo, el 91% señala las cuestiones políticas . Así lo recoge la V Encuesta Funcas de Navidad , que revela que uno de cada cuatro españoles reconoce que la política ha deteriorado sus relaciones familiares, de amistad o de vecindad durante los últimos dos años . El estudio, realizado a partir de una encuesta online a 1.212 personas de entre 18 y 75 años residentes en España, comenzó su trabajo de campo un día después de las elecciones generales del pasado 29 de noviembre. La crispación política y las relaciones personales El 95% de los encuestados considera elevado o muy elevado el nivel de enfrentamiento entre los políticos españoles, mientras que el 64% cree que esta situación distancia a familiares, amigos y vecinos. Sin embargo, el 73% asegura que sus relaciones personales no han experimentado cambios apreciables por motivos políticos. La directora de Estudios Sociales de Funcas, María Miyar, explica que la crispación se percibe principalmente como un problema general del país, incluso entre quienes no han sufrido directamente sus consecuencias. El informe también revela que las conversaciones entre personas con distintas opiniones políticas no han disminuido de forma generalizada. El 39% asegura que han aumentado en los últimos dos años, frente al 15% que afirma mantenerlas con menor frecuencia y al 45% que no aprecia cambios. Qué esperan los españoles de 2027 Las perspectivas sobre la convivencia política durante el próximo año reflejan un escaso optimismo. El 42% de los participantes considera que las tensiones aumentarán en 2027, el 43% espera que permanezcan en niveles similares y únicamente el 15% confía en que disminuyan. Las previsiones varían en función de la orientación ideológica. Entre las personas situadas más a la izquierda, el 67% anticipa un aumento de las tensiones, frente al 24% de quienes se identifican con las posiciones más a la derecha. La encuesta también analiza las expectativas económicas. Solo el 23% considera que 2026 ha sido un buen año para la economía española, mientras que el 18% espera una valoración positiva de 2027. La Navidad sigue siendo una celebración familiar Al margen de las diferencias ideológicas, ocho de cada 10 españoles consideran la Navidad una festividad eminentemente familiar. El 46% de los entrevistados admite que estas fechas le generan mucha o bastante ilusión, una proporción que alcanza el 69% entre quienes conviven con menores de 10 años.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "El tinerfeño cuya historia pudo inspirar el cuento de ‘La Bella y la Bestia’",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/la-bella-y-la-bestia-tenerife-historia-real/",
+   "publicada": "2026-12-25T15:28+00:00",
+   "vista": "2026-12-25T16:27+00:00",
+   "resumen": "Pedro González llegó a la corte francesa con apenas 10 años y acabó convirtiéndose en doctor en Derecho Canónico",
+   "texto": "Casi dos siglos antes de que se publicara la primera versión francesa de La Bella y la Bestia , un hombre nacido en Tenerife protagonizó una historia que algunos investigadores han relacionado con el popular cuento. Su nombre era Pedro González, aunque pasó a la historia como Petrus Gonsalvus . Nacido en 1537, padecía hipertricosis congénita , una condición poco frecuente que provoca un crecimiento excesivo del vello corporal y facial. Su apariencia despertó la curiosidad de las principales cortes europeas del Renacimiento. Una carta fechada el 18 de abril de 1547 documenta su llegada, con unos 10 años, a la corte del rey Enrique II de Francia, al que fue entregado como regalo. De Tenerife a la corte francesa El monarca francés dispuso que el joven tinerfeño recibiera educación. Con el paso de los años, Pedro González llegó a ocupar puestos destacados en la sociedad parisina. Una investigación de Alberto Quartapelle , publicada en 2021 en la Revista de Historia Canaria de la Universidad de La Laguna (ULL), recoge documentos que acreditan su formación en Derecho en la Universidad de Poitiers y su trabajo como lector del rey Carlos IX. También existen referencias a su labor como profesor de Derecho Canónico en París, posiblemente en la Universidad de la Sorbona. Su trayectoria contrasta con la imagen que durante siglos quedó asociada a su aspecto físico y con el apodo de “hombre salvaje” que recibió de sus contemporáneos. El matrimonio que pudo inspirar La Bella y la Bestia En 1570, Pedro González contrajo matrimonio en París con Catherine Raffelin , hija de un comerciante de textiles. La pareja tuvo varios hijos, algunos de los cuales heredaron la hipertricosis de su padre. La familia despertó el interés de artistas, médicos y miembros de la nobleza europea. Algunos de sus retratos todavía se conservan en el Castillo de Ambras, en Innsbruck (Austria). La Galería Nacional de Arte de Washington también custodia una obra del artista flamenco Joris Hoefnagel en la que aparecen Pedro González y su esposa. La familia acabó instalándose en Italia, donde el tinerfeño vivió hasta su muerte, situada alrededor de 1618. ¿Está realmente La Bella y la Bestia inspirada en un tinerfeño? La escritora francesa Gabrielle-Suzanne Barbot de Villeneuve publicó en 1740 su versión de La Belle et la Bête . En 1756, Jeanne-Marie Leprince de Beaumont presentó una adaptación más breve, que alcanzó una mayor popularidad. Las semejanzas entre el matrimonio de Pedro González y Catherine Raffelin y los protagonistas del cuento han dado lugar a la hipótesis de que la historia del tinerfeño pudo servir de inspiración a la obra literaria. Sin embargo, no existe constancia documental que demuestre que las escritoras francesas conocieran su biografía. Además, relatos con motivos similares ya existían en la Antigüedad. Disney popularizó el cuento en todo el mundo con su película de animación de 1991, la primera de este género nominada al Óscar a mejor película, y volvió a llevarlo a la gran pantalla en 2017, con Emma Watson y Dan Stevens como protagonistas.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Iberia sufre un nuevo ciberataque y admite el robo de datos de sus pasajeros",
+   "enlace": "https://www.canarias7.es/economia/empresas/iberia-sufre-nuevo-ciberataque-admite-robo-datos-20261225162939-ntrc.html",
+   "publicada": "2026-12-25T15:05+00:00",
+   "vista": "2026-12-25T16:27+00:00",
+   "resumen": "Los piratas informáticos accedieron al sistema de reclamaciones de equipajes de la aerolínea, que este mismo año ha sido multada con 650.000 euros por otra brecha de seguridad",
+   "texto": "Iberia sufre un nuevo ciberataque y admite el robo de datos de sus pasajeros\nLos piratas informáticos accedieron al sistema de reclamaciones de equipajes de la aerolínea, que este mismo año ha sido multada con 650.000 euros por otra brecha de seguridad\nIberia ha vuelto a ser víctima de un ciberataque. La compañía aérea española ha comenzado a comunicar a sus pasajeros que los delincuentes informáticos han ... conseguido acceder al sistema que utiliza para gestionar las reclamaciones de equipajes extraviados y que tiene evidencias de que los intrusos han logrado llevarse información personal de sus clientes.\nEntre los datos que han podido acabar en manos de los piratas informáticos figuran, además de los nombres y apellidos de los viajeros, sus direcciones de correo electrónico, teléfonos, números de billete, códigos de reserva y los aeropuertos de origen y destino de sus vuelos.\nLos delincuentes también han podido hacerse con las direcciones postales que los pasajeros facilitaron a Iberia para que les hiciera llegar las maletas una vez localizadas e incluso con la numeración de las etiquetas con las que fueron facturadas.\nNoticia relacionada\nLa aerolínea, integrada en el grupo hispanobritánico IAG, sitúa la intrusión el pasado sábado 19 de diciembre, en pleno arranque de la operación de salida de las vacaciones navideñas. Cinco días después, en plena Nochebuena, comenzó a remitir correos electrónicos a los clientes potencialmente perjudicados.\nLa compañía todavía no ha precisado cuántos pasajeros han podido verse afectados por el robo ni a qué periodo corresponden las reclamaciones que han quedado al descubierto. Tampoco consta por el momento que los asaltantes hayan conseguido hacerse con información bancaria, contraseñas o documentos de identidad de los viajeros.\nLa noticia del asalto informático a Iberia coincide prácticamente en el tiempo con el anuncio de Ikea de que también ha sufrido una filtración de datos de sus clientes a través de Yotpo, la empresa a la que tiene encomendada la gestión de las valoraciones de sus productos. La filial española de la multinacional sueca también ha comenzado a avisar a sus compradores. En los últimos días, entidades como la DGT, Renfe o Red.es también se han visto afectadas por ofensivas similares.\nEn el caso de Iberia, la naturaleza de la información sustraída abre la puerta a fraudes particularmente difíciles de detectar por los pasajeros. Los delincuentes podrían hacerse pasar por empleados de la compañía, identificar con exactitud el vuelo en el que se perdió la maleta y hasta facilitar al viajero el número de la etiqueta de facturación.\nIberia esperó cinco días desde el ataque para comenzar a alertar a sus clientes en Nochebuena\nTodo ello para reclamarle un supuesto pago por la entrega de su equipaje o solicitarle los datos de su tarjeta bancaria con el pretexto de abonarle una indemnización por las molestias ocasionadas.\nLa propia Iberia explica en su página web que, una vez que recupera la maleta y la pone en manos de su servicio de reparto, informa al pasajero «acerca del envío por e-mail y/o SMS». Precisamente dos de las vías de comunicación cuyos datos han podido quedar comprometidos en el ataque.\nHace apenas trece meses que Iberia tuvo que enviar una comunicación similar a sus clientes. El 28 de noviembre de 2025, la aerolínea reconoció que había detectado un «acceso no autorizado a los sistemas de un proveedor de Iberia» que había comprometido la confidencialidad de la información de sus usuarios.\nDatos personales\nEn aquella ocasión, los delincuentes pudieron hacerse con los nombres y apellidos de los pasajeros, sus direcciones de correo electrónico y los números de identificación de las tarjetas de su programa de fidelización, Iberia Club.\nLa compañía aseguró entonces que los asaltantes no habían conseguido acceder a las contraseñas de sus clientes ni a la información completa de sus tarjetas bancarias. Entre las medidas que adoptó para evitar posibles suplantaciones de identidad figuraba el refuerzo de los controles para modificar el correo electrónico asociado a las cuentas de los viajeros.\nPrecisamente este año, la Agencia Española de Protección de Datos (AEPD) ha impuesto a Iberia una multa de 650.000 euros por vulnerar el principio de integridad y confidencialidad de los datos personales en otro ataque informático del que la aerolínea tuvo conocimiento el 20 de febrero de 2023.\nLa aerolínea ya sufrió en noviembre de 2025 otra filtración de datos de los socios de Iberia Club\nTambién entonces fue un proveedor externo el que comunicó a la compañía que había sufrido una intrusión. Entre los perjudicados figuraban empleados de la propia aerolínea y representantes de empresas clientes de Iberia.\nYa en marzo de 2021, Iberia tuvo que restablecer por precaución las contraseñas de los socios de su programa de fidelización, entonces denominado Iberia Plus, tras un ataque a SITA, uno de los grandes proveedores tecnológicos de la aviación comercial mundial.\nLa española es la última de las grandes aerolíneas europeas que ha reconocido este diciembre haber sufrido las consecuencias de un asalto informático. Apenas ocho días antes de la intrusión en el sistema de equipajes de Iberia, Ryanair desveló que unos 500.000 de sus pasajeros habían resultado afectados por un ataque a APEXX, la empresa que tramitaba parte de sus pagos.\nLos delincuentes consiguieron hacerse con nombres, datos de contacto y localizadores de reservas de los viajeros de la compañía irlandesa. El mismo ataque comprometió la información de otros 75.000 clientes de la británica Jet2, entre ellos 23 cuyos datos de pago quedaron expuestos.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "La Navidad se celebra en la playa de Las Canteras",
+   "enlace": "https://www.canarias7.es/canarias/gran-canaria/las-palmas-de-gran-canaria/navidad-celebra-playa-canteras-20261225152923-nt.html",
+   "publicada": "2026-12-25T14:39+00:00",
+   "vista": "2026-12-25T16:27+00:00",
+   "resumen": "Ni la resaca navideña ni la caliman frenan las ganas de pasar el día bajo el sol",
+   "texto": "La Navidad se celebra en la playa de Las Canteras\nNi la resaca navideña ni la calima frenan las ganas de pasar el día bajo el sol\nMarina Sarmiento\nLas Palmas de Gran Canaria\nA primera hora de la mañana no son muchos los que se aventuran a darse un margullo en la playa de Las Canteras, en la ... capital grancanaria. «El viento, la calima y las olas no acompañan» resume Laura, que salió a dar un paseo por la avenida marítima. La arena, sin embargo, sí tiene a sus ocupantes habituales: la típica pareja jugando a las palas, unos jóvenes dando toques al balón y unos turistas paseando por la orilla. Solo que, en esta ocasión, se suman algunos adornos navideños.\nLos estragos de la cena de Nochebuena no parecen pasar factura: «El 25 hay que venir a la playa aunque no nos bañemos», comenta Vanesa León, natural de Gran Canaria pero residente en Cataluña. Juan y Any, por su parte, salen a la calle por salud. «Los médicos nos han dicho que hay que pasear y qué mejor sitio que Las Canteras con esta playa tan maravillosa y el día tan estupendo que hace», apunta la pareja. Viven por la zona y cada día recorren juntos parte de la avenida: «Es un lujo, somos privilegiados», señala Juan.\nNoticia relacionada\n- Juan Carlos Alonso\nDetrás de ellos pasea otra pareja. Gabriel y Pura. «Venimos a recuperarnos de la cena de anoche», simplifica Gabriel. La cena del 24 de diciembre se les alargó hasta las cuatro de la madrugada entre juegos en familia y buenas conversaciones. «Necesitamos recuperarnos y pasear porque luego haremos un cordero al horno», explica Pura. Rápidamente añade «no sé quién se lo va a comer porque estamos empachadísimos».\nDía de reencuentros y recuperación\nEl 25 de diciembre también se vive mirando al mar. Si no, que se lo digan a Paulina, una joven alemana que ha decidido pasar sus dos semanas de vacaciones de Navidad en Las Palmas de Gran Canaria. «Es la primera vez, y encima estoy sola», relata sentada en uno de los bancos del paseo. En sus manos sostiene una postal: «Es un recuerdo. La cena de Nochebuena fue melancólica, pero aquí estoy, delante del océano», comenta optimista.\nDecidió emprender esta pequeña aventura después de visitar dos veces Fuerteventura durante el 2026. «No me podía perder Gran Canaria». Comenta que para este día de Navidad solo quiere una cosa: «recorrer la playa de punta a punta y llegar hasta El Atlante».\nComo ella, no son pocas las personas extranjeras que deciden pasar las fiestas en el archipiélago lejos de los suyos. Por eso, muchas aprovechan este punto idílico de la ciudad para hacer largas videollamadas con sus seres queridos. En italiano se puede escuchar «mira mamá, estamos en Las Palmas de Gran Canaria». Y en inglés «hace bastante calor, mira este sol» mientras pasean y enfocan el teléfono hacia la orilla. También hay turistas nacionales como, por ejemplo, Ovidio. Él y su familia pasarán diez días en la isla redonda. No es la primera vez que lo hacen. Son de La Coruña y aquí encuentran los tópicos que no fallan: «buen clima, buena comida y gente muy amable. Lo tiene todo», relata.\nLa Navidad es tiempo de reencuentros y de abrazos pendientes. Mapi Pérez y Marta Artiles, madre e hija, pasean juntas pero visten para ocasiones muy diferentes. La más joven va mostrando su bañador, la mayor lleva puesta una chaqueta. «Lo primero es dar el paseíto y luego ella se dará el baño», comenta Mapi. Un baño en la playa que lleva tiempo esperando. «Vivo en París y llegué ayer de sorpresa», señala la hija.\nA pocos metros, una estampa parecida. El reencuentro de dos hombres de avanzada edad. «Ya vamos quedando pocos», cuenta Ramón Montesdeoca, de 84 años. Es uno de los hermanos Montesdeoca Santana, conocidos popularmente como los hermanos Momo. Criados a escasos metros de la orilla de la playa, vigilaban la zona por iniciativa propia antes de que se implantara el servicio de socorrismo de Las Canteras. Y este último viernes del año, Montesdeoca disfruta de su paseo «viendo por fin que la marea ha vuelto a poner arena sobre los cubitos de la punta brava». Refiriéndose así a los pilones -los restos de una tubería industrial de los años 50- que llevaban tiempo formando parte de la estampa de esta zona de la playa.\nA medida que avanza la mañana, la arena se va ocupando de toallas, sillas y mesas. Y la playa se convierte en comedor improvisado para quienes mantienen la tradición de aprovechar el día de Navidad para compartir al aire libre las sobras de la cena de Nochebuena. «Cada uno trae su comida en un tupper», cuenta Mario. Son varios amigos y tienen la costumbre de pasar este día en la playa comiendo algunas de las sobras. «Pero tampoco comemos mucho, es demasiado», agrega.\nLos restaurantes del paseo también están a rebosar. «Es lo que nos apetece, ponernos al día con una cervecita», cuenta Ainara. Está junto a una de sus amigas más cercanas a la que no ve desde hace más de siete meses. Charlan tranquilas con las miradas puestas en el mar y la música callejera de fondo.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Tres terremotos de hasta 2,7 grados sacuden el Atlántico junto a Canarias este día de Navidad",
+   "enlace": "https://www.laprovincia.es/canarias/2026/12/25/tres-terremotos-2-7-grados-137827915.html",
+   "publicada": "2026-12-25T16:21+00:00",
+   "vista": "2026-12-25T16:27+00:00",
+   "resumen": "El Instituto Geográfico Nacional (IGN) ha registrado un total de tres movimientos sísmicos en la zona conocida como Atlántico-Canarias durante la madrugada y la mañana de este viernes, 25 de diciembre. El evento de mayor magnitud se produjo a las 08:15:57 horas (UTC, coincidente con la hora local canaria), alcanzando los 2,7 mbLg y localizándose a una profundidad de 30 kilómetros.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Las Palmas de Gran Canaria recoge 1.500 kilos de basura tras una Nochebuena sin incidentes relevantes",
+   "enlace": "https://www.laprovincia.es/las-palmas/2026/12/25/palmas-gran-canaria-recoge-1-1500-kilos-basura-sin-incidentes-nochebuena-137826560.html",
+   "publicada": "2026-12-25T16:07+00:00",
+   "vista": "2026-12-25T16:27+00:00",
+   "resumen": "Las celebraciones de Nochebuena dejan un balance de 1.500 kilos de residuos en las calles de Las Palmas de Gran Canaria, 300 más que el año pasado, lo que supone un incremento del 25%. El dispositivo especial de limpieza desplegado por el Ayuntamiento durante la madrugada de este viernes ha empleado 360.000 litros de agua para recuperar el estado de las principales vías comerciales y zonas de ocio de la capital grancanaria, en una noche que ha transcurrido sin incidentes de consideración.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "CC comparte la llamada al diálogo del Rey, pero echa en falta una mención a El Hierro",
+   "enlace": "https://www.laprovincia.es/canarias/2026/12/25/cc-comparte-llamada-dialogo-rey-137827814.html",
+   "publicada": "2026-12-25T16:06+00:00",
+   "vista": "2026-12-25T16:27+00:00",
+   "resumen": "Coalición Canaria (CC) ha valorado este viernes el llamamiento de Felipe VI al diálogo y a la búsqueda de consensos en su discurso de Navidad, aunque ha echado en falta un reconocimiento expreso a la sociedad herreña por su respuesta al desafío migratorio.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Encuentran el cadáver de un hombre en la Montaña de Arinaga",
+   "enlace": "https://www.laprovincia.es/sucesos/sucesos-en-canarias/2026/12/25/encuentran-cadaver-hombre-montana-arinaga-137827745.html",
+   "publicada": "2026-12-25T16:01+00:00",
+   "vista": "2026-12-25T16:27+00:00",
+   "resumen": "La Guardia Civil ha encontrado el cadáver de un hombre de 64 años en la Montaña de Arinaga, en el sureste de Gran Canaria, durante la mañana de este viernes. Los agentes han abierto una investigación para averiguar las causas del fallecimiento del varón, cuyo cuerpo no presentaba signos de violencia.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Tres terremotos de hasta 2,7 grados sacuden el Atlántico junto a Tenerife este día de Navidad",
+   "enlace": "https://www.eldia.es/tenerife/2026/12/25/tres-terremotos-2-7-grados-137827821.html",
+   "publicada": "2026-12-25T16:11+00:00",
+   "vista": "2026-12-25T16:27+00:00",
+   "resumen": "El Instituto Geográfico Nacional (IGN) ha registrado un total de tres movimientos sísmicos en la zona conocida como Atlántico-Canarias durante la madrugada y la mañana de este viernes, 25 de diciembre. El evento de mayor magnitud se produjo a las 08:15:57 horas (UTC, coincidente con la hora local canaria), alcanzando los 2,7 mbLg y localizándose a una profundidad de 30 kilómetros.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "CC comparte la llamada al diálogo del Rey, pero echa en falta una mención a El Hierro",
+   "enlace": "https://www.eldia.es/canarias/2026/12/25/cc-comparte-llamada-dialogo-rey-137827813.html",
+   "publicada": "2026-12-25T16:06+00:00",
+   "vista": "2026-12-25T16:27+00:00",
+   "resumen": "Coalición Canaria (CC) ha valorado este viernes el llamamiento de Felipe VI al diálogo y a la búsqueda de consensos en su discurso de Navidad, aunque ha echado en falta un reconocimiento expreso a la sociedad herreña por su respuesta al desafío migratorio.",
    "texto": null,
    "texto_estado": "no_pedido (solo titulares)"
   }
