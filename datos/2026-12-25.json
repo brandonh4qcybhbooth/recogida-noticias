@@ -964,6 +964,322 @@
     }
    },
    "noticias_nuevas": 3
+  },
+  {
+   "hora": "2026-12-25T03:20+00:00",
+   "por_fuente": {
+    "Politico Europe": 0,
+    "Europa Press": 0,
+    "RTP": 0,
+    "Diário de Notícias": 0,
+    "BBC": 0,
+    "Al Jazeera": 3,
+    "DW": 0,
+    "NPR": 0,
+    "Euronews": 0,
+    "France 24": 0,
+    "EUobserver": 0,
+    "RTVE": 0,
+    "elDiario.es": 0,
+    "20minutos": 0,
+    "El Confidencial": 0,
+    "The Objective": 0,
+    "SIC Notícias": 0,
+    "CNN Portugal": 0,
+    "Notícias ao Minuto": 2,
+    "Renascença": 0,
+    "Canarias Ahora": 0,
+    "RTVC": 0,
+    "Diario de Avisos": 0,
+    "Canarias7": 0,
+    "La Provincia": 0,
+    "El Día": 0,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "Politico Europe",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/feed/"
+    },
+    {
+     "fuente": "Europa Press",
+     "error": "HTTPError: 403 Client Error: Forbidden!!! for url: https://www.europapress.es/rss/rss.aspx"
+    },
+    {
+     "fuente": "RTP",
+     "error": "ValueError: no se encontraron noticias en la portada"
+    },
+    {
+     "fuente": "Diário de Notícias",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.dn.pt/"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 25,
+     "repetidas": 25,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T01:21+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 22,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T02:37+00:00"
+    },
+    "DW": {
+     "leidas": 128,
+     "repetidas": 25,
+     "antiguas": 103,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T00:37+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T21:27+00:00"
+    },
+    "Euronews": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T18:27+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T21:29+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 8,
+     "antiguas": 12,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T06:00+00:00"
+    },
+    "RTVE": {
+     "leidas": 58,
+     "repetidas": 39,
+     "antiguas": 16,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 99,
+     "repetidas": 88,
+     "antiguas": 11,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T20:13+00:00"
+    },
+    "20minutos": {
+     "leidas": 198,
+     "repetidas": 165,
+     "antiguas": 32,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T21:00+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 15,
+     "repetidas": 9,
+     "antiguas": 6,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T16:55+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T21:28+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T23:35+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T22:34+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 521,
+     "antiguas": 177,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T03:09+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 25,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 94,
+     "repetidas": 57,
+     "antiguas": 37,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T00:13+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 40,
+     "antiguas": 10,
+     "descartadas": 0,
+     "no_noticias": 10,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Diario de Avisos": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T20:17+00:00"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 97,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T23:19+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T20:33+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T20:33+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 56,
+     "repetidas": 13,
+     "antiguas": 43,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 51,
+     "repetidas": 15,
+     "antiguas": 35,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 0,
+     "antiguas": 20,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T18:21+00:00"
+    }
+   },
+   "noticias_nuevas": 5
   }
  ],
  "noticias": [
@@ -1193,6 +1509,66 @@
    "vista": "2026-12-25T02:19+00:00",
    "resumen": "",
    "texto": "O Presidente dos Estados Unidos (EUA), Donald Trump, prometeu esclarecer as causas das explosões numa fábrica de armamento na Sérvia, que mataram pelo menos 20 pessoas em 12 de dezembro. \"Será que foi uma explosão que pode ter sido acidental? Ninguém sabe\", declarou, na quinta-feira, o chefe de Estado aos jornalistas, a partir da sua residência em Mar-a-Lago, na Florida (sudeste). Depois, afirmou o republicano, sem explicar como pretende fazê-lo: \"Vamos descobrir. Provavelmente saberemos tudo sobre o assunto nas próximas 24 horas\". Drones operados sob ordens da Rússia podem ter provocado as explosões numa fábrica de armamento perto de Belgrado, que resultaram na morte de pelo menos vinte pessoas, noticiou na terça-feira o New York Times. O jornal norte-americano, que citou fontes dos serviços de informação ocidentais, já tinha noticiado no sábado que a inteligência militar russa (GRU) estava sob suspeita Desta vez detalhou que foram drones que, aparentemente, provocaram a explosão. As autoridades ocidentais citadas pelo jornal afirmam, no entanto, não saber quem terá levado a cabo o ataque com drones em nome de Moscovo. As autoridades sérvias declaram não descartar qualquer hipótese para explicar a explosão ocorrida a 12 de dezembro, que fez pelo menos 1.700 feridos, além dos 20 mortos. Por seu lado, Moscovo refutou qualquer insinuação sobre o seu envolvimento, acusando os meios de comunicação ocidentais de promoverem uma \"guerra de informação\" para deteriorar as suas relações com a Sérvia. O New York Times sublinhou que a Sérvia, que não é membro da União Europeia nem da NATO, vendeu equipamento militar à Ucrânia, país que enfrenta a invasão russa há quase cinco anos. O jornal norte-americano recordou ainda que, em 2021, a República Checa apontou o envolvimento de membros do GRU na explosão de um depósito de munições que fez dois mortos. O proprietário do local reconheceu, posteriormente, ter vendido armas à Ucrânia. Leia Também: Drones lançados sob ordens de Moscovo terão causado explosões na Sérvia",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Crowds block city entrances amid threat of protest at Arab lawmaker’s home",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/25/crowds-block-city-entrances-amid-threat-of-protest-at-arab-lawmakers-home?traffic_source=rss",
+   "publicada": "2026-12-25T02:37+00:00",
+   "vista": "2026-12-25T03:20+00:00",
+   "resumen": "Crowds blocked entrances to the Israeli city of Taybeh after a protest was allegedly planned outside Ahmad Tibi's home.",
+   "texto": "Crowds block city entrances amid threat of protest at Arab lawmaker’s home\nNewsFeed\nCrowds block city entrances amid threat of protest at Arab lawmaker’s home\nOver a thousand people blocked entrances to the Israeli city of Taybeh on Thursday after a right-wing protest was allegedly planned outside the home of Arab Knesset member Ahmad Tibi. An Israeli right-wing activist attributed to organising the protest has denied involvement.\nPublished On 25 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "‘You’ve arrested Santa,’ man dressed up as Santa Claus says after arrest",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-santaclausarrested?traffic_source=rss",
+   "publicada": "2026-12-25T02:30+00:00",
+   "vista": "2026-12-25T03:20+00:00",
+   "resumen": "A man dressed up as Santa Claus found himself on the naughty list after allegedly driving under the influence.",
+   "texto": "‘You’ve arrested Santa,’ man dressed up as Santa Claus says after DUI arrest\nNewsFeed\n‘You’ve arrested Santa,’ man dressed up as Santa Claus says after arrest\nA man dressed up as Santa Claus found himself on the naughty list after allegedly driving under the influence and crashing into another vehicle during a snowstorm in North Bend, Washington State.\nPublished On 25 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Can Libya overcome its divisions and build a unified army?",
+   "enlace": "https://www.aljazeera.com/news/2026/12/25/can-libya-overcome-its-divisions-and-build-a-unified-army?traffic_source=rss",
+   "publicada": "2026-12-25T02:30+00:00",
+   "vista": "2026-12-25T03:20+00:00",
+   "resumen": "Saddam Haftar's appointment raises new questions about Washington's push to unite the country's rival forces.",
+   "texto": "Can Libya overcome its divisions and build a unified army?\nSaddam Haftar’s appointment raises new questions about Washington’s push to unite the country’s rival forces.\nTunis, Tunisia – The United States is pushing to unite Libya’s rival military forces, but a new appointment in the country’s east has highlighted a central contradiction in that effort: Power is becoming increasingly concentrated within the family Washington needs to bring to the negotiating table.\nThe appointment of Saddam Haftar, son of eastern military commander Khalifa Haftar, as commander-in-chief of the eastern-based, self-styled Libyan National Army raises questions about whether a US-backed agreement can create a unified national force or simply formalise an arrangement between powerful individuals.\nLibya has been divided between rival authorities in the east and west since the 2011 uprising that toppled longtime leader Muammar Gaddafi. Attempts to establish a unified government, hold national elections and bring competing armed groups under a single command have repeatedly stalled.\nKhalifa Haftar commands the main military force in eastern Libya. In the west, with the capital Tripoli at its centre, authority is divided among rival political institutions and numerous armed formations.\nAs Libya marks 75 years since independence, the challenge is not simply to bring these forces together. It is to establish who commands them, under what authority and with whose consent.\nDoes Saddam Haftar’s appointment undermine military unity?\nSaddam Haftar’s appointment formalises an emerging dynastic succession and further consolidates military, political and economic power within the Haftar family, said Hafed Elghwell, senior fellow and director at the Washington, DC-based Stimson Center think tank.\nBut inheriting his father’s position does not necessarily mean inheriting the loyalty of the military, political and tribal networks that underpin his authority, Elghwell told Al Jazeera.\nHe questioned the legitimacy of transferring military command from father to son, saying the appointment made a mockery of the army and reinforced the perception that it operated as a family corporation.\nTripoli-based political analyst Othman Ben Sassi said the decision had surprised many in Libya. He understood it was prompted by concerns about Khalifa Haftar’s health and his ability to continue carrying out his responsibilities.\nOn December 21, the eastern-based House of Representatives announced Saddam’s appointment following his father’s nomination. The Tripoli-based High Council of State rejected the decision as unilateral, warning that it could deepen divisions and undermine efforts to unify the country’s military institutions.\nThe disagreement exposes a fundamental problem: Rival authorities have yet to agree on who has the legitimacy to appoint commanders or determine the structure of a national army.\nCan a military agreement resolve Libya’s political divisions?\nThe appointment comes as Washington pushes for an agreement to bring Libya’s rival military structures closer together.\nUS Senior Adviser for Arab and African Affairs Massad Boulos said on December 21 that the initiative was nearly complete, with eastern and western representatives having agreed on its technical details. Military integration would take place in phases, he said, following discussions involving US Africa Command, Turkiye, Italy, Egypt and other partners.\nBut previous attempts to unify Libya’s military have struggled to move beyond agreements and declarations.\nThe 5+5 Joint Military Commission, established under the 2020 ceasefire agreement, brings together five military representatives from each of the eastern and western camps. Its work was intended to help maintain the ceasefire and advance military coordination. Yet efforts to establish a joint military force have stalled over disagreements about command authority.\nFollowing a meeting in Sirte in August 2024, the commission said military reunification and the creation of a joint force were outside its mandate, which focused on monitoring the ceasefire. A United Nations Panel of Experts later reported that the proposed force had not materialised, citing disagreements over the chain of command.\nFor Elghwell, the problem goes beyond military structures.\n“Libya is a complex network of tribal, familial, political, economic and armed interests,” he said.\nAn agreement between Khalifa Haftar and western-based Prime Minister Abdul Hamid Dbeibah may reduce tensions, but it cannot guarantee the cooperation of all the constituencies involved, he said.\n“We must distinguish between unifying institutions and rebuilding a nation,” Elghwell said.\nBringing rival forces under a common command may reduce the risk of confrontation, but it does not necessarily create a national army accountable to a unified civilian authority.\nWho gets to decide Libya’s political future?\nThe military negotiations are unfolding alongside a prolonged political deadlock. Libya’s presidential and parliamentary elections, scheduled for December 2021, were postponed amid disputes over electoral laws, candidate eligibility and the powers of the future president.\nRival institutions continue to contest political legitimacy, and the country has yet to agree on a lasting constitutional framework.\nBen Sassi questioned the idea that tribal rivalries were the main driver of Libya’s divisions, arguing that competition between cities and armed groups was more important.\n“We do not have the tribal divisions that are often talked about. In Libya, we always talk about cities,” he said.\nHe said western Libya’s military structure comprised numerous armed formations rather than a single unified force comparable to the eastern-based army. Establishing a genuine national army would have to come before bringing the forces together, he argued.\nHe also stressed the need for a constitution, saying Libya could not become a functioning state or hold elections without one.\nIn August 2025, the UN Support Mission in Libya presented a roadmap aimed at resolving the electoral deadlock and advancing institutional unification. A UN-facilitated agreement in 2026 addressed the first two milestones, concerning the High National Elections Commission and outstanding constitutional and legal issues. It envisaged elections within 24 months.\nThe US initiative adds another track to those efforts. But questions remain about how it will relate to the UN process and whether any agreement between rival camps will secure wider acceptance among Libyans.\nWithout progress on elections and constitutional arrangements, military unification risks leaving the country’s political future in the hands of the same competing power centres.\nCould the struggle reshape regional security?\nThe implications extend beyond Libya, particularly to neighbouring Algeria, whose security interests are closely tied to developments across the border.\nPolitical analyst Dalia Ghanem said Saddam Haftar’s appointment confirmed that the eastern-based military was becoming an increasingly permanent hereditary power structure. The consolidation of the Haftar family’s influence could force Algiers to treat eastern Libya as a long-term security reality, rather than a temporary political arrangement.\n“Algiers might view any unchecked consolidation of armed units in southern Libya as a direct threat to its border sovereignty,” Ghanem told Al Jazeera, pointing to risks including smuggling, trafficking and cross-border armed groups.\nAlgerian security analyst Ahmed Mizab offered a more cautious assessment. He said US engagement should be understood within the context of wider competition for influence across the Sahel and Sahara, but argued that Algeria was unlikely to fundamentally change its foreign policy or adopt an offensive military posture. Instead, Algiers could strengthen border surveillance, intelligence and military readiness, he said.\nMizab said international involvement should support a genuine Libyan political consensus rather than impose arrangements that undermine the country’s sovereignty.\nFor Libya, however, the most consequential question remains at home. Its oil and gas wealth has not prevented weak public services, institutional dysfunction and a lack of accountability. Elghwell said the country suffered not from a shortage of resources but from a failure of governance, pointing to citizens travelling abroad for basic medical treatment.\nBen Sassi also highlighted shortcomings in healthcare, education and infrastructure, noting that many L\nibyan families seek treatment in Tunisia, Egypt and Jordan.\nThe test of any unification deal, therefore, will be whether it creates institutions that serve the population, rather than simply bringing rival power holders into an agreement.\nFor Ben Sassi, the priority is clear: “What matters to Libyans is unifying Libya and its institutions, and choosing political officials through elections, not appointments.”",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Taxa de desemprego no Japão atinge 2,5% em novembro",
+   "enlace": "https://www.noticiasaominuto.com/economia/3104911/taxa-de-desemprego-no-japao-atinge-2-5-em-novembro#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-25T03:09+00:00",
+   "vista": "2026-12-25T03:20+00:00",
+   "resumen": "",
+   "texto": "A taxa de desemprego no Japão subiu para 2,5% em novembro, mais um décimo de ponto percentual do que no mês anterior, segundo dados divulgados hoje pelo Governo japonês. No relatório mensal, o Ministério do Interior e Comunicações do arquipélago informou que o número de desempregados em novembro foi de 1,68 milhões. O número de pessoas empregadas no país asiático situou-se em 68,8 milhões. O número de vagas de emprego disponíveis por cada 100 pessoas à procura de trabalho foi de 120 em novembro, mais uma do que em outubro, indicou, num relatório separado, o Ministério da Saúde, Trabalho e Bem-Estar do Japão. A pasta detalhou, ainda, que as novas ofertas de emprego subiram 3,2% face a outubro, com aumentos na indústria transformadora (13,2%), no setor da informação e comunicações (12,2%) e na construção civil (7%), com quebras no comércio por grosso e a retalho (-6,6%), na educação e apoio educativo (-2,5%) e nos serviços de transporte e entrega (-1,2%). A economia japonesa contraiu 0,2% entre julho e setembro face ao trimestre anterior, refletindo o fraco desempenho do consumo privado e das exportações. Os dados revistos do Produto Interno Bruto (PIB) confirmam o fim de uma sequência de cinco trimestres consecutivos de crescimento da economia japonesa. O consumo privado, que representa cerca de 60% da economia do país, recuou 0,2%, uma queda ligeiramente inferior à diminuição de 0,3% estimada inicialmente, segundo dados oficiais. As exportações, que nos dados preliminares apontavam para uma redução de 0,2%, foram revistas para uma quebra de 0,9%, enquanto as importações mantiveram um crescimento de 2,5%. A despesa pública permaneceu inalterada nos 1,8% anteriormente anunciados. O investimento empresarial viu o crescimento ser revisto em alta, de 1,6% para 1,8%, enquanto o investimento público passou a registar uma queda de 1,8%, face ao recuo de 1,1% indicado no relatório de novembro. Em termos anais, a economia japonesa está a contrair-se 0,8%, em comparação com a estimativa preliminar de uma diminuição de 0,1%. Leia Também: Economia do Japão contraiu 0,2% no terceiro trimestre por fraco consumo",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Sobe para 64 mortos em enxurrada de lama no sudeste do Peru",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3104909/sobe-para-64-mortos-em-enxurrada-de-lama-no-sudeste-do-peru#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-25T02:23+00:00",
+   "vista": "2026-12-25T03:20+00:00",
+   "resumen": "",
+   "texto": "Pelo menos 64 pessoas morreram, 59 estão feridas e 60 continuam desaparecidas na sequência de uma enxurrada de lama que soterrou vários veículos no sudeste do Peru, de acordo com um novo balanço do Governo. O anterior balanço do deslizamento, que ocorreu na noite de segunda-feira numa estrada nos Andes, em San Gabán, no departamento de Puno, apontava para 54 mortes. O novo número de vítimas mortais foi comunicado pelo procurador provincial de Puno, Emil Mamani, na quinta-feira, à emissora local RPP. Mamani salientou que ainda estão a ser recolhidas informações, uma vez que muitos familiares optaram por transportar pessoalmente os corpos dos entes queridos, dado que o acidente ocorreu numa zona de selva. Segundo o último relatório do Instituto Nacional de Defesa Civil (Indeci) peruano, há 52 pessoas afetadas, 19 casas destruídas e mais de dois quilómetros da Rodovia Interoceânica do Sul danificados, no município de San Gabán, na região andina de Puno, que faz fronteira com a Bolívia. Neste troço, situado entre as cidades de Juliaca e Puerto Maldonado, um grande deslizamento de terras atingiu, na noite de segunda-feira, a autoestrada e pelo menos dez veículos que circulavam no local, incluindo dois autocarros cheios de passageiros. O responsável do Centro Regional de Operações de Emergência de Puno, John Ccama, classificou a situação das buscas por sobreviventes, na quarta-feira, como \"muito crítica\", acrescentando que foram encontrados corpos arrastados pela corrente \"muito mais abaixo\" do local da ocorrência. John Ccama explicou ainda que as equipas trabalham em conjunto com o Ministério Público para organizar a identificação das vítimas e que, entre os mortos, já foram identificadas quatro crianças. O dirigente acrescentou que há mais de 30 feridos que foram levados para unidades de saúde em San Gabán e Mazuco, na vizinha região amazónica de Madre de Dios, de onde vinham alguns dos autocarros que tombaram devido ao deslizamento. Com a Autoestrada Interoceânica bloqueada, mais de 10 mil habitantes de San Gabán ficaram isolados e sem serviços de água e eletricidade, informou o presidente da Câmara, Antonio Escobar. O Governo do Peru estabeleceu uma ponte aérea, com recurso a helicópteros militares, para o transporte dos feridos e também dos corpos que ainda não foram identificados. A Presidente Keiko Fujimori manifestou condolências às famílias das vítimas e anunciou, na rede social X, \"o envio de um helicóptero do Exército e de uma companhia de intervenção rápida para reforçar as operações de resgate e retirar os feridos que necessitem de cuidados especializados\". O acidente aconteceu cinco dias depois de uma primeira enxurrada ter soterrado dezenas de casas na cidade de Huancavelica, mais a oeste, causando 25 mortes. Ambos os deslizamentos decorreram após chuvas torrenciais que as autoridades atribuem ao fenómeno climático El Niño. Este ano, o fenómeno climático El Niño apresenta a maior intensidade alguma vez registada, provocando um aumento das temperaturas em certas zonas do Oceano Pacífico e alterações extremas nos regimes de ventos e precipitação em todo o mundo. O Peru está a ser afetado pelo El Niño, especialmente na costa norte do país, onde as chuvas provocaram inundações. Leia Também: Novo balanço aponta para 31 mortos devido a enxurrada de lama no Peru",
    "texto_estado": "rss"
   }
  ]
