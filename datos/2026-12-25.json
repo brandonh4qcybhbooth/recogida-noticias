@@ -7343,6 +7343,317 @@
     }
    },
    "noticias_nuevas": 27
+  },
+  {
+   "hora": "2026-12-25T23:29+00:00",
+   "por_fuente": {
+    "Politico Europe": 0,
+    "Europa Press": 0,
+    "RTP": 0,
+    "Diário de Notícias": 0,
+    "Diario de Avisos": 0,
+    "BBC": 0,
+    "Al Jazeera": 3,
+    "DW": 0,
+    "NPR": 0,
+    "Euronews": 0,
+    "France 24": 0,
+    "EUobserver": 0,
+    "RTVE": 0,
+    "elDiario.es": 1,
+    "20minutos": 0,
+    "El Confidencial": 0,
+    "The Objective": 1,
+    "SIC Notícias": 4,
+    "CNN Portugal": 3,
+    "Notícias ao Minuto": 7,
+    "Renascença": 1,
+    "Canarias Ahora": 0,
+    "RTVC": 0,
+    "Canarias7": 10,
+    "La Provincia": 3,
+    "El Día": 0,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "Politico Europe",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/feed/"
+    },
+    {
+     "fuente": "Europa Press",
+     "error": "HTTPError: 403 Client Error: Forbidden!!! for url: https://www.europapress.es/rss/rss.aspx"
+    },
+    {
+     "fuente": "RTP",
+     "error": "ValueError: no se encontraron noticias en la portada"
+    },
+    {
+     "fuente": "Diário de Notícias",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.dn.pt/"
+    },
+    {
+     "fuente": "Diario de Avisos",
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='diariodeavisos.elespanol.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='diariodeavisos.elespanol.com', port=443)"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 23,
+     "repetidas": 23,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T23:21+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 22,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T23:08+00:00"
+    },
+    "DW": {
+     "leidas": 128,
+     "repetidas": 28,
+     "antiguas": 100,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T20:54+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T22:23+00:00"
+    },
+    "Euronews": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T19:36+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T22:07+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 8,
+     "antiguas": 12,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T06:00+00:00"
+    },
+    "RTVE": {
+     "leidas": 53,
+     "repetidas": 35,
+     "antiguas": 15,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 96,
+     "repetidas": 84,
+     "antiguas": 11,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T23:01+00:00"
+    },
+    "20minutos": {
+     "leidas": 194,
+     "repetidas": 167,
+     "antiguas": 26,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T21:43+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 15,
+     "repetidas": 11,
+     "antiguas": 4,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T20:20+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 19,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T22:44+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 6,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T23:10+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 47,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T22:50+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 647,
+     "antiguas": 46,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T23:19+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 92,
+     "repetidas": 64,
+     "antiguas": 28,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T19:39+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 43,
+     "antiguas": 7,
+     "descartadas": 0,
+     "no_noticias": 10,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 89,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T22:16+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 16,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T23:05+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T22:23+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 57,
+     "repetidas": 14,
+     "antiguas": 43,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 51,
+     "repetidas": 18,
+     "antiguas": 32,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 0,
+     "antiguas": 20,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T18:21+00:00"
+    }
+   },
+   "noticias_nuevas": 33
   }
  ],
  "noticias": [
@@ -19979,6 +20290,402 @@
    "publicada": "2026-12-25T21:39+00:00",
    "vista": "2026-12-25T22:27+00:00",
    "resumen": "\"Va a nacer el redentor\" entona primero una voz. Después, al ritmo de timples, guitarras, laúdes y un bombo, otras 16 voces se unen al canto y hacen que la música se extienda por las calles de Tegueste. Tras las cortinas, algunos vecinos reconocen las primeras notas y se acercan a sus puertas, emocionados por volver a escuchar una melodía que forma parte de sus recuerdos. La Parranda Lo Divino recorre un año más las casas teguesteras para anunciar la llegada de la Navidad. Una tradición tinerfeña que no solo acompaña estas fechas, sino que también reúne a quienes la han escuchado desde pequeño",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Brazil swelters on Christmas Day as Rio hits its highest heat alert",
+   "enlace": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert?traffic_source=rss",
+   "publicada": "2026-12-25T23:08+00:00",
+   "vista": "2026-12-25T23:29+00:00",
+   "resumen": "Sao Paulo, country's most populous city, is also under heat alert, recording highest temperature in three years.",
+   "texto": "Brazil swelters on Christmas Day as Rio hits its highest heat alert\nSao Paulo, the country’s most populous city, is also under heat alert, recording the highest temperature in three years.\nRio de Janeiro is spending Christmas under the highest heat alert it has ever issued, as a heatwave bakes much of Brazil.\nTemperatures in Rio reached 36.7 degrees Celsius (98 degrees Fahrenheit) at midday on Friday, according to the National Institute of Meteorology (Inmet), Brazil’s national weather service.\nThe city’s alert system forecast a high of 41C (106F). The heat index, which combines temperature and humidity to show how hot it feels, could reach 44C (111F), according to the forecaster Climatempo.\nSince Saturday, when the heatwave began, 4,086 people have been treated for complications “possibly related to the heat”, Rio de Janeiro’s health department told the AFP news agency.\nMeanwhile, in Sao Paulo, Brazil’s most populous city, temperatures stood at 33.4C (92.1F) after reaching 36.2C (97.2F) the previous day, the highest temperature recorded in three years, city authorities said.\nLike Rio, the city is under a heat alert.\n“There is even a possibility that temperatures could hit new highs for the year” before the heat begins to ease on Sunday, local authorities said.\nA first for Rio\nRio reached level 5, the top of its five-step heat scale, at 5:35pm (20:35 GMT) on Wednesday – the first time since the city created the system in 2024.\nThe level means a heat index above 44C (111F) for at least two hours a day, with extreme heat expected for at least three days.\n“From this moment on, all activities that pose a risk due to extreme heat must be halted to protect citizens,” the city said in a post on X.\nOn Thursday, Rio’s alert system recorded 40.5C (105F) at its Guaratiba station in the west of the city, with the heat index there hitting 44.8C (113F).\nUnder the city’s protocol, level 5 can mean suspended outdoor activities, limits on events and a recommendation to work from home, the business site InfoMoney reported.\nBrazilian media said the city opened 76 cooling points in parks, libraries and cultural centres.\nInmet issued its highest heat warning for Christmas Day for 16 states and the Federal District, with temperatures forecast to run more than 5C (9F) above average, news outlet Gazeta Brasil reported.\nAnother El Nino summer\nBrazil had its highest temperatures ever in 2024, but 2026 will likely surpass that record, as a strong El Nino and global warming push temperatures up, said Renata Libonati, a meteorology professor at the Federal University of Rio de Janeiro.\nThe United Nations said on Tuesday that El Nino is nearing its peak and will stay “very intense” from January to March.\nThe weather has swung to other extremes this year. Floods have killed 22 people in Sao Paulo state since October, civil defence said, while a severe drought is feeding wildfires in the northern state of Para.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+   "enlace": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
+   "publicada": "2026-12-25T22:13+00:00",
+   "vista": "2026-12-25T23:29+00:00",
+   "resumen": "Iran's spokesman threatens US-linked AI infrastructure across the Gulf as it warns against renewed military action.",
+   "texto": "Iran threatens US AI infrastructure if war resumes. What is at stake?\nIran’s spokesman threatens US-linked AI infrastructure across the Gulf as it warns against renewed military action.\nIran’s Islamic Revolutionary Guard Corps (IRGC) has warned US officials that renewed military action in the new year could trigger retaliation against the country’s artificial intelligence (AI) infrastructure.\nIn an address directed at the US public on Friday, the IRGC’s spokesman, Hossein Mohebbi, warned that air strikes on the country could have disastrous consequences for the US’s AI investments in the region. Although Mohebbi did not specify which assets Tehran had its sights set on, he guaranteed that it would turn them “into ashes”.\nIran’s latest cyber threat arrives as Washington has declared its interest in establishing itself as a leader in the field, with US President Donald Trump announcing the “Super Intelligence” task force, the American president’s preferred term for AI, in October that would guarantee US dominance and protect US innovation.\nWhat AI assets does the US have in the region?\nIn March, Iran’s Tasnim news agency said the IRGC had published a list of Iran’s “new targets,” which included cloud infrastructure in the region belonging to Google, Microsoft, and Oracle in Israel, as well as similar centres in the Gulf states.\nLater that same month, Iran listed additional US firms in a Telegram statement, including Google, Meta, and Apple, as well as the Emirati AI company G42, a primary regional partner for US AI hardware, cloud, and model deployments.\nThe United Arab Emirates (UAE) has strengthened its relationship with the US through key technological projects that offer US-based AI companies the necessary space, or “campuses”, to build out data centres. The move has placed AI among the UAE’s core national strategies, with heavy investment in US technology firms.\nOne of the flagship projects is a collaboration with G42, an artificial intelligence and cloud holding company. G42 will oversee the construction of Stargate UAE, a planned one-gigawatt computer cluster in Abu Dhabi, with the likes of OpenAI and Nvidia.\nSaudi Arabia has also followed a similar model to the UAE. The country is building its own AI model, Humain, which launched in May 2025 and was backed by the Public Investment Fund and Saudi Aramco, the state-owned oil company. Saudi Arabia has proposed a six-gigawatt Humain al-Saad “campus” in Riyadh.\nMicrosoft has committed heavily to the region as well, announcing in November 2025 that its total UAE investment would reach $15bn by the end of 2029, according to the Reuters news agency. This September, it announced via a blog post that it would invest more than $10bn in Kuwait, Qatar, Saudi Arabia, and the UAE through 2030, with a new, albeit vague, focus on “digital resilience”.\nAmazon Web Services (AWS) also agreed to cooperate with Humain, providing up to 50 megawatts of capacity for Saudi Arabia’s first AI zone by 2028.\nHas the war already affected the AI industry?\nOn March 1, Iranian drones struck two AWS data centres in the UAE, while a nearby strike damaged a third in Bahrain. The IRGC claimed responsibility, saying the facilities supported enemy military and intelligence activities. The attacks raised questions about the future of data centre development in the Gulf. In mid-September, AWS said it was unable to restore access to some resources and data in its UAE and Bahrain cloud regions.\nIn an interview with Al Jazeera, Andreas Krieg, a senior lecturer in security studies at King’s College London, said Iran’s warnings were aimed as much at Abu Dhabi, Riyadh, and Doha as at Washington, giving Gulf governments a reason to discourage renewed US offensives.\n“An attack does not necessarily need to destroy the servers themselves to render an entire facility inoperable,” said Krieg.\nKrieg also said the UAE was especially exposed because its AI strategy is so closely tied to US technology companies.\nThe attacks also contributed to a change in the UAE’s plans. G42 confirmed that construction was progressing as planned for delivery in 2026. However, the UAE was revisiting its AI ambitions in September, according to Reuters.\nOriginally envisaged as a central campus, the country considered spreading out its centres and creating a network of resources that would better protect facilities from possible attacks, as well as the possibility of building the infrastructure underground.\nWhy is Iran threatening AI specifically?\nUS technology companies in the region are part and parcel of the ongoing US-Iran war. By targeting the Gulf’s data centres, Iran aims to deter any renewed attacks, prompting Gulf states to work out an immediate solution with their US counterparts.\nAlthough deterrence has had a limited effect on the outcome of the war, AI has become increasingly central to the US economy and offers Iran a clear, fixed target to strike, one that requires uninterrupted power, cooling and a host of communications infrastructure.\nThere are 283 data centres in 17 countries across the Middle East, according to global consulting firm Kearney. With the market expected to double by 2030, Iran’s strikes may lead to instability and uncertainty for the future of US investment in the Gulf’s infrastructure. Secretary of the Supreme National Security Council of Iran Mohsen Rezaei told CNN that “the heart of the US economy is now right under our feet.”\nHow do recent accusations of cyber attacks interplay?\nIran’s threats suggest that it seeks to portray power extending beyond missiles, drones and proxy wars through its regional allies. With AI on the rise and modern warfare’s innovative weapons, war can be waged through coding in a computer room thousands of miles away.\nIn October, cyberattacks disrupted refrigeration at about 700 French supermarkets, according to the AFP news agency. The incidents spoiled millions of euros’ worth of food. France blamed the IRGC, although Tehran has strongly denied the allegations. By December, the EU sanctioned Shahid Kaveh, an IRGC offensive cyber unit, and three individuals over malicious cyber activity linked to the refrigeration attacks.\nCyberattacks are also on the rise across the world. Data breaches at private companies have resulted in the leaking of personal information, impacting customers’ privacy and potentially resulting in their details being misused by unverified third parties. In December alone, the budget Irish airline Ryanair shared that its data had been breached via a third-party payment provider, while Fidelity International said this week that unauthorised parties had breached its databases, taking the names, email addresses, and postcodes of personal investing customers.\nHowever, outside of targeted attacks from anonymous hijackers, creating a digitised world inevitably leads to more security breaches, regardless of whether the party or country is engaged in a war.\nIn an AI-driven world, Iran’s threats to the US may land more harshly than before.\nAI is now a strategic priority for the US and represents a policy shift across several aspects of the US government, including its foreign policy. As for Gulf states, Iran’s threats go to the heart of its plans to diversify beyond their oil-driven economies by ramping up investment in technology.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Analyst criticises closure of Al Jazeera in Pakistan",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss",
+   "publicada": "2026-12-25T21:58+00:00",
+   "vista": "2026-12-25T23:29+00:00",
+   "resumen": "Analyst criticises closure of Al Jazeera in Pakistan",
+   "texto": "Analyst criticises closure of Al Jazeera in Pakistan\nNewsFeed\nAnalyst criticises closure of Al Jazeera in Pakistan\nImtiaz Gul of the Center for Research and Security Studies says Pakistan shutting down Al Jazeera’s Islamabad bureau ‘raises questions about how it deals with foreign media’.\nPublished On 25 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "elDiario.es",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "La 'infidelidad' de los españoles impulsa las marcas chinas de coches",
+   "enlace": "https://www.eldiario.es/motor/sector_y_mercado/infidelidad-espanoles-impulsa-marcas-chinas-coches_1_13751930.html",
+   "publicada": "2026-12-25T23:01+00:00",
+   "vista": "2026-12-25T23:29+00:00",
+   "resumen": "La falta de lealtad de los españoles para renovar su vehículo abre una oportunidad para las marcas chinas, que han ganado reconocimiento y ya están en el radar de casi cuatro de cada diez españoles que buscan un automóvil, según un estudio de Coches.net Marcas chinas: el reto de la fidelización. Por Jaime Barea, presidente de Ganvam Los conductores españoles muestran una fidelidad cada vez menor al fabricante de su vehículo cuando llega el momento de renovarlo. Solo el 13,8% de quienes están buscando coche tiene claro que repetirá marca, frente al 35,6% que ya contempla cambiar de fabricante y",
+   "texto": "La 'infidelidad' de los españoles impulsa las marcas chinas de coches\n0\nLos conductores españoles muestran una fidelidad cada vez menor al fabricante de su vehículo cuando llega el momento de renovarlo. Solo el 13,8% de quienes están buscando coche tiene claro que repetirá marca, frente al 35,6% que ya contempla cambiar de fabricante y a otro 50,6% que todavía no ha tomado una decisión. Una falta de lealtad que abre una oportunidad para las marcas chinas, que han ganado reconocimiento entre los compradores y ya están en el radar de casi cuatro de cada diez españoles que buscan coche.\nAsí lo refleja un estudio de Coches.net sobre fidelidad de marca, que constata la predisposición de los conductores a explorar alternativas en un mercado cada vez más competitivo. La tendencia se confirma entre quienes ya han completado la compra de un vehículo, nuevo o de ocasión: el 52,2% ha elegido un fabricante diferente al de su coche anterior, mientras que el 47,8% ha vuelto a confiar en la misma marca.\nLa disposición a cambiar de fabricante presenta diferencias por edades. Los conductores más jóvenes, de entre 18 y 24 años, son los que muestran una mayor intención de repetir marca, con un 28,6%. En el extremo contrario, los compradores de entre 35 y 44 años son los más proclives a cambiar, con un 40,9%. Entre los mayores de 55 años destaca la indecisión: el 55,3% todavía no sabe qué fabricante elegirá para su próximo vehículo.\nEntre quienes mantienen su fidelidad, BMW y Renault son las marcas que más compradores consiguen retener. Ambas representan el 11,2% de los conductores que han repetido fabricante y que anteriormente ya tenían un vehículo de esas enseñas. Por el contrario, Toyota destaca entre quienes han decidido cambiar de marca: el 10,3% de los compradores que han optado por un fabricante diferente se ha decantado por la compañía japonesa.\nLas marcas chinas entran en los planes de compra\nLa pérdida de fidelidad a los fabricantes tradicionales coincide con el creciente desembarco de las marcas chinas en el mercado español. Su presencia ya es ampliamente conocida entre los compradores: únicamente el 5,3% de quienes están buscando coche asegura no conocer ninguna marca de este origen.\nMG encabeza el reconocimiento, con un 78,4%, seguida de BYD (75,8%) y Omoda (70%). También superan la mitad de los encuestados Jaecoo (60,1%) y Lynk & Co (54,5%). Otras compañías con menor implantación, como Leapmotor (27,6%), Xpeng (23%) y Geely (21,4%), también empiezan a hacerse un hueco en el conocimiento de los consumidores.\nPero el interés va más allá de identificar sus nombres. El 44,1% de los compradores considera que las marcas chinas son interesantes, aunque reconoce que necesitaría conocer mejor aspectos como la calidad de sus vehículos. Esta receptividad se traduce en una intención de compra significativa: el 37,1% de los conductores que busca coche se plantea adquirir uno de estos modelos.\nLa predisposición es incluso mayor entre los compradores de más edad. Entre los mayores de 55 años, el porcentaje alcanza el 39,6%, por encima de la media general. Un dato que apunta a que el interés por los fabricantes chinos no se limita a los conductores jóvenes, sino que se extiende a diferentes perfiles de consumidores.\nEl precio constituye, en cualquier caso, el principal argumento para quienes contemplan esta alternativa. El 75% señala que su mayor atractivo es su competitividad económica, muy por delante de quienes destacan su tecnología innovadora (18,5%) o simplemente sienten curiosidad por probar una marca nueva (5%).",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "The Objective",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Muere una bebé de un año tras caer a una piscina en Medina Sidonia (Cádiz)",
+   "enlace": "https://theobjective.com/sociedad/suceso/2026-12-25/muere-bebe-un-ano-caer-piscina-cadiz/",
+   "publicada": "2026-12-25T22:44+00:00",
+   "vista": "2026-12-25T23:29+00:00",
+   "resumen": "Una bebé de un año ha fallecido este viernes, 25 de diciembre, tras caer a una piscina en la localidad gaditana de Medina Sidonia, según ha […]",
+   "texto": "Muere una bebé de un año tras caer a una piscina en Medina Sidonia (Cádiz)\nLos servicios de emergencia realizaron las técnicas de reanimación cardiopulmonar a la menor sin éxito\nUna bebé de un año ha fallecido este viernes, 25 de diciembre, tras caer a una piscina en la localidad gaditana de Medina Sidonia, según ha informado el Servicio de Emergencias 112 Andalucía.\nEl teléfono 112 ha atendido a las 17.30 horas la primera de varias llamadas de auxilio que solicitaban asistencia sanitaria urgente para una menor de un año aproximadamente, que estaba inconsciente y a la que habían sacado del agua tras caer a una piscina en una vivienda situada en la aldea rural de Cucarrete.\nDe inmediato, la sala coordinadora ha movilizado al Centro de Emergencias Sanitarias 061, a la Guardia Civil y a la Policía Local. Los operativos de emergencia se han desplazado hasta el lugar donde le han realizado las técnicas de reanimación cardiopulmonar. Finalmente, los servicios sanitarios han confirmado su fallecimiento.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "SIC Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"Discurso de autoajuda\": PS acusa Montenegro de estar \"deslocado da vida dos portugueses\"",
+   "enlace": "https://sicnoticias.pt/pais/politica/2026-12-25-video-discurso-de-autoajuda-ps-acusa-montenegro-de-estar-deslocado-da-vida-dos-portugueses-6c2a152e",
+   "publicada": "2026-12-25T23:10+00:00",
+   "vista": "2026-12-25T23:29+00:00",
+   "resumen": "Eurico Brilhante Dias critica a mensagem de Natal d o primeiro-ministro , classificando o discurso como “de autoajuda”. \" Fala de mentalidade e de alma, mas desconhece o essencial da vida dos portugueses\", diz o líder parlamentar do PS.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: HTTP Forbidden for url: https://sicnoticias.pt/pais/politica/2026-12-25-video-discurso-de-autoajuda-ps-acusa-montenegro-de-estar-des"
+  },
+  {
+   "fuente": "SIC Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "PSD e CDS-PP elogiam mensagem de Natal de Luís Montenegro: \"É um PM com os pés bem assentes no chão\"",
+   "enlace": "https://sicnoticias.pt/especiais/governo/2026-12-25-psd-e-cds-pp-elogiam-mensagem-de-natal-de-luis-montenegro-e-um-pm-com-os-pes-bem-assentes-no-chao-1a1997a6",
+   "publicada": "2026-12-25T23:00+00:00",
+   "vista": "2026-12-25T23:29+00:00",
+   "resumen": "O PSD e o CDS-PP elogiaram a mensagem de Natal de Luís Montenegro, ao considerar que o primeiro-ministro demonstrou estar próximo da realidade e das dificuldades dos portugueses. Alexandre Poço destacou a sensibilidade social e a empatia do chefe do Governo, enquanto Durval Tiago Ferreira classificou o discurso como \"cauteloso, humilde e responsável\".",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: HTTP Forbidden for url: https://sicnoticias.pt/especiais/governo/2026-12-25-psd-e-cds-pp-elogiam-mensagem-de-natal-de-luis-montenegr"
+  },
+  {
+   "fuente": "SIC Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Kiev volta a ser alvo de ataques russos pouco depois do fim da trégua de Natal",
+   "enlace": "https://sicnoticias.pt/especiais/guerra-russia-ucrania/2026-12-25-kiev-volta-a-ser-alvo-de-ataques-russos-pouco-depois-do-fim-da-tregua-de-natal-1fdb53d5",
+   "publicada": "2026-12-25T22:53+00:00",
+   "vista": "2026-12-25T23:29+00:00",
+   "resumen": "A Rússia retomou os ataques com mísseis contra a Ucrânia pouco mais de uma hora depois do fim da trégua de Natal. Foram ouvidas pelo menos duas explosões após um alerta de mísseis russos em Kiev e nos arredores da cidade.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: HTTP Forbidden for url: https://sicnoticias.pt/especiais/guerra-russia-ucrania/2026-12-25-kiev-volta-a-ser-alvo-de-ataques-russos-po"
+  },
+  {
+   "fuente": "SIC Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "BE e Livre criticam mensagem de Natal de Luís Montenegro e apontam falta de respostas para os problemas do país",
+   "enlace": "https://sicnoticias.pt/pais/politica/2026-12-25-be-e-livre-criticam-mensagem-de-natal-de-luis-montenegro-e-apontam-falta-de-respostas-para-os-problemas-do-pais-aaebce8d",
+   "publicada": "2026-12-25T22:35+00:00",
+   "vista": "2026-12-25T23:29+00:00",
+   "resumen": "A mensagem de Natal de Luís Montenegro motivou críticas do Bloco de Esquerda (BE) e do Livre, que acusam o primeiro-ministro de reconhecer os problemas do país sem apresentar soluções concretas. José Manuel Pureza considerou o discurso \"pequenino face a um país grande\". Também Jorge Pinto classificou a mensagem de \"muito curtinha\" e apontou a falta de respostas para as crises da saúde, da educação e da habitação.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: HTTP Forbidden for url: https://sicnoticias.pt/pais/politica/2026-12-25-be-e-livre-criticam-mensagem-de-natal-de-luis-montenegro-e-a"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Explosões e alerta de mísseis em Kiev pouco depois do fim da trégua de Natal",
+   "enlace": "https://cnnportugal.iol.pt/ucrania/guerra-ucrania/explosoes-e-alerta-de-misseis-em-kiev-pouco-depois-do-fim-da-tregua-de-natal/20261225/6b2ef3800cf294b9345ef29e",
+   "publicada": "2026-12-25T22:50+00:00",
+   "vista": "2026-12-25T23:29+00:00",
+   "resumen": "Cessar-fogo terminou esta sexta-feira",
+   "texto": "Cessar-fogo terminou esta sexta-feira\nExplosões foram ouvidas esta noite em Kiev após um alerta de mísseis russos, constataram os jornalistas da France-Presse na capital ucraniana, pouco mais de uma hora depois do fim do cessar-fogo de Natal entre a Rússia e a Ucrânia.\nPelo menos duas explosões foram ouvidas depois desta trégua de 48 horas que tinha levado a uma diminuição significativa das hostilidades, apesar de violações relatadas pelos dois lados do conflito.\nA trégua, alcançada após mediação dos Estados Unidos, entrou em vigor na quarta-feira à noite e terminou esta sexta-feira às 21:01 (hora de Lisboa), de acordo com os termos acordados pelas duas partes.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"No essencial, o cessar-fogo foi cumprido, o que é algo muito pouco habitual nesta guerra\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/no-essencial-o-cessar-fogo-foi-cumprido-o-que-e-algo-muito-pouco-habitual-nesta-guerra/6b2eede90cf2c0fc744bb07e",
+   "publicada": "2026-12-25T22:27+00:00",
+   "vista": "2026-12-25T23:29+00:00",
+   "resumen": "&lt;p&gt;Azeredo Lopes, analista de assuntos internacionais da CNN Portugal, comenta o cessar-fogo entre Ucr&#xe2;nia e R&#xfa;ssia.&amp;#xa0;&lt;/p&gt;",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "PS acusa Montenegro de discurso de autoajuda \"deslocado da vida concreta dos portugueses\"",
+   "enlace": "https://cnnportugal.iol.pt/ps/psd/ps-acusa-montenegro-de-discurso-de-autoajuda-deslocado-da-vida-concreta-dos-portugueses/20261225/6b2eed430cf2c0fc744bb07d",
+   "publicada": "2026-12-25T22:24+00:00",
+   "vista": "2026-12-25T23:29+00:00",
+   "resumen": "Eurico Brilhante Dias criticou as palavras do primeiro-ministro emitidas este Natal",
+   "texto": "Eurico Brilhante Dias criticou as palavras do primeiro-ministro emitidas este Natal\nO líder parlamentar do PS, Eurico Brilhante Dias, considerou esta sexta-feira que o primeiro-ministro, na sua mensagem de Natal, fez um discurso de autoajuda e de autoelogio \"deslocado da vida concreta dos portugueses\".\n\"Mais uma vez um discurso de autoajuda. Fala de mentalidade e de alma, mas desconhece o essencial da vida dos portugueses. É uma mensagem sem futuro, procurou ser um autoelogio, mas um autoelogio deslocado da vida concreta dos portugueses que vivem pior. Não podemos voltar àquela máxima de Luís Montenegro, «o país está melhor, os portugueses é que não\", criticou Eurico Brilhante Dias.\nO deputado falava na sede nacional do PS, em Lisboa, numa reação à mensagem de Natal do primeiro-ministro, Luís Montenegro, para quem o Governo está a reagir às dificuldades com \"respostas moderadas, previsíveis e realistas\". Montenegro disse recusar \"vender ilusões\" com \"medidas populistas\" que podem afetar o equilíbrio das contas públicas e a imagem internacional do país.\nNa ótica do líder da bancada do PS, o chefe do executivo dirigiu-se ao país \"como se não vivesse a realidade da esmagadora maioria dos portugueses\", dando como exemplo o aumento do custo de vida e do cabaz alimentar.\nNo Orçamento do Estado para 2027, socialistas propuseram que um cabaz alimentar (a definir pelo Governo) seja taxado com IVA de 0% no início do próximo ano, mas o primeiro-ministro recusa-se a implementar a norma, que será alvo de fiscalização por parte do Tribunal Constitucional, a pedido do Presidente da República.\n\"É cada vez mais difícil comprar casa, as rendas também aumentam. Os combustíveis voltarão a aumentar na próxima segunda-feira. O Governo, sabe-se, ganha dinheiro com os impostos dos combustíveis\", realçou Brilhante Dias.\nO dirigente do PS apontou ainda que o primeiro-ministro \"fala das descidas de IRS\", mas \"a mais substantiva ainda é uma herança dos governos do PS\", bem como \"o apoio nos combustíveis\".\nBrilhante Dias considerou que \"em muitos dos serviços públicos a degradação tem-se vindo a acentuar\", dando como exemplo a saúde e a educação.\n\"O PS não tem grandes expectativas quanto a este governo. Não esperava, de facto, uma mensagem muito diferente. Mas esperava, pelo menos, que o senhor primeiro-ministro olhasse para 2027 e dissesse aos portugueses que o futuro pode ser melhor, que há outras medidas para apoiar o custo de vida, que há outras iniciativas para os apoiar num momento tão difícil\", lamentou.\nNa sua terceira mensagem de Natal enquanto chefe de executivos PSD/CDS-PP, Luís Montenegro voltou a referir-se à mentalidade vencedora a que aludiu no texto do ano passado, então associada ao futebolista Cristiano Ronaldo, mas este ano centrada \"na alma portuguesa\", evocando o poeta Fernando Pessoa, e no mote de que o caminho escolhido pelo Governo \"está a valer a pena\".",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "CDS-PP destaca mensagem \"cautelosa, humilde e responsável\" de Montenegro",
+   "enlace": "https://www.noticiasaominuto.com/politica/3105048/cds-pp-destaca-mensagem-cautelosa-humilde-e-responsavel-de-montenegro#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-25T23:19+00:00",
+   "vista": "2026-12-25T23:29+00:00",
+   "resumen": "",
+   "texto": "O CDS-PP, parceiro do PSD no Governo na Aliança Democrática (AD), destacou hoje a mensagem de Natal \"cautelosa, humilde e responsável\" de Luís Montenegro, frisando que as reformas têm, ao mesmo tempo, de acontecer com \"esperança\". \"É uma intervenção cautelosa, é uma intervenção humilde até, é uma intervenção responsável, há dificuldades que não podem ser esquecidas, o custo de vida, o custo do combustível, mas ao mesmo tempo também temos que levar o país para a frente, tem que haver esperança, tem que haver alegria, tem que haver reformismo\", disse aos jornalistas o porta-voz do CDS-PP Durval Tiago Ferreira. Falando na sede concelhia de Vila Nova de Gaia (distrito do Porto), o porta-voz centrista disse que o Governo da AD tem a \"obrigação de resolver os problemas das pessoas\", mas dentro \"cabimento orçamental, as necessidades financeiras e estes constrangimentos\". \"Julgo que foi uma mensagem positiva e que, de facto, deve levar Portugal para a frente\", frisou. Questionado se o Governo está demasiado preocupado com as contas públicas, Durval Tiago Ferreira disse que o executivo teve \"sempre\" essa preocupação. \"A AD sempre teve, na governação, uma atitude positiva, construtiva, reformista, mas nunca esquecendo, naturalmente, a questão da contabilidade pública, que é fundamental até para a credibilidade internacional do país\", frisou. Para Durval Tiago Ferreira, o primeiro-ministro realçou \"bem\" que nos anos que a AD tem de Governo levou \"para a frente uma série de reformas importantes na área da Saúde, na área da Educação, e por exemplo na Defesa, em que o CDS tutela a pasta\", com o ministro Nuno Melo, presidente do partido. \"Ao mesmo tempo, procurar sempre que estas reformas tenham o devido enquadramento orçamental e que não levem outra vez o país para situações de bancarrota, ou de dificuldades financeiras, que depois podem onerar o orçamento, e tornar outra vez o país ingovernável\", avisou. Para o porta-voz do CDS-PP, \"foram dois anos e meio de muito trabalho, de muitas reformas que, muitas vezes, não têm grande visibilidade, mas que depois vão chegando às pessoas\". \"Mas sempre conscientes que é preciso, de facto, ir até onde podemos, com as limitações orçamentais que são naturais nestes casos\", apontou. O primeiro-ministro defendeu hoje que o Governo está a reagir às dificuldades com \"respostas moderadas, previsíveis e realistas\", dizendo recusar \"vender ilusões\" com \"medidas populistas\" que podem afetar o equilíbrio das contas públicas e a imagem internacional do país. Na sua terceira mensagem de Natal enquanto chefe de executivos PSD/CDS-PP, Luís Montenegro voltou a referir-se à mentalidade vencedora a que aludiu no texto do ano passado, então associada ao futebolista Cristiano Ronaldo, mas este ano centrada \"na alma portuguesa\", evocando o poeta Fernando Pessoa, e no mote de que o caminho escolhido pelo Governo \"está a valer a pena\". O chefe do executivo considerou que foi \"com esta alma\" que o país reagiu às tempestades do início de 2026 e que o Governo está a responder à crise na habitação e ao aumento da inflação, recordando algumas das medidas adotadas, incluindo o mais recente suplemento extraordinário para os beneficiários do abono de família. \"Vamos prosseguir com confiança e com alma. Sabem que não sou de prometer tudo a todos. Não é o meu estilo, não é a minha forma de estar. Gosto de respostas realistas, previsíveis, moderadas, com sentido de responsabilidade, com os pés assentes na terra, mas olhar para o futuro\", afirmou. O primeiro-ministro assegurou que o seu Governo não irá adotar \"medidas que são populistas, muito atrativas em parte\", mas que podem pôr em risco as contas públicas e \"prejudicar a imagem internacional do país\". Montenegro enumerou os resultados económicos do país, as mudanças no setor da imigração, a \"segurança nas ruas\" ou os novos investimentos previstos em Portugal, como da Lego e da Lufthansa, para concluir que o caminho do seu executivo \"está mesmo a valer a pena\". PSD diz que Montenegro está \"ligado à realidade de cada português\" O vice-presidente do PSD Alexandre Poço afirmou hoje que a mensagem de Natal de Luís Montenegro revelou um primeiro-ministro com \"os pés assentes no chão\" e ligado à realidade dos portugueses. Lusa | 22:29 - 25/12/2026",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Carlos Forbs pronuncia-se sobre rumores: \"AC Milan? Significaria muito\"",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3105062/carlos-forbs-pronuncia-se-sobre-rumores-ac-milan-significaria-muito#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-25T23:10+00:00",
+   "vista": "2026-12-25T23:29+00:00",
+   "resumen": "",
+   "texto": "Carlos Forbs esteve nas bocas do mundo após 'tomar conta' da camisola 7 da seleção nacional de Portugal aquando do seu abandono da equipa das quinas, mas esta quinta-feira, concedeu uma extensa entrevista à imprensa italiano, onde aborda o futuro... com olhos postos no AC Milan, de Ruben Amorim. \"Veremos o que acontecerá no futuro. É um grandíssimo clube em Itália e, para mim, significaria muito vestir a camisola do AC Milan. Grandes campeões, como Zlatan Ibrahimovic e Rafael Leão, jogaram lá. É um clube de altíssimo nível...\", começou por dizer em declarações ao portal MilanNews . Ainda assim, mantém os pés bem assentes na Terra e admite que está focado em ajudar o Club Brugge a conquistar mais um campeonato belga e chegar \"o mais longe possível na Liga dos Campeões\". \"Não me definiria como o melhor jogador do campeonato. Penso que estou num bom clube, acredito que o Club Brugge é a equipa mais forte do campeonato e tento dar o meu melhor para ajudar os meus companheiros o máximo possível. Primeiro quero ganhar o campeonato com o Club Brugge e chegar o mais longe possível na Liga dos Campeões\", continuou. O extremo português ainda abordou a saída de Cristiano Ronaldo da seleção nacional portuguesa, assumindo, sem dúvidas, de que se tratará sempre do seu ídolo e de uma lenda para o futebol luso. \"Cristiano Ronaldo foi o meu ídolo e será para sempre. Quando deixou a seleção portuguesa, teve as suas razões, mas continuará a ser para sempre uma lenda. Não consigo expressar por palavras quão grande ele é, nem saberia como descrevê-lo\", completou. AC Milan olha para Forbs devido a complicações por Endrick O 'namoro' entre AC Milan e Endrick tem um grande entrave que se chama... José Mourinho. O treinador português não está disposto a abdicar do jovem avançado brasileiro no mercado de janeiro, mesmo perante o desejo confesso do ex-Palmeiras em sair para poder ter mais tempo de jogo. Nesse sentido, Ruben Amorim e os responsáveis do AC Milan já ponderam alternativas e olham para Carlos Forbs, internacional português que veste a camisola do Club Brugge, revela a Gazzetta dello Sport . O mesmo jornal italiano explicou que o perfil do alvo do AC Milan está identificado: um segundo avançado que possa alinhar na direita, mas que tenha facilidade em usar o pé esquerdo. Carlos Forbs encaixa no perfil traçado e conta ainda com a vantagem de ter apenas 22 anos. Ainda assim, a Gazzetta dello Sport refere que um acordo com o Club Brugge em janeiro será sempre de elevado grau de dificuldade e que o AC Milan precisará de investir entre 25 a 30 milhões de euros. Carlos Forbs, refira-se, contabiliza seis golos e oito assistências nesta temporada ao serviço do Club Brugge, clube belga que o foi buscar ao Ajax no verão de 2025 por menos de nove milhões de euros. Recentemente, o jogador natural de Sintra também foi chamado por Jorge Jesus à seleção nacional, já depois de ter feito a estreia com Roberto Martínez, e revelou-se decisivo na vitória de Portugal no País de Gales (3-2), vestindo a camisola 7 que era... de Cristiano Ronaldo. Formado no Manchester City, depois de ter passado dois anos pelo Sporting, Forbs também já vestiu a camisola do Wolverhampton, em 2024/25, pese embora sem grande impacto nos lobos. De 'sucessor' de Cristiano Ronaldo à Premier? Os clubes que querem Forbs Carlos Forbs tem vivido uma semana de 'loucos' e a sua vida pode estar prestes a mudar para (ainda) melhor. Depois de suceder a Cristiano Ronaldo com a camisola 7 da seleção de Portugal, a Premier League começa a chamar pelo internacional luso. Davide Rodrigues Araújo | 19:00 - 18/11/2026",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Avião militar russo suspeito de violar espaço aéreo da Finlândia no Natal",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3105061/aviao-militar-russo-suspeito-de-violar-espaco-aereo-da-finlandia-no-natal#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-25T23:10+00:00",
+   "vista": "2026-12-25T23:29+00:00",
+   "resumen": "",
+   "texto": "Um avião militar russo é suspeito de ter violado hoje à noite o espaço aéreo da Finlândia, ao largo de Porvoo, no mar Báltico, anunciou o Ministério da Defesa daquele país nórdico, em comunicado. \"Levamos muito a sério esta presumível violação do nosso território e foi imediatamente aberta uma investigação\", declarou o ministro da Defesa, Antti Hakkanen, acrescentando que estará a cargo da Guarda de Fronteiras da Finlândia. Este novo incidente ocorre pouco tempo depois de o Presidente finlandês ter indicado que um engenho voador abatido na quarta-feira, no centro do país, era \"muito provavelmente\" um míssil de cruzeiro russo com explosivos. Contudo, o chefe de Estado precisou que, até ao momento, nada indicava tratar-se de um ato deliberado contra o país nórdico. Na quarta-feira, o comandante da Força Aérea finlandesa, Timo Herranen, informou que um objeto voador tinha atravessado a fronteira sudeste com a Rússia às 11:18 (hora local, 09:18 em Lisboa), em linha reta e a baixa altitude, e tinha sido abatido em território finlandês. Hoje, Herranen esclareceu que Moscovo tinha alertado Helsínquia para a aproximação de um míssil russo Kh-101. Por seu turno, a ministra dos Negócios Estrangeiros finlandesa, Elina Valtonen, anunciou ter convocado o embaixador russo, a quem reiterou o pedido de explicações às autoridades de Moscovo sobre a \"grave e excecional violação\" do espaço aéreo finlandês. O engenho entrou no espaço aéreo do país proveniente da Rússia, tendo sido acompanhado por caças F/A-18 Hornet durante cerca de 35 minutos, antes de ser abatido no centro da Finlândia, numa zona próxima do município de Pihtipudas, sem provocar vítimas. Segundo o Presidente finlandês, Alexander Stubb, que falou numa conferência de imprensa, o objeto era um míssil utilizado pelas forças russas em ataques contra cidades e infraestruturas energéticas na Ucrânia. \"O objeto que violou o nosso espaço aéreo na quarta-feira era muito provavelmente um míssil de cruzeiro russo e continha explosivos\", declarou Stubb. O chefe de Estado acrescentou, no entanto, que, nesta fase, não existem razões para acreditar que se tratou de um ato deliberado dirigido contra a Finlândia. \"A Finlândia não enfrenta qualquer ameaça militar direta\", afirmou, considerando, ainda assim, que o incidente foi \"muito grave\". Também hoje, a União Europeia, a NATO e a França manifestaram a sua \"total solidariedade\" com a Finlândia. A Finlândia, membro da NATO com a maior fronteira terrestre com a Rússia, registou este ano incursões de drones ucranianos e aeronaves militares russas, mas esta foi a primeira vez que abateu um objeto que violou o seu espaço aéreo. Após décadas de não-alinhamento militar, a Finlândia, tal como a Suécia, juntou-se à NATO após a invasão russa da Ucrânia, ocorrida em fevereiro de 2022. A adesão de Helsínquia à Aliança Atlântica aconteceu em abril de 2023. Violação do espaço aéreo finlandês? \"Ações irresponsáveis da Rússia\" O Governo francês associou hoje a Rússia à violação do espaço aéreo finlandês, denunciada por Helsínquia, e reafirmou a determinação em aumentar a pressão sobre Moscovo e reforçar o apoio à Ucrânia. Lusa | 19:10 - 25/12/2026",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Explosões ouvidas em Kyiv após fim da trégua de Natal",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3105058/explosoes-ouvidas-em-kiev-apos-fim-da-tregua-de-natal#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-25T22:48+00:00",
+   "vista": "2026-12-25T23:29+00:00",
+   "resumen": "",
+   "texto": "Explosões foram ouvidas esta noite em Kyiv após um alerta de mísseis russos, constataram os jornalistas da France-Presse na capital ucraniana, pouco mais de uma hora depois do fim do cessar-fogo de Natal entre a Rússia e a Ucrânia. Pelo menos duas explosões foram ouvidas depois desta trégua de 48 horas que tinha levado a uma diminuição significativa das hostilidades, apesar de violações relatadas pelos dois lados do conflito. O autarca de Kyiv, Vitali Klitschko, alertou os moradores para que permanecessem em abrigos, porque a cidade estava \"sob um ataque balístico\". Um jornalista do diário 'online' Kyiv Independent disse que diversas explosões foram ouvidas na capital às 00:05, horário local (22:05 em Lisboa), referindo o retomar pela Rússia de uma série de ataques apenas cerca de uma hora após o fim do cessar-fogo de Natal. Esta primeira trégua, alcançada após mediação dos Estados Unidos, entrou em vigor na quarta-feira à noite e terminou hoje às 21:01 (hora de Lisboa), 23:01 em Kyiv, de acordo com os termos acordados pelas duas partes. Durante esse período ambos os lados relataram violações pontuais do cessar-fogo, mas reconhecendo que não houve ataques em larga escala. Estão previstas mais duas breves pausas nos combates para o Ano Novo e para o Natal ortodoxo, celebrado a 07 de janeiro. [Notícia atualizada às 23h06] Leia Também: Já está em vigor a trégua de Natal entre Ucrânia e Rússia",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "PAN acusa Montenegro de continuar a \"namorar discurso da extrema-direita\"",
+   "enlace": "https://www.noticiasaominuto.com/politica/3105057/pan-diz-que-montenegro-ficou-aquem-em-mostrar-caminho#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-25T22:43+00:00",
+   "vista": "2026-12-25T23:29+00:00",
+   "resumen": "",
+   "texto": "A porta-voz do PAN considerou hoje que o primeiro-ministro, na sua mensagem de Natal, ficou aquém em mostrar aos portugueses \"uma visão e um caminho\" para o país, e acusou-o de \"continuar a namorar discursos da extrema-direita\". \"Apesar de reconhecer que o discurso do primeiro-ministro não poderia ir muito além numa noite como esta de Natal, é evidente que tem que passar a haver uma mensagem política mais assertiva, porque não basta dizer que não promete, é bom não termos aqui falsas promessas, mas os portugueses também precisam de esperança e precisam de alguém que, mais do que prometer, mostre uma visão, mostre um caminho\", criticou a deputada única. Em declarações à RTP, Inês Sousa Real acusou o primeiro-ministro de continuar a \"namorar mais aquilo que são os discursos da extrema-direita\". \"E daí, se calhar, termos ouvido falar tantas vezes neste discurso de Natal em alma portuguesa\", disse. \"Mas acho que seria importante que Luís Montenegro tivesse outros referenciais. Até mesmo do ponto de vista desportivo, porque nem todos os portugueses têm o mesmo ponto de partida que Cristiano Ronaldo. Se calhar atletas como Vasco Peso ou até mesmo Patrícia Mamona seriam exemplos a dar num país onde continuamos a ter desigualdades profundas, assimetrias regionais muito assinaladas\", defendeu, depois de Luís Montenegro ter voltado a referir-se à mentalidade vencedora a que aludiu no ano passado, então associada ao futebolista Cristiano Ronaldo. Como ponto positivo da mensagem, Inês Sousa Real considerou que Montenegro \"teve uma primeira palavra para com os mais vulneráveis do nosso país, o que acaba por ser também uma mudança de discurso bastante importante\" num contexto de aumento do custo de vida. O primeiro-ministro, Luís Montenegro, defendeu hoje na mensagem de Natal que o Governo está a reagir às dificuldades com \"respostas moderadas, previsíveis e realistas\", dizendo recusar \"vender ilusões\" com \"medidas populistas\" que podem afetar o equilíbrio das contas públicas e a imagem internacional do país. Leia Também: PS acusa PM de discurso de autoajuda \"deslocado da vida dos portugueses\"",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"Fala de mentalidade e de alma, mas desconhece o essencial\", acusa PS",
+   "enlace": "https://www.noticiasaominuto.com/politica/3105053/ps-acusa-pm-de-discurso-de-autoajuda-deslocado-da-vida-dos-portugueses#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-25T22:30+00:00",
+   "vista": "2026-12-25T23:29+00:00",
+   "resumen": "",
+   "texto": "O líder parlamentar do PS, Eurico Brilhante Dias, considerou hoje que o primeiro-ministro, na sua mensagem de Natal, fez um discurso de autoajuda e de autoelogio \"deslocado da vida concreta dos portugueses\". \"Mais uma vez um discurso de autoajuda. Fala de mentalidade e de alma, mas desconhece o essencial da vida dos portugueses. É uma mensagem sem futuro, procurou ser um autoelogio, mas um autoelogio deslocado da vida concreta dos portugueses que vivem pior. Não podemos voltar àquela máxima de Luís Montenegro, «o país está melhor, os portugueses é que não\", criticou Eurico Brilhante Dias. O deputado falava na sede nacional do PS, em Lisboa, numa reação à mensagem de Natal do primeiro-ministro, Luís Montenegro, para quem o Governo está a reagir às dificuldades com \"respostas moderadas, previsíveis e realistas\". Montenegro disse recusar \"vender ilusões\" com \"medidas populistas\" que podem afetar o equilíbrio das contas públicas e a imagem internacional do país. Na ótica do líder da bancada do PS, o chefe do executivo dirigiu-se ao país \"como se não vivesse a realidade da esmagadora maioria dos portugueses\", dando como exemplo o aumento do custo de vida e do cabaz alimentar. No Orçamento do Estado para 2027, socialistas propuseram que um cabaz alimentar (a definir pelo Governo) seja taxado com IVA de 0% no início do próximo ano, mas o primeiro-ministro recusa-se a implementar a norma, que será alvo de fiscalização por parte do Tribunal Constitucional, a pedido do Presidente da República. \"É cada vez mais difícil comprar casa, as rendas também aumentam. Os combustíveis voltarão a aumentar na próxima segunda-feira. O Governo, sabe-se, ganha dinheiro com os impostos dos combustíveis\", realçou Brilhante Dias. O dirigente do PS apontou ainda que o primeiro-ministro \"fala das descidas de IRS\", mas \"a mais substantiva ainda é uma herança dos governos do PS\", bem como \"o apoio nos combustíveis\". Brilhante Dias considerou que \"em muitos dos serviços públicos a degradação tem-se vindo a acentuar\", dando como exemplo a saúde e a educação. \"O PS não tem grandes expectativas quanto a este governo. Não esperava, de facto, uma mensagem muito diferente. Mas esperava, pelo menos, que o senhor primeiro-ministro olhasse para 2027 e dissesse aos portugueses que o futuro pode ser melhor, que há outras medidas para apoiar o custo de vida, que há outras iniciativas para os apoiar num momento tão difícil\", lamentou. Na sua terceira mensagem de Natal enquanto chefe de executivos PSD/CDS-PP, Luís Montenegro voltou a referir-se à mentalidade vencedora a que aludiu no texto do ano passado, então associada ao futebolista Cristiano Ronaldo, mas este ano centrada \"na alma portuguesa\", evocando o poeta Fernando Pessoa, e no mote de que o caminho escolhido pelo Governo \"está a valer a pena\". Leia Também: Carneiro critica Montenegro e acusa-o de \"brincar com vida das pessoas\"",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "PSD diz que Montenegro está \"ligado à realidade de cada português\"",
+   "enlace": "https://www.noticiasaominuto.com/politica/3105052/psd-diz-que-montenegro-revelou-ligacao-a-realidade-dos-portugueses#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-25T22:29+00:00",
+   "vista": "2026-12-25T23:29+00:00",
+   "resumen": "",
+   "texto": "O vice-presidente do PSD Alexandre Poço afirmou hoje que a mensagem de Natal de Luís Montenegro revelou um primeiro-ministro com \"os pés assentes no chão\" e ligado à realidade dos portugueses. \"É um primeiro-ministro com os pés bem assentes no chão, ligado à realidade concreta de cada português e com a noção clara daquilo que tem de fazer para conseguir dar a todos os portugueses uma oportunidade de terem melhores condições de vida\", disse Alexandre Poço. O vice-presidente social-democrata reagia desta forma à mensagem de Natal do primeiro-ministro Luís Montenegro, emitida hoje à noite pela televisão, na sede nacional do partido em Lisboa. Para Alexandre Poço, Luís Montenegro mostrou-se \"ligado aos portugueses e ciente das dificuldades pelas quais muitos passam\" e dos quais afirmou \"não se esquecer\". \"Desses mesmo que em tantos momentos necessitam do apoio da comunidade, do apoio das políticas publicas\", sublinhou, acrescentando que \"com consciência social forte, com empatia e com sensibilidade\" o primeiro-ministro mostrou \"um traço característico da sua governação, do seu pensamento e da sua ação\". \"É um primeiro-ministro com esperança, com ambição, que sabe o que tem vindo a fazer para transformar o país\", disse. O primeiro-ministro defendeu hoje que o Governo está a reagir às dificuldades com \"respostas moderadas, previsíveis e realistas\", recusando \"vender ilusões\" com \"medidas populistas\" que podem afetar o equilíbrio das contas públicas e a imagem internacional do país. Na sua terceira mensagem de Natal enquanto chefe de executivos PSD/CDS-PP, Luís Montenegro voltou a referir-se à mentalidade vencedora a que aludiu no texto do ano passado, então associada ao futebolista Cristiano Ronaldo, mas este ano centrada \"na alma portuguesa\", evocando o poeta Fernando Pessoa, e no mote de que o caminho escolhido pelo Governo \"está a valer a pena\". O chefe do executivo considerou que foi \"com esta alma\" que o país reagiu às tempestades do início de 2026 e que o Governo está a responder à crise na habitação e ao aumento da inflação, recordando algumas das medidas adotadas, incluindo o mais recente suplemento extraordinário para os beneficiários do abono de família. Numa mensagem gravada na residência oficial em São Bento, Montenegro começou por se referir às guerras e incertezas mundiais e às suas consequências para os portugueses. \"Sentimos a incerteza a entrar nas nossas casas. Pela bomba de gasolina, pelo aumento do custo de vida, pela resposta que tarda de um serviço público essencial, pela falta de acesso à habitação. Bem sabemos as dificuldades por que passam tantos e tantos portugueses\", reconheceu. O primeiro-ministro disse que não pretende \"vender ilusões ou oferecer fantasias\", mas considerou que, perante as dificuldades, é preciso ser arrojado e correr riscos. Montenegro enumerou os resultados económicos do país, as mudanças no setor da imigração, a \"segurança nas ruas\" ou os novos investimentos previstos em Portugal, como da Lego e da Lufthansa, para concluir que o caminho do seu executivo \"está mesmo a valer a pena\". Montenegro recordou ainda que, este ano, Portugal foi eleito à primeira volta para o Conselho de Segurança das Nações Unidas e, em 2027, vai liderar Grupo de Países do Sul da Europa, o MEDNOV. Leia Também: Montenegro defende equilíbrio orçamental e alerta contra \"aventuras\"",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Crise na habitação e elevado custo de vida marcam reações da oposição à mensagem de Natal de Montenegro",
+   "enlace": "https://rr.pt/noticia/politica/2026/12/25/crise-na-habitacao-e-elevado-custo-de-vida-marcam-reacoes-da-oposicao-a-mensagem-de-natal-de-montenegro/498906/?utm_medium=rss",
+   "publicada": "2026-12-25T22:12+00:00",
+   "vista": "2026-12-25T23:29+00:00",
+   "resumen": "\"Fala como não vivesse a realidade da esmagadora maioria dos portugueses\", critica Eurico Brilhante Dias. ​Já o vice-presidente do PSD elogiou a postura e escolhas de Montenegro ao longo do ano como um \"primeiro-ministro com os pés bem assentes no chão\".",
+   "texto": "Política\nCrise na habitação e elevado custo de vida marcam reações da oposição à mensagem de Natal de Montenegro\n25 dez, 2026 - 22:12 • Catarina Magalhães\n\"Fala como não vivesse a realidade da esmagadora maioria dos portugueses\", critica Eurico Brilhante Dias. Já o vice-presidente do PSD elogiou a postura e escolhas de Montenegro ao longo do ano como um \"primeiro-ministro com os pés bem assentes no chão\".\nMinutos depois do primeiro-ministro divulgar esta sexta-feira a mensagem de Natal deste ano, alguns partidos reagiram aos apelos de Luís Montenegro, que voltou a insistir numa \"mentalidade CR7\" para arriscar e \"decidir\".\nAté ao momento, representantes da oposição, como do Partido Socialista (PS), Bloco de Esquerda (BE), CDS-PP, Livre e PAN criticaram a \"mensagem muito curtinha\" e o \"discurso de autoajuda\" pouco \"consciente\" da crise na habitação e do elevado custo de vida que se vive no país.\nA Iniciativa Liberal e o PCP prometeram uma reação para este sábado. O Chega ainda não revelou quando vai reagir ao discurso.\nJá o vice-presidente do PSD, Alexandre Poço, elogiou a postura e escolhas de Montenegro ao longo do ano como um \"primeiro-ministro com os pés bem assentes no chão\".\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\nPS: uma \"mensagem sem futuro\"\nEm conferência de imprensa, o líder parlamentar do PS, Eurico Brilhante Dias, criticou o discurso do chefe do Governo em declarações à RTP Notícias.\n\"É a terceira intervenção do senhor primeiro-ministro e, mais uma vez, fala como não vivesse a realidade da esmagadora maioria dos portugueses\", lamentou. \"O custo dos bens alimentares, o custo de vida tem vindo a aumentar de forma sucessiva e é cada vez mais difícil comprar casa.\"\nexplicador\nSeguro promulga Orçamento, mas envia três normas para o Constitucional. E agora?\nO Orçamento do Estado para 2027 vai entrar em vigo(...)\nAumento do preço dos combustíveis, das taxas Euribor, das prestações das rendas e subida da taxa de risco de pobreza nos trabalhadores e crianças são outras críticas da \"mensagem sem futuro\" do primeiro-ministro.\nO representante socialista quis ainda relembrar a Montenegro que as descidas no IRS e o apoio nos combustíveis \"ainda são uma herança dos governos do PS\".\n\"E o que é que nos deu o senhor primeiro-ministro? Mais uma vez, um discurso de autoajuda. Fala de mentalidade e de alma, mas desconhece o essencial da vida dos portugueses\", atirou. \"Não podemos voltar àquela máxima de Luís Montenegro: o país está melhor, os portugueses é que não.\"\nBE: \"discurso pequenino face a um país grande\"\nTambém o coordenador do BE, José Manuel Pureza, acusou o chefe do Governo de \"vender ilusões\" sobre a facilidade em \"resolver o problema da habitação\", os aumentos salariais e as guerras.\n\"Vender ilusões é dizer mal da guerra e fazer tudo para que não haja qualquer travão à guerra, como dar quase de mão dada a Base das Lajes\", condenou.\nPara o bloquista, as medidas relembradas por Montenegro são \"populistas\" e disse que o primeiro-ministro fez um \"discurso pequenino face a um país grande\".\n\"Este foi um discurso pequenino face a um país grande que se levantou este ano, que derrotou o pacote laboral, que se levantou pela habitação e que vai derrotar a lei de Montenegro e de Ventura sobre o aumento das rendas sem limite\", numa referência à revisão do Regime do Arrendamento Urbano, ainda em discussão na Assembleia da República.\nSobre a preocupação pela habitação assumida por Montenegro, Pureza decidiu relembrar: \"Luís Montenegro disse que havia realmente uma crise severa na área da habitação, mas mandou carregar com a polícia sobre os manifestantes que se levantaram pelo direito à habitação.\"\nLivre: \"pouco foi dito\"\nO co-porta-voz Jorge Pinto, do Livre, considerou que Montenegro falou muito pouco sobre habitação, educação e saúde, numa \"mensagem muito curtinha à população\".\nTambém \"pouco foi dito\" sobre a educação e \"os milhares de alunos que ainda não têm professores\".\nNo entanto, para Jorge Pinto, Montenegro parece ter \"finalmente percebido que as coisas não estão bem para os portugueses\".\nMensagem de Natal do primeiro-ministro\nMontenegro admite “dificuldades” dos portugueses, mas insiste na “mentalidade CR7” para arriscar e “decidir”\nMensagem de Natal do primeiro-ministro volta a men(...)\nPAN: aquém em \"mostrar caminho\" para o país\nA porta-voz do PAN, Inês Sousa Real, considerou que Montenegro ficou aquém em mostrar aos portugueses \"uma visão e um caminho\" para o país, e acusou-o de \"continuar a namorar discursos da extrema-direita\".\n\"Apesar de reconhecer que o discurso do primeiro-ministro não poderia ir muito além numa noite como esta de Natal, é evidente que tem que passar a haver uma mensagem política mais assertiva, porque não basta dizer que não promete, é bom não termos aqui falsas promessas, mas os portugueses também precisam de esperança e precisam de alguém que, mais do que prometer, mostre uma visão, mostre um caminho\", criticou a deputada única.\n\"Até mesmo do ponto de vista desportivo, porque nem todos os portugueses têm o mesmo ponto de partida que Cristiano Ronaldo\", referiu, lamentando a invocação de Montenegro à \"mentalidade CR7\".\nPSD e CDS-PP aplaude Montenegro por não vender um \"país de fantasia\"\nO vice-presidente do PSD, Alexandre Poço, elogiou a mensagem de Natal de Montenegro por ter \"os pés assentes no chão\" e estar ligado à realidade dos portugueses.\n\"É um primeiro-ministro com os pés bem assentes no chão, ligado à realidade concreta de cada português e com a noção clara daquilo que tem de fazer para conseguir dar a todos os portugueses uma oportunidade de terem melhores condições de vida\", disse na sede nacional do partido em Lisboa.\nPara o social-democrata, o primeiro-ministro tem \"consciência social forte, com empatia e com sensibilidade\" pela população.\n\"É um primeiro-ministro com esperança, com ambição, que sabe o que tem vindo a fazer para transformar o país.\"\nNa mesma linha, o porta-voz do CDS-PP, Durval Tiago Ferreira, referiu-se à mensagem de Natal do chefe de Governo como \"cautelosa, humilde e responsável\".\n\"É uma intervenção cautelosa, é uma intervenção humilde até, é uma intervenção responsável, há dificuldades que não podem ser esquecidas, o custo de vida, o custo do combustível, mas ao mesmo tempo também temos que levar o país para a frente, tem que haver esperança, tem que haver alegria, tem que haver reformismo\", disse aos jornalistas na sede concelhia de Vila Nova de Gaia, no Porto.\n- Noticiário das 23h\n- 25 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "El desconocido órgano que educa las defensas",
+   "enlace": "https://www.canarias7.es/vivir/habitos/desconocido-organo-educa-defensas-20261226001055-ntrc.html",
+   "publicada": "2026-12-25T22:16+00:00",
+   "vista": "2026-12-25T23:29+00:00",
+   "resumen": "Dos estudios han determinado que el timo, una glándula del sistema inmunitario, tiene más importancia para la salud de la que los médicos creían",
+   "texto": "El desconocido órgano que educa las defensas\nDos estudios han determinado que el timo, una glándula del sistema inmunitario, tiene más importancia para la salud de la que los médicos creían\nSilvia Osorio e Isabel Toledo (gráficos)\nEn el pecho, entre el esternón y el corazón, se oculta un órgano que pasa desapercibido para casi todos: el timo. Pese a su nombre, no se trata de un engaño. Dos estudios de la Universidad de Harvard han descubierto que esta glándula del sistema inmunitario tiene más importancia de la que los médicos creían. Porque en el cuerpo humano no está todo escrito.\nEste pequeño órgano linfoide bilobulado de forma triangular se encuentra en el tórax detrás del esternón, entre los pulmones y encima del corazón.\nTráquea\nTimo\n(lóbulo\nderecho)\nTimo\n(lóbulo\nizquierdo)\nCorazón\nLinfocitos T\nSin ellos no funcionaría el sistema inmunitario.\nReciben este nombre porque maduran en el timo. También se conocen como células T.\nTamaño según la edad\nAl nacer: unos 5 x 4 cm y alrededor de 6 mm de espesor.\nInfancia o pubertad: alcanza su peso máximo, de 20 a 40 g.\n5 cm\n4 cm\nInvolución tímica\nEn la edad adulta comienza a involucionar y a ser reemplazado por grasa, por tejido adiposo.\nTejido linfoide activo\nTejido adiposo\nInfancia - adolescencia\nEdad adulta: 15 g como máximo.\nVejez: se reduce notablemente, unos 6 g hacia los 70-75 años. Queda casi camuflado entre grasa.\nEste pequeño órgano linfoide bilobulado de forma triangular se encuentra en el tórax detrás del esternón, entre los pulmones y encima del corazón.\nTráquea\nTimo\n(lóbulo\nderecho)\nTimo\n(lóbulo\nizquierdo)\nCorazón\nReciben este nombre porque maduran en el timo. También se conocen como células T.\nLinfocitos T\nSin ellos no funcionaría el sistema inmunitario.\nTamaño según la edad\nAl nacer: unos 5 x 4 cm y alrededor de 6 mm de espesor.\nInfancia o pubertad: alcanza su peso máximo, de 20 a 40 g.\n5 cm\n4 cm\nInvolución tímica\nEn la edad adulta comienza a involucionar y a ser reemplazado por grasa, por tejido adiposo.\nTejido linfoide activo\nTejido adiposo\nInfancia - adolescencia\nEdad adulta: 15 g como máximo.\nVejez: se reduce notablemente, unos 6 g hacia los 70-75 años. Queda casi camuflado entre grasa.\nEste pequeño órgano linfoide bilobulado de forma triangular se encuentra en el tórax detrás del esternón, entre los pulmones y encima del corazón.\nTráquea\nTimo\n(lóbulo\nderecho)\nTimo\n(lóbulo\nizquierdo)\nCorazón\nReciben este nombre porque\nmaduran en el timo. También\nse conocen como células T.\nSin ellos no funcionaría el sistema inmunitario.\nLinfocitos T\nTamaño según la edad\nAl nacer: unos 5 x 4 cm y alrededor de 6 mm de espesor.\n5 cm\nInfancia o pubertad: alcanza su peso máximo, de 20 a 40 g.\n4 cm\nInvolución tímica\nEn la edad adulta comienza a involucionar y a ser reemplazado por grasa, por tejido adiposo.\nTejido linfoide activo\nTejido adiposo\nInfancia - adolescencia\nEdad adulta: 15 g como máximo.\nVejez: se reduce notablemente, unos 6 g hacia los 70-75 años. Queda casi camuflado entre grasa.\nEste pequeño órgano linfoide bilobulado de forma triangular se encuentra en el tórax detrás del esternón, entre los pulmones y encima del corazón.\nTráquea\nTimo\n(lóbulo\nderecho)\nTimo\n(lóbulo\nizquierdo)\nCorazón\nReciben este nombre porque\nmaduran en el timo. También\nse conocen como células T.\nSin ellos no funcionaría el sistema inmunitario.\nLinfocitos T\nTamaño según la edad\nAl nacer: unos 5 x 4 cm y alrededor de 6 mm de espesor.\n5 cm\nInfancia o pubertad: alcanza su peso máximo, de 20 a 40 g.\n4 cm\nInvolución tímica\nEn la edad adulta comienza a involucionar y a ser reemplazado por grasa, por tejido adiposo.\nTejido linfoide activo\nTejido adiposo\nInfancia - adolescencia\nEdad adulta: 15 g como máximo.\nVejez: se reduce notablemente, unos 6 g hacia los 70-75 años. Queda casi camuflado entre grasa.\nEl timo tiene una misión muy concreta y esencial para la salud: generar linfocitos T, un tipo de glóbulos blancos que nos defienden de las infecciones y que son una de las células más relevantes del sistema inmune. En palabras coloquiales, estos linfocitos salen algo 'verdes' de la médula ósea y el timo lo que hace es entrenarlos. Actúa como una especie de 'escuela', que les enseña las amenazas a las que pueden estar expuestos y a distinguirlas de las células sanas del organismo.\n«Es como una fábrica. Nuestro sistema inmunitario, que nos defiende frente a las infecciones, consta de unos 100 millones de linfocitos T, especializado cada uno de ellos en un antígeno concreto. Este equipamiento tan amplio se empieza a generar en el timo durante la vida fetal y continúa a alto ritmo durante la infancia», afirma la doctora Juana Merino, codirectora del servicio de Inmunología e Inmunoterapia de la Clínica Universidad de Navarra. Es decir, influye en una labor clave para que el sistema inmunitario funcione de forma correcta.\nLo curioso es que su mayor actividad se concentra en los primeros años de vida –«alcanza el máximo tamaño antes de la pubertad», precisa la especialista– y a medida que envejecemos, encoge. «A partir de la pubertad, se inicia un proceso natural de involución tímica, con sustitución del tejido tímico por adiposo. Teóricamente, esto ocurre porque ya se han generado la mayoría de los linfocitos T de los que dispondrá el sistema inmunitario del individuo», explica. Pero, ¿significa que deja de ser importante? Esto es lo que se creía hasta ahora.\nMenor riesgo de cáncer\nAquí es donde entran en juego los dos estudios de Harvard de los que hablábamos al principio y que se han publicado en la revista 'Nature'. Han demostrado que el timo, aunque trabaje a menor ritmo, también es esencial en la edad adulta. Datos recientes demuestran que pueden persistir islotes de tejido tímico incluso a edades avanzadas que podrían seguir produciendo nuevos linfocitos T a lo largo de la vida. «Existe un interés creciente sobre su relevancia en la edad adulta, con datos que permiten cuestionar la creencia previa, según la cual su importancia se circunscribía a la infancia», asevera Merino.\nEs más, estas investigaciones determinaron que un buen funcionamiento de este órgano en personas adultas se asocia a un menor riesgo de cáncer, enfermedades cardiovasculares, trastornos metabólicos, inflamación sistémica y mortalidad por cualquier causa. Los resultados muestran que las personas que lo tenían en mejor estado tuvieron una mortalidad un 50% más baja que las que lo tenían más deteriorado. La doctora señala que la demostración de tejido tímico en cantidad variable en un adulto y su asociación con el estado de salud «es de extraordinario valor», pero también invita a la cautela.\n¿Clave para la longevidad?\n«Observar presencia tímica en una prueba de imagen no equivale a demostrar funcionalidad tímica», apunta. Y lo que es más importante: «Incluso, si este tejido observado fuera funcional, no queda demostrado que sea el responsable de la buena salud del individuo. Son necesarios estudios que demuestren relación causa-efecto entre la persistencia de tejido tímico y el buen estado de salud del individuo», remarca la especialista de la Clínica Universidad Navarra. Asimismo, se ha hablado del timo como pieza clave para la longevidad, pero la doctora Merino lo considera «una afirmación exagerada», ya que la inmunosenescencia (o deterioro de la respuesta inmune con la edad) depende «de múltiples factores».\nLo que está claro es que es un gran desconocido por varias razones. La primera, porque «no es un órgano que deba funcionar cotidianamente para que sigamos vivos, a diferencia de otros. Dicho en términos futbolísticos, organiza un equipo pero no juega el partido. Este, en términos inmunitarios, se juega en los ganglios o en las amígdalas, de los que sí tenemos evidencia directa en un momento u otro de nuestra vida o la de nuestros hijos», razona la experta. Por otro lado, pasa desapercibido debido a que se atrofia a partir de la pubertad:«Independientemente de que mantenga una función valiosa durante el resto de la vida, está claro que su contribución mayoritaria ocurre a su inicio». Sin embargo, quizá vaya siendo hora de que el timo forme parte de la conversación sobre salud.\nEl tabaco y el estrés crónico, grandes enemigos\nUna de las cosas que tampoco se conoce suficientemente del timo son los factores que determinan cuánto tejido de este órgano persiste en la vida adulta. Según explica la doctora Juana Merino, «hay personas sanas que conservan islotes de tejido tímico en grado variable, mientras que en otras no se detectan». La persistencia a lo largo de la vida se relaciona con los factores asociados a un estilo de vida, de forma que hábitos no saludables como el tabaquismo, sedentarismo, dieta rica en carbohidratos, obesidad y estrés crónico resultan perjudiciales. «A mayor consumo acumulado de tabaco o mayor índice de masa corporal (IMC), menor tejido tímico visible en las pruebas de imagen», apunta.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Qué conviene configurar antes de dejar a los niños la consola estas navidades",
+   "enlace": "https://www.canarias7.es/vivir/tecnologia/conviene-configurar-dejar-ninos-consola-navidades-20261226001228-ntrc.html",
+   "publicada": "2026-12-25T22:13+00:00",
+   "vista": "2026-12-25T23:29+00:00",
+   "resumen": "No se trata solo de limitarles. Los padres también tenemos que ponernos las pilas: los aparatos incluyen controles parentales que muchos no sabemos ajustar",
+   "texto": "Qué conviene configurar antes de dejar a los niños la consola estas navidades\nNo se trata solo de limitarles. Los padres también tenemos que ponernos las pilas: los aparatos incluyen controles parentales que muchos no sabemos ajustar\nHa llegado ese momento del año en que los niños están de vacaciones (navideñas, en este caso) y hay que entretenerlos. Y una de las ... cosas que más quieren, les gusta y les motiva son los videojuegos. Pero claro, hay que poner límites, una tarea complicada. Según el 'Anuario de la Industria del Videojuego en España 2025' que publica la Asociación Española de Videojuegos (AEVI), un 84% de los niños y niñas entre 6 y 11 años cuenta con al menos una plataforma de entretenimiento doméstico, porcentaje que asciende al 86% si hablamos de chavales entre los 12 y los 17 años.\nSon muchos los hogares que se enfrentan estos días a la ardua tarea de gestionar la situación. Porque aunque está probado científicamente que el ocio electrónico desarrolla la creatividad, la coordinación y la memoria (incluso la empatía y el trabajo en equipo a través de aquellos títulos pensados para jugarse en compañía), abundan los titulares sobre videojuegos violentos, adicciones y entornos de juego online poco recomendables. ¿Cómo asegurarnos entonces de que nuestro retoño juegue de forma responsable?\nComo ocurre con los ordenadores, las tabletas electrónicas o los teléfonos móviles, las consolas incluyen mecanismos de control parental que permiten supervisar las partidas de los más jóvenes y limitar el acceso a determinados contenidos. Unas herramientas en las que, desafortunadamente, no todos los progenitores reparan: un 23,2% de los consultados por el informe 'El uso de las tecnologías por los menores en España, edición 2025', a cargo del Centro de Investigaciones Sociológicas (CIS), reconoce que no saca partido a ninguna de las medidas de protección que tienen los dispositivos de sus hijos. Mayormente por no saber cómo hacerlo.\nLas aplicaciones de control\nPara ponerle remedio, los principales fabricantes de la industria del videojuego llevan años perfeccionando y simplificando sus sistemas de control parental, de forma que baste con descargarse una aplicación en el móvil para acceder a todos los ajustes necesarios. Sony cuenta así con la app 'PlayStation Family', Microsoft con 'Xbox Family Settings' y Nintendo con 'Control parental de Nintendo Switch', resultando esta última plataforma la predilecta de muchos niños por su cúmulo de juegos infantiles y familiares (de Mario a Kirby pasando por Animal Crossing o Pokémon).\n«Existen tres tipos de familias», cuenta Rosa Gil, responsable de comunicación de Nintendo España. «Están quienes configuran los controles parentales de las consolas antes de dárselas a los niños como regalo, quienes lo hacen con sus hijos delante explicándoles la importancia de cada ajuste y, por último, las que se desentienden por desconocimiento. Desde Nintendo abogamos, obviamente, por las dos primeras opciones», aporta.\nLa multinacional japonesa permite crear distintos perfiles de usuario en su consola (uno para los padres y otro para niños o adolescentes). A partir de ahí y mediante la app 'Control parental de Nintendo Switch' (disponible para iOS y Android), los adultos pueden restringir el tiempo de juego por días de la semana, llegando a acuerdos puntuales para ampliarlo. «No importa que el niño haga caso omiso, porque la aplicación alerta al padre y este puede activar a distancia el modo de espera de la consola», prosigue Gil.\nSistema PEGI\nLa aplicación también elabora informes sobre los juegos favoritos de los niños y el tiempo que han dedicado a cada uno, lo que, según Alejandro Fernández, experto en controles parentales también bajo el seno de Nintendo, motiva el imprescindible diálogo entre padres e hijos: «Así podemos explicarles por qué determinados géneros no son adecuados para ellos, además de recurrir a opciones como la limitación de juegos por edades».\nA este último respecto se instauró el sistema de clasificación por edades PEGI, que especifica con un número (en la carátula o la ficha descriptiva del producto, cuando se trata de una compra digital) la edad recomendada de cada juego. Así, podemos indicar en los controles parentales de la consola que se bloqueen aquellos títulos situados por encima de 7, 12 o 16 años (por poner tres ejemplos).\nRecientemente, este sistema reformuló sus políticas para proteger a los menores de las llamadas 'cajas de botín' (micropagos en los juegos al estilo de los clásicos 'sobres sorpresa', que comprabas sin saber lo que te iba a tocar), dado su componente adictivo. En adelante, cualquier juego que incluya estos elementos pasará a tener una clasificación de +16, lo que ha provocado casos tan llamativos como el del simulador de fútbol 'EA Sports FC 25', que se vendió como recomendado para mayores de 3 años, mientras que la versión de 2026 ha llegado a las tiendas como exclusiva para mayores de 16.\nJuegos online, ¿sí o no?\nOtro punto que suele despertar preocupación en los padres son las partidas por internet. «La primera decisión que debemos tomar es si queremos que nuestro hijo juegue online o no. No hay necesidad de ello. Además, hay juegos con modalidades online limitadas como 'Mario Kart World', que limita las interacciones a reacciones con iconos predefinidos en lugar de ofrecer chat de voz», señala Fernández.\nEn cualquier caso, los controles parentales también permiten elegir con qué contactos puede chatear el niño, si lo hace mediante voz e incluso si utiliza una cámara web. «Sea como fuere, para usar 'GameChat', la funcionalidad de chat de Nintendo Switch 2, se requiere que un adulto se haya suscrito previamente a Nintendo Switch Online, lo que descarta que los niños lo activen por su cuenta», concluye el experto, que recuerda que «si no estamos seguros de quiénes son los usuarios con los que el niño quiere hablar, las comprobaciones en la vida real son imprescindibles».\nEl tiempo no es lo único que importa\nAimar Intxaurrondo, psicólogo del proyecto divulgativo 'Good Game Generation', ofrece una idea crucial en cuanto a la supervisión de las partidas de nuestros hijos: «El número de horas transcurridas frente a la pantalla es solo un indicador más a la hora de entender el uso que hacen los niños de los videojuegos», apunta. Y se explica: «Como padres debemos interesarnos por las motivaciones del juego, sus temáticas y de qué forma han impactado en los menores, algo que solo se consigue mediante el diálogo. No está de más preguntarles cómo se lo han pasado, con quiénes han estado jugando y qué sensaciones les ha provocado».",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "El sol desbanca al viento como principal productor de electricidad en 2026 pero la factura se dispara un 40%",
+   "enlace": "https://www.canarias7.es/economia/sol-desbanca-viento-principal-productor-electricidad-2026-20261226000511-ntrc.html",
+   "publicada": "2026-12-25T22:11+00:00",
+   "vista": "2026-12-25T23:29+00:00",
+   "resumen": "Las renovables cierran el año con un nuevo récord que no consigue rebajar la tarifa regulada de un hogar medio, que rondará los 104 euros en diciembre",
+   "texto": "El sol desbanca al viento como principal productor de electricidad en 2026 pero la factura se dispara un 40%\nLas renovables cierran el año con un nuevo récord que no consigue rebajar la tarifa regulada de un hogar medio, que rondará los 104 euros en diciembre\nEl sol ya manda en el mix eléctrico español, pero los hogares pagan más por la luz. La factura de una familia media con tarifa ... regulada ronda en diciembre los 104 euros, un 40% más que hace un año, según los datos de la Organización de Consumidores y Usuarios (OCU). La fotovoltaica cerrará 2026 como primera fuente de electricidad del país, con el 21,3% de la producción, según las estimaciones de Red Eléctrica. Nunca había liderado un año completo sin sumar el autoconsumo.\nEl gas explica buena parte de la paradoja. La guerra de Irán y el bloqueo de Ormuz dispararon su precio: la referencia europea cotizaba en enero entre 30 y 40 euros por megavatio hora, rebasó los 100 a finales de octubre y rondaba el martes los 70 euros. La electricidad se ha encarecido cerca de un 50% en el mercado mayorista, con toda la subida concentrada en la segunda mitad del año. El primer semestre fue, de media, más barato que el de 2025.\nLos 8,2 millones de consumidores con tarifa regulada son los más expuestos. Su recibo tipo encadena siete meses de subidas y en noviembre alcanzó los 98,99 euros, el nivel más alto en cuatro años. Un año antes pagaban 69,91. La OCU atribuye el último repunte sobre todo a los mercados de futuros, que también cuentan en el cálculo de esa tarifa.\nEl precio cambia con las horas. A mediodía, cuando más sol hay, la producción fotovoltaica lo hunde: hasta mediados de octubre, el mercado sumó 951 horas a cero o en negativo, más que en todo 2025, según la patronal SolarPower Europe. Al anochecer, los hogares encienden luces, cocinas y calefacción, los paneles se paran y, si no sopla el viento, entran las centrales de gas. Su oferta, la más cara, fija entonces lo que cobran todas las demás.\nEspaña está a 25 puntos de su objetivo renovable para 2030\nEn diciembre, el gas ha mandado casi todo el día. El megavatio hora ha costado de media 186,5 euros en los primeros 23 días del mes, un 140% más que hace un año. Durante la primera quincena no bajó ningún día de los 200 euros. La última borrasca trajo viento y lluvia, y el domingo 20 cayó a 27. «Estamos en precios de crisis energética», señala Antonio Aceituno, consejero delegado de la consultora Tempos Energía.\nNoticia relacionada\n- José A. González\nEspaña ha generado más electricidad renovable que nunca: 159 teravatios hora (TWh), un 4,6% más que en 2025. Su cuota, en cambio, apenas se mueve. Cerrará el año en el 55,6%, una décima más que el anterior y por debajo del 56,8% de 2024. La fotovoltaica creció casi un 20%, pero los embalses produjeron menos y la eólica, líder desde 2023, bajó del 21,6% al 20,5% del total. El gas subió del 16,8% al 18% y pisa los talones a la nuclear.\nParte de ese gas responde al escudo antiapagón. Desde abril de 2025, Red Eléctrica mantiene más centrales encendidas para dar estabilidad a la red. La empresa cifra el refuerzo en menos de 275 millones de euros hasta noviembre. El conjunto de los servicios de ajuste, que equilibran el sistema, costó más de 5.135 millones, un 35,6% más.\n21,3%\nde la electricidad de 2026\nes fotovoltaica, que lidera por primera vez el año completo\nLos consumidores pagan también cuando sobra electricidad. Si la red se satura, Red Eléctrica ordena parar a algunas centrales, y varias cobran por no producir una energía que ya habían vendido. La Comisión Nacional de los Mercados y la Competencia (CNMC) ha detectado precios cercanos a los 1.000 euros por megavatio hora y propuso el martes un tope de 50. Quiere aplicarlo antes de la primavera, cuando prevé que el problema vaya a más.\nEl reto de almacenar el sol\nLas baterías y el bombeo hidráulico guardan parte del sol del mediodía para la noche, pero este año solo han movido algo más de 10 TWh, frente a una demanda de 264. Y el sector construye menos: ha puesto en marcha 7,8 gigavatios renovables, incluido el autoconsumo, frente a los 11,6 de 2025. SolarPower Europe augura que la nueva potencia solar caerá otro 23% en 2027, lastrada por los precios bajos en las horas de sol y los recortes de producción.\nEl Gobierno de Pedro Sánchez, hoy en funciones, fijó en 2024 la meta de que el 81% de la electricidad sea renovable en 2030, 25 puntos más que ahora. El PP, que negocia con Vox la investidura de Alberto Núñez Feijóo, promete en su programa reformular «con realismo» ese plan de energía y clima, el PNIEC, y tramitar en cien días la prórroga de las nucleares. Vox quiere recuperar el plan nuclear y rechaza la instalación «descontrolada» de grandes plantas renovables.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "La década en la que Gran Bretaña perdió el miedo a provocar",
+   "enlace": "https://www.canarias7.es/cultura/decada-gran-bretana-perdio-miedo-provocar-20261226001145-ntrc.html",
+   "publicada": "2026-12-25T22:11+00:00",
+   "vista": "2026-12-25T23:29+00:00",
+   "resumen": "Los 90. La Tate Britain de Londres expone un centenar de obras, fotografías y prendas de moda que reconstruyen la revolución cultural de una generación icónica",
+   "texto": "La década en la que Gran Bretaña perdió el miedo a provocar\nLos 90. La Tate Britain de Londres expone un centenar de obras, fotografías y prendas de moda que reconstruyen la revolución cultural de una generación icónica\nIvannia Salazar-Saborío\nEn la tienda de la Tate Britain, a la salida de la exposición, se vende, entre otros objetos, un walkman con sus característicos auriculares de ... espuma naranja, aquellos que los jóvenes de los 90 llevaban puestos por la calle, cargando las cintas de casete en la mochila cuando Spotify era ciencia ficción. Lo que hace tres décadas era un aparato de uso cotidiano se ha convertido ahora en un objeto de nostalgia, una pequeña reliquia tecnológica que parece resumir la fascinación contemporánea por todo aquello que alguna vez fue moderno y que hoy llamamos 'vintage'. Los años noventa han regresado a la moda, a la música y a la cultura popular, aunque quizá nunca llegaron a marcharse del todo. Detrás de los pantalones anchos, las cámaras analógicas, las cintas de casete y las fotografías de Kate Moss hubo una década compleja, marcada por una extraordinaria efervescencia creativa, profundas transformaciones sociales y una generación que se propuso cuestionar las convenciones heredadas.\nEs precisamente esa historia la que reconstruye 'The 90s: Art and Fashion', la exposición que reúne en la Tate Britain de Londres más de un centenar de fotografías, pinturas, esculturas, películas y prendas de vestir que exploran uno de los periodos más influyentes de la cultura británica reciente. La muestra, que podrá visitarse hasta el 14 de febrero de 2027, propone un recorrido por una época en la que los límites entre el arte, la moda, la música y la vida cotidiana comenzaron a desdibujarse, mientras Gran Bretaña trataba de reinventar su identidad cultural después de los difíciles años ochenta.\nSu comisario, Edward Enninful, antiguo director de 'British Vogue' y una de las figuras más influyentes de la moda contemporánea, conoce aquel periodo desde dentro. Su mirada atraviesa una exposición en la que conviven los nombres consagrados de la generación de los Young British Artists, conocidos como YBA, con fotógrafos de clubes nocturnos, diseñadores de vanguardia y creadores que durante mucho tiempo permanecieron fuera del relato dominante.\n«En los 90 no tenías que preocuparte por las redes sociales: podías experimentar y crecer», explica el comisario de la muestra, Edward Enninful\n«El optimismo: eso fue lo que definió los noventa», recuerda Enninful. «No había mucho dinero circulando, pero tampoco necesitábamos demasiado. Teníamos imaginación». Aquella libertad creativa es uno de los hilos conductores de la exposición. La Tate describe una generación que, tras las dificultades económicas de los ochenta, desarrolló una actitud de «hazlo tú mismo», reivindicando la imperfección, la espontaneidad y una belleza alejada de los modelos tradicionales.\nLas fotografías de Corinne Day, Juergen Teller y Nigel Shafran, publicadas en revistas convertidas en auténticos laboratorios visuales, muestran rostros sin artificio, cuerpos alejados de los ideales dominantes y escenas cotidianas que difícilmente habrían ocupado antes las páginas de una publicación de moda. Era el nacimiento de una estética que el museo identifica con la «antimoda» del grunge, una reacción frente al glamour cuidadosamente construido de la década anterior.\nKate Moss encarnó como pocas figuras aquella transformación. Su apariencia frágil e informal contrastaba con la de las supermodelos de los ochenta, aunque aquella estética, bautizada como 'heroin chic' por su asociación con la extrema delgadez y el consumo de drogas, también despertó fuertes críticas por idealizar cuerpos enfermizamente delgados y promover cánones de belleza asociados a los trastornos alimentarios.\nPistas de baile\nUna de las imágenes más representativas es aquella en la que Moss aparece con un vestido transparente de Liza Bruce, y terminó convertida en símbolo de la época. Enninful confesó a 'Dazed' que intentó conseguir la prenda original para la exposición, aunque finalmente no fue posible. En su lugar, el museo muestra la célebre fotografía.\nLa Tate recupera también el trabajo de Eileen Perrier y Roshini Kempadoo, cuyas imágenes contribuyeron, según destaca la institución, a ampliar las nociones convencionales de belleza. La revolución estética se desarrollaba en paralelo a una discusión más profunda sobre raza, identidad y representación.\nPero aquella transformación no ocurrió únicamente ante las cámaras. Una parte fundamental de la energía cultural de los noventa surgió de las pistas de baile, los clubes nocturnos y las fiestas organizadas fuera de los circuitos comerciales. El acid house, el jungle, el hip-hop y el drum and bass transformaron la vida nocturna británica y crearon nuevas formas de comunidad.\nEnninful recuerda en 'British Vogue' una época en la que era habitual salir de fiesta y acudir directamente al trabajo. «No tenías que preocuparte por las redes sociales: podías experimentar y crecer», explica el comisario, para quien los noventa fueron años de búsqueda de identidad, pero también de diversión y libertad personal.\nLas fotografías de Dave Swindells, Peter J. Walsh y Tony Davis documentan esa explosión musical en locales como The Haçienda, en Manchester, o Bagley's, en Londres. En sus imágenes aparecen multitudes entregadas al baile, luces que apenas permiten distinguir los rostros y jóvenes que comparten una experiencia colectiva.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Los oficios y tradiciones de antaño vuelven por Navidad en el 39º Belén Viviente de Veneguera",
+   "enlace": "https://www.canarias7.es/canarias/gran-canaria/oficios-tradiciones-antano-vuelven-navidad-39o-belen-20261225225230-nt.html",
+   "publicada": "2026-12-25T22:06+00:00",
+   "vista": "2026-12-25T23:29+00:00",
+   "resumen": "Más de 100 vecinos y vecinos hicieron posible la representación que convierte al barrio en un escenario de la Canarias de antaño",
+   "texto": "Los oficios y tradiciones de antaño vuelven por Navidad en el 39º Belén Viviente de Veneguera\nMás de 100 vecinos y vecinos hicieron posible la representación que convierte al barrio en un escenario de la Canarias de antaño\nMogán\nMogán celebró este 25 de diciembre una de las tradiciones más queridas de su calendario navideño: el Belén Viviente de Veneguera, que cumplió su 39ª ... edición. Más de 100 vecinos y vecinas hicieron posible esta representación del nacimiento de Jesús, que cada año convierte el barrio en un escenario de la Canarias de antaño, recuperando oficios, costumbres y escenas de la vida cotidiana de generaciones pasadas. La música folclórica, los juegos populares y las degustaciones de productos tradicionales completaron esta celebración.\nUna gran multitud de visitantes de distintos puntos de Gran Canaria se acercaron hasta Veneguera para disfrutar de esta cita, que arrancó a las 17.30 horas con la Misa de Navidad. La iglesia acogió a los fieles a los niños y niñas así como a otros vecinos y vecinas del barrio ataviados con la vestimenta tradicional canaria, que acompañaron a los principales protagonistas del belén. En esta ocasión, los vecinos Garoé García Saavedra y Ariana Oliva García representaron a José y María, respectivamente. En esta ocasión, el Niño Jesús estuvo representado por un realista muñeco.\nAl finalizar la liturgia, un grupo de danza folclórica formado por vecinos y vecinas del municipio, entre estos, la alcaldesa de Mogán, Onalia Bueno, dedicó en la plaza anexa el tradicional baile de 'La Cunita' a María, José y el Niño Jesús. Seguidamente, la comitiva emprendió el camino hacia el espacio natural La Cardonera al son de la música y los bailes tradicionales, con María y el Niño Jesús a lomos de un burrito y José acompañándolos a pie. Allí, poco antes de las 19.00 horas, dio comienzo la recreación del Belén Viviente, con el nacimiento de Jesús como escena central y más de un centenar de vecinos y vecinas dando vida a los oficios y costumbres de la Canarias de antaño.\nEn esta edición, organizada por el Colectivo Belén Viviente de Veneguera con la colaboración del Ayuntamiento de Mogán, el Cabildo de Gran Canaria y la FEDAC, los asistentes pudieron contemplar cómo trabajaban los carpinteros, herreros, pedreros, lavanderas y planchadoras, así como artesanos de la madera, el cuerno, el timple y la empleita de millo. Tampoco faltaron las escenas dedicadas a la elaboración del carbón, la molienda del grano y las labores del campo, con fincas de tomates, millo y papas que recordaron la estrecha vinculación del pueblo canario con la tierra.\nEl recorrido permitió también asomarse a una casa canaria con sus costureras y juguetes de madera, un patio tradicional, un economato y una choza de jornalero, espacios que evocaron una forma de vida marcada por el trabajo y la sencillez. La ganadería tuvo igualmente su protagonismo con los corrales de ovejas, el gallinero, el chiquero, la yunta de vacas con demostraciones de arrastre y las colmenas de abejas.\nLa nostalgia estuvo también presente en los juegos de toda la vida, como la bola canaria, la petanca, el dominó, la baraja, la ruleta y la pesca de botellas, que compartieron espacio con demostraciones del tradicional Salto del Pastor. No faltaron los aromas y sabores de antaño, con degustaciones de pan de leña recién hecho, tortillas, caldo, bollos, queso y suero, naranjas, mermeladas caseras de frutas del municipio, guarapo y café tostado. La tienda de aceite y vinagre el turronero completaron este viaje a las costumbres de generaciones pasadas.\nLa música puso banda sonora a esta celebración con la participación de la Parranda Tempranillo, la Agrupación Folclórica Labrantes de Arucas y la Agrupación Folclórica Umiaya, de San Fernando de Maspalomas, cuyas actuaciones contribuyeron a llenar de ambiente festivo los diferentes rincones del Belén.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Las rupturas más sonadas de 2026: de sólidos matrimonios a idilios fugaces",
+   "enlace": "https://www.canarias7.es/revista-c7/rupturas-sonadas-2026-solidos-matrimonios-idilios-fugaces-20261226000423-ntrc.html",
+   "publicada": "2026-12-25T22:05+00:00",
+   "vista": "2026-12-25T23:29+00:00",
+   "resumen": "Paz Vega, Carlos Latre y Pink han puesto fin a más de dos décadas de vida en común con sus parejas",
+   "texto": "Las rupturas más sonadas de 2026: de sólidos matrimonios a idilios fugaces\nPaz Vega, Carlos Latre y Pink han puesto fin a más de dos décadas de vida en común con sus parejas\nNi las bodas de plata, ni los hijos en común, ni los negocios compartidos han sido garantía de continuidad sentimental en 2026 para algunas de ... las parejas con más recorrido en común del panorama social. En abril trascendía la separación de Paz Vega y Orson Salazar tras 25 años juntos, tres hijos y una estrecha relación profesional ya que, además de marido, el empresario venezolano era representante de la actriz sevillana. Meses después, en verano, Carlos Latre y Yolanda Marcos ponían fin a 22 años de matrimonio y casi tres décadas de relación, además de una hija y empresas en común.\nTambién Eugenia Silva y Alfonso de Borbón decidieron separarse en febrero, después de trece años juntos y dos hijos. La modelo ha hablado posteriormente de la excelente relación que ha logrado con su expareja a pesar de la ruptura. Al otro lado del Atlántico, Pink y Carey Hart confirmaron en diciembre el final de su matrimonio. La cantante presentó la demanda de divorcio en Nueva York el día 8, tras veinte años casados. Una decisión que ambos calificaron como «meditada».\nEl desafío de separar lo sentimental de lo profesional ha marcado también la nueva etapa de Javier Calvo y Javier Ambrossi. Aunque su ruptura trascendió a finales de 2025, los Javis han demostrado durante 2026, con proyectos como 'La bola negra', que su entendimiento creativo ha sobrevivido a más de una década de relación sentimental.\nEl otoño ha sido convulso en el entorno de los Rivera. En octubre, Tana Rivera y Andrés Roca Rey rompían tras seis meses de noviazgo y un verano en el que llegaron a circular hasta rumores de boda, a pesar de lo prematuro del noviazgo. Por otro lado, en noviembre trascendía la separación de su tío, Cayetano Rivera, y Tamara Gorro. Según adelantó 'Y ahora Sonsoles', fue la colaboradora de televisión quien decidió terminar el noviazgo para centrarse en su recuperación y en sus hijos. Para sorpresa de todos, Cayetano decidió hacer un comunicado en el que, si bien no daba las razones de la ruptura, se hacía corresponsable del fin de la relación.\nDel mismo círculo de amistades de Tana, Victoria Federica y Jorge Navalpotro han protagonizado informaciones contradictorias sobre su separación a finales de noviembre, coincidiendo con el viaje de la nieta del rey emérito a Perú y México junto a Roca Rey. Por su parte, Alba Díaz y Marcos Terrones terminaron de mutuo acuerdo con tres años de relación en noviembre.\nMenos discreto ha sido el final de Blanca Romero y Quique Sánchez Flores. Tras un año de noviazgo con varias idas y venidas, la actriz acudió el 27 de noviembre al plató de '¡De viernes!' para relatar los episodios de desconfianza que, según su versión, precipitaron la ruptura. Su arrolladora personalidad la ha convertido en la estrella de las últimas semanas.\nTambién en noviembre, Joana Sanz y Dani Alves iniciaban una nueva etapa por separado. Tras nueve años de unión, en los que incluso superaron las acusaciones de agresión sexual al futbolista, y una hija en común, la modelo atribuyó el distanciamiento a la creciente dedicación religiosa del exfutbolista brasileño.\nAntes que todos ellos, en mayo, Rosa López anunció el final de sus seis años de relación con el policía Iñaki García, descartando la existencia de terceras personas. Junio trajo consigo las separaciones de Ana Mena y Óscar Casas y de Pablo Alborán y Juan Sesma, cuya ruptura trascendió después de que el cantante se declarase disponible durante un concierto en Mérida. En julio eran Pitingo y Laura Escuredo quienes cancelaban sus planes de boda, apenas cinco meses después de anunciar su compromiso. También estaban comprometidos Vinícius Júnior y Virginia Fonseca cuando volvieron a romper tras una reconciliación estival que le llevó a hablar de matrimonio.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Una cuarta parte del potencial renovable se desperdicia",
+   "enlace": "https://www.canarias7.es/economia/cuarta-parte-potencial-renovable-desperdicia-20261226000453-ntrc.html",
+   "publicada": "2026-12-25T22:04+00:00",
+   "vista": "2026-12-25T23:29+00:00",
+   "resumen": "La patronal del sector calcula que se pierden 40 TWh al año, lo que consumen más de 11 millones de hogares, por falta de redes, almacenamiento y demanda",
+   "texto": "Una cuarta parte del potencial renovable se desperdicia\nLa patronal del sector calcula que se pierden 40 TWh al año, lo que consumen más de 11 millones de hogares, por falta de redes, almacenamiento y demanda\nLa energía verde sigue sumando teravatios hora al sistema eléctrico español, pero una parte cada vez mayor se desperdicia porque la red no puede absorberla. ... La patronal APPA Renovables cifra la pérdida en unos 40 teravatios hora (TWh) al año, el consumo de más de 11 millones de hogares. Equivale a casi dos meses de demanda de todo el país.\nEl sector los llama vertidos. La mayoría son técnicos: Red Eléctrica ordena parar a las plantas para proteger la red. Este año rozan los 29 TWh, casi un 50% más que en 2025. El resto son económicos: a mediodía sobra tanta electricidad que a las empresas no les compensa producirla.\nAPPA lo achaca a la falta de almacenamiento y de demanda, al desequilibrio entre tecnologías y al escudo antiapagón. «Debemos pasar de instalar renovables a integrar renovables», afirma su director general, José María González Moya.\nOtros cálculos rebajan la cifra, pero confirman la tendencia. La patronal fotovoltaica UNEF estima que los recortes a las plantas solares pasaron del 2,6% al 6% entre los siete primeros meses de 2025 y los de 2026.\nAPPA pide más redes, baterías y bombeo, y electrificar la industria, el transporte y la climatización. Con esas medidas, sostiene, las renovables pasarían del 55,6% al 63% de la producción.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "¿Qué reverencia?",
+   "enlace": "https://www.canarias7.es/opinion/rosa-belmonte-reverencia-20261226000438-ntrc.html",
+   "publicada": "2026-12-25T22:04+00:00",
+   "vista": "2026-12-25T23:29+00:00",
+   "resumen": "Adelante Andalucía no va a ir a la ronda de consultas con el Rey: «Nuestra única reverencia se la hacemos al Pueblo». Sí, vale, pero participas en el sistema de una monarquía parlamentaria",
+   "texto": "En diagonal\n¿Qué reverencia?\nAdelante Andalucía no va a ir a la ronda de consultas con el Rey: «Nuestra única reverencia se la hacemos al Pueblo». Sí, vale, pero participas en el sistema de una monarquía parlamentaria\nRosa Belmonte\nJosé Ignacio García, el líder de Adelante Andalucía, un señor encantado de que exista el nacionalismo andaluz (otro nacionalismo), dice que su partido no va ... a ir a la ronda de consultas con el Rey. Están muy orgullosos de ello y la razón es que son una fuerza republicana. «Nuestra única reverencia se la hacemos al Pueblo». Sí, vale, pero participas en el sistema de una monarquía parlamentaria y tienes diputados en el Parlamento. Y nadie esperaba reverencia alguna. No se estila. Llegó Cayetana Álvarez de Toledo como presidenta del Congreso a la Zarzuela y la hizo ante el Monarca. No está acostumbrado el Rey cuando le llegan los políticos. Los que le han estado llegando estos años. Tampoco eran marquesas. Y no se va a quejar el Rey de algo así. No es el rey de Siam. En una cena en casa de alguien, una señora hizo la reverencia a la Infanta Elena y esta se sorprendió. «Vaya, alguien que sabe lo que tiene que hacer. Tanto tuteo, tanto tuteo».",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Belén viviente",
+   "enlace": "https://www.canarias7.es/opinion/rosa-palo-belen-viviente-20261226000405-ntrc.html",
+   "publicada": "2026-12-25T22:04+00:00",
+   "vista": "2026-12-25T23:29+00:00",
+   "resumen": "Aisha Cali cumple hoy un mes y seis días. Nació el 20 de noviembre a bordo de un cayuco que intentaba llegar desde la costa africana hasta El Hierro",
+   "texto": "A la última\nBelén viviente\nAisha Cali cumple hoy un mes y seis días. Nació el 20 de noviembre a bordo de un cayuco que intentaba llegar desde la costa africana hasta El Hierro\nHoy, en este sábado perdido entre lo que ya hemos celebrado y lo que nos queda por celebrar, Aisha Cali cumple un mes y seis ... días. Nació el 20 de noviembre a bordo de un cayuco que intentaba llegar desde la costa africana hasta El Hierro. Su madre, que había salido de su país huyendo del hambre, la violencia y la desesperación, rompió aguas en medio de otras, las del Atlántico. Después, la recién parida, todavía ensangrentada, y la recién nacida pasaron cuatro días a la deriva, expuestas al frío, a la sed y a la incertidumbre de no saber si alguna vez llegarían a alguna parte.\nCali viene de Calíope, como la embarcación de Salvamento Marítimo que la rescató de un mar tormentoso. Sus tripulantes fueron su buey y su mula, sus pastorcillos y sus Reyes Magos, todo a la vez. Lo pienso al ver el belén que tengo sobre una mesita. Es pequeño, discreto; un nacimiento donde no hay ni musgo, ni casitas, ni río de papel de plata, pero que cuenta el mismo relato que, con fe o sin ella, llevamos contándonos toda la vida: la de unos padres que tuvieron que huir de un rey que quería matar a su hijo. Porque Herodes hay de muchos tipos. Y en muchas épocas.\nLa historia de Aisha Cali no está escrita en ningún libro sagrado, solo en los periódicos. Es, fue, una de esas noticias que nos conmueven durante un rato, y luego pasamos a otra cosa, mariposa. Yo, la primera, que tengo una envidiable capacidad para que las desgracias ajenas no me estropeen mucho la mañana. Pero, en realidad, esa niña es un belén viviente al que algunos no quieren ni acercarse. Qué cosas: tanto reivindicar el portal de Belén para acabar queriendo echar a quienes ahora ocupan aquel pesebre.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Política nupcial",
+   "enlace": "https://www.canarias7.es/opinion/felipe-benitez-reyes-politica-nupcial-20261226000352-ntrc.html",
+   "publicada": "2026-12-25T22:03+00:00",
+   "vista": "2026-12-25T23:29+00:00",
+   "resumen": "El único aliado posible del PP no es otro que su principal enemigo",
+   "texto": "Política nupcial\nEl único aliado posible del PP no es otro que su principal enemigo\nSalvo un giro inverosímil en el guion previsto y previsible, la posibilidad de que el PP y Vox firmen un pacto de Gobierno, con reparto ... proporcional de carteras, cargos y chiringuitos, tiene el mismo grado de intriga que una película de trama romántica: al final, pese a todas las vicisitudes, obstáculos y reticencias, hay boda. La película suele terminar ahí, en ese instante de plenitud, de modo que amablemente se nos evita el relato de la deriva de la vida matrimonial, que puede resultar apacible o tormentosa, o ambas cosas a la vez.\nEn el caso del PP y Vox, el asunto se complica un poco o se simplifica mucho, según se quiera mirar, ya que no se trataría de un enlace por amor, sino de un matrimonio de conveniencia; y ahí se supone que prevalece el mutuo interés pragmático frente a las fantasías sentimentales. Sin amor verdadero resulta difícil que las alianzas acaben bien, aunque, ¿quién sabe? Igual los contrayentes acaban encontrando un punto de equilibrio entre la desconfianza y el desprecio recíprocos y son dichosos durante unos tres años y medio, sobre todo si Vox atenuase su papel sobreactuado de macho ibérico dominante y valentón frente a la derechita cobarde y, de paso, moderase su síndrome de creerse predestinado a llevar con firmeza épica las riendas de la patria. No parece imposible: según hemos podido comprobar en los gobiernos autonómicos en que comparten poder, el PP tiende a plegarse con docilidad a las exigencias involutivas de la ultraderecha, como si sus dirigentes hubiesen acatado las directrices para la perfecta casada que fijó fray Luis de León: obediente, callada, hacendosa, decorosa y ahorradora, entre otras virtudes tan útiles para la administración hogareña como para la administración pública.\nLa situación no deja de resultar curiosa: el único aliado posible del PP no es otro que su principal enemigo, porque, si bien el anterior Gobierno soportó una fragilidad agónica a causa de algunos de sus socios de investidura, el posible Gobierno de coalición que se avecina puede resultar turbulento no ya desde su primer día, sino incluso antes de su formación. Consciente de que los socios minoritarios de un Gobierno acaban pagando un precio ruinoso en las siguientes elecciones, cabe la posibilidad de que Vox no gobierne a favor del Gobierno del que forme parte, sino que se presente como una víctima sufriente de la tibieza de su socio para abordar los problemas capitales de esa extraña España legendaria que ellos tienen dentro de la cabeza.\nSiguiendo con el símil nupcial: si las cosas van por su cauce, la alianza de oro que Vox regalará al PP será un anillo con veneno, como los de los Borgia, y en el pecado llevarán los de Feijóo la penitencia: por querer ser gobernantes, acabarán siendo rehenes.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "La murga Ni + Ni - ensaya sobre el yacimiento arqueológico de La Cerera",
+   "enlace": "https://www.laprovincia.es/videos/gran-canaria/2026/12/26/murga-ensaya-yacimiento-arqueologico-cerera-137832351.html",
+   "publicada": "2026-12-25T23:05+00:00",
+   "vista": "2026-12-25T23:29+00:00",
+   "resumen": "Los 44 componentes de la murga Ni + Ni - ensayan estos días en Arucas sobre los restos de una vivienda en la que hace siglos se molía gofio, se cocinaban alimentos y se fabricaban herramientas. Bajo sus pies, protegido por un suelo de cristal, sobrevive uno de los vestigios más desconocidos del pasado aborigen de Gran Canaria, que sacó a la luz un pequeño ídolo y cerámicas decoradas. El yacimiento arqueológico de La Cerera, relegado durante años al olvido, encuentra ahora un aliado inesperado en esta formación carnavalera de apenas un año de vida, que compagina los preparativos para su primera",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "La murga Ni + Ni - ensaya sobre el yacimiento arqueológico de La Cerera",
+   "enlace": "https://www.laprovincia.es/fotos/gran-canaria/2026/12/25/murga-ensaya-yacimiento-arqueologico-cerera-137832366.html",
+   "publicada": "2026-12-25T22:59+00:00",
+   "vista": "2026-12-25T23:29+00:00",
+   "resumen": "La murga Ni + Ni - ensaya sobre el yacimiento arqueológico de La Cerera.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El Belén Viviente de Mogán: Veneguera vieja a la memoria de Canarias entre herreros, lavanderas y pan de leña",
+   "enlace": "https://www.laprovincia.es/gran-canaria/2026/12/25/belen-viviente-mogan-veneguera-vieja-137828369.html",
+   "publicada": "2026-12-25T22:43+00:00",
+   "vista": "2026-12-25T23:29+00:00",
+   "resumen": "El olor a pan recién hecho en un horno de leña, el trabajo de los herreros y carpinteros, las lavanderas y las partidas de dominó dibujan cada Navidad en Veneguera una estampa de otros tiempos. El barrio moganero se convirtió ayer en una ventana al pasado de Canarias gracias a la implicación de más de un centenar de vecinos que, durante unas horas, recuperaron las formas de vida de sus antepasados. El Belén Viviente de Veneguera, que alcanzó este año su 39ª edición, fue mucho más que una representación del nacimiento de Jesús. Fue también un ejercicio de memoria colectiva.",
    "texto": null,
    "texto_estado": "no_pedido (solo titulares)"
   }
