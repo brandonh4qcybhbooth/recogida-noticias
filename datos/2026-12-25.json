@@ -4472,6 +4472,322 @@
     }
    },
    "noticias_nuevas": 72
+  },
+  {
+   "hora": "2026-12-25T14:25+00:00",
+   "por_fuente": {
+    "Politico Europe": 0,
+    "Europa Press": 0,
+    "RTP": 0,
+    "Diário de Notícias": 0,
+    "BBC": 4,
+    "Al Jazeera": 1,
+    "DW": 2,
+    "NPR": 0,
+    "Euronews": 1,
+    "France 24": 1,
+    "EUobserver": 0,
+    "RTVE": 1,
+    "elDiario.es": 2,
+    "20minutos": 6,
+    "El Confidencial": 2,
+    "The Objective": 3,
+    "SIC Notícias": 1,
+    "CNN Portugal": 0,
+    "Notícias ao Minuto": 5,
+    "Renascença": 2,
+    "Canarias Ahora": 1,
+    "RTVC": 0,
+    "Diario de Avisos": 0,
+    "Canarias7": 3,
+    "La Provincia": 5,
+    "El Día": 3,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "Politico Europe",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/feed/"
+    },
+    {
+     "fuente": "Europa Press",
+     "error": "HTTPError: 403 Client Error: Forbidden!!! for url: https://www.europapress.es/rss/rss.aspx"
+    },
+    {
+     "fuente": "RTP",
+     "error": "ValueError: no se encontraron noticias en la portada"
+    },
+    {
+     "fuente": "Diário de Notícias",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.dn.pt/"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 26,
+     "repetidas": 22,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T14:01+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T13:23+00:00"
+    },
+    "DW": {
+     "leidas": 128,
+     "repetidas": 25,
+     "antiguas": 101,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T13:45+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T12:21+00:00"
+    },
+    "Euronews": {
+     "leidas": 50,
+     "repetidas": 49,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T13:32+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 23,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T13:54+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 8,
+     "antiguas": 12,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T06:00+00:00"
+    },
+    "RTVE": {
+     "leidas": 59,
+     "repetidas": 40,
+     "antiguas": 15,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 93,
+     "repetidas": 80,
+     "antiguas": 11,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T14:01+00:00"
+    },
+    "20minutos": {
+     "leidas": 194,
+     "repetidas": 159,
+     "antiguas": 28,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T13:57+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 15,
+     "repetidas": 9,
+     "antiguas": 4,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T13:57+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 17,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T14:17+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 9,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T12:30+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T12:47+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 585,
+     "antiguas": 110,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T14:02+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 23,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 90,
+     "repetidas": 60,
+     "antiguas": 29,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T13:23+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 42,
+     "antiguas": 8,
+     "descartadas": 0,
+     "no_noticias": 10,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Diario de Avisos": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T13:10+00:00"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 94,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T12:41+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 15,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T14:11+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 17,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T14:11+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 57,
+     "repetidas": 14,
+     "antiguas": 43,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 51,
+     "repetidas": 18,
+     "antiguas": 32,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 0,
+     "antiguas": 20,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T18:21+00:00"
+    }
+   },
+   "noticias_nuevas": 43
   }
  ],
  "noticias": [
@@ -11600,6 +11916,522 @@
    "publicada": "2026-12-25T12:36+00:00",
    "vista": "2026-12-25T13:24+00:00",
    "resumen": "Agentes de la Policía Nacional han detenido a un hombre en Palma de Mallorca por herir de gravedad a otro en el cuello con un vaso roto en un bar en la madrugada del pasado domingo. Los testigos afirmaron que el individuo atacó a la víctima sin mediar palabra. El herido tuvo que ser hospitalizado.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "China warns of global economic chaos over US chip law",
+   "enlace": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-25T14:01+00:00",
+   "vista": "2026-12-25T14:25+00:00",
+   "resumen": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+   "texto": "China warns of global economic chaos over US chip law\n- Published\nChina has warned that new US controls on chip exports will lead to \"massive disruption and chaos in international supply chains\" if they become law.\nLate on Thursday, President Trump said \"I'll sign it\" after Congress passed the legislation earlier in the week.\nIt means chip exports face tighter licensing conditions, requirements to keep track of their locations and more controls on chipmaking equipment.\nThe most advanced technology is crucial to the AI race, and scrutiny over it has increased because of the Nvidia scandal.\nIn an unusually strong and direct statement on its website, the Chinese Commerce Ministry said the legislation \"seriously interferes with the sovereignty of other countries\" and \"severely undermines the international economic and trade order\".\nIt added that \"China will definitely take resolute countermeasures\" to protect its own interests.\n\"If the US legislation is implemented, it will inevitably trigger massive disruption and chaos in international supply chains, and the US should bear full responsibility for this,\" the statement said.\nTrump acknowledged the potentially serious impact on the global economy Wednesday when he told the Wall Street Journal the new laws would \"likely cause a large-scale trade war, and worse\".\nThe strength of the language used in the Chinese statement calls into question the extension to the trade war truce that the world's two biggest economies announced earlier this week.\nIt was intended to remove uncertainty about tariffs and the flow of rare earths from China to the US. The raw materials are crucial to much technology manufacturing, including computer chips.\nBeijing controls global supplies with around 90% of refining capacity and has used them as leverage in trade talks in the past.\nThe US government has been working to reduce that dependence and the six-month extension gave it more time to boost domestic production and find alternative sources.\nIn a hint that he may try to limit the damage caused by the new chip controls, Trump emphasised that \"a lot of the details are up to the president\", before adding that \"we want to guard our elite chips, but other chips, we want to sell\".\nThe details of how any US laws are applied are likely to draw close scrutiny from Congress given that issue was at the heart of the combative testimony Commerce Secretary Howard Lutnick gave last week.\nHe rejected accusations that he hadn't been strong enough in enforcing the rules but acknowledged that chip \"smuggling happens\".\nSince 2022, the US has banned the most advanced chips from being sent to China over fears they could aid Beijing's military and technological capabilities.\nThe chips have become crucial to the development of AI technology and related tools that both of the world's biggest economies want to dominate.\nWhen it comes to the chips that make AI possible \"the US plus its partners in Taiwan and Korea have a commanding lead\" over China, according to Chris Miller of Tufts University, author of Chip War.\nTrade in computer chips and other goods that enable AI reached nearly $4.2tn (£3.3tn) last year and is on course to grow again as the world uses more AI services.\nThat growth has offset negative global economic effects from the war in the Middle East, but could now be in jeopardy.\nUS allies the European Union (EU) and Japan have criticised the new controls given they have companies that stand to lose out on sales to China.\nAmongst those is Netherlands-based ASML, which is Europe's most valuable company and makes the most advanced chipmaking machines in the world.\nThose are already banned from China, but lower-level machines and maintenance services could be affected by the new laws which the company warned \"could further disrupt global semiconductor supply chains, exacerbating existing shortages\".\nThe EU Chamber of Commerce in China said the legislation could leave its members facing US penalties for failing to comply, and Chinese retaliation for complying.\nUS firms have also warned that their sales will be hurt and that could dent the country's economic growth.\nNvidia is regarded as the world's key producer of AI chips, and according to the tech analyst Dan Ives \"in a worst case scenario\" 15%-20% of its chip sales could be affected.\nPresident Trump may feel he has little choice but to sign the new laws into force given the strong support in Washington from both Republicans and Democrats.\nHowever, he may have to deal with even more retaliation from Beijing in the new year given that Democrats are already talking about trying to impose more export controls when they take control of Congress.\n  - Published1 day ago\n  - Published10 July 2025",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+   "enlace": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-25T13:26+00:00",
+   "vista": "2026-12-25T14:25+00:00",
+   "resumen": "About 239,000 customers have lost power, mainly on the East Coast, and hundreds of flights are cancelled.",
+   "texto": "US storms leave over 200,000 without power and travel disrupted on Christmas Day\n- Published\nWinter storms are threatening Christmas celebrations across the US as gusty winds, snow and rain leave hundreds of thousands without power and disrupt travel plans.\nAbout 239,000 customers, mainly on the East Coast, had lost power as of 05:20 EST (10:00 GMT), according to Poweroutage.us, a monitoring webiste.\nMore than 600 flights originating or bound for the US have been affected, including 268 cancellations, according to the tracking service FlightAware. On Christmas Eve, more than 1,200 flights were cancelled and thousands more delayed.\nThe National Weather Service (NWS) said the Great Lakes and eastern US would continue to be affected by \"strong thunderstorms through Christmas\".\nMore than 123,000 customers in Maine are experiencing power cuts, along with 25,000 in Connecticut and 17,000 in Massachusetts.\nOn Christmas Eve, power companies Con Edison and PSEG said extra crews had been brought in to respond to outages across New York and New Jersey.\nOfficials urged residents to keep phones charged and torches at hand in case the power goes out.\nTravel plans have also been disrupted in what was set to be the busiest holiday season for US airlines in 20 years, according to the Federal Aviation Administration (FAA). More than 305,000 flights were expected between 21 and 27 December.\nA Delta Air Lines plane carrying 190 passengers slid off an taxiway at Minneapolis-St Paul Airport on Thursday amid blizzard conditions. No injuries were reported.\nAirport spokesperson John Welbes, said the facility continued to operate despite the incident.\nEarlier this month, some 121 million Americans were forecast to be travelling at least 50 miles (80km) from their home around the festive period, according to the American Automobile Association (AAA).\nThe NWS has also issued various flood warnings, including one for flash flooding in New York until 07:15 EST.\nNew Jersey has a flood warning in place until Saturday evening, while coastal flood warnings are in place for areas of California's Northern Coastal Humboldt region through the weekend.\nWeather alerts also extended north into Canada, where heavy snow has hit parts of the country.\nEnvironment Canada issued orange-level warnings - including for winter storms, blizzards and wind - in Ontario, Manitoba, New Brunswick, Newfoundland and Labrador, Nunavut and Quebec.\nOrange-level alerts indicate weather that is likely to cause damage or destruction.\nThere were also warnings of coastal flooding in British Columbia, New Brunswick, Quebec and Nova Scotia.\nRelated topics\n  - Published13 hours ago",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "DR Congo floods kill at least 115 in Kinshasa",
+   "enlace": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-24T23:14+00:00",
+   "vista": "2026-12-25T14:25+00:00",
+   "resumen": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
+   "texto": "DR Congo floods kill at least 115 in Kinshasa\n- Published\nAt least 115 people have died this week in severe flooding in the Democratic Republic of Congo's capital Kinshasa, local officials say.\nAs many as 81 people were killed in just a few hours on Wednesday night, and another 12 were still missing.\nAfter inspecting the scene, Kinshasa Governor Daniel Bumba said the flooding had destroyed communities along the banks of the Congo river.\nSome of the victims drowned, while others were electrocuted or killed when buildings collapsed, Séverin Malamba, mayor of Kinshasa's Mont-Ngafula commune, was quoted as saying by Reuters.\n\"Some houses were swept away,\" Malamba said, adding that the authorities were still assessing the damage.\nA health ministry report cited by Reuters has warned urgent action was needed to prevent a cholera outbreak.\nKinshasa - home to nearly 19 million people - sits on the Congo river, which is one of the biggest in the world and stretches across the country.\nFlooding is common in the capital, often with devastating consequences.\nIn April 2025, torrential rains and floods killed at least 33 people.\nIn December 2022, more 120 people were killed as major roads were submerged across the city.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "The Nairobi roundabout home to 50 churches",
+   "enlace": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-25T00:09+00:00",
+   "vista": "2026-12-25T14:25+00:00",
+   "resumen": "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.",
+   "texto": "The Nairobi roundabout home to 50 churches\n- Published\nOne roundabout in Nairobi will be especially busy this Christmas - it is home to about 50 different churches and people come from across Kenya's capital to worship there.\nThey may not look much from the outside - many are shacks entirely made from corrugated iron painted in different colours - but for the faithful they are just as holy as St Peter's in Rome.\nSome have flags, while others just have their names written in bold at the entrance.\nThe roundabout lies on one on Nairobi's busiest roads, Waiyaki Way, with a red dirt path cutting through the centre.\nHowever, these churches are now under threat of demolition. The national government is reconstructing and expanding the roundabout.\nEvery church has its own music, but nobody has issues with that. We live in peace because this is an area of worship\"\nIt is known locally as \"Kosovo\". It is not clear why but people started settling here in 1991 - the same year that ethnic Albanian leaders declared Kosovo's independence from Serbia.\nEvery Sunday morning, the roundabout comes to life with churches blasting sermons, drums and songs throughout the day and sometimes long into the night.\nThis Christmas Day the traffic around the roundabout is likely to be light, the sounds instead from those attending services inside.\n\"Every church has its own music, but nobody has issues with that. We live in peace because this is an area of worship,\" Evelyne Mwende, the area's community leader, tells the BBC.\nSome of the churches are affiliated with denominations like Catholicism and Seventh Day Adventists, others have been set up by Evangelical pastors, while several are distinguished by ethnic group.\nAbout 86% of Kenyans are Christians, and churches are a crucial part of everyday life. Despite their unregulated and sometimes harmful operations that have drawn criticism, their impact extends deep into national politics.\nThe unusual settlement began in 1991 when the roundabout was set aside to be a market.\nOne church became two and it slowly grew. At its height in the early 2000s, the roundabout was home to hundreds of churches.\nWhile most of the Sunday population is there once a week, some people live in shacks crammed between the churches primarily due to poverty.\n\"There are almost 60 households here,\" Mwende says. \"I have people in this community who are unable to pay rent elsewhere.\"\nMwende runs a vegetable stall on the street that cuts through the roundabout, and started living here in 2014.\n\"This church is called Pentecostal Assembly - this is of the Luo tribe,\" she explains as she points at a church with speakers blaring out loud music and sermons.\nThe religious songs and hymns greet worshippers as they cross the major highway to attend the service that is about to start.\nMwende herself worships at another of the churches on the roundabout.\nShe leads us into a dark shack with the words Power Seed Ministries written on the wall and apologises to the congregation for not dressing appropriately for the service.\n\"Praise the Lord,\" Mwende proclaims to the dozen or so people gathered, slightly bending a knee in respect. She then proceeds to introduce us as visitors.\nWe have interrupted a fiery sermon, the whole church goes silent - it is hot inside, but the lead pastor Alfred Lunganyi continues to preach.\nHe tells me that he started the church five years ago and it constitutes people from low-income backgrounds. \"They need us as they try to lift themselves up,\" Lunganyi says. \"It's not easy work.\"\nBut among all this praise and worship there is now a level of uncertainty. The national government is reconstructing the roundabout. Some churches have already been demolished, including a church next door.\n\"It started a while ago,\" Mwende says. \"They first brought houses down and destroyed property. Now they've come back. It's been around two to three months since they returned.\"\nThe water and sewage pipes Kosovo's population relied on have been disconnected because of the work. \"Everyone here now pays to use this toilet,\" Mwende says, pointing at a shack next to the road.\nRising poverty levels across Kenya in recent decades have driven more people into informal settlements like Kosovo.\nKenya has the 15th highest rate of extreme poverty in the world at 46% of the population, according to the global non-governmental organisation Oxfam.\n\"We don't have anywhere to go, we're all confused,\" Lunganyi says in a deeply troubled tone as he adjusts his red and purple skull cap.\nFor now, though, the churches can still convene here with large excavators, men wearing Hi-Viz jackets and tractors parked outside.\nThe roundabout is temporarily closed until February as construction continues but here in Kosovo have learnt to live with the fear of demolitions.\nOn this hot Sunday afternoon, just days before Christmas, families are still arriving for church in their colourful clothes, mothers clutching the hands of their children and men wearing their dress shirts and black leather shoes.\nBack inside the church, Lunganyi is leading a hymn of hope and faith. \"O' Lord carry me through all the hills,\" the chorus says.\nA plea that has taken on new meaning given the threat they are facing.\nYou may also be interested in:\n- How Kenya's evangelical president has fallen out with churches \n  - Published22 November 2024\n- Kenya’s battle to keep politics out of the church \n  - Published24 October 2021\n- Why a giant fig tree won over a president \n  - Published30 November 2020\nGo to BBCAfrica.com, external for more news from the African continent.\nFollow us on Twitter @BBCAfrica, external, on Facebook at BBC Africa, external or on Instagram at bbcafrica, external",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Russia says ceasefire holding as both sides report thousands of violations",
+   "enlace": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
+   "publicada": "2026-12-25T13:23+00:00",
+   "vista": "2026-12-25T14:25+00:00",
+   "resumen": "Ukraine reports 4,000 kamikaze drones in 24 hours as Russia accuses Kyiv of over 3,000 Christmas truce violations.",
+   "texto": "Russia says ceasefire holding as both sides report thousands of violations\nUkraine reports 4,000 kamikaze drones in 24 hours as Russia accuses Kyiv of more than 3,000 Christmas truce violations.\nAttacks between Russia and Ukraine have caused casualties on both sides, yet Moscow says a Christmas ceasefire is still holding despite violations.\nBoth sides accused the other of breaching the ceasefire, which came into effect on Wednesday night and is due to end late on Friday.\nThe Ukrainian military’s General Staff reported 101 combat clashes over 24 hours and said Russian forces also deployed 4,033 kamikaze drones and conducted 655 shelling attacks against Ukrainian positions and settlements.\nSeparately, Russia’s Ministry of Defence accused Ukraine of violating the truce 3,210 times over the same period, mostly with drone attacks.\nDespite the attacks, Kremlin spokesman Dmitry Peskov said on Friday that the truce was holding as agreed and Moscow hoped the two remaining pauses planned for New Year’s and Orthodox Christmas would also succeed.\n“We are observing the ceasefire for now and intend to continue doing so,” he said.\nUkrainian President Volodymyr Zelenskyy had yet to comment publicly on the ceasefire on Friday. On Thursday, he said most of the battlefield remained calm but a number of civilians had died in Russian attacks on the front line.\nUkrainian police said two people were killed and six wounded in Russian attacks on the Donetsk region in eastern Ukraine on Thursday.\nOn Friday, four people were wounded in Ukrainian-held parts of the southeastern region of Zaporizhia, where 516 Russian attacks struck 47 settlements in a day, regional official Ivan Fedorov said.\nIn the Ukrainian-held city of Kherson, a drone attack on a residential building wounded two people, according to Ukraine’s State Emergency Service.\nRussian officials also reported casualties from drone attacks in occupied areas of Ukraine.\nVladimir Saldo, governor of the Russian-held part of Ukraine’s Kherson region, said drone attacks on vehicles had killed a 48-year-old truck driver and injured another driver.\nHis counterpart in the Russian-held part of Zaporizhia, Yevgeny Balitsky, said a drone had wounded a 15-year-old boy and an attempt to hit a gas pipeline was foiled.\nThe current 48-hour Christmas ceasefire is the first of three US-brokered truces agreed to by Russia and Ukraine.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "DW",
+   "bloque": "Internacional / Europa",
+   "bloque_principal": "Internacional",
+   "titulo": "Finland downed suspected Russian cruise missile, Stubb says",
+   "enlace": "https://www.dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962?maca=en-rss-en-all-1573-rdf",
+   "publicada": "2026-12-25T13:45+00:00",
+   "vista": "2026-12-25T14:25+00:00",
+   "resumen": "The Finnish president said the incident didn't seem to be deliberate. NATO's chief said the alliance would continue strengthening its defenses on its eastern flank.",
+   "texto": "Finland downed suspected Russian cruise missile, Stubb says\nDecember 25, 2026\nAn unmanned flying object that was shot down two days ago in Finland's airspace was likely a Russian cruise missile, Finnish President Alexander Stubb said Friday.\nIf confirmed, the incident would be the first time a Russian cruise missile has been downed in the Nordic-Baltic region since the start of the war in Ukraine in 2022, although there have been numerous drone incursions.\n\"The object that violated our airspace (...) was highly likely a Russian KH-101 cruise missile and it contained explosives,\" Stubb told a press conference.\nThere were no injuries in the incident on Wednesday, when Finland's ‌air force said its fighter jets had shot down an object over a forest that entered the NATO ‌member's airspace from neighboring Russia.\n\"We have no reason to believe that this was a deliberate, directed act against Finland,\" Stubb said.\n\"Nevertheless, the incident was very serious and exceptional. I have been in contact with our allies and NATO Secretary General Mark Rutte,\" Stubb said.\nNATO, Germany condemn 'dangerous' and 'reckless' incident\nRutte said the alliance \"stands in full solidarity\" with Finland as he condemned \"yet another dangerous incident resulting from Russia’s war on Ukraine.\"\n\"We will continue to strengthen our defences along the eastern flank and will continue our support to Ukraine as we press for peace,\" Rutte said in a post on X.\nGermany's Foreign Minister Johann Wadephul also condemned the incident.\n\"This dangerous incident again shows: Russia's war of aggression and reckless actions across Europe must be stopped. Our support to Ukraine will not waver,\" Wadephul wrote on X.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "DW",
+   "bloque": "Internacional / Europa",
+   "bloque_principal": "Internacional",
+   "titulo": "Bangladesh braces for possible return of ex-PM Sheikh Hasina",
+   "enlace": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-all-1573-rdf",
+   "publicada": "2026-12-25T13:34+00:00",
+   "vista": "2026-12-25T14:25+00:00",
+   "resumen": "The prospect of Hasina returning to Bangladesh has sparked protests and unrest across the country, particularly in her political stronghold of Gopalganj. DW visited the city to talk to her supporters.",
+   "texto": "Bangladesh braces for possible return of ex-PM Sheikh Hasina\nDecember 25, 2026\nBangladesh's ousted former prime minister Sheikh Hasina is expected to return to the country by Monday, her party said. The prospect of her return has galvanized thousands of her supporters, who have been rallying in her hometown, Gopalganj.\nAfter a student-led mass uprising ousted her from power and forced her to flee the country in August 2024, Hasina fled to India. She has repeatedly denied ordering the deadly crackdown during the uprising, which a UN report says killed 1,400 people.\nHasina, who was sentenced to death in absentia, previously floated the idea of returning to Bangladesh on December 16. On Friday, her Awami League said in a statement that Hasina would return home through the Benapole crossing on the India-Bangladesh border on the morning of December 28.\nHer return, which has been mooted for weeks, has heightened tensions across Bangladesh. Last week, at least nine people were killed and several dozen injured in clashes between supporters of Hasina's banned Awami League party and security forces in Gopalganj, her political stronghold, and in neighboring Madaripur.\nHasina's hardline supporters gather in Gopalganj\nDW visited Gopalganj last week and talked to Hasina's supporters amid news of the unrest.\nThe supporters of the ousted government have been accused of instigating violence and setting fire to government buildings, the homes of rival politicians, police stations, banks and railway stations. They have also blocked highways connecting the southern districts to the rest of the country.\nSurrounded by dozens of Hasina allies, Mohammad Farhan Alam, an Awami League leader, told DW that they had received information that Hasina was expected to return this month. \"The target is for her to enter Bangladesh on December 26 or 27,\" he said.\nThe protesters are demanding that the government lift its ban on the Awami League's political activities.\nThere was notably no sign of those restrictions being enforced in Gopalganj during DW's visit. Hundreds of supporters were out on the streets of the city, including individuals such as Alam, who have been accused of involvement in crimes committed during the July 2024 uprising.\n\"We don't care about those cases. We move freely. The government banned us; we banned the government here,\" Alam told DW.\nAlam denied that Awami League members were inciting violence, saying instead that ordinary residents were protesting against what he described as the \"exclusion and injustice\" they had been facing since Hasina's ouster.\n\"The government must lift the ban on us. It should allow us to function normally and allow the return of Hasina and other leaders who are in exile,\" Alam said.\nThe new Bangladeshi government, led by Prime Minister Tarique Rahman, has insisted that India extradite Hasina as a convicted fugitive.\nGovernment cut off services\nIn response to ongoing unrest in the district, the Bangladesh Nationalist Party (BNP) government has reportedly suspended railway operations and frozen local government development funds. It also deactivated around 170,000 mobile financial service accounts, citing financing unrest, closed two damaged police stations and relocated academic exam centers and a university.\nDW spoke to several residents who said the government response has caused suffering for many people in the city, even for those playing no part in the current political crisis.\n\"Mobile banking service is not working. It's impacting our livelihood,\" Rupali, a housewife, told DW.\nAt a local university, several students told DW that the government canceled their academic year due to violence.\n\"We fear an academic backlog because of the closure. We hope that there will be no more violence and that people's lives, safety and property will not be affected. We want peace,\" Nurul Islam Sagar, a student at the Gopalganj Science and Technology University, told DW.\nAwami League activists threaten to expand unrest\nDW also visited one of several homes belonging to ruling BNP lawmakers that have been vandalized and set on fire in Gopalganj in recent weeks. Many residents have already fled the area.\n\"We live in fear every single day. We don't know what to do or where to turn for help. We've been left completely helpless. No one is protecting us. They [Awami League supporters]) even hunt us down and beat us,\" a BNP supporter in Gopalganj told DW, speaking on condition of anonymity.\nMeanwhile, Awami League activists in Gopalganj said they planned to expand their control into neighboring districts to increase pressure on the BNP-led government.\n\"From Shariatpur, Madaripur and Rajbari to the rest of southern Bangladesh, people are gradually taking to the streets. The entire southern region will rise eventually. We will bring southern Bangladesh to a standstill,\" Alam told DW.\nHowever, BNP government spokesperson Zahed Ur Rahman said Gopalganj district is \"still entirely under government control\" and that his government is fully prepared to contain any further violence.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Euronews",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Merlin Theatre hosts Hungary's largest Christmas food distribution",
+   "enlace": "https://www.euronews.com/2026/12/25/merlin-theatre-hosts-hungarys-largest-christmas-food-distribution",
+   "publicada": "2026-12-25T13:32+00:00",
+   "vista": "2026-12-25T14:25+00:00",
+   "resumen": "In Budapest, Krishna devotees serve Christmas meals to 3,000 people in three days. Alongside the homeless, pensioners, unemployed and large families now also queue; a hot meal at Christmas is a huge help for them.",
+   "texto": "In Budapest, Krishna devotees serve Christmas meals to 3,000 people in three days. Alongside the homeless, pensioners, unemployed and large families now also queue; a hot meal at Christmas is a huge help for them.\nAfter many years, Hungary's largest Christmas food distribution has finally found a worthy home.\nBudapest municipal authorities, for the first time this year, ensured that people in need did not have to stand freezing in public spaces to receive a bowl of hot food; instead, they could enjoy the meal of love in the heated halls of the Merlin Theatre in the heart of the capital.\nAlongside several Hungarian celebrities, Budapest mayor Gergely Karácsony also joined the distribution.\n\"Budapest and City Hall Park belong to everyone, including those whose lives are a little harder. And we are very proud that, together with our Krishna friends here, we could help those for whom Christmas is not so easy,\" said Gergely Karácsony.\nAccording to Krishna Consciousness believers in Hungary, between 24 and 26 December, they distribute 1,000 portions of food each day and bless every plate, as spokesperson Szilaj Péterné Csilla told us. She also said that for years now, it has not only been homeless people standing in the long, snaking queue.\nIn addition to Hungarian-style vegetarian dishes, people in need also receive a parcel of non-perishable food containing 15-17 basic items.\nBesides the capital, volunteers are also organising food distributions in numerous county seats, and in the coming weeks, the Food for Life Foundation will even deliver donations to people’s homes in the most deprived regions.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "France 24",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Ndjili River overflows banks, causing landslides",
+   "enlace": "https://www.france24.com/en/ndjili-river-overflows-banks-causing-landslides",
+   "publicada": "2026-12-25T13:54+00:00",
+   "vista": "2026-12-25T14:25+00:00",
+   "resumen": "At least 115 people have been killed by severe flooding in the Democratic Republic of Congo’s capital, Kinshasa, this week, according to authorities. Torrential rain began on Monday and continued into Thursday, triggering landslides and overwhelming the city’s already inadequate drainage systems, clogged waterways and poor infrastructure. Jack Pownall reports.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/ndjili-river-overflows-banks-causing-landslides"
+  },
+  {
+   "fuente": "RTVE",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Ikea denuncia un ciberataque a un proveedor externo que expone los datos personales de sus clientes",
+   "enlace": "https://www.rtve.es/noticias/20261225/ikea-ciberataque-datos-clientes/17374357.shtml",
+   "publicada": "2026-12-25T12:55+00:00",
+   "vista": "2026-12-25T14:25+00:00",
+   "resumen": "",
+   "texto": "Ikea denuncia un ciberataque a un proveedor externo que expone los datos personales de sus clientes\n- El ataque afecta a los clientes que publicaron opiniones sobre los productos\n- Los datos comprometidos son el apodo, la dirección de correo y la información de pedidos de 2024 o previos\nEl mayor fabricante y distribuidor de muebles del mundo, Ikea, ha sufrido un ciberataque relacionado con un proveedor externo que habría expuesto los datos personales de los clientes que hubieran realizado valoraciones u opiniones de sus productos, según han confirmado fuentes de la multinacional sueca.\nLa multinacional sueca ya ha adoptado medidas inmediatas para investigar lo sucedido y comprender el posible impacto en sus clientes. De momento han asegurado que han puesto a las autoridades en conocimiento de lo sucedido y han enviado una comunicación a todos sus clientes afectados con la información de la que disponen hasta el momento.\nEl fabricante de muebles señala que el incidente está controlado pero recomienda y recomienda a sus clientes proteger su información personal y no respondan a correos electrónicos inesperados que puedan hacerse pasar por la firma sueca. Este ataque se suma a los que han sufrido en las últimas semanas otras empresas españolas y organismos públicos que han informado sobre brechas de seguridad, como Renfe, Aena, la Agencia Tributaria o la DGT.\n🔴 Un nuevo ciberataque deja expuestos los datos personales de cientos de clientes de Ikea ▪️ La empresa sueca ha confirmado que el incidente está controlado y, aunque no es necesario tomar medidas inmediatas, Ikea recomienda a sus clientes proteger su información personal 🎙️ Javier Garrido\n— Radio 5 (@radio5_rne) December 25, 2026\nEn concreto, detallan que los datos que podrían haberse visto comprometidos han sido el nombre o apodo, dirección de correo electrónico y la información relativa al pedido que estos clientes hicieron en Ikea en el año 2024 o anteriores.\nIkea recomienda a sus clientes que eviten enlaces desconocidos\n\"La protección de los datos personales de nuestros clientes es una prioridad para Ikea. Seguimos investigando lo ocurrido\", añaden las fuentes de la compañía, que está haciendo uso del apoyo de expertos externos en ciberseguridad.\nEn una comunicación remitida a sus clientes afectados, Ikea recomienda que presten atención a los correos electrónicos inesperados que puedan hacerse pasar por Ikea y que eviten hacer clic en enlaces desconocidos o compartir información personal sin tener la certeza de quién está tratando de contactar.\n\"Desconfía de los mensajes inesperados relacionados con pedidos, reembolsos, garantías o entregas de productos Ikea que hayas comprado. Si recibes alguno, evita abrir enlaces o archivos adjuntos\", añade la firma.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "elDiario.es",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Finlandia recibe el respaldo de la UE y la OTAN tras señalar como \"probable\" misil ruso el objeto derribado esta semana",
+   "enlace": "https://www.eldiario.es/internacional/finlandia-recibe-respaldo-ue-otan-senalar-probable-misil-ruso-objeto-derribado-semana_1_13759201.html",
+   "publicada": "2026-12-25T13:20+00:00",
+   "vista": "2026-12-25T14:25+00:00",
+   "resumen": "La Comisión Europea tilda la situación de \"preocupante\" y junto con el Consejo Europeo y la alianza atlántica muestran su \"solidaridad\" al Gobierno del país La Fuerza Aérea finlandesa confirma que el dron derribado en Finlandia procedía de Rusia La Unión Europea (UE) y la OTAN expresaron este viernes su “plena solidaridad” con Finlandia después de que Helsinki concluyera que el objeto derribado el miércoles en su espacio aéreo era “muy probablemente” un misil de crucero ruso. El Gobierno finlandés anunció este viernes que el objeto que penetró el miércoles en el espacio aéreo del país nórdico ",
+   "texto": "Finlandia recibe el respaldo de la UE y la OTAN tras señalar como “probable” misil ruso el objeto derribado esta semana\n3\nLa Unión Europea (UE) y la OTAN expresaron este viernes su “plena solidaridad” con Finlandia después de que Helsinki concluyera que el objeto derribado el miércoles en su espacio aéreo era “muy probablemente” un misil de crucero ruso.\nEl Gobierno finlandés anunció este viernes que el objeto que penetró el miércoles en el espacio aéreo del país nórdico procedente de Rusia, que fue derribado y que fue tomado inicialmente por un dron, era “muy probablemente” un misil de crucero ruso Kh-101 con una ojiva explosiva.\nEn una rueda de prensa en Helsinki, el presidente finlandés, Alexander Stubb, recalcó que no hay motivos para pensar que se trata de un ataque intencionado contra Finlandia por parte de Rusia, aunque enfatizó que el incidente es extremadamente serio y excepcional. Advirtió de que “el riesgo de una escalada no deliberada” es real y pidió que Europa actúe de forma unida para poner fin a la guerra en Ucrania.\n“Finlandia puede contar con la plena solidaridad y el apoyo de la UE”, afirmó el presidente del Consejo Europeo, António Costa, en la red social X, donde informó de que está en contacto con el presidente finlandés, Alexander Stubb, y con el primer ministro, Petteri Orpo. Costa elogió además la respuesta “rápida y decisiva” de las autoridades finlandesas y advirtió de que este “peligroso incidente” recuerda que siguen siendo esenciales la vigilancia, la preparación y la cooperación entre los socios europeos, también para reforzar la defensa del flanco oriental.\nEl tono más duro llegó de la presidenta de la Comisión Europea, Ursula von der Leyen, quien calificó de “preocupante la confirmación de otra violación más del espacio aéreo europeo, esta vez por un misil cargado de explosivos muy probablemente procedente de Rusia”, y tachó estas “acciones temerarias” de “completamente inaceptables”.\n“Europa está firmemente al lado de Finlandia”, señaló en la misma red social, donde sostuvo que “estas provocaciones solo refuerzan la unidad europea y la determinación de ayudar a Ucrania a prevalecer”.\nLa OTAN, por su parte, ve en lo ocurrido “otro incidente peligroso” derivado de la guerra de Rusia contra Ucrania, según su secretario general, Mark Rutte, que destacó que la Fuerza Aérea finlandesa interceptó la amenaza “con seguridad y éxito”. “Seguiremos reforzando nuestras defensas a lo largo del flanco oriental y mantendremos nuestro apoyo a Ucrania mientras presionamos por la paz”, señaló Rutte en X.\nLa alta representante de la UE para la Política Exterior, Kaja Kallas, también reaccionó en redes sociales, donde calificó el incidente de “la última de una serie cada vez mayor de provocaciones temerarias de Moscú”. “La respuesta rápida y decidida de Finlandia demuestra la vigilancia y la disposición del país y de la OTAN para defender el territorio aliado. Cualquier amenaza a la seguridad finlandesa nos concierne a todos”, señaló la jefa de la diplomacia europea.\nKallas añadió que reforzar las defensas orientales sigue siendo una prioridad, también mediante la Vigilancia del Flanco Oriental de la UE y la Iniciativa de Disuasión del Flanco Oriental de la OTAN.\nEl miércoles, el comandante de la Fuerza Aérea finlandesa, Timo Herranen, informó de que un objeto volador atravesó la frontera sureste con Rusia a las 11.18 hora local (10.18 en España) y se internó en el espacio aéreo finlandés volando en línea recta y a baja altura.\nLa vicepresidenta ejecutiva de la Comisión Europea Henna Virkkunen, de nacionalidad finlandesa, afirmó por su parte que la “respuesta decisiva” de su país ayuda a salvaguardar la seguridad europea compartida. “La guerra de agresión de Rusia en Ucrania y sus acciones temerarias en otros lugares de Europa deben cesar”, escribió Virkkunen.\nFinlandia, el país de la OTAN que comparte más kilómetros de frontera con Rusia, ha sufrido varios incidentes a lo largo de este año en los que tanto drones ucranianos como aviones militares rusos se han internado en su territorio. Sin embargo, esta es la primera vez que la Fuerza Aérea finlandesa derriba un objeto que ha violado su espacio aéreo.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "elDiario.es",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Diciembre es la época de mayor protagonismo de los renos, pero en el Ártico tienen problemas mucho más importantes que tirar de un trineo: esto es lo único que hacen",
+   "enlace": "https://www.eldiario.es/spin/mundo-animal/diciembre-epoca-mayor-protagonismo-renos-artico-problemas-importantes-tirar-trineo-unico-pm_1_13739150.html",
+   "publicada": "2026-12-25T14:01+00:00",
+   "vista": "2026-12-25T14:25+00:00",
+   "resumen": "Biología navideña - Las bajas temperaturas y la escasez de alimento durante los meses invernales condicionan el comportamiento de los renos, que desarrollan diferentes mecanismos biológicos y estrategias colectivas para garantizar su supervivencia Los tejados de las casas sirven de aparcamiento navideño para el trineo de Papá Noel gracias a la habilidad de sus renos para volar. La tradición les atribuye la capacidad de recorrer el mundo entero en una sola noche mientras transportan un cargamento de regalos destinado a millones de niños. Hasta cuentan con su propio sistema de iluminación gracia",
+   "texto": "Diciembre es la época de mayor protagonismo de los renos, pero en el Ártico tienen problemas mucho más importantes que tirar de un trineo: esto es lo único que hacen\n0\nLos tejados de las casas sirven de aparcamiento navideño para el trineo de Papá Noel gracias a la habilidad de sus renos para volar. La tradición les atribuye la capacidad de recorrer el mundo entero en una sola noche mientras transportan un cargamento de regalos destinado a millones de niños. Hasta cuentan con su propio sistema de iluminación gracias a la nariz roja de Rodolfo, incorporado posteriormente al grupo de animales que protagonizan los cuentos navideños. Sin embargo, diciembre es precisamente uno de los meses en los que menos disposición tienen los renos de carne y hueso para emprender semejante aventura.\nEl organismo de los renos desarrolla mecanismos para afrontar las bajas temperaturas\nEl reno es un cérvido que habita las regiones septentrionales de Europa, Siberia y Norteamérica y cuya prioridad durante el invierno es gastar la menor cantidad posible de energía. Las investigaciones recopiladas en el Arctic Animal Movement Archive (AAMA) de la plataforma Movebank del Instituto Max Planck de Comportamiento Animal de Constanza muestran que estos animales reducen sus desplazamientos cuando la nieve dificulta el acceso a la comida.\nEl organismo de los renos también modifica su funcionamiento durante los meses más fríos para reducir sus necesidades energéticas. Su metabolismo se ralentiza y desarrollan un pelaje muy denso formado por pelos huecos que retienen aire en su interior. Esta capa aislante dificulta la pérdida de calor corporal incluso cuando las temperaturas exteriores descienden muy por debajo de cero.\nLa adaptación a las condiciones invernales alcanza incluso el interior de sus ojos y modifica su sensibilidad a la luz. La superficie reflectante situada detrás de la retina pasa de tener una tonalidad dorada en verano a adquirir un color azul oscuro en invierno. Su capacidad para percibir la radiación ultravioleta también les ayuda a distinguir alimentos y depredadores sobre la nieve.\nLa escasez de alimento condiciona las diferencias entre machos y hembras\nLa búsqueda de comida obliga a los renos a excavar agujeros en la nieve con sus pezuñas y ocasionalmente con la cornamenta. Entre los alimentos que encuentran figuran los musgos y los hongos, aunque buena parte de su dieta invernal está constituida por líquenes ricos en carbohidratos y pobres en proteínas. Las reservas de grasa acumuladas durante el verano compensan parte de las carencias alimentarias.\nLa competencia por los escasos lugares donde resulta posible alimentarse explica una diferencia entre los machos y las hembras durante el invierno. Los primeros suelen desprenderse de su cornamenta después del apareamiento otoñal debido al descenso de los niveles de testosterona. Así reducen el peso que transportan y pueden escarbar con mayor facilidad mientras se preparan para desarrollar una nueva cornamenta.\nPor otra parte, las hembras conservan sus cuernos hasta la primavera y disponen de una ventaja frente a los machos cuando disputan un lugar de alimentación. La escasez de recursos puede agravarse con las alteraciones ambientales que están experimentando las regiones árticas, donde los cambios de temperatura y precipitaciones también afectan al calendario reproductivo.\nLas alteraciones ambientales amenazan las estrategias de supervivencia de los renos\nLas poblaciones del norte de Canadá están adelantando los partos primaverales probablemente como consecuencia del aumento de las temperaturas en esas regiones. Las manadas meridionales no han experimentado el mismo cambio y la destrucción de hábitats añade otras dificultades. La construcción de la presa islandesa de Kárahnjúkar, por ejemplo, ha reducido el acceso de los renos a determinados pastos.\nLa disponibilidad de terrenos donde alimentarse resulta especialmente importante para las poblaciones que recorren hasta 5.000 kilómetros anuales en busca de mejores condiciones ambientales. Muchas manadas se desplazan hacia el sur para encontrar alimento durante el invierno y los ejemplares adultos más experimentados guían a los jóvenes por rutas conocidas. Los animales suelen avanzar en fila.\nLa evolución de estos desplazamientos interesa a los investigadores porque la población de renos se ha reducido a menos de la mitad en 20 años, aunque el descenso varía entre manadas. Martin Wikelski, director del Instituto Max Planck de Comportamiento Animal, explica que su institución también trabaja en consorcios de observación animal en regiones áridas, África austral y las Galápagos.\nLas observaciones de los renos permiten distinguir dos estrategias de supervivencia dependiendo de si los animales abandonan sus territorios habituales o permanecen en ellos. Los ejemplares migratorios se desplazan casi el doble que los sedentarios, pero ambos reducen su actividad invernal. Los investigadores del Instituto Max Planck señalan que “evitan las actividades que consumen mucha energía”.\nLos renos sedentarios dependen en mayor medida de sus reservas corporales mientras que los migratorios necesitan encontrar alimento suficiente para compensar el gasto de sus desplazamientos. Ambos pueden beneficiarse de la formación de manadas durante el invierno, cuando permanecer cerca de otros ejemplares contribuye a protegerlos de los depredadores.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "CCOO celebra el \"amplio\" seguimiento del primer día de huelga de los 'riders'",
+   "enlace": "https://www.20minutos.es/lainformacion/economia-y-finanzas/cc-oo-celebra-amplio-seguimiento-primera-jornada-huelga-los-riders_7077731_0.html",
+   "publicada": "2026-12-25T13:43+00:00",
+   "vista": "2026-12-25T14:25+00:00",
+   "resumen": "Valora el impacto \"real\" que está teniendo en la actividad de las principales plataformas de reparto.",
+   "texto": "La Federación de Servicios a la Ciudadanía de Comisiones Obreras (FSC-CCOO) ha celebrado el \"amplio\" seguimiento de la primera jornada de huelga convocada en el sector del delivery este viernes 25 de diciembre, con una valoración positiva sobre su impacto en la actividad del sector. \"La primera jornada de huelga estatal en el delivery está dejando ya evidencias de su impacto en la actividad de las principales plataformas de reparto\", ha explicado el sindicato que, aunque todavía no puede ofrecer una cifra global y contrastada de seguimiento, aprecia \"una afectación real de la operativa\" en las primeras señales. Entre otros, CCOO ve \"especialmente significativo\" que plataformas como Glovo estén trasladando a sus establecimientos colaboradores y clientes avisos sobre posibles incidencias y afectaciones en el servicio como consecuencia de la huelga, así como cerrando directamente la operativa en zonas afectadas. Para CCOO, estas comunicaciones constituyen \"una primera evidencia\" de que la movilización está teniendo capacidad para alterar el funcionamiento habitual de la actividad que. \"A pesar de los intentos de las empresas del ámbito del delivery por obstaculizar el derecho a huelga, las plantillas están respondiendo sin miedo ante la coacción y la amenaza para reivindicar las principales demandas que pone sobre la mesa esta jornada de huelga\", ha resaltado el sindicato. Sobre esta cuestión, ha alertado que, tanto el cierre patronal de Glovo en algunas zonas como el ofrecimiento de incentivos económicos en algunas subcontratas para lograr contrarrestar el efecto de la huelga, suponen \"una vulneración del derecho a huelga\". La movilización tendrá una segunda jornada el próximo 1 de enero, en la que CCOO volverá a llamar a la participación de las plantillas para exigir \"unas condiciones laborales dignas\" , el respeto efectivo de los derechos sindicales y \"el fin de las prácticas empresariales que precarizan el trabajo en el sector\". \"El delivery no puede seguir siendo un territorio sin derechos. CC.OO. recuerda que esta convocatoria no es un hecho aislado, sino el resultado de la necesidad de dignificar las condiciones laborales de un sector que ha crecido sobre la disponibilidad permanente de sus trabajadores y trabajadoras, también durante jornadas especialmente señaladas como la Navidad\", ha resumido.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Dura agresión en la 'Casa de los Gemelos' después de que Aníbal nombrara al padre muerto de Romi Allali",
+   "enlace": "https://www.20minutos.es/television/severa-agresion-casa-los-gemelos-tras-nombrar-anibal-padre-muerto-romi_7077733_0.html",
+   "publicada": "2026-12-25T13:32+00:00",
+   "vista": "2026-12-25T14:25+00:00",
+   "resumen": "Severa agresión en la 'Casa de los Gemelos' tras nombrar Aníbal al padre muerto de Romi",
+   "texto": "Severa agresión en la 'Casa de los Gemelos' tras nombrar Aníbal al padre muerto de Romi\nBasado en hechos observados y verificados directamente por nuestros periodistas o por fuentes informadas.\nElígenos como tu fuente preferida en Google.\nLa joven se lió a golpes con el rapero después de que este mencionara de malas maneras al padre fallecido de ella.\nLa Casa de los Gemelos VIP es un reality emitido a través de plataformas de internet donde un grupo de influencers conviven. Ésta y anteriores ediciones están caracterizadas por la agresividad y ausencia de normas básicas de comportamiento de algunos de sus moradores.\nEn esta ocasión ha sido expulsada Romi Allali, conocida como Romi, una modelo y creadora de contenido vinculada a Barcelona, por agredir a otro de los concursantes, el rapero Aníbal Abdell.\nEste último mencionó de malas formas al padre fallecido de Romi, lo que hizo que ésta perdiera los papeles y comenzara a golpearle, lanzándole además el contenido de un vaso. Tras eso, la organización tomó la decisión de expulsarla.\nNo es la primera vez que ocurre en esta edición. La concursante conocida como La Marrash también fue expulsada hace días por liarse a patadas con un compañero y arrojarle a la cabeza un vaso de vidrio.\nAntes, la misma persona había defecado en la cama de una compañera y usado los detritos para pasárselos por la cara a otro de los participantes, entre otras escenas denigrantes.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "La Policía reduce con táser a un hombre de 78 años que se encaró con un cuchillo tras una disputa vecinal",
+   "enlace": "https://www.20minutos.es/cantabria/policia-astillero-reduce-con-taser-un-hombre-78-anos-que-se-encaro-con-un-cuchillo-tras-una-disputa-vecinal_7077738_0.html",
+   "publicada": "2026-12-25T13:57+00:00",
+   "vista": "2026-12-25T14:25+00:00",
+   "resumen": "Las vecinas alertaron de las molestias y las amenazas que venían recibiendo por parte de este hombre por un conflicto a cuenta de unas supuestas filtraciones de agua.",
+   "texto": "La Policía Local de Astillero ( Cantabria ) ha detenido a un hombre de 78 años que, presuntamente, encaró con un cuchillo a los agentes que habían acudido a su edificio, en la plaza de Vista Bahía, por un conflicto vecinal. En un comunicado, el Ayuntamiento ha informado de que los agentes lo inmovilizaron con un dispositivo táse r y la intervención terminó sin heridos. El aviso llegó pasadas las 22.00 horas del pasado miércoles 23 a través del 112, cuando unas vecinas alertaron de las molestias y las amenaza s que, presuntamente, venían recibiendo de otro residente del edificio por un conflicto a cuenta de unas supuestas filtraciones de agua. Según el atestado, el hombre mantuvo una actitud agresiva desde la llegada de los agentes, golpeó el mobiliario de su vivienda y apareció con un cuchillo de grandes dimensiones cuando uno de los policías trataba de cerrar la puerta del domicilio. Además, hizo gestos amenazantes con el arma, desoyó las órdenes para que la soltara y avanzó hacia los agentes. Los agentes recurrieron entonces al táser, que inmoviliza a distancia y evita llegar al cuerpo a cuerpo. Tras ello, el hombre quedó detenido como presunto autor de un delito de atentado contra agentes de la autoridad y fue trasladado a un centro sanitario para recibir asistencia facultativa. Ni los agentes ni las vecinas resultaron heridos. \"Una discusión por unas filtraciones acabó con un cuchillo de por medio y se resolvió sin que nadie resultara herido . Para eso llevan el táser y para eso se forman todos los años\", ha explicado el concejal de Seguridad Ciudadana, Vicente Palazuelos.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "El juez archiva la causa contra el empresario Juan Carlos Barrabés dentro del caso de Begoña Gómez",
+   "enlace": "https://www.20minutos.es/nacional/juez-archiva-causa-contra-empresario-juan-carlos-barrabes-caso-begona-gomez_7077735_0.html",
+   "publicada": "2026-12-25T13:41+00:00",
+   "vista": "2026-12-25T14:25+00:00",
+   "resumen": "dsa",
+   "texto": "El juez Carlos Valle Muñoz, que instruye el caso de Begoña Gómez , la esposa del presidente del Gobierno en funciones, ha archivado la causa contra el empresario Juan Carlos Barrabés porque \"no existen motivos\" para seguir un proceso penal por los contratos que él recibió de la administración. Según publica este viernes El País y han confirmado a EFE fuentes jurídicas, el juez que ha sustituido a Juan Carlos Peinado, ya jubilado e instructor inicial de esta causa, ha decidido archivarla para el empresario. Precisamente, la Audiencia Provincial de Madrid había separado del procedimiento contra Begoña Gómez al empresario Barrabés para que se siguiera la investigación en otra causa en lo relativo a la legalidad o ilegalidad de las adjudicaciones de contratos públicos. Barrabés estuvo imputado por presuntos delitos de tráfico de influencias y corrupción en los negocios debido a adjudicaciones de contratos públicos que recibieron sus empresas y que, supuestamente, fueron avaladas mediante cartas de recomendación firmadas por Begoña Gómez. La investigación se centró en si esas cartas permitieron que una empresa propiedad de Barrabés, Innova Next, lograra contratos públicos, entre ellos de Red.es. Pero a Barrabés le queda pendiente una investigación abierta por la Fiscalía Europea sobre el posible mal uso de los fondos comunitarios en las adjudicaciones que recibió. Según El País, el escrito del archivo de la causa contra el empresario tiene fecha del pasado 5 de noviemb re, aunque no se conocía hasta ahora. En él, el magistrado explica que ha recibido un informe de la Unidad Central Operativa (UCO) de la Guardia Civil sobre los contratos adjudicados a Barrabés desde administraciones públicas y que \"no existen motivos para la prosecución de esta causa al no encontrarse indicios de proceder delictivo\", subraya la información del diario”. Así, en el auto el magistrado dice que si hubiera alguna irregularidad administrativa, el esclarecimiento \"no es competencia de esta jurisdicción\" , en referencia al ámbito penal.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Romper una relación por política: uno de cada cuatro españoles prefiere no sacar ciertos temas en la mesa",
+   "enlace": "https://www.20minutos.es/nacional/uno-cada-cuatro-espanoles-dice-que-politica-ha-empeorado-sus-relaciones-45-prefiere-no-sacar-ciertos-temas-mesa_7077727_0.html",
+   "publicada": "2026-12-25T13:18+00:00",
+   "vista": "2026-12-25T14:25+00:00",
+   "resumen": "La V Encuesta Funcas de Navidad refleja también cierto pesimismo entre los ciudadanos: apenas el 18% espera que 2027 sea un buen año para la economía española.",
+   "texto": "Uno de cada cuatro españoles reconoce que la política ha empeorado sus relaciones familiares, de amistad o de vecindad durante los últimos dos años, al tiempo que casi dos de cada tres ciudadanos consideran que la crispación política distancia a las personas, según la V Encuesta Funcas de Navidad. Este análisis de Funcas, publicado recientemente, también expone que casi todos los ciudadanos (el 95%) consideran que el nivel de crispación entre los políticos españoles es alto o muy alto. En cambio, el 73% de los españoles asegura que la crispación política no ha provocado cambios apreciables en estos vínculos. Así pues, la política es el tema que más españoles prefieren evitar durante las reuniones navideñas. En este punto, el 45% de los ciudadanos cree preferible no abordar determinados asuntos en las comidas y cenas de estas fiestas y, entre ellos, el 91% señala expresamente la política. Además, el estudio de Funcas refleja que apenas el 18% de los ciudadanos espera que 2027 sea un buen año para la economía española. En conjunto, el informe revela una importante diferencia entre la percepción general de la polarización política y sus efectos reales en el entorno más cercano de los ciudadanos. El trabajo, realizado mediante una encuesta online a 1.212 personas de entre 18 y 75 años residentes en España, también cuestiona la idea de que la tensión política esté provocando que los ciudadanos eviten hablar de política con personas que piensan de manera diferente. De hecho, e l 39% de los encuestados afirma que sus conversaciones con personas de ideas políticas distintas aumentaron en los últimos dos años, mientras que el 15% cree que disminuyeron y el 45% no aprecia cambios. Un termómetro del clima general del país La directora de Estudios Sociales de Funcas, María Miyar, explicó que la “crispación funciona ante todo como un diagnóstico del clima general del país , compartido incluso por quienes no han sufrido sus consecuencias”. En este sentido, señaló que “dos de cada tres entrevistados que creen que la crispación distancia mucho o bastante a la gente no han visto empeorar sus propias relaciones”, por lo que, cuando los ciudadanos consideran que la política separa a familiares y amigos, “están pensando, sobre todo, en lo que les ocurre a otros”. Estos resultados sugieren, según Funcas, que, pese al elevado nivel de crispación percibido, las conversaciones políticas entre personas con opiniones diferentes no se han reducido , sino que parecen haberse extendido. Pesimismo ante el próximo año En cuanto a las perspectivas para 2027, la encuesta refleja un moderado pesimismo sobre la evolución de las tensiones políticas entre los ciudadanos. El 42% cree que aumentarán durante el próximo año, el 43% cree que se mantendrán en niveles similares y únicamente el 15% confía en que disminuyan. Las expectativas varían considerablemente en función de la orientación ideológica. Entre quienes se sitúan en las posiciones más a la izquierda, el 67% prevé un aumento de las tensiones política s, mientras que esta proporción desciende progresivamente hasta el 24% entre los entrevistados situados más a la derecha. En este último grupo, el 38% considera que las tensiones disminuirán. La encuesta también analiza la percepción de la situación económica y revela que solo el 23% de los españoles considera que 2026 ha sido un buen año para la economía del país, mientras que únicamente el 18% espera que 2027 sea positivo en este ámbito. No obstante, Funcas destaca que el optimismo y el pesimismo económicos han cambiado de lado en la escala ideológica. Así, las expectativas sobre la economía española para 2027 mejoran a medida que los entrevistados se sitúan más a la derecha , al contrario de lo que sucede con la valoración de la situación económica durante 2026. Por otra parte, el estudio aborda cómo afrontan los españoles las celebraciones navideñas. Así, estas fechas continúan teniendo un marcado carácter familiar para la mayoría de la población. El 80% de los entrevistados define estas celebraciones como unas fiestas familiares, mientras que el 46% asegura que le ilusionan mucho o bastante. Este entusiasmo es especialmente elevado entre quienes conviven con niños menores de diez años , ya que el porcentaje de personas que sienten mucha o bastante ilusión por la Navidad alcanza el 69% en estos hogares. En conjunto, los resultados de Funcas muestran que, aunque la crispación política es percibida como un fenómeno ampliamente extendido y capaz de deteriorar la convivencia, sus consecuencias sobre las relaciones personales son menos frecuentes de lo que sugiere esa percepción general. Al mismo tiempo, la política continúa siendo uno de los principales temas que los ciudadanos prefieren evitar durante las celebraciones navideñas.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Investigan la muerte de un hombre que cayó al mar en la zona del Faro de Avilés",
+   "enlace": "https://www.20minutos.es/asturias/guardia-civil-investiga-muerte-un-hombre-que-cayo-mar-zona-faro-aviles-asturias_7077729_0.html",
+   "publicada": "2026-12-25T13:13+00:00",
+   "vista": "2026-12-25T14:25+00:00",
+   "resumen": "El fallecido apareció flotando en el mar y no portaba ninguna documetación.",
+   "texto": "Investigan la muerte de un hombre que cayó al mar en la zona del Faro de Avilés\nBasado en hechos observados y verificados directamente por nuestros periodistas o por fuentes informadas.\nElígenos como tu fuente preferida en Google.\nEl fallecido apareció flotando en el mar y no portaba ninguna documetación.\nLa Guardia Civil investiga el hallazgo de un cuerpo sin vida en el mar, en la zona zona del Faro San Juan, en el concejo de Gozón, Asturias. Según ha informado el Instituto Armado en nota de prensa, el 112 de Asturias comunicó a la Central Operativa de Servicios COS de la Guardia Civil el avistamiento de una persona flotando en el mar en la zona del Faro de San Juan en torno a las 11.44 horas.\nEn ese momento se movilizó al Grupo de rescate y bomberos de Avilés y a Salvamento Marítimo. La Guardia Civil trasladó a dos patrullas de Seguridad Ciudadana. Fue una patrulla de Salvamento Marítimo de Gijón la que localizó el cuerpo y lo trasladó, en helicóptero, hasta el Puerto de El Musel, en Gijón.\nAl lugar se trasladó personal del Equipo de Policía Judicial de la Guardia Civil de Avilés y a las 12.40 horas, los servicios médicos del Musel confirmaron el fallecimiento por ahogamiento de un varón. La Guardia Civil está realizando las gestiones para conocer la identidad del fallecido, que no portaba ninguna documetación, y se ha hecho cargo de la investigación y la instrucción de diligencias.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "El Confidencial",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Detenido en Sevilla por herir de bala a un joven de 18 años tras una discusión por el ruido de petardos",
+   "enlace": "https://www.elconfidencial.com/espana/andalucia/2026-12-25/policia-detiene-hombre-disparo-sevilla-1tna-1tps_4494023/",
+   "publicada": "2026-12-25T13:57+00:00",
+   "vista": "2026-12-25T14:25+00:00",
+   "resumen": "La disputa comenzó por el ruido de unos petardos y terminó con una persona arrestada; la víctima permanece ingresada y evoluciona favorablemente",
+   "texto": "Detenido en Sevilla por herir de bala a un joven de 18 años tras una discusión por el ruido de petardos\nLa disputa comenzó por el ruido de unos petardos y terminó con una persona arrestada; la víctima permanece ingresada y evoluciona favorablemente\nLa Policía Nacional ha arrestado a un hombre al que atribuye presuntamente el disparo que causó heridas graves a un joven de 18 años en Sevilla. Los hechos se produjeron después de una discusión que, al parecer, comenzó por el ruido de los petardos que varias personas estaban haciendo estallar en la calle.\nSegún han comunicado a EFE la Policía Nacional y el 112, después de la medianoche se recibieron varios avisos de vecinos de la calle Castilleja de la Cuesta. Las alertas advertían de una pelea en la que participaban varias personas en las proximidades de la vía del tren.\nLos servicios de emergencia atendieron en el lugar al joven, que presentaba una herida de bala. Posteriormente, fue trasladado al hospital Virgen de Valme, donde evoluciona favorablemente.\nEl presunto autor del disparo, sobre el que por el momento no han trascendido más datos, fue detenido en el mismo lugar de los hechos. Permanece bajo custodia a la espera de pasar a disposición judicial.\nLa Policía Nacional ha arrestado a un hombre al que atribuye presuntamente el disparo que causó heridas graves a un joven de 18 años en Sevilla. Los hechos se produjeron después de una discusión que, al parecer, comenzó por el ruido de los petardos que varias personas estaban haciendo estallar en la calle.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "El Confidencial",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Seis heridos, dos de ellos graves, en una colisión entre cuatro vehículos en la A-8 a la altura de Udías (Cantabria)",
+   "enlace": "https://www.elconfidencial.com/espana/2026-12-25/accidente-heridos-autovia-udias-cantabria-1tna-1tps_4494022/",
+   "publicada": "2026-12-25T13:56+00:00",
+   "vista": "2026-12-25T14:25+00:00",
+   "resumen": "Bomberos de Valdáliga liberaron a una víctima atrapada, mientras sanitarios, grúas y operarios de carreteras acudían al kilómetro 251 durante la tarde del jueves",
+   "texto": "Seis heridos, dos de ellos graves, en una colisión entre cuatro vehículos en la A-8 a la altura de Udías (Cantabria)\nBomberos de Valdáliga liberaron a una víctima atrapada, mientras sanitarios, grúas y operarios de carreteras acudían al kilómetro 251 durante la tarde del jueves\nSeis personas han resultado heridas, dos de ellas con pronóstico grave, en una colisión en la que se han visto involucrados cuatro vehículos en la autovía A-8, a la altura del municipio cántabro de Udías.\nEl accidente tuvo lugar en la tarde de este jueves, 24 de diciembre, en el punto kilométrico 251 de la autovía, donde los bomberos del parque de Valdáliga tuvieron que realizar maniobras de excarcelación para liberar a una persona que había quedado atrapada en uno de los vehículos.\nSegún ha informado el 112 Cantabria a través de X, hasta el lugar del siniestro se movilizaron efectivos del servicio de bomberos del Gobierno regional, personal sanitario del 061, mantenimiento de carreteras y dos grúas.\nSeis personas han resultado heridas, dos de ellas con pronóstico grave, en una colisión en la que se han visto involucrados cuatro vehículos en la autovía A-8, a la altura del municipio cántabro de Udías.\n- Herido grave un motorista tras un accidente de tráfico en La Guancha (Tenerife) Europa Press\n- Investigado por conducir una furgoneta bajo los efectos del alcohol tras sufrir un accidente en Vitoria Europa Press\n- Un hombre de 51 años trasladado al hospital tras ser arrollada su moto por un turismo en Villamediana (La Rioja) Europa Press",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "The Objective",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "El juez archiva la causa contra el empresario Juan Carlos Barrabés del ‘caso Begoña Gómez’",
+   "enlace": "https://theobjective.com/espana/tribunales/2026-12-25/juez-archiva-causa-barrabes-caso-begona/",
+   "publicada": "2026-12-25T14:17+00:00",
+   "vista": "2026-12-25T14:25+00:00",
+   "resumen": "El juez Carlos Valle Muñoz, que instruye el caso de Begoña Gómez, la esposa del presidente del Gobierno en funciones Pedro Sánchez, ha archivado la causa […]",
+   "texto": "El juez Carlos Valle Muñoz, que instruye el caso de Begoña Gómez , la esposa del presidente del Gobierno en funciones Pedro Sánchez , ha archivado la causa contra el empresario Juan Carlos Barrabés porque «no existen motivos» para seguir un proceso penal por los contratos que él recibió de la Administración. Según publica este viernes El País y han confirmado a EFE fuentes jurídicas, el juez que ha sustituido a Juan Carlos Peinado , ya jubilado e instructor inicial de esta causa, ha decidido archivar la causa para el empresario. Precisamente, la Audiencia Provincial de Madrid había separado del procedimiento contra Begoña Gómez al empresario Barrabés para que se siguiera la investigación en otra causa en lo relativo a la legalidad o ilegalidad de las adjudicaciones de contratos públicos. Barrabés estuvo imputado por presuntos delitos de tráfico de influencias y corrupción en los negocios debido a adjudicaciones de contratos públicos que recibieron sus empresas y que, supuestamente, fueron avaladas mediante cartas de recomendación firmadas por Begoña Gómez. La Audiencia de Madrid pide corregir «deficiencias» en el sumario del ‘caso Begoña’ THE OBJECTIVE La investigación se centró en si esas cartas permitieron que una empresa propiedad de Barrabés, Innova Next, lograra contratos públicos, entre ellos de Red.es. Pero a Barrabés le queda pendiente una investigación abierta por la Fiscalía Europea sobre el posible mal uso de los fondos comunitarios en las adjudicaciones que recibió. Según El País , el escrito del archivo de la causa contra el empresario tiene fecha del pasado 5 de noviembre, aunque no se conocía hasta ahora. En él, el magistrado explica que ha recibido un informe de la Unidad Central Operativa (UCO) de la Guardia Civil sobre los contratos adjudicados a Barrabés desde administraciones públicas y que «no existen motivos para la prosecución de esta causa al no encontrarse indicios de proceder delictivo» , subraya la información del diario. Así, en el auto el magistrado dice que si hubiera alguna irregularidad administrativa, el esclarecimiento «no es competencia de esta jurisdicción», en referencia al ámbito penal.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "The Objective",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "CCOO celebra el «amplio» seguimiento de la primera jornada de huelga de los riders",
+   "enlace": "https://theobjective.com/espana/politica/2026-12-25/ccoo-seguimiento-huelga-riders/",
+   "publicada": "2026-12-25T13:45+00:00",
+   "vista": "2026-12-25T14:25+00:00",
+   "resumen": "La Federación de Servicios a la Ciudadanía de Comisiones Obreras (FSC-CCOO) ha celebrado el «amplio» seguimiento de la primera jornada de huelga convocada en el sector […]",
+   "texto": "La Federación de Servicios a la Ciudadanía de Comisiones Obreras (FSC- CCOO ) ha celebrado el «amplio» seguimiento de la primera jornada de huelga convocada en el sector del delivery este viernes 25 de diciembre, con una valoración positiva sobre su impacto en la actividad del sector. «La primera jornada de huelga estatal en el delivery está dejando ya evidencias de su impacto en la actividad de las principales plataformas de reparto», ha explicado el sindicato que, aunque todavía no puede ofrecer una cifra global y contrastada de seguimiento, aprecia «una afectación real de la operativa» en las primeras señales. Entre otros, CCOO ve «especialmente significativo» que plataformas como Glovo estén trasladando a sus establecimientos colaboradores y clientes avisos sobre posibles incidencias y afectaciones en el servicio como consecuencia de la huelga, así como cerrando directamente la operativa en zonas afectadas. Para CCOO, estas comunicaciones constituyen «una primera evidencia» de que la movilización está teniendo capacidad para alterar el funcionamiento habitual de la actividad. «A pesar de los intentos de las empresas del ámbito del delivery por obstaculizar el derecho a huelga, las plantillas están respondiendo sin miedo ante la coacción y amenaza para reivindicar las principales demandas que pone sobre la mesa esta jornada de huelga», ha resaltado el sindicato. CCOO pide eliminar la tasa de reposición y la temporalidad pública THE OBJECTIVE Sobre esta cuestión, ha alertado de que tanto el cierre patronal de Glovo en algunas zonas como el ofrecimiento de incentivos económicos en algunas subcontratas para lograr contrarrestar el efecto de la huelga suponen «una vulneración del derecho a huelga» . La movilización tendrá una segunda jornada el próximo 1 de enero , en la que CCOO volverá a llamar a la participación de las plantillas para exigir «unas condiciones laborales dignas», el respeto efectivo de los derechos sindicales y «el fin de las prácticas empresariales que precarizan el trabajo en el sector». «El delivery no puede seguir siendo un territorio sin derechos. CCOO recuerda que esta convocatoria no es un hecho aislado, sino el resultado de la necesidad de dignificar las condiciones laborales de un sector que ha crecido sobre la disponibilidad permanente de sus trabajadores y trabajadoras, también durante jornadas especialmente señaladas como la Navidad», ha resumido.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "The Objective",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Muere un piragüista de 56 años en aguas de Motrico (Guipúzcoa)",
+   "enlace": "https://theobjective.com/sociedad/suceso/2026-12-25/muere-un-piraguista-de-56-anos-en-aguas-de-motrico-guipuzcoa/",
+   "publicada": "2026-12-25T13:24+00:00",
+   "vista": "2026-12-25T14:25+00:00",
+   "resumen": "Un helicóptero de la Ertzaintza ha recuperado este viernes el cuerpo de un hombre, de 56 años de edad, en aguas de la localidad guipuzcoana de […]",
+   "texto": "Muere un piragüista de 56 años en aguas de Motrico (Guipúzcoa)\nLa Ertzaintza recuperó el cuerpo del hombre y mantiene abierta una investigación para esclarecer lo sucedido\nUn helicóptero de la Ertzaintza ha recuperado este viernes el cuerpo de un hombre, de 56 años de edad, en aguas de la localidad guipuzcoana de Motrico. Al parecer, habría salido con la piragua y, por causas que se investigan, ha volcado y caído al agua, y no ha podido ser sacado con vida de ella.\nSegún ha informado el Departamento vasco de Seguridad, sobre las once y media de esta mañana los Servicios de Emergencias han recibido el aviso de que había un hombre en una piragua que se habría caído de ella y no podía salir del agua por sus propios medios.\nHasta el lugar se ha desplazado un helicóptero de la Ertzaintza, que no ha podido sino recuperar el cuerpo sin vida del piragüista. La Ertzaintza tiene abierta una investigación para determinar las causas de la muerte de este hombre, de 56 años de edad.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "SIC Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Tempo de espera nas urgências muito acima do recomendado",
+   "enlace": "https://sicnoticias.pt/pais/2026-12-25-video-urgencias-com-esperas-de-ate-sete-horas-no-dia-de-natal-2abbc150",
+   "publicada": "2026-12-25T08:50+00:00",
+   "vista": "2026-12-25T14:25+00:00",
+   "resumen": "Amadora-Sintra regista os tempos de espera mais elevados. Há cinco urgências de obstetrícia e ginecologia encerradas e outros serviços condicionados.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: HTTP Forbidden for url: https://sicnoticias.pt/pais/2026-12-25-video-urgencias-com-esperas-de-ate-sete-horas-no-dia-de-natal-2abbc15"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"A nossa grandeza não se mede apenas dentro das quatro linhas\"",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3104980/a-nossa-grandeza-nao-se-mede-apenas-dentro-das-quatro-linhas#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-25T14:02+00:00",
+   "vista": "2026-12-25T14:25+00:00",
+   "resumen": "",
+   "texto": "O presidente do Arouca, Carlos Pinho, atribuiu hoje ao rigor financeiro e à ambição desportiva o melhor arranque de sempre dos 'lobos' no principal escalão do futebol português, destacando o crescimento sustentado do clube nas últimas duas décadas. \"Desde 2006, iniciámos uma era marcada pelo crescimento sustentado, pela seriedade e por uma gestão ímpar e rigorosa\", escreveu o dirigente, numa mensagem alusiva ao 74.º aniversário do clube, que hoje se assinala. Carlos Pinho considera que o equilíbrio financeiro e organizativo permite ao Arouca viver \"o melhor arranque de época de sempre na elite do futebol português\". O presidente dos 'lobos', sétimos classificados no campeonato após 15 jornadas, com 23 pontos, atribui o sucesso à \"qualidade e ao profissionalismo de toda a estrutura\", destacando o contributo da direção, dos diferentes departamentos, da equipa técnica e do plantel, bem como das modalidades de formação, futsal e futebol feminino. \"A nossa grandeza não se mede apenas dentro das quatro linhas. Assumimos, com orgulho, o papel de estandarte da região, investindo continuamente na 'Marca Arouca' dentro e além-fronteiras\", sublinhou. Na mensagem, o dirigente reforçou também o papel do clube na promoção do concelho e destacou a intervenção social junto da comunidade, das escolas e das instituições locais. \"Um clube só é verdadeiramente grande quando retribui à terra que o vê crescer\", defendeu, antes de agradecer aos sócios e adeptos pelo apoio, considerando-os \"a alma e a energia que move os Lobos de Arouca\". Arouca empata com o Casa Pia e desce ao sexto lugar da I Liga O Arouca desceu ao sexto lugar da I Liga após empatar 1-1 com o Casa Pia, em jogo da 15.ª jornada disputado no Estádio Municipal de Arouca. Os golos foram ambos de penálti, com Livolant a abrir o marcador para os visitantes e Barbero a igualar. Lusa | 22:40 - 19/12/2026",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Aproveite as sobras da Consoada para este empadão de roupa velha",
+   "enlace": "https://www.noticiasaominuto.com/lifestyle/3101448/aproveite-as-sobras-da-consoada-para-este-empadao-de-roupa-velha#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-25T14:00+00:00",
+   "vista": "2026-12-25T14:25+00:00",
+   "resumen": "",
+   "texto": "Se seguiu a tradição de comer bacalhau na Consoado e sobrou bastante, nada melhor do que uma receita de roupa velha para evitar desperdícios alimentares. Sugerimos um empadão, que a família toda vai adorar. Receita de empadão de roupa velha (Auchan) Ingredientes: 250g bacalhau cozido desfiado 225g grão-de-bico cozido 225g batata cozida 150g couve portuguesa cozida picada 100g cenoura cozida 30g azeite (aprox. 3 colheres de sopa) 50g ovo cozido picado (1 ovo) 20g gema de ovo (para pincelar) 20g azeitonas pretas às rodelas 10g alho picado (2 dentes) 10g salsa picada q.b. Noz-moscada q.b. Pimenta preta q.b. Sal Modo de preparação: 1. Salteie o grão em azeite com noz-moscada e sal. Triture até ficar cremoso, juntando um pouco de água quente se necessário. Espalhe o puré na base da travessa. 2. De seguida, salteie o alho em azeite. Junte a cenoura, a couve e o ovo picado e envolva. Junte o bacalhau desfiado e a salsa picada, tempere com pimenta e envolva durante alguns minutos. Disponha esta mistura por cima do puré de grão. 3. Salteie a batata previamente cozida em azeite. Esmague grosseiramente com um garfo, esmagador, ou vareta de arame e tempere com pimenta e noz-moscada. Distribua na travessa por cima do salteado. 4. Pincele a superfície com a gema. Marque riscas com um garfo e coloque as rodelas de azeitona por cima. 5. Leve ao forno a 200ºC modo grill, até dourar ligeiramente. Bacalhau do abade: Receita perfeita para quem adora a versão 'espiritual' Sendo uma receita parecida ao bacalhau espiritual, o bacalhau do abade não recorrer ao molho bechamel e distingue-se pelo seu sabor mais reconfortante. Mariline Direito Rodrigues | 19:00 - 15/12/2026",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "UE e Berlim condenam \"provável\" míssil de cruzeiro russo na Finlândia",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3104979/bruxelas-e-berlim-condenam-violacao-do-espaco-finlandes-por-provavel-missel-de-cruzeiro-russo#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-25T13:25+00:00",
+   "vista": "2026-12-25T14:25+00:00",
+   "resumen": "",
+   "texto": "A chefe da diplomacia da União Europeia, Kaja Kallas, denunciou hoje uma \"nova provocação irresponsável\" de Moscovo, depois de a Finlândia ter reportado uma violação do seu espaço aéreo por um engenho, \"provavelmente\", um míssil de cruzeiro russo carregado com explosivos. \"Qualquer ameaça à segurança da Finlândia diz-nos respeito a todos, e Helsínquia tem o nosso total apoio\", afirmou Kaja Kallas através da rede social X. Também o ministro alemão dos Negócios Estrangeiros manifestou hoje a sua \"total solidariedade\" à Finlândia, acreditando que \"a resposta rápida e decisiva demonstra que a Finlândia e a Aliança Atlântica (NATO) estão vigilantes e prontas para reagir\". \"Este incidente perigoso demonstra, mais uma vez, a necessidade de pôr fim à guerra de agressão da Rússia e às suas ações irresponsáveis na Europa\", acrescentou Johann Wadephul numa segunda mensagem na rede social X. Considerando que a NATO deve \"continuar a fortalecer o seu flanco leste\", reforçou \"o apoio inabalável\" à Ucrânia. Mark Rutte, secretário-geral da NATO, manifestou a sua \"total solidariedade\" para com a Finlândia na mesma rede social, denunciando \"um novo incidente perigoso resultante da guerra travada pela Rússia contra a Ucrânia\". A Força Aérea Finlandesa abateu na quarta-feira uma aeronave que tinha entrado no espaço aéreo do país, atravessando a sua fronteira leste com a Rússia, o que levou já o Governo a convocar o embaixador russo após \"violação grave e excecional\" do seu espaço aéreo, de acordo com o Ministério dos Negócios Estrangeiros. O Presidente finlandês, Alexander Stubb, afirmou, também hoje, que o objeto abatido era, \"muito provavelmente\", um míssil de cruzeiro russo que transportava explosivos. Stubb declarou, numa conferência de imprensa, que não havia \"razões para acreditar\" que o incidente tivesse sido um \"ato deliberado e dirigido contra a Finlândia, pelo menos até agora\". \"A Finlândia não enfrenta uma ameaça militar direta\", segundo afirmou. \"No entanto, o incidente foi muito grave e excecional\". Stubb identificou o míssil de cruzeiro como sendo um Kh-101 — uma arma lançada a partir de um bombardeiro que voa a baixa altitude para evitar ser detetada. Este míssil pode transportar uma ogiva de 450 quilos e tem sido muito utilizado em ataques russos contra cidades e infraestruturas energéticas na Ucrânia. As autoridades monitorizaram o objeto à medida que este se aproximava e, posteriormente, atravessava a fronteira oriental da Finlândia. Pouco antes do meio-dia de quarta-feira, o míssil foi abatido por caças militares sobre uma zona do centro do país, onde o risco para a população civil era mínimo, de acordo com uma informação oficial. O comandante da Força Aérea, Timo Herranen, afirmou ter sido esta a primeira vez, desde a Segunda Guerra Mundial, que a Finlândia abriu fogo contra um alvo hostil dentro das suas fronteiras. O primeiro-ministro finlandês, Petteri Orpo, classificou o sucedido como \"imprudente e perigoso\", avisando que \"o risco de uma escalada é real\". \"A guerra de agressão da Rússia contra a Ucrânia chegou à nossa vizinhança imediata\", disse ainda. Questionado pela AFP, o porta-voz do Kremlin, Dmitry Peskov, disse que não faria comentários \"até que seja realizada uma investigação adequada\" ao incidente. A Finlândia, que partilha uma fronteira de 1.340 quilómetros com a Rússia, tem estado em alerta quanto a possíveis ataques, híbridos ou convencionais, por parte da Rússia, desde que Moscovo lançou a invasão em grande escala da Ucrânia, em 2022. Também drones ucranianos se desviaram da sua rota durante este ano, tendo-se aproximado e despenhado na Finlândia nos últimos meses, assim como de outros Estados bálticos como a Estónia e a Letónia. Esta série de violações do espaço aéreo levantou questões sobre o estado das defesas aéreas no flanco oriental da NATO. Finlândia mobiliza caças e abate presumível drone no centro do país A Força Aérea finlandesa abateu hoje no centro do país um objeto voador, presumivelmente um drone que entrou no espaço aéreo da Finlândia, sem precisar a sua proveniência. Lusa | 12:49 - 23/12/2026",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Benfica entra numa luta de 'tubarões' pelo passe... de Gustavo Varela",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3104978/benfica-entra-numa-luta-de-tubaroes-pelo-passe-de-gustavo-varela#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-25T13:23+00:00",
+   "vista": "2026-12-25T14:25+00:00",
+   "resumen": "",
+   "texto": "Gustavo Varela promete ser um dos nomes que vai gerar maior disputa na reabertura do mercado de transferências já no mês de janeiro. O jornal desportivo espanhol AS adiantou nas últimas horas que o Atlético de Madrid e o Inter de Milão estão entre os clubes que já se mexeram para contratar o avançado português do Monza. Os espanhóis já deram o pontapé de saída, pelo menos nas observações. O diretor desportivo dos colchoneros, Mateu Alemany, esteve em Turim no passado dia 14 de dezembro e assistiu in loco ao jogo entre a Juventus e o Monza que os forasteiros venceram por 1-2. Alemany tinha como objetivo aproximar-se do jogador e do Monza. O Atlético de Madrid precisa, no entanto, de vender algum ativo antes de avançar por Gustavo Varela, tal como a Juventus, outro dos clubes interessados. Por esta altura, o Inter de Milão parece o clube mais bem posicionado nesta operação. Os campeões italianos em título aceitam comprar já o ponta de lança e deixar Gustavo Varela emprestado até ao próximo mês de junho, o cenário preferido do Monza. Por esta altura, os nerazzurri contam com Lautaro Martínez, Francesco Pio Esposito, Marcus Thuram e Ange-Yoan Bonny como opções de ataque para Cristián Chivu, pelo que o português poderia vir a ter pouco espaço para continuar o seu processo evolutivo. Ainda assim, esta luta promete não ser fácil para italianos e espanhóis. O jornal AS adianta ainda que Borussia Dortmund, RB Leipzig, Arsenal, Liverpool, Tottenham, AC Milan, de Ruben Amorim, Napoli e Barcelona também são apontados como estando interessados no internacional português, assim como o Benfica, clube que vendeu Gustavo Varela ao Monza no verão deste ano. A mesma fonte revela que o Monza precisa de encaixar 15 milhões para equilibrar as contas, o que pode fazer acelerar a venda do internacional sub-21 por Portugal nas próximas semanas. Em caso de descida de divisão do Monza - é o atual 12.º colocado da Serie A com 19 pontos, mais sete do que a Fiorentina que é a primeira equipa nos lugares de despromoção -, o avançado pode sair por apenas 10 milhões de euros. O Benfica acompanha o caso com especial interesse, até porque pode arrecadar vários milhões de euros com a operação. Os encarnados Gustavo Varela por 2,5 milhões de euros, que ainda pode vir a ascender aos 3,5 milhões de euros, mediante o cumprimento de objetivos. Além disso, salvaguardaram 20% de uma futura mais-valia e a possibilidade de igualar propostas pelo jogador. Aos 21 anos de idade, Gustavo Varela está a levar a cabo aquela que é já a temporada desportiva mais produtiva de toda a carreira, com 15 golos, uma assistência e todo um lote de boas exibições, ao cabo de 16 jogos oficiais com a camisola do Monza, em todas as competições. Gustavo Varela brilha pelo Monza. Pote sai lesionado e Fiorentina perde O avançado português Gustavo Varela marcou o seu 13.º golo na Serie A, garantindo a vitória por 2-1 do Monza sobre o Veneza, em jogo da 16.ª jornada. A equipa de Monza, que já tinha empatado com golo de Akinsanmiro, deu a volta ao resultado com o internacional português. Lusa | 16:17 - 20/12/2026",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Autarca de Istambul denuncia julgamento para o afastar das presidenciais",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3104977/autarca-de-istambul-denuncia-julgamento-politico-para-o-afastar-das-presidenciais#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-25T13:21+00:00",
+   "vista": "2026-12-25T14:25+00:00",
+   "resumen": "",
+   "texto": "O julgamento do presidente suspenso da Câmara de Istambul, Ekrem Imamoglu, por alegada falsificação do diploma universitário, foi retomado hoje, com o autarca a insistir que o processo visa afastá-lo das eleições presidenciais turcas de 2028. \"O meu diploma universitário só passou a ser falso quando ficou claro que me iria candidatar às presidenciais\", afirmou hoje, durante uma audiência do julgamento sobre a alegada falsidade do seu diploma académico, cuja próxima sessão está marcada para 29 de janeiro. A Universidade de Istambul anulou, em março de 2025, o diploma universitário que Ekrem Imamoglu obteve em 1994, alegando irregularidades no reconhecimento de equivalênlkcias de disciplinas frequentadas num estabelecimento de ensino privado. A acusação de \"falsificação continuada\" prende-se com a utilização, durante décadas, do diploma universitário declarado nulo no ano passado. A anulação do diploma afasta o popular político da corrida à presidência, uma vez que a Constituição turca exige que o chefe de Estado tenha formação universitária. O Governo islamista considerou igualmente inválido um novo diploma universitário que Ekrem Imamoglu obteve numa universidade belga, através de estudos realizados a partir da prisão. Ekrem Imamoglu enfrenta cerca de uma dezena de processos distintos por crimes como espionagem, terrorismo e corrupção na adjudicação de contratos. Tem início ainda hoje outro julgamento contra o autarca, por alegadamente ter divulgado os nomes dos três funcionários do Conselho Superior de Educação responsáveis pelo processo de anulação do diploma. Ekrem Imamoglu, potencial adversário do presidente turco, o islamista Recep Tayyip Erdogan, pôs fim, nas eleições autárquicas de 2019, a 25 anos de governação islamista em Istambul, tendo sido reeleito em 2024. Tribunal decide manutenção de autarca de Istambul em prisão preventiva Um tribunal turco decidiu hoje a manutenção em prisão preventiva do autarca de Istambul, Ekrem Imamoglu, suspenso do cargo e detido desde março de 2025, bem como outros acusados por alegados delitos de \"espionagem\". Lusa | 22:12 - 23/12/2026",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Trump vai assinar restrições na venda de chips para a China e Pequim vai retaliar",
+   "enlace": "https://rr.pt/noticia/mundo/2026/12/25/trump-vai-assinar-restricoes-na-venda-de-chips-para-a-china-e-pequim-vai-retaliar/498880/?utm_medium=rss",
+   "publicada": "2026-12-25T13:55+00:00",
+   "vista": "2026-12-25T14:25+00:00",
+   "resumen": "Trump anunciou a intenção de assinar o projeto de lei numa entrevista à NBC na quinta-feira e reiterou-a mais tarde no seu clube Mar-a-Lago, afirmando que iria ler a legislação à noite antes de a assinar.",
+   "texto": "Trump vai assinar restrições na venda de chips para a China e Pequim vai retaliar\n25 dez, 2026 - 13:55 • Reuters\nTrump anunciou a intenção de assinar o projeto de lei numa entrevista à NBC na quinta-feira e reiterou-a mais tarde no seu clube Mar-a-Lago, afirmando que iria ler a legislação à noite antes de a assinar.\nO presidente dos EUA, Donald Trump, afirmou na quinta-feira que iria assinar legislação que reforça as restrições ao acesso da China a chips avançados de IA norte-americanos. Pequim já alertou para a adoção de contramedidas e aumentou a possibilidade de novas tensões comerciais entre as duas maiores economias do mundo.\nA legislação reforça os controlos de exportação dos EUA sobre chips avançados e equipamento de fabrico de chips, num contexto de maior escrutínio das relações da Nvidia, líder no setor dos chips de IA, com a China.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui.\nEm Washington, a Embaixada da China declarou: “A China apela mais uma vez aos EUA para que deixem de politizar e de utilizar como arma as questões comerciais e tecnológicas e suspendam o processo legislativo”, acrescentando: “Caso contrário, a China responderá com contramedidas resolutas.”\n“Risco é a Inteligência Artificial passar a ser dominadora do humano”, alerta o Patriarca de Lisboa\nD. Rui Valério acredita que a tecnologia deve ser (...)\nUm editorial publicado na sexta-feira no “People’s Daily” argumentou que tal pressão externa pode desafiar temporariamente o progresso tecnológico do país, «mas servirá de trampolim para os avanços tecnológicos e a inovação da China».\nO jornal do Partido Comunista Chinês, no poder, também descreveu a vantagem dos EUA em termos de influência tecnológica global como estando a diminuir, afirmando que mais países procuram a autossuficiência tecnológica à medida que Washington \"securitiza\" as questões do setor.\n“Os percursos tecnológicos são cada vez mais diversificados, e o reforço da cooperação com a China foi adicionado à lista de opções \", referiu o diário.\nQuestionado sobre uma possível retaliação chinesa, Trump minimizou quaisquer riscos, afirmando: \"Acredito que estaremos numa boa posição. Eu e a China temos uma boa relação.\"\nNum comunicado divulgado na sexta-feira, o Ministério do Comércio da China afirmou que Pequim \"tomará, sem dúvida, contramedidas resolutas\" caso o projeto de lei seja promulgado.\nO ministério acrescentou que os EUA deveriam \"assumir total responsabilidade\" pelos \"enormes choques e pelo caos nas cadeias industriais e de abastecimento internacionais\" que a implementação da legislação provocaria.\nNa quarta-feira, a Reuters noticiou que a China estava a ponderar a imposição de novas e abrangentes restrições às exportações de terras raras — incluindo uma possível proibição total —, caso a legislação entrasse em vigor. Vários setores da economia norte-americana dependem de terras raras e dos ímanes fabricados a partir delas.\nO projeto de lei poderá também fragilizar as relações com o Japão e os Países Baixos — países onde se encontram importantes fornecedores de equipamento para o fabrico de chips.\nRedes chinesas de contrabando desviam chips avançados através da Europa\nNovas rotas surgem na sequência do progressivo end(...)\nA proposta foi aprovada por unanimidade em ambas as câmaras do Congresso, refletindo um amplo apoio bipartidário à restrição do acesso de Pequim a tecnologia norte-americana avançada, com o objetivo de preservar a liderança dos EUA na área da Inteligência Artificial (IA).\nO diploma confere ao Congresso maior controlo sobre as exportações de chips avançados, obriga as empresas a rastrear os seus chips para evitar o contrabando e impõe restrições mais rigorosas à exportação, por parte de aliados dos EUA, de equipamento destinado ao fabrico de chips para a China.\nAnteriormente, Trump parecia relutante em assinar o diploma, tendo declarado ao Wall Street Journal, na terça-feira, que a medida prejudicaria a indústria norte-americana de chips e as relações com a China.\nAs embaixadas do Japão e dos Países Baixos em Washington não responderam de imediato aos pedidos de comentário da Reuters sobre a intenção de Trump de promulgar a legislação.\n\"Isto irá, sem dúvida, dificultar as vendas para o estrangeiro e tornará o crescimento dos centros de dados a nível interno ainda mais importante\", afirmou Anshel Sag, analista principal na Moor Insights and Strategy, referindo-se às exportações norte-americanas de chips para IA.\nNvidia suspende exportação para a China de chips autorizados pelos EUA\nFabricante norte-americana suspendeu o forneciment(...)\n- Noticiário das 14h\n- 25 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Pelo menos quatro pessoas feridas em Zaporijia",
+   "enlace": "https://rr.pt/noticia/mundo/2026/12/25/pelo-menos-quatro-pessoas-feridas-em-zaporijia/498867/?utm_medium=rss",
+   "publicada": "2026-12-25T09:14+00:00",
+   "vista": "2026-12-25T14:25+00:00",
+   "resumen": "Uma autoridade regional ucraniana, Ivan Fedorov, afirmou na sexta-feira que quatro pessoas ficaram feridas nas últimas 24 horas.",
+   "texto": "Ucrânia\nPelo menos quatro pessoas feridas em Zaporijia\n25 dez, 2026 - 09:14 • Redação com Reuters\nUma autoridade regional ucraniana, Ivan Fedorov, afirmou na sexta-feira que quatro pessoas ficaram feridas nas últimas 24 horas.\nPelo menos quatro pessoas ficaram feridas num ataque com drones, artilharia e um míssil no sul da Ucrânia nas últimas 24 horas, afirmaram autoridades regionais na sexta-feira, o último dia do primeiro cessar-fogo acordado entre a Rússia e a Ucrânia para as férias de inverno.\nUma autoridade regional, Ivan Fedorov, afirmou na sexta-feira que quatro pessoas ficaram feridas nas últimas 24 horas.\nPor outro lado, Yevgeny Balitsky, o responsável nomeado pela Rússia para parte da região de Zaporíjia afirmou na aplicação de mensagens Max que um rapaz de 15 anos ficou ferido num ataque com drones.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui.\nAfirmou ainda que um ataque a um gasoduto tinha sido frustrado.\nNo total, registaram-se 516 ataques a 47 povoações na cidade de Zaporíjia e na região circundante, tendo casas, apartamentos e veículos ficado danificados no ataque, afirmou Fedorov na aplicação de mensagens Telegram.\nA Ucrânia e a Rússia deram início ao primeiro de três cessar-fogos festivos, sem que tenham sido registados ataques ou bombardeamentos de grande envergadura na quinta-feira, embora cada uma tenha acusado a outra de violações e Moscovo tenha rejeitado um apelo de Kiev para que a trégua fosse prolongada.\nO presidente ucraniano, Volodymyr Zelenskiy, afirmou na quinta-feira que a maior parte do campo de batalha permanecia calma, mas que vários civis tinham morrido em ataques russos na linha da frente.\nO presidente russo, Vladimir Putin, afirmou na quinta-feira que o cessar-fogo estava a ser respeitado \"no geral\" por ambas as partes, mas que se tinham verificado algumas infrações menores.\nA Reuters não conseguiu obter de imediato uma confirmação independente destas informações.\n- Noticiário das 14h\n- 25 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias Ahora",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Las Palmas de Gran Canaria recoge 1.500 kilos de residuos tras una Nochebuena \"sin incidencias relevantes\"",
+   "enlace": "https://www.eldiario.es/canariasahora/sociedad/palmas-gran-canaria-recoge-1-500-kilos-residuos-nochebuena-incidencias-relevantes_1_13759194.html",
+   "publicada": "2026-12-25T13:23+00:00",
+   "vista": "2026-12-25T14:25+00:00",
+   "resumen": "El Ayuntamiento cifra en 300 kilos el aumento respecto a 2025 y mantendrá el dispositivo especial de limpieza hasta las nueve de la noche de este viernes El 1-1-2 gestionó durante la Nochebuena y las primeras horas de Navidad 1.040 incidentes en Canarias , la mayoría relacionados con la seguridad Las Palmas de Gran Canari a despidió la Nochebuena sin incidencias reseñables y con unos 1.500 kilos de residuos retirados de sus calles, 300 más que en 2025, según ha informado este viernes el Ayuntamiento capitalino en un comunicado. El dispositivo especial del Servicio Municipal de Limpieza, activa",
+   "texto": "Las Palmas de Gran Canaria recoge 1.500 kilos de residuos tras una Nochebuena “sin incidencias relevantes”\n0\nLas Palmas de Gran Canaria despidió la Nochebuena sin incidencias reseñables y con unos 1.500 kilos de residuos retirados de sus calles, 300 más que en 2025, según ha informado este viernes el Ayuntamiento capitalino en un comunicado.\nEl dispositivo especial del Servicio Municipal de Limpieza, activado durante la madrugada, movilizó a 80 trabajadores y trabajadoras y 28 vehículos, entre ellos seis barredoras y siete camiones baldeadores. En las labores se emplearon 360.000 litros de agua, de acuerdo con el balance municipal.\nEl concejal de Higiene Urbana y Carnaval, Héctor Alemán, señala en la nota que los residuos se han retirado “de las principales calles comerciales y zonas de celebración de la ciudad”. El operativo, añade, “se mantendrá hasta las 21.00 de este viernes, especialmente en aquellas zonas de mayor afluencia de público”.\nLos trabajos se concentraron en las áreas comerciales y de ocio nocturno y en el entorno de los espacios que acogieron eventos, como Vegueta, Triana, Mesa y López, la zona Puerto y Siete Palmas. También se actuó en el área comercial de Tamaraceite y junto a los centros comerciales Alisios, Las Arenas, Las Ramblas y Siete Palmas.\nBalance de seguridad\nEn materia de seguridad, el Consistorio asegura que la noche transcurrió con normalidad. “Las Palmas de Gran Canaria cierra una Nochebuena sin incidentes que reseñar desde el punto de vista de la seguridad”, afirma el concejal de Seguridad y Emergencias, Josué Íñiguez.\nSegún el edil, “todas las intervenciones que han surgido durante la noche han sido atendidas con normalidad por los servicios municipales”, cuya coordinación correspondió al Centro Municipal de Seguridad y Emergencias (CEMELPA).\nEl Ayuntamiento recuerda que mantiene activo un dispositivo especial de seguridad y movilidad por la campaña navideña, con más presencia policial y de los servicios de emergencias en las zonas comerciales, de ocio y de mayor afluencia. El operativo incluye medidas para agilizar el tráfico, controles preventivos de seguridad vial y vigilancia del cumplimiento de las ordenanzas municipales.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "¿Se estrenan demasiadas series?",
+   "enlace": "https://www.canarias7.es/pantallas/series/mikel-labastida-estrenan-demasiadas-series-20261225144119-ntrc.html",
+   "publicada": "2026-12-25T12:41+00:00",
+   "vista": "2026-12-25T14:25+00:00",
+   "resumen": "Si los estándares de calidad son buenos, ¿qué está ocurriendo?",
+   "texto": "¿Se estrenan demasiadas series?\nSi los estándares de calidad son buenos, ¿qué está ocurriendo?\nMikel Labastida\nOcurre con los libros, también con las películas. Y con las series, por supuesto. Es casi una pregunta retórica. Los productos culturales se han instalado ... en una lógica de superproducción sin demasiado sentido. Hay libros que no alcanzan ni cien lectores y pelis que pasan por la taquilla sin pena ni gloria. En el caso de las series contamos con menos información porque las plataformas, en ese aspecto (y en casi todos), son opacas. Pero solo hay que observar lo que ha sucedido en Estados Unidos durante la Nochebuena para llegar a la misma conclusión. Se hacen más series de las que los espectadores pueden consumir. El medio Deadline Hollywood confirmó en esa fecha la no renovación de 16 títulos. Papá Noel ha actuado sin compasión. No tiene nada que ver con la calidad de la obra. Entre las canceladas hay propuestas muy interesantes, que en otra época, posiblemente, hubiesen corrido mejor suerte. Ahí está 'Sugar', con una primera temporada sorprendente con un giro que nadie esperaba, y una segunda más irregular. No le han dejado remontar. Apple TV le ha dado carpetazo. Esa misma compañía ha despedido también la decepcionante 'Brothers' o la magnífica 'Pachinko', entre otras. Netflix y Amazon Prime han seguido el mismo camino con algunas de sus propuestas. Si los estándares de calidad son buenos, ¿qué está ocurriendo? Que el consumo ha variado y cuesta más atraer al público. También hay que darle una vuelta a las campañas de lanzamiento. La mayoría de estrenos pasan inadvertidos y no llegan a sus receptores potenciales. Y, lo peor de todo, a los seguidores (aunque sean pocos) después se les maltrata suspendiendo algunas series sin haber resuelto los enigmas planteados. Eso les sucederá, por ejemplo, a los que veían 'Materia Oscura', que se quedarán con muchas preguntas sin resolver. Conviene meditar las estrategias.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Comisiones Obreras celebra el «amplio» seguimiento de la primera jornada de huelga de los 'riders'",
+   "enlace": "https://www.canarias7.es/economia/trabajo/comisiones-obreras-celebra-amplio-seguimiento-primera-jornada-20261225142324-ntrc.html",
+   "publicada": "2026-12-25T12:23+00:00",
+   "vista": "2026-12-25T14:25+00:00",
+   "resumen": "Valora el impacto «real» que está teniendo en la actividad de las principales plataformas de reparto",
+   "texto": "Comisiones Obreras celebra el «amplio» seguimiento de la primera jornada de huelga de los 'riders'\nValora el impacto «real» que está teniendo en la actividad de las principales plataformas de reparto\nC. P. S.\nLa Federación de Servicios a la Ciudadanía de Comisiones Obreras (FSC-CC.OO.) ha celebrado el «amplio» seguimiento de la primera jornada de huelga convocada ... en el sector del 'delivery' este viernes 25 de diciembre, con una valoración positiva sobre su impacto en la actividad del sector.\n«La primera jornada de huelga estatal en el 'delivery' está dejando ya evidencias de su impacto en la actividad de las principales plataformas de reparto», ha explicado el sindicato que, aunque todavía no puede ofrecer una cifra global y contrastada de seguimiento, aprecia «una afectación real de la operativa» en las primeras señales.\nEntre otros, CC.OO. ve «especialmente significativo» que plataformas como Glovo estén trasladando a sus establecimientos colaboradores y clientes avisos sobre posibles incidencias y afectaciones en el servicio como consecuencia de la huelga, así como cerrando directamente la operativa en zonas afectadas.\nPara CC.OO., estas comunicaciones constituyen «una primera evidencia» de que la movilización está teniendo capacidad para alterar el funcionamiento habitual de la actividad que. «A pesar de los intentos de las empresas del ámbito del 'delivery' por obstaculizar el derecho a huelga, las plantillas están respondiendo sin miedo ante la coacción y amenaza para reivindicar las principales demandas que pone sobre la mesa esta jornada de huelga», ha resaltado el sindicato.\nSobre esta cuestión, ha alertado que, tanto el cierre patronal de Glovo en algunas zonas como el ofrecimiento de incentivos económicos en algunas subcontratas para lograr contrarrestar el efecto de la huelga, suponen «una vulneración del derecho a huelga», según informa EP.\nLa movilización tendrá una segunda jornada el próximo 1 de enero, en la que CC.OO. volverá a llamar a la participación de las plantillas para exigir «unas condiciones laborales dignas», el respeto efectivo de los derechos sindicales y «el fin de las prácticas empresariales que precarizan el trabajo en el sector».\n«El 'delivery' no puede seguir siendo un territorio sin derechos. CC.OO. recuerda que esta convocatoria no es un hecho aislado, sino el resultado de la necesidad de dignificar las condiciones laborales de un sector que ha crecido sobre la disponibilidad permanente de sus trabajadores y trabajadoras, también durante jornadas especialmente señaladas como la Navidad», ha resumido.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Saro Martín se jubila tras repartir 1,8 millones en Playa Honda",
+   "enlace": "https://www.canarias7.es/loteria/navidad/saro-martin-jubila-tras-repartir-millones-playa-20261222174206-nt.html",
+   "publicada": "2026-12-25T12:17+00:00",
+   "vista": "2026-12-25T14:25+00:00",
+   "resumen": "Treinta series del 9445 salieron, por ventanilla. en el Deiland Plaza. El mismo quinto se vendió en negocios de Arrecife y Puerto del Carmen",
+   "texto": "Lanzarote y La Graciosa\nSaro Martín se jubila tras repartir 1,8 millones en Playa Honda\nTreinta series del 9445 salieron, por ventanilla. en el Deiland Plaza. El mismo quinto se vendió en negocios de Arrecife y Puerto del Carmen\nSan Bartolomé\nLa administración lotera número 1 de San Bartolomé, en el centro comercial Deiland Plaza, hace años que guarda un excelente idilio con el sorteo navideño. ... Esta relación virtuosa tuvo su primer gran exponente en 2014, con la venta de pare del Gordo, con la consiguiente celebración en el propio local, con Saro Martín en primera línea empapada en cava.\nPor aquel entonces, la siempre risueña encargada del negocio se dijo que para siguientes celebraciones, a ser posible, nada de menear las botellas, que luego toca limpiar. Y cumpliendo esta máxima, aún con los bombos girando, celebró ufana, junto a todo su equipo, la venta de 300 décimos del número 9445, el quinto quinto premio en salir a la palestra, sin importar que ya no habrá ocasión de repetir en el sorteo postrero de 2027, pues en poco se jubilará.\nA su hijo Moisés, por teléfono, le dio por seguro que «para marzo», la jubilación será la nueva realidad. No será antes, en enero, «porque habrá mucha actividad y tocará pagar los premios», reconocía atenta y agradeciendo los parabienes de quienes pasaban a su lado mientras daba atención al equipo de CANARIAS7.\nNúmeros premiados\nEl Gordo\n11076\n4.000.000€\n2º Premio\n41078\n1.250.000€\n3º Premio\n65539\n500.000€\n4º Premio\n83256\n63042\n200.000€\n5º Premio\n46081\n80438\n94529\n91256\n09445\n54028\n68127\n42599\n60.000€\nSaro Martín y su equipo (conformado por con Cira, Alicia, Natalia y Aránzazu) pueden presumir de haber repartido nada menos que 1,8 millones de euros. Los 300 décimos salieron por ventanilla, uno a uno, lo que asegura que este quinto premio ha tenido una distribución a gran escala. Algún que otro agraciado se acercó en cuanto supo de la nueva hasta la administración y hubo quien llamó por teléfono, desde Gran Canaria, para dar las gracias.\nHubo quien bromeó con la posibilidad de que quede una foto de la dichosa encargada que en semanas cambiará de régimen laboral, para que siga sirviendo como talismán.\nOpen Mall, Jonathan Torres\nLa fortuna, esquiva en Lanzarote con los premios principales, a diferencias de años precedentes, hizo escala, también gracias al 9445, en Puerto del Carmen y Arrecife; si bien de una manera más modesta que lo registrado en Playa Honda. En este caso, con décimos de máquina y no con boletos de emisión tradicional\nEn el particular costero de Tías, la buena suerte fue cosa del despacho 'Los tres Gatitos', de la avenida Las Playas, que tiene como responsable a Jonathan Torres, el que fuera futbolista profesional de UD Lanzarote, UD Las Palmas, CD Tenerife, Universidad o Nástic de Tarragona. «Dar un premio siempre es una alegría», dijo tras posar con el cartel anunciador del premio, con un gesto similar al que protagonizó en 2023, cuando tuvo la suerte de vender el Gordo y un quinto premio.\nIgual sensación de felicidad se vio en el posado del equipo de la administración número 1 de Arrecife, en el centro comercial Open Mall. Según Esther Hernández, principal responsable, «estamos muy contentos, la verdad». Lógico para una escuadra que se estrena en el propicio panorama de haber repartido un premio grande del sorteo navideño, pues la nueva propiedad tiene un recorrido de poco más de un millar de días. Esta relación de buena sintonía con la fortuna se confía en que será una de muchas más a partir de ahora.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "León XIV llama al \"despertar de las conciencias\" ante la \"oscuridad\" de las \"tragedias\" mundiales",
+   "enlace": "https://www.laprovincia.es/videos/sociedad/2026/12/25/leon-xiv-llama-despertar-conciencias-137826838.html",
+   "publicada": "2026-12-25T14:11+00:00",
+   "vista": "2026-12-25T14:25+00:00",
+   "resumen": "El papa León XIV ha llamado al \"despertar de las conciencias\" ante la \"oscuridad\" de \"tragedias\" como las guerras de Ucrania y Gaza, a lo que ha instado durante su mensaje navideño y bendición 'Urbi et Orbi' realizada este viernes, 25 de diciembre, Día de Navidad.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Este anillo inteligente convierte tu piel en una pantalla táctil y puede responderte sin palabras",
+   "enlace": "https://www.laprovincia.es/tendencias21/2026/12/25/anillo-inteligente-convierte-piel-pantalla-137826783.html",
+   "publicada": "2026-12-25T14:06+00:00",
+   "vista": "2026-12-25T14:25+00:00",
+   "resumen": "Un equipo de especialistas de la Universidad de Chicago, en Estados Unidos, ha desarrollado RingIO, un dispositivo portátil que permite interactuar con interfaces digitales mediante gestos y recibir respuestas a través de pequeñas descargas eléctricas sobre la piel. La tecnología convierte el dedo en una superficie táctil capaz de transmitir información sin necesidad de mirar una pantalla.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Canarias amanece en Navidad con calima generalizada y fuertes rachas de viento",
+   "enlace": "https://www.laprovincia.es/canarias/2026/12/25/canarias-amanece-navidad-calima-generalizada-137826646.html",
+   "publicada": "2026-12-25T13:45+00:00",
+   "vista": "2026-12-25T14:25+00:00",
+   "resumen": "Canarias afronta este viernes, 25 de diciembre, una jornada marcada por la intensa calima y los fuertes vientos del sureste. El polvo en suspensión ha teñido el cielo del archipiélago durante el día de Navidad, con especial incidencia en las islas orientales, donde la reducción de la visibilidad ha dejado imágenes como las registradas en Costa Teguise, en Lanzarote.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Canarias afronta este día de Navidad una intensa calima y rachas de viento de 90 kilómetros por hora",
+   "enlace": "https://www.laprovincia.es/canarias/2026/12/25/canarias-amanece-navidad-calima-generalizada-137826567.html",
+   "publicada": "2026-12-25T13:41+00:00",
+   "vista": "2026-12-25T14:25+00:00",
+   "resumen": "Canarias afronta este viernes, 25 de diciembre, una jornada marcada por la intensa calima y los fuertes vientos del sureste. El polvo en suspensión ha teñido el cielo del archipiélago durante el día de Navidad, con especial incidencia en las islas orientales, donde la reducción de la visibilidad ha dejado imágenes como las registradas en Costa Teguise, en Lanzarote.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "La intensa calima reduce la visibilidad en Costa Teguise, en Lanzarote, durante el día de Navidad.",
+   "enlace": "https://www.laprovincia.es/videos/2026/12/25/intensa-calima-reduce-visibilidad-costa-137826607.html",
+   "publicada": "2026-12-25T13:40+00:00",
+   "vista": "2026-12-25T14:25+00:00",
+   "resumen": "",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "León XIV llama al \"despertar de las conciencias\" ante la \"oscuridad\" de las \"tragedias\" mundiales",
+   "enlace": "https://www.eldia.es/videos/sociedad/2026/12/25/leon-xiv-llama-despertar-conciencias-137826840.html",
+   "publicada": "2026-12-25T14:11+00:00",
+   "vista": "2026-12-25T14:25+00:00",
+   "resumen": "El papa León XIV ha llamado al \"despertar de las conciencias\" ante la \"oscuridad\" de \"tragedias\" como las guerras de Ucrania y Gaza, a lo que ha instado durante su mensaje navideño y bendición 'Urbi et Orbi' realizada este viernes, 25 de diciembre, Día de Navidad.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Este anillo inteligente convierte tu piel en una pantalla táctil y puede responderte sin palabras",
+   "enlace": "https://www.eldia.es/tendencias21/2026/12/25/anillo-inteligente-convierte-piel-pantalla-137826790.html",
+   "publicada": "2026-12-25T14:06+00:00",
+   "vista": "2026-12-25T14:25+00:00",
+   "resumen": "Un equipo de especialistas de la Universidad de Chicago, en Estados Unidos, ha desarrollado RingIO, un dispositivo portátil que permite interactuar con interfaces digitales mediante gestos y recibir respuestas a través de pequeñas descargas eléctricas sobre la piel. La tecnología convierte el dedo en una superficie táctil capaz de transmitir información sin necesidad de mirar una pantalla.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Santa Cruz de Tenerife mueve ficha para ejecutar el paseo del cementerio de San Rafael y San Roque",
+   "enlace": "https://www.eldia.es/santa-cruz-de-tenerife/2026/12/25/santa-cruz-tenerife-mueve-ficha-137826554.html",
+   "publicada": "2026-12-25T13:35+00:00",
+   "vista": "2026-12-25T14:25+00:00",
+   "resumen": "El paseo peatonal junto al histórico cementerio de San Rafael y San Roque, en Santa Cruz de Tenerife, avanza hacia su ejecución tres años después de que se iniciaran los trámites para transformar esta zona del centro de la ciudad. El Ayuntamiento, a través de su Junta de Gobierno, ha aprobado esta semana los tres proyectos en los que se ha dividido la actuación para evitar que la presencia de okupas en las viviendas expropiadas, pendientes de demolición, siga retrasando el inicio de la obras. La creación de este paseo en la parte trasera del camposanto saldrá a licitación por 1,5 millones.",
    "texto": null,
    "texto_estado": "no_pedido (solo titulares)"
   }
