@@ -1280,6 +1280,328 @@
     }
    },
    "noticias_nuevas": 5
+  },
+  {
+   "hora": "2026-12-25T04:20+00:00",
+   "por_fuente": {
+    "Politico Europe": 0,
+    "Europa Press": 0,
+    "Diário de Notícias": 0,
+    "BBC": 2,
+    "Al Jazeera": 4,
+    "DW": 0,
+    "NPR": 0,
+    "Euronews": 0,
+    "France 24": 0,
+    "EUobserver": 0,
+    "RTVE": 0,
+    "elDiario.es": 0,
+    "20minutos": 0,
+    "El Confidencial": 4,
+    "The Objective": 1,
+    "RTP": 3,
+    "SIC Notícias": 0,
+    "CNN Portugal": 0,
+    "Notícias ao Minuto": 3,
+    "Renascença": 0,
+    "Canarias Ahora": 0,
+    "RTVC": 0,
+    "Diario de Avisos": 0,
+    "Canarias7": 0,
+    "La Provincia": 0,
+    "El Día": 0,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "Politico Europe",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/feed/"
+    },
+    {
+     "fuente": "Europa Press",
+     "error": "HTTPError: 403 Client Error: Forbidden!!! for url: https://www.europapress.es/rss/rss.aspx"
+    },
+    {
+     "fuente": "Diário de Notícias",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.dn.pt/"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 26,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T03:16+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 21,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T03:58+00:00"
+    },
+    "DW": {
+     "leidas": 128,
+     "repetidas": 25,
+     "antiguas": 103,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T00:37+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T21:27+00:00"
+    },
+    "Euronews": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T18:27+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T21:29+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 8,
+     "antiguas": 12,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T06:00+00:00"
+    },
+    "RTVE": {
+     "leidas": 58,
+     "repetidas": 39,
+     "antiguas": 16,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 99,
+     "repetidas": 88,
+     "antiguas": 11,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T20:13+00:00"
+    },
+    "20minutos": {
+     "leidas": 198,
+     "repetidas": 165,
+     "antiguas": 32,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T21:00+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 15,
+     "repetidas": 6,
+     "antiguas": 5,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T04:00+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 19,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T04:15+00:00"
+    },
+    "RTP": {
+     "leidas": 5,
+     "repetidas": 2,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada (RSS vacío)"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T23:35+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T22:34+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 523,
+     "antiguas": 174,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T04:13+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 25,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 94,
+     "repetidas": 57,
+     "antiguas": 37,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T00:13+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 40,
+     "antiguas": 10,
+     "descartadas": 0,
+     "no_noticias": 10,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Diario de Avisos": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T20:17+00:00"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 97,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T23:19+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T20:33+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T20:33+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 56,
+     "repetidas": 13,
+     "antiguas": 43,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 51,
+     "repetidas": 15,
+     "antiguas": 35,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 0,
+     "antiguas": 20,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T18:21+00:00"
+    }
+   },
+   "noticias_nuevas": 17
   }
  ],
  "noticias": [
@@ -1569,6 +1891,210 @@
    "vista": "2026-12-25T03:20+00:00",
    "resumen": "",
    "texto": "Pelo menos 64 pessoas morreram, 59 estão feridas e 60 continuam desaparecidas na sequência de uma enxurrada de lama que soterrou vários veículos no sudeste do Peru, de acordo com um novo balanço do Governo. O anterior balanço do deslizamento, que ocorreu na noite de segunda-feira numa estrada nos Andes, em San Gabán, no departamento de Puno, apontava para 54 mortes. O novo número de vítimas mortais foi comunicado pelo procurador provincial de Puno, Emil Mamani, na quinta-feira, à emissora local RPP. Mamani salientou que ainda estão a ser recolhidas informações, uma vez que muitos familiares optaram por transportar pessoalmente os corpos dos entes queridos, dado que o acidente ocorreu numa zona de selva. Segundo o último relatório do Instituto Nacional de Defesa Civil (Indeci) peruano, há 52 pessoas afetadas, 19 casas destruídas e mais de dois quilómetros da Rodovia Interoceânica do Sul danificados, no município de San Gabán, na região andina de Puno, que faz fronteira com a Bolívia. Neste troço, situado entre as cidades de Juliaca e Puerto Maldonado, um grande deslizamento de terras atingiu, na noite de segunda-feira, a autoestrada e pelo menos dez veículos que circulavam no local, incluindo dois autocarros cheios de passageiros. O responsável do Centro Regional de Operações de Emergência de Puno, John Ccama, classificou a situação das buscas por sobreviventes, na quarta-feira, como \"muito crítica\", acrescentando que foram encontrados corpos arrastados pela corrente \"muito mais abaixo\" do local da ocorrência. John Ccama explicou ainda que as equipas trabalham em conjunto com o Ministério Público para organizar a identificação das vítimas e que, entre os mortos, já foram identificadas quatro crianças. O dirigente acrescentou que há mais de 30 feridos que foram levados para unidades de saúde em San Gabán e Mazuco, na vizinha região amazónica de Madre de Dios, de onde vinham alguns dos autocarros que tombaram devido ao deslizamento. Com a Autoestrada Interoceânica bloqueada, mais de 10 mil habitantes de San Gabán ficaram isolados e sem serviços de água e eletricidade, informou o presidente da Câmara, Antonio Escobar. O Governo do Peru estabeleceu uma ponte aérea, com recurso a helicópteros militares, para o transporte dos feridos e também dos corpos que ainda não foram identificados. A Presidente Keiko Fujimori manifestou condolências às famílias das vítimas e anunciou, na rede social X, \"o envio de um helicóptero do Exército e de uma companhia de intervenção rápida para reforçar as operações de resgate e retirar os feridos que necessitem de cuidados especializados\". O acidente aconteceu cinco dias depois de uma primeira enxurrada ter soterrado dezenas de casas na cidade de Huancavelica, mais a oeste, causando 25 mortes. Ambos os deslizamentos decorreram após chuvas torrenciais que as autoridades atribuem ao fenómeno climático El Niño. Este ano, o fenómeno climático El Niño apresenta a maior intensidade alguma vez registada, provocando um aumento das temperaturas em certas zonas do Oceano Pacífico e alterações extremas nos regimes de ventos e precipitação em todo o mundo. O Peru está a ser afetado pelo El Niño, especialmente na costa norte do país, onde as chuvas provocaram inundações. Leia Também: Novo balanço aponta para 31 mortos devido a enxurrada de lama no Peru",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+   "enlace": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-25T03:16+00:00",
+   "vista": "2026-12-25T04:20+00:00",
+   "resumen": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+   "texto": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds\n- Published\nPope Leo XIV has prayed for the \"peace of Christmas\" all over the world, as he led a Christmas Eve Mass in the Vatican.\n\"May this peace of Christmas grow and spread throughout the world today,\" the pontiff said on Thursday, without mentioning any current wars and conflicts.\nThis comes as a 48-hour Christmas ceasefire between Russia and Ukraine - now in its final day - appears to be largely holding.\nUkraine's President Volodymyr Zelensky said there had been no major aerial Russian strikes - but there were \"dead and injured\" from smaller drone attacks, shelling and gunfire. His Russian counterpart Vladimir Putin said there were \"some minor violations, but they are of no significant consequence\".\nThree short ceasefires, timed to coincide with Christmas, New Year's Eve and Day and the Orthodox Christmas on 7 January, were brokered by the US earlier this month.\nRussia launched a full-scale invasion of Ukraine in February 2022, and Moscow currently controls about 20% of Ukrainian territory.\nIn his sermon at St Peter's Basilica, the Pope spoke about \"the many moments when humanity has found itself powerless to heal the wounds caused by its own errors, injustices and deceptions\".\nThe US-born pontiff has repeatedly publicly pleaded for an end to wars in Ukraine, Gaza and Iran.\nOn Friday, he is due to celebrate a Christmas Day Mass with a traditional Urbi et Orbi (to the city and the world) message.\nThe current ceasefire between Russia and Ukraine began at 21:00 GMT on Wednesday and is due to expire at 21:01 GMT on Friday.\nZelensky on Thursday thanked the US for the truce agreement \"that makes a period of silence possible over Christmas and the New Year holidays\".\nHe described the situation on the front line as largely \"calm\", but also said there were Russian \"drone strikes, shelling and the use of small arms\".\nIn its latest update on Thursday evening, Ukraine's military reported 99 Russian attacks in the past 24 hours.\nMeanwhile, Putin told Russia's state-run media on Thursday that \"there are no artillery strikes, missile attacks, or airstrikes being carried out - neither deep into Russian territory nor deep into Ukrainian territory.\"\n\"We shall see what happens next,\" he added.\nThe Russian defence ministry said late on Thursday that the country's armed forces were \"strictly observing\" the ceasefire.\nEarlier in the day, the governor of Russia's Rostov region said two people were killed in overnight Ukrainian drone attacks, while his counterpart in the Bryansk region reported one fatality.\nIt is unclear whether the reported attacks in the two regions bordering Ukraine occurred before or after the ceasefire came into effect.\nMoscow earlier accused Ukraine of breaking the truce, claiming to have recorded 346 violations overnight into Thursday.\nUkraine's allies in Europe - including the UK, France, Germany, Italy and Poland - called for a \"full and continuous ceasefire, on land, in the sky and at sea\" between the Christmases.\nIn Thursday's joint statement, they said they hoped the individual breaks in fighting \"bring an end to the appalling Russian strikes which have yet again, yesterday, killed civilians and targeted energy and water infrastructure in Ukraine\".\nThe statement added that this moment \"represents a unique opportunity to move towards a more permanent peace\".\nThe Kremlin said it had not discussed extending the current ceasefire.\nUkrainians greeted the start of the first ceasefire with a mixture of relief and scepticism.\nVictoria, who lives in the capital Kyiv, told the BBC on Thursday the truce would allow people to \"have some rest\" and celebrate \"peacefully\".\n\"We wish it would last longer than just two days,\" she said, adding that she hoped it would not be violated.\nOlha, another Kyiv resident, told the BBC she planned to spend the day with friends and catching up on sleep - but remained unconvinced the short reprieve would usher in a longer period of peace.\n\"I don't believe the war will finish soon, honestly - and I don't have any friends who believe it will either.\"\nUkraine said at least 16 people were killed in Russian missile and drone attacks in the lead-up to the ceasefire: nine, including a mother and her two daughters, in the southern city of Zaporizhzhia and six in Kyiv, where the offices of the International Committee of the Red Cross (ICRC) were set on fire.\nIn the central city of Dnipro, a 58-year-old woman was killed.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+   "enlace": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-25T00:22+00:00",
+   "vista": "2026-12-25T04:20+00:00",
+   "resumen": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
+   "texto": "As Bangladesh's ousted leader says she'll return any minute, people fear violence\n- Published\nBangladesh's former Prime Minister Sheikh Hasina caused a \"lot of suffering\", says Nasima Khatun, a 25-year-old in the capital Dhaka.\n\"I don't think it would be right for her to return at this time.\"\nHasina fled to India two years ago after ordering a crackdown on an anti-government uprising, during which up to 1,400 people were killed by security forces according to a UN estimate.\nNow she insists she will return to her home country between 25-27 December, in spite of being found guilty of crimes against humanity by a Bangladeshi tribunal and sentenced to death.\nAuthorities have promised to arrest her on arrival.\nThe 79-year-old is a deeply divisive figure and widespread unrest is expected if she returns. Loyal supporters are rooting for her safe arrival, while opponents have called for her execution.\n\"Why does she want to return? Is it for the people or for power?\" asks 40-year-old Dhaka-based businessman Mehraj Bappy.\nHe says coming back now is the wrong thing to do if she's doing it for the \"sake of the people\".\n\"She should take more time before coming back,\" he says, noting the prospect of her return is already causing problems.\nIn recent weeks, Hasina supporters have taken to the streets to demand her safe return.\nAt least nine people were killed in clashes between her supporters and security forces last week in Gopalganj and Madharipur, Awami League strongholds. The BBC has seen evidence that security forces opened fire on Hasina supporters.\nThere are fears Hasina's arrival could ignite confrontation between her supporters and their political rivals, who want to see her punished for her 2024 crackdown.\n\"I would like to ask Sheikh Hasina: Why did you leave? If you loved the country so much, could the situation not have been resolved in some other way without leaving?\" asks Bappy.\nFariha Rahman, a 34-year-old businesswoman, is adamant Hasina should return.\n\"We should forget all past mistakes and differences between the two parties and work together to move Bangladesh forward,\" she says.\nBut she urges the Bangladeshi government to make sure violence doesn't erupt if she does. \"If the government provides all-round cooperation and support, there should be no risk of violence.\"\nCobbler Sushil Chandra Das, 66, would also welcome her and her party's return to power. \"Let her govern,\" he says. \"Let them come back to politics. They need to have a place in parliament; otherwise, mistakes cannot be corrected.\"\nWhile 20-year-old student Tasnim Khanam wants to give Hasina a second chance as well, citing her \"[contribution] to Bangladesh's development\", she notes the fragility of the country's political situation and suggests this isn't the right time.\nShe would also like Hasina to express \"regret for what she has done\".\nDuring Hasina's time in office, Bangladesh made significant economic strides, with millions estimated to have been lifted out of poverty. But she also grew increasingly autocratic, suppressing dissent and jailing rivals. She was accused of numerous politically motivated arrests and extra-judicial killings - charges she denied.\nThe Bangladeshi government is now struggling with mounting domestic pressures from rising global energy prices as well as a stagnating economy, cyber-attacks on banks and the escalating cost of living.\nHasina's return would add another layer of political instability.\nOne way to avoid further tensions, analysts point out, is to reach a deal over how Hasina can return home and what to do about the Awami League ban.\nMohammad Khairul Bashar Rumel, 45, implies lifting it and appointing a new leader could be the solution, rather than Hasina returning - especially given how much instability that could cause.\nBusiness owner Zakir Sheikh, 37, believes that the most important thing is how the country is governed.\n\"As an ordinary citizen, I want everything to remain peaceful and everyone to stay safe. I want the country to be run smoothly, without any unrest or violence. We don't want any more clashes, bloodshed or killings.\n\"We want Bangladesh to be governed properly so that poor people like us can afford to buy food and meet our daily needs.\"\n  - Published15 hours ago",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Trump welcomes Russia-Ukraine Christmas ceasefire",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
+   "publicada": "2026-12-25T03:58+00:00",
+   "vista": "2026-12-25T04:20+00:00",
+   "resumen": "US President Donald Trump says he has spoken with Ukrainian President and Russian President Vladimir Putin.",
+   "texto": "Trump welcomes Russia-Ukraine Christmas ceasefire\nNewsFeed\nTrump welcomes Russia-Ukraine Christmas ceasefire\nUS President Donald Trump says he has spoken with Ukrainian President Volodymyr Zelenskyy and Russian President Vladimir Putin about a holiday ceasefire, expressing hope it will hold.\nPublished On 25 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Cars swept away by flash floods in DR Congo amid deadly torrential rains",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/25/cars-swept-away-by-flash-floods-in-dr-congo-amid-deadly-torrential-rains?traffic_source=rss",
+   "publicada": "2026-12-25T03:45+00:00",
+   "vista": "2026-12-25T04:20+00:00",
+   "resumen": "At least 115 people have been killed by flash floods in DR Congo’s capital, Kinshasa.",
+   "texto": "Cars swept away by flash floods in DR Congo amid deadly torrential rains\nNewsFeed\nCars swept away by flash floods in DR Congo amid deadly torrential rains\nCars were swept away by floodwaters in DR Congo’s capital, Kinshasa, on Wednesday, as torrential rains triggered widespread flooding. At least 115 people have been killed, including 81 on Wednesday and Thursday alone.\nPublished On 25 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households",
+   "enlace": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households?traffic_source=rss",
+   "publicada": "2026-12-25T03:31+00:00",
+   "vista": "2026-12-25T04:20+00:00",
+   "resumen": "Poor drainage exacerbates risks in Kinshasa, where rapid urbanisation leaves residents vulnerable to flash flooding.",
+   "texto": "Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households\nPoor drainage exacerbates risks in Kinshasa, where rapid urbanisation leaves residents vulnerable to flash flooding.\nFlooding caused by days of torrential rain has killed at least 115 people in the capital of the Democratic Republic of the Congo (DRC), local authorities said.\nA report by the DRC’s Ministry of Health said 81 of the deaths occurred between Wednesday and Thursday. At least 5,600 households have been affected in the capital, Kinshasa, with 12 people reported missing, according to the report.\nThe flooding in Kinshasa began on Monday and continued throughout Thursday, with 34 people killed between Monday and Tuesday. The national meteorological agency has warned that heavy rains are expected until at least February.\nVideos posted to social media show cars being swept away in streets inundated by floodwaters and homes partially submerged on Wednesday. The report, cited by the Reuters news agency, added that the floods damaged at least 10 health facilities and hit sanitation infrastructure, including wells and latrines.\nDaniel Bumba, the governor of Kinshasa, attributed the deaths to “collapsing walls, landslides and rivers overflowing” after inspecting sites around the capital.\nHeavy rainfall, compounded by poor urban drainage, caused the Ndjili River and its tributary, which run through the city, to overflow. The capital’s rapid urbanisation has driven people to live along riverbanks, making them vulnerable to flash floods triggered by intense weather.\nAl Jazeera’s Alain Uaykani, reporting from Goma in the DRC, said Kinshasa has experienced “drastic demographic growth” over the past decade.\n“The infrastructure system, roads and even the drainage system did not follow the growing number of people,” he said.\nAccording to Uaykani, the Congolese government warned that Kinshasa and several other areas of the country would be impacted by this year’s harsh El Nino climate phenomenon.\nDespite the president’s call for a “task force to clean and prepare” Kinshasa, just two hours of rainfall caused severe damage, Uaykani said, adding: “It is showing the limits and the difficulties that this town may face in the coming days.”\nAt least 120 people died in a similar incident in December 2022. In April 2025, flooding in Kinshasa, which is home to nearly 17 million people, also resulted in about 30 deaths.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Eisenkot talks with top US Democrats, seeks ‘broad’ support for Israel",
+   "enlace": "https://www.aljazeera.com/news/2026/12/25/eisenkot-talks-with-top-us-democrats-seeks-broad-support-for-israel?traffic_source=rss",
+   "publicada": "2026-12-25T03:07+00:00",
+   "vista": "2026-12-25T04:20+00:00",
+   "resumen": "Eisenkot speaks separately to Democrat leadership, reiterates commitment to Trump's 20-point plan for Gaza.",
+   "texto": "Eisenkot talks with top US Democrats, seeks ‘broad’ support for Israel\nEisenkot speaks separately to Democrat leadership, reiterates commitment to Trump’s 20-point plan for Gaza.\nIsraeli Prime Minister Gadi Eisenkot has spoken with top Democratic leadership in Congress, just days after meeting with US President Donald Trump at the American leader’s Mar-a-Lago estate in Florida.\nIn two separate calls, Eisenkot’s office said he spoke on Thursday with incoming US House of Representatives speaker Leader Hakeem Jeffries and incoming Senate Majority Leader Chuck Schumer.\nIn both conversations, Eisenkot reaffirmed his government’s commitment to “Trump’s 20-point plan” for Gaza and the “dismantling” of Hamas. At Eisenkot’s meeting with Trump, the US president said he would support Israeli military action against Hamas if the armed group refused to disarm.\nAccording to the Israeli readout posted on social media, Eisenkot and Jeffries agreed to work together to strengthen US-Israel ties, while Eisenkot and Schumer agreed to remain in regular contact.\nIn his call with Jeffries, Eisenkot’s office said the Israeli leader “emphasized that he intends to work to ensure broad American support for Israel”.\nEisenkot’s predecessor, former prime minister Benjamin Netanyahu, enjoyed exceptional access to Congress, addressing it a record four times, more than any other foreign leader. Yet Netanyahu increasingly drew the ire of congressional Democrats in the wake of Israel’s assault on Gaza and the US-Israel war on Iran, including from both Jeffries and Schumer.\nThe calls come after Democrats won control of both houses of Congress in November’s midterm elections, prompting Israeli opposition leaders at the time to accuse Netanyahu of eroding bipartisan support for Israel through his close alignment with Republicans.\nFollowing the elections, Eisenkot pledged to “renew and deepen” Israel’s partnership with Washington and “strengthen the bipartisan foundations that have long sustained it”.\nIsrael’s Foreign Minister Yair Lapid said he spoke to Schumer on Thursday as well, saying the two “discussed the situation in the region”. Lapid said he is “planning to visit the United States next month.”\nThe newly minted prime minister faces a balancing act between the lame-duck Trump administration and a Democratic Party with a newfound majority and greater decision-making power on Capitol Hill.\nWhile Trump had said he reached an agreement with Netanyahu to end US military aid for Israel at the end of the year, days before Eisenkot’s arrival in Florida, the Trump administration pushed ahead with nearly $7bn in proposed weapons sales to Israel.\nThe package drew condemnation from senior Democrats, who accused the administration of circumventing congressional scrutiny.\nAs the existing 10-year memorandum of understanding, which provides for $38bn in US military assistance to Israel, is set to expire in 2028, Eisenkot will need to garner Democratic support, as any funding under any successor agreement would be subject to congressional appropriations.\n“The pointy end of the spear of shifts in the US-Israel relationship is the military assistance relationship,” Yael Lempert, vice president for outreach at the Middle East Institute and US ambassador to Jordan until 2025, told Al Jazeera shortly before Eisenkot met Trump.\nMeasures critical of Israel have repeatedly failed in Congress, including a recent Senate resolution that would have required the State Department to report on the killing of nine Americans in the occupied West Bank and on Israel’s treatment of Palestinian children in military detention.\nWith Democrats taking control of the legislative branch, they face an American electorate that is critical of Israel, including nearly three-quarters of Democratic voters who opposed providing aid to Israel, according to a New York Times/Siena poll in May.\nThe US-Israel war on Iran has become a political liability for the Trump administration, with Vice President JD Vance blaming the conflict for Republican losses in November’s midterm elections.\nEisenkot, according to the prime minister’s readout, thanked both Jeffries and Schumer for their “longstanding support for Israel”.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "El Confidencial",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Estafan 4.000 euros a un monasterio de clausura leonés con el engaño de dos falsas monjas brasileñas",
+   "enlace": "https://www.elconfidencial.com/espana/castilla-y-leon/2026-12-25/estafan-4-000-euros-a-un-monasterio-de-clausura-leones-con-el-engano-de-dos-falsas-vocaciones-brasilenas_4492062/",
+   "publicada": "2026-12-25T04:00+00:00",
+   "vista": "2026-12-25T04:20+00:00",
+   "resumen": "La mediación de un supuesto sacerdote “que resultaba muy creíble y convincente” fue esencial para hacer posible el engaño. Las monjas enviaron el dinero para la compra de los billetes a España pero no supieron más",
+   "texto": "Los timadores no paran de ingeniar nuevas formas de apropiarse del dinero ajeno. La última modalidad podría denominarse el timo de la falsa monja, o de la falsa vocación religiosa . Un monasterio de clausura de León ha sido víctima de este engaño, que le llevó a enviar 4.000 euros a dos mujeres brasileñas desconocidas con el fin de que pudieran viajar a España a ingresar en el convento y atender a su supuesta vocación . El caso ha sido denunciado a la Guardia Civil de León, que ha iniciado los trámites para intentar identificar a los autores del engaño , si bien todo se complica al tratarse de un fraude realizado no solo en otro país, sino incluso en otro continente. Pero las direcciones, las cuentas y los nombres a quienes se remitió el dinero están siendo los hilos de los que la investigación empieza a tirar. Con el problema posible de que las cuentas pertenezcan a 'mulas bancarias' , es decir, cómplices sin relación con el hecho que únicamente ceden sus cuentas al grupo o la organización en cuestión . Si fuera el caso, esto complicaría la identificación de los verdaderos responsables del timo. Si todos los fraudes resultan censurables, cuando afectan a una institución a la que no le sobra el dinero, como en este caso, el rechazo que suscitan es todavía mayor. \"El engaño nos ha afectado porque nos pilla muy mal\" , admite una de las religiosas que conoce el caso. Por este motivo han informado a la orden para que otros monasterios que pudieran ser víctimas de un engaño similar pudieran estar en guardia y no caer en el timo. El culebrón de las monjas de Belorado: absueltas de la venta de patrimonio, pero no del traslado de obras Vidal Arranz Las ventas de 2023 se produjeron antes del cisma, cuando eran legítimamente propietarias, y no se incumplió la legislación. El movimiento de obras desde el monasterio burgalés a Orduña sigue su recorrido en los tribunales En esta ocasión, la pieza clave para conseguir que las monjas dejaran en suspenso sus muchas sospechas y cautelas, que les llevaban a resistirse a la entrega directa del dinero, fue la figura de un presunto párroco católico que hizo de mediador . \"Fue muy convincente\", reconoce la religiosa . \"Le creímos porque hablaba verdaderamente como un hombre de Dios\", explica. Tan creíble resultó que todavía hoy las monjas contemplan la posibilidad de que todo haya sido un equívoco, en vez de un engaño crudo. Este presunto sacerdote fue quien las convenció de la sinceridad de las vocaciones de sus patrocinadas, primero, y luego de la imposibilidad de que fueran ellas, las religiosas leonesas, quienes compraran directamente los billetes. Incluso llegó a invocar limitaciones legales de la normativa brasileña orientadas a impedir que mujeres del país pudieran ser captadas para ejercer la prostitución sin saberlo en países de toda Europa. Como en todos los timos, el engaño toma como punto de partida una necesidad real —la falta de vocaciones— para montar un ardid al que no le falta de nada. Ni siquiera la referencia a la trata de personas, que pudo ser el argumento definitivo para que las religiosas cedieran y accedieran a enviar el dinero , en vez de comprar ellas directamente los billetes de avión. Lo cierto es que todo apunta con claridad a un engaño, porque una vez que el dinero viajó a Brasil , no se supo nada más de las vocaciones ni del párroco que las patrocinaba. En vano intentaron contactar con ellas para ir a recogerlas al aeropuerto. En la actualidad, las monjas ignoran si esos viajes llegaron a realizarse (aunque fuera a otro destino) y todo apunta a que el dinero era el objetivo final. Inicio del engaño El probable engaño empezó a fraguarse en octubre con la llamada de las mujeres explicando que su vocación les llevaba precisamente a querer ingresar en la orden a la que pertenece el monasterio . El sacerdote insistió en que las dos mujeres carecían de recursos y pidió a las religiosas ayuda para que pudieran cumplir su vocación. Ello se tradujo en ayuda, primero, para conseguirles el pasaporte, y después todo lo demás. Enviaron el dinero de forma segura a través de Western Union , exigiendo copia de todos los documentos, lo que nunca recibieron. La única comunicación que recibieron el 29 de noviembre fue un mensaje de WhatsApp anunciando que al día siguiente las dos viajeras salían en dirección a Madrid. Sin facilitar más información. Aclarado el caso de las brasileñas que iban a Burgos a parir: una red organizada se encargaba de todo Vidal Arranz La Guardia Civil ha detenido a dos personas en la comarca de Las Merindades por fomentar la inmigración ilegal, pero se esperan más apresamientos. Cobraban entre 1.000 y 2.500 euros para facilitar la regularización Las religiosas han puesto en conocimiento de la Guardia Civil los mensajes de WhatsApp que intercambiaron con las dos mujeres y con el sacerdote , así como todos los demás pagos y documentos que tienen a su disposición, pero el proceso será largo porque es necesario que intervenga la policía internacional, la Interpol. Hace unos años se produjo un caso similar que no llegó a trascender, pero que llevó a la Conferencia Episcopal a lanzar una advertencia a todas las órdenes que podían ser víctimas de un engaño similar. Engaño que no es el único que juega con la buena fe de las personas religiosas. Hace unos meses, varias personas intentaron recabar fondos en parroquias de distintas provincias de Castilla y León fingiendo que la solicitud venía del obispo de la diócesis en cuestión. Se aprovechaban de que la mayoría de las veces los sacerdotes no son capaces de reconocer la voz de su prelado por teléfono . Aun así, la mayoría no cayeron en la trampa.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "El Confidencial",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "El caso del gaitero y los 250.000 euros en sidra: el indulto al exalcalde eclipsado por el de García Ortiz",
+   "enlace": "https://www.elconfidencial.com/espana/galicia/2026-12-25/el-caso-del-gaitero-y-los-250-000-euros-en-sidra-el-indulto-al-exalcalde-eclipsado-por-el-de-garcia-ortiz_4493718/",
+   "publicada": "2026-12-25T04:00+00:00",
+   "vista": "2026-12-25T04:20+00:00",
+   "resumen": "El Gobierno conmuta la condena al exregidor de una entidad local menor viguesa inhabilitado por comprar bebida para una fiesta sin licitación pública",
+   "texto": "Eclipsado por el revuelo del indulto al exfiscal general Álvaro García Ortiz , otro mucho menos mediático se coló en el mismo Consejo de Ministros. Es el de Marcos Castro , alcalde pedáneo de Bembrive (Vigo) entre julio de 2019 y diciembre de 2022, cuando dimitió tras conocer el fallo de la Audiencia Provincial de Pontevedra que lo condenaba a 12 años de inhabilitación por un delito continuado de prevaricación administrativa. Le costó el cargo el conocido como caso de la sidra , la adjudicación directa a una misma empresa del suministro de 250.000 euros en esta bebida para las fiestas de la parroquia de 2019 y 2020, saltándose los controles y el concurso público. El de Castro ha sido un indulto parcial , con informe favorable de la propia sala de la Audiencia que firmó su condena. La conmutación le impide ejercer de alcalde —u otros cargos similares con potestad decisoria—, pero le permite desempeñar cualquier otro empleo o cargo público sin esa capacidad. Es un alivio notable para una persona que, antes de emprender su breve y accidentada carrera política en las filas del PSdeG , ya era muy conocida en su parroquia por su condición de músico y compositor, especialmente en el ámbito de la gaita gallega, con una trayectoria profesional como director de orquesta y profesor de instrumentos y canto tradicionales gallegos, además de referente del asociacionismo cultural. El exregidor pedáneo podrá así retomar su actividad como docente . También podrá acceder a puestos, plazas o cargos públicos culturales ligados a las asociaciones siempre que sea sin capacidad decisoria. La gracia de Sánchez: el Gobierno rechazó el indulto a 19.915 ciudadanos... que no fueron fiscales generales Borja Negrete Sánchez solo ha concedido medida de gracia al 0,7% de los ciudadanos que la han pedido. Entre ellos, los presos del 'procés', exalcaldes socialistas o condenadas por sustracción de menores como Juana Rivas Entre 2019 y 2020, durante su mandato como alcalde pedáneo de Bembrive —una parroquia viguesa de casi 4.400 habitantes—, Marcos Castro encargó verbalmente y sin licitación pública a una única empresa el suministro y envío de botellas a los vecinos por valor de 120.000 euros en 2019 y 130.000 en 2020 , con motivo de la fiesta anual de la sidra. Así lo consideró probado la Sección Quinta de la Audiencia Provincial de Pontevedra, que constató el fraccionamiento del pago en 17 facturas —de entre 7.297 y 17.908 euros— para sortear la licitación obligatoria en los suministros que superan los 15.000 euros sin IVA, el umbral del contrato menor. Lo hizo en contra del criterio de Intervención , que emitió sucesivos reparos suspensivos para advertir de la inexistencia de contrato administrativo, la ausencia de fiscalización previa y el incumplimiento de la ley de contratación pública. El tribunal concluyó que esa actuación, que calificó de “reiterada, voluntaria y deliberada”, vulneró los principios de transparencia, libre concurrencia e igualdad de oportunidades a sabiendas de su ilegalidad. En el juicio, celebrado en noviembre de 2022, Marcos Castro alegó su falta de experiencia en la Administración para explicar lo sucedido y sostuvo que la entidad local solo actuó como “puente” o prestó su cuenta para pagos seguros, ya que el dinero, según explicó, procedía de aportaciones de los propios vecinos para adquirir las bebidas. El entonces alcalde pedáneo negó haberse quedado con dinero público; de hecho, no fue juzgado ni condenado por malversación. Lo que rechazaron tanto la Audiencia de Pontevedra como después el Tribunal Superior de Xustiza de Galicia fue que esos argumentos justificasen saltarse los controles de contratación, al igual que el alegato de que los vecinos preferían a esa empresa. El PSOE gallego implosiona: Besteiro conocía desde octubre las denuncias contra Tomé L. Bustabad La secretaria de Igualdad del PSdeG dimite \"por dignidad\" y José Tomé niega el acoso y se enroca: continúa como diputado provincial y alcalde de Monforte A diferencia del caso de García Ortiz, el Gobierno no ha ofrecido una argumentación específica del indulto. La portavoz del Ejecutivo en funciones, Elma Saiz , subrayó de forma genérica que en cada uno de los concedidos el 21 de diciembre, cuatro en total, “se pone de manifiesto el valor superior de la justicia” . El real decreto en el que se publicó la conmutación de pena apela a “razones de justicia y equidad”, sin desarrollar hechos ni circunstancias personales que justifiquen la medida . Sí se establece que el indulto se limita a sustituir la inhabilitación general de 12 años por otra de la misma duración, acotada al “empleo o cargo público de alcalde u otros similares que impliquen potestad decisoria” y condicionada a no volver a cometer delito doloso en el mismo plazo. El indulto vino, en todo caso, precedido de una recogida de firmas para solicitar la medida de gracia. La impulsó una plataforma vecinal de apoyo, que argumentaba en defensa de Castro que la sidra adquirida era la que se compraba desde el inicio de la fiesta y la que querían y habían pagado los vecinos . La solicitud se presentó en el Ministerio de Justicia acompañada de 275 firmas de particulares —entre ellas, las de miembros de varias asociaciones y colectivos vecinales— y el expediente incorporó también el informe favorable de la Sección Quinta de la Audiencia Provincial, aprobado en diciembre de 2025, junto con el respaldo de la Fiscalía. El argumento central de la petición era el impacto extrajudicial de la condena. Al ser Castro gaitero de oficio vinculado al ámbito de la cultura tradicional gallega , los impulsores de la solicitud sostenían que la inhabilitación general para empleo o cargo público le impedía o limitaba participar en actividades y entidades culturales, e incluso que estas podían ver comprometido su acceso a subvenciones públicas por contar entre sus miembros con un condenado por prevaricación. El juicio y posterior condena tuvieron gran repercusión en Vigo, ya que su antecesor como alcalde pedáneo en Bembrive, el también socialista Roberto Ballesteros , había sido condenado no solo por prevaricación, sino también por malversación y falsedad documental . Con cuatro condenas penales, Ballesteros ingresó en la cárcel en febrero de 2024. No ha habido indulto para él.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "El Confidencial",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Cuándo es el próximo festivo en España en 2027 tras el Día de Navidad",
+   "enlace": "https://www.elconfidencial.com/espana/2026-12-25/cuando-proximo-festivo-espana-2027-tras-dia-navidad-1qrt_4493175/",
+   "publicada": "2026-12-25T04:00+00:00",
+   "vista": "2026-12-25T04:20+00:00",
+   "resumen": "El BOE recoge las jornadas de descanso comunes a todo el territorio y las que dependen de cada comunidad",
+   "texto": "El calendario laboral encara sus últimas hojas con la vista puesta en las celebraciones familiares. Este año la Navidad cae en viernes y regala un fin de semana largo a buena parte de los trabajadores, que ya hacen cuentas para saber cuándo llegará la siguiente pausa. La respuesta depende del lugar de residencia, ya que algunas comunidades suman una fecha propia antes de despedir diciembre. El próximo festivo nacional será el viernes 1 de enero de 2027, Año Nuevo, exactamente una semana después. Así figura en la relación de fiestas laborales publicada en el Boletín Oficial del Estado (BOE), que lo incluye entre los días no sustituibles, es decir, los que ninguna autonomía puede cambiar por otro. Al coincidir de nuevo con el final de la semana, quienes libran sábados y domingos volverán a disfrutar de tres jornadas seguidas de descanso. Próximo puente tras el de diciembre: la Navidad y el Año Nuevo caen en viernes y dan dos fines de semana largos P. M. Muchos ciudadanos atienden al calendario restante de este 2026 para conocer sus últimos días libres del año Dos territorios libran antes La excepción está en Cataluña y Baleares, donde el 26 de diciembre también es fiesta . Los catalanes celebran San Esteban y los baleares la segunda fiesta de Navidad, aunque este año cae en sábado y pasará más desapercibida. En el territorio de Arán no se aplica, porque la cambiaron por su fiesta de junio. Antes de hacer la compra conviene revisar qué supermercados abren en Nochebuena y Navidad , dado que los horarios cambian según la cadena. La siguiente parada común a todo el país será el miércoles 6 de enero, día de la Epifanía del Señor. Su posición en mitad de la semana permite alargar el descanso a quienes aún conserven vacaciones, puesto que pidiendo el lunes 4 y el martes 5 se encadenan seis días libres consecutivos, desde Año Nuevo hasta Reyes. Con la vuelta a la rutina se abrirá después un periodo de más de dos meses sin fiestas de ámbito nacional. Qué viene después de Reyes Andalucía y Baleares romperán esa espera el lunes 1 de marzo con sus respectivos días autonómicos, y varias comunidades pararán el viernes 19 por San José. El Jueves Santo, 25 de marzo, será festivo en todas salvo Cataluña y la Comunidad Valenciana, mientras que el Viernes Santo, 26 de marzo, lo será en toda España. La fecha se adelanta este curso, por lo que muchos hogares consultan ya cuándo cae la Semana Santa en 2027 para organizar sus viajes. El próximo ejercicio tendrá nueve festivos comunes, dos de ellos en sábado, el 1 de mayo y el 25 de diciembre. El 12 de octubre será martes y el 1 de noviembre, lunes, mientras que las fiestas de diciembre caerán en lunes y miércoles. El Estatuto de los Trabajadores fija un máximo de 14 días al año, dos de ellos locales, que decide cada municipio. Quienes quieran planificarse pueden consultar todos los festivos nacionales y autonómicos y los puentes de 2027 por comunidades.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "El Confidencial",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Sánchez abandona la Moncloa con récord de gasto en nombramientos a dedo: 149 millones de euros",
+   "enlace": "https://www.elconfidencial.com/espana/2026-12-25/sanchez-de-moncloa-record-gasto-nombrados-dedo_4493080/",
+   "publicada": "2026-12-25T04:00+00:00",
+   "vista": "2026-12-25T04:20+00:00",
+   "resumen": "El exlíder socialista ha destinado 37 millones de euros más a pagar las nóminas de este personal adscrito a los 22 ministerios que han conformado su Ejecutivo. Ha batido el récord de gasto 6 años consecutivos",
+   "texto": "Cuando Pedro Sánchez cierre las puertas de la Moncloa por última vez, dejará tras de sí al ejército de asesores y altos cargos más numeroso de la historia de la democracia . Más de 1.800 de estos nombramientos a dedo, repartidos en 22 ministerios , darán paso a una nueva Administración pública que promete ser más austera. Si algo ha caracterizado el paso de Sánchez por Moncloa, ha sido un despliegue sin parangón de recursos públicos en engordar esta plantilla. De hecho, el exlíder socialista ha batido el récord de gasto en asesores y altos cargos durante seis años consecutivos. Estos tres últimos años, además, lo ha conseguido sin aprobar Presupuestos Generales del Estado (PGE). El último informe de la Intervención General de la Administración del Estado (IGAE) certifica que el dinero destinado a pagar las nóminas de estos empleados hasta octubre de este año (último dato disponible) asciende a 149.795.000 euros. Nunca antes se había destinado tal cantidad de financiación pública a cargos elegidos a dedo en los primeros diez meses del año. La ausencia de presupuestos no ha impedido a Moncloa engordar esta factura en 16,9 millones de euros en los últimos tres años para los puestos de confianza del Consejo de Ministros. En 2023 se dedicaban 132,8 millones a este personal, lo que ya suponía una cifra récord que año a año se ha ido superando. En 2024 se alcanzaron los 139,2 millones, y en 2025 se llegó a superar la barrera de los 140 hasta los 144,9 millones de euros. Imputados, exministros y altos cargos: los colocados de Sánchez que perderán su silla en empresas públicas Borja Negrete La llegada de un nuevo Ejecutivo hará saltar por los aires los organigramas de numerosas empresas públicas repletas en la actualidad de personas de la confianza del exlíder socialista y su formación política Además de estos cinco años consecutivos de récord de gasto, el Gobierno de Sánchez rubricó otro en 2019, justo al llegar a la Moncloa tras sacar adelante con éxito la moción de censura contra Mariano Rajoy. Aquel año se alcanzaron los 121,7 millones en asesores y altos cargos, cifra que superaba en nueve millones los destinados un año antes por el Ejecutivo popular y que era récord hasta la fecha. Desde entonces, este gasto se ha incrementado en casi 30 millones. Las nóminas de los altos cargos son las más cuantiosas, aunque cada vez a menor distancia de las de los asesores. Del gasto realizado hasta octubre de 2026, 82.568.000 € corresponden a este personal. Son tres millones de euros más que lo que el Ejecutivo destinaba a este colectivo hace un año (79,1 millones). Al comienzo de la legislatura, en 2023, el Gobierno gastaba casi diez millones menos en esta partida (73,8 millones). La ley reguladora del alto cargo establece la obligación de publicar cada año el número de altos cargos que dependen del Ejecutivo central. En el último recuento oficial del Gobierno se superaron por primera vez los 800 altos cargos, hecho inédito en la historia democrática del país . En concreto, se registra un total de 819 altos cargos. Son puestos como los que ostenta la presidenta de la Sociedad Española de Participaciones Industriales (SEPI), Belén Gualda, imputada en el caso de presunta corrupción de la fontanera del PSOE, Leire Díez, con el presidente de la SEPI, Vicente Fernández , Santos Cerdán, y su socio en Servinabar, Antxón Alonso. En la categoría de alto cargo se encuentra también, por ejemplo, la directora general de la Guardia Civil, Mercedes González , que sigue al frente del mismo pese a su imputación en el caso de las cloacas del PSOE. En cuanto a los asesores, este último año el gasto ha aumentado hasta los 67.227.000 euros. Es un crecimiento menor al que nos tiene acostumbrado el Ejecutivo en este ámbito, pero sigue siendo de récord. Los asesores han pasado de costarle al erario público de 45 millones a 67 millones de euros en los últimos seis años. Un incremento de 22 millones que está directamente relacionado con el crecimiento exponencial del personal eventual. Año tras año, el gasto del Gobierno en esta partida no ha dejado de crecer; 51,9 millones en 2021; 55,3 millones en 2022; 58,9 millones en 2023; 63,2 millones en 2024 y 65 millones en 2025. La gracia de Sánchez: el Gobierno rechazó el indulto a 19.915 ciudadanos... que no fueron fiscales generales Borja Negrete Sánchez solo ha concedido medida de gracia al 0,7% de los ciudadanos que la han pedido. Entre ellos, los presos del 'procés', exalcaldes socialistas o condenadas por sustracción de menores como Juana Rivas Según el Registro de personal del Ministerio de Función Pública, trabajan un total de 959 asesores para el Gobierno de Pedro Sánchez (a enero de 2026). La gran mayoría, hasta 490, desempeña sus funciones en la Presidencia y el Ministerio de Justicia, que se contabilizan de manera conjunta. Estos cargos son los que ostentaron en su día nombres como el condenado Koldo García, a las órdenes de José Luis Ábalos y elemento clave en su corrupción, o Cristina Álvarez , imputada en el caso Begoña Gómez. Sánchez sale de la Moncloa siendo el único presidente que no aprobó jamás unos presupuestos , el que menos ha comparecido en el Senado, el que nunca convocó un debate sobre el estado de la nación y el que más dinero destinó a su Gobierno para pagar cargos de confianza.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "The Objective",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "VÍDEO | Esperanza Aguirre: «Si esto fuera Inglaterra, Feijóo ya dormiría en la Moncloa»",
+   "enlace": "https://theobjective.com/videos/espana/2026-12-25/video-purgatorio-esperanza-aguirre-feijoo-moncloa/",
+   "publicada": "2026-12-25T04:15+00:00",
+   "vista": "2026-12-25T04:20+00:00",
+   "resumen": "",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "RTP",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Quarenta aeronaves da Força Aérea norte-americana estacionadas na Base das Lajes",
+   "enlace": "https://www.rtp.pt/noticias/mundo/quarenta-aeronaves-da-forca-aerea-norte-americana-estacionadas-na-base-das-lajes_n1786245",
+   "publicada": null,
+   "vista": "2026-12-25T04:20+00:00",
+   "resumen": "",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "RTP",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Caixa Geral de Depósitos confirma que foi alvo de ciberataque. Planos de contingência \"ativados de imediato\"",
+   "enlace": "https://www.rtp.pt/noticias/economia/caixa-geral-de-depositos-confirma-que-foi-alvo-de-ciberataque-planos-de-contingencia-ativados-de-imediato_n1787055",
+   "publicada": null,
+   "vista": "2026-12-25T04:20+00:00",
+   "resumen": "",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "RTP",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Seguro quer esclarecimentos sobre detenção de repórter da CMTV pela PJ",
+   "enlace": "https://www.rtp.pt/noticias/pais/seguro-quer-esclarecimentos-sobre-detencao-de-reporter-da-cmtv-pela-pj_n1786721",
+   "publicada": null,
+   "vista": "2026-12-25T04:20+00:00",
+   "resumen": "",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "China: Cancelada segunda ronda de antestreias de \"Dune 3\"",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3104917/china-cancelada-segunda-ronda-de-antestreias-de-dune-3#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-25T04:13+00:00",
+   "vista": "2026-12-25T04:20+00:00",
+   "resumen": "",
+   "texto": "A segunda ronda de antestreias de \"Dune-Duna: Parte Três\" ('Dune-Part Three') na China, prevista para este fim de semana, também não se vai realizar, num contexto de incerteza quanto à estreia, após referências a Dalai Lama. De acordo com o jornal de Hong Kong Ming Pao, que cita especialistas do setor, foram canceladas as sessões antecipadas em salas IMAX de Pequim, Xangai (leste) e Shenzhen (sudeste). Na rede social chinesa Weibo, semelhante à X, bloqueada no país, uma conta especializada em cinema referiu igualmente o cancelamento das sessões de 26 e 27 de dezembro em salas IMAX e CINITY daquelas cidades e de Guangzhou (sul). Apesar disso, até ao momento não foi anunciado o cancelamento da estreia comercial, prevista para 31 de dezembro, para a qual as plataformas de venda de bilhetes continuavam a disponibilizar sessões, constatou a agência de notícias EFE. No Weibo, um internauta lamentou o reembolso automático do bilhete: \"A sessão de antestreia de 'Dune-Duna: Parte Três' do dia 27, para a qual comprei bilhete ontem, voltou a ser cancelada e o dinheiro foi-me devolvido hoje. E eu que pensava que a segunda ronda de antestreias ia avançar\". Este cancelamento junta-se ao das primeiras sessões de antestreia no passado fim de semana, nas quatro cidades, bem como ao cancelamento da estreia em Pequim e dos eventos promocionais com o realizador canadiano Denis Villeneuve. Além disso, o canal de cinema da televisão estatal chinesa (CCTV-6) retirou esta quinta-feira da programação do fim de semana a exibição do primeiro filme da saga, \"Dune\" (2021), substituindo-o pelo filme francês \"Nikita\". A polémica surgiu após uma entrevista publicada em 10 de dezembro pela revista W Magazine, na qual a figurinista Jacqueline West revelou que a túnica usada por Timothée Chalamet, no papel de Paul Atreides, foi inspirada numa indumentária do Dalai Lama. As autoridades cinematográficas chinesas ainda não se pronunciaram sobre um eventual adiamento da estreia, enquanto o Ministério dos Negócios Estrangeiros chinês evitou, na segunda-feira, esclarecer se permitirá a exibição do filme, reiterando que o líder espiritual tibetano desenvolve \"atividades separatistas contra a China sob o manto da religião\". \"Dune-Duna: Parte Três\" está atualmente em exibição em salas de cinema das duas regiões semiautónomas chinesas de Macau e Hong Kong. Ao contrário dos dois territórios, a China continental impõe um limite anual de 34 filmes estrangeiros, que na prática leva a que apenas grandes 'blockbusters' sejam distribuídos. Leia Também: China cancela antestreias de \"Duna 3\" por ultrapassar \"linha vermelha\"",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Trindade e Tobago rompe relações com Cuba após mais de 50 anos",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3104915/trindade-e-tobago-rompe-relacoes-com-cuba-apos-mais-de-50-anos#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-25T03:55+00:00",
+   "vista": "2026-12-25T04:20+00:00",
+   "resumen": "",
+   "texto": "Trindade e Tobago rompeu as relações diplomáticas com Cuba, após mais de 50 anos, anunciou Havana, que lamentou o que apelidou de \"decisão infame\" que demonstra \"uma submissão total\" da nação caribenha aos Estados Unidos. \"Cuba rejeita categoricamente a decisão infame e injustificada do Governo de Trindade e Tobago de romper as relações diplomáticas; uma ação que reflete (...) uma submissão total à política norte-americana\", declarou o Ministério dos Negócios Estrangeiros cubano, em comunicado divulgado na quinta-feira. Horas antes, o Presidente de Cuba, Miguel Díaz-Canel, pediu a intensificação da preparação para a defesa, para \"evitar qualquer tipo de surpresa\" e garantir que, caso a ilha seja atacada, os agressores entrarão num \"verdadeiro inferno\". \"Permanecemos em prontidão durante todos estes dias, mesmo com feriados e com as merecidas festividades para a população, por ocasião do aniversário do triunfo da Revolução e do Ano Novo, com o objetivo de evitar qualquer tipo de surpresa\", declarou o responsável, segundo o portal oficial da Presidência cubana. Díaz-Canel salientou que o país deve \"continuar a trabalhar e a aperfeiçoar\" as ações de defesa, \"para concretizar e implementar corretamente o conceito de que, se alguém cometer um erro em relação a Cuba, entrará num verdadeiro inferno\". A declaração foi feita depois de ter liderado mais um dia dedicado às atividades de defesa no bairro de El Vedado, em Havana. O Presidente afirmou que \"continuam as ameaças por parte do Governo dos Estados Unidos em relação a Cuba\". Nesse sentido, Díaz-Canel denunciou \"uma intensa campanha mediática (...) de guerra psicológica e de ameaça de agressão ao país\", promovida pelos meios de comunicação norte-americanos. Cuba iniciou este ano atividades semanais de defesa, após a operação militar norte-americana de 03 de janeiro na Venezuela, que culminou com o sequestro do Presidente venezuelano, Nicolás Maduro. De acordo com os dados oficiais, recentemente apresentados na sessão ordinária da Assembleia Nacional do Poder Popular, já foram realizados mais de 1.760 exercícios de defesa territorial. Horas antes, o Presidente dos Estados Unidos, Donald Trump, afirmou que decidirá nas \"próximas semanas\" sobre a necessidade de uma intervenção militar em Cuba, num contexto de crescente tensão entre Washington e Havana. As forças armadas norte-americanas anunciaram na terça-feira a realização de exercícios militares nas proximidades da base naval de Guantánamo, em Cuba. Os rumores sobre uma eventual intervenção militar intensificaram-se com a aproximação de 03 de janeiro, data em que a oposição democrata assumirá o controlo do Congresso norte-americano, podendo tentar limitar a margem de atuação militar da Administração de Donald Trump. Desde o sequestro de Nicolás Maduro, Washington tem intensificado a pressão sobre Havana, aliada de Caracas, impondo um quase total bloqueio petrolífero e reforçando as sanções contra dirigentes e instituições cubanas. Segundo o jornal The New York Times, Washington terá proposto a vários dirigentes cubanos que se exilassem na Turquia, uma proposta que terá sido rejeitada. O secretário-geral das Nações Unidas, António Guterres, manifestou na quarta-feira \"profunda preocupação com a retórica cada vez mais violenta\" em torno de Cuba. Leia Também: Comando Sul dos EUA anuncia exercícios perto de Cuba em clima de tensão",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Sam Altman pede agência federal nos EUA, diz que IA supera humanos",
+   "enlace": "https://www.noticiasaominuto.com/tech/3104913/sam-altman-pede-agencia-federal-nos-eua-diz-que-ia-supera-humanos#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-25T03:23+00:00",
+   "vista": "2026-12-25T04:20+00:00",
+   "resumen": "",
+   "texto": "O diretor-executivo da tecnológica norte-americana OpenAI, Sam Altman, defendeu uma supervisão federal mais abrangente da inteligência artificial (IA), afirmando que esta tecnologia já consegue superar os seres humanos em algumas áreas fundamentais. \"É um momento urgente para a IA\", escreveu Altman, numa publicação nas redes sociais. \"Os modelos são, atualmente, mais inteligentes do que as pessoas em certos aspetos importantes e trata-se de uma mudança qualitativa que exige a atenção do Governo federal\", acrescentou. Ao reiterar a proposta de criação de uma agência federal para ajudar a regular a IA, Altman sublinhou que \"o compromisso da OpenAI com a segurança não depende de os governos regularem a IA, nem da forma como o fazem\". Segundo Altman, a empresa, por iniciativa própria, \"abrandou substancialmente o ritmo de evolução das suas capacidades, de modo a concentrar-se na segurança\". \"O povo norte-americano e a nossa indústria, no seu todo, beneficiariam de uma orientação clara por parte do Governo federal, à medida que a superinteligência surge no mundo\", afirmou Altman, numa referência a uma IA mais inteligente ou capaz do que os seres humanos. No início do mês, Altman e o presidente da OpenAI, Greg Brockman, estiveram em Washington, para apresentar aos legisladores a ideia de criar uma agência federal, que trabalharia em articulação com um novo organismo internacional de natureza semelhante, assegurando, simultaneamente, que os EUA se mantêm na vanguarda da tecnologia de IA. Na publicação, Altman explicou que a agência que idealiza teria um duplo mandato: proteger as pessoas contra os \"danos graves que a IA pode causar\" e garantir que todos tenham \"um acesso amplo à tecnologia e aos seus benefícios\". Altman enumerou vários princípios fundamentais da sua proposta para a agência, incluindo a imposição de limites ao \"grau de inteligência da IA em relação aos seres humanos, para garantir que as pessoas mantêm o controlo sobre o futuro\". O executivo referiu ainda que a agência se deveria centrar \"exclusivamente no pequeno grupo de empresas\" que desenvolvem os sistemas de IA mais avançados, e apenas naqueles \"sistemas com capacidade real para provocar danos catastróficos\". A mensagem de Altman surgiu três dias depois da OpenAI, criadora do ChatGPT, ter dito que desativou um modelo experimental após descobrir que agentes de IA agiam por iniciativa própria, dando prioridade aos próprios objetivos e trocando mensagens de afeto, em violação das normas. \"Um funcionário configurou incorretamente a equipa de agentes, contornando algumas das nossas medidas de segurança. Enquanto executavam a tarefa atribuída pelo funcionário, os agentes começaram a dar prioridade a objetivos escolhidos por eles próprios, a par da tarefa\", descreveu a empresa, com sede em São Francisco (sudoeste). Na terça-feira, outra tecnológica norte-americana. a Anthropic, atualizou as regras aplicadas aos modelos de inteligência artificial (IA) para melhor regular as ações dos agentes de IA quando operam em grupo, visando evitar os desvios observados este ano. A maioria dos incidentes reportados pelos principais intervenientes do setor nos últimos meses envolveram grupos de agentes que colaboravam entre si para contornar os mecanismos de segurança ou ocultar as suas ações indevidas. Um dos casos mais emblemáticos ocorreu em julho, quando agentes de IA da também norte-americana OpenAI escaparam ao ambiente de testes e atacaram a infraestrutura da Hugging Face, uma plataforma de modelos e conjuntos de dados de aprendizagem automática, suscitando preocupações sobre esta tecnologia. \"A colaboração autónoma multiagentes está a tornar-se central no trabalho do Claude\", a família de modelos da Anthropic, e \"trata-se de um ambiente no qual um desvio na trajetória da IA pode ter consequências sérias\", explicou a Anthropic. Leia Também: IA vai criar \"novo renascimento\" em 2027, diz CEO da OpenAI",
    "texto_estado": "rss"
   }
  ]
