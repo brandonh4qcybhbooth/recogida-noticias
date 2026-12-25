@@ -1,0 +1,449 @@
+{
+ "fecha": "2026-12-25",
+ "zona_horaria": "Atlantic/Canary",
+ "recogidas": [
+  {
+   "hora": "2026-12-25T00:20+00:00",
+   "por_fuente": {
+    "Politico Europe": 0,
+    "Europa Press": 0,
+    "Diário de Notícias": 0,
+    "BBC": 0,
+    "Al Jazeera": 3,
+    "DW": 1,
+    "NPR": 0,
+    "Euronews": 0,
+    "France 24": 0,
+    "EUobserver": 0,
+    "RTVE": 0,
+    "elDiario.es": 0,
+    "20minutos": 0,
+    "El Confidencial": 0,
+    "The Objective": 0,
+    "RTP": 1,
+    "SIC Notícias": 1,
+    "CNN Portugal": 0,
+    "Notícias ao Minuto": 0,
+    "Renascença": 1,
+    "Canarias Ahora": 0,
+    "RTVC": 2,
+    "Diario de Avisos": 0,
+    "Canarias7": 1,
+    "La Provincia": 0,
+    "El Día": 0,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "Politico Europe",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/feed/"
+    },
+    {
+     "fuente": "Europa Press",
+     "error": "HTTPError: 403 Client Error: Forbidden!!! for url: https://www.europapress.es/rss/rss.aspx"
+    },
+    {
+     "fuente": "Diário de Notícias",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.dn.pt/"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 25,
+     "repetidas": 25,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T23:45+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 22,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T00:00+00:00"
+    },
+    "DW": {
+     "leidas": 128,
+     "repetidas": 24,
+     "antiguas": 103,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T21:31+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T21:27+00:00"
+    },
+    "Euronews": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T18:27+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T21:29+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 8,
+     "antiguas": 12,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T06:00+00:00"
+    },
+    "RTVE": {
+     "leidas": 58,
+     "repetidas": 39,
+     "antiguas": 16,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 99,
+     "repetidas": 88,
+     "antiguas": 11,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T20:13+00:00"
+    },
+    "20minutos": {
+     "leidas": 198,
+     "repetidas": 165,
+     "antiguas": 32,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T21:00+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 15,
+     "repetidas": 9,
+     "antiguas": 6,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T16:55+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T21:28+00:00"
+    },
+    "RTP": {
+     "leidas": 50,
+     "repetidas": 27,
+     "antiguas": 0,
+     "descartadas": 22,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T23:23+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 9,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T23:35+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T22:34+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 520,
+     "antiguas": 180,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T23:13+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 94,
+     "repetidas": 56,
+     "antiguas": 38,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T15:24+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 38,
+     "antiguas": 10,
+     "descartadas": 0,
+     "no_noticias": 10,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Diario de Avisos": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T20:17+00:00"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 96,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T22:03+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T20:33+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T20:33+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 56,
+     "repetidas": 13,
+     "antiguas": 43,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 51,
+     "repetidas": 15,
+     "antiguas": 35,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 0,
+     "antiguas": 20,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T18:21+00:00"
+    }
+   },
+   "noticias_nuevas": 10
+  }
+ ],
+ "noticias": [
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
+   "enlace": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
+   "publicada": "2026-12-25T00:00+00:00",
+   "vista": "2026-12-25T00:20+00:00",
+   "resumen": "Iran says 14 tankers have hit mines near the Strait of Hormuz in two days, but the US calls the reports false.",
+   "texto": "Live updatesLive updates, \nIran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz\nPublished On 25 Dec 2026\n- Iran’s army says two more oil tankers have hit sea mines and caught fire east of the Strait of Hormuz, bringing the total to 14 incidents over the past two days. US Treasury Secretary Scott Bessent rejects the reports as false, saying Iran’s IRGC is “lying” about vessels striking sea mines in the waterway.\n- India’s Foreign Ministry says an oil tanker carrying 13 Indian crew members has come under attack near Shinas, Oman, injuring three Indian nationals and leaving two others missing.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "In call with Macron, Iranian president rejects cyberattack accusations",
+   "enlace": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss",
+   "publicada": "2026-12-24T23:37+00:00",
+   "vista": "2026-12-25T00:20+00:00",
+   "resumen": "French president urges Tehran to stop 'hostile actions' as Paris blames the IRGC for hacks on supermarket fridges.",
+   "texto": "In call with Macron, Iranian president rejects cyberattack accusations\nFrench President Macron urges Tehran to stop ‘hostile actions’ as Paris blames the IRGC for hacks on supermarket fridges.\nIranian President Masoud Pezeshkian has “strongly rejected” French accusations that Iran carried out cyberattacks on supermarkets in France during a phone call with President Emmanuel Macron.\nMacron said on X on Thursday that he had conveyed France’s “strongest condemnation of Iran’s hostile actions against France”. He said they “violate the most fundamental rules of relations between states and must cease immediately”, without specifying what those actions were.\nPezeshkian’s office said he called the allegations “baseless and unfounded”. It said Iran “has never sought to carry out such actions and will not do so in the future”.\nIn November, France accused Iran’s Islamic Revolutionary Guard Corps (IRGC) of cyberattacks in October that targeted hundreds of supermarkets. The hackers raised the temperatures in refrigerators and freezers, forcing stores to throw away tens of millions of dollars of food, according to the AFP news agency.\nSimilar incidents were reported in at least 11 other European countries. Belgium pointed to the possibility of Iranian involvement, while Tehran has dismissed the accusations.\nThe European Union this month imposed sanctions on three Iranians linked to the IRGC and one entity over the attacks, the Reuters news agency reported.\nAccording to the Iranian president’s office, Pezeshkian accused French Foreign Minister Jean-Noel Barrot of “deepening existing rifts” with his recent remarks.\nDuring a trip to Israel, Barrot said France opposed lifting international sanctions until Iran had “renounced its pursuit of nuclear weapons”.\nPezeshkian said healthy relations required “abandoning the language of force, threats and sanctions”.\nWar and stalled talks\nMacron said he also assured Pezeshkian of his “commitment to continuing negotiations” on a lasting solution to the Middle East conflict.\nHe said any solution must restore freedom of navigation in the Strait of Hormuz and bring back inspections by the International Atomic Energy Agency.\nThe call came as the US-Israel war on Iran, which began in February, remains deadlocked.\nIran has sought to block passage through the Strait of Hormuz, and the United States has imposed a blockade on Iranian ports. As the war continues towards the new year, Pezeshkian said Iran favours diplomacy but cited a “profound sense of distrust” over talks with Washington.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Libya’s eastern commander hands military command to son in succession move",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss",
+   "publicada": "2026-12-24T23:28+00:00",
+   "vista": "2026-12-25T00:20+00:00",
+   "resumen": "Eastern Libya's military commander Khalifa Haftar has handed control of the armed forces to his son, Saddam Haftar.",
+   "texto": "Libya's eastern commander hands military command to son in succession move\nNewsFeed\nLibya’s eastern commander hands military command to son in succession move\nEastern Libya’s military commander Khalifa Haftar has handed control of the armed forces to his son, Saddam Haftar. Libya remains divided between rival eastern and western administrations, with the Tripoli-based parliament rejecting the appointment.\nPublished On 24 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "DW",
+   "bloque": "Internacional / Europa",
+   "bloque_principal": "Internacional",
+   "titulo": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+   "enlace": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-all-1573-rdf",
+   "publicada": "2026-12-23T13:17+00:00",
+   "vista": "2026-12-25T00:20+00:00",
+   "resumen": "A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now.",
+   "texto": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?\nDecember 23, 2026\nIf not interrupted, it could be the longest ceasefire since Russia's full-scale invasion of Ukraine nearly five years ago.\nRussia and Ukraine are preparing to stop fighting for three short periods, 48 hours each:\n- around Christmas from December 24 to 26\n- around New Year's from December 31 to January 2, and\n- around Orthodox Christmas, celebrated on January 7, from January 6 to 8.\nThe Orthodox Church of Ukraine, the country's biggest, changed the date of Christmas celebration from January 7 to December 25 in 2023. The government followed by changing the official holiday. Some churches in Ukraine, however, still hold on to the traditional celebration on January 7.\nCould this ceasefire, brokered by the US, be a major step towards ending Russia's war against Ukraine? Ukrainian President Volodymyr Zelenskyy told reporters last week he discussed extending the ceasefire beyond January 8 with US President Donald Trump.\nThe Kremlin's response to a longer ceasefire was more hazy, signaling it was not interested in giving the Ukrainian army what it called \"time to rest.\"\nRussia still insists on its major demands, including a Ukrainian pullout from territories in the east that are still under Kyiv's control, a red line for the Ukrainian government.\nNo more than a short ceasefire\nThis is why expectations for the ceasefire are kept low by both sides and world leaders abroad. Russia might use the ceasefire periods over Christmas \"to bring in new forces in order to regroup for the time after,\" German Chancellor Friedrich Merz said in an interview on the \"Machtwechsel\" podcast published on December 22.\nMilitary experts DW spoke with share this view. Andras Racz, deputy director-general at the Hungarian Institute of International Affairs and a former expert at the German foreign policy think tank DGAP in Berlin, believes neither Moscow nor Kyiv was interested in a longer ceasefire.\n\"A ceasefire longer than two to three days would allow larger engineering, demining and/or minelaying works, and [neither side] wants to allow the other to gain such an advantage,\" he said.\nPrevious Russia-Ukraine ceasefires in 2026\nThe upcoming truce is not the first limited ceasefire between Russia and Ukraine. Though Kyiv often suggested a longer period of \"silence,\" Moscow was ready to stop fighting only for a very short time period.\nPrevious pauses in fighting include two days in May 2026 when Russia commemorated the Soviet victory over Nazi Germany and three days on Easter in April 2026. During past truces, however, the fighting never stopped completely, with both sides accusing each other of breaking the ceasefire.\nAnother example is a local ceasefire in the Russian occupied town of Oleshky in southern Ukraine in late October, which allowed for the evacuation of hundreds of civilians. Ukraine would like this truce to serve as a model for other regions, but it's unclear whether it could work.\nRacz said the Oleshky operation was planned well in advance and was possible because of geography, with the Dnipro River serving as a natural barrier between the two sides. He doesn't think that it could be repeated, for example, in Kostyantynivka, a city in the Donbas region, as the Russian President Vladimir Putin suggested. Kostyantynivka is part of Ukraine's so-called \"fortress belt,\" a 50-kilometer fortified line in the Donetsk region which Russia is trying to occupy.\nWhat to expect from the Christmas ceasefire\nZelenskyy said in a post on social media on Tuesday that he expects to exchange another 700 prisoners \"in the near future\" and is preparing for the upcoming ceasefire. Russia and Ukraine swapped 2,000 prisoners over two days last week in an exchange overseen by US envoys.\nRacz doesn't think anything will change \"on the operational or the strategic level\" during the truce.\n\"There might be some importance at lower tactical levels,\" he said. \"I expect that both fighting sides will use the ceasefire, if it works, for evacuating the wounded, for repairing damaged fighting positions, for moving supplies and damaged vehicles.\"\nThe evacuation of the wounded is extremely difficult now because of drone attacks and winter conditions with low temperatures and no leaves on the trees. This is what makes this ceasefire more important than the previous ones in spring, Rácz said.\nThis Christmas truce also means that both sides will prepare for the next phase of war, agrees Colonel Markus Reisner, head of the Institute for Officer Training at the Theresian Military Academy in Austria.\n\"From the historical perspective, a short ceasefire, without a prospect of a peace agreement or a longer ceasefire, means that both sides use the time to prepare,\" says Reisner.\nIn Ukraine this could mean preparing for a new operation \"in an unexpected place or a massive strategic air attack,\" Reisner added. He said the fighting next year could be \"even more intense.\"\nRacz doesn't believe in a larger Russian offensive after the ceasefire. \"Even if Russia tries, that larger offensive will fail.\" His argument: the saturation of the battlefield by drones.\nChristmas ceasefire could appease Washington\nRacz says political reasons are the primary ones behind this Christmas ceasefire.\n\"Both sides need it because they intend to please the United States, to give the Trump administration the possibility to claim that they managed to successfully organize a ceasefire for the winter holiday period,\" the Hungarian expert said.\nWashington has resumed its efforts as mediator between Russia and Ukraine. Yet Kyiv feels more pressure from Washington, while Russian President Vladimir Putin has received different treatment. Trump called Putin a \"friend\" at their meeting in China in November, and at the G20 summit in Miami earlier this month, the US president declined to invite Zelenskyy questioned the Ukrainian president's interest in a peace deal.\nJust days before the ceasefire, Russia and Ukraine have intensified longer-range attacks, targeting critical infrastructure, especially bridges. Rácz is skeptical that the ceasefire over Christmas might be the start of something lasting more than a few days.\n\"Taking into account the recent behavior of the Russian negotiating teams, let it be Abu Dhabi or else, Russia is not ready for a compromise solution,\" he said.\nSuch a compromise could mean freezing the war along the front line, something Ukraine and its European partners insist on. Foreign leaders like Germany's Merz believe that a real chance for a lasting ceasefire might not come before spring.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "RTP",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "23h Papa compara os dias de hoje aos da guerra fria",
+   "enlace": "https://www.rtp.pt/noticias/noticiario-antena1/23h-papa-compara-os-dias-de-hoje-aos-da-guerra-fria_a1_1787680",
+   "publicada": "2026-12-24T23:23+00:00",
+   "vista": "2026-12-25T00:20+00:00",
+   "resumen": "",
+   "texto": null,
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "SIC Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Depois da COVID-19, há outro coronavírus a chamar a atenção das autoridades de saúde na China",
+   "enlace": "https://sicnoticias.pt/especiais/coronavirus/2026-12-24-china-regista-tres-casos-de-sindrome-respiratoria-do-medio-oriente-e-oms-mobiliza-especialistas-1cd8d0c5",
+   "publicada": "2026-12-24T23:35+00:00",
+   "vista": "2026-12-25T00:20+00:00",
+   "resumen": "As autoridades de saúde chinesas indicam que os três casos de MERS não têm uma ligação direta de transmissão. O vírus que provoca a MERS pertence à família dos coronavírus, à qual também pertence o vírus responsável pela COVID-19.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: HTTP Forbidden for url: https://sicnoticias.pt/especiais/coronavirus/2026-12-24-china-regista-tres-casos-de-sindrome-respiratoria-do"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Zelensky e Putin dizem que cessar-fogo de Natal está a ser respeitado",
+   "enlace": "https://rr.pt/noticia/mundo/2026/12/24/zelensky-e-putin-dizem-que-cessar-fogo-de-natal-esta-a-ser-respeitado/498842/?utm_medium=rss",
+   "publicada": "2026-12-24T23:44+00:00",
+   "vista": "2026-12-25T00:20+00:00",
+   "resumen": "Kiev e Moscovo reconhecem algumas violações das tréguas de 48 horas. Países europeus defendem continuação do cessar-fogo até 7 de janeiro.",
+   "texto": "Zelensky e Putin dizem que cessar-fogo de Natal está a ser respeitado\n24 dez, 2026 - 23:44 • Redação\nKiev e Moscovo reconhecem algumas violações das tréguas de 48 horas. Países europeus defendem continuação do cessar-fogo até 7 de janeiro.\nZelensky e Putin dizem que o cessar-fogo de Natal está a ser globalmente respeitado, apesar de algumas violações, conta a \"BBC\".\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui.\nZelensky confirma que não houve ataques aéreos de grande escala, mas denuncia mortos e feridos junto à linha da frente. Putin admite que houve \"algumas violações menores, mas sem consequências significativas\".\nO Reino Unido, França, Alemanha, Itália, Polónia e a Comissão Europeia apelaram a um \"cessar-fogo total e contínuo, em terra, no ar e no mar\" até ao Natal ortodoxo, considerando que existe uma \"oportunidade única para avançar para uma paz mais duradoura\".\nO Kremlin garante, contudo, que não foi discutido qualquer prolongamento das tréguas.\n\"A Ucrânia está pronta para acabar com a guerra e a Rússia tem de estar preparada para isso\", escreveu Zelensky nas redes sociais.\nAs tréguas de 48 horas, que começaram na quarta-feira à noite, fazem parte de um acordo negociado pelos Estados Unidos, que prevê também pausas nos combates durante a passagem de ano e o Natal ortodoxo, a 6 e 7 de janeiro.\n- Noticiário das 23h\n- 24 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "RTVC",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "El tiempo en Canarias: fotos y vídeos de diciembre 2026",
+   "enlace": "https://rtvc.es/el-tiempo-canarias-fotos-videos-diciembre-2026/",
+   "publicada": "2026-12-23T20:59+00:00",
+   "vista": "2026-12-25T00:20+00:00",
+   "resumen": "",
+   "texto": "Así se ve el tiempo en Canarias a través de los ojos de nuestra audiencia. El departamento de Meteorología de Televisión Canaria emite cada día las mejores imágenes que recibe por WhatsApp y correo electrónico. En esta galería recopilamos las mejores fotos y vídeos de diciembre en las islas. Podremos tener lluvia, nieve, calima, oleaje, amaneceres y mucho más.\nFotos y vídeos del tiempo en Canarias en diciembre\n22 diciembre\n20 diciembre\n19 diciembre\n18 diciembre\n17 diciembre\n16 diciembre\n15 diciembre\n13 diciembre\n12 de diciembre\n11 de diciembre\n10 de diciembre\n9 de diciembre\n8 de diciembre\n7 de diciembre\n4 de diciembre\n3 de diciembre\n2 de diciembre\n1 de diciembre\nCómo enviar tus fotos y vídeos a El Tiempo\nSi quieres participar en nuestra sección de Televisión Canaria de El Tiempo puedes enviar tus fotos y vídeos:\n- Tenemos habilitado un whatsapp para recibirlas en el 637 344 344\n- También se pueden enviar por correo electrónico a grupometeo@tvcanaria.tv\nConsejos para tus imágenes\n- Graba y fotografía en horizontal.\n- Indica la isla, el municipio y la fecha.\n- Añade tu nombre para poder citarte.\n- No te pongas en riesgo para conseguir una imagen.\nRecuerda que al enviar tus fotos y vídeos, estás dando el consentimiento para el uso de las mismas en los espacios del tiempo y canales digitales de RTVC.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "RTVC",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "La Laguna Tenerife 89-76 Fraport Skyliners: resultado y crónica",
+   "enlace": "https://rtvc.es/la-laguna-tenerife-vs-fraport-skyliners-eurocup-23-diciembre-2026/",
+   "publicada": "2026-12-23T21:58+00:00",
+   "vista": "2026-12-25T00:20+00:00",
+   "resumen": "",
+   "texto": "La Laguna Tenerife impone su autoridad ante el Fraport Skyliners para regalarle por Navidad la última victoria como local en Eurocopa al Santiago Martín de este 2026\nLa Laguna Tenerife logró una importante victoria ante el Fraport Skyliners de Frankfurt en el Santiago Martín, en un encuentro en el que los aurinegros demostraron su superioridad y volvieron a hacerse fuertes ante su afición.\nEl conjunto de Jaka Lakovic comenzó muy enchufado, imponiendo su ritmo de juego y consiguiendo una primera ventaja de once puntos al término del primer cuarto (28-17). Sin embargo, los alemanes reaccionaron en el segundo periodo y consiguieron reducir diferencias, obligando al Tenerife a recuperar su mejor versión antes del descanso (49-37).\nTras el paso por vestuarios, los tinerfeños volvieron a tomar las riendas del encuentro, mejorando su intensidad defensiva y encontrando buenas opciones en ataque. En el último cuarto terminaron de sentenciar el partido, llegando a disfrutar de una máxima ventaja de 21 puntos.\nEn el apartado individual destacó Vince Hunter, máximo anotador aurinegro con 15 puntos, seguido de Tim Abromaitis (14), TJ Bamba (13) y Giorgi Shermadini (11).\nCon este triunfo, La Laguna Tenerife alcanza las diez victorias en once jornadas de EuroCup y continúa mostrando su fortaleza como local, consolidándose entre los equipos más competitivos de la competición.\nAbromaitis:»El objetivo es terminar primeros y ganar todos los partidos posibles»\nEl estadounidense Tim Abromaitis, jugador de La Laguna Tenerife, ha destacado la importancia del triunfo ante Skyliners Frankfurt para mantener el objetivo de finalizar la fase de grupos de la Eurocopa en primera posición, después de que el conjunto insular haya sumado su décima victoria en once encuentros.\n«Sabemos la importancia de cada partido y de cada victoria en el grupo para acabar primeros, que es el objetivo», ha señalado el estadounidense, que ha considerado que el equipo ha hecho «lo que hacía falta» para sacar adelante un encuentro que ha resuelto en el Santiago Martín. Abromaitis ha reconocido que «no esperaba alcanzar un balance de diez triunfos» y una derrota cuando comenzó la competición, aunque ha valorado el rendimiento de una plantilla que «ha competido» en un grupo que, pese a los resultados obtenidos por los aurinegros, ha definido como «complicado», con siete equipos de buen nivel.\nEl ala-pívot ha insistido en que La Laguna Tenerife «no debe conformarse con asegurar la primera plaza», ya que el número de victorias y los puntos pueden «tener importancia en las siguientes fases». Po eso ha defendido la necesidad de «mantener la ambición» y «seguir sumando triunfos hasta el final de la fase regular».\nEn el plano individual, el estadounidense ha valorado haber tenido una mayor participación ofensiva ante el conjunto alemán, aunque ha asegurado que «no ha perdido la confianza» pese a no haber sumado tantos puntos en anteriores encuentros y ha subrayado que está «satisfecho con el rendimiento colectivo del equipo».\n«No me quejo si no estoy anotando«, ha afirmado Abromaitis, que ha asegurado que «seguirá jugando con su estilo» y «trabajando para ayudar al equipo», independientemente de su aportación estadística en cada partido.\nLa previa\nLa Laguna Tenerife – Fraport Skyliners se disputó este miércoles 23 de diciembre en el Santiago Martín, a las 20:00, hora canaria, en la undécima jornada de la Eurocup.\nEl equipo de Jaka Lakovic es líder del grupo B, con nueve victorias y una derrota, y ya tiene asegurado su pase a los octavos de final. Ahora busca terminar lo más arriba posible para contar con el factor cancha en las eliminatorias.\nUna victoria, unida a una derrota del Reyer Venezia ante el Maxima Roma, daría a los tinerfeños el primer puesto de forma matemática.\nCómo llegaron La Laguna Tenerife y el Fraport Skyliners\nLa Laguna Tenerife afrontó el partido como líder del grupo B, con nueve victorias y una sola derrota en 10 jornadas de la Eurocup. Promedia 90,6 puntos a favor y recibe 79.\nFraport Skyliners llegó en la quinta posición, con cuatro triunfos y seis derrotas. Anota 88,3 puntos por partido, una cifra cercana a la de los aurinegros, pero encaja 94,4.\nLa gran diferencia está en la defensa. El equipo canario tiene un balance medio de +11,6 puntos por encuentro, frente al -6,1 del conjunto alemán.\nLa Laguna Tenerife, lanzado en la Eurocup\nEl equipo tinerfeño encadenaba ocho victorias consecutivas en la competición desde su único tropiezo, ante el London Lions. La pasada semana ganaron al Maxima Roma por 80-85, tras remontar 11 puntos. Después vencieron en la Liga Endesa al Valencia Basket (91-97). El equipo regresó a la isla el domingo por la noche, después de seis días fuera de casa.\nFraport Skyliners, un rival con peligro en el triple\nEl conjunto de Klaus Perwas es quinto, con un balance de 4-6, y apura sus opciones de acabar entre los cuatro primeros, que pasarán a la siguiente ronda. Su gran arma es el tiro exterior: con un 39,3% de acierto, es el segundo mejor equipo de la Eurocup en triples, solo por detrás del Reyer Venezia.\nEl base Judah Mintz es su principal referencia, con 19,3 puntos y 20 de valoración por partido. El ala-pívot Race Thompson es duda por lesión.\nÚltimos enfrentamientos\nEl último enfrentamiento entre ambos, el 21 de octubre en Frankfurt, terminó con victoria de La Laguna Tenerife por 94-104, en la primera vuelta de la Eurocup.\nEl triunfo no fue sencillo. Los aurinegros llegaron al descanso con 12 puntos de desventaja (43-31) en el Süwag Energie Arena.\nLa reacción llegó en el tercer cuarto, con un parcial de 23-43 que cambió el partido y puso a los canarios por delante. Este miércoles, en el Santiago Martín, buscarán repetir victoria ante Fraport Skyliners.\nIntenso calendario del La Laguna Tenerife en las próximas semanas\nLos aurinegros no tendrán descanso. El domingo reciben al Surne Bilbao y el martes 29 visitan Venecia. Además, afrontarán seis partidos entre el 2 y el 13 de enero.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Raro, raro, raro",
+   "enlace": "https://www.canarias7.es/cultura/raro-raro-raro-20261223001408-ntrc.html",
+   "publicada": "2026-12-23T22:03+00:00",
+   "vista": "2026-12-25T00:20+00:00",
+   "resumen": "Las quijadas de un cachalote, una armadura perruna o cuadros zoológicos de los talleres de Goya y Velázquez en la cara B del coleccionismo Real",
+   "texto": "Arte\nRaro, raro, raro\nLas quijadas de un cachalote, una armadura perruna o cuadros zoológicos de los talleres de Goya y Velázquez en la cara B del coleccionismo Real\nDe las mandíbulas de un cachalote a un cuerno de narval. De una armadura perruna al retrato goyesco de una osa hormiguera. De un casco ... de samurái al retrato de una monja cadavérica. De manuales de instrucciones para cuidar elefantes o rinocerontes a un inquietante reloj jaula. Durante cinco siglos, la Corona española ha atesorado piezas insólitas, raras, raras, raras. Ahora se exponen en 'Insólitas maravillas', la muestra que acoge la cara B del coleccionismo regio en la Galería de las Colecciones Reales hasta el 28 de marzo.\nSubtitulada 'Curiosidades y rarezas en las Colecciones Reales', recorre cinco centurias a través de 340 piezas más que singulares pertenecientes a los monarcas españoles. «Recupera el espíritu de los antiguos gabinetes de curiosidades mediante objetos que muestran la fascinación de los monarcas españoles por lo desconocido, lo exótico, lo excepcional, lo asombroso y lo raro», explica Antonio J. Sánchez Luengo, comisario de la exposición y subdirector de la Galería.\n'Insólitas maravillas' reúne las piezas más curiosas, chocantes y extrañas de la Corona española en la Galería de las Colecciones Reales\nOrganizada en cinco ámbitos temáticos, aborda la exhibición del poder, lo desconocido, el encuentro con otros mundos, la exploración de la naturaleza y la reflexión sobre la muerte. Lo hace «ofreciendo una nueva mirada sobre la riqueza y complejidad de las Colecciones Reales».\nSe exhiben armaduras, armas, pinturas, esculturas, mapas, manuscritos, tratados, documentos, elementos naturales, objetos insólitos, minerales, porcelanas o ropajes eclesiásticos «capaces de causar asombro, admiración y curiosidad».\nGabinetes ilustrados\nUnos objetos que son «instrumentos de conocimiento, símbolos de poder y vehículos para construir imaginarios cortesanos», enumera el comisario. «La exposición explora el nuevo coleccionismo surgido en los siglos XVI y XVII: esos gabinetes de curiosidades que querían reunir en un único espacio todo el saber y el conocimiento del mundo», resume.\nEl descubrimiento del Nuevo Mundo fue «una explosión» que amplió los horizontes del conocimiento y el saber, lo que se refleja en espacios donde se reunían objetos artificiales, naturalia exótica y científica «en una nueva forma de coleccionismo sin límites geográficos, estéticos o epistemológicos». «Coleccionar era una nueva forma de mirar, de pensar e imaginar otros mundos, una realidad superior», señala Sánchez Luengo.\nEntre lo más llamativo, el retrato de una osa hormiguera atribuido a Goya por el experto Javier Jordán. La osa fue enviada a Carlos III, que tras presentarla en el Palacio Real la envió a la leonera de la «ménagerie» del Buen Retiro —la futura casa de fieras—, donde vivió siete meses. «Era un espécimen tan extraño e insólito que el rey pidió retratarlo al taller de Mengs, donde en ese momento trabajaba Goya, que en 1777 es quien la pinta en dos escenas», explica el comisario.\nEn el taller de Velázquez se pintó 'La cuerna del venado', una enorme cornamenta bajo una lechuza disecada junto a cabezas de lobo, zorro y jabalí.\nLas gigantescas quijadas de cachalote son las de un ejemplar varado en la Albufera de Valencia en 1575. Se las enviaron a Felipe II, que decidió mandarlas al Escorial, «centro de poder, religioso y de conocimiento».\nHay un inquietante «kabuto», un casco de samurái entregado a Felipe II en 1548 por la embajada de Tenshô, que llegó a España a través de los jesuitas. Junto a una serie de armaduras y biombos, fue enviado al guardajoyas del Alcázar e integrado diez años después en la armería, como la celada de Alí Bajá damasquinada y pavonada.\nEstremece el 'Espejo de clarisas', una «vanitas» con una monja cadavérica pintada entre 1600 y 1630 para testimoniar la fugacidad de la vida. Tiene una tapa en la que se lee un poema moralizante que invitaba a la reflexión y que, al abrirse, revela una calavera con el velo de una monja. Se muestra junto al retrato funerario de Felipe IV pintado por Pedro de Villafranca. Todo bajo los acordes del 'Officium Defunctorum', de Tomás Luis de Victoria.\nNo menos chocante es la armadura del lebrel de Carlos V, cincelada y grabada al aguafuerte y exhibida junto a las suntuosas armaduras de su regio amo realizadas por Kolman Helmschmid.\nEl 90 % de las piezas son de Patrimonio Nacional. El resto, préstamos de diversas instituciones, muchas herederas de la antigua Colección Real que dio lugar a museos como el de Ciencias Naturales, el Arqueológico Nacional, el de Artes Decorativas, el de América o el del Prado.",
+   "texto_estado": "descargado"
+  }
+ ]
+}
