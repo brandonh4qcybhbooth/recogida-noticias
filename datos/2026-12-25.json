@@ -7032,6 +7032,317 @@
     }
    },
    "noticias_nuevas": 38
+  },
+  {
+   "hora": "2026-12-25T22:27+00:00",
+   "por_fuente": {
+    "Politico Europe": 0,
+    "Europa Press": 0,
+    "RTP": 0,
+    "Diário de Notícias": 0,
+    "Diario de Avisos": 0,
+    "BBC": 0,
+    "Al Jazeera": 0,
+    "DW": 0,
+    "NPR": 1,
+    "Euronews": 0,
+    "France 24": 1,
+    "EUobserver": 0,
+    "RTVE": 1,
+    "elDiario.es": 2,
+    "20minutos": 1,
+    "El Confidencial": 0,
+    "The Objective": 2,
+    "SIC Notícias": 1,
+    "CNN Portugal": 6,
+    "Notícias ao Minuto": 6,
+    "Renascença": 2,
+    "Canarias Ahora": 0,
+    "RTVC": 0,
+    "Canarias7": 0,
+    "La Provincia": 0,
+    "El Día": 4,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "Politico Europe",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/feed/"
+    },
+    {
+     "fuente": "Europa Press",
+     "error": "HTTPError: 403 Client Error: Forbidden!!! for url: https://www.europapress.es/rss/rss.aspx"
+    },
+    {
+     "fuente": "RTP",
+     "error": "ValueError: no se encontraron noticias en la portada"
+    },
+    {
+     "fuente": "Diário de Notícias",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.dn.pt/"
+    },
+    {
+     "fuente": "Diario de Avisos",
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='diariodeavisos.elespanol.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='diariodeavisos.elespanol.com', port=443)"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 23,
+     "repetidas": 23,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T22:23+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 25,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T20:56+00:00"
+    },
+    "DW": {
+     "leidas": 128,
+     "repetidas": 28,
+     "antiguas": 100,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T20:54+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 9,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T22:23+00:00"
+    },
+    "Euronews": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T19:36+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 23,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T22:07+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 8,
+     "antiguas": 12,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T06:00+00:00"
+    },
+    "RTVE": {
+     "leidas": 53,
+     "repetidas": 34,
+     "antiguas": 15,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 96,
+     "repetidas": 83,
+     "antiguas": 11,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T21:54+00:00"
+    },
+    "20minutos": {
+     "leidas": 194,
+     "repetidas": 166,
+     "antiguas": 26,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T21:43+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 15,
+     "repetidas": 11,
+     "antiguas": 4,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T20:20+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T22:14+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 9,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T21:37+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 44,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T22:22+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 641,
+     "antiguas": 53,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T22:02+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 23,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 92,
+     "repetidas": 64,
+     "antiguas": 28,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T19:39+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 43,
+     "antiguas": 7,
+     "descartadas": 0,
+     "no_noticias": 10,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 100,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T20:27+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T21:20+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 16,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T22:23+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 57,
+     "repetidas": 14,
+     "antiguas": 43,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 51,
+     "repetidas": 18,
+     "antiguas": 32,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 0,
+     "antiguas": 20,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T18:21+00:00"
+    }
+   },
+   "noticias_nuevas": 27
   }
  ],
  "noticias": [
@@ -19344,6 +19655,330 @@
    "publicada": "2026-12-25T20:40+00:00",
    "vista": "2026-12-25T21:29+00:00",
    "resumen": "La Familia Real no ha querido dejar pasar la oportunidad de felicitar la Navidad a todos los españoles. Lo ha hecho con un vídeo publicado este 25 de diciembre en la cuenta oficial de la Casa Real en redes sociales, en el que traslada sus mejores deseos para estas fiestas y para el año que está a punto de comenzar.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "NPR",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Faith leaders warn AI personhood would harm society",
+   "enlace": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
+   "publicada": "2026-12-25T22:23+00:00",
+   "vista": "2026-12-25T22:27+00:00",
+   "resumen": "Leaders across faiths and the political spectrum warn that giving artificial intelligence legal rights would harm society. \"Human identity and human destiny are at stake,\" they write in an open letter.",
+   "texto": "Faith leaders warn AI personhood would harm society\nDozens of faith leaders across religions and the political spectrum are speaking out to oppose the concept of personhood for artificial intelligence. In an open letter this month, they say AI is not a living being and treating it as such would harm youth and society at large.\n\"AI should not be designed to imitate human personality and solicit human empathy,\" the letter said. \"If corporate design choices mislead millions of daily AI chatbot users into believing that AIs are persons with moral rights, it will open them up to mental and emotional manipulation.\"\nThe faith leaders also warn that such technology could undermine romantic relationships and family formation.\n\"The foundational question we have to ask ourselves is, what does it mean to have an experience?\" said one of the signers, Catholic University of America moral theology professor Charles Camosy, in an interview with NPR. \"What does it mean to be conscious? What does it mean to be alive, in fact?\"\nCamosy noted that several current and former employees with AI companies also signed the letter against personhood. That includes David Robinson, who quit OpenAI this year over safety concerns.\nThe open letter notes that the state of Delaware is considering allowing the creation of companies that would be run solely by AI agents. The faith leaders write that \"This would trigger revolutionary social effects, including AI companies being shielded from product liability for harms caused by their systems.\"\nThe Delaware proposal has \"no overarching regulatory plan here for dealing with the fallout that AI-governed companies could bring,\" University of Georgia law professor Christopher Bruner told WHYY.\nOther scholars argue such a legal status could actually help to hold AI companies accountable. And Lawrence Cunningham, director of the University of Delaware's John L. Weinberg Center for Corporate Governance, told WHYY that the state should be on the cutting edge of creating AI-run companies.\n\"Delaware is the number one place where people form [limited liability companies], when they're thinking about forming a business and the number one place where larger companies are incorporated,\" he said.\nIn recent years several other states have banned AI personhood, and more are considering it. Among other things, a bill in Texas would bar artificial intelligence systems from marrying.\nIn May, Pope Leo XIV elevated concerns about artificial intelligence in his first encyclical, warning that it risks widening inequality, weakening democracy and undermining what it means to be human. He said in preparing that document he had listened deeply to scientists and engineers, as well as public officials, parents and teachers deeply concerned for future generations.\n\"I feel entrusted to oversee another great transformation through the eyes of faith, with the clarity of reason, and with openness to the divine mystery, with the cry of the poor and earth resound in my heart,\" Leo said.\nThis latest open letter from faith leaders comes amid mounting public concern over AI, and calls for Congress to regulate it.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "France 24",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban",
+   "enlace": "https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-freedom-after-operations-ban",
+   "publicada": "2026-12-25T22:07+00:00",
+   "vista": "2026-12-25T22:27+00:00",
+   "resumen": "Qatari broadcaster Al Jazeera \"strongly condemned\" Islamabad's decision to stop its operations in the country on Friday, describing the ban as undermining \"the independence of journalism\". Pakistan's information ministry, for its part, said the network had failed to submit necessary documentation and meet the requirements to continue operating in the country and pointed to Al Jazeera's coverage of a deadly attack on a mining project earlier this month.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-free"
+  },
+  {
+   "fuente": "RTVE",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Cientos de vuelos cancelados y miles de hogares con cortes de luz en Estados Unidos por las fuertes tormentas",
+   "enlace": "https://www.rtve.es/noticias/20261225/cientos-vuelos-cancelados-miles-hogares-con-cortes-luz-estados-unidos-por-fuertes-tormentas/17374591.shtml",
+   "publicada": "2026-12-25T22:03+00:00",
+   "vista": "2026-12-25T22:27+00:00",
+   "resumen": "",
+   "texto": "Cientos de vuelos cancelados y miles de hogares con cortes de luz en Estados Unidos por las fuertes tormentas\n- Las lluvias y las nevadas complican también los desplazamientos por carretera en plenas fiestas navideñas\n- En Nochebuena, cerca de 54 millones de estadounidenses estuvieron bajo alerta por inundaciones\nUna potente tormenta que azota el centro y el este de Estados Unidos ha dejado este viernes cientos de vuelos retrasados o cancelados y cortes de electricidad en miles de hogares, en plenas fiestas navideñas.\nSegún indica la agencia EFE con base en datos del portal FlightAware, a las 14.00 horas del este (19.00 GMT), más de 2.000 vuelos habían sufrido retrasos y otros 400 habían sido cancelados, con los aeropuertos de Búfalo (Nueva York), Seattle (Washington) y Detroit (Míchigan) entre los más afectados.\nAsimismo, de acuerdo con PowerOutage, más de 186.000 hogares y negocios se encontraban sin suministro eléctrico, en su inmensa mayoría en los estados de Nueva Inglaterra.\nComplicación también en las carreteras\nLas lluvias y las nevadas también están complicando los desplazamientos por carretera en unas fechas en las que se prevé que unos 122 millones de personas viajen a más de 80 kilómetros de sus hogares.\nEl jueves, en Nochebuena, cerca de 54 millones de estadounidenses estuvieron bajo alerta por inundaciones y otros 40 millones por fuertes vientos, según el Servicio Meteorológico Nacional (NWS).\nLa tormenta, que ha atravesado Estados Unidos de oeste a este durante la semana, llegó este viernes, día de Navidad, al noreste del país, donde dejó lluvias copiosas, ríos crecidos y calles inundadas en Nueva Inglaterra.\nTras las temperaturas inusualmente cálidas del jueves, se espera que un rápido descenso térmico transforme las precipitaciones en un breve episodio de nieve.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "elDiario.es",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "La antigua fábrica textil que vuelve a convertirse en un navideño espectáculo de luces y música",
+   "enlace": "https://www.eldiario.es/viajes/antigua-fabrica-textil-vuelve-convertirse-navideno-espectaculo-luces-musica-pm_1_13757593.html",
+   "publicada": "2026-12-25T21:54+00:00",
+   "vista": "2026-12-25T22:27+00:00",
+   "resumen": "La antigua colonia textil Fabra i Coats de Barcelona abrirá sus puertas como Fábrica de Juguetes los días 27, 28, 29 y 30 de diciembre, además del 2, 3 y 4 de enero La representación teatral que combina historia, humor y música y que es una de las tradiciones más arraigadas de la Navidad catalana De dónde viene 'el tió' de Catalunya, la tradición que persiste gracias a la ilusión de los más pequeños El emblemático recinto de Fabra i Coats , situado en el barrio barcelonés de Sant Andreu, vuelve a transformarse durante estas fiestas navideñas en una Fábrica de Juguetes . Esta antigua colonia te",
+   "texto": "La antigua fábrica textil que vuelve a convertirse en un navideño espectáculo de luces y música\n0\nEl emblemático recinto de Fabra i Coats, situado en el barrio barcelonés de Sant Andreu, vuelve a transformarse durante estas fiestas navideñas en una Fábrica de Juguetes. Esta antigua colonia textil, cargada de historia industrial, ha abierto un año más sus puertas para ofrecer a miles de familias un recorrido inmersivo lleno de fantasía, espectáculos, luz y música antes de la noche de Reyes. Tras más de una década de trayectoria, esta propuesta cultural impulsada en el distrito consolida el complejo industrial como uno de los grandes epicentros navideños de la ciudad. Durante varias jornadas, la antigua fábrica cede su espacio a la ilusión infantil y al trabajo sin descanso de los imprescindibles ayudantes reales.\nLa reconversión de la emblemática fábrica textil en un escenario mágico destaca el valor del patrimonio arquitectónico de Barcelona al ponerlo al servicio de la cultura popular, una iniciativa que une memoria histórica, creación artística y participación ciudadana en un entorno único. Las majestuosas naves y ladrillos de Fabra i Coats albergan la oficina del correo real, donde pequeños y mayores descubren fascinados los secretos de los preparativos. A través de este espacio representativo, la ciudad recupera su pasado fabril desde una mirada festiva que conecta a distintas generaciones en torno al valor de la infancia.\nLa programación escénica de esta edición, desarrollada junto a la prestigiosa compañía Puça Espectacles, propone un itinerario guiado que combina siete espectáculos y tres actividades participativas. La experiencia arranca con los Guardianes de la Fábrica, dos personajes que reciben a las familias con humor, teatro físico y una máquina especial que mide la energía y la alegría. A lo largo del trayecto, el público conoce a Etèria, la ‘teixidora de somnis’, encargada de inspirar los deseos nocturnos mediante acordes musicales, y a Numèrica, ‘la brodadora del calendari’, que combina el arte del circo y el ritmo para contar con entusiasmo los días que restan hasta la llegada de Sus Majestades.\nLa interacción continua con el público infantil constituye uno de los pilares fundamentales de toda la visita, donde cada niño asume un rol activo en la preparación de las sorpresas. La figura de Veritats Veritis, verificadora oficial del correo real, examina con esmero cada carta depositada por los pequeños, celebrando su gran creatividad y esfuerzo. Asimismo, el espacio del Magatzem de Joguines Icòniques, custodiado por el entrañable personaje Jubilus, promueve una profunda reflexión sobre los juguetes tradicionales, el juego compartido y la reutilización de materiales. En la zona del gran ventanal, la Inventora de Juguetes y sus ayudantes Volt y Wat canalizan la ilusión hacia el energiómetro de la torre.\nEl momento cumbre del espectáculo audiovisual tiene lugar en la fachada principal de la fábrica, donde el montaje de gran formato Història del Com maravilla a todos los asistentes. Esta proyección inmersiva combina iluminación, sonido envolvente y narración poética para relatar la prodigiosa metamorfosis del recinto textil en la gran central de los Reyes Magos. La iluminación mágica se encauza a través del energiómetro, dispositivo que cobra vida con la emoción del público hasta encender de brillante luz la torre del edificio. Para concluir la travesía, el personaje Fanalis, guardián de la luz, guía a los visitantes por un camino iluminado inspirado en la hermosa tradición de los fanalets.\nUna festividad inclusiva\nCon el firme propósito de garantizar una festividad inclusiva, la organización ha reforzado de forma integral las medidas de accesibilidad en todas las sesiones programadas. Las instalaciones están adaptadas para personas con movilidad reducida y cuentan con turnos específicos reservables para visitantes con discapacidad visual, auditiva o intelectual, así como para niños con trastorno del espectro autista. Además, se ha habilitado un Espacio Tranquilo libre de impactos sonoros o visuales intensos, pensado para quienes necesiten un entorno sereno durante la visita, junto a una zona dedicada a la lactancia. De este modo, el evento asegura que todas las familias disfruten en igualdad.\nLa Fábrica de Juguetes abrirá sus puertas los días 27, 28, 29 y 30 de diciembre de 2026, y continuará el 2, 3 y 4 de enero de 2027, en horario de 17:15 a 21:00 horas. Las visitas se organizan en turnos gratuitos cada quince minutos, con una pausa a las 19:00 horas y la obligación de realizar reserva previa a través del portal web municipal. Las inscripciones generales comenzaron el 10 de diciembre, con un límite de cuatro localidades por usuario y facilidades para familias numerosas o reservas adaptadas. El recinto de Fabra i Coats reafirma de este modo su compromiso con una Navidad participativa, iluminando el rico patrimonio industrial de Barcelona con una velada mágica e inolvidable.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "elDiario.es",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "De apenas 30 habitantes, esta pequeña villa leonesa alberga un castillo del siglo XV que curiosamente fue construido en la parte baja de la localidad",
+   "enlace": "https://www.eldiario.es/viajes/apenas-30-habitantes-pequena-villa-leonesa-alberga-castillo-siglo-xv-curiosamente-construido-parte-baja-localidad-pm_1_13757556.html",
+   "publicada": "2026-12-25T21:51+00:00",
+   "vista": "2026-12-25T22:27+00:00",
+   "resumen": "La decisión de levantar la fortaleza de Alcuetas en la hondonada del casco urbano exigió una concepción defensiva contundente a la hora de construirlo El parque de las 21 réplicas en miniatura de diversos monumentos, a diferentes escalas y que incluso se pueden recorrer por dentro El castillo conocido por su profundo foso labrado directamente en la roca, una auténtica rareza arquitectónica en esta zona Situada en la comarca leonesa de Los Oteros, la pequeña villa de Alcuetas es considerada todo un testimonio vivo de la historia castellana. A pesar de contar con una población de apenas treinta ",
+   "texto": "De apenas 30 habitantes, esta pequeña villa leonesa alberga un castillo del siglo XV que curiosamente fue construido en la parte baja de la localidad\n0\nSituada en la comarca leonesa de Los Oteros, la pequeña villa de Alcuetas es considerada todo un testimonio vivo de la historia castellana. A pesar de contar con una población de apenas treinta habitantes, este enclave perteneciente al municipio de Villabraz guarda entre sus calles un patrimonio singular. En lugar de alzarse sobre uno de los oteros que coronan el paisaje, su majestuoso castillo palacio del siglo XV fue construido curiosamente en la parte más baja de la localidad. Esta curiosa ubicación rompe los cánones de la arquitectura militar medieval, donde las fortalezas buscaban la máxima elevación para dominar el territorio de forma estratégica.\nLa singular decisión de levantar la fortaleza en la hondonada del casco urbano exigió una concepción defensiva basada en la contundencia de sus muros. Al no contar con el desnivel del terreno a su favor, la construcción dependió de fuertes paramentos de canto rodado y argamasa con esquinas de piedra caliza escuadrada de hasta dos metros de grosor. El recinto, de planta rectangular con tres cubos cilíndricos en ángulos alternos, disponía de pisos equipados con saeteras orientadas para cubrir los lienzos defensivos. El sistema se completaba con un amplio foso perimetral que rodeaba la estructura, aislando el recinto y protegiendo la casona señorial contigua.\nEl origen de Alcuetas se remonta a las repoblaciones mozárabes de los siglos IX y X, proceso reflejado en la propia etimología de la villa. El nombre del pueblo combina el artículo árabe 'Al' con el vocablo latino 'cota', haciendo referencia a los cerros o cuetos que componen la comarca. Durante su época de esplendor en el siglo XVI, el señorío de la fortaleza estuvo en manos de doña María Cabeza de Vaca, casada con don Álvaro Enríquez de Acuña, conde de Valencia de Don Juan. Posteriormente, la propiedad pasó al marqués de Villasinda, de la saga de los Quiñones, confiriendo a la pequeña localidad un destacado estatus señorial.\nEn torno a la imponente estructura defensiva floreció un rico acervo de leyendas populares transmitidas oralmente entre sus pobladores. La más célebre sostiene que bajo los cimientos del castillo existe un pasadizo subterráneo de más de siete kilómetros que conecta esta fortaleza con el castillo de Valencia de Don Juan. Asimismo, los ancianos del lugar solían relatar grandezas asegurando que en tiempos remotos la villa alcanzó una extensión comparable a la de León capital. Aunque la historiografía moderna explica estas narraciones como mitos compartidos, las leyendas reflejan la profunda fascinación que el monumento ha ejercido sobre la comunidad.\nA pesar de haber sido declarado Bien de Interés Cultural en 1949, el paso del tiempo y la falta de mantenimiento mermaron la fortaleza. En marzo de 2018, tras un intenso temporal de agua y viento, el muro oeste del castillo sufrió un dramático derrumbe que amenazó con arruinar el edificio. Apenas tres meses antes del desastre, la Junta Vecinal de Alcuetas y el Ayuntamiento de Villabraz habían iniciado gestiones urgentes ante su precario estado. Lejos de desanimarse por el colapso del paño occidental, las autoridades locales mantuvieron firme su determinación de salvar las ruinas restantes, elaborando inmediatamente un proyecto de consolidación monumental.\nRecuperación y dinamización\nLos trabajos de recuperación arrancaron en el otoño de 2018 mediante una rigurosa fase de catas arqueológicas y tareas de desescombro encaminadas a descubrir los elementos originales del edificio. Gracias al respaldo de la Diputación de León a través del Instituto Leonés de Cultura, las obras progresaron entre 2019 y 2020 con la limpieza interior y el afianzamiento estructural. Durante estas intervenciones se logró recuperar la base de la torre suroeste, desplomada tiempo atrás, y se estabilizaron los muros mediante andamiajes especializados. El esfuerzo conjunto de las instituciones y vecinos permitió frenar el deterioro, asegurando los restos patrimoniales.\nEn la actualidad, el renacimiento de Alcuetas no solo se plasma en la consolidación de su castillo, sino también en una intensa dinamización social liderada por sus vecinos. El Centro Cultural El Cerro, heredero del antiguo “Teleclub” fundado en los años sesenta, actúa como motor comunitario mediante la organización de eventos y certámenes. Destacan especialmente convocatorias de proyección comarcal como el concurso de microrrelatos sobre monumentos históricos y el certamen fotográfico 'Rincones y Recuerdos'. Esta actividad asociativa evita el desarraigo de la población y demuestra que una pequeña villa de treinta habitantes puede liderar la custodia cultural.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Nuevo millonario: un acertante de la Bonoloto gana más de 1,9 millones",
+   "enlace": "https://www.20minutos.es/madrid/nuevo-millonario-un-acertante-bonoloto-gana-mas-1-9-millones-euros_7077794_0.html",
+   "publicada": "2026-12-25T21:43+00:00",
+   "vista": "2026-12-25T22:27+00:00",
+   "resumen": "De Segunda Categoría existe un boleto que ha sido validado en una administración de Castelldefels.",
+   "texto": "Nuevo millonario: un acertante de la Bonoloto gana más de 1,9 millones de euros\nBasado en hechos observados y verificados directamente por nuestros periodistas o por fuentes informadas.\nElígenos como tu fuente preferida en Google.\nDe Segunda Categoría existe un boleto que ha sido validado en una administración de Castelldefels.\nEl dueño de un boleto de la Bonoloto validado en Madrid percibirá más de 1,9 millones de euros al haber sido el único acertante de Primera Categoría en el sorteo celebrado este viernes. Así lo ha informado Loterías y Apuestas del Estado.\nEn concreto, el ganador recibirá 1.994.326 euros. El boleto ha sido validado en la Administración de Loterías número 392 de Madrid, situada en avenida Daroca número 62.\nLa combinación ganadora del sorteo de la Bonoloto celebrado este viernes ha estado formada por los números 41, 38, 17, 23, 13 y 27. El número complementario es el 20 y el reintegro, el 7. La recaudación ha ascendido a 1.816.574 euros.\nDe Segunda Categoría (cinco aciertos más el complementario) existe un boleto acertante que ha sido validado en la Administración de Lotería número 6 de Castelldefels (Barcelona), situada en avenida Constitución número 212.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "The Objective",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Bruselas condena la incursión de un presunto misil ruso en Finlandia: «Es inaceptable»",
+   "enlace": "https://theobjective.com/internacional/2026-12-25/bruselas-condena-misil-ruso-finlandia-inaceptable/",
+   "publicada": "2026-12-25T22:14+00:00",
+   "vista": "2026-12-25T22:27+00:00",
+   "resumen": "La presidenta de la Comisión Europea, Ursula von der Leyen, ha condenado sin paliativos la incursión del presunto misil de crucero ruso sobre espacio aéreo finlandés […]",
+   "texto": "La presidenta de la Comisión Europea , Ursula von der Leyen , ha condenado sin paliativos la incursión del presunto misil de crucero ruso sobre espacio aéreo finlandés el pasado 23 de diciembre , tal y como ha sido descrita este viernes por el Gobierno finlandés en su presentación de su evaluación del incidente. «El día de Navidad recibimos la preocupante confirmación de una nueva violación del espacio aéreo europeo . Esta vez, por un misil cargado de explosivos , muy probablemente procedente de Rusia , que sobrevolaba territorio finlandés . Estas acciones tan temerarias son completamente inaceptables », ha protestado la presidenta de la Comisión Europea . El presidente finlandés, Alexander Stubb , ha informado este viernes que el objeto se trató, «muy posiblemente» del «lanzamiento de un misil de crucero ruso Kh-101 desde una aeronave», derribado posteriormente por las Fuerzas Aéreas del país en una respuesta « rápida y decisiva », ha celebrado Von der Leyen . Finlandia convoca al embajador ruso tras la incursión de un posible misil crucero Kh-101 THE OBJECTIVE «Estas provocaciones solo refuerzan la unidad europea y fortalecen nuestra determinación de ayudar a Ucrania a prevalecer», ha añadido Von der Leyen después de que tanto su jefa diplomática, Kaja Kallas , como el presidente del Consejo Europeo , António Costa , se expresaran en términos muy parecidos. Para la alta representante de la Unión Europea en Política Exterior y Seguridad Común , lo ocurrido el 23 de diciembre es «la última de una serie cada vez mayor de provocaciones imprudentes por parte de Moscú », y prueba irrebatible de la necesidad de defender las fronteras orientales de la Unión Europea . La Fuerza Aérea de Finlandia derriba un dron ruso tras una incursión de su espacio aéreo THE OBJECTIVE «Cualquier amenaza a la seguridad de Finlandia nos concierne a todos y Helsinki puede contar con nuestro pleno apoyo », ha añadido. Para Costa , este « peligroso incidente es un claro recordatorio de que la vigilancia , la preparación y la estrecha cooperación entre los socios europeos siguen siendo esenciales, incluso para seguir fortaleciendo la defensa del flanco oriental de Europa ». «Si bien la guerra de agresión de Rusia contra Ucrania continúa afectando la seguridad europea , nuestro apoyo a Ucrania sigue siendo firme. Seguiremos apoyando a Ucrania mientras sea necesario», ha concluido.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "The Objective",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Trump felicita la Navidad a los estadounidenses con críticas a los demócratas e inmigrantes",
+   "enlace": "https://theobjective.com/internacional/2026-12-25/trump-felicita-navidad-criticas-democratas-inmigrantes/",
+   "publicada": "2026-12-25T21:41+00:00",
+   "vista": "2026-12-25T22:27+00:00",
+   "resumen": "El presidente de Estados Unidos, Donald Trump, felicitó este viernes a los estadounidenses, con algunas excepciones, con motivo de la Navidad, y criticó a estados demócratas […]",
+   "texto": "El presidente de Estados Unidos , Donald Trump , felicitó este viernes a los estadounidenses, con algunas excepciones, con motivo de la Navidad , y criticó a estados demócratas por el nivel de « delincuencia » en sus calles y por los « inmigrantes ilegales fuera de control ». El mandatario publicó un mensaje, como suele hacer, en su red social, Truth Social , para desear feliz Navidad , excepto a aquellos que « roban, asesinan y matan a inocentes sin ninguna razón» a menos que «sus cerebros están revueltos, confundidos y enfermos ». Trump , que pasa estas fiestas decembrinas en su mansión privada de Mar-a-Lago ( Florida ) y que disfrutó la mañana jugando al golf, aseguró que EE.UU. tiene las mejores estadísticas de criminalidad de su historia, en particular en homicidios , que, aseguró, está en su nivel más bajo desde 1900 , por lo que se atribuyó el crédito. Trump exige al Senado aprobar sus jueces antes de que los demócratas tomen el control THE OBJECTIVE El republicano aseguró que puede «resolver fácil, rápida y eficazmente , en cuestión de semanas o meses», los problemas que asegura enfrentan esos estados, como asegura que hizo en las ciudades de Washington , Memphis ( Tennessee ) y Luisiana ( Nueva Orleans ). Trump , cuyo Gobierno lleva a cabo una agresiva campaña de detenciones y deportaciones de inmigrantes, continuó con su ataque a esta comunidad asegurando que los estadounidenses exigen que los « enfermos » y « bárbaros » sean expulsados y que no tiene otra opción. Trump presume de una tasa récord de expulsiones y detenciones de inmigrantes THE OBJECTIVE Atribuyó además la derrota de los republicanos en las elecciones legislativas del 3 de noviembre a que su nombre no estaba en la papeleta. De lo contrario « habríamos ganado », insistió. Trump aseguró a los estadounidenses que es un honor ser su presidente en un momento « sin precedentes » en la historia del país: « Estados Unidos vuelve a ser grande, pero estamos en un territorio excepcional , y pronto será aún más grande que nunca. ¡FELIZ NAVIDAD! », escribió.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "SIC Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "PM destaca \"alma portuguesa\" e rejeita medidas populistas que podem pôr em risco o país na mensagem de Natal",
+   "enlace": "https://sicnoticias.pt/especiais/governo/2026-12-25-pm-destaca-alma-portuguesa-e-rejeita-medidas-populistas-que-podem-por-em-risco-o-pais-na-mensagem-de-natal-2d31ef38",
+   "publicada": "2026-12-25T21:37+00:00",
+   "vista": "2026-12-25T22:27+00:00",
+   "resumen": "Na terceira mensagem de Natal enquanto primeiro-ministro, Luís Montenegro recuperou a ideia de uma mentalidade vencedora, desta vez inspirada na \"alma portuguesa\" de Fernando Pessoa. Entre o balanço dos resultados do Governo e as dificuldades que persistem no país, garantiu que não vai recorrer a medidas populistas nem prometer soluções irrealistas.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: HTTP Forbidden for url: https://sicnoticias.pt/especiais/governo/2026-12-25-pm-destaca-alma-portuguesa-e-rejeita-medidas-populistas-"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "PSD e CDS-PP elogiam mensagem com \"os pés assentes no chão\" de Montenegro no Natal",
+   "enlace": "https://cnnportugal.iol.pt/governo/montenegro/psd-e-cds-pp-elogiam-mensagem-com-os-pes-assentes-no-chao-de-montenegro-no-natal/20261225/6b2eecd00cf22114c912c579",
+   "publicada": "2026-12-25T22:22+00:00",
+   "vista": "2026-12-25T22:27+00:00",
+   "resumen": "Partidos exaltaram as palavras do primeiro-ministro esta sexta-feira",
+   "texto": "Partidos exaltaram as palavras do primeiro-ministro esta sexta-feira\nO vice-presidente do PSD Alexandre Poço afirmou esta sexta-feira que a mensagem de Natal de Luís Montenegro revelou um primeiro-ministro com \"os pés assentes no chão\" e ligado à realidade dos portugueses.\n\"É um primeiro-ministro com os pés bem assentes no chão, ligado à realidade concreta de cada português e com a noção clara daquilo que tem de fazer para conseguir dar a todos os portugueses uma oportunidade de terem melhores condições de vida\", disse Alexandre Poço.\nO vice-presidente social-democrata reagia desta forma à mensagem de Natal do primeiro-ministro Luís Montenegro, emitida esta sexta-feira à noite pela televisão, na sede nacional do partido em Lisboa.\nPara Alexandre Poço, Luís Montenegro mostrou-se \"ligado aos portugueses e ciente das dificuldades pelas quais muitos passam\" e dos quais afirmou \"não se esquecer\".\n\"Desses mesmo que em tantos momentos necessitam do apoio da comunidade, do apoio das políticas publicas\", sublinhou, acrescentando que \"com consciência social forte, com empatia e com sensibilidade\" o primeiro-ministro mostrou \"um traço característico da sua governação, do seu pensamento e da sua ação\".\n\"É um primeiro-ministro com esperança, com ambição, que sabe o que tem vindo a fazer para transformar o país\", disse.\nCDS-PP destaca mensagem de Natal \"cautelosa, humilde e responsável\" de Montenegro\nO CDS-PP, parceiro do PSD no Governo na Aliança Democrática (AD), destacou a mensagem de Natal \"cautelosa, humilde e responsável\" de Luís Montenegro, frisando que as reformas têm, ao mesmo tempo, de acontecer com \"esperança\".\n\"É uma intervenção cautelosa, é uma intervenção humilde até, é uma intervenção responsável, há dificuldades que não podem ser esquecidas, o custo de vida, o custo do combustível, mas ao mesmo tempo também temos que levar o país para a frente, tem que haver esperança, tem que haver alegria, tem que haver reformismo\", disse aos jornalistas o porta-voz do CDS-PP Durval Tiago Ferreira.\nFalando na sede concelhia de Vila Nova de Gaia (distrito do Porto), o porta-voz centrista disse que o Governo da AD tem a \"obrigação de resolver os problemas das pessoas\", mas dentro \"cabimento orçamental, as necessidades financeiras e estes constrangimentos\".\n\"Julgo que foi uma mensagem positiva e que, de facto, deve levar Portugal para a frente\", frisou.\nQuestionado se o Governo está demasiado preocupado com as contas públicas, Durval Tiago Ferreira disse que o executivo teve \"sempre\" essa preocupação.\n\"A AD sempre teve, na governação, uma atitude positiva, construtiva, reformista, mas nunca esquecendo, naturalmente, a questão da contabilidade pública, que é fundamental até para a credibilidade internacional do país\", frisou.\nPara Durval Tiago Ferreira, o primeiro-ministro realçou \"bem\" que nos anos que a AD tem de Governo levou \"para a frente uma série de reformas importantes na área da Saúde, na área da Educação, e por exemplo na Defesa, em que o CDS tutela a pasta\", com o ministro Nuno Melo, presidente do partido.\n\"Ao mesmo tempo, procurar sempre que estas reformas tenham o devido enquadramento orçamental e que não levem outra vez o país para situações de bancarrota, ou de dificuldades financeiras, que depois podem onerar o orçamento, e tornar outra vez o país ingovernável\", avisou.\nPara o porta-voz do CDS-PP, \"foram dois anos e meio de muito trabalho, de muitas reformas que, muitas vezes, não têm grande visibilidade, mas que depois vão chegando às pessoas\".\n\"Mas sempre conscientes que é preciso, de facto, ir até onde podemos, com as limitações orçamentais que são naturais nestes casos\", apontou.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Morreu José Manuel Lopes Cordeiro, historiador e investigador",
+   "enlace": "https://cnnportugal.iol.pt/morte/historiador/morreu-jose-manuel-lopes-cordeiro-historiador-e-investigador/20261225/6b2ee7940cf2c0fc744bb079",
+   "publicada": "2026-12-25T22:00+00:00",
+   "vista": "2026-12-25T22:27+00:00",
+   "resumen": "Antigo diretor do Museu da Ci&#xea;ncia e Ind&#xfa;stria do Porto tinha 73 anos",
+   "texto": "Antigo diretor do Museu da Ciência e Indústria do Porto tinha 73 anos\nO historiador, investigador e professor aposentado José Manuel Lopes Cordeiro, antigo diretor do Museu da Ciência e Indústria do Porto, morreu na quinta-feira, aos 73 anos, anunciou hoje a família.\nAs cerimónias fúnebres do especialista em património industrial realizam-se no sábado, a partir das 09:15, no Tanatório de Braga, de onde o cortejo fúnebre seguirá, às 15:00, para o Cemitério do Prado do Repouso, no Porto, onde será sepultado, indicou a mesma fonte num comunicado enviado à Lusa.\nNatural do Porto, José Manuel Lopes Cordeiro dedicou a sua carreira à investigação e ao ensino da História Contemporânea, tendo-se destacado também como um dos pioneiros da arqueologia industrial e da museologia técnica em Portugal, áreas em que desenvolveu trabalho científico e institucional.\nLicenciado em História, doutorou-se em História Contemporânea pela Universidade do Minho, em 2006, com uma dissertação sobre a indústria portuense no século XIX.\nFoi nesta universidade, no Instituto de Ciências Sociais, que iniciou a carreira docente, em 1988, tendo sido professor auxiliar a partir de 2006, até à aposentação.\nManteve uma intensa atividade como investigador integrado do Centro Interdisciplinar de Ciências Sociais da Universidade do Minho (CICS.NOVA.UMinho) e investigador colaborador do Instituto de História Contemporânea (IHC).\nAutor de mais de uma dezena de livros e de dezenas de artigos científicos e capítulos em obras coletivas, José Manuel Lopes Cordeiro desenvolveu também trabalho de divulgação histórica através da organização e comissariado de várias exposições.\nEntre os projetos mais relevantes conta-se a exposição \"1820. Revolução Liberal do Porto\", que comissariou, dando também origem a um livro homónimo, distinguido com três prémios: o de melhor livro de História Contemporânea Portuguesa publicado em 2020, atribuído pelo blogue Almanaque Republicano, o Prémio Grémio Literário 2020 e o Prémio Lusitania, da Academia Portuguesa da História.\nAnteriormente, em 2005, recebera, juntamente com Paulo Jorge de Sousa Cruz, o Thomas Fitch Rowland Prize, atribuído pela American Society of Civil Engineers.\nA par da investigação historiográfica e da docência, José Manuel Lopes Cordeiro teve um papel pioneiro na valorização e institucionalização do património industrial português, tendo fundado o Museu da Indústria Têxtil da Bacia do Ave, em Vila Nova de Famalicão, onde exercia as funções de diretor científico, e participado na génese do Museu da Ciência e Indústria do Porto, instituição que também dirigiu.\nPresidiu à Associação Portuguesa para o Património Industrial (APPI), fundou e dirigiu a revista científica \"Arqueologia Industrial\" e integrou a direção do The International Committee for the Conservation of the Industrial Heritage (TICCIH), organismo consultor da UNESCO e do Conselho Internacional de Monumentos e Sítios (ICOMOS) para o património industrial.\nFoi ainda perito do Conselho da Europa na avaliação de projetos de turismo cultural e responsável nacional pelo projeto \"As Rotas do Têxtil\", dedicado à valorização do património associado à indústria têxtil.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Tentei reconstruir os meus sonhos com IA. Acabou por ficar estranho",
+   "enlace": "https://cnnportugal.iol.pt/ia-generativa/video-de-ia/tentei-reconstruir-os-meus-sonhos-com-ia-acabou-por-ficar-estranho/20261225/6b1bece30cf294b9345ed8de",
+   "publicada": "2026-12-25T22:00+00:00",
+   "vista": "2026-12-25T22:27+00:00",
+   "resumen": "Desde detalhes e di&#xe1;logos n&#xe3;o presentes no relato original, at&#xe9; mudan&#xe7;as na apar&#xea;ncia do avatar do autor e da imagem do sonho, a tentatica culminou num v&#xed;deo de 36 segundos sobre uma reuni&#xe3;o num escrit&#xf3;rio e um coelho &#x201c;autoconsciente&#x201d;",
+   "texto": "Desde detalhes e diálogos não presentes no relato original, até mudanças na aparência do avatar do autor e da imagem do sonho, a tentatica culminou num vídeo de 36 segundos sobre uma reunião num escritório e um coelho “autoconsciente”\nNinguém quer ouvir falar do teu sonho. Por mais vívidas ou profundas que as imagens e os sentimentos possam ter parecido quando a tua cabeça estava no travesseiro, se tentares contar às pessoas sobre eles, a maioria ficará entediada e confusa. O único lugar onde tudo fazia sentido era dentro da tua cabeça e a tua própria memória disso já está a ficar nebulosa.\nE se, em vez disso, pudesses mostrar o teu sonho a outra pessoa? Ou revê-lo tu mesmo? Pessoas sérias têm vindo a trabalhar para atingir este objetivo há décadas. Neurocientistas em Austin, Quioto e Amesterdão têm vindo a fazer exames ao cérebro nas fases REM para \"gravar\" sonhos e transformá-los em imagens em movimento (rudimentares).\nMas parece que ainda há uma longa espera até que os exames cerebrais permitam que vejas em segunda mão os dramas ou comédias produzidos pela tua mente inconsciente.\nAlgumas pessoas, como eu, são demasiado impacientes para isso. Ansioso por guardar os meus próprios sonhos, comecei a manter um diário de sonhos quando tinha 14 anos. Os resultados recolhidos estendem-se agora por milhares de entradas distribuídas por 24 volumes, registando pesadelos aterradores, sonhos reconfortantes e alguns que me fizeram rir até acordar.\nAinda assim, são apenas palavras numa página. Ansiava por algo mais parecido com o que acontece no filme de Wim Wenders de 1991, \"Até ao Fim do Mundo\", no qual as personagens levam uma câmara de vídeo que grava diretamente a partir do cérebro e a utilizam como uma espécie de videogravador de sonhos. O filme de Wenders parte do princípio de que, com essa capacidade, as pessoas ficariam viciadas em assistir ao seu próprio teatro interior.\n\"Estás agora a olhar para a alma humana, a cantar para si própria\", diz o inventor da câmara dos sonhos do filme, interpretado por Max von Sydow. \"Para o seu próprio Deus!\".\nHoje, se sentir a necessidade de procurar a divindade no seu próprio umbigo - ou, pelo menos, uma simulação do divino -, pode recorrer à IA generativa para obter ajuda. Os chatbots oferecem o que parecem ser conselhos ou insights sobre os mistérios que há muito atormentam a humanidade. E os vídeos gerados por IA estão a melhorar a cada minuto, transformando prompts escritos em minifilmes.\nEntão, o que aconteceria se eu transformasse a transcrição do meu próprio sonho num prompt de IA?\nSonhos recorrentes\nHá muito que os artistas exploram os seus próprios sonhos para criar arte. Os relógios de bolso a derreter na pintura de Salvador Dalí de 1931, \"A Persistência da Memória\", foram inspirados por um sonho; o realismo mágico de \"Sonhos de Akira Kurosawa\", de 1990, baseou-se em oito dos sonhos recorrentes do próprio cineasta.\nMas o meu objetivo não era transformar os meus próprios sonhos em arte. Apenas queria revê-los e mostrá-los aos outros. Se pudesse rever os meus sonhos, talvez compreendesse o seu propósito e significado a um nível que a simples descrição escrita não consegue captar.\nExistem várias hipóteses, e não há consenso, sobre as razões pelas quais sonhamos. A teoria de Sigmund Freud era que os sonhos revelam desejos subconscientes. O seu protegido, Carl Jung, defendia que os nossos sonhos são povoados por um universo cinematográfico de arquétipos míticos no inconsciente coletivo. As noções científicas modernas teorizam que os nossos sonhos ajudam a catalogar os nossos estímulos quando estamos acordados, ou nos permitem ensaiar com segurança cenários para acontecimentos da vida real.\nOu talvez sejam feitos do pó mágico da imaginação pura e sejam simplesmente filmes de um mundo bizarro criados pela mente, realizados por si, para si.\nNão tenho a certeza de qual destas teorias se encaixa no meu sonho sobre o coelho autoconsciente.\nO meu sonho com o coelho fez-me acordar a rir e, por isso, acordei a minha mulher, a quem tive de o explicar. De manhã, com a memória ainda fresca, anotei-o. Vinte anos depois, ainda consigo visualizá-lo, o que o tornou um candidato ideal para tentar evocá-lo novamente, através da IA generativa.\nO projeto do sonho\nPara transformar a entrada do meu diário de sonhos num vídeo de IA, primeiro tive de a converter em prompts de vídeo. Essa foi uma tarefa à parte para a IA.\n\"Quero transformar isto num vídeo de 60 segundos com aspeto realista, escreve-me um conjunto de prompts para várias cenas\", digitei no ChatGPT, seguido do texto do diário: \"Enquanto trabalhava no The New York Times, numa reunião da secção ‘Escapes’ liderada pelo seu editor…\"\nEssa foi uma reunião semanal real e mundana a que eu tinha assistido na altura. O que escrevi a seguir, porém, relatava que eu olhei pela janela e vi um coelho vestido com roupa à medida, sentado num poste de vedação. Tentei chamar a atenção das outras pessoas para isso, mas chamei-lhe \"esquilo gordo\", ao que o próprio coelho se manifestou e se opôs.\nUm chatbot, concebido para ser agradável ao consumidor, não se queixa quando lhe falam de um sonho. \"Sem dúvida\", respondeu o ChatGPT. Continuou dizendo que trataria a situação como uma \"cena cinematográfica impassível num local de trabalho que revela gradualmente o absurdo - coelhos fotorrealistas, detalhes naturais da redação do New York Times e nenhum comportamento caricatural até os coelhos falarem\".\nPara meu ligeiro desânimo, o ChatGPT também inseriu detalhes no texto da solicitação que nunca tinham aparecido no meu resumo do sonho, como o facto de ser um \"dia fresco de outono\" ou de o coelho ter uma \"postura ligeiramente invulgar\", acrescentando um pouco de alucinação da IA ao trabalho das minhas próprias ondas cerebrais durante o sono.\nPara a fase seguinte, mudei para o Gemini, que inclui a geração de vídeo no seu conjunto de funções. Quando introduzi as cenas do guião do ChatGPT, o Gemini respondeu que o guião tinha um \"timing cómico brilhante e impassível\" e perguntou se eu queria aperfeiçoar um pouco mais as instruções ou simplesmente começar a fazer o vídeo.\nOptei por refinar as instruções e o Gemini acrescentou ainda mais detalhes espontâneos. Agora, o coelho deveria estar a usar \"calças escuras e um blazer miniatura na cor carvão\", e a sua roupa estava \"ligeiramente amarrotada e desgastada\", detalhes que não constavam no meu próprio relato do sonho.\nPor mais curto que fosse o sonho, o Gemini sugeriu que o dividisse em pequenas cenas para evitar que \"a ação ficasse apressada ou distorcida\" caso o sistema tentasse lidar com um arco narrativo de 60 segundos, incluindo diálogo e ângulos de câmara, tudo de uma só vez.\nDepois de editar a versão do Gemini das instruções do ChatGPT, baseadas na entrada original do diário de sonhos, fiquei com seis cenas. Cada uma era um único parágrafo com menos de 100 palavras, pronto para ser transformado em vídeo. Mas que outras liberdades tomaria o sistema com o meu sonho?\nO tecelão de sonhos\nA primeira cena de vídeo foi uma revelação, ainda que um pouco intrigante.\nVi o meu sonho a ganhar nitidez enquanto um editor, numa sala de reuniões, proferia o que o Gemini calculou que um editor do New York Times diria numa reunião: \"Esta história tem de estar absolutamente irrefutável antes de a publicarmos. Verifiquem novamente todas as fontes, especialmente as anónimas\".\nNão tinha incluído nenhum diálogo do editor na minha descrição. Quando tive o sonho pela primeira vez, não era importante o suficiente para me lembrar.\nDepois, o ponto de vista passou para \"mim\". Tinha-me descrito simplesmente como tendo \"cabelo escuro, olhos escuros\". Por isso, no vídeo, parecia ser do sul da Ásia, muito longe da minha tez pálida irlandesa. Parabéns ao Gemini por não ter assumido que eu era branco (como eu, aparentemente, tinha assumido que aconteceria).\nPara a tentativa seguinte, carreguei uma fotografia minha (da época do sonho, antes de o meu cabelo começar a ficar grisalho) e expliquei ao Gemini que a fotografia era do jornalista do vídeo. O resultado na Versão 2 foi um avatar muito mais bonito de mim mesmo (o que talvez seja o quão bonito eu sou… nos meus sonhos).\nEnquanto me esforçava por definir esse pormenor, outros escapavam-me. Na Versão 2, o editor tornou-se subitamente britânico. Tentava novamente, explicando que o editor não era britânico. Isso corrigia-se, mas depois o meu avatar ficava diferente. Voltava a enviar a minha fotografia e outra coisa mudava. Era como um jogo de ‘Whac-A-Mole’ instantâneo.\nO Gemini era consistente em dar-me covinhas e uma camisa azul de botões, mas a minha etnia continuava a mudar, tal como a cor e o comprimento do meu cabelo. Tocava uma música indesejada, eu dizia \"sem música\" e, duas versões depois, ela voltava.\nO Gemini também deu ao coelho um sotaque britânico e, numa iteração perturbadora, dotou-o de pequenas pernas semelhantes às humanas.\nNoutra cena, interpretou literalmente o meu deslize de chamar ao coelho \"esquilo gordo\" e inventou completamente uma frase sobre ter \"um novo membro do conselho de administração\".\nUma cena falhada no processo de reconstrução do sonho.\nE assim que eu tinha percebido como funcionava o coelho, a minha própria personagem desviava-se do rumo. Uma versão clonou uma versão atraente e aparentemente do sul da Ásia de \"mim\", ambos a dizer a mesma frase, em conjunto.\nOutra cena deu um salto narrativo que me levou a ficar um pouco atrevido com um colega de trabalho. Escrevi na minha edição dessa cena que o meu avatar (agora aparentemente do leste asiático) não deveria \"invadir o espaço pessoal do seu colega de trabalho\".\nLidar com os erros também foi divertido, até certo ponto. O Gemini tinha-me colocado noutro tipo de estrutura onírica, onde também não havia limites da lógica.\nVinte e nove vídeos curtos depois, tinha seis cenas que pareciam ser o mais próximo que conseguiria chegar. Juntei-as no iMovie, fazendo alguns cortes rudimentares e ajustes de áudio. O vídeo final de 36 segundos demorou cerca de três horas a fazer, do ChatGPT ao iMovie, tendo a maior parte do tempo sido passada a mexer no Gemini.\nAnálise do sonho\nMas será este o meu sonho? Não. Assemelha-se ao meu sonho. É uma versão do meu sonho. Uma adaptação fiel do material original, mas não aquilo que eu vivi.\nNão me incomoda particularmente o facto de as três versões de mim mesmo no vídeo final serem todas diferentes umas das outras e de mim. Nos sonhos, as pessoas mudam de forma, por vezes até transformando-se noutra pessoa.\nMas incomoda-me que, para que o sonho faça sentido narrativo como vídeo, tenha de me mostrar a \"mim\". O ponto de vista no sonho propriamente dito era o meu, não a visão de um observador em terceira pessoa sobre mim.\nE essa visão original e subjetiva é difícil de recriar. Enquanto sonhava, há tantos anos, sabia que estava nos escritórios do The New York Times e quem era o editor que liderava a reunião. Para a minha reconstituição, tive de me contentar com uma sala de conferências genérica e um editor genérico da mesma etnia. \"Já chega\", repetia para mim mesmo, após várias tentativas com IA nas quais me concentrei em corrigir os erros mais evidentes.\nSe tivesse de atribuir uma percentagem, diria que o meu vídeo do sonho tem 50% de precisão. Os coelhos parecem-se muito com os do meu sonho. E eu sou cerca de metade tão bonito quanto o meu sósia da IA.\nMas também foi 50% divertido de fazer. A outra metade foi uma combinação de frustração e resolução de problemas. E o processo não me proporcionou novas perspetivas sobre o significado do sonho nem lançou luz sobre alguma parte oculta da minha mente.\nAinda assim, o vídeo é o mais próximo que consigo chegar de reviver o meu sonho e capta a essência do que aconteceu no meu subconsciente. Já o vi uma dúzia de vezes e não me farto de o ver. Continuo a achar o final engraçado.\nQuando mostrei o vídeo final à minha filha de 14 anos, a princípio, ela sorriu. Depois, franziu o sobrolho e perguntou-me se eu estava ciente do impacto que a IA estava a ter no ambiente. Eu estava ciente, respondi.\n\"Está bem, então não faças isto outra vez\", devolveu-me.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Livre e Bloco de Esquerda criticam mensagem de Natal de Montenegro: \"Discurso pequenino face a um país grande\"",
+   "enlace": "https://cnnportugal.iol.pt/montenegro/governo/livre-e-bloco-de-esquerda-criticam-mensagem-de-natal-de-montenegro-discurso-pequenino-face-a-um-pais-grande/20261225/6b2ee6ca0cf29f111c0f8190",
+   "publicada": "2026-12-25T21:57+00:00",
+   "vista": "2026-12-25T22:27+00:00",
+   "resumen": "Primeiro-ministro emitiu pronunciamento ao pa&#xed;s esta sexta-feira",
+   "texto": "Primeiro-ministro emitiu pronunciamento ao país esta sexta-feira\nO co-porta-voz do Livre Jorge Pinto classificou esta sexta-feira a mensagem de Natal do primeiro-ministro de \"muito curtinha\" e considerou que falou pouco sobre educação e saúde.\n\"Infelizmente, em relação àquilo que o senhor primeiro-ministro, enquanto chefe de governo, pode e deve fazer, pouco foi dito. Reparemos que áreas essenciais como saúde e educação foram referidas em conjunto em três segundos\", criticou o co-porta-voz do Livre.\nJorge Pinto, que reagia à mensagem de Natal na sede do Livre no Porto, afirmou continuar sem perceber \"que estratégia é que há para salvar e reforçar o Serviço Nacional de Saúde (SNS)\" nem \"que estratégia é que há para fazer com que os milhares de alunos que ainda não têm professores a algumas disciplinas passem a ter\".\n\"E depois, sobre a habitação - um outro problema muito urgente no nosso país -, aquilo que foi dito foi, no fundo, as medidas que o Governo já colocou em prática\", continuou, afirmando tratar-se de medidas que serviram para encarecer as casas e as rendas.\nPara o também deputado do Livre, esta foi uma \"mensagem muito curtinha em relação àquilo que deveria ser uma mensagem de anúncio para um ano que agora se aproxima\", e teceu críticas ao Orçamento do Estado para 2027 que \"não vai servir para dar resposta sequer aos próprios problemas que o primeiro-ministro, neste vídeo, enuncia\".\nJorge Pinto considerou, contudo, que Luís Montenegro parece ter \"finalmente percebido que as coisas não estão bem para os portugueses.\", seja por razões internacionais, seja também a nível interno \"com os preços insustentáveis do cabaz alimentar, do cabaz básico e dos combustíveis\".\nBloco de Esquerda também critica primeiro-ministro\nO coordenador nacional do BE, José Manuel Pureza, considerou que, na mensagem de Natal, o primeiro-ministro fez um \"discurso pequenino face a um país grande\", devolvendo-lhe a acusação de \"vender ilusões\".\n\"Luís Montenegro identificou o caos do Estado, uma subida vertiginosa do custo de vida, os impactos da guerra, identificou uma crise profundíssima na habitação e, portanto, a primeira coisa que vale a pena dizer é que se Luís Montenegro por acaso encontrar o primeiro-ministro, vale a pena dizer-lhe que tem que atuar porque as coisas estão mal\", ironizou José Manuel Pureza, em declarações à agência Lusa.\nO bloquista reagia à mensagem de Natal do primeiro-ministro, na qual Luís Montenegro defendeu que o Governo está a reagir às dificuldades com \"respostas moderadas, previsíveis e realistas\", dizendo recusar \"vender ilusões\" com \"medidas populistas\" que podem afetar o equilíbrio das contas públicas e a imagem internacional do país.\nNa ótica do coordenador bloquista, \"este foi um discurso pequenino face a um país grande que se levantou este ano, que derrotou o pacote laboral, que se levantou pela habitação e que vai derrotar a lei de Montenegro e de Ventura sobre o aumento das rendas sem limite\", numa referência à revisão do Regime do Arrendamento Urbano, ainda em discussão na Assembleia da República.\nPureza salientou que o primeiro-ministro \"identificou uma crise muito grande no custo de vida, mas abriu uma guerra com o Parlamento\", recusando aplicar algumas normas do Orçamento do Estado para 2027, como o IVA Zero no cabaz alimentar, que será alvo de fiscalização por parte do Tribunal Constitucional, a pedido do Presidente da República.\n\"Montenegro identificou como grande problema a crise no preço dos combustíveis, mas, digamos, não fez rigorosamente nada para controlar os preços\", criticou, acrescentando que, na área da habitação, foi o primeiro-ministro que \"mandou bater nos manifestantes\".\nInterrogado sobre se o BE se sentiu visado na acusação de \"vender ilusões\" com \"medidas populistas\", José Manuel Pureza devolveu a crítica ao chefe do executivo.\n\"Vender ilusões é dizer que com a facilitação do aumento das rendas se vai resolver o problema da habitação. Vender ilusões é propor aos portugueses que despedimentos mais fáceis vão resolver o problema do emprego em Portugal. Vender ilusões é dizer mal da guerra e fazer tudo para que não haja qualquer travão à guerra, cedendo a Base das Lajes\", respondeu.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"O grande problema de Luís Montenegro é que o tempo vai passando e os resultados não aparecem\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/o-grande-problema-de-luis-montenegro-e-que-o-tempo-vai-passando-e-os-resultados-nao-aparecem/6b2edf8d0cf29f111c0f818e",
+   "publicada": "2026-12-25T21:41+00:00",
+   "vista": "2026-12-25T22:27+00:00",
+   "resumen": "&lt;p&gt;Anselmo Crespo, analista de pol&#xed;tica da CNN Portugal, comenta o discurso de Natal de Lu&#xed;s Montenegro.&amp;#xa0;&lt;/p&gt;",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"A ideia de que Montenegro não está a governar para algumas elites marcou o discurso\" de Natal",
+   "enlace": "https://cnnportugal.iol.pt/videos/a-ideia-de-que-montenegro-nao-esta-a-governar-para-algumas-elites-marcou-o-discurso-de-natal/6b2edf750cf2c0fc744bb076",
+   "publicada": "2026-12-25T21:25+00:00",
+   "vista": "2026-12-25T22:27+00:00",
+   "resumen": "&lt;p&gt;Anabela Neves, analista de pol&#xed;tica da CNN Portugal, comenta o pronunciamento de Natal de Lu&#xed;s Montenegro.&amp;#xa0;&lt;/p&gt;",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Boston Celtics arrasam Miami Heat com Neemias Queta em destaque",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3105045/boston-celtics-arrasam-miami-heat-com-neemias-queta-em-destaque#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-25T22:02+00:00",
+   "vista": "2026-12-25T22:27+00:00",
+   "resumen": "",
+   "texto": "Foi um feliz Natal para os Boston Celtics no TD Garden, num dia festivo para a liga de basquetebol norte-americana. Na receção aos Miami Heat, que até tem duas 'superestrelas' no seu plantel em Giannis Antetokounmpo e Bam Adebayo, mas nem isso foi suficiente para travar o ímpeto das 10 vitórias que os Celtics traziam na 'bagagem', na noite desta sexta-feira, com uma vitória por 131-85. A entrada a jogar em frente aos seus adeptos foi fundamental para começar a galgar no resultado, com um parcial no primeiro período a ser de 33-24, depois de Neemias Queta começar como titular nesta partida. A margem continuou a aumentar até ao intervalo, com o resultado na ida para os balneários a ser já um pouco humilhante, quando até se esperava um duelo equilibrado - já que era um embate entre primeiro e segundo classificado da Conferência Este -, com um 60-41 a pairar no TD Garden. Mas se todos esperavam uma reação da equipa de Miami, a verdade é que foi um fundo sem fim para a turma visitante, que não estava, de todo, a ter um Natal para recordar, com a entrada na segunda metade a ser arrasadora por parte dos Celtics, já que chegaram a ter uma margem de 43 pontos a certa altura, depois de os Heat só terem feito dois pontos em pouco menos de metade do terceiro período. O encontro terminou com mais uma vitória parcial no derradeiro período para a turma do poste português, mesmo já sem os principais protagonistas em campo, já que a margem era estrondosa e já estava o encontro resolvido. Exibição de luxo de Neemias Queta (e com mais um triplo) O português que representa a nação portuguesa na NBA esteve, mais uma vez, em grande nível, já que começou a carburar desde início e ficou muito perto de mais um duplo-duplo. Com um total de 28 minutos de utilização, Neemias Queta somou um total de 15 pontos, incluindo um lançamento triplo completado, falhando apenas um lançamento de campo. O poste luso ainda adicionou nove ressaltos à sua prestação, assim como três assistências e ainda três desarmes de lançamento, também conhecidos como abafos. As contas da NBA Feitas as contas, com este resultado, os Boston Celtics passaram a somar 23 vitórias ao cabo de 31 partidas, registo que os mantém na liderança da Conferência Este da NBA, imediatamente à frente dos Miami Heat, que foi o adversário desta noite, que contam com menos três triunfos, até ao momento. Já na Conferência Oeste do principal escalão do basquetebol norte-americano, o primeiro lugar vai pertencendo aos San Antonio Spurs, que levam 27 vitórias e seis derrotas, contra as 23 vitórias e sete derrotas dos segundos classificados, os Los Angeles Lakers, que contam, no entanto, com menos três duelos realizados - ainda que defrontem os Philadelphia 76ers a partir das 22h12 (horário de Portugal Continental). Neemias Queta brilha com 17 pontos e 16 ressaltos no triunfo dos Celtics O poste português Neemias Queta somou 17 pontos e 16 ressaltos no triunfo caseiro dos Boston Celtics sobre os Portland Trail Blazers, por 107-104, após prolongamento, na jornada de quarta-feira da NBA. Lusa | 11:01 - 24/12/2026",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Livre critica \"mensagem muito curtinha\" de Montenegro. \"Pouco foi dito\"",
+   "enlace": "https://www.noticiasaominuto.com/politica/3105043/livre-critica-mensagem-muito-curtinha-do-pm-com-pouco-sobre-educacao-e-saude#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-25T21:52+00:00",
+   "vista": "2026-12-25T22:27+00:00",
+   "resumen": "",
+   "texto": "O co-porta-voz do Livre Jorge Pinto classificou hoje a mensagem de Natal do primeiro-ministro de \"muito curtinha\" e cconsiderou que falou pouco sobre educação e saúde. \"Infelizmente, em relação àquilo que o senhor primeiro-ministro, enquanto chefe de governo, pode e deve fazer, pouco foi dito. Reparemos que áreas essenciais como saúde e educação foram referidas em conjunto em três segundos\", criticou o co-porta-voz do Livre. Jorge Pinto, que reagia à mensagem de Natal na sede do Livre no Porto, afirmou continuar sem perceber \"que estratégia é que há para salvar e reforçar o Serviço Nacional de Saúde (SNS)\" nem \"que estratégia é que há para fazer com que os milhares de alunos que ainda não têm professores a algumas disciplinas passem a ter\". \"E depois, sobre a habitação - um outro problema muito urgente no nosso país -, aquilo que foi dito foi, no fundo, as medidas que o Governo já colocou em prática\", continuou, afirmando tratar-se de medidas que serviram para encarecer as casas e as rendas. Para o também deputado do Livre, esta foi uma \"mensagem muito curtinha em relação àquilo que deveria ser uma mensagem de anúncio para um ano que agora se aproxima\", e teceu críticas ao Orçamento do Estado para 2027 que \"não vai servir para dar resposta sequer aos próprios problemas que o primeiro-ministro, neste vídeo, enuncia\". Jorge Pinto considerou, contudo, que Luís Montenegro parece ter \"finalmente percebido que as coisas não estão bem para os portugueses.\", seja por razões internacionais, seja também a nível interno \"com os preços insustentáveis do cabaz alimentar, do cabaz básico e dos combustíveis\". O primeiro-ministro defendeu hoje que o Governo está a reagir às dificuldades com \"respostas moderadas, previsíveis e realistas\", dizendo recusar \"vender ilusões\" com \"medidas populistas\" que podem afetar o equilíbrio das contas públicas e a imagem internacional do país. Na sua terceira mensagem de Natal enquanto chefe de executivos PSD/CDS-PP, Luís Montenegro voltou a referir-se à mentalidade vencedora a que aludiu no texto do ano passado, então associada ao futebolista Cristiano Ronaldo, mas este ano centrada \"na alma portuguesa\", evocando o poeta Fernando Pessoa, e no mote de que o caminho escolhido pelo Governo \"está a valer a pena\". O chefe do executivo considerou que foi \"com esta alma\" que o país reagiu às tempestades do início de 2026 e que o Governo está a responder à crise na habitação e ao aumento da inflação, recordando algumas das medidas adotadas, incluindo o mais recente suplemento extraordinário para os beneficiários do abono de família. \"Vamos prosseguir com confiança e com alma. Sabem que não sou de prometer tudo a todos. Não é o meu estilo, não é a minha forma de estar. Gosto de respostas realistas, previsíveis, moderadas, com sentido de responsabilidade, com os pés assentes na terra, mas olhar para o futuro\", afirmou. O primeiro-ministro assegurou que o seu Governo não irá adotar \"medidas que são populistas, muito atrativas em parte\", mas que podem pôr em risco as contas públicas e \"prejudicar a imagem internacional do país\". Montenegro enumerou os resultados económicos do país, as mudanças no setor da imigração, a \"segurança nas ruas\" ou os novos investimentos previstos em Portugal, como da Lego e da Lufthansa, para concluir que o caminho do seu executivo \"está mesmo a valer a pena\". [Notícia atualizada às 22h01] BE acusa Montenegro de fazer \"discurso pequenino face a um país grande\" O coordenador nacional do BE, José Manuel Pureza, considerou hoje que o primeiro-ministro fez um \"discurso pequenino face a um país grande\" na mensagem de Natal, devolvendo-lhe a acusação de \"vender ilusões\". Lusa | 21:47 - 25/12/2026",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Historiador e investigador José Manuel Lopes Cordeiro morre aos 73 anos",
+   "enlace": "https://www.noticiasaominuto.com/pais/3105042/historiador-e-investigador-jose-manuel-lopes-cordeiro-morre-aos-73-anos#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-25T21:50+00:00",
+   "vista": "2026-12-25T22:27+00:00",
+   "resumen": "",
+   "texto": "O historiador, investigador e professor aposentado José Manuel Lopes Cordeiro, antigo diretor do Museu da Ciência e Indústria do Porto, morreu na quinta-feira, aos 73 anos, anunciou hoje a família. As cerimónias fúnebres do especialista em património industrial realizam-se no sábado, a partir das 09:15, no Tanatório de Braga, de onde o cortejo fúnebre seguirá, às 15:00, para o Cemitério do Prado do Repouso, no Porto, onde será sepultado, indicou a mesma fonte num comunicado enviado à Lusa. Natural do Porto, José Manuel Lopes Cordeiro dedicou a sua carreira à investigação e ao ensino da História Contemporânea, tendo-se destacado também como um dos pioneiros da arqueologia industrial e da museologia técnica em Portugal, áreas em que desenvolveu trabalho científico e institucional. Licenciado em História, doutorou-se em História Contemporânea pela Universidade do Minho, em 2006, com uma dissertação sobre a indústria portuense no século XIX. Foi nesta universidade, no Instituto de Ciências Sociais, que iniciou a carreira docente, em 1988, tendo sido professor auxiliar a partir de 2006, até à aposentação. Manteve uma intensa atividade como investigador integrado do Centro Interdisciplinar de Ciências Sociais da Universidade do Minho (CICS.NOVA.UMinho) e investigador colaborador do Instituto de História Contemporânea (IHC). Autor de mais de uma dezena de livros e de dezenas de artigos científicos e capítulos em obras coletivas, José Manuel Lopes Cordeiro desenvolveu também trabalho de divulgação histórica através da organização e comissariado de várias exposições. Entre os projetos mais relevantes conta-se a exposição \"1820. Revolução Liberal do Porto\", que comissariou, dando também origem a um livro homónimo, distinguido com três prémios: o de melhor livro de História Contemporânea Portuguesa publicado em 2020, atribuído pelo blogue Almanaque Republicano, o Prémio Grémio Literário 2020 e o Prémio Lusitania, da Academia Portuguesa da História. Anteriormente, em 2005, recebera, juntamente com Paulo Jorge de Sousa Cruz, o Thomas Fitch Rowland Prize, atribuído pela American Society of Civil Engineers. A par da investigação historiográfica e da docência, José Manuel Lopes Cordeiro teve um papel pioneiro na valorização e institucionalização do património industrial português, tendo fundado o Museu da Indústria Têxtil da Bacia do Ave, em Vila Nova de Famalicão, onde exercia as funções de diretor científico, e participado na génese do Museu da Ciência e Indústria do Porto, instituição que também dirigiu. Presidiu à Associação Portuguesa para o Património Industrial (APPI), fundou e dirigiu a revista científica \"Arqueologia Industrial\" e integrou a direção do The International Committee for the Conservation of the Industrial Heritage (TICCIH), organismo consultor da UNESCO e do Conselho Internacional de Monumentos e Sítios (ICOMOS) para o património industrial. Foi ainda perito do Conselho da Europa na avaliação de projetos de turismo cultural e responsável nacional pelo projeto \"As Rotas do Têxtil\", dedicado à valorização do património associado à indústria têxtil. Leia Também: Mistério de 47 anos resolvido: Quadro furtado de Évora volta a casa",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "BE acusa Montenegro de fazer \"discurso pequenino face a um país grande\"",
+   "enlace": "https://www.noticiasaominuto.com/politica/3105041/be-acusa-montenegro-de-fazer-discurso-pequenino-face-a-um-pais-grande#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-25T21:47+00:00",
+   "vista": "2026-12-25T22:27+00:00",
+   "resumen": "",
+   "texto": "O coordenador nacional do BE, José Manuel Pureza, considerou hoje que, na mensagem de Natal, o primeiro-ministro fez um \"discurso pequenino face a um país grande\", devolvendo-lhe a acusação de \"vender ilusões\". \"Luís Montenegro identificou o caos do Estado, uma subida vertiginosa do custo de vida, os impactos da guerra, identificou uma crise profundíssima na habitação e, portanto, a primeira coisa que vale a pena dizer é que se Luís Montenegro por acaso encontrar o primeiro-ministro, vale a pena dizer-lhe que tem que atuar porque as coisas estão mal\", ironizou José Manuel Pureza, em declarações à agência Lusa. O bloquista reagia à mensagem de Natal do primeiro-ministro, na qual Luís Montenegro defendeu que o Governo está a reagir às dificuldades com \"respostas moderadas, previsíveis e realistas\", dizendo recusar \"vender ilusões\" com \"medidas populistas\" que podem afetar o equilíbrio das contas públicas e a imagem internacional do país. Na ótica do coordenador bloquista, \"este foi um discurso pequenino face a um país grande que se levantou este ano, que derrotou o pacote laboral, que se levantou pela habitação e que vai derrotar a lei de Montenegro e de Ventura sobre o aumento das rendas sem limite\", numa referência à revisão do Regime do Arrendamento Urbano, ainda em discussão na Assembleia da República. Pureza salientou que o primeiro-ministro \"identificou uma crise muito grande no custo de vida, mas abriu uma guerra com o Parlamento\", recusando aplicar algumas normas do Orçamento do Estado para 2027, como o IVA Zero no cabaz alimentar, que será alvo de fiscalização por parte do Tribunal Constitucional, a pedido do Presidente da República. \"Montenegro identificou como grande problema a crise no preço dos combustíveis, mas, digamos, não fez rigorosamente nada para controlar os preços\", criticou, acrescentando que, na área da habitação, foi o primeiro-ministro que \"mandou bater nos manifestantes\". Interrogado sobre se o BE se sentiu visado na acusação de \"vender ilusões\" com \"medidas populistas\", José Manuel Pureza devolveu a crítica ao chefe do executivo. \"Vender ilusões é dizer que com a facilitação do aumento das rendas se vai resolver o problema da habitação. Vender ilusões é propor aos portugueses que despedimentos mais fáceis vão resolver o problema do emprego em Portugal. Vender ilusões é dizer mal da guerra e fazer tudo para que não haja qualquer travão à guerra, cedendo a Base das Lajes\", respondeu. Na sua terceira mensagem de Natal enquanto chefe de executivos PSD/CDS-PP, Luís Montenegro voltou a referir-se à mentalidade vencedora a que aludiu no texto do ano passado, então associada ao futebolista Cristiano Ronaldo, mas este ano centrada \"na alma portuguesa\", evocando o poeta Fernando Pessoa, e no mote de que o caminho escolhido pelo Governo \"está a valer a pena\". Montenegro evoca \"alma portuguesa\" e insiste na \"mentalidade Ronaldo\" O primeiro-ministro, Luís Montenegro, voltou a apelar à \"mentalidade Cristiano Ronaldo\", ao mesmo tempo que evocou a \"alma portuguesa\", na sua mensagem de Natal ao país, esta sexta-feira. Notícias ao Minuto com Lusa | 21:06 - 25/12/2026",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Prenda de Natal do Euromilhões irá de trenó para o Reino Unido. E por cá?",
+   "enlace": "https://www.noticiasaominuto.com/pais/3105038/prenda-de-natal-do-euromilhoes-ira-de-treno-para-o-reino-unido-e-por-ca#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-25T21:38+00:00",
+   "vista": "2026-12-25T22:27+00:00",
+   "resumen": "",
+   "texto": "O Pai Natal agraciou um jogador do Euromilhões no Reino Unido com o primeiro prémio do sorteio desta sexta-feira, que correspondia a 53 milhões de euros. A par disso, quatro outros sortudos lá fora arrecadaram o segundo prémio, no valor de 189.424,68 euros. Um total de 14 pessoas, quatro delas com boletim registado em Portugal, alcançaram o terceiro prémio, equivalente a 12.649,04 euros. O jackpot regressa, assim, a 17 milhões euros. Recorde-se que a combinação vencedora era composta pelos números 7-16-27-39-41 e pelas estrelas 1 e 3 . Nota: A divulgação destes resultados não dispensa a consulta na página oficial dos Jogos da Santa Casa da Misericórdia. Pai Natal recheou-lhe a carteira? A chave do Euromilhões desta 6.ª-feira A chave do sorteio do Euromilhões desta sexta-feira, dia 25 de dezembro, já foi revelada. Foi desta que o Pai Natal lhe recheou a carteira? Confira abaixo se se tornou excêntrico. Notícias ao Minuto | 20:23 - 25/12/2026",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Trégua de Natal entre Rússia e Ucrânia chega ao fim após 48 horas",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3105039/tregua-de-natal-entre-russia-e-ucrania-chega-ao-fim-apos-48-horas#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-25T21:27+00:00",
+   "vista": "2026-12-25T22:27+00:00",
+   "resumen": "",
+   "texto": "A trégua de 48 horas por ocasião do Natal entre Rússia e Ucrânia chegou ao fim hoje à noite, tendo levado a uma diminuição significativa das hostilidades, apesar de violações relatadas pelos dois lados do conflito. Esta trégua, alcançada após mediação dos Estados Unidos, entrou em vigor na quarta-feira à noite e terminou hoje às 21:01 (hora de Lisboa), de acordo com os termos acordados pelas duas partes. Estão previstas mais duas breves pausas nos combates para o Ano Novo e para o Natal ortodoxo, celebrado a 07 de janeiro. A ofensiva militar russa no território ucraniano, lançada a 24 de fevereiro de 2022, mergulhou a Europa naquela que é considerada a crise de segurança mais grave desde a Segunda Guerra Mundial (1939-1945). A ofensiva russa no leste da Ucrânia tem vindo a abrandar significativamente há vários meses, tendo as forças de Kyiv conseguido mesmo recuperar terreno em alguns setores. No entanto, os bombardeamentos russos são quase diários na Ucrânia, longe da linha da frente, visando nomeadamente infraestruturas civis, em particular na capital, Kyiv. O exército ucraniano também intensificou este ano os seus ataques de longo alcance contra a Rússia. Trump diz esperar que Kyiv e Moscovo \"cumpram integralmente\" a trégua O Presidente Donald Trump afirmou esperar que Ucrânia e Rússia \"cumpram integralmente\" a trégua de Natal, que entrou em vigor na noite de quarta-feira. O acordo, alcançado com mediação norte-americana, prevê duas tréguas adicionais de 48 horas, uma para o Ano Novo e outra para o Natal Ortodoxo, num esforço para consolidar a paz após quase cinco anos de guerra. Lusa | 00:12 - 24/12/2026",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Crise na habitação e elevado custo de vida marcam reações à mensagem de Natal de Montenegro",
+   "enlace": "https://rr.pt/noticia/politica/2026/12/25/crise-na-habitacao-e-elevado-custo-de-vida-marcam-reacoes-a-mensagem-de-natal-de-montenegro/498906/?utm_medium=rss",
+   "publicada": "2026-12-25T22:12+00:00",
+   "vista": "2026-12-25T22:27+00:00",
+   "resumen": "\"Fala como não vivesse a realidade da esmagadora maioria dos portugueses\", critica Eurico Brilhante Dias. ​Já o vice-presidente do PSD elogiou a postura e escolhas de Montenegro ao longo do ano como um \"primeiro-ministro com os pés bem assentes no chão\".",
+   "texto": "Política\nCrise na habitação e elevado custo de vida marcam reações da oposição à mensagem de Natal de Montenegro\n25 dez, 2026 - 22:12\n\"Fala como não vivesse a realidade da esmagadora maioria dos portugueses\", critica Eurico Brilhante Dias. Já o vice-presidente do PSD elogiou a postura e escolhas de Montenegro ao longo do ano como um \"primeiro-ministro com os pés bem assentes no chão\".\nMinutos depois do primeiro-ministro divulgar esta sexta-feira a mensagem de Natal deste ano, alguns partidos reagiram aos apelos de Luís Montenegro, que voltou a insistir numa \"mentalidade CR7\" para arriscar e \"decidir\".\nAté ao momento, representantes da oposição, como do Partido Socialista (PS), Bloco de Esquerda (BE), CDS-PP, Livre e PAN criticaram a \"mensagem muito curtinha\", pouco \"consciente\" da crise na habitação e do elevado custo de vida no país.\nJá o vice-presidente do PSD, Alexandre Poço, elogiou a postura e escolhas de Montenegro ao longo do ano como um \"primeiro-ministro com os pés bem assentes no chão\".\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\nEm conferência de imprensa, o líder parlamentar do PS, Eurico Brilhante Dias, criticou o discurso do chefe do Governo.\n\"É a terceira intervenção do senhor primeiro-ministro e, mais uma vez, fala como não vivesse a realidade da esmagadora maioria dos portugueses\", lamentou.\n[Em atualização]\nexplicador\nSeguro promulga Orçamento, mas envia três normas para o Constitucional. E agora?\nO Orçamento do Estado para 2027 vai entrar em vigo(...)\n- Noticiário das 22h\n- 25 dez, 2026",
+   "texto_estado": "puede estar incompleto: texto provisional"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Trump ataca democratas e imigrantes na mensagem de Natal: \"Roubam, assassinam e matam\"",
+   "enlace": "https://rr.pt/noticia/mundo/2026/12/25/trump-ataca-democratas-e-imigrantes-na-mensagem-de-natal-roubam-assassinam-e-matam/498905/?utm_medium=rss",
+   "publicada": "2026-12-25T21:46+00:00",
+   "vista": "2026-12-25T22:27+00:00",
+   "resumen": "Trump garante que os EUA têm atualmente as melhores estatísticas de criminalidade da sua história, em particular em homicídios, que, segundo o próprio, estão no nível mais baixo desde 1900.",
+   "texto": "Estados Unidos\nTrump ataca democratas e imigrantes na mensagem de Natal: \"Roubam, assassinam e matam\"\n25 dez, 2026 - 21:46 • Lusa\nTrump garante que os EUA têm atualmente as melhores estatísticas de criminalidade da sua história, em particular em homicídios, que, segundo o próprio, estão no nível mais baixo desde 1900.\nO Presidente dos Estados Unidos da América (EUA), Donald Trump, felicitou esta sexta-feira, com exceções, os norte-americanos, numa mensagem de Natal na qual criticou os estados democratas pelo nível de \"criminalidade\" nas ruas e pelos \"imigrantes ilegais fora de controlo\".\nTrump publicou uma mensagem, como costuma fazer na sua rede social Truth Social, para desejar Feliz Natal, exceto àqueles que \"roubam, assassinam e matam inocentes sem qualquer razão\", a menos que os \"seus cérebros estejam confusos e doentes\".\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\nAtribuindo a si próprio o mérito, Trump garantiu que os EUA têm atualmente as melhores estatísticas de criminalidade da sua história, em particular em homicídios, que, segundo o próprio, estão no nível mais baixo desde 1900.\nNessa linha, garantiu que pode \"resolver fácil, rápida e eficazmente, em questão de semanas ou meses\", os problemas que considerou que alguns estados enfrentam, como afirma ter feito nas cidades de Washington, Memphis (Tennessee) e Louisiana (Nova Orleães).\nTrump, cujo Governo leva a cabo uma agressiva campanha de detenções e deportações de imigrantes, continuou com o ataque a esta comunidade, assegurando que os norte-americanos exigem que os \"doentes\" e \"bárbaros\" sejam expulsos e que estes não terão outra opção.\nAtribuiu ainda a derrota dos republicanos nas eleições legislativas intercalares de 3 de novembro ao facto de o seu nome não ter estado no boletim de voto.\nCaso contrário, \"teríamos ganhado\", insistiu.\nTrump afirmou que é uma honra ser Presidente dos norte-americanos, num momento \"sem precedentes\" na história do país.\n\"Os Estados Unidos voltam a ser grandes, estamos num território excecional, e em breve será ainda maior do que nunca. FELIZ NATAL!\", escreveu.\n- Noticiário das 22h\n- 25 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Concierto de Navidad en el puerto de Santa Cruz de Tenerife",
+   "enlace": "https://www.eldia.es/videos/cultura/2026/12/25/concierto-navidad-puerto-santa-cruz-137832278.html",
+   "publicada": "2026-12-25T22:23+00:00",
+   "vista": "2026-12-25T22:27+00:00",
+   "resumen": "Concierto de Navidad en el puerto de Santa Cruz de Tenerife.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Concierto de Navidad en el puerto de Santa Cruz de Tenerife",
+   "enlace": "https://www.eldia.es/fotos/cultura/2026/12/25/concierto-navidad-puerto-santa-cruz-137832249.html",
+   "publicada": "2026-12-25T22:17+00:00",
+   "vista": "2026-12-25T22:27+00:00",
+   "resumen": "Concierto de Navidad en el puerto de Santa Cruz de Tenerife.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El cine pone banda sonora a la Navidad en el puerto de Santa Cruz de Tenerife",
+   "enlace": "https://www.eldia.es/canarias/2026/12/25/cine-pone-banda-sonora-navidad-137832112.html",
+   "publicada": "2026-12-25T21:43+00:00",
+   "vista": "2026-12-25T22:27+00:00",
+   "resumen": "El puerto de Santa Cruz volvió a convertirse en escenario de uno de los encuentros musicales más reconocibles de la Navidad canaria. La XXXII edición del Concierto de Navidad de Puertos de Tenerife llevó la música al aire libre, junto al mar, con una propuesta que encontró en el cine su hilo conductor. Fue una invitación a recorrer algunas de las melodías que han acompañado a varias generaciones de espectadores y que, convertidas ya en parte de la memoria colectiva, adquirieron una nueva dimensión de la mano de la Sinfónica de Tenerife.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "La Parranda Lo Divino de Tegueste: el bombo que llama a las puertas de la Navidad",
+   "enlace": "https://www.eldia.es/tenerife/2026/12/25/parranda-divino-tegueste-bombo-llama-137712253.html",
+   "publicada": "2026-12-25T21:39+00:00",
+   "vista": "2026-12-25T22:27+00:00",
+   "resumen": "\"Va a nacer el redentor\" entona primero una voz. Después, al ritmo de timples, guitarras, laúdes y un bombo, otras 16 voces se unen al canto y hacen que la música se extienda por las calles de Tegueste. Tras las cortinas, algunos vecinos reconocen las primeras notas y se acercan a sus puertas, emocionados por volver a escuchar una melodía que forma parte de sus recuerdos. La Parranda Lo Divino recorre un año más las casas teguesteras para anunciar la llegada de la Navidad. Una tradición tinerfeña que no solo acompaña estas fechas, sino que también reúne a quienes la han escuchado desde pequeño",
    "texto": null,
    "texto_estado": "no_pedido (solo titulares)"
   }
