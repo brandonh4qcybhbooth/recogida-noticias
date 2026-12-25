@@ -3835,6 +3835,322 @@
     }
    },
    "noticias_nuevas": 86
+  },
+  {
+   "hora": "2026-12-25T12:22+00:00",
+   "por_fuente": {
+    "Politico Europe": 0,
+    "Europa Press": 0,
+    "RTP": 0,
+    "Diário de Notícias": 0,
+    "BBC": 0,
+    "Al Jazeera": 4,
+    "DW": 0,
+    "NPR": 1,
+    "Euronews": 1,
+    "France 24": 2,
+    "EUobserver": 0,
+    "RTVE": 2,
+    "elDiario.es": 3,
+    "20minutos": 10,
+    "El Confidencial": 0,
+    "The Objective": 3,
+    "SIC Notícias": 0,
+    "CNN Portugal": 3,
+    "Notícias ao Minuto": 8,
+    "Renascença": 1,
+    "Canarias Ahora": 4,
+    "RTVC": 1,
+    "Diario de Avisos": 2,
+    "Canarias7": 1,
+    "La Provincia": 4,
+    "El Día": 5,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "Politico Europe",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/feed/"
+    },
+    {
+     "fuente": "Europa Press",
+     "error": "HTTPError: 403 Client Error: Forbidden!!! for url: https://www.europapress.es/rss/rss.aspx"
+    },
+    {
+     "fuente": "RTP",
+     "error": "ValueError: no se encontraron noticias en la portada"
+    },
+    {
+     "fuente": "Diário de Notícias",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.dn.pt/"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 26,
+     "repetidas": 26,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T12:09+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 21,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T12:05+00:00"
+    },
+    "DW": {
+     "leidas": 128,
+     "repetidas": 26,
+     "antiguas": 102,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T11:05+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 9,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T12:00+00:00"
+    },
+    "Euronews": {
+     "leidas": 50,
+     "repetidas": 49,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T11:35+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 22,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T11:37+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 8,
+     "antiguas": 12,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T06:00+00:00"
+    },
+    "RTVE": {
+     "leidas": 60,
+     "repetidas": 41,
+     "antiguas": 14,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 92,
+     "repetidas": 78,
+     "antiguas": 11,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T12:02+00:00"
+    },
+    "20minutos": {
+     "leidas": 186,
+     "repetidas": 147,
+     "antiguas": 28,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T12:12+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 15,
+     "repetidas": 11,
+     "antiguas": 4,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T10:24+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 17,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T12:15+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T10:48+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 47,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T12:12+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 574,
+     "antiguas": 118,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T12:13+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 94,
+     "repetidas": 56,
+     "antiguas": 34,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T12:12+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 39,
+     "antiguas": 10,
+     "descartadas": 0,
+     "no_noticias": 10,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Diario de Avisos": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T11:58+00:00"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 96,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T10:36+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 16,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T11:58+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 15,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T11:58+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 57,
+     "repetidas": 14,
+     "antiguas": 43,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 51,
+     "repetidas": 18,
+     "antiguas": 32,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 0,
+     "antiguas": 20,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T18:21+00:00"
+    }
+   },
+   "noticias_nuevas": 55
   }
  ],
  "noticias": [
@@ -9439,6 +9755,666 @@
    "publicada": "2026-12-25T10:26+00:00",
    "vista": "2026-12-25T11:24+00:00",
    "resumen": "La Guardia Civil ha detenido en el municipio de Museros (Valencia) a una mujer de 53 años y nacionalidad española como presunta autora de un delito de hurto y 14 delitos de estafa, tras sustraer la tarjeta bancaria de una vecina y realizar transacciones por valor de 2.337,69 euros.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Gaza’s widows: Between motherhood, trauma and endless responsibilities",
+   "enlace": "https://www.aljazeera.com/features/2026/12/25/gazas-widows-between-motherhood-trauma-and-endless-responsibilities?traffic_source=rss",
+   "publicada": "2026-12-25T12:05+00:00",
+   "vista": "2026-12-25T12:22+00:00",
+   "resumen": "Palestinian women who survived deadly Israeli attacks struggle to provide for children while also coping with trauma.",
+   "texto": "Gaza’s widows: Between motherhood, trauma and endless responsibilities\nPalestinian women who survived deadly Israeli attacks struggle to provide alone for their children alone while also coping with trauma themselves.\nNuseirat, Gaza Strip – Jihan al-Souri has been forced into a new reality since her husband went missing at the beginning of Israel’s genocidal war against Palestinians in the Gaza Strip in October 2023.\nThe 36-year-old from Nuseirat in central Gaza suddenly became the sole provider for her five children, having previously shared responsibilities with her husband, the family’s main breadwinner.\nSince then, she has been struggling to secure food and basic necessities amid harsh living conditions and no regular source of income.\n“The hardest part is having to do everything alone – from putting food on the table to caring for my children and meeting their needs,” said al-Souri, who is repeatedly visiting charities and aid groups seeking help to access food, medicine and other basic items.\nWith the fate of her husband unknown, al-Souri must now fulfil the roles of both mother and father, caring for her children’s material and emotional needs. “My two adolescent children, in particular, need their father’s presence and guidance,” she said.\nAl-Souri is just one of the thousands of Palestinian women in Gaza whose lives have been transformed by Israel’s war, which has killed nearly 75,000 people, according to health officials.\nWith their husbands killed or missing, they face mounting financial and psychological pressures under extraordinary circumstances, combining motherhood with providing for their children, and grief with the effort to protect those who remain.\nGaza’s Ministry of Social Development says the war has extended beyond loss of life and physical destruction, profoundly reshaping family structures and placing heavier burdens on vulnerable groups, particularly widowed women, female breadwinners, orphaned children and older people.\nThe ministry says approximately 86,000 households in Gaza are now headed by women, accounting for nearly a quarter of all households in the Strip. The number of widowed women has reached 64,413, including 28,560 who support their families. Meanwhile, 71,846 children have been orphaned after losing their fathers or mothers during the war.\nThe figures reflect not only the scale of loss, but also the immense responsibilities transferred to women, themselves survivors who often carry profound and untreated trauma. Amid dwindling support networks, they have been struggling to protect their families alone and secure their most basic needs on a daily basis.\nNaeem al-Abdallah, professor of psychology at Gaza’s al-Aqsa University, said women who have lost their husbands or children, or have been left without news of their whereabouts, face “overlapping” psychological and socioeconomic burdens.\n“Their challenges extend beyond shouldering responsibility for providing for their families and caring for their children, as they must also cope with the trauma of loss and displacement, as well as persistent fear and anxiety about the future.”\n‘Left alone to face loss and fear’\nShaimaa Nassar, 37, a teacher from Hamad City in Khan Younis, has been facing an even harsher reality after losing her husband and two sons, Hamza and Malek, as well as much of her extended family, in an Israeli attack on a relative’s home in Nuseirat refugee camp on May 20 last year. Her two other sons – al-Baraa, eight, and Anas, four – survived, but the former was pulled from beneath the rubble having lost his sight.\nShaimaa herself suffered severe burns. But after she began her recovery, she found herself responsible for caring for her surviving children and meeting their medical and emotional needs, despite her own physical injuries and psychological trauma.\n“I am trying to combine the role of a mother, providing care and emotional support, with that of a breadwinner, meeting daily needs and securing treatment and everything my children require,” said Nassar, who is now her children’s sole provider and caregiver.\nAl-Abdallah, the psychology professor, said the expectation for women to fulfil the roles of both mother and breadwinner, while they themselves need emotional support and time to heal, can lead to psychological exhaustion and intensify feelings of helplessness and distress.\n“Support for these women must go beyond financial assistance. It should include sustained psychological and social interventions, safe spaces where they can express and process the complex and prolonged trauma they have experienced, and practical assistance to ease their caregiving and financial responsibilities.”\nIn Gaza City’s Sabra neighbourhood, 39-year-old Hanaa al-Balawi is living through another chapter of loss while living in a tent in a displacement camp.\nShe lost her husband and four of her five children – Baraa, Yahya, Ahmad and Mohammad – when their home was bombed. Only her daughter, Ghazal, survived alongside her after both were pulled from beneath the rubble.\nOnce responsible for an entire family, al-Balawi is now trying to rebuild her life with her only surviving child, protecting her from the cruelty she has endured and helping her reclaim the childhood the war took away.\n“Ghazal has become afraid for me and constantly asks me to stay by her side,” said al-Balawi, who must help her daughter cope while also struggling with her own grief without any external support.\n“The two of us have been left alone to face loss and fear.”",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Sudan accuses RSF of launching attacks from Ethiopia",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia?traffic_source=rss",
+   "publicada": "2026-12-25T12:05+00:00",
+   "vista": "2026-12-25T12:22+00:00",
+   "resumen": "Sudan’s army says RSF fighters crossed from Ethiopian territory to launch attacks in Gadarif",
+   "texto": "Sudan accuses RSF of launching attacks from Ethiopia\nNewsFeed\nSudan accuses RSF of launching attacks from Ethiopia\nSudan’s army says RSF fighters crossed from Ethiopian territory to launch attacks in Gadarif, followed by drone strikes in Blue Nile state. The escalation threatens key agricultural areas, risks further displacement and could worsen food insecurity across a country already facing a deepening humanitarian crisis. Hiba Morgan reports from Sudan.\nPublished On 25 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
+   "enlace": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty?traffic_source=rss",
+   "publicada": "2026-12-25T11:32+00:00",
+   "vista": "2026-12-25T12:22+00:00",
+   "resumen": "Gaza's small Christian community prays for normal life as dozens gather at Holy Family Church amid Israeli attacks.",
+   "texto": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty\nGaza’s small Christian community prays for normal life as dozens gather at Holy Family Church amid Israeli attacks.\nPalestinian Christians have gathered at the Holy Family Church – Gaza City’s only Catholic parish – as they mark their fourth Christmas under Israeli attacks, destruction and displacement.\nFestivities were limited to prayers inside the church and the lighting of the Christmas tree outside on Christmas Eve, Al Jazeera’s Hind Khoudary reported from the steps of the building in Gaza.\nDespite a United States-brokered ceasefire that has been in place for more than a year, near-daily Israeli attacks continue to kill and wound Palestinians, while the majority of the Strip still bears the scars of the ongoing genocide.\nThe church holds a special meaning for Palestinians amid Israel’s ongoing devastation of Gaza, Khoudary reported, as dozens of members of the territory’s small Christian community gathered there.\n“This church is not only a church where Palestinian Christians celebrate Christmas or pray, but it’s also a refuge for at least 300 Christians who were not able to go back to their houses despite the ceasefire,” she said.\nAt least 23 Christians have been killed during Israel’s genocide in Gaza, our correspondent said.\n“This place was also attacked by the Israeli forces during the war,” she added.\nThe Christmas prayers at the church were led by Father Gabriel Romanelli, an Argentinian Catholic missionary priest and the parish priest of the Holy Family Church, who stayed in Gaza during the war to support displaced families and the local Christian community.\n“To celebrate Christmas in Gaza was always special, especially in these last four years,” Romanelli said. “We believe that Jesus, the Lord, came from heaven to Earth to bring justice, to bring forgiveness, to bring peace. So we pray for all this region, for the peace of all the countries, all families, and it’s absolutely necessary for Gaza.”\n‘We are still here’\nIn the occupied West Bank on Thursday, the Latin patriarch of Jerusalem, Cardinal Pierbattista Pizzaballa, led the traditional Christmas procession and Midnight Mass at the Church of the Nativity in Bethlehem.\nHe highlighted the dire humanitarian conditions in Gaza, which he visited a few days earlier.\n“There is no water, no electricity, no schools, no food. But they have great dignity, and their will to live cannot be extinguished,” Pizzaballa said, stressing that everyone has a responsibility to speak up for Palestinians and defend their rights.\nOudeh Aljelda, the operations manager in Gaza for Catholic nonprofit Caritas Jerusalem, told Al Jazeera how happy it made him to attend Mass at the Holy Family Church as a Palestinian Christian man.\n“Despite our pain and difficulties we are facing every day in the Gaza Strip, we are still here. We remain strong and we continue to celebrate Christmas and decorate Christmas trees and try to find joy in this special day,” Aljelda said. “In the darkest moment we still have hope and we believe that despite all these difficulties better days will come.”\nThis was a sentiment shared by Mirina Tarazi, a Palestinian Christian woman who spoke of the importance of finding joy in adversity and holding on to community, despite the ongoing suffering in Gaza.\n“We need to live a normal life,” Tarazi said. “Our children need to rise and grow in a normal situation. In a normal life without any suffering. We need to stop war. We pray in the church to stop the war – to stop every tough situation that we face every day.”",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "What’s behind Russian workers’ deaths at Bangladesh’s nuclear power plant?",
+   "enlace": "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant?traffic_source=rss",
+   "publicada": "2026-12-25T11:17+00:00",
+   "vista": "2026-12-25T12:22+00:00",
+   "resumen": "Police say 51 Russians, including three this month, associated with $13bn Rooppur nuclear project have died since 2017.",
+   "texto": "What’s behind Russian workers’ deaths at Bangladesh’s nuclear power plant?\nPolice say 51 Russians associated with the $13bn Rooppur nuclear project have died since its launch in 2017 – three of them this month.\nDhaka, Bangladesh – Three Russian engineers have died within 10 days this month while working at Bangladesh’s first nuclear plant.\nThe deaths were recorded in the Ishwardi area of Bangladesh’s Pabna district, where the Rooppur nuclear power project is located, about 160km (100 miles) northwest of the capital Dhaka.\nPolice say at least 51 Russians associated with the $13bn project have died since construction began in 2017 – most of them aged between 35 and 60.\nThe deaths have raised questions about living conditions and healthcare for thousands of Russian nationals working at the 2,400 megawatt nuclear power plant, which is being built with Russian technical and financial assistance.\nNearly 4,500 Russians and 20,000 Bangladeshis work on the project, according to a local official.\nWhat do we know about the deaths?\nThe latest victims have been identified as Alexander Volodin, 46, whose body was found on December 13 in his room at Green City, a workers’ residential complex.\nTwo other engineers – Maxim Zhiryakov, 45, and Yevgeny Frolov, 48 – were found dead earlier this month.\n“Between December 2 and December 13, three Russian nationals died. We are informed of each death. The initial information we received was that they died following an illness or a heart attack,” Ashadul Rahman, officer-in-charge of Ishwardi police station, told Al Jazeera.\nAmong the 51 Russian nationals who died since 2018, Ishwardi police records identify heart disease as the most common cause.\nAn investigation by The Insider, an independent Russian investigative news outlet, documented 16 such deaths between March 2023 and February 2026. It also reported suicides among some of the cases it examined.\nSharmin Shabnam, associate professor at Pabna Medical College and a member of the postmortem team at Pabna General Hospital that conducted autopsies on the bodies, said the deaths she examined were related to heart disease or strokes.\n“In the cases I have examined, the findings were similar,” Shabnam told Al Jazeera.\nWhat health or environmental risks do workers face?\nRussian specialists working at Rooppur live far from their families and have to adapt to a very different climate from that of their home country.\nFakhrul Islam, the resident doctor at Green City, told local media that prolonged separation from families, loneliness and excessive work pressure could contribute to psychological distress and affect workers’ physical health.\nHealth officials have raised concerns about cardiovascular conditions and medical follow-ups.\nMahmudur Rahman, a health officer at Ishwardi, told Al Jazeera that some Russian workers had hypertension and other cardiovascular conditions.\n“They do not undergo regular follow-ups or monitoring,” he said.\nAnother doctor mentioned alcohol consumption as a possible cause, particularly when taken excessively.\nKaberi Shah, a resident medical officer at a state-run Ishwardi health centre, said their records show cardiorespiratory failure as the cause of death, without establishing the underlying condition.\n“Without appropriate medical examinations, how can I certify whether someone had a pre-existing heart condition or had consumed alcohol?”, she asked.\nKabir Hossain, project director of construction at the Rooppur plant, said between 4,500 and 4,600 Russian nationals were currently living in the area.\nHe dismissed concerns about the deaths of Russians. “These are normal deaths. They are natural deaths. There is nothing to be concerned about,” he said.\nHow has Rosatom responded to deaths?\nRosatom, Russia’s state nuclear corporation, admitted to Al Jazeera that the conditions at the Bangladesh site are challenging.\n“From the very beginning, it was clear that employees would be working in challenging climatic conditions. High temperatures, 100 percent humidity and extremely high levels of rainfall – all these factors affect the personnel,” the company told Al Jazeera.\nRosatom said it had built a gym and a basketball court to help the workers adapt to the climate and maintain their fitness. It said a team of 27 medical specialists monitors their health and provides preventive healthcare, while a medical centre operates round the clock.\nThe Russian corporation also said it has a deal with hospitals and clinics within 50km (32 miles) of the project site.\nRosatom said the project was now moving from construction towards operation, with many new specialists arriving.\n“Efforts to help newly arrived personnel adapt to local conditions must be stepped up and placed under special supervision,” it said.\nRosatom attributed the recent deaths to acute cardiovascular conditions. It said daily blood pressure monitoring had been introduced and workers considered at risk had been identified.\n“The main emphasis is on the prevention of cardiovascular diseases in hot climatic conditions,” the company said.\nIt has also announced comprehensive cardiac examinations by specialists from Russia’s Federal Medical-Biological Agency, while a team of Russian medical specialists is expected to help the existing healthcare team shortly.\nShah, however, cautioned against attributing the deaths solely to hot weather.\n“Some people have suggested that weather could be a factor in their health problems. But we have also recorded deaths during winter,” she said.\nWhy does the Rooppur project matter to Bangladesh?\nRooppur is Bangladesh’s first nuclear power plant. Its two units are designed to generate a combined 2,400 megawatts of electricity.\nIt has also faced delays, rising costs and corruption allegations.\nBangladesh’s Anti-Corruption Commission has investigated alleged financial irregularities linked to the project, including accusations involving ousted Prime Minister Sheikh Hasina and her niece, former British government minister Tulip Siddiq.\nFor Bangladesh, the plant is expected to diversify the country’s energy supply and reduce its dependence on fossil fuels. Hossain said nearly 70 percent of the country’s electricity currently came from gas and coal.\n“We are heavily dependent on these fuels, and much of our fuel has to be imported,” he said. “This creates challenges for our energy security, particularly because we remain vulnerable to fluctuations in international fuel prices.”\nHe said nuclear power would give Bangladesh a key source of electricity.\n“When we add nuclear power to the grid, it will diversify our energy sources. If there is a disruption at one of our power plants, Rooppur can help maintain electricity supply,” he said.\nThe plant has undergone trial connections to the national grid. Hossain said the first 1,200-megawatt unit was expected to come online in the second half of 2027.\nThe project has also transformed the small town of Ishwardi, with the arrival of foreign workers creating more jobs and business opportunities, contributing to higher living costs in the area.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "NPR",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "How AI companies can avoid paying their fair share",
+   "enlace": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
+   "publicada": "2026-12-25T12:00+00:00",
+   "vista": "2026-12-25T12:22+00:00",
+   "resumen": "The AI industry is in a unique position to avoid paying their fair share in U.S. taxes. A new paper outlines nine ways companies can leverage the tax system to their advantage.",
+   "texto": "The AI industry is in a unique position to avoid paying their fair share in U.S. taxes. A new paper outlines nine ways companies can leverage the tax system to their advantage. (Image credit: Ted Shaffrey/AP Photo/Ted Shaffrey)",
+   "texto_estado": "no_descargado: texto muy corto (227 caracteres)"
+  },
+  {
+   "fuente": "Euronews",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Finland says downed unmanned object likely Russian missile",
+   "enlace": "https://www.euronews.com/2026/12/25/finland-says-downed-unmanned-object-likely-russian-missile",
+   "publicada": "2026-12-25T11:35+00:00",
+   "vista": "2026-12-25T12:22+00:00",
+   "resumen": "A Finnish fighter jet on Wednesday shot down an unmanned flying object over central Finland that crossed into the country over its eastern Russian border.",
+   "texto": "A Finnish fighter jet on Wednesday shot down an unmanned flying object over central Finland that crossed into the country over its eastern Russian border.\nFinland's President Alexander Stubb said on Friday that an unmanned flying object that was shot down Wednesday was likely a Russian missile carrying explosives.\n\"The object that violated our airspace on 23 December was highly likely a Russian KH-101 cruise missile and it contained explosives,\" Stubb said at a press conference, adding \"we have no reason to believe that this was a deliberate directed act against Finland.\"\nA Finnish fighter jet on Wednesday shot down an unmanned flying object over central Finland that crossed into the country over its eastern Russian border.\nAt the time, the Finnish Air Force said it was not yet clear whether it was a drone or a missile.\nThe object was shot down at 11:55 am (10:55 CET) about 20 kilometres northeast of the municipality of Pihtipudas, the air force said in a statement.\nStubb said the air force had acted \"quickly and decisively\".\n\"War is being waged close to our borders, and we are feeling the effects. Today served as yet another demonstration that we remain alert and prepared at all times,\" Stubb said in a social media post on Wednesday.\nFinland has a 1,340-kilometre border with Russia and joined NATO in 2023 following its neighbour's invasion of Ukraine.\nThere have been several incidents this year when drones have strayed into Finnish territory.\nThe Finnish Border Guard said earlier this month that it was acquiring a counter-drone system on its eastern border with Russia and along the coastline, amid increased drone activity in the region linked to the Russian full-scale invasion of Ukraine.\nBy equipping patrols, vehicles and vessels with capabilities to detect and respond to drones on the Nordic country's eastern border and the coastline, Finland aims to strengthen its border security.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "France 24",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Santa visits war-torn Goma, DRC",
+   "enlace": "https://www.france24.com/en/santa-visits-war-torn-goma-drc",
+   "publicada": "2026-12-25T11:37+00:00",
+   "vista": "2026-12-25T12:22+00:00",
+   "resumen": "Meanwhile, in conflict-ravaged eastern Democratic Republic of the Congo, residents of Goma were treated to some Christmas cheer as Santa Claus made a special visit to the city to distribute gifts. Laurent Berstecher reports.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/santa-visits-war-torn-goma-drc"
+  },
+  {
+   "fuente": "France 24",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Kyiv, Moscow trade blame over ceasefire violations",
+   "enlace": "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations",
+   "publicada": "2026-12-25T11:33+00:00",
+   "vista": "2026-12-25T12:22+00:00",
+   "resumen": "A temporary US-brokered Christmas truce on Thursday was largely holding between Kyiv and Moscow, despite each accusing the other of violations along the front line. The 48-hour ceasefire is the first of three planned around the holidays, but negotiations to end the war remain deadlocked. Jack Pownall reports.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations"
+  },
+  {
+   "fuente": "RTVE",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "El PP y el PSOE aplauden el mensaje de Felipe VI por la concordia y las izquierdas cargan contra la \"falsa equidistancia\"",
+   "enlace": "https://www.rtve.es/noticias/20261225/reacciones-discurso-rey-felipe-vi-navidad-2026/17374324.shtml",
+   "publicada": "2026-12-25T11:41+00:00",
+   "vista": "2026-12-25T12:22+00:00",
+   "resumen": "",
+   "texto": "El PP y el PSOE aplauden el mensaje de Felipe VI por la concordia y las izquierdas cargan contra la \"falsa equidistancia\"\n- La ministra de Igualdad en funciones reprocha al Rey que no se acuerde de las víctimas de violencia de género\n- El \"abrazo\" como hilo conductor en un mensaje contra la \"división\": los diez titulares de Felipe VI en Navidad\nEl mensaje de Navidad que Felipe VI pronunció este jueves tuvo una gran idea fuerza: la reconciliación y unidad entre españoles. El discurso, en pleno traspaso de poderes en La Moncloa, ha sido aplaudido por el PP y el PSOE, que han ensalzado la apuesta por la concordia con la que el Rey ha instado a los partidos y a la clase dirigente a afrontar el año nuevo y la legislatura que empieza. Sin embargo, las palabras del jefe del Estado han sido duramente criticadas por las fuerzas nacionalistas y las formaciones a la izquierda del PSOE. También por la ministra de Igualdad en funciones, Ana Redondo, que le ha reprochado no haberse acordado de las víctimas de violencia de género.\nEl PP hace suyo el mensaje por la unidad de Felipe VI\n\"Comparto el lúcido y reconfortante discurso de Felipe VI. Con memoria para las víctimas de Adamuz y Urda, los ceutíes y los afectados por los incendios. Con un diagnóstico certero de lo que preocupa al pueblo español, sobre todo a los jóvenes, en el deterioro de su bienestar\", comienza el post que el presidente del PP, Alberto Núñez Feijóo, publicó en X esta Nochebuena, para destacar a continuación las palabras del Rey sobre la reconciliación, que el dirigente popular hace suyas.\n\"Y con lo más importante, un alegato inapelable por la concordia que necesita recuperar la Nación. ‘Somos un gran equipo que se crece en las dificultades’. Seamos parte de ese gran abrazo\", concluye el post del próximo presidente del Gobierno. En la misma línea, el secretario general del PP, Miguel Tellado, en un vídeo difundido este viernes ha asegurado que el nuevo Ejecutivo se compromete a trabajar por hacer realidad el llamamiento a la unidad y concordia del monarca.\n\"Trabajaremos para rehabilitar los valores éticos, morales y políticos que inspiraron aquel reencuentro fraternal de 1978 y que se han convertido en la mayor garantía para mejorar la vida de los españoles y defender y fortalecer nuestra democracia\", ha remarcado el número 2 del PP, que además ha prometido que el nuevo Gobierno también abordará con \"determinación y coraje\" los problemas que, como enumeró Felipe VI, más preocupan a los españoles: la crisis de la vivienda, la inmigración, la pérdida de poder adquisitivo y el deterioro del Estado de Bienestar, entre otros.\nTambién otros dirigentes del PP, como la nueva presidenta del Congreso, Cayetana Álvarez de Toledo, han ensalzado el mensaje de Felipe VI. \"Por un nuevo abrazo español. ¡Viva el Rey!\", elogió este jueves Álvarez de Toledo, en un escueto mensaje publicado en X con una foto del monarca. \"Nos lo debemos y os lo debemos a los más jóvenes: no merecéis heredar un país enfadado y dividido, sino una España cohesionada, orgullosa de sus éxitos, consciente de sus capacidades y de su lugar en el mundo\", publicó en X la presidenta de la Comunidad de Madrid, Isabel Díaz Ayuso, reproduciendo una de las frases del discurso del Rey.\nEl PSOE ensalza el respeto, la tolerancia y el diálogo\nEl portavoz del PSOE en el Senado, Juan Espadas, al igual que el PP, ha hecho suyas las palabras de Felipe VI para blindar la convivencia entre españoles. \"Ya lo hizo el año pasado cuando habló de que el ruido entorpecía la relación y la convivencia y lo vuelve a hacer este año. Todos tenemos la sensación de que hay una atmósfera de enfrentamiento o controversia permanente y coincidimos con su majestad\", ha destacado Espadas.\nEl socialista ha puesto el foco en la importancia de la tolerancia, el diálogo y el respeto al diferente como pilares básicos para cumplir con ese llamamiento a la unidad, pero también para garantizar la consolidación de los derechos y libertades conquistadas y una España \"plural y diversa\". \"Solo es posible avanzar con diálogo y consenso. Son palabras que a veces parecen vacías, pero son fundamentales\", ha remarcado.\nTambién Rafael Simancas, hasta ahora secretario de Estado de Relaciones con las Cortes, ha subrayado la importancia de \"incluir a todos\". \"Dependemos unos de otros. No podemos construir la prosperidad propia a espaldas de los demás\", han destacado en X.\nEspadas además ha agradecido las palabras de cariño que el Rey tuvo con las víctimas de los accidentes ferroviarios y de los incendios forestales, pero también ha puesto el foco en los inmigrantes fallecidos al intentar acceder a Ceuta y en aquellos que han perdido la vida en un cayuco con destino a España, así como en las mujeres asesinadas a manos de sus parejas o exparejas.\nA este respecto, la ministra en funciones de Igualdad, Ana Redondo, con un tono duro, ha reprochado al Rey no haberse acordado de las mujeres víctimas de la violencia de género en su alocución. \"Lamento que en su discurso el Rey no haya recordado a las mujeres asesinadas por violencia de género ni a las que han sufrido la violencia machista, lo que, sin duda, es un problema de convivencia de máxima relevancia\", censuró en X la política socialista.\nLas izquierdas cargan contra la \"falsa equidistancia\" del monarca\nComo es habitual, las formaciones a la izquierda del PSOE han criticado las palabras del monarca. Frente Amplio ha afeado al Rey que hiciese referencia al deterioro de los servicios públicos o una ruptura de la convivencia omtiendo quién es el responsable. \"Esto no va de discrepar. Hay unos que defendemos un país donde quepamos todos y otros llegan al gobierno entregados al odio, amenazando la convivencia y los derechos básicos. Y eso no se soluciona con un abrazo ni con una falsa equidistancia\", recogía el mensaje que la formación publicó en X.\nCon tono irónico, Ada Colau, en otro post publicado en redes sociales, ha denunciado la impostura, a su juicio, de Felipe VI: \"Mi enhorabuena a Spielberg por la dirección de hoy. El actor protagonista, un poco forzado y el guión, previsible, pero ha estado entretenido. Diga lo que diga el rey, somos un país diverso y derrotaremos a la extrema derecha\".\n\"Sobre el vacuo discurso de Felipe de Borbón: blanqueo al emérito en la previa, ausencia de conciencia social y equidistancia con los grandes desafíos del país. La supuesta neutralidad convertida en complicidad con el poder. No hay abrazo que tape la corrupción que no nombra\", publicó en Bluesky el coordinador federal de Izquierda Unida, Antonio Maíllo, quien además este viernes ha reprobado que el Rey no tuviese palabras sobre la guerra en Gaza, las mujeres víctimas de violencia de género o los fallecidos en accidente laboral.\nLos nacionalistas reprochan al Rey no respetar la diversidad\nEn el flanco nacionalista, el portavoz de ERC en el Congreso de los Diputados, Gabriel Rufián, fue uno de los primeros en valorar el discurso navideño de Felipe VI. El republicano cargó contra la imagen que quiso proyectar la Casa Real: \"El principio ya parece un vídeo de Idealista. Igual es que lo venden\". Y en un post posterior defendió que El abrazo de Juan Genovés, la obra de la Transición con la que se ha ligado el mensaje del monarca, fue realmente un homenaje a los presos políticos de la dictadura franquista.\n\"A todo esto 'El Abrazo' de Juan Genovés es una obra en recuerdo a los presos políticos encarcelados por el franquismo y el propio Genovés estuvo detenido por distribuirlo. Luego serviría de inspiración para recordar a los abogados asesinados en Atocha por el fascismo. No es la historia que te han contado\", aseguró en un mensaje en X.\nEl PNV, a través de su portavoz en el Congreso, Maribel Vaquero, ha censurado que el Rey no tome en consideración el derecho a decidir de Euskadi y se sume, según interpretan los jeltzales, a ese intento de PP y Vox por imponer una idea uniforme de España con la prohibición del uso de las lenguas cooficiales en el Parlamento. \"Con la unidad y la convivencia de 1978 en la boca, se le olvida, una vez más, la necesidad de esclarecer lo ocurrido durante la transición y de reconocer el derecho a decidir de naciones como Euskadi. Y más aún en este clima de amenaza de imponer la uniformidad en nombre de esa unidad. Lo de siempre\", reza el post que Vaquero ha compartido en redes sociales.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "RTVE",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "El \"abrazo\" como hilo conductor en un mensaje contra la \"división\": los diez titulares de Felipe VI en Navidad",
+   "enlace": "https://www.rtve.es/noticias/20261225/rey-felipe-vi-discurso-navidad-2026-10-titulares/17374250.shtml",
+   "publicada": "2026-12-25T11:43+00:00",
+   "vista": "2026-12-25T12:22+00:00",
+   "resumen": "",
+   "texto": "El \"abrazo\" como hilo conductor en un mensaje contra la \"división\": los diez titulares de Felipe VI en Navidad\n- Abrazo, convivencia, democracia y respeto, las palabras que más veces ha utilizado el rey en su mensaje\n- El rey invita a los españoles a un \"abrazo\" contra el enfrentamiento: \"No merecéis heredar un país enfadado\"\nEl rey Felipe VI ha entregado su discurso de Navidad 2026 —de nuevo de pie y por primera vez con tomas áreas de dron— a una idea, la del \"abrazo\" por la \"convivencia entre los que discrepan\", en un momento de cambio de ciclo político tras las elecciones generales del 29N. Con una invitación inicial a la reflexión, a \"pensar un poco, con calma\" en lo \"vivido\" este año para \"tomar perspectiva\", el rey ha instado a ponerse \"en la piel\" de las víctimas de los accidentes de Adamuz y Urda, el \"asalto masivo a nuestra frontera\" en Ceuta o los incendios forestales.\nEste decimotercer discurso de Nochebuena del rey — por tercer año consecutivo desde el Palacio Real— ha contado con un mayor protagonismo de los elementos decorativos navideños, con un gran Belén Napolitano, y ha tenido dinamismo que nunca, por primera vez caminando entre dos salas. Cuatro palabras destacan sobre todas: abrazo, convivencia, democracia y respeto.\nLa idea del abrazo se ha convertido en el hilo conductor de un mensaje en el que ha llamado a \"superar las divisiones que nos impiden poner nuestras capacidades al servicio de la sociedad\" con una primera mención a esa imagen recordando el cuadro de El Abrazo, de Juan Genovés, realizado en 1976, cuando estaba comenzando la Transición que daría inicio a la etapa democrática.\nOtras dos palabras destacan también entre todas las demás y reflejan mejor la esencia de este discurso: escucha y Constitución. La \"escucha\", que el rey pide a los españoles como gesto \"que nos conectan a los demás y nos alejan de la indiferencia y que siempre están presentes en los días de mayor alegría en España\" y la \"Constitución\", donde queda reflejada la democracia, como \"pacto de convivencia\" que consiste \"no sólo en querer vivir juntos, sino en contar los unos con los otros\". Estas son las diez ideas clave:\n\"Ese abrazo que representa nuestra democracia y nuestra convivencia\"\nFelipe VI utiliza seis veces la palabra abrazo, el eje de su discurso para poner en valor los \"gestos que nos conectan\" como \"el respeto, la escucha y la voluntad de dialogar\". Y la primera vez que hace mención al abrazo, la refuerza también con la imagen del cuadro El Abrazo, del artista Juan Genovés.\nPara dar protagonismo a esta idea del abrazo comienza diciendo: \"No me voy a cansar de repetirlo\". Y a continuación defiende los \"abrazos\" como forma de elaboración del Estado social y democrático de derecho, el que \"refuerza la convivencia entre los que discrepan\" y el que \"integra a los más necesitados\".\n\"La crisis de la vivienda, que impide atender la necesidad básica de un techo donde cobijarse\"\nEn su discurso el rey ha recordado el problema de la vivienda, que se sitúa en el primer lugar como principal preocupación de los españoles, según el último Eurobarómetro. \"Son muchos los ciudadanos que aprecian que se abre una brecha entre su vida diaria y los grandes números macroeconómicos\", advierte.\nLa \"preocupante sensación de deterioro del Estado de bienestar\", que según el rey se aprecia también en países del entorno, la \"percepción por parte de muchos\" de \"degradación de algunos servicios públicos\" y \"la pérdida de poder adquisitivo\" siguen pese al \"crecimiento económico, la creación de empleo y el impulso de medidas importantes para reducir la desigualdad y la pobreza\".\nY a continuación pone como ejemplo, la \"crisis de la vivienda, que impide atender la necesidad básica de un techo donde cobijarse y hace casi imposible emprender planes de vida y familia, especialmente a los más jóvenes\".\n\"El desafío de la IA que todo lo impregna\"\nLa inteligencia artificial tiene también un lugar señalado en este discurso de Navidad del rey, y nada más presentar como eje de su mensaje la idea del \"abrazo\" por la convivencia y la \"preocupación por incluir a todos\". El rey hace mención así una de las cuestiones que también causan más preocupación, la capacidad de aprendizaje sistemas informáticos y máquinas para realizar tareas que normalmente requieren inteligencia humana.\nTambién advierte sobre las amenazas híbridas, las campañas que combinan herramientas militares, digitales, económicas, diplomáticas y de información para debilitar a un Estado o a sus instituciones: \"Esa preocupación por incluir a todos cobra aún más sentido en este tiempo de reconfiguración profunda de nuestras sociedades: incertidumbre, tensiones, amenazas híbridas, el desafío de la IA que todo lo impregna y que, pese a sus beneficios innegables, plantea muchas preguntas en todos los ámbitos: en las relaciones laborales, la privacidad, la seguridad, la libertad\".\n\"No vamos a olvidar el dolor y la angustia que hemos visto\"\nEn su discurso de 2026, casi nada más empezar, el rey también ha recordado a \"quienes más directamente han sufrido las tragedias ferroviarias\" que dejaron 46 víctimas mortales en Adamuz y 69 en Urda, ocurridas el 18 de enero y el 31 de octubre de este año.\nEl rey invita a ponerse \"en la piel\" de quienes han sufrido \"las tragedias ferroviarias de Adamuz y Urda, el asalto masivo a nuestra frontera en Ceuta o los incendios forestales\". Un \"sufrimiento\" que \"nos ha conmovido a todos\" y asegura: \"No vamos a olvidar el dolor y la angustia que hemos visto; aunque igualmente hemos comprobado —de nuevo— el sentido solidario, la entrega generosa y la bondad de tantas personas, profesionales, servidores públicos, vecinos…, que han sabido hacer frente a estas situaciones difíciles y a sus consecuencias\".\nPrecisamente, dos de las fotografías emitidas al finalizar el mensaje correspondían a los funerales en memoria de las víctimas de los dos accidentes de tren a los que asistieron los reyes.\n\"El asalto masivo a nuestra frontera en Ceuta\"\nLa crisis en Ceuta por la entrada masiva de más de 70.000 personas de forma irregular por la frontera del Tarajal el pasado 30 y 31 de julio también tiene. El nombre de la ciudad autónoma aparece en dos ocasiones en su mensaje, la primera de ellas cuando señala el \"asalto masivo a nuestra frontera en Ceuta\" y en una ocasión también menciona a Melilla.\nAl mismo tiempo, el rey señala como en esta situación se ha \"comprobado\" \"el sentido solidario, la entrega generosa y la bondad de tantas personas, profesionales, servidores públicos, vecinos…, que han sabido hacer frente a estas situaciones difíciles y a sus consecuencias\".\nY señala como en la primera visita de su reinado a Ceuta y Melilla, la reina y él querían que sintieran \"el abrazo de todos los españoles, un compromiso\" que asegura, sabrán \"mantener\".\nEl debate de la inmigración: \"Un clima de respeto a la convivencia que nunca debe quebrarse\"\nEl rey pide que se aborde \"con profundidad y sosiego el debate sobre la gestión de la inmigración, que preocupa a muchos españoles\" y señala que es \"muy importante lo que está en juego\", explica el rey. Felipe VI recuerda \"nuestro marco jurídico\" y \"el respeto de nuestros valores, la dignidad de los inmigrantes y la protección de sus derechos básicos, el desarrollo de mecanismos de integración y la escucha permanente del sentir de la ciudadanía\".\nPor eso, advierte el rey el \"clima de respeto a la convivencia que nunca —bajo ningún pretexto— debe quebrarse\", y añade que esto es \"responsabilidad de todos, pero especialmente de las autoridades públicas, que así sea\".\nLa visita del papa: \"España puede y debe seguir siendo \"tierra de encuentro\"\nHay un recuerdo al viaje que el papa León XIV hizo a España el pasado mes de junio. Y lo ha hecho citando algunas palabras utilizadas por el pontífice aquellos días: \"España es una tierra con sensibilidades diferentes, somos una sociedad plural y diversa, donde la discrepancia forma parte de la democracia, de las libertades sobre las que se basa. Como dijo el Papa León XIV en su histórica visita del pasado junio, España puede y debe seguir siendo \"tierra de encuentro, de cultura, de solidaridad y de esperanza\".\nPrecisamente el Salón de Columnas del Palacio Real, la segunda instancia a la que accede el rey mientras pronuncia su mensaje de Navidad, es el lugar donde el papa pronunció su primer discurso tras su llegada a España.\nUn momento clave tras el 29N: \"Que en esta etapa prevalezcan el respeto y la concordia\"\nEl mensaje del rey llega en un momento político clave, marcado por las recientes elecciones generales del 29 de noviembre y el traspaso de poderes del Ejecutivo saliente de Pedro Sánchez al que previsiblemente encabezará el líder del PP, Alberto Núñez Feijóo, que se encuentra en plenas negociaciones con la Vox para un acuerdo programático.\nY ha recordado que en junio se celebrará el 50 aniversario de las \"primeras elecciones\" de la democracia en España: \"Creo que todos estamos pensando en lo mismo: que en esta etapa prevalezcan el respeto y la concordia, sin renunciar al debate de ideas ni a la legítima contienda política, que son consustanciales al pluralismo democrático\".\nTodo, con una advertencia, que si asumimos \"el clima de enfrentamiento y división\" como algo \"inevitable o propio de nuestro tiempo\", es que \"en algo estamos fallando como sociedad\". En este contexto, el rey señala que \"los más jóvenes\" no merecen \"heredar un país enfadado y dividido, sino una España cohesionada, orgullosa de sus éxitos, consciente de sus capacidades y de su lugar en el mundo; y resuelta a desempeñar un mayor papel, como muestra el trabajo de años en ciencia e investigación, en protección del medio ambiente, en la atención a la discapacidad o en las artes y la cultura\".\nLa victoria del Mundial: \"Ese ir 'todos a una', marcaron la diferencia y nos llevaron al triunfo\"\nLa victoria de la selección española de fútbol en el Campeonato Mundial, que hizo a España por segunda vez campeona del mundo el pasado 20 de julio, también tiene un lugar señalado como ejemplo de los logros que se pueden alcanzar.\n\"El deporte nos revela de nuevo con fuerza esa capacidad de sintonizar con lo que nos une. Lo sentimos con el abrazo que se dieron los jugadores de nuestra selección tras ganar la final del mundial de fútbol. En ese éxito fue importante el talento individual, pero el juego en equipo, el compañerismo, la generosidad, ese ir “todos a una”, marcaron la diferencia y nos llevaron al triunfo\".\nUn mensaje final de confianza: \"Somos un gran equipo que se crece ante las dificultades\"\nLa victoria en el Mundial ha servido como metáfora en el discurso del rey para trasladar un poco más adelante un mensaje de confianza: \"Podemos llegar a todas las finales… y podemos ganarlas. Recordemos sólo cuál es la mejor manera de jugar, de trabajar y de vivir: hacerlo juntos, en ese abrazo que representa nuestra democracia y nuestra convivencia\".\nUna metáfora que el rey ha llevado también al plano de la política internacional: \"Sabemos liderar procesos en Europa, en Iberoamérica, el Mediterráneo y el Atlántico, somos capaces de defender nuestros principios y valores, de emprender e innovar; tenemos una conciencia nítida de la innegociable dignidad de la persona. Somos, a la hora de la verdad, un gran equipo que se crece ante las dificultades y que nunca —nunca— acepta darse por vencido\".",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "elDiario.es",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Ikea informa de un ciberataque que expone nombres y correos electrónicos de sus clientes",
+   "enlace": "https://www.eldiario.es/tecnologia/ikea-sufre-ciberataque-expone-nombres-correos-electronicos-clientes_1_13759101.html",
+   "publicada": "2026-12-25T11:51+00:00",
+   "vista": "2026-12-25T12:22+00:00",
+   "resumen": "La multinacional sueca comunica que la incidencia afecta a los usuarios a quienes Ikea contactó para que proporcionaran una opinión sobre artículos comprados en 2024 o en años anteriores Endesa denuncia el ciberataque a uno de sus proveedores y el robo de datos y números de teléfono de sus clientes Ikea ha informado a sus clientes de un acceso no autorizado a sus datos personales tras sufrir un incidente de seguridad un proveedor externo que gestiona las valoraciones y opiniones sobre sus productos. Según ha comunicado la compañía, alguien accedió sin permiso a esta información y la descargó d",
+   "texto": "Ikea informa de un ciberataque que expone nombres y correos electrónicos de sus clientes\n2\nIkea ha informado a sus clientes de un acceso no autorizado a sus datos personales tras sufrir un incidente de seguridad un proveedor externo que gestiona las valoraciones y opiniones sobre sus productos. Según ha comunicado la compañía, alguien accedió sin permiso a esta información y la descargó de los sistemas de dicho proveedor.\nDe acuerdo con la información disponible hasta el momento, es probable que los datos comprometidos incluyan el nombre o apodo utilizado al publicar la valoración, la dirección de correo electrónico e información sobre el pedido relacionado con el producto evaluado.\nEsta incidencia afecta a los usuarios a quienes la firma contactó para que proporcionaran una opinión sobre artículos comprados en 2024 o en años anteriores.\nLa empresa ha precisado que el proveedor les ha confirmado que el incidente ya está controlado y que se han implementado medidas de seguridad adicionales. No obstante, la investigación continúa en curso con el apoyo de expertos externos en ciberseguridad.\nEn un comunicado compartido con 'Euronews', Ingka Group, el mayor franquiciado de IKEA, afirmó: “Hace poco hemos tenido conocimiento de un incidente de seguridad de datos que afecta a un proveedor externo de servicios que gestiona las valoraciones y reseñas de clientes en nombre de IKEA”. Dicho franquiciado opera en los centros de Valladolid y Jerez de la Frontera, según su web.\nRecomendaciones a los clientes\nAunque no es necesaria ninguna medida “inmediata”, Ikea ha recomendado a los clientes proteger su información personal y que presten atención a los correos electrónicos inesperados que puedan hacerse pasar por Ikea o que eviten hacer clic en enlaces desconocidos o compartir información personal.\n“Desconfía de los mensajes inesperados relacionados con pedidos, reembolsos, garantías o entregas de productos Ikea que hayas comprado. Si recibes alguno, evita abrir enlaces o archivos adjuntos”, ha añadido.\n“Lamentamos sinceramente cualquier preocupación que esta situación pueda ocasionarte. Sabemos lo importante que es proteger tu información personal y valoramos enormemente la confianza que depositas en Ikea”, ha expresado la compañía.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "elDiario.es",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "¿Por qué el demonio de la Navidad tiene cuernos de cabra y colmillos de serpiente? Su anatomía esconde siglos de folclore europeo",
+   "enlace": "https://www.eldiario.es/spin/demonio-navidad-cuernos-cabra-colmillos-serpiente-anatomia-esconde-siglos-folclore-europeo-pm_1_13737360.html",
+   "publicada": "2026-12-25T12:00+00:00",
+   "vista": "2026-12-25T12:22+00:00",
+   "resumen": "Mitología navideña - Las celebraciones navideñas de las regiones alpinas conservan la figura de una criatura monstruosa cuya apariencia animal y función disciplinaria tienen antecedentes en las representaciones religiosas de la Europa medieval Los regalos de Navidad pueden convertirse en una recompensa por conductas infantiles que nada tienen que ver con los juguetes. La posibilidad de recibirlos depende, según numerosas tradiciones navideñas, de una vigilancia que se extiende a las travesuras cometidas durante el año , incluso cuando los padres están ausentes. Papá Noel y los Reyes Magos tien",
+   "texto": "¿Por qué el demonio de la Navidad tiene cuernos de cabra y colmillos de serpiente? Su anatomía esconde siglos de folclore europeo\n0\nLos regalos de Navidad pueden convertirse en una recompensa por conductas infantiles que nada tienen que ver con los juguetes. La posibilidad de recibirlos depende, según numerosas tradiciones navideñas, de una vigilancia que se extiende a las travesuras cometidas durante el año, incluso cuando los padres están ausentes.\nPapá Noel y los Reyes Magos tienen fama de conocer las fechorías que los pequeños intentan ocultar a los adultos, por lo que las cartas llenas de peticiones también pueden ir acompañadas de promesas de buen comportamiento. En España, el castigo tradicional consiste en recibir carbón, aunque su versión azucarada ha terminado por convertir la reprimenda en una golosina.\nKrampus desempeña una función disciplinaria durante las celebraciones navideñas\nEl castigo adquiere una apariencia mucho más siniestra en las regiones alpinas de Europa, donde san Nicolás visita a los niños acompañado de Krampus durante la noche del 5 de diciembre. Este personaje del folclore centroeuropeo es una criatura con atributos animales y demoníacos que se encarga de amedrentar a los pequeños desobedientes mientras el santo distribuye regalos entre los que se han portado bien.\nSegún el blog Folklife Today de la Biblioteca del Congreso de Estados Unidos, Krampus lleva ramas de abedul para azotar a los niños y un cesto o saco para llevárselos. En muchas localidades, la tradición concede mayor importancia al miedo que despierta la amenaza que a la ejecución del castigo como tal.\nLos manuscritos alemanes de los siglos XI y XII conservan obras teatrales sobre san Nicolás en las que aparecen demonios encargados de llevarse a los pecadores. La asociación entre el santo y estos seres malignos evolucionó hasta convertirse en una costumbre durante los siglos XVIII y XIX, cuando ambos personajes comenzaron a visitar casas y escuelas.\nSan Nicolás llegaba incluso a preguntar a los niños por sus conocimientos escolares, de modo que la evaluación de su conducta también podía extenderse al aprendizaje. La oficina de turismo de Austria reconoce que el origen de la tradición sigue siendo objeto de debate, especialmente por la posibilidad de que proceda de antiguos rituales anteriores al cristianismo.\nLas tradiciones regionales han dado distintas identidades al personaje\nLa apariencia monstruosa del acompañante de san Nicolás también podría explicar el nombre de Krampus, cuya etimología admite varias interpretaciones. La Biblioteca del Congreso estadounidense recoge la posibilidad de que proceda de Krampe, una palabra del antiguo alto alemán que significa gancho o garra, mientras que otra hipótesis apunta al término bávaro Krampn, relacionado con algo reseco o marchito.\nAunque la figura tiene especial arraigo en las regiones austriacas de Estiria y Salzburgo y en Baviera, también forma parte de las tradiciones de territorios vecinos con otras lenguas. En Eslovenia, por ejemplo, recibe el nombre de parkelj, mientras que en determinadas zonas de Austria y Baviera se utiliza la denominación Klaubauf.\nLa anatomía animal inspira las representaciones artesanales de Krampus\nLos cuernos y el pelaje del personaje han llevado al zoológico de Linz, en Austria, a organizar actividades infantiles para identificar animales que recuerdan a Krampus. En declaraciones a Popular Science, Sabina Moser, responsable del área zoológica del centro, destaca el parecido de una raza procedente de las montañas del suroeste de Bulgaria: “Nuestras cabras búlgaras de pelo largo son las que más se parecen a Krampus, ya que tienen unos cuernos largos especialmente hermosos y un pelaje largo y abundante”.\nLa semejanza tiene una explicación material, puesto que los artesanos del valle austriaco de Gastein tallan las máscaras que reproducen el rostro demoníaco de Krampus en madera de pino cembro y las adornan con cuernos auténticos de cabras y carneros. Matthäus Rest, antropólogo cultural criado en el valle, explica a Popular Science que cada máscara suele llevar entre dos y cuatro pares de cuernos caprinos y otro de carnero.\nLa anatomía de Krampus resulta todavía más peculiar en las ilustraciones que le atribuyen una pezuña hendida y un pie humano. El vínculo de sus extremidades con la tradición cristiana tiene antecedentes artísticos, como explica Michael M. Chemers, responsable del Centro de Estudios sobre Monstruos de la Universidad de California en Santa Cruz, en Popular Science: “Era muy habitual que los demonios aparecieran representados con rasgos bestiales en el arte medieval europeo”.\nLas patas caprinas pertenecen a esa iconografía del diablo, pero los colmillos y la lengua prominente recuerdan más a los reptiles, pues las cabras carecen de incisivos superiores y de colmillos. La lengua del monstruo fue adquiriendo mayores dimensiones en las tarjetas navideñas austriacas, que comenzaron a popularizarse a finales del siglo XIX y mostraban frecuentemente al personaje llevándose a los niños.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "elDiario.es",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Olor a especias y tradición: el sabor de la Navidad en México se esconde en este plato y esta bebida",
+   "enlace": "https://www.eldiario.es/viajes/olor-especias-tradicion-sabor-navidad-mexico-esconde-plato-bebida-pm_1_13759133.html",
+   "publicada": "2026-12-25T12:02+00:00",
+   "vista": "2026-12-25T12:22+00:00",
+   "resumen": "Este plato y esta bebida son dos imprescindibles de las reuniones en la mesa para Navidades en México Más allá del vino caliente: bebidas tradicionales de Navidad para probar en Europa este invierno La Navidad en México es una época llena de tradiciones y sabores especiales. Durante estas fechas, las familias se reúnen para compartir deliciosos platos y bebidas típicas. Entre los más populares se encuentran los romeritos y el ponche de frutas, dos alimentos que no pueden faltar en muchas comidas y cenas mexicanas durante las fiestas navideñas, pero que no son tan conocidos fuera del país. Qué ",
+   "texto": "Olor a especias y tradición: el sabor de la Navidad en México se esconde en este plato y esta bebida\n0\nLa Navidad en México es una época llena de tradiciones y sabores especiales. Durante estas fechas, las familias se reúnen para compartir deliciosos platos y bebidas típicas. Entre los más populares se encuentran los romeritos y el ponche de frutas, dos alimentos que no pueden faltar en muchas comidas y cenas mexicanas durante las fiestas navideñas, pero que no son tan conocidos fuera del país.\nQué son los romeritos, el sabor de la Navidad en México\nLos Romeritos, lejos de lo que podría indicarnos el nombre, es un plato tradicional de la gastronomía de México que es especialmente típico en la cena de Nochebuena, pero también en Nochevieja y Año Nueva, e incluso en Cuaresma, especialmente en el centro del país entorno a la Ciudad de México.\nSus ingredientes principales son los brotes tiernos de una planta comestible que se llama Suaeda torreyana, un tipo de quelite, es decir, una hierba silvestre comestible, que suele crecer en suelos salinos, y que tiene un aspecto parecido al romero, de ahí su nombre, aunque su sabor es suave, ligeramente salado y herbal, con una textura que recuerda a las espinacas o los espárragos trigueros.\nSe preparan cociendo y guisando el mole, una salsa que se prepara a base de chiles, especias, semillas e incluso un toque de chocolate. En el plato se suelen acompañar de nopales cocidos, patatas cocidas y tortitas de camarón seco, que le aportan un sabor marino e intenso muy característico.\nEl ponche de frutas, la bebida mexicana de la Navidad\nEn una mesa de Navidad tampoco falta el ponche de frutas, una de las bebidas más representativas de las fiestas en México. Se sirve caliente y es muy popular durante las cenas, las reuniones familiares y las celebraciones de diciembre en las fiestas de navidad. Su aroma dulce llena los hogares y crea un ambiente navideño.\nEn su preparación se utilizan diferentes frutas, como manzana, guayaba, tejocote, caña de azúcar y ciruela pasa. También se usan ingredientes como canela y piloncillo, que le dan su característico sabor dulce y aromático.\nEl ponche se cocina en una olla grande con agua y añadiendo todos los ingredientes anteriormente citados hasta que las frutas estén suaves y suelten sus sabores. Después se sirve caliente en tazas, y algunas personas prefieren añadir también los trozos de fruta.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Así han celebrado la Nochebuena famosas como María Pombo, Aitana, Paz Padilla, Laura Escanes...",
+   "enlace": "https://www.20minutos.es/gente/asi-han-celebrado-nochebuena-famosas-como-maria-pombo-aitana-paz-padilla-laura-escanes-barbara-rey_7077703_0.html",
+   "publicada": "2026-12-25T11:41+00:00",
+   "vista": "2026-12-25T12:22+00:00",
+   "resumen": "Así han celebrado la Nochebuena famosas como María Pombo, Aitana, Paz Padilla, Laura Escanes y Bárbara Rey",
+   "texto": "La Nochebuena es una de las citas más especiales del calendario y los rostros conocidos tampoco han querido dejar pasar la oportunidad de compartir con sus seguidores cómo han vivido esta celebración. La noche del jueves 24 de diciembre ha estado marcada por las reuniones familiares , las mesas preparadas para la ocasión, las felicitaciones navideñas y algunos momentos especialmente entrañables que han tenido las redes sociales como escaparate. Entre las protagonistas de estas fiestas se encuentra María Pombo , que ha vivido una Navidad muy especial: la primera junto a su hija pequeña, Mariana. La influencer ha compartido algunos momentos de estas jornadas familiares, en las que no han faltado los detalles decorativos. Para la ocasión , ha preparado una mesa con pequeños lazos y ha disfrutado de un paseo por Cantabria junto a sus hijos antes de reunirse con sus seres queridos para la cena. Estas fiestas tienen, además, un componente emocional para la familia Pombo. Tal y como contó María a ¡HOLA! antes de Navidad, este año afrontaban las primeras celebraciones sin su abuela Teresa, fallecida a principios de noviembre. La influencer había adelantado que repartirían los días festivos entre Cantabria y el pueblo, reuniendo a las dos familias y disfrutando de los más pequeños. Mariana, nacida el 2 de enero de 2026, es la tercera hija de María y Pablo Castellano. Por su parte, Aitana también ha querido felicitar las fiestas a sus seguidores con varias fotografías. La cantante ha regresado a Barcelona para pasar la Navidad y su elección estilística tampoco ha pasado desapercibida. Apostó por un conjunto negro con detalles de pelo en el cuello y los puños y una minifalda a juego. Además, mostró su sintonía con su amiga, la también cantante Violeta Hernández, con quien compartió la jornada. La nota gastronómica ha llegado de la mano de Paz Padilla . La humorista ha compartido con sus seguidores algunos momentos de su celebración familiar, en la que la carrillada ha sido una de las protagonistas de la mesa . Pero la velada no ha terminado con la cena: los bailes y los disfraces han tomado el relevo, convirtiendo la sobremesa en una auténtica fiesta. También ha habido espacio para los recuerdos y los gestos cargados de cariño. Laura Escanes ha pasado estas fechas junto a su abuelo, con quien ha compartido un momento especialmente entrañable: enseñarle a utilizar una cámara de fotos. Por último, Bárbara Rey ha celebrado la Navidad en casa, acompañada por su hija, Sofía Cristo. Una estampa familiar que coincide con los planes que la propia vedette había adelantado días antes. En declaraciones a Europa Press el 23 de diciembre, explicó que esperaba pasar unas fiestas maravillosas junto a su hija , sus amigas y el resto de su familia. También confirmó que vería a su nieta, para quien Papá Noel dejaría regalos bajo el árbol.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Finlandia identifica la incursión del 23 de diciembre como un posible misil crucero ruso Kh-101",
+   "enlace": "https://www.20minutos.es/internacional/finlandia-identifica-incursion-23-diciembre-como-un-posible-misil-crucero-ruso-kh-101_7077715_0.html",
+   "publicada": "2026-12-25T12:12+00:00",
+   "vista": "2026-12-25T12:22+00:00",
+   "resumen": "El presidente finlandés no percibe un acto deliberado pero lamenta otro peligro más derivado de \"la guerra ilegal\" de Rusia en Ucrania",
+   "texto": "El presidente de Finlandia , Alexander Stubb, ha informado este viernes que el objeto que protagonizó el pasado 23 de diciembre una incursión no autorizada en el espacio aéreo del país se trató, \"muy posiblemente\" del \"lanzamiento de un misil de crucero ruso Kh-101 desde una aeronave\" . El mandatario, en su comunicado tras el encuentro de hoy con la Comisión del Gabinete de Política Exterior y de Seguridad, ha querido llamar a la calma inmediatamente después y asegurado que \"no hay motivos para suponer que se trate de un acto deliberado\" contra el país. Sin embargo \"la guerra de agresión ilegal de Rusia en Ucrania también está generando situaciones peligrosas en nuestra región\", ha añadido el presidente, en medio de las primeras condenas de sus aliados regionales, comenzando por el grupo nórdico-báltico de los Ocho. En un comunicado conjunto, Dinamarca, Estonia, Islandia, Letonia, Lituania, Noruega y Suecia expresan su \"plena solidaridad\" con su compañero de grupo y celebran la \"acción rápida y decisiva de la Fuerza Aérea Finlandesa para proteger a Finlandia, su pueblo y nuestra seguridad colectiva\". \"Rusia es la única responsable de los mayores riesgos para la seguridad que su guerra de agresión contra Ucrania ha traído a nuestra región\", añaden. También ha reaccionado e l secretario general de la OTAN, Mark Rutte, quien ha descrito lo ocurrido como \"otro incidente peligroso más derivado de la guerra de Rusia contra Ucrania\". \"La OTAN se solidariza plenamente con nuestro aliado, Finlandia. Seguiremos reforzando nuestras defensas a lo largo del flanco oriental y continuaremos apoyando a Ucrania mientras abogamos por la paz\", ha concluido.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Año negro en las carreteras españolas: 2026 deja ya más de un millar de fallecidos",
+   "enlace": "https://www.20minutos.es/nacional/ano-2026-deja-mas-1-000-fallecidos-las-carreteras_7077708_0.html",
+   "publicada": "2026-12-25T11:36+00:00",
+   "vista": "2026-12-25T12:22+00:00",
+   "resumen": "2026 ha sido un año intenso en materia de reformas de tráfico y seguridad vial en España, con la llegada de la polémica baliza V16, el Registro Nacional de Vehículos Personales Ligeros y la reforma del Reglamento de Circulación.",
+   "texto": "El año 2026 ha registrado al menos 1.015 fallecidos en vías interurbanas a fecha 16 de diciembre, cuando en el mismo periodo de hace justo un año (del 1 de enero al 16 de diciembre de 2025) el número de muertos en las carreteras se situaba en un total de 1.089 muertes, lo que supone un 7% menos que en la misma fecha de 2025 . En todo el año 2025 fallecieron 1.119 personas, según los datos provisionales de la DGT contabilizados a 24 horas (las muertes en las 24 primeras horas del siniestro). A las cifras de este año habría que sumar los fallecidos registrados durante la Operación Especial de Tráfico con motivo de las fiestas navideñas que la Dirección General de Tráfico (DGT) puso en marcha el pasado 18 de diciembre. Durante este año, los meses de mayor mortalidad en las carreteras españolas se han concentrado en el verano : 137 personas fallecieron en siniestros en junio; 125 en el mes de agosto; y 110, en julio. En 2020 el número de personas fallecidas en carreteras españolas se situó por primera vez por debajo de las 1.000 víctimas (975 muertes), lo que supone una caída del 21% respecto a 2019. Sin embargo, hay que tener en cuenta que 2020 estuvo marcado por la reducción de los desplazamientos de largo recorrido por las restricciones de movilidad impuestas a causa de la pandemia de COVID-19 . Desde 2004, la siniestralidad en carretera ha ido descendiendo de manera continuada en España , pasando de los casi 3.500 muertos a menos de 1.200 en el último lustro. Si bien, desde 2013 las cifras, aunque han ido descendiendo, han sido muy similares, con 1.134 muertos en 2013, 1.132 en 2014 y 1.131 en 2015, siendo este último año el que menos muertos registraba hasta entonces. A partir de 2015 el número de fallecidos comenzó a aumentar: 2016 contabilizó 1.161 muertos, mientras que 2017 registró todavía más, 1.198 muertos. No obstante, el 2018 finalizó con 1.188 fallecidos, una decena menos que el año anterior, revirtiendo así la tendencia al alza de los dos años anteriores, y 2019 marcó el registro histórico de 1.057 muertes, la cifra más baja de la historia antes de la llegada de la pandemia. En 2020, el número de personas fallecidas se situó por primera vez por debajo de las 1.000 víctimas , con 975, lo que supone una reducción del 21% respecto a 2019; mientras que en 2021 volvió a superar el millar de fallecidos. En 2022 perdieron la vida en las carreteras 1.148 personas, en 2023 bajó hasta los 1.140 fallecidos y en 2024 volvió a subir hasta un total de 1.154. En todo el año 2025 fallecieron 1.119 personas, un nuevo descenso. Las reformas de 2026 2026 ha sido un año especialmente intenso en materia de reformas de tráfico y seguridad vial en España, con la llegada de la polémica baliza V16 para la preseñalización de siniestros y averías en carretera, el Registro Nacional de Vehículos Personales Ligeros, la reforma del Reglamento de Circulación para reforzar la protección de los usuarios vulnerables y el vigésimo aniversario del permiso de conducir por puntos. Desde el 1 de enero, la baliza V16 conectada se ha convertido en el único dispositivo legal para señalizar una avería o un accidente , en sustitución de los clásicos triángulos para indicar que el vehículo ha quedado inmovilizado en la calzada o que su carga se encuentra caída sobre la misma. Se trata de una pequeña baliza de color amarillo dotada de conectividad y capaz de emitir una luz 360º de forma intermitente y continua al menos durante 30 minutos. Incorpora una pila o batería con una vida útil de un mínimo de 18 meses, al margen de si esta es o no recargable. La V16 debe llevarse en la guantera del vehículo y, en caso de avería o accidente, se recomienda colocarla en el techo del vehículo. En ese momento, además de emitir la señal luminosa de advertencia, se conectará a la plataforma DGT 3.0 para transmitir la ubicación en tiempo real y avisa r a otros usuarios de la vía de la situación. La infracción por no llevar la baliza V-16 es leve y su sanción es de 80 euros, misma cantidad que la establecida para el que no llevara los triángulos de preseñalización. La baliza no ha estado exenta de polémica. Mientras parte de la ciudadanía y formaciones políticas como PP y Vox han sido muy críticas con la obligatoriedad de las balizas y han puesto en duda su efectividad, el Gobierno, la Dirección General de Tráfico (DGT) y colectivos de automovilistas como Automovilistas Europeos Asociados (AEA) la consideran un \"importante paso adelante en la protección\" de los conductores. En enero el Real Decreto 52/2026 creó el registro de Vehículos Personales Ligeros, que gestiona la DGT y que obliga a inscribir los patinetes como paso previo al seguro obligatorio. Este trámite se realiza a través de la Sede Electrónica de la DGT y es imprescindible para poder obtener el seguro obligatorio de responsabilidad civil, exigible desde el pasado 2 de enero. Hasta el 10 de diciembre, 394.238 vehículos habían sido inscritos en el Registro . El 1 de octubre entró en vigor la reforma del Reglamento General de Circulación (Real Decreto 518/2026) para proteger a peatones, ciclistas, motoristas y usuarios de VMP. La reforma define por primera vez al 'usuario vulnerable de la vía' (peatones, ciclistas, motoristas y usuarios de VMP) y añade al Reglamento un título VI con normas específicas para las zonas urbanas. Para los patinetes fija una edad mínima de 15 años y hace obligatorios el casco y el chaleco reflectante de noche o con poca visibilidad. El alumbrado permanente, también de día, será obligatorio desde el 1 de octubre de 2027. Para los ciclistas, el casco pasa a ser obligatorio en todas las vías interurbanas y desaparecen las exenciones. Quien adelante a un ciclista fuera de poblado deberá reducir al menos 20 km/h respecto al límite, dejar 1,5 metros de separación lateral y cambiar de carril por completo si hay más de uno por sentido. En ciudad, los coches deberán mantener 5 metros de distancia con el ciclista que va delante. Las calles de un solo carril y límite de 30 km/h podrán permitir la circulación de bicicletas en ambos sentidos. Entre medias, el 1 de julio, el carnet por puntos cumplió veinte años. Según la DGT, en estos 20 años, la tasa de mortalidad pasó de 128 fallecidos por millón de habitantes en 2003 --un 25% por encima de la media europea-- a 37 en 2024 , un 18 por ciento por debajo de dicha medida. En su caso, la reforma para reducir la tasa máxima de alcohol al volante a 0,1 miligramos por litro de aire espirado (0,2 gramos por litro en sangre) para todos los conductores quedó paralizada por el adelanto de las elecciones y no se aplicará a corto plazo. La iniciativa del Grupo Socialista superó el 29 de septiembre la toma en consideración en el Pleno del Congreso, con 173 votos a favor, 168 en contra y 5 abstenciones, y comenzó entonces su tramitación parlamentaria. Meses antes, el 18 de marzo, una proposición de ley similar había sido rechazada por 18 votos a favor y 19 en contra. Lo que vendrá en 2027 El próximo 22 de enero de 2027 finalizará el periodo transitorio que permite circular a los vehículos de movilidad personal (VMP) comercializados antes del 22 de enero de 2024 que no estén certificados. A partir de esa fecha, únicamente podrán hacerlo los modelos que cuenten con la certificación que acredita el cumplimiento de los requisitos recogidos en el Manual de características de los VMP, aprobado por la Dirección General de Tráfico y publicado en el BOE el 21 de enero de 2022. Por su parte, el alumbrado obligatorio para VMP y al casco homologado para usuarios de motocicletas entrará en vigor el 1 de octubre de 2027.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Muere una persona en el incendio de una caravana en la localidad de Cardedeu",
+   "enlace": "https://www.20minutos.es/cataluna/barcelona/muere-una-persona-incendio-una-caravana-localidad-barcelonesa-cardedeu_7077711_0.html",
+   "publicada": "2026-12-25T12:05+00:00",
+   "vista": "2026-12-25T12:22+00:00",
+   "resumen": "Los Bombers han explicado en un comunicado que han recibido el aviso del fuego en una caravana ubicada al lado de la carretera BV-5108.",
+   "texto": "Muere una persona en el incendio de una caravana en la localidad barcelonesa de Cardedeu\nBasado en hechos observados y verificados directamente por nuestros periodistas o por fuentes informadas.\nElígenos como tu fuente preferida en Google.\nLos Bombers han explicado en un comunicado que han recibido el aviso del fuego en una caravana ubicada al lado de la carretera BV-5108.\nLos Bombers de la Generalitat han encontrado a una persona muerta en el interior de una caravana que se ha incendiado la madrugada de este viernes, día de Navidad, en la localidad barcelonesa de Cardedeu.\nLos Bombers han explicado en un comunicado que han recibido el aviso del fuego en una caravana ubicada al lado de la carretera BV-5108 y cuando han llegado han constatado que no había riesgo de propagación y que la Policia Local y un particular habían iniciado la extinción.\nAl lugar de los hechos se han trasladado seis patrullas de los Mossos d'Esquadra, que se han encargado de la investigación de las causas del incendio.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Jake Paul, noqueado por Cédric Doumbé ante la mirada de Lamine Yamal en el combate de Navidad",
+   "enlace": "https://www.20minutos.es/deportes/jake-paul-noqueado-por-cedric-doumbe-ante-mirada-lamine-yamal-combate-navidad-dubai_7077705_0.html",
+   "publicada": "2026-12-25T11:58+00:00",
+   "vista": "2026-12-25T12:22+00:00",
+   "resumen": "En el recinto estuvieron presentes numerosos rostros conocidos del deporte como Achraf Hakimi, Didier Drogba, Yan Diomande...",
+   "texto": "Jake Paul, noqueado por Cédric Doumbé ante la mirada de Lamine Yamal en el combate de Navidad de Dubái\nBasado en hechos observados y verificados directamente por nuestros periodistas o por fuentes informadas.\nElígenos como tu fuente preferida en Google.\nEn el recinto estuvieron presentes numerosos rostros conocidos del deporte como Achraf Hakimi, Didier Drogba, Yan Diomande...\nEl regreso de Jake Paul tras su derrota ante Anthony Joshua no fue el esperado para el boxeador e influencer. El estadounidense cayó esta Nochebuena en Dubái por nocaut contra Cédric Doumbé, excampeón del mundo de kickboxing, en una velada en el Coca-Cola Arena de Dubái plagada de estrellas del deporte como Lamine Yamal, Achraf Hakimi, Yan Diomande...\nLa pelea, en la categoría de peso crucero, estaba pactada a ocho asaltos, pero el peleador francés noqueó a Jake Paul en el sexto con un gancho de izquierda que mandó al estadounidense a la lona.\nEsta derrota de Jake Paul, apodado 'El Gallo', es su segunda consecutiva tras la de Anthony Joshua y se queda así con un balance de 12 victorias, siete de ellas por KO, y tres derrotas, dos de ellas por KO precisamente ante Joshua y Doumbé.\nAntes de iniciarse el combate, Jake Paul tuvo la visita de Lamine Yamal, que le deseó suerte para la pelea. \"Tienes que ganar\", le dijo entre risas el futbolista del Barcelona, al que 'El Gallo' contestó: \"Voy a ganar como tú\".\nLa derrota no hizo perder el humor a Jake Paul. El estadounidense se mostró irónico en sus redes sociales. \"Le tenía dónde quería\", afirmó compartiendo el momento del KO. Y poco después también ironizó con un vídeo subido a la camilla: \"¿Gané?\".",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Evacuadas ocho personas por inhalación de humo y quemaduras en un incendio en un edificio de Sevilla",
+   "enlace": "https://www.20minutos.es/andalucia/sevilla/evacuadas-ocho-personas-por-inhalacion-humo-quemaduras-un-incendio-un-edificio-localidad-sevillana-osuna_7077704_0.html",
+   "publicada": "2026-12-25T11:30+00:00",
+   "vista": "2026-12-25T12:22+00:00",
+   "resumen": "La vivienda donde se ha originado ha resultado totalmente afectada y los efectivos continúan realizando labores de ventilación y revisión de los pisos.",
+   "texto": "Evacuadas ocho personas por inhalación de humo y quemaduras en un incendio en un edificio de la localidad sevillana de Osuna\nBasado en hechos observados y verificados directamente por nuestros periodistas o por fuentes informadas.\nElígenos como tu fuente preferida en Google.\nLa vivienda donde se ha originado ha resultado totalmente afectada y los efectivos continúan realizando labores de ventilación y revisión de los pisos.\nUn incendio declarado en la mañana de este 25 de diciembre, día de Navidad en una vivienda de la barriada Andalucía del municipio hispalense de Osuna ha obligado a evacuar las 15 viviendas del edificio. Al menos ocho personas han precisado asistencia sanitaria por inhalación de humo y quemaduras.\nSobre las 9.25 horas, el Centro de Coordinación Operativa (Cecop) ha recibido el aviso a través de Servicio de Emergencias 112 Andalucía y ha movilizado efectivos de los parques de bomberos de Osuna y Estepa, activándose también, de forma preventiva, el parque de Marchena y el mando de guardia, según ha precisado la Diputación de Sevilla a través de un mensaje difundido a los medios.\nLos bomberos, con la colaboración de la Policía Local, han procedido a la evacuación de la totalidad del edificio, centrándose los bomberos en las labores de extinción.\nEn contexto, a las 10.25 horas, el incendio se dio por controlado. La vivienda donde se ha originado ha resultado totalmente afectada y los efectivos continúan realizando labores de ventilación y revisión de las viviendas afectadas por el humo.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Dos intoxicadas por monóxido de carbono en una vivienda en Ávila",
+   "enlace": "https://www.20minutos.es/castilla-y-leon/avila/dos-intoxicadas-por-monoxido-carbono-una-vivienda-avila-nochebuena_7077707_0.html",
+   "publicada": "2026-12-25T11:34+00:00",
+   "vista": "2026-12-25T12:22+00:00",
+   "resumen": "Dos mujeres de unos 85 y 55 años han tenido que ser trasladadas al Complejo Asistencial de Ávila tras resultar intoxicadas.",
+   "texto": "Dos intoxicadas por monóxido de carbono en una vivienda en Ávila en Nochebuena\nBasado en hechos observados y verificados directamente por nuestros periodistas o por fuentes informadas.\nElígenos como tu fuente preferida en Google.\nDos mujeres de unos 85 y 55 años han tenido que ser trasladadas al Complejo Asistencial de Ávila tras resultar intoxicadas.\nDos mujeres de unos 85 y 55 años han tenido que ser trasladadas al Complejo Asistencial de Ávila tras resultar intoxicadas por monóxido de carbono durante Nochebuena en una vivienda de la capital abulense, según los datos que aporta el Servicio de Emergencias de Castilla y León 112 y recoge Europa Press.\nLos hechos ocurrieron en torno a las 21.23 horas del jueves 24 de diciembre, cuando Emergencias Sanitarias Sacyl informó al centro de emergencias Castilla y León 1-1-2 de una intoxicación por monóxido de carbono en una vivienda situada en la calle Alfambra, en Ávila capital.\nDesde la sala del 112 se informó a la Policía Local de Ávila, al Cuerpo Nacional de Policía, a los Bomberos de Ávila y a las empresas suministradoras de energía.\nYa en el lugar, el personal sanitario atendió a dos mujeres de unos 85 y unos 55 años que fueron trasladadas posteriormente en ambulancia soporte vital básico al Complejo Asistencial de Ávila.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Un detenido y un herido tras un tiroteo en una pelea multitudinaria en Sevilla",
+   "enlace": "https://www.20minutos.es/andalucia/un-detenido-un-herido-tras-un-tiroteo-una-pelea-multitudinaria-sevilla_7077706_0.html",
+   "publicada": "2026-12-25T11:31+00:00",
+   "vista": "2026-12-25T12:22+00:00",
+   "resumen": "Se ha abierto una investigación para esclarecer los hechos que han tenido lugar esta madrugada, sobre las 00.30 horas.",
+   "texto": "Un detenido y un herido tras un tiroteo en una pelea multitudinaria en Sevilla\nBasado en hechos observados y verificados directamente por nuestros periodistas o por fuentes informadas.\nElígenos como tu fuente preferida en Google.\nSe ha abierto una investigación para esclarecer los hechos que han tenido lugar esta madrugada, sobre las 00.30 horas.\nLa Policía Nacional ha detenido a una persona durante la madrugada de Nochebuena, 25 de diciembre, tras protagonizar un tiroteo a causa de una pelea multitudinaria en la barriada sevillana de Padre Pío-Palmete y que se ha saldado con un herido.\nSegún ha adelantado El Correo de Andalucía y han confirmado fuentes policiales a Europa Press, se ha abierto una investigación para esclarecer los hechos que han tenido lugar esta madrugada, sobre las 00.30 horas, en la calle Castilleja de la Cuesta, cerca a las vías del tren.\nPor su parte, el Servicio de Emergencias 112 Andalucía ha informado a esta agencia que varios testigos alertaron de una pelea multitudinaria en medio de la calzada en la que participaron unas 30 personas. Asimismo, los testigos han detallado que dos de los implicados en el altercado estaban \"dando tiros al aire\".\nSegún ha confirmado el Cuerpo, uno de ellos ha resultado herido tras recibir un impacto de bala y ha sido trasladado al Hospital Universitario Virgen de Valme, mientras que el otro implicado ha sido finalmente detenido por los agentes de la Policía Nacional.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Muere un hombre por heridas de arma blanca en una pelea en Barcelona",
+   "enlace": "https://www.20minutos.es/cataluna/barcelona/muere-un-hombre-por-heridas-arma-blanca-durante-una-pelea-igualada_7077709_0.html",
+   "publicada": "2026-12-25T11:46+00:00",
+   "vista": "2026-12-25T12:22+00:00",
+   "resumen": "Los agentes han detenido al presunto autor de la muerte, un hombre de 23 años.",
+   "texto": "Muere un hombre por heridas de arma blanca durante una pelea en Igualada\nBasado en hechos observados y verificados directamente por nuestros periodistas o por fuentes informadas.\nElígenos como tu fuente preferida en Google.\nLos agentes han detenido al presunto autor de la muerte, un hombre de 23 años.\nUn hombre ha muerto en la mañana de este viernes, día de Navidad, a causa de las heridas por arma blanca que ha recibido en una pelea en la localidad barcelonesa de Igualada, según han informado los Mossos d'Esquadra en un comunicado este viernes.\nLos agentes han detenido al presunto autor de la muerte, un hombre de 23 años y la Divisió d'Investigació Criminal (DIC) se ha hecho cargo del caso.\nEl aviso de una pelea en la calle Cal Font de la población se ha producido sobre las 7.25 horas y los agentes se han dirigido al lugar de los hechos y han detenido al presunto autor.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "España suma 302.131 hectáreas quemadas en 2026 por calor y abandono rural, según alertan los expertos, que piden prevención",
+   "enlace": "https://www.20minutos.es/nacional/espana-suma-302-131-hectareas-quemadas-2026-por-calor-abandono-rural-segun-expertos-que-piden-mas-prevencion_7077712_0.html",
+   "publicada": "2026-12-25T11:59+00:00",
+   "vista": "2026-12-25T12:22+00:00",
+   "resumen": "Los fuegos en España representan el 42,8% del total calcinado en la UE hasta el 16 de diciembre.",
+   "texto": "España acumula 302.131 hectáreas quemadas y 478 incendios desde el 1 de enero hasta el 23 de diciembre de 2026, el 42,8% de la superficie calcinada en la Unión Europea (705.041 hectáreas), según el Sistema de Información de Incendios Forestales de la Comisión Europea (EFFIS) de Copernicus. Aunque la cifra es menor que en las mismas fechas de 2025, meteorólogos y el Colegio Oficial de Ingenieros de Montes señalan que el récord de 61 días de ola de calor, el cambio climático y el abandono rural agravan los incendios y piden aumentar en 2.134 millones de euros la inversión contra el fuego. Las hectáreas quemadas en España suponen el 42,8% del total calcinado en la UE (705.041 hectáreas). En lo que va de año se han producido 478 incendios en el país, menos que en Italia (701), pero más que en Francia (392). La oleada más grave de este verano se registró en julio: el día 5, España ya contabilizaba 50.750 hectáreas quemadas, más del doble que en la misma fecha de 2025. Ese mes ocurrió uno de los incendios más mortíferos de su historia, el de Los Gallardos (Almería) , con 13 víctimas. A finales de julio, los fuegos en Madrid, Ávila y Toledo habían calcinado más de 77.000 hectáreas. En diciembre de 2025, España acumulaba 393.079 hectáreas quemadas, unas 90.000 más que en lo que va de este año. Pese a haber ardido más superficie en términos absolutos, su peso en el conjunto de la UE era menor: supuso el 38% de las 1.034.377 hectáreas calcinadas entre los Veintisiete en 2025, frente al 42,8% de las 704.876 hectáreas registradas este año. En cuanto al número de fuegos, a mediados de diciembre de 2025 España sumaba 350 incendios --por encima de los 257 de Francia, pero por debajo de Italia (612) y Rumanía (491)--. El peor tramo de aquel año se concentró en agosto, cuando la superficie quemada se multiplicó por ocho en dos semanas: de 45.221 hectáreas el día 5 a 367.520 el día 19. La falta de lluvias y el abandono rural En declaraciones a Europa Press, el portavoz de la Agencia Estatal de Meteorología (AEMET), José Ángel Núñez, y las meteorólogas de Meteored, Andrea Danta, y Eltiempo.es, Mar Gómez, han señalado que el calentamiento global, la falta de lluvias y el abandono rural favorecen los grandes incendios en España, donde 2026 marcó un récord con 61 días de ola de calor. Los tres expertos coinciden en que el aumento de temperaturas --2,1ºC en España desde la época preindustrial--, la sequedad de la vegetación y la acumulación de combustible forestal agravan la propagación. Núñez ha destacado que las olas de calor son ahora \"más intensas, frecuentes, extensas y persistentes\" y pueden darse fuera del verano. Además, el combustible forestal es \"más abundante y más seco que hace 50 años\", por el abandono agrícola y ganadero, que favorece la expansión del matorral y el bosque sobre antiguos cultivos y pastos, elimina cortafuegos y facilita la continuidad de los fuegos. De cara a 2027, los tres meteorólogos ven prematuro anticipar la próxima campaña. Núñez ha descartado una \"previsión determinista\" sobre el calor del próximo verano, aunque ha advertido de que \"la probabilidad de que se presenten veranos como el pasado cada vez es más alta\". El cambio climático propicia los grandes incendios Por su parte, Andrea Danta ha explicado que el cambio climático no es \"necesariamente\" responsable del origen de los incendios, pero sí favorece las condiciones que determinan su intensidad, velocidad de propagación y extensión. El aumento de temperaturas, la mayor frecuencia y duración de las olas de calor y la demanda evaporativa de la atmósfera elevan el estrés hídrico de la vegetación. Sobre 2027, ha señalado que \"todavía es demasiado pronto\" para conocer la próxima temporada y ha destacado la importancia de analizar las precipitaciones de invierno y primavera, la humedad del suelo y el estado de la vegetación. El calor aumenta los periodos de riesgo de incendio Mar Gómez ha subrayado que para entender los incendios de este año hay que analizar también los meses previos al verano. Las lluvias del invierno y el inicio de la primavera favorecieron el crecimiento de la vegetación, mientras que el posterior periodo cálido y seco desecó esa biomasa hasta convertirla en combustible. La meteoróloga ha destacado que el cambio climático no provoca directamente la mayoría de los incendios, pero sí favorece su propagación . \"Las temperaturas más elevadas incrementan la evaporación y la demanda de humedad de la atmósfera, secan antes la vegetación y pueden ampliar los periodos del año en los que existe un riesgo elevado de incendio\", ha indicado. Gómez ha considerado \"poco riguroso\" anticipar si el próximo verano habrá más incendios o hectáreas quemadas, ya que dependerá de lluvias, humedad del suelo, temperaturas y episodios de viento y calor. No obstante, ha advertido de que el calentamiento global aumenta a largo plazo el riesgo de episodios adversos. Triplicar el presupuesto en prevención Según el decano del Colegio Oficial de Ingenieros de Montes (COIM), Eduardo Tolosana, 2026 ha sido un año \"especialmente raro\", al quemarse más superficie arbolada que desarbolada, al contrario de lo habitual. Ha destacado que ninguna especie ni ecosistema se ha librado del fuego y que los incendios han afectado en mayor medida a la interfaz urbano-forestal , poniendo en riesgo urbanizaciones y zonas turísticas. Asimismo, ha señalado que aunque cada vez haya menos incendios, tienden a estar fuera de la capacidad de extinción: este año se han registrado algunos de los más graves de la historia de España. Tolosana ha atribuido la gravedad a la sequía prolongada y las altas temperaturas, aunque ha indicado que el cambio climático y el abandono rural son los factores comunes detrás de estas catástrofes . En este sentido, ha defendido reforzar la prevención y la autoprotección para reducir su impacto. A medio y largo plazo, ha reclamado aumentar en 2.134 millones de euros la inversión contra los incendios forestales sobre lo invertido en 2025 en extinción, lo que supondría triplicar el presupuesto de prevención y elevar entre un 10% y un 15% el de extinción. También ha pedido mejorar coordinación, comunicaciones, tecnología y profesionalización. No son una sucesión de emergencias, es estructural Para la técnica especialista en incendios forestales de WWF España, Lourdes Hernández, el foco no está tanto en el número total de fuegos como en su comportamiento extremo . \"Lo que estamos viendo es que tenemos que dejar de pensar que estos incendios forestales tan extremos son una sucesión de emergencias excepcionales, sino que se han convertido en un riesgo estructural frente al cual tenemos que adaptar sí o sí los paisajes y nuestra sociedad\", ha recalcado. Además, ha advertido que, aunque no es posible anticipar el verano de 2027, sí existe margen para evitar que esta dinámica se consolide mediante una prevención en tres dimensiones --paisaje, sociedad y núcleos urbanos seguros-- y asumiendo que el escenario de cero incendios ni es realista ni deseable, sino que conviene replantear la convivencia con el fuego . Por último, ha señalado que la tendencia al alza también se observa en Europa, pero ha pedido distinguir entre el contexto mediterráneo --marcado por cambio climático, olas de calor, estrés hídrico y abandono agrario-- y el centro y norte del continente, donde emergen condiciones propicias para el fuego en masas forestales antes poco expuestas y con menor preparación de los dispositivos de extinción.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "The Objective",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "El Papa apela a la humanidad ante el sufrimiento de los niños en las guerras de Ucrania y Gaza",
+   "enlace": "https://theobjective.com/sociedad/2026-12-25/papa-humanidad-ninos-ucrania-gaza/",
+   "publicada": "2026-12-25T12:15+00:00",
+   "vista": "2026-12-25T12:22+00:00",
+   "resumen": "El Papa León XIV ha llamado al «despertar de las conciencias» ante la «oscuridad» de «tragedias» como las guerras de Ucrania y Gaza, a lo que […]",
+   "texto": "El Papa León XIV ha llamado al «despertar de las conciencias» ante la «oscuridad» de «tragedias» como las guerras de Ucrania y Gaza, a lo que ha instado durante su mensaje navideño y bendición Urbi et Orbi realizada este viernes, 25 de diciembre, Día de Navidad . «En este día de luz, también siento la necesidad y el deber de hacer un llamamiento a la toma de conciencia, haciéndome eco de una famosa frase de San Agustín: “despierta hombre, por ti Dios se hizo hombre”», ha expuesto el pontífice, que ha añadido que «el nacimiento del hijo de Dios tiene como objetivo el despertar del hombre, el desarrollo de su plena dignidad y responsabilidad ». A este respecto, ha indicado que la responsabilidad «es la causa de tantas tragedias». Así, ha citado «la oscuridad y el frío que padecen los niños en Ucrania, donde cada vez con mayor frecuencia se cobran víctimas entre la población civil», además de «la oscuridad y el frío que sufren los niños de Gaza , cuya situación se ve agravada por la insuficiencia de la ayuda humanitaria y por las lluvias de los últimos meses». El Papa habla con Zelenski y confía en que la tregua navideña lleve a un alto el fuego definitivo THE OBJECTIVE «Es el hambre que padecen los niños de Sudán, un país azotado por una guerra interminable y una crisis humanitaria que deja a millones de personas sin alimentos ni medicinas», y «es la oscuridad de los numerosos conflictos que acaecen en este momento, en los que también se cometen graves violaciones del derecho humanitario », ha continuado durante su alocución en la Plaza de San Pedro y ante miles de fieles. León XIV, quien también ha puesto de relieve «la oscuridad y el frío que sufren los niños abandonados y los huérfanos, aquellos que han sido agredidos y los que se ven obligados a crecer en las calles o a trabajar», así como «la oscuridad de los niños a quienes se les ha negado el derecho a nacer» y la de «tantas personas solas y sin techo que no tienen un hogar donde calentarse», ha demandado recuperar «la conciencia de lo que significa ser humanos y actuar con humanidad» . El Papa pide una respuesta humanitaria «urgente» para los afectados en Gaza THE OBJECTIVE Las contradicciones de los avances tecnológicos En este contexto, y una vez expuesta la vulnerabilidad de «quienes han perdido la alegría de vivir y el sentido de la existencia» y «el frío de tantas relaciones humanas en las que prevalecen el egoísmo y la agresividad y que con demasiada frecuencia desembocan en delitos», ha recordado que la época actual está «marcada por avances tecnológicos extraordinarios, pero también por muchas contradicciones» . Ante todo ello, ha sostenido que «el niño Jesús nace en la oscuridad de la noche para iluminar las tinieblas». Por ello, es necesario dar gracias «a quienes nos brindan consuelo, a quienes protegen nuestras ciudades, a quienes atienden a los enfermos, a los pobres, a los marginados y a los migrantes », ha puesto de manifiesto. Previamente, en su homilía en la Santa Misa de la Natividad del Señor, celebrada en la Basílica de San Pedro ante más de 5.000 personas, el Papa se ha manifestado en la misma línea, al destacar que, en la actualidad, la Humanidad «tiene un rostro que no puede ser violentado» . El papa León XIV nombra a los primeros siete cardenales de su pontificado THE OBJECTIVE «Las actuales guerras en el mundo, las injusticias que los pobres siguen sufriendo y la violencia de la que son víctimas los más frágiles tienen como raíz el desconocimiento del rostro humano, el desprecio de la persona, la negación de su dignidad», ha explicado al respecto, tras lo que se ha referido, nuevamente, a los «desafíos» tecnológicos, como el que representa la inteligencia artificial (IA) , y que son «cada vez más complejos y urgentes». Por último, y tras señalar «la pretensión de doblegar lo humano a lógicas económicas y de dominio», además de la actual «cultura que exalta la eficiencia y el éxito individual», ha concluido afirmando que «el centro de la historia sigue siendo un rostro humano que exige ser contemplado y amado» .",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "The Objective",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "La defensa de Cataluña y del catalán frente a PP y Vox marcan el homenaje a Francesc Macià",
+   "enlace": "https://theobjective.com/espana/politica/2026-12-25/defensa-cataluna-pp-vox-homenaje-macia/",
+   "publicada": "2026-12-25T11:58+00:00",
+   "vista": "2026-12-25T12:22+00:00",
+   "resumen": "Los llamamientos a defender las instituciones de Cataluña y la lengua catalana ante la nueva mayoría de PP y Vox en el Congreso de los Diputados […]",
+   "texto": "Los llamamientos a defender las instituciones de Cataluña y la lengua catalana ante la nueva mayoría de PP y Vox en el Congreso de los Diputados han marcado este viernes las intervenciones en el homenaje al expresidente de la Generalitat republicana Francesc Macià, en el 93.º aniversario de su muerte. Como es tradición cada 25 de diciembre, representantes de instituciones, partidos y entidades catalanas han participado en la ofrenda floral ante la tumba de Macià, en el Cementerio de Montjuïc, esta vez con la presencia del expresidente catalán y líder de Junts, Carles Puigdemont, tras su reciente retorno a Cataluña . Puigdemont ha sido el primero en subir a Montjuïc a primera hora de la mañana junto a una nutrida delegación de Junts, con dirigentes como Jordi Turull, Antoni Castellà, Mònica Sales, Josep Rius, Lluís Puig o Judith Toronjo. En su intervención, Puigdemont ha invocado el «espíritu combativo y de confrontación» de Macià, ha recordado la actuación de las tropas españolas que en el siglo XVI reprimieron la rebelión en Flandes y, en particular, se ha referido al papel que jugó entonces el Duque de Alba, Fernando Álvarez de Toledo y Pimentel. El día que Álvarez de Toledo rechazó en TV3 los pinganillos: «Es un símbolo de extranjería» El Voyeur Sin citar explícitamente a la presidenta del Congreso, Cayetana Álvarez de Toledo, ha advertido: «Los herederos de los Duques de Alba ante el Congreso de los Diputados vuelven a cabalgar de nuevo y amenazan las escasas libertades conseguidas en estos años» . Y ha apostado por «emprender acciones para plantar cara a los nuevos Duques de Alba que pretenden decapitar el espíritu catalán». También se ha referido a ello el presidente de ERC, Oriol Junqueras, el siguiente en intervenir, que ha acusado a Cayetana Álvarez de Toledo de haber «convertido la persecución de la lengua catalana en una obsesión» , al haberse manifestado en contra del uso de las lenguas cooficiales en el Congreso. Junqueras (ERC) critica «la obsesión» contra el catalán de Álvarez de Toledo THE OBJECTIVE Flanqueado por dirigentes de ERC como Oriol López o David Minoves, Junqueras ha afirmado que esta «obsesión» de Álvarez de Toledo por «perseguir» la lengua catalana «quizá le viene de familia», ya que «tiene un antepasado que ejecutó a dos primos de Felipe II porque rezaban en flamenco», en alusión al Duque de Alba. Illa reivindica las «lecciones» de Macià Acompañado de buena parte de los consejeros de su Gobierno, el presidente catalán, Salvador Illa, ha llamado a t omar nota de las «lecciones» de Macià, ante el actual «cambio de época y de ciclo político» en España . Por encima de todo, ha puesto en valor cuatro «lecciones»: «confianza» en la propia sociedad catalana y en sus instituciones, «perseverancia» en las propias convicciones, valores y defensa del modelo de sociedad, «afirmación» de la manera de ser y de convivir que propone el catalanismo y «apertura» al conjunto del mundo. Plus Ultra despide a toda su plantilla sin indemnización tras fracasar el acuerdo del ERE THE OBJECTIVE Por su parte, el presidente del Parlamento catalán, Josep Rull, ha animado a «rebelarse» contra un Estado que quiere «abatir y negar» Cataluña , su lengua y sus instituciones, y ha instado a afrontar con «fuerza, determinación, proyecto y voluntad» el actual escenario político. La presidenta de la CUP en el Parlamento catalán, Pilar Castillejo, ha abogado por «volver a tomar la iniciativa» y «abrir un nuevo ciclo» para fortalecer el independentismo frente a un posible Gobierno de PP y Vox. A su vez, el secretario nacional de la ANC Josep Lluís Abad ha llamado a «volver a creer en un proyecto colectivo» y «abrir una nueva etapa» que permita movilizar al país y «hacer posible la independencia» de Cataluña .",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "The Objective",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "El PSOE se suma al deseo de Felipe VI de «avanzar en democracia»",
+   "enlace": "https://theobjective.com/espana/politica/2026-12-25/psoe-deseo-felipe-vi-avanzar-democracia/",
+   "publicada": "2026-12-25T11:49+00:00",
+   "vista": "2026-12-25T12:22+00:00",
+   "resumen": "El portavoz del PSOE en el Senado, Juan Espadas, ha valorado «positivamente» las reflexiones «siempre bien intencionadas» del rey Felipe VI en su discurso de Navidad, […]",
+   "texto": "El portavoz del PSOE en el Senado , Juan Espadas, ha valorado «positivamente» las reflexiones «siempre bien intencionadas» del rey Felipe VI en su discurso de Navidad, del que ha destacado el especial foco puesto en los valores del «respeto» y la «tolerancia» . «El Rey, como cada año, centra sus reflexiones en las grandes preocupaciones de los españoles y las españolas. Nosotros nos sumamos a esas preocupaciones y compartimos la necesidad de avanzar en democracia , de consolidar los derechos y las libertades que hemos conquistado a lo largo de estos años y hacerlo desde el respeto y la tolerancia», ha trasladado este viernes el político andaluz en unas declaraciones a los medios. Espadas ha manifestado que el PSOE coincide con el monarca en potenciar «el respeto al otro» como parte «fundamental» para que España continúe siendo «plural y diversa » y que se pueda «seguir avanzando» en democracia. «Solo es posible avanzar con diálogo, con consenso, son palabras que a veces parecen vacías, pero que son fundamentales para que esto sea una realidad. El Rey ya lo hizo el año pasado cuando hablaba del ruido que entorpecía la relación y la convivencia y lo vuelve a hacer este año», ha comentado. El Rey exige a los políticos poner fin al clima de división: «No nos lo podemos permitir» Antonio Rodríguez Además, el senador ha expresado que el PSOE se suma al recuerdo del Rey a las víctimas de los accidentes ferroviarios y a las personas migrantes que fallecieron en Ceuta, aunque también ha querido mencionar a aquellas «personas migrantes» que han fallecido intentando llegar a las costas españolas y a las víctimas de violencia de género y de los incendios forestales. En este sentido, ha resaltado también algunos asuntos de actualidad que ha abordado el Rey, como la vivienda. Sobre esta cuestión, ha apuntado que se debería «haber avanzado más», al igual que en los recortes en desigualdad. «La sociedad nos demanda acuerdos en esta materia, y aún no lo hemos conseguido» , ha añadido.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Finlândia diz que objeto abatido no seu espaço aéreo era \"muito provavelmente\" um míssil russo equipado com explosivos",
+   "enlace": "https://cnnportugal.iol.pt/finlandia/espaco-aereo-finlandes/finlandia-diz-que-objeto-voador-abatido-na-quarta-feira-era-muito-provavelmente-um-missil-russo-equipado-com-explosivos/20261225/6b2e5dc40cf29f111c0f813e",
+   "publicada": "2026-12-25T12:12+00:00",
+   "vista": "2026-12-25T12:22+00:00",
+   "resumen": "Presidente finland&#xea;s descartou um ataque intencional, mas salientou que o incidente &#xe9; extremamente grave",
+   "texto": "Presidente finlandês descartou um ataque intencional, mas salientou que o incidente é extremamente grave\nO governo finlandês anunciou esta sexta-feira que o objeto que entrou há dois dias, na quarta-feira, no espaço aéreo do país nórdico, proveniente da Rússia, e que foi abatido, tendo sido inicialmente identificado como um drone, era \"muito provavelmente\" um míssil de cruzeiro russo Kh-101 equipado com uma ogiva explosiva.\nNuma conferência de imprensa em Helsínquia, o presidente finlandês, Alexander Stubb, sublinhou que não existem motivos para pensar que se tratou de um ataque intencional da Rússia contra a Finlândia, embora tenha salientado que o incidente é extremamente grave e excecional.\nStubb alertou que \"o risco de uma escalada não intencional\" é real e apelou à Europa para que atue de forma unida no sentido de pôr fim à guerra na Ucrânia.\nO presidente revelou também que manteve contactos com países aliados, nomeadamente com o presidente dos Estados Unidos, Donald Trump, bem como com o secretário-geral da NATO, Mark Rutte, e com os principais responsáveis da União Europeia.\nO chefe de Estado destacou que o incidente evidencia as capacidades das Forças de Defesa finlandesas que, apesar das condições meteorológicas adversas, conseguiram acompanhar de perto o objeto voador não identificado e, após um processo de verificação, abatê-lo numa zona desabitada.\nNa mesma conferência de imprensa, o primeiro-ministro Petteri Orpo informou que o governo está também em contacto com as autoridades russas, às quais solicitou informações adicionais para esclarecer o sucedido.\n\"A guerra de agressão russa na Ucrânia chegou à nossa vizinhança e está a conduzir a situações imprudentes e perigosas como esta\", afirmou Orpo.\nNa passada quarta-feira, o comandante da Força Aérea finlandesa, Timo Herranen, informou que um objeto voador atravessou a fronteira sudeste com a Rússia às 11:18 (hora local) e entrou no espaço aéreo finlandês, voando em linha reta e a baixa altitude.\nO objeto foi seguido por dois caças F/A-18 Hornet até ao município de Pyhäjärvi, no centro do país, onde foi abatido com um míssil guiado por radar, numa zona desabitada.\nDevido à destruição quase total do objeto, foi necessário algum tempo para localizar os destroços e determinar se se tratava de um drone - possivelmente ucraniano, à semelhança de outros que já entraram anteriormente no espaço aéreo finlandês após terem sido desviados pela Rússia - ou de outro tipo de ameaça.\nA Finlândia, país da NATO que partilha a maior extensão de fronteira com a Rússia, registou vários incidentes ao longo deste ano, envolvendo tanto drones ucranianos como aeronaves militares russas que entraram no seu território.\nNo entanto, esta é a primeira vez que a Força Aérea finlandesa abate um objeto que violou o seu espaço aéreo.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Será que a IA pode melhorar o sabor da cerveja sem álcool?",
+   "enlace": "https://cnnportugal.iol.pt/cerveja-sem-alcool/inteligencia-artificial/sera-que-a-ia-pode-melhorar-o-sabor-da-cerveja-sem-alcool/20261225/6b1bf1070cf29f111c0f6888",
+   "publicada": "2026-12-25T12:00+00:00",
+   "vista": "2026-12-25T12:22+00:00",
+   "resumen": "Investigadores da KU Leuven e do VIB usaram an&#xe1;lise qu&#xed;mica, intelig&#xea;ncia artificial e prova humana para recriar caracter&#xed;sticas associadas ao &#xe1;lcool em cervejas sem &#xe1;lcool",
+   "texto": "Investigadores da KU Leuven e do VIB usaram análise química, inteligência artificial e prova humana para recriar características associadas ao álcool em cervejas sem álcool\nAtualmente, cada vez mais pessoas bebem cerveja, vinho e mocktails sem álcool. Isso é positivo, afirma Kevin Verstrepen, professor de genética e genómica na KU Leuven, uma universidade de investigação na Bélgica, e no VIB, o Instituto Flamengo de Biotecnologia. As bebidas em si, no entanto, deixam algo a desejar.\nQuando se retira o álcool de uma bebida, não se perde apenas os efeitos intoxicantes, explicoa o especialista. Perde-se também sabores, aromas e sensações subtis, qualidades inimitáveis que criam aquilo a que ele se refere como a \"impressão alcoólica\".\nVerstrepen e a sua equipa questionaram-se: seria possível reintroduzir essas qualidades?\nRecorrendo a uma combinação de análise química, inteligência artificial e o bom e velho discernimento humano, descobriram fórmulas químicas para tornar as bebidas sem álcool mais… agradáveis de beber.\nOs resultados foram publicados na terça-feira na revista Nature Communications.\n\"Alguém está interessado em provar algumas centenas de cervejas?\"\nOs cientistas do laboratório de microbiologia de Verstrepen estudam principalmente leveduras para processos industriais, procurando as melhores estirpes para os fabricantes de cerveja ou para ajudar os produtores de biocombustíveis a melhorar os seus rendimentos.\nPerceberam que estavam especialmente bem equipados para tentar resolver um problema relativamente novo.\nNa Europa e nos Estados Unidos, as pessoas estão a beber menos álcool. Uma recente sondagem da Gallup revelou que a percentagem de adultos norte-americanos que afirmam consumir álcool caiu para 54%, o valor mais baixo desde que o grupo começou a acompanhar esta tendência há quase 90 anos. A Geração Z e a geração Y, em particular, estão a reduzir o consumo de álcool, segundo revelaram outras investigações.\nExiste um mercado em crescimento de bebidas não alcoólicas (por vezes denominadas \"NA\") que oferecem uma alternativa à cerveja, ao vinho e às bebidas espirituosas tradicionais, mas muitas delas são dececionantes.\n\"Vivo na Bélgica. Gostamos das nossas cervejas\", afirma Kevin Verstrepen. E embora as cervejas sem álcool estejam a tornar-se mais populares, não estão à altura das expectativas. \"Queríamos colmatar essa lacuna porque queremos incentivar o consumo de mais cerveja sem álcool. Mas isso também significa que têm de ser boas\".\nPara esta experiência, Kevin Verstrepen e a sua equipa tiveram primeiro de ir comprar cerveja. Recolheram mais de 300 cervejas locais e internacionais - pale ales, stouts escuras e praticamente tudo o que há entre elas - em lojas próximas. Depois, analisaram amostras dessas cervejas em máquinas chamadas cromatógrafos e outros dispositivos para detetar e medir os compostos químicos presentes em cada uma.\nCompreender a composição química foi um passo importante, mas também precisavam de saber qual era o sabor das cervejas. Felizmente, o laboratório dispõe de uma sala de degustação dedicada e está localizado num campus universitário.\n\"Como podem imaginar, se publicássemos um anúncio a dizer: ‘Ei, alguém está interessado em provar algumas centenas de cervejas?’, não faltam voluntários\", diz Verstrepen.\nEntre os voluntários, os investigadores selecionaram 39 \"superprovadores\" capazes de perceber consistentemente diferenças subtis entre as cervejas. Foi-lhes pedido que classificassem as bebidas em 50 categorias de sabor e aroma, tais como notas frutadas tropicais e cítricas.\nAo longo de vários meses, os provadores compilaram milhares de notas de degustação. Os investigadores introduziram então essas notas, juntamente com as análises químicas que tinham realizado, em modelos de aprendizagem automática para determinar quais os componentes químicos que mais contribuíam para o sabor, aroma e sensação na boca das cervejas.\nA análise do sabor\nPara produzir bebidas sem álcool, os cervejeiros, destiladores e produtores de vinho costumam partir de um produto padrão e remover o álcool por evaporação. Aquecem a bebida e o álcool, que é mais volátil do que a água, evapora-se. Mas, juntamente com os seus efeitos intoxicantes, desaparecem também algumas das propriedades sensoriais intrínsecas do álcool: a ligeira sensação de ardor que se sente ao engolir, por exemplo, e a textura da bebida, difícil de descrever, chamada de sensação na boca.\nOs compostos aromáticos também se perdem no processo. Quando se bebe, os compostos voláteis da bebida sobem pela garganta e estimulam os recetores no nariz, o que tem um forte efeito no sabor. Sem eles, a bebida simplesmente não sabe ao mesmo.\nO mercado das cervejas sem álcool ainda é pequeno em comparação com o das cervejas normais, afirma Devin Peterson, Professor Distinto do CFAES no departamento de ciência e tecnologia alimentar da Universidade Estadual de Ohio, que não participou na investigação. Se se quiser que cresça, disse ele, é preciso oferecer mais opções aos consumidores e essas opções têm de ser mais apelativas.\n\"O que acho que este estudo faz bem é analisar o sabor de uma forma abrangente, o que é necessário para melhorar\" as cervejas sem álcool, afirma.\nAs análises de IA de Kevin Verstrepen identificaram vários compostos que imitam essas qualidades essenciais. Em particular, o estudo descobriu que a adição de moléculas de açúcar complexas chamadas dextrinas e de glicerol, um álcool natural que não embriaga, pode conferir às cervejas sem álcool a sensação na boca esperada das cervejas normais.\nA sensação de calor pode ser recriada com uma combinação de vitamina B3 e piperina, que confere o sabor apimentado à pimenta preta.\nKevin Verstrepen e a sua equipa ajustaram a fórmula para diferentes estilos de cerveja, bem como para gin sem álcool e vinho espumante. O investigador vê uma oportunidade de vender as misturas a produtores de bebidas para tornar os seus produtos sem álcool mais satisfatórios.\nGostaria também de estabelecer parcerias com outros laboratórios para aplicar técnicas de aprendizagem automática ao desenvolvimento de alimentos sustentáveis, saudáveis e com melhor sabor, tais como alternativas ao queijo não lácteas. \"Consigo pensar em produtos vegetarianos que ainda não têm um sabor tão bom quanto poderiam ter\", exemplifica.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Algarvios não falham tradição: está dado o tradicional mergulho de Natal",
+   "enlace": "https://cnnportugal.iol.pt/videos/algarvios-nao-falham-tradicao-esta-dado-o-tradicional-mergulho-de-natal/6b2e4dde0cf22114c912c514",
+   "publicada": "2026-12-25T11:43+00:00",
+   "vista": "2026-12-25T12:22+00:00",
+   "resumen": "&lt;p&gt;O tradicional mergulho de Natal no Algarve aconteceu esta manh&#xe3; e reuniu v&#xe1;rios corajosos que se atiraram ao mar em Arma&#xe7;&#xe3;o de P&#xea;ra. A rep&#xf3;rter da CNN Portugal Carla Marques Cordeiro falou com alguns dos banhistas.&lt;/p&gt;",
+   "texto": "Algarvios não falham tradição: está dado o tradicional mergulho de Natal\n\t                Há 35 min\n\t            \nO tradicional mergulho de Natal no Algarve aconteceu esta manhã e reuniu vários corajosos que se atiraram ao mar em Armação de Pêra. A repórter da CNN Portugal Carla Marques Cordeiro falou com alguns dos banhistas.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Época das chuvas em Moçambique mata 66 e destrói 1.202 casas",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3104975/epoca-das-chuvas-em-mocambique-mata-66-e-destroi-1202-casas#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-25T12:13+00:00",
+   "vista": "2026-12-25T12:22+00:00",
+   "resumen": "",
+   "texto": "Pelo menos 66 pessoas morreram e 1.202 casas foram destruídas nos primeiros três meses da época das chuvas em Moçambique, segundo balanço divulgado hoje pelo Instituto Nacional de Gestão e Redução do Risco de Desastres (INGD). De acordo com a atualização feita ao início da tarde pelo INGD, a época das chuvas, iniciada em outubro, afetou até agora 35.707 pessoas, correspondentes a 7.486 famílias, registando-se ainda 84 feridos e seis desaparecidos. Em cinco dias registaram-se mais 12 mortos, tendo em conta o balanço anterior. Na época chuvosa e ciclónica de outubro de 2025 a abril de 2026, Moçambique registou 314 mortos e 1.684.963 pessoas afetadas, segundo o histórico do INGD. O balanço atual aponta para 1.202 habitações totalmente destruídas em quase três meses, 6.131 parcialmente destruídas e outras 10 inundadas, além de danos em 27 unidades sanitárias e 39 casas de culto. No setor da educação, as chuvas afetaram 54 escolas, incluindo 200 salas de aula e sete blocos administrativos, com impacto em 18.301 alunos e 268 professores. Na agricultura, o INGD contabiliza 791 hectares de áreas agrícolas afetadas, dos quais 33 hectares foram dados como perdidos, prejudicando 680 agricultores. Na rede elétrica, foram contabilizados até ao momento 92 postes danificados, bem como uma linha de distribuição de energia afetada, numa extensão de sete quilómetros. Quanto às infraestruturas rodoviárias, pontes, aquedutos, sistemas de abastecimento de água e torres de telecomunicações, o balanço apresenta a indicação de ausência de informação, não permitindo quantificar eventuais danos. O INGD indica igualmente que não existem centros de acomodação abertos, ativos ou encerrados no âmbito deste balanço, nem pessoas registadas nestas estruturas. Leia Também: Sul de Moçambique sob alerta vermelho com chuvas e ventos fortes no Natal",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Preços dos combustíveis vão subir na próxima semana. Quanto?",
+   "enlace": "https://www.noticiasaominuto.com/economia/3104972/irao-gasoleo-deve-subir-2-centimos-e-gasolina-1-5-centimos-na-proxima-semana-anarec#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-25T12:10+00:00",
+   "vista": "2026-12-25T12:22+00:00",
+   "resumen": "",
+   "texto": "O preço por litro do gasóleo deverá subir dois cêntimos e o da gasolina 1,5 cêntimos na próxima semana, de acordo com a estimativa divulgada hoje pela Associação Nacional de Revendedores de Combustíveis (Anarec). Com base nos atuais valores da Direção-Geral de Energia e Geologia (DGEG), e caso se confirmem estas previsões (feitas com base nos preços da matéria-prima no fecho dos mercados de quinta-feira), o preço médio do diesel vai aumentar para 1,938 euros por litro e o da gasolina vai recuar para os 1,862 euros por litro na semana de 28 de dezembro a 03 de janeiro. A média final só ficará fechada ao final do dia, podendo ainda registar alterações em função da evolução das cotações internacionais do petróleo, e o custo final na bomba poderá variar conforme o posto de abastecimento, a marca e a localização. Uma atualização do desconto do Imposto sobre os Produtos Petrolíferos (ISP) também pode alterar os valores previstos. O Governo comprometeu-se a aplicar uma redução extraordinária e temporária no ISP sempre que se verifique um aumento do preço dos combustíveis superior a 10 cêntimos por litro face aos valores registados na semana de 02 a 06 de março, para mitigar a escalada de preços. Os preços dos combustíveis continuam a ser impactados pela guerra no Irão, a tensão geopolítica no Médio Oriente e o consequente fecho do estreito de Ormuz, por onde passa 20% do comércio de petróleo e gás natural, bem como pelos ataques a refinarias no contexto da guerra na Ucrânia. Na quinta-feira, o preço do contrato genérico de barril de Brent, de referência na Europa, subiu 0,15 dólares na Intercontinental Exchange (ICE) em Londres, face ao fecho da sessão anterior de 90,65 dólares. Preço eficiente dos combustíveis: Gasolina a 1,870€ e gasóleo a 1,947€ O preço eficiente dos combustíveis desceu esta semana, segundo a ERSE. A gasolina situa-se agora em 1,870 euros por litro e o gasóleo em 1,947 euros por litro. Esta evolução, impulsionada pela queda das cotações internacionais, serve de referência para os consumidores avaliarem os preços praticados nos postos de abastecimento. Lusa | 17:52 - 22/12/2026",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Ex-Sporting admite alcançar recorde de Messi: \"Se continuar assim...\"",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3104969/ex-sporting-admite-alcancar-recorde-de-messi-se-continuar-assim#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-25T12:08+00:00",
+   "vista": "2026-12-25T12:22+00:00",
+   "resumen": "",
+   "texto": "O avançado brasileiro Raphinha concedeu, esta sexta-feira, uma extensa entrevista ao jornal desportivo espanhol Mundo Desportivo , na qual, entre outros temas, revelou que a conquista da Liga dos Campeões é o seu grande sonho para 2027. \"Desafios para 2027? Quanto aos meus desafios, não diria que são apenas desportivos; diria que são também pessoais, porque quando se propõe ganhar tudo com o Barcelona, esses são desafios pessoais que nos tornam melhores. No fim de contas, é a pessoa que vamos ser no futuro. Por isso, os meus desafios desportivos e pessoais são sempre ganhar tudo com o Barcelona. Tudo\", começou por dizer o antigo jogador do Sporting. \"A verdade é que é muito difícil dizer isto. Quando fiz 30 anos, perguntaram-me se me sentia bem fisicamente. E respondi que estou na minha melhor forma, tanto a nível profissional como pessoal. Sou uma pessoa muito feliz, não tenho nada de que me queixar, acho que tenho tudo. Tenho a minha família feliz comigo, a minha mulher, o meu filho e eu somos super felizes. Acho que já sou uma pessoa realizada e pedir mais alguma coisa seria pedir demais da minha parte\", acrescentou. Raphinha estreou-se como capitão do Barcelona esta temporada e admite que nunca tinha pensado atingir este estatuto quando chegou à Catalunha. \"Quando cheguei a este clube, nunca imaginei ser o primeiro capitão do Barça, porque para mim era algo muito distante, muito longínquo. E poder realizar um sonho que nem sequer pensava ter é algo muito gratificante. Sinto-me muito orgulhoso e muito grato por isso\", vincou. Com 29 golos na temporada, Raphinha não revelou qual a meta de golos que quer atingir esta época, que já está definida, mas não descartou a possibilidade de atingir 50 golos na La Liga, como Lionel Messi. \"Tenho números anotados, mas não os posso revelar para não dar azar. Diria que são mais de 30 golos, mas só comecei a fazer estas contas depois de ter começado a marcar golos. No início eram menos, mas depois propus-me atingir um número um pouco mais elevado. Mas são mais de 30. Talvez no final da época vos diga se consegui ou não atingir o meu objetivo\", destacou o internacional pelo Brasil. \"Se continuar assim como estou neste momento, não é nenhuma loucura. Mas chegar aos 50 golos numa época não é algo normal. As pessoas tentam comparar-me com o Messi, mas, para mim, não há comparação possível. Para mim, ele é um futebolista de outro nível, de outro mundo. Para ele, sim, para ele era algo normal chegar aos 50 golos. Mas não é normal, isto é só para alguns. Se eu chegar aos 50 golos, isso será para mim um motivo de muito orgulho\", finalizou. Barcelona goleia Celta de Vigo e foge do Real Madrid com show de Raphinha O FC Barcelona goleou hoje o Celta de Vigo por 4-1, em jogo da 15.ª jornada da Liga espanhola de futebol, deixando provisoriamente o Real Madrid, de José Mourinho, a nove pontos. Lusa | 23:02 - 05/12/2026",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "À procura de casa? Eis os 10 municípios onde comprar ficou mais barato",
+   "enlace": "https://www.noticiasaominuto.com/economia/3104231/a-procura-de-casa-eis-os-10-municipios-onde-comprar-ficou-mais-barato#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-25T12:02+00:00",
+   "vista": "2026-12-25T12:22+00:00",
+   "resumen": "",
+   "texto": "A crise da habitação tem sido um tema em destaque este ano, com os preços das casas cada vez mais elevados. No entanto, há 10 municípios que inverteram essa tendência no último ano. Sabe quais são? Segundo uma análise do Idealista, \"os preços das casas desceram no último ano em vários munícipios do país\". Desta forma, \"a maior descida anual foi registada em Alijó, no distrito de Vila Real, onde o preço mediano da habitação caiu para 17% para 833 euros por metro quadrado\". Logo depois surge a Ribeira Brava, na ilha da Madeira, \"com uma descida de 15,4% e um preço mediano de 3.418 euros/m2, o mais elevado dos 10 munícipios\". A completar este top 3 está Cinfães, no distrito de Viseu, \"onde os preços recuaram 14,2% para 900 euros/m2\". Também no distrito de Viseu, surge São Pedro do Sul, que \"registou uma descida de 8,6% para 1.052 euros/m2\". Já Condeixa-a-Nova, em Coimbra, teve \"uma descida de 6%, para 1.570 euros/m2\". Em Macedo de Cavaleiros e Miranda do Douro, no distrito de Bragança, os preços caíram 5% e 4,4%, respetivamente. A lista, segundo o Idealista, fica completa com Valença, em Viana do Castelo, Tábua, em Coimbra, e Mondim de Basto, em Vila Real. © Idealista Na mesma análise, o Idealista dá ainda conta de que \"entre os municípios mais baratos de cada distrito e ilha, só dois registam descidas\". São eles: Miranda do Douro, no distrito de Bragança, (499 euros/m2) e Pinhel, no distrito da Guarda (455 euros/m2). Por outro lado, Santiago do Cacém, no distrito de Setúbal, \"regista o valor mais alto, com 2.767 euros/m2\". Segue-se Santana, na ilha da Madeira, (2.134 euros/m2), e Angra do Heroísmo, nos Açores (1.849 euros/m2). Leia Também: Seguro defende habitação em Oeiras e pede fim a burocracia estatal",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Receita de Natal? O pão recheado de Sara Sousa Pinto que \"nunca falha\"",
+   "enlace": "https://www.noticiasaominuto.com/fama/3100657/receita-de-natal-o-pao-recheado-de-sara-sousa-pinto-que-nunca-falha#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-25T12:00+00:00",
+   "vista": "2026-12-25T12:22+00:00",
+   "resumen": "",
+   "texto": "Chegada a época dos jantares e almoços de Natal, apresentamos-lhe hoje a sugestão da jornalista Sara Sousa Pinto para conseguir a entrada perfeita - que vai deixar os convidados rendidos. A jornalista e apresentadora decidiu partilhar com os seguidores do Instagram a sua receita de pão recheado. \"Época dos jantares de Natal e têm de levar uma entradinha? Pão recheado nunca falha e tooodos adoram\", enalteceu. Ingredientes: Pão grande; Um frasco de azeitonas verdes sem caroço; Um frasco de maionese; Queijo ralado; Bacon; Salsa; Pimenta; Azeite. Preparação: Comece por fazer um corte na parte superior do pão e retire todo o miolo do interior, para que este fique com espaço para a colocação dos ingredientes. Regar o interior do pão com azeite e acrescentar meio frasco de maionese. Cortar as azeitonas em pedaços pequenos e colocar no interior do pão, bem como o bacon. Misturar bem e acrescentar a outra metade do frasco de maionese. Acrescente uma pitada de pimenta, salsa e, por fim, o queijo ralado. \"Mais um bocadinho de azeite e vai ao forno, a 180 graus durante 20 minutos\". \"E fica ótimo\", garantiu a jornalista e apresentadora. Veja na galeria o vídeo com a receita completa do pão recheado à moda de Sara Sousa Pinto. Fátima Lopes partilha receita de bolachas de gengibre para o Natal A apresentadora Fátima Lopes publicou esta semana um vídeo nas redes sociais com todos os passos da sua receita de bolachas de gengibre, que se adequa à época. \"Acho que vão gostar.\" Notícias ao Minuto | 12:00 - 13/12/2026",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Montanha Pico Festival apresenta 80 obras, incluindo \"Vindima\"",
+   "enlace": "https://www.noticiasaominuto.com/cultura/3104970/montanha-pico-festival-apresenta-80-obras-incluindo-vindima-de-luis-galvao-teles#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-25T11:43+00:00",
+   "vista": "2026-12-25T12:22+00:00",
+   "resumen": "",
+   "texto": "A 13.ª edição do Montanha Pico Festival, nos Açores, arranca a 08 de janeiro de 2027, na ilha do Pico, com cerca de 80 obras cinematográficas, incluindo a apresentação antecipada de \"Vindima\" de Luís Galvão Teles. De acordo com a associação MiratecArts, que produz o festival, entre longas-metragens, curtas-metragens e vídeos, a programação da 13.ª edição reúne cerca de 80 produções, distribuídas pelos auditórios da Madalena, Municipal das Lajes do Pico e do Museu do Pico. O festival decorre de 08 a 15 de janeiro de 2027, no Pico. Entre 22 e 29 janeiro realizam-se sessões especiais, segundo o programa divulgado pela MiratecArts. Ainda segundo a programação, o festival anual de cinema e artes, que se realiza no Pico, no ponto mais alto de Portugal, \"a ilha montanha\", inclui o Encontro Audiovisual Açoriano e os PAA - Prémios Audiovisuais Açorianos. \"É uma celebração da sétima arte como nunca antes vista por estas paragens,\" sublinha Terry Costa, fundador do Montanha Pico Festival e diretor artístico da MiratecArts, associação sediada na ilha do Pico, citado numa nota divulgada pela associação MiratecArts. A duas semanas do evento, a associação adianta que estão já confirmadas as presenças de mais de 40 cineastas, provenientes dos Emirados Árabes Unidos, França, Canadá, EUA e de várias regiões de Portugal, incluindo Luís Galvão Teles, que apresenta a sua obra mais recente, \"Vindima\". Adaptado do romance homónimo de Miguel Torga, o filme conta com um elenco do cinema e da televisão nacional, incluindo a participação especial de Ruy de Carvalho. O elenco reúne Maria de Medeiros, Miguel Borges, José Condessa, Joana Pialgata, Ricardo Pereira, Diogo Infante, e a atriz luso-brasileira Laura Dutra, entre outros. A MiratecArts refere que o filme leva o público até 1950 ao cenário do Douro, património mundial da humanidade. \"Um grupo de trabalhadores sazonais da vindima luta pela sobrevivência sob o jugo de um patrão brutal. Numa terra onde impera o silêncio e a opressão, desejos proibidos irão destruir a ordem coletiva e empurrar patrões e trabalhadores para a tragédia e a inevitável mudança\", descreve ainda. Numa nota enviada à MiratecArts, Luís Galvão Teles confirma a sua presença no festival, numa sessão que \"assume um significado especial para o público da ilha do Pico, também marcada pela paisagem da vinha classificada como Património Mundial da UNESCO. O público terá oportunidade de assistir ao filme antes da sua estreia comercial nacional e de conhecer o realizador, a 09 de janeiro, às 19:30 locais (20:30 em Lisboa), numa sessão no auditório da Madalena, adianta a associação. A apresentação do filme resulta de uma parceria com o Instituto da Vinha e do Vinho dos Açores. Os bilhetes estarão disponíveis duas horas antes da sessão. \"Vindima\" estreou no Festival de Cinema de Mar del Plata, na Argentina, encerrou o Tribeca Lisboa e deverá chegar às salas de cinema de Portugal no final da primavera. A associação destaca, na sua página oficial, que o Montanha Pico Festival \"é uma apresentação de artes\" para incentivar o debate sobre \"assuntos de importância sobre montanhas e cultura de montanha\". A programação completa e outras informações sobre a 13.ª edição do Montanha Pico Festival podem ser consultadas em picofestival.com e nas redes sociais da MiratecArts. Leia Também: Presidente do Governo dos Açores apela à resiliência do \"ser açoriano\"",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Pânico na Euroliga. Basquetebolista bate com a cabeça e perde os sentidos",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3104966/panico-na-euroliga-basquetebolista-bate-com-a-cabeca-e-perde-os-sentidos#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-25T11:40+00:00",
+   "vista": "2026-12-25T12:22+00:00",
+   "resumen": "",
+   "texto": "Viveram-se momentos de pânico na noite da passada quarta-feira no jogo entre o Olimpia Milano e o Paris Basketball, da 19.ª jornada da Euroliga de basquetebol. A partida esteve interrompida durante largos minutos para que fosse prestada assistência a Leandro Bolmaro, extremo argentino da equipa de Milão, no terceiro período. O lance ocorreu aos quatro minutos do terceiro período, com o marcador em 57-52. Após intercetar uma bola, o jogador arrancou em contra-ataque isolado para concluir com um afundanço. Contudo, e após largar o aro, sofreu um ligeiro contacto com Allan Dokossi, perdeu o equilíbrio e caiu de frente no piso, batendo com violência com a cabeça e o pescoço no chão, perdendo os sentidos. O jogo no Unipol Forum, em Milão, foi interrompido imediatamente para que as equipas médicas prestassem assistência ao argentino. Bolmaro recuperou a consciência ainda no pavilhão e foi transportado ao hospital. De acordo com o Olimpia Milano, o basquetebolista sofreu uma concussão cerebral, mas estava consciente e a mexer os quatro membros. \"Os exames complementares revelaram resultados negativos. Uma ressonância magnética ao ombro - que lhe causava dor na sequência da queda - também revelou resultados negativos. Leandro Bolmaro receberá alta hoje do hospital e entrará num período de repouso absoluto. O Olimpia Milano gostaria de agradecer à equipa médica de serviço no pavilhão e à equipa da ambulância que transportou Leandro para o hospital. A sua contribuição garantiu o sucesso da intervenção de emergência\", pode ler-se na nota emitida pela equipa italiana na tarde de quinta-feira. Confira as imagens do momento. Neemias Queta brilha com 17 pontos e 16 ressaltos no triunfo dos Celtics O poste português Neemias Queta somou 17 pontos e 16 ressaltos no triunfo caseiro dos Boston Celtics sobre os Portland Trail Blazers, por 107-104, após prolongamento, na jornada de quarta-feira da NBA. Lusa | 11:01 - 24/12/2026",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Papa destaca \"guerras no mundo e injustiças dos pobres\" na missa de Natal",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3104967/papa-destaca-guerras-no-mundo-e-injusticas-dos-pobres-na-missa-de-natal#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-25T11:26+00:00",
+   "vista": "2026-12-25T12:22+00:00",
+   "resumen": "",
+   "texto": "O papa Leão XIV afirmou hoje, durante a missa de Natal, que na raiz das guerras está o \"desprezo pela pessoa\" e pela sua dignidade, denunciando a pretensão de submeter o ser humano a diversos interesses, nomeadamente através da tecnologia. \"A festa do Natal confere-nos, a nós, cristãos, uma grande responsabilidade: a de anunciar ao mundo que a nossa humanidade tem um rosto que não pode ser violentado\", proclamou na homilia perante milhares de fiéis na Basílica de São Pedro, no Vaticano. Neste sentido, afirmou que \"as atuais guerras no mundo, as injustiças que os pobres continuam a sofrer e a violência de que são vítimas os mais frágeis têm como raiz o desconhecimento do rosto humano, o desprezo pela pessoa e a negação da sua dignidade\". Leão XIV, que celebra o seu segundo Natal como pontífice, menos de três meses depois de ter sido submetido a uma cirurgia pulmonar, defendeu hoje o valor desta celebração na defesa do ser humano perante os interesses que atualmente ameaçam o mundo. \"No tempo que estamos a viver, enquanto os desafios colocados pela inteligência artificial e pelo progresso tecnológico se tornam cada vez mais complexos e urgentes, ressoa com renovada e verdadeira força o anúncio do Deus encarnado\", afirmou. O pontífice norte-americano considerou que o valor do Natal, que celebra a encarnação de Deus num menino, Jesus Cristo, aponta \"uma direção oposta\" à \"pretensão de submeter o humano a lógicas económicas e de domínio\". \"Contemplemos o menino Jesus: nele, o Criador omnipotente vem até nós como criatura frágil, dependente e necessitada em tudo dos nossos cuidados e, contudo, precisamente por isso, livre de toda a lógica de poder e de utilitarismo\", sublinhou. Neste sentido, defendeu que o progresso tecnológico e científico só pode ser considerado como tal se \"reconhecer no humano o critério do seu próprio desenvolvimento\". \"Por isso, não nos acomodemos à mentalidade deste mundo, mas habitemo-lo à luz da Encarnação\", concluiu. A missa de Natal, um dos ritos mais importantes do calendário litúrgico, reuniu milhares de fiéis na Basílica de São Pedro e será seguida da tradicional bênção 'Urbi et Orbi' (à cidade e ao mundo), que o Papa dará a partir da varanda central da basílica. \"Que esta paz do Natal cresça e se espalhe hoje por todo o mundo\" O Papa Leão XIV manifestou hoje o desejo de que a \"paz do Natal\" se espalhe por todo o mundo, durante a homilia da missa da véspera de Natal, celebrada na Basílica de São Pedro, no Vaticano. Lusa | 23:18 - 24/12/2026",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Papa alerta para as crianças que sofrem com “escuridão e o frio” que invadem o Mundo",
+   "enlace": "https://rr.pt/noticia/religiao/2026/12/25/papa-alerta-para-as-criancas-que-sofrem-com-escuridao-e-o-frio-que-invadem-o-mundo/498874/?utm_medium=rss",
+   "publicada": "2026-12-25T11:53+00:00",
+   "vista": "2026-12-25T12:22+00:00",
+   "resumen": "Leão XIV passou em revista os principais conflitos que assolam o Mundo com os olhos postos no sofrimento dos mais novos.",
+   "texto": "Natal\nPapa alerta para as crianças que sofrem com “escuridão e o frio” que invadem o Mundo\n25 dez, 2026 - 11:53 • Aura Miguel , João Carlos Malta\nLeão XIV passou em revista os principais conflitos que assolam o Mundo com os olhos postos no sofrimento dos mais novos.\nNo “urbi et orbi” deste Natal, o Papa Leão XIV enumerou, esta sexta-feira, os locais e os temas em que a “escuridão e as trevas” estão a invadir a vida do Homem e pediu um novo despertar à Humanidade invadida pelo “sono da razão e da responsabilidade”. O Santo Padre pôs o foco da mensagem nas crianças que sofrem com as guerras e outro tipo de violências.\n“É a escuridão e o frio que sofrem as crianças na Ucrânia, onde, cada vez mais frequentemente, se fazem vítimas entre a população civil. É a escuridão e o frio que padecem as crianças de Gaza, cuja situação se agrava devido à insuficiência da ajuda humanitária e às chuvas dos últimos meses. É a escuridão e a fome que sentem as crianças do Sudão, atravessado pelo prolongamento de uma guerra interminável e por uma crise humanitária que deixa milhões de pessoas sem alimentos e medicamentos”, nomeou o Papa.\nResumiu de seguida esta ideia, afirmando que é na “escuridão dos numerosos conflitos que estão a ser travados neste momento, nos quais também se cometem graves violações do direito humanitário”.\nHomília de Natal\nPapa preocupado com os desafios que a Inteligência Artificial põe à Humanidade\nNa homília de Natal, Leão XIV mostrou também estar(...)\nLeão XIV quis dar, no entanto, uma mensagem de esperança e agradecimento em relação “aos homens e mulheres de boa vontade, aos artífices da paz, àqueles que se empenham incansavelmente por criar concórdia e sanar as divisões”, “àqueles que acreditam na força do direito e não no direito da força”.\nAinda em relação às crianças, o Papa mostrou-se preocupado com “os mais pequenos abandonados e os órfãos”, e aqueles que “foram vítimas de violência e aqueles que são obrigados a crescer nas ruas ou a trabalhar”.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\n“É a escuridão das crianças a quem foi negado o direito de nascer”, enfatizou.\nA preocupação do Santo Padre foi também para “as pessoas solitárias e aquelas que vivem sem abrigo, que não têm um lar onde se possam aquecer”. “É a escuridão de quem perdeu a alegria de viver e o sentido da existência”, lamenta.\nO Papa olhou ainda para as cidades “onde aumenta a violência, especialmente entre os jovens”. E apontou para sociedades inteiras, que quando “são dominadas mais pela sede de lucro e de sucesso do que pela vontade de construir, em conjunto, o seu próprio futuro”.\nE, por isso, conclui que “é a treva da humanidade ferida pelo pecado, que está na origem de toda a escuridão e que priva o homem da visão de Deus”.\nLeão XIV apelou a um despertar da Humanidade para “fazer desabrochar a sua plena dignidade e responsabilidade”.\nNuma época, que caracteriza como de “extraordinários desenvolvimentos tecnológicos”, o Papa alerta para “tantas contradições”, que exigem um “«despertar» das consciências”.\nNuma mensagem de esperança, o Sumo Pontífice acredita que “a luz brilha nas trevas, e as trevas não a venceram”.\nMas reconhece, por fim, que a muita “resistência [que] oferecem as trevas”, “quanta escuridão ainda nos envolve!”.\nGuerra na Ucrânia\nPapa falou com Zelensky e manifestou esperança num \"cessar-fogo definitivo\"\nDurante a conversa telefónica, Leão XIV reafirmou (...)\n- Noticiário das 11h\n- 25 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias Ahora",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Darias da las gracias y Bermúdez apela a los cuidados: así son sus vídeos de felicitación navideña",
+   "enlace": "https://www.eldiario.es/canariasahora/politica/darias-da-gracias-bermudez-apela-cuidados-son-videos-felicitacion-navidena_1_13759080.html",
+   "publicada": "2026-12-25T11:39+00:00",
+   "vista": "2026-12-25T12:22+00:00",
+   "resumen": "La alcaldesa de Las Palmas de Gran Canaria apuesta por la fiesta y desdobla el género; el alcalde de Santa Cruz de Tenerife opta por la emoción y recuerda a quienes faltan El rey reclama “proteger los derechos básicos de los inmigrantes” en plena ofensiva de las derechas Las primeras autoridades de las dos capitales de Canarias han elegido este año el vídeo como soporte para felicitar la Navidad a sus vecinos y sus vecinas. Carolina Darias (PSOE ) y José Manuel Bermúdez (CC) comparten una idea en sus respectivas felicitaciones: la ciudad como casa común, pero la cuentan de forma muy distinta. ",
+   "texto": "Darias da las gracias y Bermúdez apela a los cuidados: así son sus vídeos de felicitación navideña\n0\nLas primeras autoridades de las dos capitales de Canarias han elegido este año el vídeo como soporte para felicitar la Navidad a sus vecinos y sus vecinas. Carolina Darias (PSOE) y José Manuel Bermúdez (CC) comparten una idea en sus respectivas felicitaciones: la ciudad como casa común, pero la cuentan de forma muy distinta. Darias escribe una carta de agradecimiento de 69 segundos. Bermúdez firma un relato de algo más de dos minutos sobre los cuidados, la ausencia y la soledad.\nBermúdez madrugó más en su envío a través de WhatsApp: lo hizo el martes 22 de diciembre, mientras que Darias esperó al 25, Día de Navidad, para lanzar el suyo a través de la misma aplicación de mensajería.\nEl vídeo de Carolina Darias es vertical, rápido y casi todo nocturno: muchas luces, fuegos artificiales, noria, conciertos y público emocionado. El de Bermúdez es horizontal, pausado y con aire de cine. Arranca de día, con barrios, una partida de cartas, un trabajador de la limpieza y un hombre que ayuda a otro mayor a bajar del coche. La Navidad no llega hasta pasado casi el minuto.\nTambién cambia el protagonismo. Darias habla a cámara unos siete segundos, una décima parte de la pieza. Bermúdez lo hace durante unos 50, cerca del 40%.\n“Gracias por llenar las calles de vida”, dice Darias, que define la ciudad como “nuestro gran proyecto compartido, nuestra casa común”, sin hacer ninguna alusión a la gestión municipal.\nBermúdez sí lo hace: habla de “escuchar, decidir, gestionar y estar presentes también cuando las cosas se complican”. Su mensaje más social es que “nadie debería sentirse solo”, y dedica un abrazo a quienes echan de menos a alguien. Cierra con “una ciudad que cuida de su gente”.\nNinguno de los dos textos incluye referencias religiosas más allá de la propia palabra Navidad.\nLenguaje inclusivo: Darias desdobla, Bermúdez no\nLa alcaldesa de Las Palmas de Gran Canaria arranca con un “querida vecina, querido vecino”, con el femenino por delante, y cita a “nuestros amigos y nuestras amigas”. Aun así, se le escapan “disfrutemos juntos” y “entre nosotros”.\nEl alcalde no desdobla nunca. Recurre a fórmulas neutras, como “personas que cuidan” o “quienes hacen posible esta ciudad”, pero las mezcla con masculinos genéricos: “los demás”, “nuestros mayores”, “los unos a los otros” y “entre todos”.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias Ahora",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "El 1-1-2 gestionó durante la Nochebuena y las primeras horas de Navidad 1.040 incidentes en Canarias , la mayoría relacionados con la seguridad",
+   "enlace": "https://www.eldiario.es/canariasahora/sociedad/112-gestiono-durante-nochebuena-primeras-horas-navidad-1-040-incidentes-canarias-mayoria-relacionados-seguridad_1_13759150.html",
+   "publicada": "2026-12-25T12:12+00:00",
+   "vista": "2026-12-25T12:22+00:00",
+   "resumen": "El Centro Coordinador de Emergencias y Seguridad recibió 1.835 llamadas entre las 18 horas del jueves 24 y las 06 horas del viernes 25, con una media de 153 por hora El Centro Coordinador de Emergencias y Seguridad (CECOES) 1 1 2 , servicio dependiente de la Consejería de Política Territorial, Cohesión Territorial y Aguas del Gobierno de Canarias, coordinó un total de 1.040 incidentes que precisaron la movilización de recursos de emergencias, desde las 18:00 horas del jueves 24 de diciembre hasta las 06:00 horas del Día de Navidad. Según informa en un comunicado, se gestionaron 1.835 llamada s",
+   "texto": "El 1-1-2 gestionó durante la Nochebuena y las primeras horas de Navidad 1.040 incidentes en Canarias , la mayoría relacionados con la seguridad\n0\nEl Centro Coordinador de Emergencias y Seguridad (CECOES) 1 1 2, servicio dependiente de la Consejería de Política Territorial, Cohesión Territorial y Aguas del Gobierno de Canarias, coordinó un total de 1.040 incidentes que precisaron la movilización de recursos de emergencias, desde las 18:00 horas del jueves 24 de diciembre hasta las 06:00 horas del Día de Navidad.\nSegún informa en un comunicado, se gestionaron 1.835 llamadas, con una media de 153 por hora y una media de 86 incidentes cada hora. Por cada incidente gestionado se puede recibir más de una llamada de alerta. Estos datos, representan un incremento del 66 % en el número de llamadas y del 45 % en el de incidentes, respecto a la misma franja horaria de la semana anterior.\nEl mayor incremento de la actividad se produjo a partir de la medianoche, cuando el volumen de llamadas aumentó un 162 %, registrándose el momento de mayor actividad entre las doce y la una de la madrugada, con 225 llamadas en apenas una hora.\nSi se analizan estos datos por tipologías, todos los sectores incrementaron su actividad en comparación con el periodo de referencia citado. Las intervenciones del sector de la seguridad (actos contra la propiedad, desorden en la vía pública, violencia…) fueron las más demandadas con 428 incidentes gestionados (el 41 % del total); le siguieron las asistencias sanitarias (enfermedad, consultas médicas, transportes secundarios desde centros de salud a hospitales…) con 415; las relacionadas con accidentes con 84 y las catalogadas como servicio de extinción de incendios, salvamento y rescate con 33.\nEl resto de los incidentes gestionados (50) correspondió a asistencias técnicas que engloba otro tipo de incidentes como los relacionados con desprendimientos en carreteras, caída de tendido eléctrico, rescate de animales o achiques de agua, entre otros.\nPor provincias, la Sala Operativa de Las Palmas gestionó 578 incidentes frente a los 475 de la Sala Operativa de Tenerife. Por islas, Lanzarote registra el mayor crecimiento porcentual (77,78%), mientras que Gran Canaria y Tenerife concentran el mayor volumen de actividad. En La Graciosa no se gestionaron incidentes durante el periodo mencionado.\nEl Centro Coordinador de Emergencias y Seguridad (CECOES) 112 del Gobierno de Canarias continúa fomentando las medidas de autoprotección de la población canaria con la difusión en redes sociales de la campaña “En navidad, cero riesgos”, con la difusión de una serie de video consejos. Los profesionales del 112 Canarias y de diversos servicios de emergencia ofrecen sencillas pautas para evitar los riesgos a los que podemos estar expuestos durante estas fiestas navideñas, por ser una época de celebraciones y espectáculos con gran afluencia de público.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias Ahora",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "El Hierro, en aviso naranja por viento en una Navidad con avisos por calima en toda Canarias que se extienden a este sábado",
+   "enlace": "https://www.eldiario.es/canariasahora/tiempo-canarias/hierro-aviso-naranja-viento-navidad-avisos-calima-canarias-extienden-sabado_1_13759056.html",
+   "publicada": "2026-12-25T11:57+00:00",
+   "vista": "2026-12-25T12:22+00:00",
+   "resumen": "Los avisos amarillos continúan el sábado: calima en todas las islas y viento en El Hierro y las cumbres de La Palma Aemet amplía los avisos para toda Canarias el día de Navidad La Agencia Estatal de Meteorología (Aemet) mantiene este viernes a El Hierro en aviso naranja por rachas de viento de 90 kilómetros por hora, que podrían superarse en zonas bajas del norte. Tenerife, La Gomera, La Palma, Lanzarote y Fuerteventura están en aviso amarillo por viento, y todo el Archipiélago lo está por calima. El sábado no hay avisos naranjas. El de calima termina a las 06.00 horas en Lanzarote y Fuerteven",
+   "texto": "El Hierro, en aviso naranja por viento en una Navidad con avisos por calima en toda Canarias que se extienden a este sábado\n0\nLa Agencia Estatal de Meteorología (Aemet) mantiene este viernes a El Hierro en aviso naranja por rachas de viento de 90 kilómetros por hora, que podrían superarse en zonas bajas del norte. Tenerife, La Gomera, La Palma, Lanzarote y Fuerteventura están en aviso amarillo por viento, y todo el Archipiélago lo está por calima.\nEl sábado no hay avisos naranjas. El de calima termina a las 06.00 horas en Lanzarote y Fuerteventura y a mediodía en el resto de islas. El de viento seguirá en El Hierro hasta las 19.00, hora a la que se activará otro en las cumbres de La Palma.\nEstos son los avisos de la Aemet, isla por isla:\nEl Hierro\n- Aviso naranja por viento: hasta las 16.00 del viernes, con rachas del sureste de 90 km/h.\n- Aviso amarillo por viento: desde las 16.00 del viernes hasta las 19.00 del sábado, con rachas de 80 km/h que podrían alcanzar los 90 de forma local.\n- Aviso amarillo por calima: hasta las 12.00 del sábado.\nLa Palma\n- Aviso amarillo por viento en el este: hasta las 14.00 del viernes, con rachas de 70 km/h en el entorno de Fuencaliente y en municipios al norte de Santa Cruz de La Palma.\n- Aviso amarillo por viento en las cumbres: de 19.00 a medianoche del sábado, con rachas de 70 km/h en la zona de El Paso y posibles picos ocasionales de 90.\n- Aviso amarillo por calima: hasta las 12.00 del sábado en toda la isla.\nTenerife\n- Aviso amarillo por viento: hasta las 15.00 del viernes en el área metropolitana, con rachas de 80 km/h en la fachada norte y posibles picos de 90 a sotavento de Anaga. También puede haber rachas muy fuertes a sotavento de la dorsal y, con menor probabilidad, en las costas del oeste.\n- Aviso amarillo por fenómenos costeros: hasta las 16.00 del viernes en el este, sur y oeste, por viento de fuerza 7 (de 51 a 60 km/h) en el canal con La Gomera.\n- Aviso amarillo por calima: hasta las 12.00 del sábado en toda la isla.\nLa Gomera\n- Aviso amarillo por viento: hasta las 15.00 del viernes, con rachas de 70 km/h en las vertientes noroeste y suroeste.\n- Aviso amarillo por fenómenos costeros: hasta las 16.00 del viernes, por viento de fuerza 7 al norte de la isla y en el canal con Tenerife.\n- Aviso amarillo por calima: hasta las 12.00 del sábado.\nLanzarote y Fuerteventura\n- Aviso amarillo por viento: hasta las 14.00 del viernes en la mitad oeste, con rachas de 80 km/h y picos ocasionales de 90.\n- Aviso amarillo por calima: hasta las 06.00 del sábado, con concentraciones de polvo en superficie probablemente significativas.\nGran Canaria\n- Aviso amarillo por calima: hasta las 12.00 del sábado en toda la isla. Es su único aviso.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias Ahora",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Condenada una pareja de La Palma por tráfico de cocaína",
+   "enlace": "https://www.eldiario.es/canariasahora/lapalmaahora/sucesos/condenada-pareja-palma-trafico-cocaina_1_13759090.html",
+   "publicada": "2026-12-25T11:42+00:00",
+   "vista": "2026-12-25T12:22+00:00",
+   "resumen": "El fallo se produjo tras alcanzar las partes un acuerdo de conformidad antes del inicio de la vista oral, por lo que la resolución ya es firme La Audiencia Provincial de Santa Cruz de Tenerife ha condenado a 4 años y dos meses de cárcel a un hombre y a 3 y 2 meses a una mujer de La Palma como autores de un delito contra la salud pública por tráfico de cocaína así como al pago cada uno de 60.000 euros. El fallo se produjo tras alcanzar las partes un acuerdo de conformidad antes del inicio de la vista oral, por lo que la resolución ya es firme. Según recoge el relato de hechos, los acusados circ",
+   "texto": "Condenada una pareja de La Palma por tráfico de cocaína\n0\nLa Audiencia Provincial de Santa Cruz de Tenerife ha condenado a 4 años y dos meses de cárcel a un hombre y a 3 y 2 meses a una mujer de La Palma como autores de un delito contra la salud pública por tráfico de cocaína así como al pago cada uno de 60.000 euros.\nEl fallo se produjo tras alcanzar las partes un acuerdo de conformidad antes del inicio de la vista oral, por lo que la resolución ya es firme.\nSegún recoge el relato de hechos, los acusados circulaban el 25 de marzo de 2025 en una furgoneta a alrededor de las 12:50 horas, cuando fueron detenidos en un control preventivo de seguridad ciudadana de la Guardia Civil.\nLa interceptación tuvo lugar en el cruce de los caminos de El Callao, Los Pinos y Triana, en Los Llanos de Aridane (La Palma).\nDurante el registro del vehículo, los agentes hallaron una mochila en cuyo interior se ocultaban dos calcetines con quince paquetes de cocaína.\nEl alijo arrojó un peso neto total de 752,18 gramos y una pureza del 82 %.\nDe acuerdo con la valoración judicial, la venta ilícita de esta sustancia en el mercado habría reportado a los implicados un beneficio estimado de 44.500 euros.\nEn principio la Fiscalía pedía 5 años de prisión para cada uno y multa de 133 euros.\nLa resolución ordena además el decomiso y la destrucción de la sustancia estupefaciente intervenida.\nEl tribunal advirtió a las partes sobre la inviabilidad de conceder la suspensión ordinaria de las penas privativas de libertad al superar ambas el límite legal de los dos años.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "RTVC",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Canarias celebra la Navidad entre paseos, mar y naturaleza",
+   "enlace": "https://rtvc.es/canarias-celebra-navidad-paseos-mar-naturaleza-25-diciembre-2026/",
+   "publicada": "2026-12-25T11:51+00:00",
+   "vista": "2026-12-25T12:22+00:00",
+   "resumen": "",
+   "texto": "Los paseos junto al mar, las escapadas a la naturaleza y las reuniones familiares son algunos de los planes tradicionales del 25 de diciembre en las islas\nDespués de las cenas y los encuentros de Nochebuena, los canarios disfrutan este viernes, 25 de diciembre, de una jornada festiva en la que las reuniones familiares y los planes de ocio cobran protagonismo.\nFrente a las bajas temperaturas propias del invierno en otros puntos de España, Canarias ofrece la posibilidad de celebrar la Navidad junto al mar, recorrer sus espacios naturales o pasear por las calles de sus municipios.\nUna Navidad a pie de playa\nCelebrar la Navidad en bañador es una de las estampas más características del archipiélago. Las playas de Las Canteras, en Gran Canaria, o Las Teresitas, en Tenerife, son algunos de los escenarios habituales de estas fechas, tanto para residentes como para turistas que eligen las islas para escapar del frío.\nEste año, sin embargo, la presencia de calima y las fuertes rachas de viento condicionan los planes en el litoral. La previsión meteorológica apunta a temperaturas agradables durante las horas centrales del día en las zonas costeras.\nPaseos y encuentros familiares\nLos paseos marítimos, las plazas y los cascos históricos de las islas son otros de los protagonistas del día de Navidad. Visitar los belenes, contemplar la iluminación navideña o disfrutar de una sobremesa en familia son algunas de las costumbres de esta jornada.\nLos más pequeños también encuentran tiempo para estrenar los regalos de Papá Noel, mientras que otros aprovechan el festivo para descansar después de las celebraciones de Nochebuena.\nUna escapada a la montaña\nPara quienes prefieren el contacto con la naturaleza, las cumbres, los senderos y las áreas recreativas constituyen otra de las alternativas habituales durante las fiestas. El Parque Nacional del Teide o las medianías de Gran Canaria son algunos ejemplos de la variedad de paisajes que ofrece Canarias en pleno invierno.\nNo obstante, este 25 de diciembre conviene extremar las precauciones. El Gobierno de Canarias ha declarado la prealerta por calima en todo el archipiélago y la Aemet mantiene avisos por fuertes rachas de viento en varias islas.\nLa Consejería de Sanidad recomienda evitar la exposición prolongada al aire libre y los esfuerzos físicos intensos, especialmente ante el deterioro de la calidad del aire.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Cierran las playas de Radazul por el fuerte oleaje: Tenerife, en prealerta",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/cierre-playas-radazul-oleaje-navidad/",
+   "publicada": "2026-12-25T11:58+00:00",
+   "vista": "2026-12-25T12:22+00:00",
+   "resumen": "El litoral de la mitad sur de Tenerife permanece en situación de prealerta por fenómenos costeros desde este viernes",
+   "texto": "El fuerte oleaje ha obligado a cerrar las playas de Radazul , en el municipio tinerfeño de El Rosario, durante la jornada de este viernes, 25 de diciembre, coincidiendo con el día de Navidad . El cierre se produce en una jornada marcada por las condiciones meteorológicas adversas en Canarias, con fuertes vientos del sureste, calima generalizada y mal estado del mar en diferentes puntos del Archipiélago. La Agencia Estatal de Meteorología ( Aemet ) ha activado el aviso amarillo por fenómenos costeros en Tenerife y La Gomera. Prealerta por fenómenos costeros en Tenerife Por su parte, el Gobierno de Canarias mantiene activada desde las 04.00 horas de este viernes la situación de prealerta por fenómenos costeros en el litoral de la mitad sur de Tenerife y en La Gomera. Las previsiones contemplan vientos de fuerza siete, de entre 50 y 61 kilómetros por hora, en el canal marítimo entre ambas islas y al norte de La Gomera, así como mar de fondo de entre dos y tres metros. A esta situación se suman las prealertas por viento y calima que afectan a Tenerife durante el día de Navidad.",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Regalos de Navidad defectuosos: los derechos que muchos consumidores desconocen",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/como-reclamar-regalo-navidad-defectuoso/",
+   "publicada": "2026-12-25T11:31+00:00",
+   "vista": "2026-12-25T12:22+00:00",
+   "resumen": "La garantía legal, los plazos de devolución y las vías de reclamación protegen a los consumidores tanto en las tiendas físicas como en las compras por internet",
+   "texto": "Un teléfono móvil que no enciende, un juguete que llega con una pieza rota o un electrodoméstico que deja de funcionar tras su primer uso. Recibir un regalo de Navidad defectuoso puede convertirse en un quebradero de cabeza, aunque la legislación española contempla diferentes mecanismos para proteger a los consumidores. Tanto si el producto se ha adquirido en una tienda física como por internet, el vendedor debe responder por los defectos cubiertos por la garantía legal. Lo primero que conviene hacer es localizar el justificante de compra, documentar el desperfecto y contactar con el establecimiento en el que se adquirió el artículo. Tres años de garantía para los regalos de Navidad La Ley General para la Defensa de los Consumidores y Usuarios establece un periodo de garantía legal de tres años para los productos nuevos adquiridos a profesionales, a contar desde su entrega. Además, durante los dos primeros años se presume, salvo prueba en contrario y determinadas excepciones, que el defecto ya existía cuando se entregó el producto. El consumidor puede solicitar inicialmente la reparación o la sustitución del artículo, siempre que la opción elegida sea posible y proporcionada. Estas soluciones deben ser gratuitas, incluidos los gastos de transporte, materiales y mano de obra necesarios. Si el problema persiste, no puede solucionarse o concurren otras circunstancias previstas en la normativa, el comprador puede tener derecho a una reducción del precio o a recuperar el dinero. Qué hacer si tu regalo llega roto o no funciona Para facilitar la reclamación, es recomendable seguir estos pasos: Localizar el tique de compra, la factura o la confirmación del pedido. Fotografiar el producto y los desperfectos detectados. Contactar con el establecimiento vendedor. Solicitar por escrito la reparación o sustitución. Conservar las comunicaciones mantenidas con la empresa. En el caso de que se trate de un regalo, puede ser necesario solicitar el justificante de compra a la persona que lo adquirió. Si el pedido llega dañado durante el transporte contratado por el vendedor, será este quien deba responder ante el consumidor. Qué ocurre con las compras por internet Según recoge el Centro Europeo del Consumidor en España , las compras realizadas por internet cuentan, con determinadas excepciones, con un plazo de desistimiento de 14 días naturales . Este derecho permite devolver un producto incluso cuando funciona correctamente y no es necesario justificar el motivo. Sin embargo, hay un detalle especialmente importante durante las fiestas: el plazo comienza cuando se recibe el artículo, no cuando se abre el regalo el día de Navidad. El vencimiento de este periodo no supone la pérdida de la garantía legal. En las tiendas físicas, por el contrario, la devolución de un artículo en perfecto estado depende de la política comercial del establecimiento. Cómo presentar una reclamación en Canarias Si el establecimiento no ofrece una solución satisfactoria, el consumidor puede recurrir a los organismos públicos de Consumo. El Gobierno de Canarias dispone de un procedimiento para presentar hojas de reclamaciones, que pueden tramitarse ante las administraciones competentes en materia de consumo. También es posible acudir a una Oficina Municipal de Información al Consumidor (OMIC). Para ello, resulta fundamental conservar los justificantes de compra, las pruebas del defecto y las comunicaciones previas con el vendedor, que permitirán acreditar la incidencia y facilitar su resolución.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Localizan a un niño de 4 años en pijama y descalzo deambulando solo por Mijas el día de Navidad",
+   "enlace": "https://www.canarias7.es/sociedad/localizan-nino-anos-pijama-descalzo-deambulando-solo-20261225122228-ntrc.html",
+   "publicada": "2026-12-25T10:22+00:00",
+   "vista": "2026-12-25T12:22+00:00",
+   "resumen": "Una vecina alertó a las 6:00 horas de este 25 de diciembre; la Guardia Civil localizó a su madre cuatro horas después",
+   "texto": "Localizan a un niño de 4 años en pijama y descalzo deambulando solo por Mijas el día de Navidad\nUna vecina alertó a las 6:00 horas de este 25 de diciembre; la Guardia Civil localizó a su madre cuatro horas después\nRossel Aparicio\nMálaga\nFue una vecina quien dio la voz de alarma a las 6:00 horas de la mañana de este 25 de diciembre, tras ver a ... un menor de cuatro años deambulando solo por la calle, en una zona residencial de Mijas, descalzo y con un pijama rojo adornado con estrellas.\nTras el aviso, una patrulla de la Guardia Civil de Mijas, con el apoyo de la Policía Local, se hizo cargo de la sitaución y localizó poco después al niño, que llevaba únicamente unos calcetines y no tenía calzado.\nDesde el primer momento, la prioridad fue garantizar la seguridad y el bienestar del pequeño, que fue trasladado al Centro de Salud de Las Lagunas para recibir atención y ser reconocido por personal sanitario.\nAl mismo tiempo, los efectivos iniciaron las labores de búsqueda de sus familiares. Al parecer, el niño no conseguía comunicarse verbalmente con los agentes, lo que, a su juicio, «dificultaba aún más conocer su identidad y las circunstancias que lo habían llevado a encontrarse solo».\nTras numerosas gestiones, la Guardia Civil localizó, cuatro horas más tarde —a las 10:00 horas—, a la madre del menor. Ante este situación, el instituto armado ha informado que se van a instruir diligencias para esclarecer lo ocurrido.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Encuentran a un niño de cuatro años deambulando solo en pijama en una zona residencial de Mijas",
+   "enlace": "https://www.laprovincia.es/sucesos/2026/12/25/encuentran-nino-cuatro-anos-deambulando-137825061.html",
+   "publicada": "2026-12-25T11:58+00:00",
+   "vista": "2026-12-25T12:22+00:00",
+   "resumen": "Un menor de cuatro años ha sido localizado deambulando solo por la calle en una zona residencial de la localidad malagueña de Mijas.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Ikea informa de un incidente de ciberseguridad que expone los nombres y correos electrónicos de sus clientes",
+   "enlace": "https://www.laprovincia.es/economia/2026/12/25/ikea-informa-incidente-ciberseguridad-expone-137824881.html",
+   "publicada": "2026-12-25T11:50+00:00",
+   "vista": "2026-12-25T12:22+00:00",
+   "resumen": "Ikea ha informado a sus clientes de un acceso no autorizado a sus datos personales tras sufrir un incidente de seguridad un proveedor externo que gestiona las valoraciones y opiniones sobre sus productos. Según ha comunicado la compañía, alguien accedió sin permiso a esta información y la descargó de los sistemas de dicho proveedor.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Trump dice que “en los próximos meses” decidirán sobre el futuro de Cuba",
+   "enlace": "https://www.laprovincia.es/videos/internacional/2026/12/25/trump-dice-proximos-meses-decidiran-137824825.html",
+   "publicada": "2026-12-25T11:47+00:00",
+   "vista": "2026-12-25T12:22+00:00",
+   "resumen": "El presidente de EEUU, Donald Trump, ha asegurado que “en los próximos meses” decidirán sobre Cuba. Trump, que se ha referido a la isla como “una nación fallida”, ha insistido en que no permitirá el desarrollo militar de ningún lugar que suponga una amenaza para Estados Unidos.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Finlandia dice que el objeto derribado el miércoles era \"muy probablemente\" un misil ruso",
+   "enlace": "https://www.laprovincia.es/mundo/2026/12/25/finlandia-dice-objeto-derribado-miercoles-137824637.html",
+   "publicada": "2026-12-25T11:37+00:00",
+   "vista": "2026-12-25T12:22+00:00",
+   "resumen": "El Gobierno finlandés anunció este viernes que el objeto que penetró el miércoles en el espacio aéreo del país nórdico procedente de Rusia, que fue derribado y que fue tomado inicialmente por un dron, era \"muy probablemente\" un misil de crucero ruso Kh-101 con una ojiva explosiva.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Encuentran a un niño de cuatro años deambulando solo en pijama en una zona residencial de Mijas",
+   "enlace": "https://www.eldia.es/sucesos/2026/12/25/encuentran-nino-cuatro-anos-deambulando-137825063.html",
+   "publicada": "2026-12-25T11:58+00:00",
+   "vista": "2026-12-25T12:22+00:00",
+   "resumen": "Un menor de cuatro años ha sido localizado deambulando solo por la calle en una zona residencial de la localidad malagueña de Mijas.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Ikea informa de un incidente de ciberseguridad que expone los nombres y correos electrónicos de sus clientes",
+   "enlace": "https://www.eldia.es/economia/2026/12/25/ikea-informa-incidente-ciberseguridad-expone-137824882.html",
+   "publicada": "2026-12-25T11:50+00:00",
+   "vista": "2026-12-25T12:22+00:00",
+   "resumen": "Ikea ha informado a sus clientes de un acceso no autorizado a sus datos personales tras sufrir un incidente de seguridad un proveedor externo que gestiona las valoraciones y opiniones sobre sus productos. Según ha comunicado la compañía, alguien accedió sin permiso a esta información y la descargó de los sistemas de dicho proveedor.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Trump dice que “en los próximos meses” decidirán sobre el futuro de Cuba",
+   "enlace": "https://www.eldia.es/videos/internacional/2026/12/25/trump-dice-proximos-meses-decidiran-137824819.html",
+   "publicada": "2026-12-25T11:47+00:00",
+   "vista": "2026-12-25T12:22+00:00",
+   "resumen": "El presidente de EEUU, Donald Trump, ha asegurado que “en los próximos meses” decidirán sobre Cuba. Trump, que se ha referido a la isla como “una nación fallida”, ha insistido en que no permitirá el desarrollo militar de ningún lugar que suponga una amenaza para Estados Unidos.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Finlandia dice que el objeto derribado el miércoles era \"muy probablemente\" un misil ruso",
+   "enlace": "https://www.eldia.es/internacional/2026/12/25/finlandia-dice-objeto-derribado-miercoles-137824647.html",
+   "publicada": "2026-12-25T11:37+00:00",
+   "vista": "2026-12-25T12:22+00:00",
+   "resumen": "El Gobierno finlandés anunció este viernes que el objeto que penetró el miércoles en el espacio aéreo del país nórdico procedente de Rusia, que fue derribado y que fue tomado inicialmente por un dron, era \"muy probablemente\" un misil de crucero ruso Kh-101 con una ojiva explosiva.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "La Fiscalía pide incluir a un anciano fallecido por parada cardiaca en la lista de víctimas de la dana",
+   "enlace": "https://www.eldia.es/nacional/2026/12/25/fiscalia-pide-incluir-anciano-fallecido-137824166.html",
+   "publicada": "2026-12-25T11:09+00:00",
+   "vista": "2026-12-25T12:22+00:00",
+   "resumen": "La Fiscalía Provincial de Valencia ha respaldado la petición de la familia de un hombre de 91 años, fallecido el 30 de octubre de 2024 en su domicilio del municipio de Alginet (Valencia), para que sea reconocido como víctima mortal de la dana en el marco del procedimiento penal que instruye el Juzgado de Instrucción número 3 de Catarroja.",
    "texto": null,
    "texto_estado": "no_pedido (solo titulares)"
   }
