@@ -322,6 +322,327 @@
     }
    },
    "noticias_nuevas": 10
+  },
+  {
+   "hora": "2026-12-25T01:21+00:00",
+   "por_fuente": {
+    "Politico Europe": 0,
+    "Europa Press": 0,
+    "Diário de Notícias": 0,
+    "BBC": 0,
+    "Al Jazeera": 2,
+    "DW": 1,
+    "NPR": 0,
+    "Euronews": 0,
+    "France 24": 0,
+    "EUobserver": 0,
+    "RTVE": 0,
+    "elDiario.es": 0,
+    "20minutos": 0,
+    "El Confidencial": 0,
+    "The Objective": 0,
+    "RTP": 0,
+    "SIC Notícias": 0,
+    "CNN Portugal": 0,
+    "Notícias ao Minuto": 0,
+    "Renascença": 1,
+    "Canarias Ahora": 1,
+    "RTVC": 0,
+    "Diario de Avisos": 0,
+    "Canarias7": 1,
+    "La Provincia": 0,
+    "El Día": 0,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "Politico Europe",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/feed/"
+    },
+    {
+     "fuente": "Europa Press",
+     "error": "HTTPError: 403 Client Error: Forbidden!!! for url: https://www.europapress.es/rss/rss.aspx"
+    },
+    {
+     "fuente": "Diário de Notícias",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.dn.pt/"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 25,
+     "repetidas": 25,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T23:45+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 23,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T00:36+00:00"
+    },
+    "DW": {
+     "leidas": 128,
+     "repetidas": 24,
+     "antiguas": 103,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T00:37+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T21:27+00:00"
+    },
+    "Euronews": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T18:27+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T21:29+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 8,
+     "antiguas": 12,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T06:00+00:00"
+    },
+    "RTVE": {
+     "leidas": 58,
+     "repetidas": 39,
+     "antiguas": 16,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 99,
+     "repetidas": 88,
+     "antiguas": 11,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T20:13+00:00"
+    },
+    "20minutos": {
+     "leidas": 198,
+     "repetidas": 165,
+     "antiguas": 32,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T21:00+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 15,
+     "repetidas": 9,
+     "antiguas": 6,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T16:55+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T21:28+00:00"
+    },
+    "RTP": {
+     "leidas": 50,
+     "repetidas": 28,
+     "antiguas": 0,
+     "descartadas": 22,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T23:23+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T23:35+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T22:34+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 520,
+     "antiguas": 180,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T23:13+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 94,
+     "repetidas": 56,
+     "antiguas": 37,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T00:13+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 40,
+     "antiguas": 10,
+     "descartadas": 0,
+     "no_noticias": 10,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Diario de Avisos": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T20:17+00:00"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 96,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T23:19+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T20:33+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T20:33+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 56,
+     "repetidas": 13,
+     "antiguas": 43,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 51,
+     "repetidas": 15,
+     "antiguas": 35,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 0,
+     "antiguas": 20,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T18:21+00:00"
+    }
+   },
+   "noticias_nuevas": 6
   }
  ],
  "noticias": [
@@ -443,6 +764,78 @@
    "vista": "2026-12-25T00:20+00:00",
    "resumen": "Las quijadas de un cachalote, una armadura perruna o cuadros zoológicos de los talleres de Goya y Velázquez en la cara B del coleccionismo Real",
    "texto": "Arte\nRaro, raro, raro\nLas quijadas de un cachalote, una armadura perruna o cuadros zoológicos de los talleres de Goya y Velázquez en la cara B del coleccionismo Real\nDe las mandíbulas de un cachalote a un cuerno de narval. De una armadura perruna al retrato goyesco de una osa hormiguera. De un casco ... de samurái al retrato de una monja cadavérica. De manuales de instrucciones para cuidar elefantes o rinocerontes a un inquietante reloj jaula. Durante cinco siglos, la Corona española ha atesorado piezas insólitas, raras, raras, raras. Ahora se exponen en 'Insólitas maravillas', la muestra que acoge la cara B del coleccionismo regio en la Galería de las Colecciones Reales hasta el 28 de marzo.\nSubtitulada 'Curiosidades y rarezas en las Colecciones Reales', recorre cinco centurias a través de 340 piezas más que singulares pertenecientes a los monarcas españoles. «Recupera el espíritu de los antiguos gabinetes de curiosidades mediante objetos que muestran la fascinación de los monarcas españoles por lo desconocido, lo exótico, lo excepcional, lo asombroso y lo raro», explica Antonio J. Sánchez Luengo, comisario de la exposición y subdirector de la Galería.\n'Insólitas maravillas' reúne las piezas más curiosas, chocantes y extrañas de la Corona española en la Galería de las Colecciones Reales\nOrganizada en cinco ámbitos temáticos, aborda la exhibición del poder, lo desconocido, el encuentro con otros mundos, la exploración de la naturaleza y la reflexión sobre la muerte. Lo hace «ofreciendo una nueva mirada sobre la riqueza y complejidad de las Colecciones Reales».\nSe exhiben armaduras, armas, pinturas, esculturas, mapas, manuscritos, tratados, documentos, elementos naturales, objetos insólitos, minerales, porcelanas o ropajes eclesiásticos «capaces de causar asombro, admiración y curiosidad».\nGabinetes ilustrados\nUnos objetos que son «instrumentos de conocimiento, símbolos de poder y vehículos para construir imaginarios cortesanos», enumera el comisario. «La exposición explora el nuevo coleccionismo surgido en los siglos XVI y XVII: esos gabinetes de curiosidades que querían reunir en un único espacio todo el saber y el conocimiento del mundo», resume.\nEl descubrimiento del Nuevo Mundo fue «una explosión» que amplió los horizontes del conocimiento y el saber, lo que se refleja en espacios donde se reunían objetos artificiales, naturalia exótica y científica «en una nueva forma de coleccionismo sin límites geográficos, estéticos o epistemológicos». «Coleccionar era una nueva forma de mirar, de pensar e imaginar otros mundos, una realidad superior», señala Sánchez Luengo.\nEntre lo más llamativo, el retrato de una osa hormiguera atribuido a Goya por el experto Javier Jordán. La osa fue enviada a Carlos III, que tras presentarla en el Palacio Real la envió a la leonera de la «ménagerie» del Buen Retiro —la futura casa de fieras—, donde vivió siete meses. «Era un espécimen tan extraño e insólito que el rey pidió retratarlo al taller de Mengs, donde en ese momento trabajaba Goya, que en 1777 es quien la pinta en dos escenas», explica el comisario.\nEn el taller de Velázquez se pintó 'La cuerna del venado', una enorme cornamenta bajo una lechuza disecada junto a cabezas de lobo, zorro y jabalí.\nLas gigantescas quijadas de cachalote son las de un ejemplar varado en la Albufera de Valencia en 1575. Se las enviaron a Felipe II, que decidió mandarlas al Escorial, «centro de poder, religioso y de conocimiento».\nHay un inquietante «kabuto», un casco de samurái entregado a Felipe II en 1548 por la embajada de Tenshô, que llegó a España a través de los jesuitas. Junto a una serie de armaduras y biombos, fue enviado al guardajoyas del Alcázar e integrado diez años después en la armería, como la celada de Alí Bajá damasquinada y pavonada.\nEstremece el 'Espejo de clarisas', una «vanitas» con una monja cadavérica pintada entre 1600 y 1630 para testimoniar la fugacidad de la vida. Tiene una tapa en la que se lee un poema moralizante que invitaba a la reflexión y que, al abrirse, revela una calavera con el velo de una monja. Se muestra junto al retrato funerario de Felipe IV pintado por Pedro de Villafranca. Todo bajo los acordes del 'Officium Defunctorum', de Tomás Luis de Victoria.\nNo menos chocante es la armadura del lebrel de Carlos V, cincelada y grabada al aguafuerte y exhibida junto a las suntuosas armaduras de su regio amo realizadas por Kolman Helmschmid.\nEl 90 % de las piezas son de Patrimonio Nacional. El resto, préstamos de diversas instituciones, muchas herederas de la antigua Colección Real que dio lugar a museos como el de Ciencias Naturales, el Arqueológico Nacional, el de Artes Decorativas, el de América o el del Prado.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "A Christmas message from the International Space Station",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace?traffic_source=rss",
+   "publicada": "2026-12-25T00:36+00:00",
+   "vista": "2026-12-25T01:21+00:00",
+   "resumen": "Crew members from Expedition 75 aboard the International Space Station shared their favourite Christmas traditions.",
+   "texto": "A Christmas message from the International Space Station\nNewsFeed\nA Christmas message from the International Space Station\nCrew members from Expedition 75 aboard the International Space Station shared their favourite Christmas traditions and sent holiday greetings to Earth in a video released by NASA on Wednesday.\nPublished On 25 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
+   "enlace": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation?traffic_source=rss",
+   "publicada": "2026-12-25T00:21+00:00",
+   "vista": "2026-12-25T01:21+00:00",
+   "resumen": "US president does not rule out seeking regime change during remarks on Christmas Eve.",
+   "texto": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’\nUS president does not rule out seeking regime change during remarks on Christmas Eve.\nUS President Donald Trump has said his secretary of state, Marco Rubio, has been speaking to Cuba “a lot”, as Washington ramps up pressure on Havana and pushes for its government to leave power.\nTrump did not rule out regime change and called Cuba a “failed nation” in a “very weakened state” while speaking to reporters on Christmas Eve at his Mar-a-Lago estate in Florida.\n“We talked to Cuba, and Marco has been speaking to Cuba a lot,” Trump said, referring to Washington’s top diplomat, who is Cuban American, adding: “He speaks the language, and he speaks the language in two ways: both the language and attitude.”\nFears of possible US military action against Cuba have grown in recent days after the US Southern Command said its troops would be conducting a series of maritime and amphibious training exercises in the Caribbean, including near Cuba and the US naval base at Guantanamo Bay.\nIn an interview with Al Jazeera, Havana’s top diplomat in Washington, Lianys Torres Rivera, said Cuba was “not a threat” to the US and remained open to dialogue despite Washington’s ongoing sanctions and fuel blockade against the Caribbean island.\n“We don’t want [Cuba] to have weapons. We don’t want them to have a military where there’s any threat, even a small threat to the United States,” Trump said.\nWhen asked whether regime change was the objective, the US president replied: “We’ll see what happens.”\n“We have Cuba in a very weakened state. We’ve taken over Venezuela. Venezuela used to support Cuba. They don’t support them anymore,” he added.\nEarlier on Thursday, Trump told US broadcaster NBC that he would decide in the “next couple of weeks” whether launching military operations against Cuba was necessary.\nThe United Nations has warned that Cuba has been experiencing a “fuel emergency” that has placed mounting pressure on its healthcare system as the country suffers nationwide blackouts.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "DW",
+   "bloque": "Internacional / Europa",
+   "bloque_principal": "Internacional",
+   "titulo": "Libya reopens Tripoli airport after 12-year closure due to conflict",
+   "enlace": "https://www.dw.com/en/libya-reopens-tripoli-airport-after-12-year-closure-due-to-conflict/a-80293705?maca=en-rss-en-all-1573-rdf",
+   "publicada": "2026-12-25T00:37+00:00",
+   "vista": "2026-12-25T01:21+00:00",
+   "resumen": "The airport, once Libya's main aviation hub, had been closed since 2014 after it was destroyed during the armed conflict that followed the fall of longtime ruler Muammar Gaddafi.",
+   "texto": "Libya reopens Tripoli airport after 12-year closure due to conflict\nDecember 25, 2026\nLibya's Tripoli-based authorities on Thursday reopened Tripoli International Airport to commercial flights after more than a decade of closure due to conflict.\nThe prime minister of the internationally recognized government, Abdul Hamid Dbeibah, said at a televised ceremony that the airport's terminal 1 was now ready for operation.\nHe also announced the launch of construction of terminal 2 at the airport to bring the total annual capacity to 20 million passengers.\n\"Terminal 2 will be carried out by Libyan-Qatari-Turkish investment partnership, with the participation of a consortium of Arab, local, and international companies,\" Dbeibah said.\nDomestic commercial flights, including to Benghazi in the east, are expected to resume on Friday.\nNo international flights have been announced yet.\nWhy was the airport closed for over a decade?\nThe airport was once Libya's main aviation hub, connecting the North African country with destinations across Europe, the Middle East and Africa.\nBut it had been closed since 2014 after it was destroyed during the armed conflict that followed the fall of longtime ruler Moammar Gaddafi.\nLibya has since struggled to recover from the chaos.\nTwo governments are currently vying for power in the oil-rich country: a UN-recognized administration in Tripoli led by Dbeibah and its rival in the east backed by military commander Khalifa Haftar.\nThe aviation sector has been particularly affected by insecurity.\nAirports have been repeatedly damaged or forced to suspend operations during armed clashes.\nEfforts to revive the aviation sector\nThere are currently few airlines operating flights in and out of Libya.\nAnd those still operating have been limited to destinations such as Tunisia, Jordan, Turkey, Egypt, Saudi Arabia and Sudan.\nLibyan authorities are seeking revive the country's aviation sector and improve international connectivity. The Transport Ministry said in October the International Civil Aviation Organization had lifted restrictions on Libya's airspace imposed in 2015 during the civil war.\nLibyan airlines, however, remain barred from the European Union under restrictions imposed in 2014 over aviation safety concerns.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Patriarca de Lisboa apela ao acolhimento dos migrantes, sem-abrigo e idosos",
+   "enlace": "https://rr.pt/noticia/religiao/2026/12/25/patriarca-de-lisboa-apela-ao-acolhimento-dos-migrantes-sem-abrigo-e-idosos/498863/?utm_medium=rss",
+   "publicada": "2026-12-25T01:10+00:00",
+   "vista": "2026-12-25T01:21+00:00",
+   "resumen": "Rui Valério alerta para os perigos de subordinar a dignidade humana a critérios de eficiência. Patriarca de Lisboa defende maior atenção aos migrantes, sem-abrigo e idosos.",
+   "texto": "Patriarca de Lisboa apela ao acolhimento dos migrantes, sem-abrigo e idosos\n25 dez, 2026 - 01:10 • Fábio Monteiro\nRui Valério alerta para os perigos de subordinar a dignidade humana a critérios de eficiência. Patriarca de Lisboa defende maior atenção aos migrantes, sem-abrigo e idosos.\nO patriarca de Lisboa, Rui Valério, alertou, na homilia da Missa da Noite de Natal, para a necessidade de colocar o progresso ao serviço das pessoas, defendendo que os avanços tecnológicos devem ser orientados pela sabedoria e pelo respeito pela dignidade humana.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui.\n“Quando os critérios de eficiência passam a determinar o valor das pessoas, o progresso começa a comprometer o bem que deveria servir”, afirmou Rui Valério, na celebração na Sé Patriarcal.\nO patriarca de Lisboa deixou também um alerta sobre a utilização dos dados pessoais e a necessidade de não desumanizar as relações.\n“Nenhum conhecimento dos dados de alguém nos dispensa de o reconhecer como pessoa e de responder pela maneira como o tratamos. Belém oferece-nos o critério decisivo: o ser humano é digno de amor mesmo quando nada pode produzir”, sublinhou.\nPatriarca de Lisboa\n\"Se Deus se fez homem, então nenhum homem nem nenhuma mulher é insignificante\"\nNa sua mensagem de Natal, o patriarca de Lisboa de(...)\nRui Valério dedicou especial atenção aos mais vulneráveis, estabelecendo um paralelo entre a fragilidade de Jesus no presépio e a condição daqueles que vivem à margem da sociedade.\nO patriarca lembrou o “migrante desamparado, sem lar nem pátria”, o sem-abrigo, “tantas vezes despojado até dos seus direitos”, e o idoso, “empurrado para as margens da indiferença e da inutilidade”.\nRui Valério deixou ainda uma mensagem de esperança a quem carrega o peso do passado, lembrando que Deus não define as pessoas pelos seus fracassos e derrotas.\n“Somos infinitamente mais do que os nossos pecados; somos maiores do que os nossos erros”, afirmou o patriarca.\n- Noticiário das 23h\n- 24 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias Ahora",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "El Museo de Bellas Artes de Gran Canaria se conjura con la luz y pone a dialogar a Goya con Millares",
+   "enlace": "https://www.eldiario.es/canariasahora/cultura/museo-bellas-artes-gran-canaria-luz-dialogar-goya-millares-mubea-entrada-gratis_1_13758514.html",
+   "publicada": "2026-12-25T00:13+00:00",
+   "vista": "2026-12-25T01:21+00:00",
+   "resumen": "El MUBEA de Vegueta reúne a Goya, Millares y Néstor en un recorrido marcado con la luz a favor, gratis durante doce meses Cuadros de Néstor de la Torre que emiten luz propia, como esas pantallas de móvil que se adaptan a la a la hora del día, frente a la despiadada verdad de los aguafuertes de Goya conviven en los pasillos del antiguo Hospital de San Martín , hoy convertido en Museo de Bellas Artes de Gran Canaria (MUBEA) . Forma parte de la red de museos del Cabildo y será gratis durante doce meses en los que familias, colegios, institutos, visitantes y canariones, verán en una hora y media q",
+   "texto": "CRÓNICA\n                        \n        \n            \n                                El Museo de Bellas Artes de Gran Canaria se conjura con la luz y pone a dialogar a Goya con Millares\n            \nCuadros de Néstor de la Torre que emiten luz propia, como esas pantallas de móvil que se adaptan a la a la hora del día, frente a la despiadada verdad de los aguafuertes de Goya conviven en los pasillos del antiguo Hospital de San Martín, hoy convertido en Museo de Bellas Artes de Gran Canaria (MUBEA).\nForma parte de la red de museos del Cabildo y será gratis durante doce meses en los que familias, colegios, institutos, visitantes y canariones, verán en una hora y media que esta isla está abierta al Atlántico por su Puerto de la Luz y constatar que por él no solo llegaron mercancías y personas que conforman aquella idea ilustrada de progreso, sino arte, influencias, vanguardia, e ideas que salvaron vidas y que apresaron otras.\nLa propuesta museística es tradicional, pero lo que hace de la visita una experiencia enriquecedora es, sin lugar a dudas, la luminosidad en todas sus formas. La antigua arquitectura del Hospital de San Martín ha sido respetada en su patio central y entra el sol a raudales, tal como la capturó Jorge Oramas en el tiempo que estuvo enfermo de tuberculosis en aquellas habitaciones de las que nunca salió. Desde allí pintó los riscos de San Nicolás, inspirado por aquellas casas, pocas, pintadas como barcas de pesca. Hoy, como si de una deuda se tratara, el MUBEA expone en sus salas aquellos cuadros por los que escapó el joven aprendiz de la Escuela Luján Pérez. Con el paso del tiempo, más casas del Risco adoptaron los colores que vio Oramas, en esa idea tan esperanzadora de que el arte transforma el mundo.\n    \n    Ella quiere enseñarle a su hijo las arpilleras de Millares, el Atlántico fiero de Néstor, los cardones gigantes de Felo Monzón y decirle quién fue Pino Ojeda\nEl imaginero Luján Pérez\nEl recorrido incluye las inconfundibles tallas del imaginero Luján Pérez, que da a los rostros y a las manos esa profundidad tan humana que dan ganas de tocar, hasta el punto de que la vigilante de sala te recuerde los centímetros a los que debe estar una persona de una obra.\nUna madre abraza a su hijo en el pasillo contiguo mientras ven Apoteosis de Santa Úrsula, un óleo sobre lienzo de finales del XVII. Esta redacción pregunta al niño qué es lo que más le ha gustado del MUBEA y el niño responde rápido, como responden los niños a las preguntas estúpidas de la prensa en esta época del año: “los cuadros”. Dice que va a invitar a sus compañeros y compañeras a que vengan y así sientan este ratito sin pantallas, pero con influencers de otras épocas.\nA esa altura del recorrido, su madre se pregunta en qué sala están los artistas canarios. Ella quiere enseñarle a su hijo las arpilleras de Millares, el Atlántico fiero de Néstor, los cardones gigantes de Felo Monzón y decirle quién fue Pino Ojeda, así como otros representantes fundamentales de la Escuela Luján Pérez (1918).\n    \n    Cuenta su nieto, también Felo, también Monzón, también artista, que quien le custodiaba en la prisión de Fyffes le preguntó cuánto tiempo necesitaba para Composición canaria\nLa sala de los paisanos\nEstán juntos en la sala dedicada a las corrientes del XIX y XX: Manolo Millares y la impotencia de lo que la guerra hace en los cuerpos, Jane Millares y su visión de la maternidad y el cuerpo femenino, Pino Ojeda, el mencionado Oramas o Néstor Martín-Fernández de la Torre.\nCoronando la sala, un cuadro que Felo Monzón pintó para ganar tiempo a la muerte mientras estaba encarcelado. Cuenta su nieto, también Felo, también Monzón, también artista, que quien le custodiaba en la prisión de Fyffes le preguntó cuánto tiempo necesitaba para Composición canaria y respondió, como Penélope con su rueca, que siete meses. En cada pincelada burló al fascismo, hasta la fecha.\n'Poemas del mar'\nOtro bofetón de color en el paseo por el MUBEA son los Poemas del mar de Néstor de la Torre, que hacen honor a aquellas palabras que Ricardo Baeza dedicó al pintor grancanario sobre su modo de ver el mar: “Realmente, tenía que ser un isleño quien cantara el mar de esta manera. Un continental no habría podido llegar a esta pasión oceánica. Se precisaba vivir, no ya frente al mar, sino en medio de él”.\nSus monstruos marinos se cuelan por el objetivo de la cámara y aquel cuadro, tan integrado en la cultura popular por ser portada del disco de Los Coquillos, Sátiro del Valle de Hespérides, saluda desde el único lugar de la sala al que le da la luz del sol.\n    \n    Su 'Vividoras del amor' reposa tras un periplo de censura y vueltas por el mundo con los rostros femeninos de ese andaluz que supo captar la mirada y el sufrimiento que alberga la prostitución\nLa verdad en Goya y los rostros femeninos de Julio Romero de Torres\nUna serie de aguafuertes de la etapa más lúcida de Goya -e injustamente llamada oscura- impactan al isleño en Disparate del miedo (1875). Es la forma en que dialogan estilos pictóricos: unos usan la oscuridad para mostrar verdad; otros, la luz para huir del dolor, y todos están juntos en este museo.\nOtra grata sorpresa por su tamaño real y significado nos da Julio Romero de Torres. Su Vividoras del amor reposa tras un periplo de censura y vueltas por el mundo con los rostros femeninos de ese andaluz que supo captar la mirada y el sufrimiento que alberga la prostitución.\nRegalar arte\nEn estas fechas en que todo el mundo se endeuda por pagar a crédito objetos efímeros o regalos, la visita al MUBEA o a cualquier museo puede ser un acto de resistencia y un recuerdo imperecedero como el arte. Los canariones, las canarionas y los forasteros encontrarán en el MUBEA una realidad mejor que esta crónica y aquella experiencia inédita de, por primera vez, ser ellos los turistas del mundo y del tiempo y recordar que no hay nada que envidiar a la luz de ningún otro lugar del mundo.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Guía astrológica para el viernes, 25 de diciembre de 2026: Prepárate con la energía de los signos",
+   "enlace": "https://www.canarias7.es/servicios/horoscopo/sna-horoscopo-signo-zodiaco-amor-salud-dinero-viernes-25-diciembre-20261225000502-nt.html",
+   "publicada": "2026-12-24T23:05+00:00",
+   "vista": "2026-12-25T01:21+00:00",
+   "resumen": "Descubre qué deparan los astros para tu signo del zodiaco hoy, viernes, 25 de diciembre de 2026: Aries, Tauro, Géminis, Cáncer, Leo, Virgo, Libra, Escorpio, Sagitario, Capricornio, Acuario y Piscis.",
+   "texto": "Guía astrológica para el viernes, 25 de diciembre de 2026: Prepárate con la energía de los signos\nDescubre qué deparan los astros para tu signo del zodiaco hoy, viernes, 25 de diciembre de 2026: Aries, Tauro, Géminis, Cáncer, Leo, Virgo, Libra, Escorpio, Sagitario, Capricornio, Acuario y Piscis.\nDescubre todo lo que puede pasarte hoy. CANARIAS7 te ofrece la predicción del horóscopo del viernes 25 de diciembre de 2026, gratis. Así, podrás ... conocer qué te deparan para la jornada de hoy los astros en cuestión de suerte, amor, sexo, dinero y trabajo.\nHoróscopo diario para cada signo\nConsulta aquí el horóscopo en Aries, Tauro, Géminis, Cáncer, Leo, Virgo, Libra, Escorpio, Sagitario, Capricornio, Acuario y Piscis.\n- \n21 marzo a 19 abril ARIES\nLa jornada invita a disfrutar sin exigirte resultados. Baja la urgencia y quédate con lo esencial. La calma también prepara tu próximo impulso.\n- \n20 abril a 20 mayo TAURO\nValora lo sencillo y lo cercano sin prisa. No te cargues de obligaciones autoimpuestas. La tranquilidad te renueva de manera profunda.\n- \n21 mayo a 20 junio GÉMINIS\nPermítete vivir el momento sin analizarlo todo. Disfruta del intercambio con ligereza y humor. La espontaneidad también ordena la mente.\n- \n21 junio a 22 julio CÁNCER\nLa cercanía emocional hoy es medicina si la eliges bien. Rodéate de gente que te aporte calma. Sentirte acompañado te equilibra y te sostiene.\n- \n23 julio a 22 agosto LEO\nTu capacidad de crear buen ambiente destaca sin esfuerzo. No necesitas protagonismo para brillar. La naturalidad refuerza los vínculos y tu alegría.\n- \n23 agosto a 22 septiembre VIRGO\nSuelta la exigencia de controlarlo todo. Acepta el ritmo del día sin corregir cada detalle. Relajarte también es cuidado y bienestar real.\n- \n23 septiembre a 22 octubre LIBRA\nEl equilibrio se fortalece cuando disfrutas sin expectativas. Comparte desde la calma y la sinceridad. La armonía surge de lo simple y auténtico.\n- \n23 octubre a 21 noviembre ESCORPIO\nHoy conviene bajar defensas y confiar en el momento. No analices en exceso lo emocional. Dejarte llevar con medida aporta serenidad.\n- \n22 noviembre a 21 diciembre SAGITARIO\nDisfruta del presente sin planificar cada paso. La alegría aparece cuando sueltas la agenda mental. Vivir el ahora te renueva y te inspira.\n- \n22 diciembre a 19 enero CAPRICORNIO\nPermítete descansar sin culpa y sin medir productividad. La pausa sostiene lo que vendrá y mejora tu criterio. El equilibrio también es disciplina inteligente.\n- \n20 enero a 18 febrero ACUARIO\nComparte desde lo auténtico y sin necesidad de convencer. La presencia sencilla genera conexión real. Hoy menos ideas y más cercanía consciente.\n- \n19 febrero a 20 marzo PISCIS\nLa sensibilidad encuentra calma si te tratas con ternura. Deja que lo emocional fluya sin sobrepensar. El descanso sereno te recarga y te centra.\nCANARIAS7 no se hace responsable de ninguna consecuencia relacionada de manera directa o indirecta con cualquier acción u omisión que usted realice en función de la información incluida en el sitio web.",
    "texto_estado": "descargado"
   }
  ]
