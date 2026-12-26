@@ -6681,6 +6681,322 @@
     }
    },
    "noticias_nuevas": 45
+  },
+  {
+   "hora": "2026-12-26T21:43+00:00",
+   "por_fuente": {
+    "Politico Europe": 0,
+    "Europa Press": 0,
+    "RTP": 0,
+    "Diário de Notícias": 0,
+    "BBC": 2,
+    "Al Jazeera": 4,
+    "DW": 0,
+    "NPR": 0,
+    "Euronews": 0,
+    "France 24": 1,
+    "EUobserver": 0,
+    "RTVE": 1,
+    "elDiario.es": 1,
+    "20minutos": 7,
+    "El Confidencial": 0,
+    "The Objective": 2,
+    "SIC Notícias": 0,
+    "CNN Portugal": 0,
+    "Notícias ao Minuto": 7,
+    "Renascença": 3,
+    "Canarias Ahora": 0,
+    "RTVC": 1,
+    "Diario de Avisos": 0,
+    "Canarias7": 4,
+    "La Provincia": 7,
+    "El Día": 7,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "Politico Europe",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/feed/"
+    },
+    {
+     "fuente": "Europa Press",
+     "error": "HTTPError: 403 Client Error: Forbidden!!! for url: https://www.europapress.es/rss/rss.aspx"
+    },
+    {
+     "fuente": "RTP",
+     "error": "ValueError: no se encontraron noticias en la portada"
+    },
+    {
+     "fuente": "Diário de Notícias",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.dn.pt/"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 30,
+     "repetidas": 27,
+     "antiguas": 1,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T21:38+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 21,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T21:25+00:00"
+    },
+    "DW": {
+     "leidas": 127,
+     "repetidas": 26,
+     "antiguas": 101,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T20:30+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T17:13+00:00"
+    },
+    "Euronews": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T19:36+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 23,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T21:11+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 4,
+     "antiguas": 16,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T12:04+00:00"
+    },
+    "RTVE": {
+     "leidas": 55,
+     "repetidas": 33,
+     "antiguas": 18,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 95,
+     "repetidas": 82,
+     "antiguas": 12,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T20:57+00:00"
+    },
+    "20minutos": {
+     "leidas": 183,
+     "repetidas": 150,
+     "antiguas": 25,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T21:34+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 15,
+     "repetidas": 12,
+     "antiguas": 3,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T18:07+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T21:30+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T19:40+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T20:31+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 461,
+     "antiguas": 232,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T21:22+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 22,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 81,
+     "repetidas": 45,
+     "antiguas": 36,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T19:49+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 41,
+     "antiguas": 9,
+     "descartadas": 0,
+     "no_noticias": 9,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Diario de Avisos": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T19:58+00:00"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 91,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 5,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T20:27+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 13,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T21:15+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 13,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T21:15+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 60,
+     "repetidas": 7,
+     "antiguas": 53,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 49,
+     "repetidas": 6,
+     "antiguas": 42,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 0,
+     "antiguas": 20,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T18:21+00:00"
+    }
+   },
+   "noticias_nuevas": 47
   }
  ],
  "noticias": [
@@ -20757,6 +21073,570 @@
    "publicada": "2026-12-26T20:24+00:00",
    "vista": "2026-12-26T20:42+00:00",
    "resumen": "Cientos de manifestantes que protestaban este sábado en Tel Aviv contra el Gobierno del primer ministro israelí, Gadi Eisenkot, en una concentración convocada por el líder de la oposición, Benjamín Netanyahu, rompieron los perímetros de seguridad policiales y entraron en la autopista Ayalón, donde se enfrentaron a los agentes, lanzaron pirotecnia y prendieron fuegos, según la Policía.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Hezbollah's top military commander targeted in air strike, Israel says",
+   "enlace": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-26T21:38+00:00",
+   "vista": "2026-12-26T21:43+00:00",
+   "resumen": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+   "texto": "Hezbollah's top military commander targeted in air strike, Israel says\n- Published\nThe Israeli military says it has targeted Hezbollah's top military commander in an air strike south of Beirut.\nThe Israel Defense Forces (IDF) believes Bilal Abu Issa, the Iran-backed Shia Islamist group's chief of staff, was killed, according to Israeli media reports.\nIn a social media post, the IDF said it had struck Abu Issa \"at a hideout in the Mount Lebanon area in order to remove an immediate threat\".\nThe strike marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot replaced Benjamin Netanyahu as prime minister earlier this month.\nIf his death is confirmed, Abu Issa would be the third Hezbollah military chief to have been killed by Israel since October 2023, when Hezbollah began firing at Israeli positions in what it said was in support of Palestinians in Gaza.\nA ceasefire was agreed in November 2024, but fighting resumed in March this year when Hezbollah launched rockets into Israel in retaliation for the killing of Iran's supreme leader in an Israeli strike at the start of the US-Israeli war against Iran.\nIsrael, Lebanon and the US agreed a ceasefire framework in June providing for Hezbollah's disarmament and the gradual withdrawal of Israeli forces from southern Lebanon as the Lebanese army takes control.\nHowever, Hezbollah has rejected the plan, and Israeli forces continue to occupy dozens of towns and villages in southern Lebanon while carrying out strikes on what they say are Hezbollah fighters, weapons and infrastructure.\nAt least 4,390 people have been killed in Israeli attacks in Lebanon since March, including 660 children and women, according to the Lebanese health ministry, whose figures do not differentiate between combatants and civilians.\nIsraeli authorities say at least 41 Israeli soldiers and one civilian military contractor have been killed during combat operations in Lebanon, while two civilians have been killed by Hezbollah attacks in Israel and a third civilian has been killed by Israeli shellfire.\n  - Published3 hours ago\n  - Published5 December\n  - Published6 August",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Watch: Landslide captured on CCTV in Indonesia",
+   "enlace": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-26T20:33+00:00",
+   "vista": "2026-12-26T21:43+00:00",
+   "resumen": "The landslide in the Mandeh area caused power outages and damage to roads and vehicles.",
+   "texto": "Watch: Landslide captured on CCTV in Indonesia\nCCTV footage captured a landslide in Indonesia's West Sumatra province on Christmas Day.\nThe video shows the event from two different angles in the Mandeh area, as people flee the scene.\nPower outages and damage to vehicles were reported after the landslide, as well as blocking road access in the Pandan View resort.\nThe landslide was confirmed by the National Disaster Management Agency of Indonesia, amid wider flooding and extreme weather alerts across the broader region in the lead-up to Christmas.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Poland and Finland report new Russian military airspace violations",
+   "enlace": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+   "publicada": "2026-12-26T21:25+00:00",
+   "vista": "2026-12-26T21:43+00:00",
+   "resumen": "The latest incidents raise more concerns that Russia’s war in Ukraine could spread to NATO countries",
+   "texto": "Poland and Finland report new Russian military airspace violations\nThe latest incidents raise more concerns that Russia’s war in Ukraine could spread to NATO countries.\nPoland’s military says a Russian drone has crossed into the country’s airspace.\nThe Polish military said in a statement on X that its initial findings on Saturday’s incursion suggested Ukrainian efforts to disrupt electronic signals had likely diverted the drone.\nA team was dispatched to search for the drone south of Hrubieszow, a town in southeastern Poland, where the military believes it came down.\nPoland’s Prime Minister Donald Tusk said on X on Saturday that he was in contact with his defence and interior ministers.\nMeanwhile, Finland said it had detected a new suspected violation by a Russian military plane. The Ministry of Defence said the plane was monitored over the Gulf of Finland near the southern city of Porvoo on Friday.\n“We take the suspected territorial violation seriously and an investigation has been initiated immediately,” Defence Minister Antti Hakkanen said in a statement.\nThese new incidents are the latest in a series of similar incidents in recent days, which have again raised concerns that Russia’s war in Ukraine could spread to NATO countries.\nOn Friday, Finland announced that an object its air force shot down two days earlier was likely an armed Russian cruise missile.\nSpeaking at a news conference in Helsinki, Finnish President Alexander Stubb said there was no evidence that Russia had deliberately targeted his country, which joined NATO in 2023.\nWarsaw has urged its NATO allies to consider intercepting missiles and drones threatening their territory after three Russian cruise missiles crossed into Poland in November and crashed.\nThe latest breaches came as Russia resumed attacks on Ukraine on Saturday after a 48-hour Christmas ceasefire brokered by the United States expired.\nUkrainian President Volodymyr Zelenskyy warned in his evening address on Saturday that Russia could launch large-scale attacks before New Year.\nTwo further holiday ceasefires are scheduled around New Year’s Eve and Orthodox Christmas in January.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Hand signal saves pregnant domestic abuse victim in the UK",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_hand-signal-saves-domestic-abuse-victim-in-the-uk-261226?traffic_source=rss",
+   "publicada": "2026-12-26T21:21+00:00",
+   "vista": "2026-12-26T21:43+00:00",
+   "resumen": "A pregnant domestic abuse victim in Slough, UK, escaped her abuser after discreetly flashing a hand signal to a stranger",
+   "texto": "Hand signal saves pregnant domestic abuse victim in the UK\nNewsFeed\nHand signal saves pregnant domestic abuse victim in the UK\nA pregnant domestic abuse victim in Slough, UK, escaped her abuser after discreetly flashing an international distress hand signal to a stranger on 10 July 2026. Kristiyan Georgiev was sentenced to 11 years in prison on 23 December.\nPublished On 26 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Mexico announces seizure of 1.2 tonnes of cocaine off Pacific coast",
+   "enlace": "https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast?traffic_source=rss",
+   "publicada": "2026-12-26T20:47+00:00",
+   "vista": "2026-12-26T21:43+00:00",
+   "resumen": "Mexican government has stepped up drug enforcement operations as Trump administration pushes for militarised approach.",
+   "texto": "Mexico announces seizure of 1.2 tonnes of cocaine off Pacific coast\nThe Mexican government has stepped up drug enforcement operations as Trump administration pushes for a militarised approach.\nThe Mexican government says that it has seized a shipment of 1.2 tonnes of a cocaine-like substance in a maritime drug enforcement operation in the Pacific Ocean.\nIn a statement on Saturday, Mexico’s federal security and intelligence cabinet announced that naval forces apprehended a drug shipment during patrol operations on Christmas Day.\n“During maritime and aerial patrols in the Pacific Ocean, approximately 340 nautical miles (630 kilometers) southwest of Puerto Chiapas, naval personnel seized nearly 40 packages containing a substance with characteristics similar to those of cocaine,” the statement reads.\nThe operation comes as the United States continues to press governments across Latin America to ramp up a militarised approach towards crime and drug trafficking.\nThe US has threatened direct military action itself and has also carried out a campaign of military strikes targeting alleged drug trafficking vessels off the coast of Latin America. Legal experts have said that those attacks constitute illegal extrajudicial killings.\nMexican President Claudia Sheinbaum has touted drug seizures and raids aggressively targeting criminal groups to demonstrate that her government is taking an active stance on the issue. Critics say that such policies have been previously linked to surging violence and abuses by military and police forces while doing little to stem the flow of drugs to the United States.\nThe government’s statement estimates that the seizure represents a loss off nearly $16m, calling the seizure an “economic blow” for organised crime.\nA 2025 report from the United Nations Office on Drugs and Crime estimated that the cocaine trade brought in about $4.5bn per year between the years 2015 and 2018.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss",
+   "publicada": "2026-12-26T20:22+00:00",
+   "vista": "2026-12-26T21:43+00:00",
+   "resumen": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
+   "texto": "Iraq on high alert after Kataib Hezbollah threatens US embassy\nNewsFeed\nIraq on high alert after Kataib Hezbollah threatens US embassy\nIraq’s Interior Ministry ordered security forces to deploy across Baghdad after the Iran-backed Iraqi armed group Kataib Hezbollah issued threats against the US embassy.\nPublished On 26 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "France 24",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
+   "enlace": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends",
+   "publicada": "2026-12-26T21:11+00:00",
+   "vista": "2026-12-26T21:43+00:00",
+   "resumen": "Russian missile attacks on Kyiv killed one person and wounded 13 after a 48-hour US-backed Christmas ceasefire ended late Friday, Ukrainian authorities said. Two more holiday truces are planned, although President Volodymyr Zelensky claimed Saturday that Moscow is preparing a \"massive\" new strike.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-end"
+  },
+  {
+   "fuente": "RTVE",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Manifestantes se enfrentan a la policía y cortan una autopista en Tel Aviv en una marcha alentada por Netanyahu",
+   "enlace": "https://www.rtve.es/noticias/20261226/manifestantes-eisenkot-enfrentan-policia-cortan-autopista-tel-aviv-marcha-netanyahu/17374996.shtml",
+   "publicada": "2026-12-26T20:10+00:00",
+   "vista": "2026-12-26T21:43+00:00",
+   "resumen": "",
+   "texto": "Manifestantes se enfrentan a la policía y cortan una autopista en Tel Aviv en una marcha alentada por Netanyahu\n- Cinco personas detenidas esta semana por amenazar y agredir a dirigentes del partido del primer ministro\n- Netanyahu llama a seguir luchando hasta que caiga \"el Gobierno del engaño\": \"Nuestro país está en peligro\"\nCientos de manifestantes que han protestado este sábado en Tel Aviv contra el Gobierno del primer ministro israelí, Gadi Eisenkot, en una concentración convocada por el líder de la oposición, Benjamín Netanyahu, han roto los perímetros de seguridad policiales y han entrado en la autopista Ayalón, donde se han enfrentado a los agentes, lanzado pirotecnia y prendido fuegos, según la Policía.\nNetanyahu ha instado este sábado a sus seguidores a seguir luchando \"hasta que caiga el Gobierno del engaño\", aunque ha pedido a sus seguidores que no agredan a policías ni griten \"muerte a los árabes\".\n\"Estamos manifestándonos aquí esta noche porque nuestro país está en peligro, porque nuestra democracia está en peligro. El Gobierno de Eisenkot-Líberman vende el Estado a los partidarios del terrorismo y quiere impedir a la mayoría del pueblo ejercer la libertad de expresión y la libertad de manifestarse\", ha dicho Netanyahu, que ha hablado desde un edificio contiguo a la concentración en el centro de la ciudad.\nFuerzas israelíes han matado este sábado, al menos, a ocho palestinos en el norte de Gaza, uno de ellos un niño de 12 años. En Tel Aviv, siguen los disturbios en las marchas convocadas por B...\nLa Policía, por su parte, ha pedido a los manifestantes que cumplan la ley y \"no conviertan una protesta legal en desórdenes violentos\", y ha advertido de que no tolerará \"bloqueos ilegales de carreteras ni acciones que pongan en peligro vidas humanas\".\nEn el cruce de Karkur, en el norte, los manifestantes han cortado el tráfico en todas las direcciones y la Policía ha detenido a un hombre que ha agredido a un agente, mientras que otra protesta comenzaba a la entrada de Jerusalén, según comunicados policiales.\nDisturbios desde hace dos semanas\nLas protestas de los dos sábados anteriores derivaron también en disturbios en la Ayalón, con gritos de \"Muerte a los árabes\" y agresiones a policías, periodistas y conductores y transeúntes árabes, según el diario The Times of Israel.\nLa semana pasada, 43 agentes resultaron heridos y hubo unas 45 detenciones, y para este sábado por la noche la Policía había duplicado su despliegue, con unos 2.000 agentes, según el mismo medio.\nLos manifestantes y los líderes de la oposición acusan al Gobierno de Eisenkot de depender del apoyo externo de los partidos árabes, a cuyos diputados tachan de partidarios del terrorismo.\nHoras antes, Eisenkot había denunciado \"campañas deliberadas y malintencionadas\" de \"mentiras y falsedades destinadas a incendiar las calles\". Esta semana las autoridades han detenido al menos a cinco personas por amenazar, agredir o planear atacar a cargos electos, entre ellos el propio Eisenkot.\nY en la ola de violencia que sigue en Israel, en la noche del viernes al sábado varios sospechosos atacaron con gas pimienta al rabino del Muro de las Lamentaciones y los Lugares Santos, Shmuel Rabinovich, y a varios de sus familiares cuando regresaban a casa desde el Muro, en Jerusalén, según la Policía israelí y la Oficina del primer ministro.\nLos agresores eran extremistas ultraortodoxos que rociaron al rabino con gas pimienta y le rompieron las gafas cerca de la calle Shmuel HaNavi, y Rabinovich tuvo que refugiarse con su familia en una vivienda cercana hasta que se marcharon, según el diario israelí Yediot Ahronot en su web Ynet.\nEl ataque estaría motivado aparentemente por una decisión sobre la tumba del rabino Shimón Bar Yojai en Merón, en el norte de Israel, que enfureció a varias pequeñas comunidades jasídicas, ya que Rabinovich supervisa también ese lugar de peregrinación.\nVarios detenidos por amenazar y agredir a cargos del partido de Eisenkot\nLos incidentes se producen en una semana en la que las autoridades israelíes han detenido al menos a cinco personas por amenazar, agredir o planear atacar a cargos electos, entre ellos el primer ministro, Gadi Eisenkot, en plena ola de protestas de la derecha contra su Gobierno.\n\"La Policía de Israel seguirá actuando con determinación y tolerancia cero contra las amenazas a cargos electos y sus familiares, y llevará ante la justicia a los implicados\", señaló la Policía en un comunicado.\nEste sábado, los agentes han detenido a un vecino de Kiryat Bialik (norte) de 28 años por amenazar de muerte en las redes sociales a un diputado e incitar a la violencia, y el viernes a un hombre de 30 años por agredir a un cargo electo en la localidad de Azur, cerca de Tel Aviv, según dos comunicados policiales.\nLa Policía no identificó a la víctima, pero según el diario Haaretz se trata en ambos casos del diputado Yonatán Shalev, de 24 años, el más joven de la historia de la Knéset (Parlamento) y miembro de Yashar, el partido de Eisenkot.\nEl jueves, además, la Policía había detenido a un hombre de 35 años de Acre (norte) por amenazar a Shalev y a su familia, según Haaretz.\nEl viernes fue arrestado también un vecino de Bat Yam de 29 años que llamó \"traidor\" en las redes sociales al ministro de Seguridad Pública, Yair Golán, y le amenazó de muerte, según el mismo diario. \"Necesitas una bala en la cabeza y la recibirás pronto. Amén\", escribió el detenido, según el portal Ynet.\nLa seguridad de Golán, de quien depende la Policía, ha sido elevada esta semana al máximo nivel después de que manifestantes intentaran llegar a su casa en Rosh Haayin, donde intentaron agredir a un conductor de autobús árabe y prendieron fuego a un árbol.\nPor otro lado, el joven colono de 20 años detenido en la madrugada del jueves al viernes por el Shin Bet (servicio de seguridad interior) tenía como objetivo a Eisenkot, según la cadena pública Kan.\nLas acusaciones contra él implican \"graves sospechas que no son meramente incitación o amenazas en las redes sociales\", según Kan, mientras que hay una orden de secreto sobre los detalles de la investigación.\nLas detenciones se producen en plena ola de protestas de la derecha contra el Gobierno de Eisenkot, que depende del apoyo externo de partidos árabes, y horas después de que el primer ministro alertara de que las \"mentiras\" contra su Ejecutivo se están traduciendo en \"intenciones y actos\".",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "elDiario.es",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "El presidente cubano responde a las amenazas militares de EEUU: \"No va a haber rendición, ni sorpresas\"",
+   "enlace": "https://www.eldiario.es/internacional/presidente-cubano-responde-amenazas-militares-eeuu-no-haber-rendicion-sorpresas_1_13760220.html",
+   "publicada": "2026-12-26T20:57+00:00",
+   "vista": "2026-12-26T21:43+00:00",
+   "resumen": "Mientras el embajador de EEUU ante la ONU asegura que Cuba está \"más aislada\" que nunca, varios congresistas, tanto demócratas como republicanos, se han pronunciado en contra de una intervención militar en la isla caribeña EEUU redobla la amenaza de un ataque a Cuba con más presencia militar El presidente cubano, Miguel Díaz-Canel , aseguró este sábado que son conscientes del “peligro latente de agresión”, pero que no habrá “rendición, ni sorpresas” en Cuba , en medio del despliegue naval y maniobras militares de Estados Unidos cerca de la isla y las amenazas desde Washington de una posible in",
+   "texto": "El presidente cubano responde a las amenazas militares de EEUU: “No va a haber rendición, ni sorpresas”\n1\nEl presidente cubano, Miguel Díaz-Canel, aseguró este sábado que son conscientes del “peligro latente de agresión”, pero que no habrá “rendición, ni sorpresas” en Cuba, en medio del despliegue naval y maniobras militares de Estados Unidos cerca de la isla y las amenazas desde Washington de una posible intervención militar.\n“Estamos sumamente conscientes de los retos que estamos enfrentando y del peligro latente de agresión al país, para lo cual nos hemos venido preparando porque aquí no va a haber rendición, ni sorpresas”, aseguró durante una sesión parlamentaria municipal en Santa Clara, en la provincia central de Villa Clara, según el diario Granma.\nDíaz-Canel señaló que las agresiones desde Washington —incluido el bloqueo energético impuesto en enero pasado y las sanciones secundarias desde mayo— así como la “especulación sobre el futuro de la nación”, se abordan “con inteligencia y serenidad”.\nInstó, además, a priorizar el tema económico en la isla como una “manera de defender la Patria”, marcada por una policrisis con escasez de alimentos, medicamentos e insumos básicos.\nPara ello, insistió en “la materialización” de las 176 reformas económicas que buscan liberalizar la economía de la isla, atraer capital extranjero e impulsar el sector privado para que 2027 pueda ser “un año de inflexión, que marque el despegue y un cambio de la situación” del país.\nSus declaraciones tienen lugar días después de que pasajeros de un crucero fotografiaran y grabaran en vídeo al USS Hershel “Woody” Williams, una base móvil expedicionaria (ESB, por sus siglas en inglés) de la Armada estadounidense, que el pasado jueves se encontraba a unos 12 kilómetros de la playa de Covarrubias, a unos 700 kilómetros de La Habana.\nSobre el vídeo, que circuló en redes sociales y en varios medios, un responsable del Comando Sur estadounidense respondió a la cadena ABC News que se están llevando a cabo “una serie de ejercicios de entrenamiento marítimo y anfibio en el Caribe, incluidas las inmediaciones de la Base Naval de EEUU de la Bahía de Guantánamo, en Cuba”.\nEste mismo sábado, el embajador estadounidense ante la ONU, Mike Waltz, aseguró que el Gobierno cubano “se tambalea” y está “más aislado diplomáticamente que nunca”, en medio de los rumores sobre una posible intervención militar de Washington contra la isla.\n“El régimen está perdiendo terreno. Se tambalea. Se encuentra más aislado diplomáticamente que nunca. Y la mitología, la falsa propaganda sobre la que se ha sostenido durante casi siete décadas, se está desmoronando y cayendo ante los ojos del mundo”, declaró en un mensaje en vídeo.\nWaltz puso como ejemplo la votación celebrada en octubre en la Asamblea General de la ONU sobre la resolución anual que pide el fin del embargo estadounidense a Cuba, que obtuvo 130 votos a favor, 17 en contra y 25 abstenciones, el menor respaldo en dos décadas.\nEl diplomático atribuyó ese resultado a “la fortaleza y claridad moral” del presidente estadounidense, Donald Trump, y lo contrapuso a la etapa de acercamiento impulsada hace una década por Barack Obama, cuando “un presidente estadounidense se sentó junto a Raúl Castro en un partido de béisbol en La Habana”.\nEl clima de tensiones entre La Habana y Washington ha escalado en días recientes. El pasado jueves, el presidente de EEUU, Donald Trump, señaló que decidirá “en las próximas semanas” si autoriza una operación militar contra la isla, aunque también ha dejado claro que Cuba le interesa menos que Venezuela porque “no tiene petróleo”.\nEl Gobierno cubano ha respondido reforzando sus ejercicios semanales de preparación para la defensa que iniciaron en enero tras la operación militar estadounidense en Venezuela que culminó con la captura de Nicolás Maduro.\nEl propio Díaz-Canel ha dicho que la nación caribeña se prepara para “evitar sorpresas” y hacer de Cuba un “verdadero infierno” para cualquier agresor.\nVarios congresistas de ambos partidos, en contra de una agresión a Cuba\nVarios legisladores estadounidenses, tanto demócratas como republicanos, se pronunciaron en las últimas horas en contra de un posible ataque militar a Cuba, mientras aumentan las especulaciones sobre una eventual operación ordenada por la Administración de Donald Trump contra la isla.\n“No más muertes en otra guerra para cambiar un régimen, esta vez en Cuba”, escribió este sábado en X el senador demócrata Rubén Gallego, quien horas antes había afirmado que “el Gobierno cubano es horrible, pero eso no nos da derecho a invadirlo”.\nPor su parte, el senador electo demócrata Abdul El Sayed advirtió de que una intervención militar contra la isla sería “injustificada, injustificable e ilegal”.\n“¿Cómo contribuye esto a resolver la crisis del coste de la vida aquí en casa? ¿Cómo hace que la gasolina o los alimentos sean más asequibles? No lo hace”, señaló El Sayed, quien fue elegido en los comicios del pasado 3 de noviembre, en los que los republicanos sufrieron un revés electoral, en parte por el impacto económico de la guerra de Irán.\nTambién el senador republicano Bill Cassidy expresó el sábado su oposición a cualquier operación militar contra Cuba que no cuente con el aval previo del Congreso.\n“Un ataque preventivo contra Cuba debería ser aprobado por el Congreso, a menos que exista una amenaza inminente para Estados Unidos. No se ha hecho ningún esfuerzo por demostrar que Cuba representa un riesgo significativo para la seguridad nacional de Estados Unidos”, afirmó.\nEl congresista republicano Thomas Massie, que próximamente dejará su escaño, expresó su rechazo a las guerras de Irán, Ucrania y Gaza, así como a “la próxima guerra que está por venir”.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Violentos disturbios en Tel Aviv y Netanyahu alienta a los manifestantes: \"Hasta que caiga el Gobierno\"",
+   "enlace": "https://www.20minutos.es/internacional/nueva-jornada-violentos-disturbios-tel-aviv-netanyahu-alienta-los-manifestantes-seguir-hasta-que-caiga-gobierno_7077974_0.html",
+   "publicada": "2026-12-26T21:34+00:00",
+   "vista": "2026-12-26T21:43+00:00",
+   "resumen": "Centenares de partidarios de anterior primer ministro israelí rompieron los perímetros de seguridad policiales y entraron en la autopista Ayalón, donde se enfrentaron a los agentes.",
+   "texto": "Cientos de manifestantes que protestaban este sábado en Tel Aviv contra el Gobierno del primer ministro israelí, Gadi Eisenkot , en una concentración convocada por el líder de la oposición, Benjamín Netanyahu, rompieron los perímetros de seguridad policiales y entraron en la autopista Ayalón , donde se enfrentaron a los agentes , lanzaron pirotecnia y prendieron fuegos, según la Policía. Previamente, Netanyahu se había dirigido a los manifestantes desde un edificio contiguo a la concentración desde les animó a seguir luchando \" hasta que caiga el Gobierno del engaño y el desastre\", al que acusó de vender el Estado a \"partidarios del terrorismo\". \"Estamos manifestándonos aquí esta noche porque nuestro país está en peligro , porque nuestra democracia está en peligro. El Gobierno de Eisenkot-Líberman vende el Estado a los partidarios del terrorismo y quiere impedir a la mayoría del pueblo ejercer la libertad de expresión y la libertad de manifestarse\", dijo, mencionando al primer ministro y a su ministro de Defensa, Avigdor Líberman. El ex primer ministro arremetió contra el ministro de Seguridad Pública, Yair Golán, del que depende la Policía, al que llamó \"ministro de la dictadura interior\" y acusó de ejercer \"una violencia policial extrema\" contra los manifestantes de la derecha. Netanyahu aseguró que el Gobierno actúa \"bajo los dictados\" del partido árabe Raam y de la Lista Conjunta, a los que llamó \"los verdaderos amos\" del Ejecutivo y de la Knéset (Parlamento), y afirmó que todo va \"en el camino hacia un Estado palestino sobre las ruinas del Estado de Israel\". \"¿Se atreven a llamar 'intifada' a la protesta de la mayoría del pueblo? ¿Un reservista con una bandera de Israel es una 'intifada'?\", preguntó el líder opositor, que pidió, no obstante, que las protestas sean pacíficas. \"No se levanta la mano contra un policía. No se levanta la mano contra nadie. No se grita 'muerte a los árabes' , y no se grita 'muerte' a nadie. Ese no es nuestro camino\", dijo. Por su parte, la Policía señaló en un comunicado: \"Hacemos una clara distinción entre quienes protestan legalmente en el cruce de Begin-Kaplan y quienes entraron en la autopista Ayalón, bloquearon el tráfico y participaron en desórdenes violentos \". La Policía pidió a los manifestantes que cumplan la ley y \"no conviertan una protesta legal en desórdenes violentos\", y advirtió de que no tolerará \"bloqueos ilegales de carreteras ni acciones que pongan en peligro vidas humanas\". Horas antes, el primer ministro Gadi Eisenkot había denunciado \"campañas deliberadas y malintencionadas\" de \"mentiras y falsedades destinadas a incendiar las calles\", y esta semana las autoridades han detenido al menos a cinco personas por amenazar, agredir o planear atacar a cargos electos, entre ellos el propio Eisenkot.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Al menos 20 muertos en Nigeria por una nueva estampida en un reparto navideño de alimentos",
+   "enlace": "https://www.20minutos.es/internacional/menos-20-muertos-nigeria-por-una-nueva-estampida-un-reparto-navideno-alimentos_7077970_0.html",
+   "publicada": "2026-12-26T20:42+00:00",
+   "vista": "2026-12-26T21:43+00:00",
+   "resumen": "La avalancha ha ocurrido después de que cediera una puerta y varios miembros se cayeran sobre ella. Este viernes otra avalancha dejó también 19 muertos.",
+   "texto": "Al menos 20 personas han muerto este sábado por una estampida en un acto navideño en el que se repartían alimentos en la sede del Gobierno del estado de Bauchi, en el norte de Nigeria , ha confirmado el gobernador estatal, Bala Mohammed, un día después de que otra avalancha causase 19 muertos en el sur del país. La estampida ha ocurrido por la mañana en la plaza Rilwanu Adamu, en la sede gubernamental, donde miembros de la comunidad cristiana se habían reunido para el evento anual de la festividad del Boxing Day , que suele incluir la entrega de regalos y comida. \"Hoy nos hemos visto sobrecogidos por un profundo sentimiento de dolor y tristeza debido a una avalancha humana que ha provocado la muerte de unas 20 mujeres, de diversas confesiones religiosas\" , ha afirmado Mohammed en el lugar de la tragedia, tras visitar a los heridos en una hospital. \"La avalancha fue de una magnitud extrema. La puerta cedió y, en este momento, estamos atendiendo la emergencia. El evento queda suspendido\", ha aseverado el gobernador, quien ha declarado además tres días de duelo en el estado y ha ordenado una investigación del suceso. \"Expreso mis condolencias y mi solidaridad a todos ante este sábado tan sombrío. Que Dios nos dé la fortaleza para sobrellevar estas pérdidas irreparables\", ha añadido. Según medios locales, la gente había comenzado desde muy temprano a congregarse en la sede del Gobierno para el evento, programado para las 10.00 hora local. Sin embargo, hacia las 08.00 horas, la multitud había crecido considerablemente y, debido a la creciente presión, cedió la puerta situada cerca de la antigua oficina del vicegobernador. Al parecer, la puerta ha caído sobre algunas personas, que posteriormente fueron pisoteadas por la multitud que se abalanzaba para intentar entrar. La estampida ocurrió un día después de una tragedia similar que causó al menos 19 muertos y 12 heridos por una estampida en un reparto navideño de alimentos en Calabar, capital del estado de Cross River, en el sur de Nigeria. En los últimos años, el presidente de Nigeria, Bola Ahmed Tinubu, ha aprobado una serie de reformas impopulares destinadas a impulsar la economía y tranquilizar a los inversores internacionales que han generado protestas, como la eliminación del subsidio del combustible. Sin embargo, la inflación llegó a superar el 30% en 2024 y aún se situaba en algo más del 15% el pasado abril. Además, más del 60% de los nigerianos vivían por debajo del umbral de pobreza en 2025, según el Banco Mundial (BM). Las estampidas mortales, a menudo causadas por el incumplimiento de las medidas de seguridad pública y la desesperación de quienes asisten a eventos públicos, son comunes en Nigeria en actos caritativos de entrega de alimentos y otros artículos. En diciembre de 2024, al menos 67 personas murieron en estampidas ocurridas durante eventos benéficos en el país, el más poblado de África, con unos 244 millones de habitantes, que destaca como potencia petrolera y una de las principales economías del continente.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Llega una bajada brusca de temperatura, lluvias y fuertes vientos a parte de España",
+   "enlace": "https://www.20minutos.es/nacional/llega-una-bajada-brusca-temperatura-lluvias-fuertes-vientos-parte-espana-las-proximas-horas_7077971_0.html",
+   "publicada": "2026-12-26T21:22+00:00",
+   "vista": "2026-12-26T21:43+00:00",
+   "resumen": "El último domingo del año estará marcado por un descenso de las temperaturas máximas en la Península y Baleares, que será notable e incluso extraordinario en amplias zonas del interior de la mitad norte peninsular.",
+   "texto": "Este domingo, 27 de diciembre , estará marcado por un descenso de las temperaturas máximas en la Península y Baleares, que será notable e incluso extraordinario en amplias zonas del interior de la mitad norte peninsular, donde la bajada podrá superar los seis grados, según las previsiones de la Agencia Estatal de Meteorología (Aemet). La jornada estará marcada por el predominio de cielos nubosos o cubiertos en la mitad norte peninsular, debido a la llegada de un frente frío y a la posterior entrada de un flujo húmedo del norte, que dejará precipitaciones en el extremo norte y en la Ibérica. La cota de nieve se situará entre los 1.200 y los 1.400 metros. En la mitad sur de la Península predominarán los intervalos de nubes altas, mientras que en Canarias se esperan cielos nubosos en las vertientes norte de las islas montañosas y poco nubosos en el resto. En Mallorca y Menorca no se descartan algunos chubascos durante la segunda mitad del día, al igual que en el nordeste de Cataluña. Fuertes rachas de viento La Aemet advierte de rachas muy fuertes de viento, superiores a los 70 kilómetros por hora, de componente norte en el Ebro y zonas cercanas, Baleares, Ampurdán y Pirineos, y de componente este en Canarias. En algunos puntos, como las cumbres de los Pirineos y las zonas expuestas del Bajo Ebro, las rachas podrían superar los 120 kilómetros por hora . El viento soplará de componente norte en la Península y Baleares , con poniente en el Estrecho y Alborán. Será en general moderado en los litorales, Baleares y el cuadrante nordeste, y flojo en el resto. En Canarias habrá viento de componente este, con intervalos fuertes y alguna racha muy fuerte. Nieblas y heladas en el interior También se esperan nieblas durante las primeras horas del día en la meseta, Baleares, Galicia, Alborán y las depresiones del nordeste. Estos bancos de niebla podrán ser persistentes en zonas de montaña y áreas bajas de la mitad norte. En cuanto a las temperaturas mínimas, subirán en el valle del Ebro, el cuadrante noroeste y, de forma localmente notable, en el Cantábrico, mientras que en el resto predominarán los descensos. En Canarias se esperan pocos cambios. Además, habrá heladas débiles en ambas mesetas , las depresiones del nordeste y las montañas de la mitad norte y sureste, que podrán ser localmente moderadas en la meseta norte.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Anabel Alonso habla de su hijo y confiesa cómo afronta la Navidad: \"Me está dando una vida\"",
+   "enlace": "https://www.20minutos.es/gente/anabel-alonso-habla-su-hijo-confiesa-como-afronta-navidad-me-esta-dando-una-vida_7077965_0.html",
+   "publicada": "2026-12-26T20:48+00:00",
+   "vista": "2026-12-26T21:43+00:00",
+   "resumen": "La actriz ha recuperado la ilusión por la Navidad desde que es madre.",
+   "texto": "Anabel Alonso habla de su hijo y confiesa cómo afronta la Navidad: \"Me está dando una vida\"\nBasado en hechos observados y verificados directamente por nuestros periodistas o por fuentes informadas.\nElígenos como tu fuente preferida en Google.\nLa actriz ha recuperado la ilusión por la Navidad desde que es madre.\nHace seis años, Anabel Alonso y su pareja, Heidi Steinhardt, daban la bienvenida a su primer hijo, Igor. Desde entonces, la actriz vive la Navidad de una forma completamente diferente, pero con mucha ilusión.\nLa intérprete ha asegurado que tiene ganas de esta época \"sobre todo por el niño\". \"La Navidad para los mayores sabes que ya no es lo que era, pero con el niño la verdad que muchísimas ganas\", ha asegurado ante las cámaras de Europa Press.\nAnabel Alonso ha mostrado su ilusión por la Navidad ahora que disfruta a la vez de su maternidad. \"Con ganas de disfrutar de todo, de las luces, de Papá Noel, de los Reyes, de la cabalgata, de todo lo que se tercie\", ha expresado.\nLa humorista ha reconocido que está redescubriendo junto a su hijo Igor \"cosas que tenía ya totalmente olvidadas\" y que ahora como madre está disfrutando \"de otra manera\". \"Me está dando una vida que para qué\", ha confesado.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Comprobar Bonoloto: resultados del sábado 26 de diciembre de 2026",
+   "enlace": "https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-sabado-26-diciembre-2026_7077960_0.html",
+   "publicada": "2026-12-26T19:00+00:00",
+   "vista": "2026-12-26T21:43+00:00",
+   "resumen": "Los resultados de la Bonoloto del sábado 26 de diciembre de 2026 se conocerán a partir de las 21:30h. Puedes consultar todos los resultados en la web de 20minutos.es.",
+   "texto": "La combinación ganadora del Sorteo de la Bonoloto del sábado 26 de diciembre de 2026 es 8, 14, 26, 29, 39 y 43. Complementario 5. Reintegro 9. Puedes consultar todos los resultados en la web de 20minutos.es . El sorteo de la Bonoloto se celebra de lunes a domingo y está regulado por Loterías y Apuestas del Estado. Las apuestas tienen un precio de 0,50 euros, lo que le convierte en el sorteo más económico de los organizados por LAE. Para jugar es necesario realizar como mínimo dos apuestas. En la modalidad simple , el jugador podrá escoger entre 1 y 8 apuestas por boleto, de las que deberá escoger 6 números en cada apuesta. En la modalidad múltiple se puede llegar hasta los 11 números por apuesta. En la sección de Loterías de 20minutos.es se pueden comprobar los números premiados en loterías de toda la semana.",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Comprobar el Sueldazo de la ONCE: resultados",
+   "enlace": "https://www.20minutos.es/nacional/comprobar-sueldazo-once-resultados-hoy-sabado-26-diciembre-2026_7077962_0.html",
+   "publicada": "2026-12-26T19:00+00:00",
+   "vista": "2026-12-26T21:43+00:00",
+   "resumen": "Los resultados del Sueldazo de la ONCE del sábado 26 de diciembre de 2026 se conocerán a partir de las 21:30h. Puedes consultar todos los resultados en la web de 20minutos.es.",
+   "texto": "Comprobar Sueldazo ONCE: resultados de hoy, sábado 26 de diciembre de 2026\nBasado en hechos observados y verificados directamente por nuestros periodistas o por fuentes informadas.\nElígenos como tu fuente preferida en Google.\nEl número premiado en el sorteo del Sueldazo de la ONCE del sábado 26 de diciembre de 2026 es el 26636, serie 027. Puedes consultar todos los resultados en la web de 20minutos.es.\nPremios adicionales\nNúmero: 03708, serie 036.\nNúmero: 19781, serie 016.\nNúmero: 23800, serie 002.\nNúmero: 67545, serie 013.\nEl Sueldazo de la ONCE\nEl cupón de la ONCE ofrece, los fines de semana, un premio principal a las cinco cifras y serie de 300.000 euros, más 5.000 euros al mes durante 20 años consecutivos a un solo cupón del número y serie premiados en la primera extracción.\nAdemás, ofrece premios de 2.000 euros al mes durante diez años consecutivos, a los cuatro cupones de los números y serie premiados en alguna de las extracciones de la segunda a la quinta. También 54 premios de 20.000 euros a las cinco cifras del número premiado en la primera extracción. Y premios de 400, 200, 30, cuatro y dos euros.\nEn la sección de Loterías de 20minutos.es se pueden comprobar los números premiados en loterías de toda la semana.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Comprobar Primitiva: resultados del sábado 26 de diciembre de 2026",
+   "enlace": "https://www.20minutos.es/nacional/comprobar-primitiva-resultados-hoy-sabado-26-diciembre-2026_7077961_0.html",
+   "publicada": "2026-12-26T19:00+00:00",
+   "vista": "2026-12-26T21:43+00:00",
+   "resumen": "Los resultados de La Primitiva del sábado 26 de diciembre de 2026 se conocerán a partir de las 21:30h. Puedes consultar todos los resultados en la web de 20minutos.es.",
+   "texto": "Comprobar Primitiva: resultados de hoy, sábado 26 de diciembre de 2026\nBasado en hechos observados y verificados directamente por nuestros periodistas o por fuentes informadas.\nElígenos como tu fuente preferida en Google.\nLa combinación ganadora del sorteo de La Primitiva del sábado 26 de diciembre de 2026 es 14, 33, 38, 41, 45 y 46. Complementario 32. Reintegro 3. Joker 2265715. Puedes consultar todos los resultados en la web de 20minutos.es.\nLoterías y Apuestas del Estado celebra el sorteo de la Primitiva tres veces a la semana, los lunes, jueves y sábados, siendo el sorteo de mayor aceptación en España. En la sección de Loterías de 20minutos.es se pueden comprobar los números premiados en loterías de toda la semana.\nPara jugar es necesario realizar como mínimo dos apuestas. En la modalidad simple, el jugador podrá escoger entre 1 y 8 apuestas por boleto, de las que deberá escoger 6 números en cada apuesta. En la modalidad múltiple se puede llegar hasta los 11 números por apuesta.\nEn la sección de Loterías de 20minutos.es se pueden comprobar los números premiados en loterías de toda la semana.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "The Objective",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "La defensa de Freire recurre su ingreso en prisión en Torrelavega",
+   "enlace": "https://theobjective.com/espana/tribunales/2026-12-26/defensa-freire-ingreso-prision/",
+   "publicada": "2026-12-26T21:30+00:00",
+   "vista": "2026-12-26T21:43+00:00",
+   "resumen": "La defensa de Óscar Freire ha recurrido el auto de ingreso en prisión emitido por el titular de la Plaza número cinco del Tribunal de Instancia […]",
+   "texto": "La defensa de Óscar Freire ha recurrido el auto de ingreso en prisión emitido por el titular de la Plaza número cinco del Tribunal de Instancia de Torrelavega (Cantabria) después de que el exciclista fuera detenido por la presunta agresión a su expareja y a un hombre que estaba con ella. El juez adoptó el pasado día dieciocho la decisión de que Freire ingresase en prisión provisional comunicada y sin fianza –en el marco de unas diligencias incoadas por los presuntos delitos de lesiones, amenazas, contra la intimidad y allanamiento de morada –. La defensa del exciclista ha recurrido esa decisión, según ha confirmado a EFE la abogada de la expareja de Freire, María Mendieta, después de que publicara la información El Diario Montañés . Mendieta ha aclarado que este recurso entra dentro de la normalidad porque el exciclista cumple los requisitos de no contar con antecedentes graves y tener arraigo en Cantabria , donde reside toda su familia. Por ello, según ha detallado, podría salir en libertad con algún tipo de medida de control y con la condición de no acercarse a su expareja o al hombre que la acompañaba. El juez prorroga la prisión provisional a Óscar Freire, que será juzgado por un jurado popular THE OBJECTIVE La letrada ha explicado que, de momento, la expareja de Freire no ha tomado una decisión sobre si oponerse a la posibilidad de que salga de prisión porque –aunque ahora está más tranquila con él en la cárcel– no quiere que sus hijos tengan que visitar a su padre en esas circunstancias: « Tiene ese debate moral », ha indicado. Por el contrario, ha asegurado que el abogado del hombre que acompañaba a la expareja de Freire sí que tiene decidido oponerse a la posible salida de prisión del exciclista . Alegará, según la abogada, que existe un «riesgo importante» de que vuelva a delinquir –al existir ya precedentes con una sentencia anterior y porque amenazó con «degollarles»– y de que se fugue por contar con recursos económicos ante la posibilidad de que sea sentenciado a una pena de entre cinco y trece años de cárcel . La mujer de Freire pedirá el volcado del móvil del exciclista y de las cámaras de la casa THE OBJECTIVE La abogada ha indicado que, ahora, las partes tienen cinco días para recurrir, que comenzarán a contar –debido a las fiestas navideñas– a partir del dos o tres de enero, por lo que estima que el recurso se ventilará el próximo trece de enero en una vistilla señalada por el juez , a las 10.00, para determinar los delitos a los que se enfrentará. Ese mismo día, pero una hora antes, ha añadido la letrada, el mismo juez también verá el juicio definitivo para el divorcio de Freire y su expareja.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "The Objective",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Netanyahu llama a luchar «hasta que caiga el Gobierno» en una protesta con disturbios",
+   "enlace": "https://theobjective.com/internacional/2026-12-26/netanyahu-luchar-caiga-gobierno-protesta-disturbios/",
+   "publicada": "2026-12-26T20:59+00:00",
+   "vista": "2026-12-26T21:43+00:00",
+   "resumen": "El ex primer ministro israelí y actual líder de la oposición, Benjamín Netanyahu, ha instado este sábado a sus seguidores a continuar las movilizaciones «hasta que […]",
+   "texto": "El ex primer ministro israelí y actual líder de la oposición, Benjamín Netanyahu , ha instado este sábado a sus seguidores a continuar las movilizaciones «hasta que caiga el Gobierno del engaño y el desastre », en una multitudinaria protesta contra el Ejecutivo de Gadi Eisenkot en Tel Aviv que ha vuelto a derivar en disturbios y enfrentamientos con las fuerzas de seguridad. Cientos de manifestantes han superado los cordones policiales y han ocupado la autopista de Ayalón , una de las principales vías de comunicación de la ciudad, donde han encendido hogueras y lanzado material pirotécnico . Los agentes han empleado granadas aturdidoras para dispersar a los concentrados. La Policía israelí ha desplegado alrededor de 2.000 efectivos , el doble que el pasado sábado, ante el temor de que se reprodujeran los episodios de violencia de la anterior concentración. Las protestas también se han extendido a otros puntos del país, entre ellos Jerusalén . Trump asegura que Netanyahu busca desestabilizar al nuevo Gobierno israelí THE OBJECTIVE Netanyahu acusa al Gobierno de poner en peligro Israel El líder de la oposición se ha dirigido a los manifestantes desde un edificio contiguo a la concentración. Durante su intervención, ha acusado al Ejecutivo de vender el país a « partidarios del terrorismo » y de intentar restringir la libertad de expresión y de manifestación . «Estamos manifestándonos aquí esta noche porque nuestro país está en peligro, porque nuestra democracia está en peligro », ha afirmado Netanyahu , que también ha arremetido contra el ministro de Seguridad Pública, Yair Golán , al que ha acusado de ejercer «una violencia policial extrema » contra los manifestantes de la derecha. Netanyahu pide a Eisenkot actuar contra Irán antes de hablar con Trump: «El tiempo se agota» THE OBJECTIVE El ex primer ministro ha vuelto a cuestionar la dependencia parlamentaria del Gobierno de las formaciones árabes Raam y Lista Conjunta , a las que ha calificado de « los verdaderos amos » del Ejecutivo. Asimismo, ha equiparado al Gobierno de Eisenkot con regímenes dictatoriales como los de Irán y Corea del Norte . Pese a la dureza de su discurso, Netanyahu ha pedido a sus seguidores que se abstengan de cometer actos violentos . «No se levanta la mano contra un policía. No se levanta la mano contra nadie. No se grita ‘muerte a los árabes’ , y no se grita ‘muerte’ a nadie. Ese no es nuestro camino», ha señalado. Eisenkot alerta de la escalada de violencia Horas antes de la manifestación, el primer ministro israelí había denunciado la existencia de « campañas deliberadas y malintencionadas » destinadas a « incendiar las calles » y fomentar la división entre los ciudadanos. Esta semana, las autoridades han detenido al menos a cinco personas por amenazar, agredir o presuntamente planear ataques contra representantes políticos , entre ellos el propio Eisenkot . El mandatario ha convocado para este domingo una reunión extraordinaria del Consejo de Seguridad Nacional para abordar la escalada de violencia y la incitación al odio que vive el país desde el cambio de Gobierno del pasado 10 de diciembre .",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Homem baleado após desacatos em café com cerca de 20 pessoas na Amadora",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3105239/homem-baleado-apos-desacatos-em-cafe-com-cerca-de-20-pessoas-na-amadora#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-26T21:22+00:00",
+   "vista": "2026-12-26T21:43+00:00",
+   "resumen": "",
+   "texto": "Um homem de 28 anos foi baleado na perna na sexta-feira, depois de desacatos começarem num café na Reboleira, Amadora, distrito de Lisboa. A notícia foi avançada este sábado pela CNN Portugal e, segundo confirmou o Notícias ao Minuto junto da Polícia Judiciária, o caso está a ser investigado. Tudo começou, segundo explica a publicação, numa discussão no interior do café. Foi sinalizada a presença de armas brancas, e, durante os confrontos, foram lançados objetos. A confusão terá envolvido cerca de 20 pessoas. Uma das pessoas presentes refugiu-se na casa de banho, onde permaneceu barricada, enquanto outra terá sido atingida na cabeça por objetos. Uma nova chamada terá sido feita para as autoridades, dando conta de que se encontrava nas redondezas um homem agredido e baleado. Chegados ao local, os agentes confirmaram que a vítima tinha sido atingida na perna e que o disparo terá sido feito enquanto tentava fugir. O homem foi encaminhado para o Hospital Amadora-Sintra com ferimentos ligeiros. Leia Também: Homem e menino de 13 anos baleados após atropelamento e fuga em Lisboa",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Ataque ucraniano faz três mortos em zona do leste sob controlo pró-russo",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3105234/ucrania-ataque-ucraniano-faz-tres-mortos-em-zona-do-leste-sob-controlo-pro-russo#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-26T21:12+00:00",
+   "vista": "2026-12-26T21:43+00:00",
+   "resumen": "",
+   "texto": "Pelo menos três pessoas morreram no impacto de um drone num autocarro que fazia o trajeto de Melitopol a Moscovo, informaram as autoridades pró-russas da região de Zaporijia, no leste da Ucrânia, após o fim da trégua de Natal. \"Outro ataque do inimigo contra um transporte de passageiros: um autocarro (...) foi atacado por um drone na autoestrada R-280 Novorossiya, perto da localidade de Osipenko, no município de Berdiansk\", informou o governador pró-russo de Zaporijia, Evyeni Balitski, numa mensagem publicada nas redes sociais, atribuindo o ataque às forças ucranianas. No autocarro viajavam 37 pessoas, das quais três morreram e duas ficaram feridas tendo sido transportadas para um hospital, segundo a mesma fonte. Depois de expirar o cessar-fogo de dois dias acordado para as festividades do Natal, também as forças russas retomaram os ataques, o primeiro pouco mais de uma hora depois do fim da trégua, e pelo menos uma pessoa morreu e 14 ficaram feridas hoje em Kiev devido a um ataque com mísseis. O regresso às hostilidades mostra as dificuldades em manter mesmo interrupções temporárias nos combates numa guerra que está prestes a completar cinco anos. Estão previstas mais duas breves pausas nos combates para o Ano Novo e para o Natal ortodoxo, celebrado a 07 de janeiro. Leia Também: Árvore de Natal em São Petersburgo ilumina-se com as cores da Ucrânia",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Cinco detidos em Israel por ameaças e agressões contra novo Governo",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3105238/cinco-detidos-em-israel-por-ameacas-e-agressoes-contra-novo-governo#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-26T21:11+00:00",
+   "vista": "2026-12-26T21:43+00:00",
+   "resumen": "",
+   "texto": "As autoridades israelitas detiveram esta semana pelo menos cinco pessoas por ameaçarem, agredirem ou planearem atacar titulares de cargos eleitos, incluindo o novo primeiro-ministro de Israel, Gadi Eisenkot, durante a atual vaga de protestos da direita contra o Governo. \"A Polícia de Israel continuará a atuar com determinação e tolerância zero contra as ameaças a titulares de cargos eleitos e aos seus familiares, levando os envolvidos perante a justiça\", afirmou a polícia israelita num comunicado. Hoje, os agentes detiveram um residente de Kiryat Bialik, no norte do país, de 28 anos, por ameaçar de morte um deputado nas redes sociais e incitar à violência. Na sexta-feira, tinha sido detido um homem de 30 anos por agredir um titular de um cargo eleito na localidade de Azur, perto de Telavive, segundo comunicados policiais. Embora a polícia não tenha identificado a vítima, o jornal Haaretz noticiou que ambos os casos envolvem o deputado Yonatan Shalev, de 24 anos, o mais jovem de sempre do parlamento israelita, o Knesset, e membro do partido Yashar!, de Eisenkot. Na quinta-feira, a polícia tinha detido também um homem de 35 anos, residente em Acre, no norte de Israel, por ameaçar Shalev e a sua família, segundo o mesmo jornal. Ainda na sexta-feira, foi detido um residente de Bat Yam, de 29 anos, por ter chamado \"traidor\" ao ministro da Segurança Pública e vice-primeiro-ministro, Yair Golan, numa publicação nas redes sociais, onde o ameaçou de morte. \"Precisas de uma bala na cabeça e vais recebê-la em breve. Ámen\", escreveu o suspeito, segundo o portal de notícias Ynet. A segurança de Golan, responsável pela tutela da polícia, foi elevada esta semana para o nível máximo, depois de manifestantes terem tentado chegar à sua residência, em Rosh Haayin, onde procuraram agredir um motorista de autocarro árabe e incendiaram uma árvore. Por outro lado, um jovem colono de 20 anos detido na madrugada de quinta para sexta-feira pelo Shin Bet, serviço de segurança interna israelita, tinha como alvo o primeiro-ministro, segundo a estação pública Kan. As suspeitas contra o jovem são consideradas graves e vão além de ameaças ou incitamento nas redes sociais, de acordo com a mesma fonte, estando os pormenores da investigação sujeitos a segredo de justiça. As detenções ocorrem numa altura de crescente tensão política e social em Israel, marcada por manifestações da direita contra o Governo de Eisenkot, que depende do apoio parlamentar de partidos árabes. Nos dois sábados anteriores, os protestos deram origem a confrontos na autoestrada Ayalon, em Telavive, com palavras de ordem como \"Morte aos árabes\" e agressões a agentes policiais, jornalistas, condutores e transeuntes árabes. Na semana passada, os confrontos provocaram 43 feridos entre os agentes policiais e cerca de 45 detenções, segundo o jornal The Times of Israel. O líder da oposição e ex-primeiro-ministro, Benjamin Netanyahu, pediu aos apoiantes que não atacassem os cidadãos árabes, mas tem criticado a dependência do Governo do apoio externo do partido árabe Ra'am, que considera uma ameaça à existência de Israel. Na sequência da escalada de violência, Eisenkot convocou para domingo uma reunião especial do Conselho de Segurança Nacional, com a participação do Ministério da Educação, para analisar a violência contra os cidadãos árabes e a necessidade de uma resposta coordenada e prolongada entre vários ministérios. Na sexta-feira, o primeiro-ministro tinha advertido que as mensagens de incitamento político estavam a transformar-se em ameaças e atos concretos, defendendo uma distinção clara entre o direito legítimo à manifestação e o incitamento à violência. Leia Também: Irão ameaça paralisar produção regional de petróleo e gás se for atacado",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "IPMA prevê descida de temperaturas e possibilidade de chuva no fim do ano",
+   "enlace": "https://www.noticiasaominuto.com/pais/3105237/ipma-preve-descida-das-temperaturas-e-possibilidade-de-chuva-no-fim-do-ano#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-26T21:08+00:00",
+   "vista": "2026-12-26T21:43+00:00",
+   "resumen": "",
+   "texto": "As temperaturas deverão descer nos últimos dois dias do ano em Portugal continental, estando também prevista a possibilidade de chuva fraca, sobretudo nas regiões Norte e Centro, informou hoje o Instituto Português do Mar e da Atmosfera (IPMA). Em comunicado sobre a previsão meteorológica para a semana de fim de ano, entre 28 de dezembro e 1 de janeiro, o IPMA adiantou que o estado do tempo será condicionado por um anticiclone localizado na região dos Açores, permitindo a aproximação e passagem de perturbações frontais pelo norte da Península Ibérica. \"O céu irá apresentar períodos de muito nublado, com formação de neblina ou nevoeiro matinal em alguns locais. A partir de dia 30, o céu tornar-se-á muito nublado, em especial nas regiões Norte e Centro, com possibilidade de ocorrência de precipitação fraca\", referiu a nota. O vento será em geral fraco de leste, passando a soprar de oeste, fraco a moderado, a partir de quarta-feira, podendo ser por vezes forte na faixa costeira ocidental e nas terras altas na quinta-feira, último dia do ano. De acordo com o IPMA, a temperatura não deverá sofrer grandes alterações nos próximos dias, estando prevista uma descida mais significativa nos dias 30 e 31 de dezembro. \"Os valores da temperatura mínima deverão variar entre 5 e 10°C (graus Celsius) no litoral e entre 0 e 5°C nas regiões do interior. A temperatura máxima deverá oscilar entre 15 e 20°C no litoral e entre 5 e 10°C no interior\", indicou. Relativamente à agitação marítima, estão previstas ondas de noroeste com dois a três metros, diminuindo para 1,5 a dois metros e voltando a aumentar para 2,5 a 3,5 metros no último dia do ano, em especial a norte do Cabo Raso. O IPMA ressalvou, contudo, que ainda existe alguma incerteza relativamente às condições meteorológicas na noite de passagem de ano. \"Dada a distância temporal para a noite de passagem de ano, esta previsão tem alguma incerteza associada, aconselhando-se, por isso, o acompanhamento da previsão\", salientou. O instituto deverá atualizar a previsão meteorológica para a semana de fim de ano até às 19:00 de domingo. Leia Também: IPMA prolonga aviso amarelo de chuva em São Miguel e Santa Maria",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "O pó volta sempre depois de limpar? Estes 9 erros podem estar na origem",
+   "enlace": "https://www.noticiasaominuto.com/lifestyle/3103899/o-po-volta-sempre-depois-de-limpar-estes-9-erros-podem-estar-na-origem#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-26T21:00+00:00",
+   "vista": "2026-12-26T21:43+00:00",
+   "resumen": "",
+   "texto": "Não há nada mais frustrante do que limpar a casa e descobrir que o pó voltou a dar o ar da sua graça. Mesmo que limpe a casa todos os dias, há vários motivos que explicam porque é que a sujidade teima em aparecer de novo. Especialistas em limpeza revelaram ao website de Martha Stewart os motivos mais comuns. Níveis de humidade muito elevados É possível que a humidade em casa esteja a fazer com que a pó se acumule. \"Quando a humidade é muita, as partículas de pó tendem a agarrar-se às superfícies, dificultando a limpeza\", afirma Alicia Sokolowski, presidente e co-CEO da AspenClean. \"Os ácaros também são mais propensos a aparecer quando há humidade excessiva, pois prosperam em ambientes húmidos\". Para resolver este problema procure manter a humidade interna entre 40% e 50% através de um desumificador. Não limpar debaixo das superfícies O pó acumula-se naturalmente em lugares pouco movimentados, como debaixo da cama ou atrás do sofá. Para manter a sua casa livre de pó, Kathy Cohoon, da Two Maids, recomenda mover os móveis pelo menos uma vez por mês e limpar esses locais com aspirador de pó ou esfregona. Usar sapatos dentro de casa Os sapatos trazem sujidade, pólen e pó de fora para dentro de casa. \"Tire os sapatos à porta de casa e coloque tapetes laváveis nas entradas de forma a que a sujidade fique retida nos mesmo\", sugere Mock. Se prefere usar sapatos dentro de casa, Cohoon recomenda deixar chinelos ou pantufas perto da porta e trocá-los pelos seus sapatos de rua quando chegar a casa. Filtros de ar sujos Quando os filtros de ar do seu ar-condicionado, humidificador ou purificador de ar estão entupidos, o pó volta a ser circulado dentro de casa. \"Certifique-se de trocar ou limpar os filtros a cada dois ou três meses, dependendo do uso e das recomendações do fabricante\", diz Sokolowski. Manutenção inadequada do sistema de climatização Segundo Cohoon, o sistema de climatização é como os pulmões da sua casa. \"Se estiver sujo, tudo fica com aspecto empoeirado\", afirma. Não deixe de fazer a manutenção adequada. Animais de estimação Os animais de estimação são um dos principais motivos pelos quais a sua casa nunca fica livre de pó. \"Soltam pelos, caspa e trazem sujidade da rua\", diz Cohoon. \"Escovar os seus animais regularmente e lavar suas camas com frequência ajuda a controlar essa acumulação\". Cortinados sujos Cortinados ou estores acumulam pó com facilidade, libertando partículas por toda a casa quando mexidos. Para evitar isso, Sokolowski recomenda lavar ou aspirá-los a cada um ou dois meses e limpar os estores com um pano de microfibra húmido ou um aspirador de pó portátil pelo menos quinzenalmente. Má circulação de ar Deixar o ar fresco entrar em casa faz maravilhas para evitar a acumulação de pó. \"Sem uma boa circulação de ar, o pó, simplesmente, deposita-se em vez de ser filtrado\", diz Cohoon. \"Abra as janelas quando o tempo permitir, use exaustores ou ligue o ventilador do sistema de ar condicionado para manter o ar a circular\". Tapetes e carpetes sujos Tapetes e carpetes retêm poeira, sujidade, células mortas da pele e pelos de animais que se desprendem e são libertados no ar com o movimento das pessoas. Aspirar duas vezes por semana com um aspirador e fazer uma limpeza a vapor uma vez por ano pode fazer uma grande diferença. Deve-se limpar o chão antes ou depois das festas? Especialistas respondem Com o Natal à porta e a casa prestes a encher-se de familiares e amigos, há tarefas domésticas que levantam dúvidas. Uma delas é a limpeza do chão: será melhor deixá-lo impecável antes de receber os convidados ou esperar que as festas terminem? Especialistas em limpeza revelam qual a melhor estratégia. Mariline Direito Rodrigues | 17:00 - 22/12/2026",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Israel anuncia ataque contra alto responsável militar do Hezbollah no Líbano",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3105232/medio-oriente-israel-anuncia-ataque-contra-alto-responsavel-militar-do-hezbollah-no-libano#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-26T20:52+00:00",
+   "vista": "2026-12-26T21:43+00:00",
+   "resumen": "",
+   "texto": "O exército israelita anunciou hoje ter visado um alto responsável militar do movimento xiita pró-iraniano Hezbollah num ataque aéreo no centro do Líbano, sem revelar a sua identidade nem esclarecer se este teria sido morto. Em comunicado, as Forças Armadas israelitas afirmaram ter atacado \"um alto responsável terrorista do braço militar\" do Hezbollah, com o objetivo de \"eliminar uma ameaça imediata\". O exército israelita adiantou que divulgará posteriormente mais pormenores sobre a operação. Por sua vez, a Agência Nacional de Notícias libanesa (ANN) informou que aviões de combate israelitas bombardearam um apartamento num complexo residencial em Doha al Hoss, a cerca de 10 quilómetros a sul de Beirute, sem adiantar se o ataque provocou vítimas. Até ao momento, o Hezbollah não se pronunciou sobre o ataque. Trata-se do primeiro ataque aéreo israelita fora do sul do Líbano e do vale de Bekaa, no leste do país, desde a formação do Governo do primeiro-ministro israelita, Gadi Eisenkot, e desde um bombardeamento em Ghobeiry, em junho, que provocou três mortos. O bombardeamento ocorre num dia de particular tensão na capital libanesa, marcado por bloqueios efetuados por apoiantes do Hezbollah na estrada de acesso ao aeroporto de Beirute. O aeroporto anunciou hoje entretanto a suspensão dos voos no domingo de manhã, alegando que as vias de acesso ao local estavam bloqueadas por apoiantes do Hezbollah. A decisão de suspender os voos \"das 06:00 (04:00 hora de Lisboa) às 12:00 (10:00 em Lisboa)\" foi tomada \"porque as tripulações, o pessoal das companhias aéreas e os funcionários do aeroporto não conseguem chegar ao local de trabalho devido ao bloqueio das estradas que conduzem ao aeroporto pelos manifestantes\", explicou a direção da infraestrutura num comunicado. As forças israelitas e o Hezbollah retomaram confrontações diretas após os ataques do grupo islamita palestiniano Hamas no sul de Israel, em 07 de outubro de 2023. Depois disso, Israel executou bombardeamentos intensivos no Líbano, eliminando vários dirigentes e altos comandantes militares do Hezbollah, enquanto ocupava parte do sul do país. As partes alcançaram um cessar-fogo em novembro de 2024, que nunca foi verdadeiramente respeitado. Em março passado, o Hezbollah retomou os ataques aéreos contra Israel, no seguimento da ofensiva israelo-americana no Irão. Em resposta, Israel reatou os bombardeamentos em grande escala no Líbano, provocando mais de 4.300 mortos e acima de um milhão de deslocados, segundo as autoridades libanesas, e ampliou as posições militares que já possuía no país vizinho. [Notícia atualizada às 21h13] Leia Também: Hezbollah interrompe trégua de Natal e bloqueia o aeroporto de Beirute",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "GNR detém em Braga homem procurado por homicídio nos Países Baixos",
+   "enlace": "https://www.noticiasaominuto.com/pais/3105226/gnr-detem-em-braga-homem-procurado-por-homicidio-nos-paises-baixos#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-26T19:53+00:00",
+   "vista": "2026-12-26T21:43+00:00",
+   "resumen": "",
+   "texto": "A GNR deteve em Braga um homem de 43 anos, de nacionalidade neerlandesa, \"sobre o qual pendia um mandado de detenção internacional por crime de homicídio nos Países Baixos\", foi hoje comunicado às redações. De acordo com um comunicado enviado hoje pela GNR, a detenção ocorreu no âmbito da operação Natal e Ano Novo 2026/2027, durante uma patrulha na autoestrada A3, no sentido sul-norte, na qual \"os militares da Guarda detetaram um veículo a circular a velocidade excessiva\". O \"condutor desrespeitou, por diversas vezes, as indicações dos militares para reduzir a velocidade\", indicam. O suspeito acabou por ser intercetado às 16:43 nas portagens de Celeirós, concelho de Braga, e \"no decorrer da fiscalização foi possível apurar que o condutor apresentava uma taxa de álcool no sangue (TAS) de, pelo menos, 1,078 g/l, após dedução do erro máximo admissível, não sendo portador do título de condução\". \"Verificou-se ainda que o veículo circulava sem inspeção periódica obrigatória válida, sem seguro de responsabilidade civil automóvel e com os vidros pintados\", detalha a GNR, que \"mediante consulta às bases de dados policiais\", apurou que \"sobre o condutor pendia um mandado de detenção internacional por crime de homicídio, tendo procedido à sua detenção\". A GNR refere que o detido \"permanecerá à guarda da GNR, nas instalações policiais de Lordelo, no concelho de Guimarães, até ser presente ao Tribunal da Relação de Guimarães, na segunda-feira, dia 28 de dezembro, pelas 09:00\". Para a GNR, \"esta detenção evidencia a importância do controlo dos fluxos rodoviários enquanto instrumento de prevenção, deteção e combate à criminalidade, incluindo aquela que assume uma dimensão transnacional\". A Guarda irá continuar \"a policiar o ambiente rodoviário de forma orientada para a prevenção, deteção e combate à criminalidade, contribuindo para o reforço da segurança rodoviária e para a promoção da concorrência leal no setor dos transportes\", refere. Leia Também: Eisenkot alerta que \"mentiras\" sobre Governo geram planos de assassinato",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Temperaturas vão descer na passagem de ano. IPMA admite possibilidade de chuva",
+   "enlace": "https://rr.pt/noticia/pais/2026/12/26/temperaturas-vao-descer-na-passagem-de-ano-ipma-admite-possibilidade-de-chuva/498970/?utm_medium=rss",
+   "publicada": "2026-12-26T21:31+00:00",
+   "vista": "2026-12-26T21:43+00:00",
+   "resumen": "A temperatura máxima deverá oscilar entre 15 e 20°C no litoral e entre 5 e 10°C no interior.",
+   "texto": "Meteorologia\nTemperaturas vão descer na passagem de ano. IPMA admite possibilidade de chuva\n26 dez, 2026 - 21:31 • Lusa\nA temperatura máxima deverá oscilar entre 15 e 20°C no litoral e entre 5 e 10°C no interior.\nAs temperaturas deverão descer nos últimos dois dias do ano em Portugal continental, estando também prevista a possibilidade de chuva fraca, sobretudo nas regiões Norte e Centro, informou hoje o Instituto Português do Mar e da Atmosfera (IPMA).\nEm comunicado sobre a previsão meteorológica para a semana de fim de ano, entre 28 de dezembro e 1 de janeiro, o IPMA adiantou que o estado do tempo será condicionado por um anticiclone localizado na região dos Açores, permitindo a aproximação e passagem de perturbações frontais pelo norte da Península Ibérica.\n\"O céu irá apresentar períodos de muito nublado, com formação de neblina ou nevoeiro matinal em alguns locais. A partir de dia 30, o céu tornar-se-á muito nublado, em especial nas regiões Norte e Centro, com possibilidade de ocorrência de precipitação fraca\", referiu a nota.\nO vento será em geral fraco de leste, passando a soprar de oeste, fraco a moderado, a partir de quarta-feira, podendo ser por vezes forte na faixa costeira ocidental e nas terras altas na quinta-feira, último dia do ano.\nDe acordo com o IPMA, a temperatura não deverá sofrer grandes alterações nos próximos dias, estando prevista uma descida mais significativa nos dias 30 e 31 de dezembro.\n\"Os valores da temperatura mínima deverão variar entre 5 e 10°C (graus Celsius) no litoral e entre 0 e 5°C nas regiões do interior. A temperatura máxima deverá oscilar entre 15 e 20°C no litoral e entre 5 e 10°C no interior\", indicou.\nRelativamente à agitação marítima, estão previstas ondas de noroeste com dois a três metros, diminuindo para 1,5 a dois metros e voltando a aumentar para 2,5 a 3,5 metros no último dia do ano, em especial a norte do Cabo Raso.\nO IPMA ressalvou, contudo, que ainda existe alguma incerteza relativamente às condições meteorológicas na noite de passagem de ano.\n\"Dada a distância temporal para a noite de passagem de ano, esta previsão tem alguma incerteza associada, aconselhando-se, por isso, o acompanhamento da previsão\", salientou.\nO instituto deverá atualizar a previsão meteorológica para a semana de fim de ano até às 19:00 de domingo.\n- Noticiário das 21h\n- 26 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"Não haverá rendição nem surpresas\": Presidente de Cuba responde às ameaças dos EUA",
+   "enlace": "https://rr.pt/noticia/mundo/2026/12/26/nao-havera-rendicao-nem-surpresas-presidente-de-cuba-responde-as-ameacas-dos-eua/498968/?utm_medium=rss",
+   "publicada": "2026-12-26T21:14+00:00",
+   "vista": "2026-12-26T21:43+00:00",
+   "resumen": "Diáz-Canel diz que o país se irá defender dos Estados Unidos com \"inteligência e serenidade\", depois de confirmada a presença de um navio de guerra norte-americano a poucos quilómetros da costa cubana.",
+   "texto": "Tensão Cuba-EUA\n\"Não haverá rendição nem surpresas\": Presidente de Cuba responde às ameaças dos EUA\n26 dez, 2026 - 21:14 • Diogo Camilo\nDiáz-Canel diz que o país se irá defender dos Estados Unidos com \"inteligência e serenidade\", depois de confirmada a presença de um navio de guerra norte-americano a poucos quilómetros da costa cubana.\nO presidente de Cuba, Miguel Díaz-Canel, garante que o país \"não se irá render\" e que está preparado para enfrentar uma eventual agressão militar dos Estados Unidos, numa altura em que aumenta a tensão entre os dois países.\nNas últimas horas foi confirmada a presença de um navio de guerra norte-americano a poucos quilómetros da costa cubana e foi também registada a deslocação de aviões-cisterna da Força Aérea dos Estados Unidos em direção à Flórida.\nEm discurso este sábado, Díaz-Canel garante que Cuba não se vai render perante ameaças dos Estados Unidos.\n\"Estamos plenamente conscientes dos desafios que enfrentamos e do perigo latente de agressão ao país, para o qual nos temos vindo a preparar. Aqui não haverá rendição nem surpresas\", afirmou, citado pelo jornal oficial cubano Granma.\nNas declarações, durante uma assembleia municipal, Díaz-Canel reconheceu que Cuba está sujeita a \"múltiplas pressões económicas\", incluindo um \"cerco energético sem precedentes\", mas também a uma \"guerra psicológica\" em torno do futuro do país.\n\"Vamos enfrentar esta agressão com a inteligência e a serenidade que nos caracterizam, porque aqui há muita história e muita glória para defender\", defendeu.\nDevido às movimentações norte-americanas, o tráfego aéreo está restringido em Miami durante as próximas 24 horas devido a alegadas \"operações especiais\". A medida surge numa altura em que se aguarda com expetativa a decisão da administração Trump quanto a uma possível operação militar em Cuba.\nDurante a intervenção, Díaz-Canel reconheceu as dificuldades económicas que Cuba atravessa, mas mostra-se confiante numa saída. \"Vamos sair desta situação pelos nossos próprios meios, com os nossos próprios esforços e talentos, e trabalhando\", afirmou.\n- Noticiário das 21h\n- 26 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Rangers reforça liderança",
+   "enlace": "https://rr.pt/bola-branca/noticia/futebol-internacional/2026/12/26/rangers-reforca-lideranca/498967/?utm_medium=rss",
+   "publicada": "2026-12-26T20:55+00:00",
+   "vista": "2026-12-26T21:43+00:00",
+   "resumen": "São agora quatro os pontos de vantagem sobre o Celtic.",
+   "texto": "Escócia\nRangers reforça liderança\n26 dez, 2026 - 20:55\nSão agora quatro os pontos de vantagem sobre o Celtic.\nO Rangers vence, por 4-1, o Kilmarnock e aproveita o deslize do Celtic para reforçar a liderança da Liga escocesa.\nOs golos foram apontados por Emmanuel Fernandez, Ryan Naderi, Cathal McCarthy (na própria baliza) e Kim Min-su.\nJá o único tento dos visitantes – últimos classificados - foi apontado por Greg Kiltie.\nCom este resultado, o Rangers sobe para os 48 pontos, a quatro do Celtic.\n- Bola Branca 12h44\n- 24 dez, 2026\nComentários",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "RTVC",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Israel ataca en Monte Líbano al jefe de Estado Mayor de Hizbulá, Bilal Abu Isa",
+   "enlace": "https://rtvc.es/israel-ataca-monte-libano-jefe-estado-mayor-hizbula-bilal-abu-isa-26-diciembre-2026/",
+   "publicada": "2026-12-26T21:35+00:00",
+   "vista": "2026-12-26T21:43+00:00",
+   "resumen": "",
+   "texto": "El Ejército israelí asegura haber eliminado a Bilal Abu Isa y mantiene la alerta máxima ante posibles represalias de Hizbulá\nEl Ejército israelí atacó este sábado al jefe de Estado Mayor del grupo chií libanés Hizbulá, Bilal Abu Isa, en un escondite en la zona de Monte Líbano (centro del Líbano). Un portavoz militar aseguró primero en una rueda de prensa telefónica haber eliminado a Abu Isa, pero más tarde dijo que todavía no conocen los resultados del ataque, aunque «parece bueno».\n«Tengo que decir que todavía no conocemos los resultados. Parece bueno por lo que a nosotros respecta, pero veamos qué ocurre en las próximas horas», afirmó el portavoz.\nUn comunicado del Ejército difundido después de la rueda de prensa afirma que la Fuerza Aérea «atacó y eliminó» a Abu Isa. «Celebro la operación para eliminar al jefe de Estado Mayor de Hizbulá en el Líbano, en continuación de la política de eliminación de altos cargos de las organizaciones terroristas que lideramos en los últimos años en el Líbano, en Gaza y en todas partes«, reaccionó el ex ministro de Defensa y diputado del Likud Israel Katz.\n«Como dijimos, apoyaremos toda acción correcta y advertiremos y nos opondremos a toda retirada y toda renuncia a los logros de las FDI en los distintos escenarios de combate», añadió Katz en un comunicado.\nLa trayectoria de Bilal Abu Isa en Hizbulá\nAbu Isa fue nombrado jefe de Estado Mayor por el secretario general de Hizbulá en noviembre de 2025, en sustitución de Haitham Ali Tabatabai, que murió en un ataque israelí ese mismo mes, según el comunicado del Ejército.\nMiembro de Hizbulá desde principios de los años, dirigió la Fuerza Especial en el sur del Líbano, fue responsable de Cisjordania dentro de la unidad de enlace y apoyo a los palestinos y fue jefe de operaciones y comandante adjunto de la fuerza de élite Radwan, según el Ejército.\nDurante la operación ‘León Rugiente’, en marzo, dirigió las operaciones de combate de Hizbulá contra Israel y, más recientemente, desempeñó un papel importante en la reconstrucción de las capacidades militares del grupo, añadió.\nEl Ejército israelí, en alerta máxima\n«El ataque se llevó a cabo para eliminar una amenaza inminente para Israel«, aseguró el portavoz, que acusó a Abu Isa de liderar «casi a diario» esa reconstrucción, en violación del acuerdo con el Líbano, y de planear ataques contra civiles israelíes.\nEl portavoz negó que el ataque tenga relación con las recientes protestas organizadas por Hizbulá contra el Gobierno libanés, y aseguró que no se hizo «para apoyar al Gobierno libanés ni a las Fuerzas Armadas libanesas». «Todos entendemos que Hizbulá es un tumor. Es un cáncer en el corazón del Líbano», afirmó.\nEl Ejército israelí está en «alerta máxima», pero no hay por el momento nuevas instrucciones para la población civil, según el portavoz, que aseguró que el ataque se coordinó con el Ejército de Estados Unidos. El portavoz se refirió también a un ataque simultáneo en Gaza contra un miembro de Hamás al que acusó de coordinar actividades armadas en Cisjordania, y aseguró que no hay «ninguna conexión» entre ambas operaciones.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Netanyahu eleva el tono y compara el Gobierno de Eisenkot con el régimen iraní",
+   "enlace": "https://www.canarias7.es/internacional/oriente-proximo/netanyahu-eleva-tono-compara-gobierno-eisenkot-regimen-20261226214718-ntrc.html",
+   "publicada": "2026-12-26T20:27+00:00",
+   "vista": "2026-12-26T21:43+00:00",
+   "resumen": "Miles de israelíes vuelven a salir a las calles arengados por el primer ministro",
+   "texto": "Netanyahu eleva el tono y compara el Gobierno de Eisenkot con el régimen iraní\nMiles de israelíes vuelven a salir a las calles arengados por el primer ministro\nMarta Martínez\nMiles de manifestantes convocados por Benjamín Netanyahu y sus aliados han tomado de nuevo esta sábado el centro de Tel Aviv para protestar contra el ... nuevo Gobierno de coalición liderado por Gadi Eisenkot. A pesar del fuerte dispositivo de seguridad desplegado desde primera hora de la tarde, con cerca de 2.000 policías y cortes preventivos de tráfico, los asistentes han logrado invadir la autopista Ayalón, principal arteria de la ciudad. Una vez allí, han encendido barricadas con fuego y lanzado fuegos artificiales, replicando los graves incidentes ocurridos una semana antes. Las autoridades han respondido con granadas aturdidoras y cañones de agua.\nNetanyahu se ha dirigido a la multitud desde un edificio adyacente a la concentración y ha endurecido su discurso contra el actual Ejecutivo al comparar la coalición gobernante al comparar a la coalición gobernante con «una dictadura del tipo que solo se ve en regímenes oscuros como Irán y Corea del Norte». Además, animó a los asistentes a luchar «hasta que caiga el Gobierno del engaño y el desastre». La movilización ha contado también con la presencia sobre el terreno de las principales figuras de la oposición ultranacionalista y religiosa, entre ellas los exministros Itamar Ben-Gvir y Bezalel Smotrich. En el lugar de la protesta se desplegaron pantallas gigantes con el lema «Estado judío, gobierno sionista», en claro rechazo a que la coalición que desalojó a Netanyahu del poder en la Knéset dependa del respaldo parlamentario de formaciones árabes.\nEste clima de crispación política que se vive en Israel desde las últimas elecciones está generando una oleada de violencia racista que tiene a la población árabe en su punto de mira. En las últimas protestas se han escuchado cánticos de «Muerte a los árabes» y se han multiplicado las agresiones contra trabajadores palestinos. Este sábado, un taxista fue rociado con gas pimienta en Haifa y un conductor de autobús fue atacado por jóvenes ultraortodoxos en el asentamiento de Modi'in Illit. En este clima de violencia, también el rabino del Muro de las Lamentaciones sufrió una emboscada junto a su familia. Los autores fueron extremistas religiosos que le rociaron con gas pimienta debido a disputas sobre el santuario del monte Merón.\nAntes del inicio de la protesta en Tel Aviv, el primer ministro Gadi Eisenkot había emitido un comunicado condenando los ataques racistas y advirtiendo contra una «incitación peligrosa» que amenaza la cohesión interna. El jefe del Ejecutivo confirmó además que las fuerzas de seguridad han detenido esta semana a varias personas por proferir amenazas de muerte y planear atentados contra cargos electos. Ante la persistencia de los disturbios, la multiplicación de las agresiones y las amenazas contra representantes públicos, el Gobierno israelí ha convocado una reunión de emergencia del Consejo de Seguridad Nacional y del servicio de inteligencia interior (Shin Bet) para hoy. El encuentro tendrá como objetivo coordinar nuevas medidas de seguridad frente al temor de que la fractura política derive en un conflicto civil de mayor alcance.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "La octava edición de la Dreaming Champions League regala calidad en Barranco Seco",
+   "enlace": "https://www.canarias7.es/deportes/futbol/septima-edicion-dreaming-champions-league-regala-calidad-20261226210806-nt.html",
+   "publicada": "2026-12-26T20:20+00:00",
+   "vista": "2026-12-26T21:43+00:00",
+   "resumen": "La cita del fútbol amateur en Navidad vuelve a copar las expectativas y otro año más es todo un éxito",
+   "texto": "La octava edición de la Dreaming Champions League regala calidad en Barranco Seco\nLa cita del fútbol amateur en Navidad vuelve a copar las expectativas y otro año más es todo un éxito\nLas Palmas de Gran Canaria\nLa Ciudad Deportiva de la UD Las Palmas acogió la octava edición de la Dreaming Champions League, un torneo de fútbol 7 amateur que ... se ha consolidado como un punto de encuentro durante las fiestas navideñas en Gran Canaria.\nEsta edición contó con 17 equipos y alrededor de 300 asistentes, en una jornada que combinó deporte, gastronomía, ocio y música en directo.\nLa competición comenzó este sábado a las 10:00 horas y culminó con la gran final, la entrega de premios, numerosos sorteos y música en directo.\nEl evento tiene como objetivo fomentar el deporte, la amistad y la convivencia, apostando por una experiencia que va mucho más allá del fútbol. Nuevamente fue un éxito.\nNoticia relacionada",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "LaLiga FC Futures celebra su 30ª edición en Gran Canaria",
+   "enlace": "https://www.canarias7.es/deportes/futbol/laliga-futures-celebra-30a-edicion-gran-canaria-20261226210049-nt.html",
+   "publicada": "2026-12-26T20:00+00:00",
+   "vista": "2026-12-26T21:43+00:00",
+   "resumen": "El torneo sub-13 más prestigioso del mundo se disputará desde este domingo al 29 de diciembre y repite sede en el Estadio de Gran Canaria",
+   "texto": "LaLiga FC Futures celebra su 30ª edición en Gran Canaria\nEl torneo sub-13 más prestigioso del mundo se disputará desde este domingo al 29 de diciembre y repite sede en el Estadio de Gran Canaria\nMediaPress Global\nLas Palmas de Gran Canaria\nLALIGA FC FUTURES, el torneo internacional sub-13 más importante del fútbol, organizado por la Fundación José Ramón de la Morena y LALIGA, regresa con ... fuerza esta Navidad para celebrar su trigésima edición. El XXX Torneo Internacional LALIGA FC FUTURES 2026 se celebrará del 27 al 29 de diciembre y repite sede en el Estadio de Gran Canaria, ubicado en Las Palmas de Gran Canaria, capital de la isla.\nEl evento reunirá a los equipos sub-13 de 16 de los clubes más destacados de LALIGA y del fútbol europeo: FC Barcelona, Real Madrid, Atlético de Madrid, Real Betis, Sevilla FC, RCD Espanyol de Barcelona, Villarreal CF, Elche CF, Getafe CF, CD Tenerife y UD Las Palmas, junto a potencias internacionales como Borussia Dortmund y Bayer 04 Leverkusen (Alemania), Juventus FC e Inter de Milán (Italia) y Paris Saint-Germain (Francia).\nEn la tarde de hoy ha tenido lugar en la Plaza de Santa Ana la ceremonia de inauguración, con la presencia de Carlos Álamo, consejero de Turismo del Cabildo de Gran Canaria; José Ramón de la Morena, presidente de la Fundación José Ramón de la Morena, Cristina Sánchez, directora de Activación Corporativa de Marca de LALIGA; y Rafael Louzán, presidente de la Real Federación Española de Fútbol.\nLos partidos de la fase de grupos darán inicio el domingo 27 de diciembre a las 9:30 h (hora local; 10:30 h en la península) y concluirán el lunes 28 a mediodía. Esa misma tarde, a partir de las 17:30 h (18:30 h peninsular), se disputarán los cuartos de final y los partidos de consolación. Las semifinales tendrán lugar el martes 29 empezando a las 9:45 h (10:45 h peninsular) y la gran final se jugará esa misma tarde a las 19:00 h (20:00 h peninsular), seguida de la ceremonia de entrega de premios.\nDistribución de grupos:\n· Grupo A: Real Madrid, Atlético de Madrid, Borussia Dortmund, CD Tenerife\n· Grupo B: Villarreal CF, Getafe CF, Juventus FC, Inter de Milán\n· Grupo C: FC Barcelona, RCD Espanyol, Bayer 04 Leverkusen, Elche CF\n· Grupo D: Real Betis, Sevilla FC, Paris Saint-Germain, UD Las Palmas\nEl torneo podrá seguirse en directo en España a través de Movistar+, DAZN, Replay, Teledeporte, LALIGA TV HYPERMOTION y LALIGA TV BAR. A nivel internacional, estará disponible mediante LALIGA TV Internacional y los broadcasters oficiales de LALIGA.\nPara cualquier información relativa a la competición, puede visitar: https://www.laliga.com/laliga-fc-futures/xxx-torneo-internacional-laliga-fc-futures.\nEl XXX Torneo Internacional LALIGA FC FUTURES está organizado por LALIGA, la Fundación José Ramón de la Morena y la UD Las Palmas, contando con el patrocinio del Cabildo de Gran Canaria a través de Turismo Gran Canaria, el Instituto Insular de Deportes y el Ayuntamiento de Las Palmas de Gran Canaria a través del Instituto Municipal para la Promoción de la Actividad Física y el Deporte, y los patrocinadores EA SPORTS, Puma, Moeve y Solan de Cabras.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "San Bartolomé de Tirajana prepara tres fiestas para despedir el año: horarios y actuaciones",
+   "enlace": "https://www.canarias7.es/canarias/gran-canaria/san-bartolome-tirajana-prepara-tres-fiestas-despedir-20261226205951-nt.html",
+   "publicada": "2026-12-26T19:59+00:00",
+   "vista": "2026-12-26T21:43+00:00",
+   "resumen": "San Fernando de Maspalomas, Tunte y Castillo del Romeral celebrarán la llegada de 2027 con música en directo y sesiones de dj | El municipio también organiza unas campanadas infantiles en Playa del Inglés",
+   "texto": "San Bartolomé de Tirajana prepara tres fiestas para despedir el año: horarios y actuaciones\nSan Fernando de Maspalomas, Tunte y Castillo del Romeral celebrarán la llegada de 2027 con música en directo y sesiones de dj | El municipio también organiza unas campanadas infantiles en Playa del Inglés\nLas Palmas de Gran Canaria\nSan Bartolomé de Tirajana se prepara para despedir 2026 con tres fiestas de Fin de Año en San Fernando de Maspalomas, Tunte y Castillo del ... Romeral. El Ayuntamiento ha organizado una programación musical para dar la bienvenida a 2027, con actuaciones en directo y sesiones de DJ que se prolongarán hasta la madrugada del 1 de enero.\nLa celebración principal tendrá lugar en la plaza de San Fernando de Maspalomas, donde vecinos y visitantes podrán reunirse para tomar las doce uvas al son de las campanadas. La fiesta comenzará el jueves 31 de diciembre a las 23.00 horas y continuará hasta las 05.30 horas del viernes.\nEl escenario acogerá las actuaciones de DJ Toni Bob, Sr. Natilla, DJ Sammyto, Yet Garbey y DJ Óscar Martínez. Además, la organización pondrá a disposición de los asistentes cotillones y un photocall para inmortalizar la última noche del año.\nLa concejala de Festejos y Eventos, Yilenia Vega, ha animado a las familias del municipio a participar en las celebraciones y compartir la llegada del nuevo año con sus seres queridos.\nTunte y Castillo del Romeral también celebran las campanadas\nTunte será el primero de los tres núcleos del municipio en iniciar su programación de Fin de Año. Las actividades comenzarán a las 18.00 horas del jueves 31 de diciembre, con hinchables y una merienda para los más pequeños.\nLa celebración continuará con las actuaciones de DMusic y el Grupo Acuarela y se prolongará hasta las 04.00 horas del 1 de enero.\nPor su parte, Castillo del Romeral dará la bienvenida a 2027 con una fiesta que comenzará a medianoche y terminará a las 05.00 horas. La programación musical contará con Yet Garbey, Star Music y DJ Ardy.\nCampanadas infantiles en Playa del Inglés el 30 de diciembre\nLos niños y niñas también podrán despedir el año por adelantado con las Campanadas Infantiles, que se celebrarán el miércoles 30 de diciembre en el arenal situado junto al Anexo II de Playa del Inglés.\nLa jornada se desarrollará entre las 10.00 y las 15.00 horas e incluirá talleres infantiles, pintacaras, castillos hinchables, tirolina y rocódromo.\nAdemás, habrá un pasacalle de princesas y superhéroes, animación y otras actividades dirigidas al público familiar.\nLa Cabalgata de Reyes recorrerá San Fernando el 5 de enero\nLa programación navideña de San Bartolomé de Tirajana continuará el martes 5 de enero de 2027 con la Gran Cabalgata de Reyes Magos, que comenzará a las 17.30 horas.\nLa comitiva, integrada por más de 500 figurantes, partirá de la avenida de Estados Unidos, junto al centro comercial Yumbo, y recorrerá la avenida de Tirajana hasta el pabellón de San Fernando.\nPosteriormente, continuará por la avenida de Tunte, donde se habilitará un tramo silencioso, y la avenida de Tejeda hasta llegar al Parque de San Fernando.\nAllí, Melchor, Gaspar y Baltasar recibirán a las familias a partir de las 20.30 horas. La jornada finalizará con los conciertos de Los Lola y Vulcan Sea, previstos para las 22.00 horas.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Resultados de la Primitiva del sábado 26 de diciembre de 2026",
+   "enlace": "https://www.laprovincia.es/sociedad/2026/12/26/resultados-primitiva-sabado-26-diciembre-137847905.html",
+   "publicada": "2026-12-26T21:15+00:00",
+   "vista": "2026-12-26T21:43+00:00",
+   "resumen": "La combinación ganadora del sorteo de la Primitiva celebrado este sábado 26 de diciembre de 2026, ha estado formada por los números 14, 33, 38, 41, 45 y 46. El número complementario es el 32 y el reintegro, el 3. Loterías y Apuestas del Estado celebrará el próximo sorteo de la Primitiva el próximo lunes.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El presidente cubano responde a las amenazas de EEUU y asegura que no habrá \"rendición, ni sorpresas\"",
+   "enlace": "https://www.laprovincia.es/mundo/2026/12/26/presidente-cubano-responde-amenazas-eeuu-137847851.html",
+   "publicada": "2026-12-26T21:11+00:00",
+   "vista": "2026-12-26T21:43+00:00",
+   "resumen": "El presidente cubano, Miguel Díaz-Canel, aseguró este sábado que son conscientes del \"peligro latente de agresión\", pero que no habrá \"rendición, ni sorpresas\" en Cuba, en medio del despliegue naval y maniobras militares de EEUU cerca de la isla y las amenazas desde Washington de una posible intervención militar.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "La explotación turística en Canarias tras la sentencia del Tribunal Supremo de 26 de noviembre de 2026",
+   "enlace": "https://www.laprovincia.es/opinion/2026/12/26/explotacion-turistica-canarias-sentencia-tribunal-137845237.html",
+   "publicada": "2026-12-26T21:05+00:00",
+   "vista": "2026-12-26T21:43+00:00",
+   "resumen": "En Canarias se instauró por ley el concepto de “unidad de explotación turística” en el artículo 38 de la Ley 7/1995, de 6 de abril, de Ordenación del Turismo de Canarias, en la redacción dada por la Ley 5/1999, según el cual la explotación turística de los establecimientos alojativos, en sus distintas modalidades, debería efectuarse bajo el principio de unidad de explotación, entendiendo por ello el sometimiento de dicha actividad a una única empresa, la cual podía obligar a que el conjunto de construcciones, edificios o partes de los mismos estuvieran destinadas en su totalidad a la actividad",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Sorteo Bonoloto del sábado 26 de diciembre de 2026",
+   "enlace": "https://www.laprovincia.es/sociedad/2026/12/26/sorteo-bonoloto-sabado-26-diciembre-137847777.html",
+   "publicada": "2026-12-26T20:59+00:00",
+   "vista": "2026-12-26T21:43+00:00",
+   "resumen": "El resultado de la Bonoloto del sábado 26 de diciembre de 2026 es: 8, 14, 26, 29, 39 y 43, siendo el número complementario el 5 y el reintegro el 9. Si después de comprobar tu boleto no has tenido suerte, puedes volver a intentarlo el domingo 27 de diciembre, ya que Loterías y Apuestas del Estado también celebra el sorteo de la Bonoloto.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Israel ataca al jefe de Estado Mayor de Hizbulá en el centro de Beirut",
+   "enlace": "https://www.laprovincia.es/mundo/2026/12/26/israel-dice-matado-jefe-mayor-137847668.html",
+   "publicada": "2026-12-26T20:47+00:00",
+   "vista": "2026-12-26T21:43+00:00",
+   "resumen": "El Ejército israelí atacó este sábado al jefe de Estado Mayor del grupo chií libanés Hizbulá, Bilal Abu Isa, en un escondite en la zona de Monte Líbano (centro del Líbano).",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Louzán pide ser \"cautos\" ante la decisión final de la FIFA sobre las sedes españolas",
+   "enlace": "https://www.laprovincia.es/deportes/2026/12/26/louzan-pide-cautos-decision-final-137847616.html",
+   "publicada": "2026-12-26T20:42+00:00",
+   "vista": "2026-12-26T21:43+00:00",
+   "resumen": "El presidente de la Real Federación Española de Fútbol (RFEF), Rafael Louzán, ha manifestado este sábado que hay que mantener la cautela sobre la decisión que tomará la FIFA en 2027 acerca de las sedes españolas del Mundial 2030, entre ellas el Estadio de Gran Canaria.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Lula coloca a Neymar como el último crack brasileño y plantea la duda sobre Vinicius: \"Veremos si Vini se forma de verdad\"",
+   "enlace": "https://www.laprovincia.es/deportes/2026/12/26/lula-coloca-neymar-ultimo-crack-137847565.html",
+   "publicada": "2026-12-26T20:40+00:00",
+   "vista": "2026-12-26T21:43+00:00",
+   "resumen": "El presidente de Brasil, Luiz Inácio Lula da Silva, afirmó este sábado que Neymar fue \"el último crack nacido en Brasil\" y dejó en duda si el delantero del Real Madrid Vinícius Jr. alcanzará esa categoría.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Resultados de la Primitiva del sábado 26 de diciembre de 2026",
+   "enlace": "https://www.eldia.es/sociedad/2026/12/26/resultados-primitiva-sabado-26-diciembre-137847893.html",
+   "publicada": "2026-12-26T21:15+00:00",
+   "vista": "2026-12-26T21:43+00:00",
+   "resumen": "La combinación ganadora del sorteo de la Primitiva celebrado este sábado 26 de diciembre de 2026, ha estado formada por los números 14, 33, 38, 41, 45 y 46. El número complementario es el 32 y el reintegro, el 3. Loterías y Apuestas del Estado celebrará el próximo sorteo de la Primitiva el próximo lunes.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El presidente cubano responde a las amenazas de EEUU y asegura que no habrá \"rendición, ni sorpresas\"",
+   "enlace": "https://www.eldia.es/internacional/2026/12/26/presidente-cubano-responde-amenazas-eeuu-137847836.html",
+   "publicada": "2026-12-26T21:11+00:00",
+   "vista": "2026-12-26T21:43+00:00",
+   "resumen": "El presidente cubano, Miguel Díaz-Canel, aseguró este sábado que son conscientes del \"peligro latente de agresión\", pero que no habrá \"rendición, ni sorpresas\" en Cuba, en medio del despliegue naval y maniobras militares de EEUU cerca de la isla y las amenazas desde Washington de una posible intervención militar.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El barco encallado en Playa Honda con 1.500 litros de combustible no podrá ser remolcado hasta el domingo",
+   "enlace": "https://www.eldia.es/sucesos/sucesos-en-canarias/2026/12/26/barco-encallado-playa-honda-1-137847828.html",
+   "publicada": "2026-12-26T21:09+00:00",
+   "vista": "2026-12-26T21:43+00:00",
+   "resumen": "La embarcación de recreo que permanece encallada con 1.500 litros de combustible en la playa del Curita, en la localidad lanzaroteña de Playa Honda, no podrá ser remolcada hasta este domingo, según las primeras estimaciones. El fuerte oleaje inundó la cubierta durante la mañana del sábado, lo que provocó que algunos restos quedaran esparcidos por la orilla y obligó a activar la prealerta por riesgo de contaminación marítima.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "La explotación turística en Canarias tras la sentencia del Tribunal Supremo de 26 de noviembre de 2026",
+   "enlace": "https://www.eldia.es/opinion/2026/12/26/explotacion-turistica-canarias-sentencia-tribunal-137847819.html",
+   "publicada": "2026-12-26T21:06+00:00",
+   "vista": "2026-12-26T21:43+00:00",
+   "resumen": "En Canarias se instauró por ley el concepto de “unidad de explotación turística” en el artículo 38 de la Ley 7/1995, de 6 de abril, de Ordenación del Turismo de Canarias, en la redacción dada por la Ley 5/1999, según el cual la explotación turística de los establecimientos alojativos, en sus distintas modalidades, debería efectuarse bajo el principio de unidad de explotación, entendiendo por ello el sometimiento de dicha actividad a una única empresa, la cual podía obligar a que el conjunto de construcciones, edificios o partes de los mismos estuvieran destinadas en su totalidad a la actividad",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Sorteo Bonoloto del sábado 26 de diciembre de 2026",
+   "enlace": "https://www.eldia.es/sociedad/2026/12/26/sorteo-bonoloto-sabado-26-diciembre-137847770.html",
+   "publicada": "2026-12-26T20:59+00:00",
+   "vista": "2026-12-26T21:43+00:00",
+   "resumen": "El resultado de la Bonoloto del sábado 26 de diciembre de 2026 es: 8, 14, 26, 29, 39 y 43, siendo el número complementario el 5 y el reintegro el 9. Si después de comprobar tu boleto no has tenido suerte, puedes volver a intentarlo el domingo 27 de diciembre, ya que Loterías y Apuestas del Estado también celebra el sorteo de la Bonoloto.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Israel ataca al jefe de Estado Mayor de Hizbulá en el centro de Beirut",
+   "enlace": "https://www.eldia.es/internacional/2026/12/26/israel-dice-matado-jefe-mayor-137847681.html",
+   "publicada": "2026-12-26T20:47+00:00",
+   "vista": "2026-12-26T21:43+00:00",
+   "resumen": "El Ejército israelí atacó este sábado al jefe de Estado Mayor del grupo chií libanés Hizbulá, Bilal Abu Isa, en un escondite en la zona de Monte Líbano (centro del Líbano).",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Louzán pide ser \"cautos\" ante la decisión final de la FIFA sobre las sedes españolas",
+   "enlace": "https://www.eldia.es/deportes/2026/12/26/louzan-pide-cautos-decision-final-137847610.html",
+   "publicada": "2026-12-26T20:42+00:00",
+   "vista": "2026-12-26T21:43+00:00",
+   "resumen": "El presidente de la Real Federación Española de Fútbol (RFEF), Rafael Louzán, ha manifestado este sábado que hay que mantener la cautela sobre la decisión que tomará la FIFA en 2027 acerca de las sedes españolas del Mundial 2030, entre ellas el Estadio de Gran Canaria.",
    "texto": null,
    "texto_estado": "no_pedido (solo titulares)"
   }
