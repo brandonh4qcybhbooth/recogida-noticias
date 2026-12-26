@@ -635,6 +635,317 @@
     }
    },
    "noticias_nuevas": 9
+  },
+  {
+   "hora": "2026-12-26T02:33+00:00",
+   "por_fuente": {
+    "Politico Europe": 0,
+    "Europa Press": 0,
+    "RTP": 0,
+    "Diário de Notícias": 0,
+    "Diario de Avisos": 0,
+    "BBC": 0,
+    "Al Jazeera": 1,
+    "DW": 0,
+    "NPR": 0,
+    "Euronews": 0,
+    "France 24": 0,
+    "EUobserver": 0,
+    "RTVE": 0,
+    "elDiario.es": 0,
+    "20minutos": 0,
+    "El Confidencial": 0,
+    "The Objective": 0,
+    "SIC Notícias": 0,
+    "CNN Portugal": 0,
+    "Notícias ao Minuto": 1,
+    "Renascença": 0,
+    "Canarias Ahora": 0,
+    "RTVC": 0,
+    "Canarias7": 0,
+    "La Provincia": 0,
+    "El Día": 0,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "Politico Europe",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/feed/"
+    },
+    {
+     "fuente": "Europa Press",
+     "error": "HTTPError: 403 Client Error: Forbidden!!! for url: https://www.europapress.es/rss/rss.aspx"
+    },
+    {
+     "fuente": "RTP",
+     "error": "ValueError: no se encontraron noticias en la portada"
+    },
+    {
+     "fuente": "Diário de Notícias",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.dn.pt/"
+    },
+    {
+     "fuente": "Diario de Avisos",
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='diariodeavisos.elespanol.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='diariodeavisos.elespanol.com', port=443)"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 23,
+     "repetidas": 22,
+     "antiguas": 1,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T02:03+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T01:27+00:00"
+    },
+    "DW": {
+     "leidas": 127,
+     "repetidas": 23,
+     "antiguas": 104,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T20:54+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T22:23+00:00"
+    },
+    "Euronews": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T19:36+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T22:07+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 1,
+     "antiguas": 19,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T06:00+00:00"
+    },
+    "RTVE": {
+     "leidas": 53,
+     "repetidas": 31,
+     "antiguas": 19,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 96,
+     "repetidas": 81,
+     "antiguas": 15,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T23:01+00:00"
+    },
+    "20minutos": {
+     "leidas": 194,
+     "repetidas": 152,
+     "antiguas": 41,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T21:43+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 15,
+     "repetidas": 11,
+     "antiguas": 4,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T20:20+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T22:44+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T23:48+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T22:50+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 333,
+     "antiguas": 366,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T02:13+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 25,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 92,
+     "repetidas": 39,
+     "antiguas": 53,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T19:39+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 38,
+     "antiguas": 12,
+     "descartadas": 0,
+     "no_noticias": 10,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 95,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 5,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T23:43+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 17,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T01:17+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T01:18+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 57,
+     "repetidas": 4,
+     "antiguas": 53,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 50,
+     "repetidas": 5,
+     "antiguas": 44,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 0,
+     "antiguas": 20,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T18:21+00:00"
+    }
+   },
+   "noticias_nuevas": 2
   }
  ],
  "noticias": [
@@ -949,6 +1260,30 @@
    "resumen": "Reducir la desigualdad de género e impulsar el liderazgo y el emprendimiento de las mujeres en la industria canaria, especialmente en el metal y las nuevas tecnologías, es el objetivo de la nueva edición de «Femete en femenino», subvencionada por la Viceconsejería de Igualdad y Diversidad del Gobierno de Canarias.",
    "texto": null,
    "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+   "enlace": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
+   "publicada": "2026-12-26T01:27+00:00",
+   "vista": "2026-12-26T02:33+00:00",
+   "resumen": "Ballistic missile attack hits infrastructure facility, Mayor Vitali Klitschko says after 48-hour ceasefire expires.",
+   "texto": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor\nBallistic missile attack hits infrastructure facility, Mayor Vitali Klitschko says after 48-hour ceasefire expires.\nRussian missiles have attacked Kyiv about an hour after a 48-hour Christmas ceasefire between Russia and Ukraine ended, according to an official.\nThe truce expired at 11:01pm Kyiv time on Friday (21:01 GMT).\n“Explosions in Kyiv. The capital is under ballistic missile attack. Take cover!” Mayor Vitali Klitschko wrote on Telegram at 12:11am local time on Saturday (22:11 GMT on Friday).\nKlitschko also said an unspecified infrastructure facility had been hit.\nAccording to the Kyiv Independent, a local news outlet, power and water outages were reported in the city.\nNo information was immediately available on damage or casualties.\nA truce under strain\nThe US-brokered ceasefire began at 11:01pm on Wednesday. It was the first of three 48-hour pauses planned for the holiday period.\nThe truce brought a marked drop in large-scale attacks, though each side accused the other of violations.\nUkraine said Russian strikes killed two people in the front-line Donetsk region during the truce, while Russia accused Ukraine of more than 3,000 breaches, mostly drone strikes.\nUkraine’s General Staff said Russia launched 101 attacks on Ukrainian forces on Christmas Day, the Kyiv Independent reported.\nCalls to extend Christmas truce\nTwo more 48-hour ceasefires are planned: for New Year and Orthodox Christmas. They are due to begin at 11:01pm Kyiv time on December 30 and January 5, the Kyiv Independent reported.\nKyiv had asked for the pause to be extended to January 8, but Moscow refused. On Friday, the Kremlin said Russian President Vladimir Putin had not received “any concrete proposals” to prolong it.\nOn Thursday, the leaders of Britain, France, Germany, Italy and Poland and the European Union said the Christmas truce was “a unique opportunity to move towards a more permanent peace”.\nMany Ukrainians expected little from the pause.\n“Things could suddenly get even worse than they were before the ceasefire, and that’s entirely possible,” Viktor Kliechetov, a 35-year-old construction worker in Zaporizhzhia, told the AFP news agency.\nDeadly strikes before end of truce\nHours before the ceasefire began on Wednesday, Russian attacks on Kyiv killed at least seven people and injured 30, the Kyiv Independent reported.\nPresident Volodymyr Zelenskyy said Russia targeted energy, water supply and transport infrastructure, particularly in the capital.\nMoscow agreed to the Christmas pause on December 14, reportedly at the request of US President Donald Trump, and said it would apply only if Ukraine also observed it.\nUS-led talks on a permanent end to the war have made little progress. Putin has kept up his demands for sweeping territorial and political concessions, and Russia occupies about a fifth of Ukraine.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Deslizamentos no norte do Equador causam 17 mortos, diz ministro",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3105073/deslizamentos-no-norte-do-equador-causam-17-mortos-diz-ministro#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-26T02:13+00:00",
+   "vista": "2026-12-26T02:33+00:00",
+   "resumen": "",
+   "texto": "Pelo menos 17 pessoas morreram na sequência de deslizamentos de terras provocados pelo fenómeno climático El Niño na província costeira de Esmeraldas, no norte do Equador, confirmou o ministro das Infraestruturas, Roberto Luque. As vítimas perderam a vida nos concelhos de Esmeraldas e Atacames na sexta-feira, um dia marcado por emergências provocadas por fortes chuvas em oito das 24 províncias do país. Luque, que também preside à Comissão de Operações de Emergência, anunciou, através da rede social X, a criação de dois centros de acolhimento temporário para os afetados e expressou condolências às famílias das vítimas. Horas antes, o comandante da Polícia em Esmeraldas (província que faz fronteira com a Colômbia), Richard Dávila Yepes, relatou que \"algumas montanhas caíram sobre as casas\", acrescentou que ainda há pessoas desaparecidas e que foi solicitado à câmara local maquinaria para atender à emergência. A secretária nacional de Gestão de Riscos, Carolina Lozano, informou na manhã de sexta-feira que as chuvas intensas, registadas durante a véspera e a manhã do dia de Natal, provocaram o desabamento de uma residência, o bloqueio de várias estradas e danos em serviços básicos na província de Esmeraldas. No município de Muisne, o transbordo de dois rios deixou várias comunidades inundadas e obrigou à interrupção do fornecimento de energia elétrica. Em Rioverde, foram registados danos em duas pontes, bem como um abatimento de solo com risco de colapso no acesso à localidade de Chontaduro. Além disso, ocorreram seis inundações nas províncias costeiras de Manabí, Los Ríos e Guayas, enquanto em Santo Domingo de los Tsáchilas foram relatadas uma inundação e um episódio de erosão hídrica. As precipitações provocaram ainda deslizamentos de terras nas províncias andinas de Azuay e Cotopaxi, além de um episódio de erosão hídrica em Cañar. Em 13 de dezembro, o Governo do Equador declarou estado de emergência nacional devido à intensificação dos impactos do El Niño sobre a população e, no dia seguinte, o Presidente, Daniel Noboa, declarou como prioridade a atenção a essa emergência, com o objetivo de mobilizar recursos. O episódio do fenómeno El Niño mais intenso já registado no Equador desde 1950 foi o de 1997-1998, que fez quase 300 mortos e cerca de 20 mil pessoas afetadas, de acordo com dados oficiais. Segundo a Organização Meteorológica Mundial, não existem provas de que as alterações climáticas aumentem a frequência ou a intensidade dos eventos El Niño, mas sabe-se que podem amplificar os seus impactos. Leia Também: Sobe para 88 o número de mortos no Equador devido às chuvas do El Niño",
+   "texto_estado": "rss"
   }
  ]
 }
