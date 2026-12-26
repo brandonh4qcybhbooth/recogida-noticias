@@ -1,0 +1,529 @@
+{
+ "fecha": "2026-12-26",
+ "zona_horaria": "Atlantic/Canary",
+ "recogidas": [
+  {
+   "hora": "2026-12-26T00:30+00:00",
+   "por_fuente": {
+    "Politico Europe": 0,
+    "Europa Press": 0,
+    "Diário de Notícias": 0,
+    "Diario de Avisos": 0,
+    "BBC": 0,
+    "Al Jazeera": 3,
+    "DW": 0,
+    "NPR": 0,
+    "Euronews": 0,
+    "France 24": 0,
+    "EUobserver": 0,
+    "RTVE": 1,
+    "elDiario.es": 0,
+    "20minutos": 1,
+    "El Confidencial": 0,
+    "The Objective": 0,
+    "RTP": 3,
+    "SIC Notícias": 3,
+    "CNN Portugal": 0,
+    "Notícias ao Minuto": 2,
+    "Renascença": 2,
+    "Canarias Ahora": 0,
+    "RTVC": 0,
+    "Canarias7": 2,
+    "La Provincia": 0,
+    "El Día": 0,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "Politico Europe",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/feed/"
+    },
+    {
+     "fuente": "Europa Press",
+     "error": "HTTPError: 403 Client Error: Forbidden!!! for url: https://www.europapress.es/rss/rss.aspx"
+    },
+    {
+     "fuente": "Diário de Notícias",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.dn.pt/"
+    },
+    {
+     "fuente": "Diario de Avisos",
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='diariodeavisos.elespanol.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='diariodeavisos.elespanol.com', port=443)"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 23,
+     "repetidas": 22,
+     "antiguas": 1,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T23:21+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 22,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T00:00+00:00"
+    },
+    "DW": {
+     "leidas": 127,
+     "repetidas": 23,
+     "antiguas": 104,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T20:54+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T22:23+00:00"
+    },
+    "Euronews": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T19:36+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T22:07+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 1,
+     "antiguas": 19,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T06:00+00:00"
+    },
+    "RTVE": {
+     "leidas": 53,
+     "repetidas": 30,
+     "antiguas": 19,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 96,
+     "repetidas": 81,
+     "antiguas": 15,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T23:01+00:00"
+    },
+    "20minutos": {
+     "leidas": 194,
+     "repetidas": 151,
+     "antiguas": 41,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T21:43+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 15,
+     "repetidas": 11,
+     "antiguas": 4,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T20:20+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T22:44+00:00"
+    },
+    "RTP": {
+     "leidas": 5,
+     "repetidas": 2,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada (RSS vacío)"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 7,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T23:48+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T22:50+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 331,
+     "antiguas": 367,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T23:51+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 23,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 92,
+     "repetidas": 39,
+     "antiguas": 53,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T19:39+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 38,
+     "antiguas": 12,
+     "descartadas": 0,
+     "no_noticias": 10,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 93,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 5,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T23:05+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 17,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T23:59+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T23:59+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 57,
+     "repetidas": 4,
+     "antiguas": 53,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 51,
+     "repetidas": 5,
+     "antiguas": 45,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 0,
+     "antiguas": 20,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T18:21+00:00"
+    }
+   },
+   "noticias_nuevas": 17
+  }
+ ],
+ "noticias": [
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
+   "enlace": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
+   "publicada": "2026-12-26T00:00+00:00",
+   "vista": "2026-12-26T00:30+00:00",
+   "resumen": "An air attack hits a Houthi-run Yemen fuel port as Iran's navy says mines set two tankers ablaze near Hormuz.",
+   "texto": "Live updatesLive updates, \nIran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port\nPublished On 26 Dec 2026\n- An air attack hits a vessel at Yemen’s Houthi-run Ras Isa fuel port as Iran’s navy says two oil tankers are ablaze after striking naval mines east of the Strait of Hormuz.\n- Iran-aligned Iraqi armed group Kataib Hezbollah claims responsibility for Thursday’s drone attack, saying it targeted a US base in Kuwait.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Pro-unification parties agree to form Northern Cyprus government",
+   "enlace": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government?traffic_source=rss",
+   "publicada": "2026-12-25T23:50+00:00",
+   "vista": "2026-12-26T00:30+00:00",
+   "resumen": "This is the first time since 2019 that the Turkish enclave's president and prime minister are aligned on reunification.",
+   "texto": "Pro-unification parties agree to form Northern Cyprus government\nThis is the first time since 2019 that Northern Cyprus’s president and prime minister are aligned on reunification.\nParties supporting the reunification of Cyprus have agreed to form a new government in the Turkish Republic of Northern Cyprus (TRNC).\nIncoming Prime Minister Sila Usar Incirli said on Friday that her centre-left Republican Turkish Party (CTP), which won 25 of 50 seats in an early December election, would be joined by three lawmakers from another party to form a new administration.\nThe CTP favours reunification of Cyprus.\n“This country no longer needs to move forward through conflict, but through consensus. It no longer needs to progress through hostility, but through brotherhood,” said Incirli, who added that her new administration will be “a long-term government”.\nThe island of Cyprus was split in two in 1974 when Turkiye invaded and occupied the northern third of the island in response to a coup in the south seeking unification with Greece.\nNorthern Cyprus declared independence in 1983 but is only recognised by Turkiye.\nThe Republic of Cyprus, which controls the Greek Cypriot-majority south, is internationally recognised and a member of the European Union.\nLast year, the CTP’s Tufan Erhurman won the Northern Cypriot presidency, which is responsible for conducting UN-sponsored negotiations on Cyprus’s future.\nWith the CTP in power, this will be the first time since 2019 that the president and prime minister both favour a federal solution to the country’s long-standing division. The previous nationalist government supported a two-state solution.\nThe most recent formal reunification negotiations collapsed in 2017.\nUN Secretary-General Antonio Guterres announced early this month an agreement to open new crossing points between the Turkish and Greek parts of the island following talks in New York with Erhurman and Cyprus President Nikos Christodoulides.\nTurkish Vice President Cevdet Yilmaz promised after the December election to work with Incirli.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "AI Disaster Deadlines",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ai-disaster-deadlines?traffic_source=rss",
+   "publicada": "2026-12-25T23:31+00:00",
+   "vista": "2026-12-26T00:30+00:00",
+   "resumen": "Four powerful people put a date on an AI disaster, all within two weeks.",
+   "texto": "AI Disaster Deadlines\nNewsFeed\nAI Disaster Deadlines\nFour powerful people put a date on an AI disaster, all within two weeks. They agree something is coming, but not what or when. Al Jazeera’s Basel Ghazoghli checks what is actually on the record, and asks if these deadlines are a warning or a sales pitch.\nPublished On 25 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "RTVE",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Finlandia exige explicaciones a Rusia tras derribar un misil Kh-101 en su espacio aéreo",
+   "enlace": "https://www.rtve.es/noticias/20261226/finlandia-explicaciones-rusia-derribar-misil-espacio-aereo/17374609.shtml",
+   "publicada": "2026-12-25T23:51+00:00",
+   "vista": "2026-12-26T00:30+00:00",
+   "resumen": "",
+   "texto": "Finlandia exige explicaciones a Rusia tras derribar un misil Kh-101 en su espacio aéreo\n- El gobierno finlandés califica de \"grave e inusual\" la violación de su espacio aéreo\n- También se investiga un nuevo incidente con un avión militar ruso\nFinlandia ha convocado este viernes al embajador de Rusia para exigir explicaciones por la entrada de un objeto volador en su espacio aéreo. Según ha informado el presidente de Finlandia, Alexander Stubb, \"muy probablemente\" el aparato derribado el pasado miércoles era un misil ruso con carga explosiva, concretamente un misil de crucero Kh-101.\nAunque Helsinki descarta, por el momento, que se tratara de un ataque deliberado, el presidente Stubb ha advertido del riesgo de una escalada no intencionada.\nFinlandia exige explicaciones a Moscú por la violación de su espacio aéreo\nEl Ministerio de Asuntos Exteriores de Finlandia convocó este viernes al embajador ruso para trasladarle oficialmente la demanda de una explicación por la \"grave e inusual violación del espacio aéreo\" registrada el pasado 23 de diciembre. Así lo ha comunicado en la red social X la ministra de Exteriores finlandesa, Elina Valtonen.\nEsta petición llega después de que el presidente de Finlandia, Alexander Stubb, confirmara que el objeto derribado por la Fuerza Aérea del país era, \"muy probablemente\", un misil de crucero ruso Kh-101 equipado con una cabeza explosiva. El mandatario había señalado previamente que su Gobierno ya había solicitado información a Rusia para esclarecer lo sucedido.\nStubb ha insistido en que, por el momento, no existen indicios de que Moscú tuviera la intención de atacar territorio finlandés. Sin embargo, ha advertido de que el incidente evidencia el peligro de que se produzca una \"escalada no deliberada\" en un contexto marcado por la guerra de Ucrania y la creciente tensión entre Rusia y los países de la OTAN.\nUn misil con capacidad para destruir un edificio entero\nLa posible identificación del aparato como un Kh-101 añade gravedad al incidente. Según expertos militares entrevistados por la televisión pública finlandesa Yle, este tipo de misiles de crucero puede transportar ojivas con varios cientos de kilos de material explosivo, con capacidad suficiente para destruir un edificio entero.\nEl comandante de la Fuerza Aérea finlandesa, el mayor general Timo Herranen, ha explicado que las autoridades recibieron previamente una advertencia del centro de control aéreo regional de San Petersburgo sobre la aproximación de un objeto no identificado al espacio aéreo del país.\nSegún Herranen, el aparato procedía de la dirección del lago Ládoga, en territorio ruso, y habría sido lanzado desde una instalación militar cuya ubicación concreta Finlandia conoce, pero que ha preferido no revelar.\nHerranen no ha querido especular si el misil contaba con algún tipo de defecto técnico o cuál pudo ser la razón por la que fue disparado en dirección a Finlandia. El proyectil fue derribado porque se dirigía en línea recta hacia el arsenal militar de Haapajärvi.\nPrimera vez que Finlandia derriba un objetivo en tiempos de paz\nEl incidente tiene una relevancia especial para Finlandia, ya que supone la primera vez que su Fuerza Aérea derriba un objetivo sobre su propio territorio en tiempos de paz, según la información facilitada por las autoridades del país.\nEl comandante de la Guardia de Fronteras, el vicealmirante Markku Hassinen, ha asegurado que las informaciones recibidas desde Rusia apuntan a que el país vecino no tenía intención de atacar territorio finlandés.\nPese a ello, Helsinki ha trasladado su preocupación a sus aliados. Finlandia ha informado del incidente al resto de países de la OTAN y al secretario general de la Alianza, Mark Rutte, quien ha expresado su \"plena solidaridad\" con el Gobierno finlandés. Rutte ha calificado lo ocurrido como \"otro incidente peligroso resultado de la guerra de Rusia en Ucrania.\nTambién las instituciones europeas han manifestado su respaldo a Helsinki. El presidente del Consejo Europeo, António Costa, ha asegurado que Finlandia puede contar con \"la plena solidaridad y el apoyo de la UE\", mientras que la presidenta de la Comisión Europea, Ursula von der Leyen, ha calificado el episodio de \"preocupante\" y ha considerado \"completamente inaceptables\" este tipo de acciones temerarias.\nFinlandia investiga un nuevo incidente con un avión militar ruso\nEl Ministerio de Defensa finlandés también ha informado de que sospecha que un avión militar ruso pudo haber violado su espacio aéreo durante la noche del viernes 25 de diciembre de 2026, en el golfo de Finlandia, frente a la localidad de Porvoo.\nEn un comunicado, el ministro de Defensa, Antti Häkkänen, ha asegurado que las autoridades se toman \"muy en serio la presunta violación territorial\" y que se ha abierto una investigación de inmediato.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "El Ministerio de Transportes trabaja en la recuperación de la primera carretera histórica de España",
+   "enlace": "https://www.20minutos.es/motor/actualidad/ministerio-transportes-trabaja-recuperacion-primera-carretera-historica-espana_7076522_0.html",
+   "publicada": "2026-12-24T07:08+00:00",
+   "vista": "2026-12-26T00:30+00:00",
+   "resumen": "Se trata de un tramo de casi 29 kilómetros de la antigua N-IV a su paso por el emblemático desfiladero de Despeñaperros, entre las provincias de Ciudad Real y Jaén.",
+   "texto": "Una vía histórica es aquella vía de comunicación con valor patrimonial, cultural o de ingeniería que conserva trazados, obras o elementos constructivos de épocas pasadas y que resultaron esenciales para la movilidad regional en su día. El Ministerio de Transportes ha anunciado la licitación por un millón de euros (IVA incluido) de las obras para la restauración y rehabilitación de los elementos y del trazado patrimonialmente relevantes de la primera de España, la carretera histórica N-IV, en el tramo de Despeñaperros , entre Almuradiel (Ciudad Real) y Santa Elena (Jaén). La actuación, que se desarrollará entre los kilómetros 230,6 y 259,2 de la carretera, permitirá recuperar y poner en valor cerca de 29 kilómetros del trazado histórico de la N-IV. Dicho trazado comienza en la actual salida norte de la autovía A-4 situada en el kilómetro 230,6 de la N-4A, en Almuradiel, y finaliza en la conexión de la JA-6120 con la A-4, junto al área de descanso de Despeñaperros, en Santa Elena. ¿Qué trabajos se realizarán para recuperar la N-IV? Las obras proyectadas contemplan intervenciones para restaurar la infraestructura respetando su valor histórico e integrando las necesidades actuales de seguridad: Instalarán una señalización con la tipología y el logotipo oficial de Carretera Histórica , acompañada de paneles explicativos a lo largo del recorrido para dar a conocer el patrimonio de la vía. Renovarán y mejorarán las capas de asfalto en las zonas de tráfico compartido y ciclista, recuperando en puntos concretos el firme original y reparando elementos históricos compatibles con la seguridad vial. Construirán un carril bici independiente en la salida 241 , a la altura de la estación ferroviaria de Venta de Cárdenas, para dar continuidad a la ruta ciclista, y construirán un marco prefabricado de hormigón en la curva de Valdeazores, bajo la N-VI, que permitirá separar el tránsito peatonal del que circula por la antigua carretera. Aplicarán una nueva pintura vial y colocarán elementos de balizamiento para delimitar con claridad los distintos usos de la calzada. ¿Qué objetivo se tiene con estos trabajos? La finalidad de esta intervención es convertir la antigua travesía de Despeñaperros en un reclamo turístico, cultural y recreativo . La idea es promover la práctica del cicloturismo y el turismo activo. Inspirado directamente en el modelo del Programa de Vías Verdes, el proyecto busca devolver la utilidad social a una infraestructura viaria en desuso tras la apertura del nuevo trazado de la autovía A-4. ¿Qué carreteras podrían considerarse históricas en un futuro? Todavía no existe un listado definitivo de futuras carreteras históricas, pero el Ministerio de Transportes ha establecido unos criterios para identificar posibles candidatas. Según la Orden Circular 3/2025 , podrán recibir esta consideración aquellas vías construidas entre los siglos XVIII y XIX o que conserven vestigios materiales de interés patrimonial hasta los años 60 del siglo XX. Se tendrá en cuenta la antigüedad del trazado, su importancia para el desarrollo territorial y económico o la conservación de elementos originales de ingeniería, como puentes, túneles y obras de fábrica. Entre las posibles referencias para futuras actuaciones destacan antiguos trazados de carreteras nacionales que quedaron en desuso tras la construcción de autovías, así como itinerarios vinculados a vías históricas como la Ruta de la Plata o la Vía Augusta . No obstante, su valor paisajístico o antigüedad no será suficiente por sí solo : será necesario acreditar su relevancia histórica, técnica y patrimonial y estudiar las posibilidades de recuperar y conservar cada tramo.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "RTP",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Explosões e alerta de mísseis em Kiev pouco depois do fim da trégua de Natal",
+   "enlace": "https://www.rtp.pt/noticias/guerra-na-ucrania/explosoes-e-alerta-de-misseis-em-kiev-pouco-depois-do-fim-da-tregua-de-natal_n1787766",
+   "publicada": null,
+   "vista": "2026-12-26T00:30+00:00",
+   "resumen": "",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "RTP",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "“Devemos estar preparados para incidente em larga escala”, alerta coordenador do Centro Nacional de Cibersegurança",
+   "enlace": "https://www.rtp.pt/noticias/pais/devemos-estar-preparados-para-incidente-em-larga-escala-alerta-coordenador-do-centro-nacional-de-ciberseguranca_n1787366",
+   "publicada": null,
+   "vista": "2026-12-26T00:30+00:00",
+   "resumen": "",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "RTP",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Nova violação. Avião militar russo suspeito de sobrevoar espaço aéreo da Finlândia no Natal",
+   "enlace": "https://www.rtp.pt/noticias/mundo/nova-violacao-aviao-militar-russo-suspeito-de-sobrevoar-espaco-aereo-da-finlandia-no-natal_n1787767",
+   "publicada": null,
+   "vista": "2026-12-26T00:30+00:00",
+   "resumen": "",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "SIC Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Quatro petroleiros atingidos por explosões no Estreito de Ormuz",
+   "enlace": "https://sicnoticias.pt/mundo/medio-oriente/2026-12-25-quatro-petroleiros-atingidos-por-explosoes-no-estreito-de-ormuz-1cb1a961",
+   "publicada": "2026-12-25T23:48+00:00",
+   "vista": "2026-12-26T00:30+00:00",
+   "resumen": "Desde que os Estados Unidos lançaram a ofensiva contra o Irão, em conjunto com Israel, Teerão tem colocado obstáculos à navegação do estreito de Ormuz, enquanto Washington procura asfixiar economicamente o Irão, impondo-lhe um bloqueio naval.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: HTTP Forbidden for url: https://sicnoticias.pt/mundo/medio-oriente/2026-12-25-quatro-petroleiros-atingidos-por-explosoes-no-estreito"
+  },
+  {
+   "fuente": "SIC Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Luana do Bem sobre o ‘Elfo’ de Natal: “Vejo pais desesperados a brincar com um boneco horroroso. Ainda não consegui compreender isto”",
+   "enlace": "https://sicnoticias.pt/podcasts/irritacoes/2026-12-25-luana-do-bem-sobre-o-elfo-de-natal-vejo-pais-desesperados-a-brincar-com-um-boneco-horroroso.-ainda-nao-consegui-compreender-isto-51e64925",
+   "publicada": "2026-12-25T23:35+00:00",
+   "vista": "2026-12-26T00:30+00:00",
+   "resumen": "Novo episódio de ‘Irritações’, este sendo um programa Especial de Natal.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: HTTP Forbidden for url: https://sicnoticias.pt/podcasts/irritacoes/2026-12-25-luana-do-bem-sobre-o-elfo-de-natal-vejo-pais-desespera"
+  },
+  {
+   "fuente": "SIC Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Montenegro \"continua a namorar discursos de extrema-direita\", diz PAN",
+   "enlace": "https://sicnoticias.pt/pais/politica/2026-12-25-montenegro-continua-a-namorar-discursos-de-extrema-direita-diz-pan-6585a60c",
+   "publicada": "2026-12-25T23:30+00:00",
+   "vista": "2026-12-26T00:30+00:00",
+   "resumen": "Inês Sousa Real critica o primeiro-ministro por não mostrar \"uma visão e um caminho\" para Portugal, apostando antes num \"namoro com discursos de extrema-direita\". Como ponto positivo, a porta-voz do PAN diz que Montenegro “teve uma primeira palavra para com os mais vulneráveis \".",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: HTTP Forbidden for url: https://sicnoticias.pt/pais/politica/2026-12-25-montenegro-continua-a-namorar-discursos-de-extrema-direita-d"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Quatro petroleiros atingidos por explosões nas águas do estreito de Ormuz",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3105063/irao-quatro-petroleiros-atingidos-por-explosoes-nas-aguas-do-estreito-de-ormuz#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-25T23:51+00:00",
+   "vista": "2026-12-26T00:30+00:00",
+   "resumen": "",
+   "texto": "Pelo menos quatro petroleiros foram alvo de explosões enquanto navegavam nas águas do estreito de Ormuz ao longo do dia de hoje, informou a Marinha iraniana. Numa nota divulgada pela estação de televisão IRIB, o ramo das Forças Armadas iranianas indicou que, nas últimas horas, dois navios-tanque, \"sob a cobertura e proteção de aviões de combate militares norte-americanos\", se incendiaram depois de embaterem em minas navais na zona oeste daquele estreito. No total, desde a manhã de hoje, quatro petroleiros terão sofrido o mesmo tipo de incidente nas águas de Ormuz, segundo a Marinha iraniana. Por seu lado, o Centro de Operações Marítimas Comerciais do Reino Unido (UKMTO, na sigla em inglês) comunicou um \"incidente\" a 66 milhas náuticas a nordeste da cidade saudita de Al Jubail, na costa do golfo Pérsico. \"Um navio-tanque foi atingido por um projétil de origem desconhecida, o que provocou um incêndio que já foi extinto. Toda a tripulação está em segurança\", indicou o organismo numa nota de alerta divulgada nas redes sociais. A entidade, que depende da Marinha britânica, excluiu a existência de danos ambientais e voltou a recomendar que a navegação seja feita com \"precaução\", pedindo ainda que lhe seja comunicada \"qualquer atividade suspeita\" na região. Pelo menos 200 ataques contra navios comerciais na região do estreito de Ormuz foram confirmados por organismos internacionais desde o início do conflito entre os Estados Unidos e o Irão, em 28 de fevereiro, segundo uma contabilização feita recentemente pela agência francesa AFP. Desde que os Estados Unidos lançaram a ofensiva contra o Irão, em conjunto com Israel, Teerão tem colocado obstáculos à navegação do estreito de Ormuz, enquanto Washington procura asfixiar economicamente o Irão, impondo-lhe um bloqueio naval. Em 2025, cerca de 25% do comércio marítimo de petróleo e 20% das trocas comerciais de gás natural liquefeito (GNL) no mundo passavam pelo estreito de Ormuz, segundo a Agência Internacional de Energia (AIE). Leia Também: Milícias iraquianas reivindicam ataque contra base dos EUA no Kuwait",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Madalena foi a 1.ª bebé a nascer na ULS da Região de Leiria este Natal",
+   "enlace": "https://www.noticiasaominuto.com/pais/3105064/madalena-foi-a-1-bebe-a-nascer-na-uls-da-regiao-de-leiria-este-natal#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-25T23:48+00:00",
+   "vista": "2026-12-26T00:30+00:00",
+   "resumen": "",
+   "texto": "A Unidade Local de Saúde da Região de Leiria (ULS da Região de Leiria) anunciou, esta sexta-feira, que o dia foi “inesquecível” na instituição de saúde, com o nascimento de uma menina. Aliás, Madalena foi a primeira bebé a vir ao mundo na Maternidade do Hospital de Santo André neste Natal. “Neste dia de Natal, o primeiro bebé a nascer na ULS da Região de Leiria é uma menina: a Madalena!”, escreveu o organismo, numa publicação divulgada na rede social Facebook. A entidade deu conta de que a menina nasceu às 17h15, na Maternidade do Hospital de Santo André, e tornou “este dia de Natal inesquecível para a sua família, residente no concelho de Porto de Mós”. “Num dia em que celebramos o amor, a família e a esperança, a chegada de uma nova vida é o mais bonito dos presentes. À Madalena desejamos uma vida repleta de saúde, amor e felicidade. Aos seus pais, os nossos mais calorosos parabéns!”, complementou. E rematou: “Bem-vinda ao mundo, Madalena! Que a magia do Natal te acompanhe ao longo da vida.” Emília nasceu no Natal e foi o bebé 1.500 a vir ao mundo no Alto Minho Emília foi a bebé número 1.500 a nascer na Unidade Local de Saúde do Alto Minho (ULSAM) em 2026. A menina veio ao mundo às 11h30 deste dia de Natal. Notícias ao Minuto | 20:06 - 25/12/2026",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Rússia ataca Kiev duas horas após fim do cessar-fogo",
+   "enlace": "https://rr.pt/noticia/mundo/2026/12/25/russia-ataca-kiev-duas-horas-apos-fim-do-cessar-fogo/498909/?utm_medium=rss",
+   "publicada": "2026-12-25T23:33+00:00",
+   "vista": "2026-12-26T00:30+00:00",
+   "resumen": "Trégua de Natal de 48 horas entre a Rússia e a Ucrânia chegou ao fim na hora prevista, após relatos de violações de cessar-fogo em ambos os lados.",
+   "texto": "Guerra na Ucrânia\nRússia ataca Kiev duas horas após fim do cessar-fogo\n25 dez, 2026 - 23:33 • Catarina Magalhães, com agências\nTrégua de Natal de 48 horas entre a Rússia e a Ucrânia chegou ao fim na hora prevista, após relatos de violações de cessar-fogo em ambos os lados.\nPassadas duas horas sobre o final do cessar-fogo, registou-se na noite desta sexta-feira um ataque russo sobre a capital Kiev com mísseis balísticos.\nA notícia foi avançada por um repórter do jornal \"Financial Times\", que está na Ucrânia.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\nTambém o autarca de Kiev, Vitali Klitschko, confirmou a notícia de que a capital ucraniana foi abalada por explosões, tendo os moradores procurado abrigo o mais rápido possível.\nQuarenta e oito horas sem guerra? Começou a trégua de Natal na Ucrânia\nCessar-fogo de 48 horas foi negociado com a mediaç(...)\nA trégua de Natal de 48 horas entre a Rússia e a Ucrânia chegou ao fim na noite desta sexta-feira, após ter permitido uma redução significativa dos combates.\nO líder ucraniano, Volodymyr Zelensky, e homólogo russo, Vladimir Putin, chegaram até a dizer, na quinta-feira, que o cessar-fogo de Natal estava a ser respeitado.\nViolações do cessar-fogo e novas pausas\nApesar disso, ambos os lados reportaram violações do cessar-fogo, que foi mediado pelos Estados Unidos e terminou às 23h01 (21h01 em Lisboa) desta sexta-feira.\nSegundo o Ministério da Defesa russo, as forças ucranianas violaram o cessar-fogo 3.556 vezes ao longo destas 48 horas.\nDo lado ucraniano, as autoridades da região oriental de Donetsk, uma das zonas mais críticas dos combates, relataram duas mortes e vários feridos em ataques russos.\nEstão previstas mais duas breves pausas nos combates para o Ano Novo e para o Natal ortodoxo, celebrado a 7 de janeiro.\nA ofensiva militar russa no território ucraniano, lançada a 24 de fevereiro de 2022, mergulhou a Europa naquela que é considerada a crise de segurança mais grave desde a Segunda Guerra Mundial (1939-1945).\nOs ataques no leste da Ucrânia têm vindo a abrandar significativamente há vários meses, tendo as forças de Kiev conseguido mesmo recuperar terreno em alguns setores.\nNo entanto, os bombardeamentos russos são quase diários longe da linha da frente, visando nomeadamente infraestruturas civis, em particular na capital, Kiev. O exército ucraniano também intensificou este ano os seus ataques de longo alcance contra a Rússia.\n- Noticiário das 0h\n- 26 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Historiador e investigador José Manuel Lopes Cordeiro morre aos 73 anos",
+   "enlace": "https://rr.pt/noticia/pais/2026/12/25/historiador-e-investigador-jose-manuel-lopes-cordeiro-morre-aos-73-anos/498908/?utm_medium=rss",
+   "publicada": "2026-12-25T22:51+00:00",
+   "vista": "2026-12-26T00:30+00:00",
+   "resumen": "Foi professor da Universidade do Minho e referência no estudo do património industrial.",
+   "texto": "Óbito\nHistoriador e investigador José Manuel Lopes Cordeiro morre aos 73 anos\n25 dez, 2026 - 22:51 • Lusa\nFoi professor da Universidade do Minho e referência no estudo do património industrial.\nO historiador, investigador e professor aposentado José Manuel Lopes Cordeiro, antigo diretor do Museu da Ciência e Indústria do Porto, morreu na quinta-feira, aos 73 anos, anunciou esta sexta-feira a família.\nAs cerimónias fúnebres do especialista em património industrial realizam-se no sábado, a partir das 9h15, no Tanatório de Braga, de onde o cortejo fúnebre seguirá, às 15h00, para o Cemitério do Prado do Repouso, no Porto, onde será sepultado, indicou a mesma fonte num comunicado enviado à Lusa.\nNatural do Porto, José Manuel Lopes Cordeiro dedicou a sua carreira à investigação e ao ensino da História Contemporânea, tendo-se destacado também como um dos pioneiros da arqueologia industrial e da museologia técnica em Portugal, áreas em que desenvolveu trabalho científico e institucional.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\nLicenciado em História, doutorou-se em História Contemporânea pela Universidade do Minho, em 2006, com uma dissertação sobre a indústria portuense no século XIX.\nFoi nesta universidade, no Instituto de Ciências Sociais, que iniciou a carreira docente, em 1988, tendo sido professor auxiliar a partir de 2006, até à aposentação.\nManteve uma intensa atividade como investigador integrado do Centro Interdisciplinar de Ciências Sociais da Universidade do Minho (CICS.NOVA.UMinho) e investigador colaborador do Instituto de História Contemporânea (IHC).\nAutor de mais de uma dezena de livros e de dezenas de artigos científicos e capítulos em obras coletivas, José Manuel Lopes Cordeiro desenvolveu também trabalho de divulgação histórica através da organização e comissariado de várias exposições.\nEntre os projetos mais relevantes conta-se a exposição \"1820. Revolução Liberal do Porto\", que comissariou, dando também origem a um livro homónimo, distinguido com três prémios: o de melhor livro de História Contemporânea Portuguesa publicado em 2020, atribuído pelo blogue Almanaque Republicano, o Prémio Grémio Literário 2020 e o Prémio Lusitania, da Academia Portuguesa da História.\nAnteriormente, em 2005, recebera, juntamente com Paulo Jorge de Sousa Cruz, o Thomas Fitch Rowland Prize, atribuído pela American Society of Civil Engineers.\nA par da investigação historiográfica e da docência, José Manuel Lopes Cordeiro teve um papel pioneiro na valorização e institucionalização do património industrial português, tendo fundado o Museu da Indústria Têxtil da Bacia do Ave, em Vila Nova de Famalicão, onde exercia as funções de diretor científico, e participado na génese do Museu da Ciência e Indústria do Porto, instituição que também dirigiu.\nPresidiu à Associação Portuguesa para o Património Industrial (APPI), fundou e dirigiu a revista científica \"Arqueologia Industrial\" e integrou a direção do The International Committee for the Conservation of the Industrial Heritage (TICCIH), organismo consultor da UNESCO e do Conselho Internacional de Monumentos e Sítios (ICOMOS) para o património industrial.\nFoi ainda perito do Conselho da Europa na avaliação de projetos de turismo cultural e responsável nacional pelo projeto \"As Rotas do Têxtil\", dedicado à valorização do património associado à indústria têxtil.\n- Noticiário das 0h\n- 26 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Guía astrológica para el sábado, 26 de diciembre de 2026: Prepárate con la energía de los signos",
+   "enlace": "https://www.canarias7.es/servicios/horoscopo/sna-horoscopo-signo-zodiaco-amor-salud-dinero-sabado-26-diciembre-20261226000501-nt.html",
+   "publicada": "2026-12-25T23:05+00:00",
+   "vista": "2026-12-26T00:30+00:00",
+   "resumen": "Descubre qué deparan los astros para tu signo del zodiaco hoy, sábado, 26 de diciembre de 2026: Aries, Tauro, Géminis, Cáncer, Leo, Virgo, Libra, Escorpio, Sagitario, Capricornio, Acuario y Piscis.",
+   "texto": "Guía astrológica para el sábado, 26 de diciembre de 2026: Prepárate con la energía de los signos\nDescubre qué deparan los astros para tu signo del zodiaco hoy, sábado, 26 de diciembre de 2026: Aries, Tauro, Géminis, Cáncer, Leo, Virgo, Libra, Escorpio, Sagitario, Capricornio, Acuario y Piscis.\nDescubre todo lo que puede pasarte hoy. CANARIAS7 te ofrece la predicción del horóscopo del sábado 26 de diciembre de 2026, gratis. Así, podrás ... conocer qué te deparan para la jornada de hoy los astros en cuestión de suerte, amor, sexo, dinero y trabajo.\nHoróscopo diario para cada signo\nConsulta aquí el horóscopo en Aries, Tauro, Géminis, Cáncer, Leo, Virgo, Libra, Escorpio, Sagitario, Capricornio, Acuario y Piscis.\n- \n21 marzo a 19 abril ARIES\nRetomar el ritmo con calma te dará más eficacia que la prisa. No te precipites en decisiones nuevas o definitivas. Avanzar despacio también es avanzar con criterio.\n- \n20 abril a 20 mayo TAURO\nCuidar el cuerpo y la energía será clave tras días intensos. Ajusta horarios y rutinas con suavidad, sin rigidez. Escucharte te orienta mejor y te estabiliza.\n- \n21 mayo a 20 junio GÉMINIS\nTu mente necesita orden para volver a enfocarse con claridad. Prioriza una idea y dale forma concreta. La estructura te devuelve control y reduce dispersión.\n- \n21 junio a 22 julio CÁNCER\nEs buen momento para observar sin exigirte demasiada actividad. La introspección te ayuda a ordenar emociones. La calma interna te devuelve dirección y equilibrio.\n- \n23 julio a 22 agosto LEO\nRecupera motivación sin forzar el ritmo ni la agenda. Pequeños planes te devuelven ilusión y energía. Disfrutar sin presión te centra y te fortalece.\n- \n23 agosto a 22 septiembre VIRGO\nEl orden vuelve mejor si no te exiges de golpe. Ajusta detalles paso a paso y con paciencia. La gradualidad te favorece y reduce estrés\n- \n23 septiembre a 22 octubre LIBRA\nEquilibrar descanso y actividad será la clave del día. Escucha tus tiempos sin compararte con nadie. La armonía se construye respetando tu ritmo real.\n- \n23 octubre a 21 noviembre ESCORPIO\nConviene observar antes de actuar y medir bien los tiempos. No todo requiere reacción inmediata ni respuesta tajante. La pausa te fortalece y te da control interno.\n- \n22 noviembre a 21 diciembre SAGITARIO\nRetoma proyectos con ilusión moderada y pasos concretos. No quieras hacerlo todo hoy porque te dispersas. Paso a paso recuperas ritmo y dirección\n- \n22 diciembre a 19 enero CAPRICORNIO\nReorganiza prioridades con calma para recuperar control. Planificar sin presión te devuelve claridad. El equilibrio sostiene el avance que buscas.\n- \n20 enero a 18 febrero ACUARIO\nUna idea pendiente reaparece con más sentido si la ordenas. Evita lanzarte sin estructura o sin tiempos. La claridad convierte la intuición en plan real.\n- \n19 febrero a 20 marzo PISCIS\nDate espacio y silencio para recuperar energía emocional. No te exijas estar al máximo todo el día. Desde la calma surge claridad y firmeza.\nCANARIAS7 no se hace responsable de ninguna consecuencia relacionada de manera directa o indirecta con cualquier acción u omisión que usted realice en función de la información incluida en el sitio web.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Ucrania y Rusia se acusan de «violaciones» en la primera de las tres treguas navideñas acordadas",
+   "enlace": "https://www.canarias7.es/internacional/europa/rusia-lanza-oleada-ataques-sobre-ucrania-visperas-20261223210512-ntrc.html",
+   "publicada": "2026-12-25T18:30+00:00",
+   "vista": "2026-12-26T00:30+00:00",
+   "resumen": "Putin rechaza ampliar el alto el fuego hasta el 6 de enero, como ha propuesto Zelenski",
+   "texto": "Ucrania y Rusia se acusan de «violaciones» en la primera de las tres treguas navideñas acordadas\nPutin rechaza ampliar el alto el fuego hasta el 6 de enero, como ha propuesto Zelenski\nMarta Martínez\nRusia y Ucrania se han acusado este viernes mutuamente de romper la primera de las tres treguas navideñas acordadas con la mediación de Estados Unidos. ... Kiev ha contabilizado un total de 4.033 incursiones con drones kamikaze y 665 bombardeos de artillería –incluidos nueve con sistemas de lanzamiento múltiple de cohetes– contra posiciones militares y localidades. Por su parte, el Ministerio de Defensa de Rusia aseguró en un comunicado que Ucrania vulneró el pacto en 3.556 ocasiones desde su declaración inicial, incluyendo 3.360 ataques con vehículos aéreos no tripulados. A pesar de estas denuncias, tanto el Kremlin como el Comando Europeo de Estados Unidos (EUCOM) –encargado de supervisar el acuerdo– coincidieron en señalar que el alto el fuego se mantuvo en líneas generales ante la ausencia de bombardeos masivos de largo alcance contra ciudades e infraestructuras críticas.\nEl presidente ucraniano, Volodímir Zelenski, respaldado por la Unión Europea y los gobiernos de Alemania, Francia, Italia, Polonia y Reino Unido, ha instado a una tregua única ininterrumpida hasta la Navidad ortodoxa, el 6 de enero. Sin embargo, su homólogo ruso, Vladímir Putin, ha desoído estos días los llamamientos para ampliar el cese de hostilidades, reafirmando sus planes militares sobre el Donbás y firmando ayer mismo un decreto que ordena la incorporación de 286.000 ciudadanos rusos al servicio militar obligatorio a lo largo de todo 2027.\nOleada de ataques previos\nHoras antes del inicio de la tregua, Rusia lanzó el miércoles una nueva oleada de ataques sobre varias regiones de Ucrania, que tuvieron como objetivo instalaciones energéticas y una central hidroeléctrica. «Putin no puede celebrar una Navidad sin muertes», denunció Zelenski. El mandatario detalló que, en total, Moscú lanzó seis oleadas de ataques, en las que empleó 76 proyectiles de distinto tipo y más de 240 drones. Destacó, asimismo, la dificultad que entraña interceptar misiles balísticos debido a la escasez de interceptores. «Solo se derribaron unos pocos», señaló.\n«Decenas de personas han resultado heridas», lamentó el presidente ucraniano, que informó de «daños importantes» en viviendas e infraestructuras en Zaporiyia y Kiev, donde la presa de la central hidroeléctrica de la ciudad, de la que «cientos de miles de personas dependen», fue objetivo de estos ataques.\nEn la capital ucraniana, donde la agresión dejó al menos cinco muertos, resultaron dañados varios edificios de viviendas, un centro de negocios, una gasolinera, tres centros docentes y otras infraestructuras, incluido el Puente Norte, mientras casi 700.000 personas se quedaron sin luz en pleno inicio del invierno, obligando a las autoridades municipales a activar de urgencia puntos de calefacción y suministro eléctrico de emergencia. El balance de víctimas se agravó en Zaporiyia, donde al menos diez personas murieron –incluidas dos niñas de 11 y 13 años y su madre– tras un ataque nocturno que se prolongó durante casi tres horas. «Un edificio de cinco plantas y tres coches se incendiaron», señaló el Servicio Estatal de Emergencias.\nEl presidente ucraniano adelantó que expondrán con detalle a sus socios «este terror ruso» y deseó que estos «no guarden silencio ante estas cosas durante las fiestas y sigan tomando las medidas necesarias para apoyar a Ucrania». «Es importante que el mundo no guarde silencio ante otro crimen de guerra más de Rusia: asesinatos y destrucción en vísperas de Navidad», concluyó. Este llamamiento llega en un momento de debate entre los aliados sobre cómo sostener la defensa antiaérea ucraniana: mientras Kiev presiona para acelerar entregas –con la expectativa de nuevos interceptores de Estados Unidos y proyectos conjuntos como la Coalición Antibalística europea–, los plazos industriales y los cuellos de botella en sistemas como los Patriot (con contratos de largo recorrido y retrasos puntuales en envíos) limitan la rapidez con la que pueden reponerse los arsenales sin descapitalizar otras reservas.\nAlto el fuego\nEl acuerdo alcanzado tras los contactos de mediados de diciembre entre Washington, Moscú y Kiev establece un alto el fuego de 48 horas durante la Navidad católica, del 24 al 26 de diciembre; Año Nuevo, del 31 de diciembre al 2 de enero; y la Navidad ortodoxa, del 6 al 8 de enero. Desde el Kremlin, el portavoz Dmitri Peskov aseguró que el primer alto el fuego navideño comenzaría a partir de la medianoche, durante el plazo acordado. «Por parte rusa, la tregua entrará en vigor. Si la parte ucraniana también lo respeta, la tregua se cumplirá», afirmó durante su rueda de prensa telefónica diaria. Sin embargo, también advirtió de que Rusia responderá atacando de «inmediato y a gran escala» si Ucrania lo infringe.\nEsa advertencia se ve alimentada por la dinámica de las horas previas, en la que Rusia y Ucrania intensificaron sus ataques contra sus respectivas capitales y el resto del territorio enemigo. Los intercambios de agresiones de largo alcance –incluido el despliegue masivo de drones ucranianos contra objetivos rusos– reflejan la desconfianza mutua antes de que entre en vigor la pausa. Mientras la capital rusa se preparaba para las fiestas, las defensas antiaéreas derribaron cerca de 600 drones que se dirigían a la ciudad de 13 millones de habitantes, un centenar de los cuales fueron interceptados en sus inmediaciones, denunció el alcalde, Serguéi Sobianin, en las redes sociales.\nEl historial de treguas en casi cinco años de guerra invita, de hecho, al escepticismo: apenas se han registrado un puñado de suspensiones temporales –como las de Navidad de 2023 o las de Pascua y el Día de la Victoria–, casi siempre marcadas por acusaciones cruzadas de incumplimiento y combates activos en el frente. Además, Moscú ha rechazado reiteradamente altos el fuego prolongados o indefinidos al sostener que resulta inviable verificar unos 1.200 kilómetros de línea de contacto y que Kiev aprovecharía el respiro para rearmarse.",
+   "texto_estado": "descargado"
+  }
+ ]
+}
