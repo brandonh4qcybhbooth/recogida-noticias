@@ -6997,6 +6997,322 @@
     }
    },
    "noticias_nuevas": 47
+  },
+  {
+   "hora": "2026-12-26T22:44+00:00",
+   "por_fuente": {
+    "Politico Europe": 0,
+    "Europa Press": 0,
+    "RTP": 0,
+    "Diário de Notícias": 0,
+    "BBC": 0,
+    "Al Jazeera": 3,
+    "DW": 1,
+    "NPR": 0,
+    "Euronews": 0,
+    "France 24": 0,
+    "EUobserver": 0,
+    "RTVE": 3,
+    "elDiario.es": 0,
+    "20minutos": 4,
+    "El Confidencial": 0,
+    "The Objective": 1,
+    "SIC Notícias": 1,
+    "CNN Portugal": 6,
+    "Notícias ao Minuto": 8,
+    "Renascença": 4,
+    "Canarias Ahora": 0,
+    "RTVC": 0,
+    "Diario de Avisos": 0,
+    "Canarias7": 0,
+    "La Provincia": 6,
+    "El Día": 6,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "Politico Europe",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/feed/"
+    },
+    {
+     "fuente": "Europa Press",
+     "error": "HTTPError: 403 Client Error: Forbidden!!! for url: https://www.europapress.es/rss/rss.aspx"
+    },
+    {
+     "fuente": "RTP",
+     "error": "ValueError: no se encontraron noticias en la portada"
+    },
+    {
+     "fuente": "Diário de Notícias",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.dn.pt/"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 30,
+     "repetidas": 29,
+     "antiguas": 1,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T21:38+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 22,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T22:19+00:00"
+    },
+    "DW": {
+     "leidas": 127,
+     "repetidas": 25,
+     "antiguas": 101,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T20:30+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T17:13+00:00"
+    },
+    "Euronews": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T19:36+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T21:11+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 4,
+     "antiguas": 16,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T12:04+00:00"
+    },
+    "RTVE": {
+     "leidas": 56,
+     "repetidas": 32,
+     "antiguas": 18,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 95,
+     "repetidas": 83,
+     "antiguas": 12,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T20:57+00:00"
+    },
+    "20minutos": {
+     "leidas": 183,
+     "repetidas": 153,
+     "antiguas": 25,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T22:18+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 15,
+     "repetidas": 12,
+     "antiguas": 3,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T18:07+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 19,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T22:11+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 9,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T22:05+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 44,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T22:09+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 468,
+     "antiguas": 224,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T22:32+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 21,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 81,
+     "repetidas": 45,
+     "antiguas": 36,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T19:49+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 42,
+     "antiguas": 9,
+     "descartadas": 0,
+     "no_noticias": 9,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Diario de Avisos": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T19:58+00:00"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 95,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 5,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T20:27+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 14,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T22:38+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 14,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T22:38+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 60,
+     "repetidas": 7,
+     "antiguas": 53,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 49,
+     "repetidas": 6,
+     "antiguas": 42,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 0,
+     "antiguas": 20,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T18:21+00:00"
+    }
+   },
+   "noticias_nuevas": 43
   }
  ],
  "noticias": [
@@ -21637,6 +21953,522 @@
    "publicada": "2026-12-26T20:42+00:00",
    "vista": "2026-12-26T21:43+00:00",
    "resumen": "El presidente de la Real Federación Española de Fútbol (RFEF), Rafael Louzán, ha manifestado este sábado que hay que mantener la cautela sobre la decisión que tomará la FIFA en 2027 acerca de las sedes españolas del Mundial 2030, entre ellas el Estadio de Gran Canaria.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Who are Manchester United’s top five January transfer window targets?",
+   "enlace": "https://www.aljazeera.com/sports/2026/12/26/who-are-manchester-uniteds-top-five-january-transfer-window-targets?traffic_source=rss",
+   "publicada": "2026-12-26T22:19+00:00",
+   "vista": "2026-12-26T22:44+00:00",
+   "resumen": "Man Utd are being heavily linked with Jean-Philippe Matata and Ivan Toney, while Lewis Hall is a long-term target.",
+   "texto": "Who are Manchester United’s top five January transfer window targets?\nMan Utd are being heavily linked with Jean-Philippe Matata and Ivan Toney, while Lewis Hall is a long-term target.\nManchester United head into the most important transfer window in their history in January, with the threat of relegation from the Premier League hanging over a club that was once the biggest in the world.\nThe joint record 20-time English top-flight winners are bottom of the table, and manager Mauricio Pochettino has said anyone who comes into the club must be a “warrior”.\nA striker, a centre-back and a left-back are at the top of United’s wish list to reinforce under-resourced positions in the squad while also strengthening their first-choice lineup.\nAl Jazeera Sport weighs up the top five targets United are rumoured to be interested in signing.\nJean-Philippe Mateta (Crystal Palace)\nThe 29-year-old French international has scored five goals in eight Premier League matches this season for relegation rivals Crystal Palace, including two in December’s defeat of the Red Devils.\nThe fact the South London club are one of United’s biggest relegation rivals makes the signing all the more difficult, and the Eagles’ manager Thomas Franck says the striker is not for sale.\nIt is understood, however, that Mateta is interested in the move, with reverence still paid to a club that remains among the top three biggest in the world when it comes to their global value.\nBorn in Seine-Saint-Denis, Mateta began his career Chateauroux before moving to Lyon, but it was with Mainz – following a 2018 move – that his stock began to rise significantly, with 24 goals in 67 appearances that resulted in a 2021 move to Palace.\nIvan Toney (Al-Ahli)\nAnother player who would surely be attracted by the pull of United’s historical status – and the chance to become a cult hero given the club’s short-term peril – Toney may well be tempted to relinquish life in the Saudi Pro League for another crack at the EPL.\nThe 30-year-old rose through the ranks of the English football leagues and was peaking in the Premier League with Brentford prior to his move to Saudi Arabia in 2024.\nThe nature of his late-blooming career, which began at Northampton Town and moved to spells with Scunthorpe United, has not stopped him forging a career with England at the international level, where he was part of the FIFA World Cup 2026 squad, and has appeared 10 times, scoring one goal.\nMohamed Simakan (Al-Nassr)\nThe Saudi Pro League has long picked off talent from European football’s top leagues, but United could make two moves to bring players the other way in January, with Simakan strongly rumoured to top United’s defensive options.\nThe 26-year-old was born in Marseille to parents from Guinea and represented France at the Under-21 level.\nThe centre-back made his name in Germany’s Bundesliga after a 2021 move from Strasbourg, where he began his professional career, to RB Leipzig. A loan to Al-Nassr in 2024 resulted in a permanent move in 2025. Despite youth-team appearances for France, Simakan has yet to make his debut for the senior side.\nCalvin Bassey (Fulham)\nThe Italian-born Nigerian international has swiftly become one of the hottest properties in the Premier League, despite the troubles Fulham have endured this season.\nThe 26-year-old started his career with Leicester City, but was snapped up by Glasgow Rangers on a free transfer in 2020. A one-year move to the Dutch Eredivisie with Ajax in 2022 resulted in Fulham bringing the central defender back to the Premier League in 2023.\nNow entering his prime with 49 appearances and one goal for Nigeria, Bassey is a realistic target for United – a club desperately needing defensive reinforcement after posting one of Europe’s worst top-flight defensive records this season.\nLewis Hall (Newcastle)\nUnited will surely be rueing not getting a deal over the line for the Newcastle left-back on the final day of the summer transfer window as the 22-year-old’s value has risen sharply in a fine season so far for both club and country.\nNewcastle may be resigned to the fact that Hall will not be theirs long term, but it appears they will strongly resist a January departure. This means United will not only have to pay significantly more for the defender, but will also most likely have to wait until the end of the season before realistically renewing their interest.\nHall, who started his career in the Chelsea youth ranks before a 2024 switch to Newcastle, has already made the left-back position his own for England, despite only making nine appearances.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Halal butchery in France faces online Islamophobic attacks",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss",
+   "publicada": "2026-12-26T21:44+00:00",
+   "vista": "2026-12-26T22:44+00:00",
+   "resumen": "A halal butchery in Bordeaux, France, has been the target of online anti-Muslim attacks.",
+   "texto": "Halal butchery in France faces online Islamophobic attacks\nNewsFeed\nHalal butchery in France faces online Islamophobic attacks\nA halal butchery in Bordeaux, France, has been the target of online anti-Muslim attacks. Opened two years ago, the shop owners say the hateful comments have intensified in the last two months, forcing them to break their silence.\nPublished On 26 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
+   "publicada": "2026-12-26T21:37+00:00",
+   "vista": "2026-12-26T22:44+00:00",
+   "resumen": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+   "texto": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon\nNewsFeed\nIsrael says it targeted Hezbollah’s chief of staff ‌in Lebanon\nVideo shows smoke and flames rising from an apartment building after Israel said it had targeted Hezbollah’s military chief of staff in a strike near Lebanon’s capital.\nPublished On 26 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "DW",
+   "bloque": "Internacional / Europa",
+   "bloque_principal": "Internacional",
+   "titulo": "Germany deports Syrian mother, child stuck at Munich Airport for weeks",
+   "enlace": "https://www.dw.com/en/germany-deports-syrian-mother-child-stuck-at-munich-airport-for-weeks/a-80298655?maca=en-rss-en-all-1573-rdf",
+   "publicada": "2026-12-26T20:30+00:00",
+   "vista": "2026-12-26T22:44+00:00",
+   "resumen": "A woman and her four-year-old daughter had been detained at Munich Airport since November. The case has attracted national attention and even an intervention from a UN committee.",
+   "texto": "Germany deports Syrian mother, child stuck at Munich Airport for weeks\nDecember 26, 2026\nGermany deported a Syrian mother and child on Saturday after they had been stuck in limbo for six weeks at Munich Airport.\nThe two had applied for asylum, hoping to reunite with the child’s father, who has lived in Germany since 2023 with subsidiary protection status.\nBut after Germany repeatedly rejected their asylum applications, the dramatic case attracted national attention and even a rare intervention from the UN Committee for the Rights of the Child, which called on Germany to halt any deportation and free the mother and daughter from detention.\n\"They brought this four-year-old girl and her mother to Damascus even though the UN Committee on the Rights of Child had expressly requested two days earlier that it not do so,\" the family’s lawyer Anna Frölich told DW.\n\"So in my view, it's a clear breach of international law. A state like Germany that accepts a complaints procedure designed to protect children, but then creates irreversible effects before a decision has been made, renders that right worthless,\" she added.\nHowever, Germany's Interior Ministry said that \"the two individuals had previously attempted to enter Germany without authorization.\"\nMother, child held in Munich Airport\nThe mother and daughter, who are Syrian Kurds, flew to Germany last month to reunite with the child’s father.\nThe father has lived in Germany since 2023 under subsidiary protection status — a humanitarian residence permit for individuals who have been deemed not to qualify for full refugee status. It can be a pathway to permanent residency but individuals typically cannot leave the country without jeopardizing their status.\nIn 2025, the German government introduced a two-year suspension for family reunification visas for people with subsidiary protection status. Nevertheless, the mother and daughter flew to Munich on November 14.\nWhen the two were unable to present valid documents, they were denied entry to Germany and their asylum application — based on fear for their safety in Syria as members of an ethnic minority — was rejected.\nWhile they appealed to the Munich Administrative Court and Germany's Federal Constitutional Court, they remained detained inside the transit zone of Munich Airport for weeks.\nThe court ultimately upheld the judgement that the mother and daughter face \"neither persecution nor serious harm\" in Syria.\nAuthorities then attempted to deport the mother and daughter on Christmas Eve. They were taken onto a plane, handcuffed, and sat separately from one another.\nTheir lawyer, Frölich, told DW that the two began to panic, cry and shout, causing other passengers to have emotional reactions. The situation escalated to the point that the pilot refused to fly while the mother and daughter remained on board.\nAuthorities then made another deportation attempt on December 26, which was carried out successfully. Frölich told DW that the mother and daughter are now \"mentally, totally broken\" after arriving in Damascus.\nReligious leaders condemn Christmas deportation\nAs the mother and daughter remained in limbo at Munich Airport, their case attracted more and more attention, which came to a head over Christmas.\nÜwen Ergün, head of the non-profit Children's Right Forum (KRF), which sees itself as a kind of independent ombudsman for children's rights in Germany, made an appeal to Interior Minister Alexander Dobrindt on Christmas Day to halt the deportation.\n\"This is about whether Germany will keep its word to a four-year-old child,\" he said.\nOther groups including ProAsyl, the Bavarian Refugee Council and Christian asylum seeker support organization \"matteo\" have condemned the deportation, as have several prominent religious leaders.\n\"The deportation of a Syrian mother and her four-year-old daughter — and on Christmas, of all days — is deeply at odds with the Christian understanding of family and humanity,\" said Bavarian Protestant Bishop Christian Kopp in comments carried by the Süddeutsche Zeitung.\n\"In my view, it is also hardly compatible with the rights of the child. I urge political leaders to refrain from deporting this family or, at the very least, to suspend the deportation so that the case can be properly reviewed by the courts,\" he added.\nUN committee weighs in\nAfter facing barriers with the German legal system, Frölich made the case known to the UN Committee on the Rights of the Child, which made a rare intervention on Christmas Eve.\nThe committee made an interim request to reunite the family while it formally analyzes the case.\nIn a document seen by DW, the committee specifically requested Germany \"to refrain from removing [the mother and child] to Syria, to immediately terminate their detention at the Combined Transit and Deportation Detention Facility (KTA) at Munich Airport, and to allow them to reunite with the child's father, pending the committee's examination of the communication.\"\nWhile the German government did not immediately issue a public response, the Federal Police told the lawyer that the UN committee's request was \"not legally binding.\"\nWhile typical avenues for appeal have been exhausted, Frölich said that \"there are so many small questions which are still not clarified\" in terms of both the UN committee's investigation as well as recent changes to European migration law. She said the family would not give up their fight.\n\"It’s really crazy that Germany violated international law,\" Frölich said. \"It’s really embarrassing that on Christmas Eve and December 26, they took these actions.\"",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "RTVE",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Israel asegura haber eliminado al jefe de Estado Mayor de Hizbulá en la periferia sur de Beirut",
+   "enlace": "https://www.rtve.es/noticias/20261226/israel-eliminado-jefe-estado-mayor-hizbula-beirut/17375038.shtml",
+   "publicada": "2026-12-26T21:24+00:00",
+   "vista": "2026-12-26T22:44+00:00",
+   "resumen": "",
+   "texto": "Israel asegura haber eliminado al jefe de Estado Mayor de Hizbulá en la periferia sur de Beirut\n- Asumió la jefatura militar en noviembre de 2025 en sustitución de Haitham Ali Tabatabai, abatido ese mes\n- Como número dos de la organización, ha desempeñado un papel crucial en su reconstrucción militar\nEl Ejército de Israel asegura haber eliminado este sábado al jefe de Estado Mayor del grupo chií libanés Hizbulá, Bilal Abu Isa, en un escondite en Dahye, la periferia sur de Beirut donde el grupo tiene su cuartel general.\nSin embargo, la confusión se ha extendido respecto a si el dirigente ha muerto o no. En un primer momento, un portavoz militar ha asegurado en rueda de prensa telefónica haber eliminado a Abu Isa, pero más tarde dijo que todavía no conocen los resultados del ataque, aunque \"parece bueno\".\n\"Tengo que decir que todavía no conocemos los resultados. Parece bueno por lo que a nosotros respecta, pero veamos qué ocurre en las próximas horas\", ha dicho.\nUn comunicado del Ejército difundido después de la rueda de prensa afirma que la Fuerza Aérea \"atacó y eliminó\" a Abu Isa.\nJefe militar desde noviembre de 2025\nAbu Isa fue nombrado jefe de Estado Mayor por el secretario general de Hizbulá en noviembre de 2025, en sustitución de Haitham Ali Tabatabai, que murió en un ataque israelí ese mismo mes, según el comunicado.\nMiembro de Hizbulá desde principios de los años noventa, dirigió la 'Fuerza Especial' en el sur del Líbano, fue responsable de Cisjordania dentro de la unidad de enlace y apoyo a los palestinos y fue jefe de operaciones y comandante adjunto de la fuerza de élite Radwan, según el Ejército.\nDurante la operación 'León Rugiente', en marzo, dirigió las operaciones de combate de Hizbulá contra Israel y, más recientemente, desempeñó un papel importante en la reconstrucción de las capacidades militares del grupo, añadió.\n\"El ataque se llevó a cabo para eliminar una amenaza inminente para Israel\", ha asegurado el portavoz, que ha acusado a Abu Isa de liderar \"casi a diario\" esa reconstrucción, en violación del acuerdo con el Líbano, y de planear ataques contra civiles israelíes.\nEl portavoz ha negado que el ataque tenga relación con las recientes protestas organizadas por Hizbulá contra el Gobierno libanés, y ha asegurado que no se ha hecho \"para apoyar al Gobierno libanés ni a las Fuerzas Armadas libanesas\". \"Todos entendemos que Hizbulá es un tumor. Es un cáncer en el corazón del Líbano\", ha afirmado.\nEl Ejército israelí está en \"alerta máxima\", pero no hay por el momento nuevas instrucciones para la población civil, según el portavoz, que ha aseverado que el ataque se ha coordinado con el Ejército de Estados Unidos.\nEl portavoz se ha referido también a un ataque simultáneo en Gaza contra un miembro de Hamás al que ha acusado de coordinar actividades armadas en Cisjordania, y aseguró que no hay \"ninguna conexión\" entre ambas operaciones.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "RTVE",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Illa promete \"reforzar el autogobierno y la lengua\" en Cataluña con \"serenidad y firmeza\" ante el futuro gobierno de Feijóo",
+   "enlace": "https://www.rtve.es/noticias/20261226/illa-promete-reforzar-autogobierno-lengua-cataluna-serenidad-firmeza-gobierno-feijoo/17375048.shtml",
+   "publicada": "2026-12-26T21:58+00:00",
+   "vista": "2026-12-26T22:44+00:00",
+   "resumen": "",
+   "texto": "Illa promete \"reforzar el autogobierno y la lengua\" en Cataluña con \"serenidad y firmeza\" ante el futuro gobierno de Feijóo\n- Llama a mirar \"al futuro\" y no al pasado en su tradicional mensaje institucional con motivo de la Navidad\n- Promete reforzar la \"convivencia\" tras recuperar \"la plena normalización política\" en Cataluña\nEl presidente de la Generalitat de Cataluña, Salvador Illa, se ha comprometido este sábado a reforzar \"el autogobierno, la lengua y la convivencia\" en Cataluña con \"serenidad y firmeza\" ante el futuro gobierno de Alberto Núñez Feijóo. Una convivencia que, según ha destacado, ya ha \"recuperado la plena normalización política, social e institucional\" y que ahora debe mirar al futuro con \"sentido de país\".\nAsí lo ha expuesto en el tradicional mensaje institucional del presidente de la Generalitat de Cataluña con motivo de las fiestas navideñas.\nCoincidiendo con la festividad de Sant Esteve, Illa ha ofrecido su discurso desde la Galería Gótica del Palau de la Generalitat, en el que no se ha referido explícitamente a un posible Gobierno de PP y Vox, aunque sí ha avanzado cuál será la actitud del Govern en 2027, cuando ya esté previsiblemente Feijóo en el poder.\n\"Reforzaremos aquello que nos es propio: nuestro autogobierno, nuestra lengua y nuestra convivencia. Alargaremos la mano para acordar aquello que sea bueno para el país. Sin renunciar a nada de lo que somos. Con serenidad y con firmeza\", ha recalcado.\nMirar al \"futuro\", no al \"pasado\"\nIlla ha animado a los catalanes a afrontar el nuevo año con \"confianza, determinación y esperanza\". \"Yo tengo plena confianza en nuestro país. Cataluña tiene buenos cimientos. Somos una sociedad plural, pero con la fuerza de unos valores básicos compartidos y con la fuerza de una misma voluntad de ser y de convivir\", ha afirmado.\n\"Hoy somos una Cataluña más cohesionada. Con esfuerzo y generosidad, hemos recuperado la plena normalización política, social e institucional. Es un éxito de todos y de todas. Ahora hay que poner la mirada y la energía del país en el futuro, no en el pasado. Con respeto, propuestas y sentido de país\", ha subrayado, después de que la aplicación definitiva de la ley de amnistía haya permitido el retorno a Cataluña del expresident Carles Puigdemont.\nPara Illa, Cataluña es \"un país reconocido en el mundo\" por su calidad de vida, su \"capacidad de integrar y de convivir\", su cultura y su ciencia, pero en el que a la vez se cuida de \"las personas más vulnerables en un momento de creciente deshumanización\".\nEn su discurso, ha mencionado la guerra en Ucrania, el \"sufrimiento\" en Gaza y los fenómenos climáticos que han golpeado Cataluña, así como la irrupción de la inteligencia artificial (IA), una realidad que puede \"generar inquietud y angustia\" y que requiere actuar con \"autoexigencia y confianza\".\nRecuerdo para Pasqual Maragall\nTambién ha tenido palabras de recuerdo para el exalcalde de Barcelona y expresidente catalán Pasqual Maragall, recientemente fallecido, y ha reafirmado su compromiso con la \"causa europea y humanista\".\nAsimismo, ha rememorado la visita en junio pasado del papa León XIV para inaugurar la Torre de Jesús de la Sagrada Familia de Barcelona.\nIlla ha reiterado su defensa de una prosperidad \"compartida\" y ha asegurado que su Govern pone \"la misma ambición en culminar la Sagrada Familia que en proteger a las personas y sus derechos, como es el acceso a la vivienda\".\nLa música escogida para acompañar el mensaje institucional de Illa ha sido la primera de las Variaciones Goldberg, BWV 988, de Johann Sebastian Bach -una de las piezas preferidas de Pasqual Maragall- interpretada por Anna Maria Reverté con el Carillón de Palau de la Generalitat.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "RTVE",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Polonia denuncia que un dron ruso ha violado su espacio después de que cazas polacos interceptaran un avión militar de Moscú",
+   "enlace": "https://www.rtve.es/noticias/20261226/polonia-denuncia-dron-ruso-violado-su-espacio-despues-cazas-polacos-interceptaran-avion-militar-moscu/17375041.shtml",
+   "publicada": "2026-12-26T21:43+00:00",
+   "vista": "2026-12-26T22:44+00:00",
+   "resumen": "",
+   "texto": "Polonia denuncia que un dron ruso ha violado su espacio después de que cazas polacos interceptaran un avión militar de Moscú\n- Recorrió 20 Km hasta caer al suelo y Varsovia cree que fue interferido por el Ejército ucraniano\n- Los incidentes coinciden con los nuevos ataques de Rusia contra Ucrania tras la tregua de Navidad\nPolonia ha denunciado este sábado la violación de su espacio aéreo durante dos minutos y medio por parte de una \"aeronave no tripulada rusa\" que había sido interferida por el Ejército ucraniano. El incidente se produce horas después de que dos cazas polacos hayan interceptado un avión militar ruso sobre aguas internacionales del mar Báltico.\n\"Se ha encontrado un dron, probablemente ruso, a 13 kilómetros al sur de Hrubieszów\", ha señalado en X el ministro de Defensa polaco, Władysław Kosiniak-Kamysz, aludiendo a la zona en la que cayó el sistema ruso, en la que ya trabajan operativos del Ejército, la Gendarmería polaca y la Policía.\n\"Cayó lejos de las construcciones en la localidad de Mietkie-Kolonia. Todo indica que su vuelo fue interferido por el Ejército ucraniano. Permaneció en nuestro espacio aéreo unos dos minutos y 30 segundos, recorriendo hasta su caída unos 20 km\", ha precisado.\nSegún Kosiniak-Kamysz, el dron fue observado desde el principio por los sistemas de las Fuerzas Armadas de Polonia.\nEl Mando Operativo de las Fuerzas Armadas de Polonia ha precisado que la violación del espacio aéreo se produjo a las 18:24 GMT.\n\"Según las primeras conclusiones, la entrada del objeto en el espacio aéreo polaco se debió muy probablemente a la acción de los medios ucranianos\", ha señalado en X ese órgano militar de Polonia.\nCazas polacos interceptan un avión militar ruso\nHoras antes del incidente, una pareja de cazas polacos habían interceptado un avión militar ruso modelo Il-20 sobre aguas internacionales del mar Báltico, en lo que Varsovia ha considerado una nueva provocación de Rusia, según el ministro de Defensa polaco.\n\"Los rusos vuelven a provocar a nuestra defensa aérea. Antes del mediodía, a 140 kilómetros al norte de Łeba, se interceptó un avión de reconocimiento ruso Il-20 sobre aguas internacionales del Báltico\", indicó el titular de Defensa de Polonia.\nEl avión ruso, según precisó Kosiniak-Kamysz, volaba sin transpondedor activado ni plan de vuelo y no llegó a violar el espacio aéreo polaco, lo que no impidió la intervención de los cazas polacos que despegaron de la base militar de Malbork, en el norte de Polonia.\nSegún la agencia polaca PAP, el incidente similar más reciente registrado por las autoridades polacas ocurrió el miércoles, víspera del día de Nochebuena.\nEste mes se han producido varias interceptaciones de aviones rusos en circunstancias similares a las de este sábado, una práctica que sirve a Moscú, según ha destacado PAP, para \"poner a prueba\" a la OTAN y sus sistemas de respuesta y de defensa antiaérea.\nNuevos ataques de Rusia contra Ucrania tras la tregua de Navidad\nEstos incidentes coinciden además con los nuevos ataques de Rusia contra Ucraniatras la tregua de Navidad alcanzada gracias a la mediación de Estados Unidos, y con la violación este sábado del espacio aéreo finlandés a cargo de un avión ruso en el golfo de Finlandia.\nEl Ministerio de Asuntos Exteriores finlandés ha convocado este sábado al embajador de Rusia en Helsinki, Pavel Maratovich Kuznetsov, para preguntarle al respecto.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Un hombre muere atropellado tras sufrir un accidente en un túnel de la A-7 en Málaga",
+   "enlace": "https://www.20minutos.es/andalucia/malaga/un-hombre-muere-atropellado-tras-sufrir-un-accidente-un-tunel-7-malaga_7077978_0.html",
+   "publicada": "2026-12-26T22:18+00:00",
+   "vista": "2026-12-26T22:44+00:00",
+   "resumen": "La víctima ha sido atropellada tras salir de su coche en el túnel de Cerrado de Calderón.",
+   "texto": "Un hombre muere atropellado tras sufrir un accidente en un túnel de la A-7 en Málaga\nBasado en hechos observados y verificados directamente por nuestros periodistas o por fuentes informadas.\nElígenos como tu fuente preferida en Google.\nLa víctima ha sido atropellada tras salir de su coche en el túnel de Cerrado de Calderón.\nUn hombre ha fallecido este sábado por la noche en un accidente de tráfico en la A-7 (Autovía del Mediterráneo), a su paso por Málaga.\nLa víctima ha sido atropellada tras salir de su coche en el túnel de Cerrado de Calderón y hasta el momento no ha trascendido su identidad, han informado fuentes del Centro de Control de Tráfico.\nEl suceso ha ocurrido sobre las 20.55 horas en el kilómetro 980 de la autovía, sentido Almería.\nSegún los primeros indicios, el vehículo donde viajaba la víctima ha tenido un accidente y, al parecer, cuando se apeaba de su vehículo ha sido atropellado.\nHasta el lugar se han desplazado efectivos de la Guardia Civil y Bomberos, además de personal sanitario, que no han podido salvar a la víctima.\nEl accidente ha obligado a cerrar al tráfico los carriles izquierdo y central de la calzada, han informado desde el centro de control, desde donde han añadido que se están produciendo retenciones de alrededor de un kilómetro y medio.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Illa reivindica el autogobierno en su mensaje de Navidad y tiende la mano para \"acordar aquello que sea bueno\" para Cataluña",
+   "enlace": "https://www.20minutos.es/cataluna/illa-reivindica-autogobierno-su-mensaje-navidad-tiende-mano-para-acordar-aquello-que-sea-bueno-para-cataluna_7077973_0.html",
+   "publicada": "2026-12-26T21:41+00:00",
+   "vista": "2026-12-26T22:44+00:00",
+   "resumen": "El president de Cataluña ha asegurado que la región está más cohesionada y ha \"recuperado la plena normalización política\".",
+   "texto": "El presidente de la Generalitat, Salvador Illa , ha reivindicado el autogobierno y ha llamado a reforzarlo, junto con la lengua y la convivencia, como aquello que es propio de Cataluña : \"Tenderemos la mano para acordar aquello que sea bueno para el país. Sin renunciar a nada de lo que somos. Con serenidad y con firmeza\". En su mensaje de Navidad este sábado de Sant Esteve desde la Generalitat, ha propuesto a la ciudadanía encarar el 2027 con confianza, determinación y esperanza, y ha hecho énfasis en que \"la prosperidad solo tiene sentido si es compartida, si llega a todo el mundo y a todas partes\". Cataluña hacia el futuro Illa ha asegurado asimismo que tiene plena confianza en Cataluña, una sociedad que ve plural pero con la fuerza de unos valores básicos compartidos y con la fuerza de una misma voluntad de ser y convivir: \"Hoy somos una Cataluña más cohesionada. Con esfuerzo y generosidad, hemos recuperado la plena normalización política, social e institucional\". Además, ha remarcado que este es un éxito de todos y que ahora es necesario \"poner la mirada y la energía del país en el futuro , no en el pasado\", y pide hacerlo con respeto y propuestas. Considera que el mundo vive un \"cambio de etapa\" geopolítico con consecuencias dolorosas como la guerra de Ucrania y la situación en Gaza, pero también un cambio de etapa climática, por lo que ha citado los episodios de incendios y lluvias que han impactado este año a Cataluña en lugares como l'Anoia, el Maresme (Barcelona), el Empordà (Girona), las Terres de l'Ebre (Tarragona) y Barcelona. También ve al mundo ante un cambio de etapa en lo tecnológico, con la irrupción de la IA, cambios que considera de gran alcance : \"Nos pueden generar inquietud y angustia. Es comprensible. Ahora bien, el futuro no está escrito. El futuro lo escribimos nosotros. Si actuamos con autoexigencia y con confianza nos daremos cuenta de las oportunidades que tenemos\". Ante este escenario ha defendido que el Govern seguirá anteponiendo la necesidad de compartir la prosperidad : \"Por eso ponemos la misma ambición en culminar la Sagrada Família que en proteger a las personas y sus derechos, como es el acceso a la vivienda\", y ha añadido a este compromiso la defensa de unas mejores escuela, sanidad, transporte público y seguridad. La despedida de Maragall Illa ha recordado al expresidente de la Generalitat y exalcalde de Barcelona Pasqual Maragall, cuya despedida, afirma, ha mostrado la solidez de las instituciones catalanas. Y ha citado sus palabras durante la inauguración de los Juegos Olímpicos de 1992: 'Nuestra ciudad representa a Cataluña, a toda España , al amplio mundo iberoamericano y muy especialmente a Europa, nuestra nueva gran patria'. \"Hoy seguimos plenamente comprometidos con esta primordial causa europea y humanista. Lo hemos demostrado cuando la Torre de Jesucristo de la Sagrada Família deslumbró al mundo durante la visita del papa León XIV para convertirse en un faro de esperanza. De esperanza, de fraternidad y de solidaridad\", ha resaltado. Illa ha afirmado que la celebración de la Navidad conecta con los valores del humanismo cristiano y con las \"mismas raíces de Catalunya\" y por eso, sostiene, es un momento para recordar la fortuna que supone compartir mesa con los seres queridos y reforzar los vínculos que nos unen. \"Cataluña por encima de todo su gente\" Illa también ha señalado que \"Catalunya es, por encima de todo, su gente\" , y ha querido recordar al conjunto de trabajadores y servidores públicos que estos días hacen posible la celebración de las fiestas: personal sanitario, Mossos d'Esquadra, Policías locales, cuerpos y fuerzas de seguridad, Bombers, Protecció Civil y todas las iniciativas solidarias en toda Cataluña. \"Somos un país próspero, un país que cuida de las personas más vulnerables en un momento de creciente deshumanización. Valorémoslo como es necesario\", ha dicho, y ha reivindicado que Cataluña es reconocida en el mundo por su calidad de vida, la capacidad de integrar y convivir y por su cultura y ciencia puntera.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Karanka asegura el futuro de De la Fuente en la selección española: \"No se va de aquí, ofrezcan lo que ofrezcan\"",
+   "enlace": "https://www.20minutos.es/deportes/futbol/aitor-karanka-asegura-futuro-luis-fuente-seleccion-espanola-no-se-va-aqui-ofrezcan-que-ofrezcan_7077977_0.html",
+   "publicada": "2026-12-26T22:14+00:00",
+   "vista": "2026-12-26T22:44+00:00",
+   "resumen": "En una reciente entrevista radiofónica, el Director Técnico de Desarrollo de la Roja repasó una multitud de temas, entre ellos Lamine Yamal o el Mundial 2030.",
+   "texto": "El Director Técnico de Desarrollo y de la Selección Española absoluta masculina en la Real Federación Española de Fútbol, Aitor Karanka , celebró con \"orgullo\" el 2026 que termina, mirando al futuro con la confianza en el trabajo de la RFEF y del seleccionador masculino, Luis de la Fuente . \"Cuando Rodri levanta la Copa del Mundo, orgullo de un país, de cómo se unió ese país, un ejemplo de equipo, de familia , y cómo se ganó ese Mundial. La gente te daba las gracias\", dijo este sábado en una entrevista con Tablero Deportivo de Radio Nacional de España , que recoge Europa Press . Karanka destacó el papel del seleccionador en un equipo sin grandes estrellas, con Lamine Yamal volviendo tras lesión en el Mundial del pasado verano. \"Se hablaba de que España iba al Mundial sin una estrella. Lamine no metió los goles pero hizo un torneo espectacular . Una vez más el equipo estuvo por encima de todo. No hay duda de lo que da Luis\", afirmó. El directivo de la Federación recordó la ambición de una selección que siempre mira hacia adelante. \"Es el mejor momento para seguir mejorando, seguir creciendo. Tener esa ambición sobre todo viendo lo que viene por delante \", confesó. Karanka, que destacó a Lamine pero no por encima del equipo, recordó la tensión de la final contra Argentina, los \"nervios\" del momento, pero valoró la \"personalidad y carácter de los jugadores españoles\" , como ya empiezan a mostrar desde la Sub-17. Además, el exfutbolista fue preguntado por las dudas sobre cuál será la sede del Mundial 2030 que organiza España junto a Portugal y Marruecos. \"Es la pregunta que me hago yo. Hay unos procesos que se requieren, sé lo que cuesta, esperemos que todo el trabajo tenga su fruto. La RFEF está haciendo todo lo posible por que se juegue aquí y es lo que tenemos que hacer\", afirmó. Además, el director técnico de la Federación no dio pie al debate sobre Luis de la Fuente, si podría el preparador riojano escuchar la llamada de grandes equipos del mundo. \"Luis no se va de aquí, ofrezcan lo que ofrezcan. Duermo muy tranquilo y el seleccionador también\" , afirmó, antes de hablar del presidente de la RFEF, Rafael Louzán, por las noticias de las últimas semanas. \" Le veo muy bien y muy contento , yo creo, de lo que se está viviendo aquí. Se llevan unos años de éxitos no solo deportivos y la verdad es que preparando el futuro. Con seis años de contrato con Luis, preparando categorías inferiores, el femenino. Estamos viviendo un momento espectacular y disfrutándolo\", zanjó.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Finlandia no descarta \"ningún escenario\" ante el incidente con el misil ruso",
+   "enlace": "https://www.20minutos.es/internacional/finlandia-no-descarta-ningun-escenario-ante-incidente-con-misil-ruso-derribado_7077976_0.html",
+   "publicada": "2026-12-26T21:59+00:00",
+   "vista": "2026-12-26T22:44+00:00",
+   "resumen": "El titular de Defensa de Finlandia apunta que hay \"un par de factores de los que aún no se ha informado\" que apuntan a que la entrada del proyectil en el espacio aéreo finlandés se debió a \"un acto involuntario\".",
+   "texto": "El ministro de Defensa de Finlandia , Antti Häkkänen, dijo este sábado que no se puede descartar ningún escenario respecto al incidente con el misil ruso que fue derribado el miércoles tras entrar en el espacio aéreo del país del noreste europeo. Según dijo a la agencia finlandesa STT, el comportamiento de Rusia es en general \"agresivo\" , y \"esto lleva a que no se pueda descartar ningún escenario\". De acuerdo con el titular de Defensa de Finlandia, hay \"un par de factores de los que aún no se ha informado\" que apuntan a que la entrada del proyectil en el espacio aéreo finlandés se debió a \"un acto involuntario\". Entre ellos figura, según Häkkänen, \"la advertencia de la torre de control de San Petersburgo\" recibida por Helsinki. El miércoles, un avión de la Fuerza Aérea de Finlandia derribó un misil de crucero sobre el lago Pyhäjärvi, en el centro del país nórdico. El arma rusa derribada era un misil de crucero Kh-101 como los que Rusia suele utilizar contra Ucrania. Inicialmente se atribuyó a un dron esa violación del espacio aéreo del miércoles. El viernes, el presidente finlandés, Alexander Stubb, dijo en una rueda de prensa que no hay motivos para pensar que se trate de un ataque intencionado contra Finlandia por parte de Rusia, pero advirtió de que \"el riesgo de una escalada no deliberada \" es real y pidió que Europa actúe de forma unida. A raíz de ese incidente, Stubb ha mantenido contactos con países aliados , entre ellos con el presidente estadounidense, Donald Trump, así como con el secretario general de la OTAN, Mark Rutte, y los máximos responsables de la Unión Europea (UE). Según la radiotelevisión pública finlandesa Yle, responsables de la frontera de Finlandia y Rusia se darán cita a principios de la próxima semana para discutir sobre cómo un misil ruso pudo acabar en el espacio aéreo finlandés. Este sábado, el Ministerio de Asuntos Exteriores finlandés convocó al embajador de Rusia en Helsinki, Pavel Maratovich Kuznetsov, para preguntarle sobre la última violación del espacio aéreo del país nórdico a cargo de un avión militar ruso en el golfo de Finlandia , que tuvo lugar este sábado. El viernes, día de Navidad, Kuznetsov fue convocado a su vez para responder por la incursión del misil del miércoles, una \" grave e inusual violación del espacio aéreo\", según los términos de la ministra de Asuntos Exteriores de Finlandia, Elina Valtonen.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "The Objective",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Desarticulada en Toledo una red de marihuana con 30 detenidos y tres en prisión",
+   "enlace": "https://theobjective.com/sociedad/suceso/2026-12-26/desarticulada-toledo-marihuana-detenidos/",
+   "publicada": "2026-12-26T22:11+00:00",
+   "vista": "2026-12-26T22:44+00:00",
+   "resumen": "La Guardia Civil, en el marco de la operación ‘Alcahuete Verde’, ha detenido a 19 personas y ha desarticulado una organización criminal dedicada al cultivo y […]",
+   "texto": "La Guardia Civil , en el marco de la operación ‘Alcahuete Verde’, ha detenido a 19 personas y ha desarticulado una organización criminal dedicada al cultivo y elaboración de marihuana en interiores y al tráfico de drogas en la provincia de Toledo, según informa Europa Press. Durante la operación, los agentes han realizado 13 registros domiciliarios , 12 en la localidad de Los Navalmorales y 1 en Alcaudete de la Jara. La investigación comenzó hace varios meses a raíz de indicios sobre la existencia de plantaciones ilegales de marihuana en el municipio de Alcaudete de la Jara (Toledo). Tras las investigaciones iniciales, los agentes han podido determinar que la base de operaciones de la organización criminal se encontraba en el municipio de Los Navalmorales (Toledo), donde se han localizado numerosas viviendas destinadas al cultivo y elaboración de marihuana. En los registros se han desmantelado 12 plantaciones de marihuana de alto rendimiento y toda la infraestructura necesaria para su funcionamiento, además de 2 puntos de venta de cogollos envasados al vacío, ha informado la Guardia Civil en un comunicado. #OperacionesGC | Detenidas 19 personas por pertenecer a una organización criminal dedicada al cultivo y tráfico de marihuana en #Toledo Se trata de la segunda fase de la operación ‘Alcahuete Verde’ que se ha saldado con un total de 30 La autoridad judicial ha decretado el… pic.twitter.com/hK8fYQ9cVQ — Guardia Civil (@guardiacivil) December 26, 2026 También se han localizado y aprehendido 3 armas largas de fuego, una pistola simulada, 2 carabinas, 4 armas blancas , una defensa de cuero y una vara tipo fusta. Además, se han intervenido más de 10.000 euros en efectivo, así como otra serie de herramientas, maquinaria y otros bienes precedentes de las actividades ilícitas investigadas. Como resultado, se ha procedido a la intervención de 6.279 plantas de marihuana en avanzado estado de floración y 739 gramos de cogollos de marihuana envasados al vacío. El valor de las infraestructuras desmanteladas se aproxima a los 500.000 euros . Una vez finalizadas las diligencias policiales, los detenidos fueron puestos a disposición judicial. La autoridad judicial ha decretado el ingreso en prisión provisional y sin fianza de 3 de los principales integrantes de la organización criminal. La Guardia Civil incauta 16,5 kilos de pirotecnia ilegal en bazares de Vigo THE OBJECTIVE Con la finalización de esta segunda fase se ha dado por concluida la operación ‘Alcahuete Verde’, que deja 19 registros domiciliarios , 30 personas detenidas, 3 de las cuales han ingresado en prisión, 18 plantaciones de marihuana de alto rendimiento y sus correspondientes infraestructuras desmanteladas, 8.909 plantas de marihuana en avanzado estado de floración , más de 5 kilos de cogollos de marihuana envasados al vacío y 2 puntos de venta de cogollos desmantelado. Asimismo, se han intervenido 13.265 euros en efectivo, diversas armas de fuego, estando algunas sustraídas, una pistola simulada, armas blancas, numerosas joyas, una motocicleta sustraída, un corzo vivo y otros efectos relacionados con las actividades delictivas . La Guardia Civil irrumpe en Medio Ambiente para pedir expedientes al Gobierno de Chivite THE OBJECTIVE En el marco de la investigación se han esclarecido un total de 45 delitos. Uno de pertenencia a organización criminal, 2 delitos de tráfico de drogas, uno de tenencia ilícita de armas, 18 de cultivo y elaboración de drogas, 19 de defraudación de fluido eléctrico , 3 de robo con fuerza en las cosas y un delito de usurpación de bien inmueble sin autorización.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "SIC Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Champanhe, fogo de artifício e muito frio: é assim que 2027 pode chegar a Portugal",
+   "enlace": "https://sicnoticias.pt/meteorologia/2026-12-26-vai-celebrar-a-passagem-de-ano-na-rua--prepare-o-casaco-frio-e-chuva-podem-marcar-a-chegada-de-2027-7fd06fdc",
+   "publicada": "2026-12-26T22:05+00:00",
+   "vista": "2026-12-26T22:44+00:00",
+   "resumen": "A s temperaturas irão descer nos últimos dois dias do ano em Portugal continental, com possibilidade de chuva fraca, especialmente nas regiões Norte e Centro. O estado do tempo será influenciado por um anticiclone nos Açores e perturbações frontais na Península Ibérica.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: HTTP Forbidden for url: https://sicnoticias.pt/meteorologia/2026-12-26-vai-celebrar-a-passagem-de-ano-na-rua--prepare-o-casaco-frio-"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Uma joia portuguesa no coração do Rio: a biblioteca que conquistou a América Latina",
+   "enlace": "https://cnnportugal.iol.pt/real-gabinete-portugues/biblioteca-rio-de-janeiro/uma-joia-portuguesa-no-coracao-do-rio-a-biblioteca-que-conquistou-a-america-latina/20261226/6b303b020cf2c0fc744bb1bc",
+   "publicada": "2026-12-26T22:09+00:00",
+   "vista": "2026-12-26T22:44+00:00",
+   "resumen": "Fundado por emigrantes portugueses no s&#xe9;culo XIX, o Real Gabinete Portugu&#xea;s de Leitura, no Rio de Janeiro, foi eleito a melhor biblioteca da Am&#xe9;rica Latina e a 14.&#xaa; melhor do mundo",
+   "texto": "Uma joia portuguesa no coração do Rio: a biblioteca que conquistou a América Latina\nFundado por emigrantes portugueses no século XIX, o Real Gabinete Português de Leitura, no Rio de Janeiro, foi eleito a melhor biblioteca da América Latina e a 14.ª melhor do mundo\nFundado por 43 emigrantes portugueses há quase 190 anos, o Real Gabinete Português de Leitura foi eleito a melhor biblioteca da América Latina e a 14.ª melhor do mundo. A CNN Portugal entrou neste espaço histórico, onde estão guardadas obras raras de Camilo Castelo Branco e a primeira edição de «Os Lusíadas», e descobriu um pedaço de Portugal em pleno Rio de Janeiro\nNo coração do Rio de Janeiro, entre as ruas movimentadas da cidade brasileira, há um lugar onde Portugal está presente em cada detalhe. O Real Gabinete Português de Leitura é muito mais do que uma biblioteca: é um símbolo da história e da cultura portuguesa além-fronteiras. Um espaço que acaba de conquistar um importante reconhecimento internacional, ao ser eleito a melhor biblioteca da América Latina e a 14.ª melhor do mundo. A distinção foi atribuída pela agência alemã Worth a Journey, no ranking The World’s 100 Best Libraries 2026. Um reconhecimento que volta a colocar este edifício no mapa das grandes referências culturais mundiais. Em 2024, já tinha sido eleito a quarta biblioteca mais bonita do mundo. «O Real Gabinete Português, eu diria que é a joia da rainha que foi oferecida pelos portugueses ao Brasil», explica Francisco Gomes da Costa, presidente da instituição, à CNN Portugal.\nA primeira pedra foi lançada por D. Pedro, a 10 de junho de 1880, e a inauguração aconteceu em 1887, pela mão da princesa Isabel. Mas a história começa muito antes: em 1837, quando 43 emigrantes portugueses decidiram criar um espaço dedicado à preservação e divulgação da língua e da cultura portuguesas no Brasil.\nA arquitetura neomanuelina, a monumental claraboia e os detalhes artísticos que percorrem o salão de leitura ajudam a explicar o fascínio de quem atravessa as portas do edifício. Mas a verdadeira riqueza está também nas estantes. São quase 400 mil livros, num dos mais importantes acervos de língua portuguesa fora de Portugal, que reúne obras fundamentais para a história e a literatura dos dois países. Entre os exemplares mais preciosos está a primeira edição de «Os Lusíadas», publicada em 1572, e o manuscrito original de «Amor de Perdição», de Camilo Castelo Branco.\nO património não se fica pelos autores portugueses. A biblioteca guarda também manuscritos originais da peça «Tu, só tu, puro amor», de Machado de Assis, datada de 1880, além de uma importante coleção de publicações periódicas, sobretudo do século XIX.\nDesde 1900 que o Real Gabinete está aberto ao público. Atualmente, recebe uma média de 1500 visitantes por dia, num fenómeno que tem sido impulsionado também pelas redes sociais. Brasileiros e estrangeiros procuram o espaço para conhecer a arquitetura, descobrir a história e, muitas vezes, encontrar um pouco das suas próprias raízes. Foi o caso de José Bravo, turista português que aproveitou uma viagem à Cidade Maravilhosa para conhecer o edifício. «Serei sempre suspeito, porque sou português. Uma obra destas é indescritível. É absolutamente fantástica e de uma beleza única. Com obras de valor incalculável», afirma.\nÉ Francisco Gomes da Costa quem nos conduz pelas estantes e corredores deste espaço. Natural da Póvoa de Varzim, chegou ao Brasil com apenas 17 anos. Hoje, como presidente da instituição, assume o orgulho de preservar uma herança que pertence aos dois lados do Atlântico. «É uma instituição que nos orgulha muito como portugueses e, ao mesmo tempo, ficamos felizes por poder oferecer aos brasileiros a possibilidade de conhecerem toda a cultura ou tomarem conhecimento do que se faz em Portugal em termos culturais», conta.\nPreservar quase 400 mil livros exige, no entanto, um trabalho que vai muito além da conservação das condições do edifício. Há uma equipa dedicada a recuperar páginas, proteger documentos e prolongar a vida de obras que atravessaram séculos. A CNN Portugal teve acesso à zona de restauro, onde o trabalho minucioso dos técnicos procura travar os efeitos da passagem do tempo. E o fascínio não é exclusivo dos portugueses. Flávia Rocha, turista vinda do Nordeste brasileiro, descreve a visita como um sonho, sobretudo pela ligação à literatura. «É um sonho estar aqui, principalmente para quem é leitora. Ver Machado de Assis a ser homenageado aqui e saber que ele escrevia e lia aqui é muito emocionante.»\nTambém Elisa Ledra, de Santa Catarina, regressou ao Real Gabinete Português pela segunda vez. Desta vez, fez questão de trazer companhia. «Acho tudo muito interessante, tanto que vim trazer dois amigos que ainda não conheciam.»\nQuase dois séculos depois da sua fundação, o Real Gabinete Português de Leitura continua a cumprir a missão dos 43 emigrantes que lhe deram origem: preservar e partilhar a cultura portuguesa no Brasil. Um espaço onde a história de Portugal permanece viva, agora reconhecido entre as melhores bibliotecas do mundo, e que continua a aproximar os dois países através dos livros.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "O maior roubo de arte da história aconteceu em 81 minutos. O caso continua por resolver",
+   "enlace": "https://cnnportugal.iol.pt/roubo-de-arte/maior-roubo-de-arte-da-historia/o-maior-roubo-de-arte-da-historia-aconteceu-em-81-minutos-o-caso-continua-por-resolver/20261226/6b15a91e0cf294b9345ecfd4",
+   "publicada": "2026-12-26T22:00+00:00",
+   "vista": "2026-12-26T22:44+00:00",
+   "resumen": "Roubaram 13 obras de arte avaliadas em mil milh&#xf5;es de d&#xf3;lares em menos de hora e meia. Mais de 36 anos depois, ningu&#xe9;m sabe onde param",
+   "texto": "Roubaram 13 obras de arte avaliadas em mil milhões de dólares em menos de hora e meia. Mais de 36 anos depois, ninguém sabe onde param\nNo interior do histórico Museu Isabella Stewart Gardner, em Boston, nos Estados Unidos, obras-primas de Ticiano, Rembrandt e John Singer Sargent recebem diariamente centenas de visitantes. Mas algumas paredes das galerias mais intimistas apresentam um aspeto perturbadoramente diferente. Molduras douradas e ornamentadas permanecem vazias, numa discreta lembrança, segundo o museu, de que a procura pelas 13 obras de valor incalculável — desaparecidas naquele que é considerado o maior roubo de arte por resolver do mundo — não terminará enquanto todas as peças não forem devolvidas.\n\"É um sinal de esperança. Acreditamos que as obras voltarão a estar ali\", afirma Anthony Amore, especialista em roubos de arte e, há 21 anos, diretor de segurança e principal investigador do Museu Isabella Stewart Gardner. \"É um lembrete de que este é o único lugar adequado para estas obras roubadas.\"\nA coleção roubada está atualmente avaliada em quase mil milhões de dólares (cerca de 860 milhões de euros), segundo Geoffrey Kelly, antigo investigador do FBI, que passou 22 anos a liderar os esforços da agência para resolver aquele que o organismo classificou como o maior crime contra o património alguma vez cometido num único assalto nos Estados Unidos.\nEm mais de 36 anos, as obras de arte nunca foram recuperadas e ninguém foi acusado pelo crime. Ainda assim, o caso continua a ser um dos mais extraordinários mistérios por resolver, permanece bem presente na memória coletiva e constitui um exemplo perturbador que continua a influenciar as investigações atuais, numa altura em que outros roubos de arte violentos têm feito manchetes em toda a Europa.\n\"O mundo adora roubos de arte, como se pode ver pelo que tem acontecido recentemente nas notícias, com o assalto ao Louvre e todos estes roubos recentes em museus que ocorreram por toda a Europa. As pessoas adoram este tipo de histórias\", diz Kelly, autor de um livro sobre a investigação ao roubo do Museu Gardner, intitulado \"Thirteen Perfect Fugitives\".\nUm assalto durante o fim de semana do Dia de São Patrício\nNa noite de 17 de março de 1990, Boston estava mergulhada nas celebrações do Dia de São Patrício e os efetivos policiais estavam dispersos por toda a cidade, segundo Kelly.\nPouco antes da 01:30 de 18 de março, dois homens vestidos com uniformes do Departamento de Polícia de Boston chegaram à entrada reservada aos funcionários do museu e tocaram à campainha noturna, conta Kelly. Os homens disseram ao vigilante que estavam a responder a uma chamada devido a uma ocorrência. No interior, Richard \"Rick\" Abath enfrentou uma decisão que viria a tornar-se um dos momentos mais escrutinados da história deste célebre roubo de arte. Contra as regras do museu, Abath destrancou a porta e deixou-os entrar.\n\"Estavam ali, com os chapéus, os casacos e os distintivos, e pareciam polícias. Carreguei no botão para os deixar entrar no museu\", descreveu Abath à CNN numa entrevista exclusiva em 2013.\nJá no interior, os homens disseram ao vigilante para chamar o colega e pedir-lhe que se juntasse a eles. Quando o segundo funcionário chegou, os supostos agentes informaram os dois homens de que estavam detidos. Foram algemados, amarrados com fita adesiva e imobilizados na cave do museu.\n\"Depois de me algemar, algemou o meu colega e, com grande dramatismo, disse: 'Senhores, isto é um assalto'\", recordou Abath.\nLonge de serem agentes da polícia, os homens eram criminosos.\nPercorreram o corredor até à Sala Holandesa do museu, onde roubaram seis obras, incluindo três pinturas de Rembrandt e uma de Vermeer.\nUm dos assaltantes ficou na Sala Holandesa e retirou cuidadosamente algumas pinturas das respetivas montagens e molduras, embora dois dos Rembrandts tenham sido simplesmente cortados das telas.\nO outro saiu da sala e percorreu o corredor até à Sala Italiana Antiga, passando depois pela Sala Rafael. Regressou várias vezes, passando por obras de arte famosas, incluindo dois quadros de Rafael — \"é um dos grandes mistérios deste roubo\", indica Amore.\nChegou à Galeria Curta, onde roubou cinco desenhos de Degas e um remate decorativo do topo de uma bandeira do Primeiro Regimento de Napoleão.\nUma pintura a óleo de Édouard Manet foi retirada da Sala Azul, no primeiro piso.\nSem pressa, os assaltantes roubaram 13 obras de arte insubstituíveis em 81 minutos.\nNos quase 34 anos que se seguiram ao assalto, até à sua morte, em 2024, Abath, que tinha 23 anos na altura, nunca foi acusado de qualquer crime e manteve sempre que não esteve envolvido, apesar de ter sido interrogado pelas autoridades em várias ocasiões.\nO advogado que o representou durante muitos anos afirma que, apesar das regras do museu, Abath abriu a porta porque pensou que estava a receber ordens de agentes da polícia.\n\"Se, por um lado, tenho as regras do museu e, por outro, tenho um polícia de Boston aparentemente a olhar para mim através do vidro da porta e a dizer-me para abrir, a escolha parece-me muito simples\", defende George Gormley, que representou Abath em várias audições perante grandes júris ao longo dos anos.\nSegundo Gormley, as acusações acompanharam Abath durante toda a vida.\n\"Nunca se recupera totalmente a reputação. Era um bom homem, que tentava levar uma vida dentro da lei, mas que acabou, de certa forma, condicionado por tudo isto\", lamenta.\nIndependentemente de quem esteve por detrás do roubo, ninguém foi preso pelo crime.\nNão foi um assalto de Hollywood\nNos grandes êxitos cinematográficos, os roubos de arte são levados a cabo por organizações criminosas sofisticadas, como no clássico da Warner Bros. \"The Maltese Falcon\", ou por ladrões de arte cavalheirescos como Thomas Crown, um multimilionário que rouba pinturas de valor incalculável pelo prazer da aventura, e não pelo dinheiro. Mas, segundo Kelly, os responsáveis pelo assalto ao Museu Gardner eram simplesmente criminosos locais, conhecidos das autoridades.\n\"Faziam parte do grupo de um homem chamado Carmello Merlino, que dirigia uma operação de tráfico de droga na zona de Dorchester, em Boston. Eram criminosos locais ligados ao mundo do crime organizado\", aponta Kelly.\nEm fevereiro de 1999, o FBI deteve Merlino e três dos seus associados numa complexa operação policial encoberta, que envolveu um informador infiltrado no grupo de Merlino, de acordo com documentos judiciais. A operação tinha como alvo um assalto planeado a um depósito de veículos blindados em Easton, no Massachusetts, avaliado em 50 milhões de dólares (cerca de 43 milhões de euros).\nMartin Leppo, um conceituado advogado de defesa do Massachusetts, representou Merlino e os seus associados. Aos realizadores da série documental \"This Is a Robbery: The World’s Biggest Art Heist\", contou que os agentes federais utilizaram a operação como forma de pressão para encerrar o caso Gardner e recuperar as obras roubadas.\n\"Fizeram tudo para conseguir uma detenção. Prepararam aquela operação e, depois de os deterem, disseram-lhes: 'Entreguem as pinturas e podem sair em liberdade'\", disse Leppo.\nMerlino morreu em 2005, segundo os registos do Departamento Federal de Prisões, e Leppo morreu em 2024.\nKelly acredita que os responsáveis pelo roubo poderão ter levado as pinturas para as utilizar como moeda de troca.\nEmbora os filmes possam evocar a imagem de um oligarca rico, sentado numa galeria secreta, a beber conhaque e rodeado de obras de arte roubadas de valor incalculável, Kelly afirma que a investigação ao Museu Gardner — tal como muitas outras em que participou enquanto membro fundador da Equipa de Crimes contra a Arte do FBI — não corresponde a esse cenário.\nNão existe um verdadeiro mercado para a venda de pinturas famosas roubadas, explica Kelly. Mas, na Boston daquela época, as obras eram utilizadas como moeda de troca por criminosos que procuravam uma espécie de salvo-conduto para escapar à prisão.\n\"Penso que essa era a intenção neste caso. Iam guardá-las durante algum tempo e talvez utilizá-las como forma de pressão caso fossem detidos por outros crimes no futuro\", entende Kelly.\nAmore partilha esta opinião e salienta que as obras-primas roubadas raramente encontram compradores legítimos.\n\"Ninguém compra estas obras. Acabam escondidas, à espera de uma utilização futura que não está definida. Isso pode servir para muitas coisas, incluindo funcionar como uma espécie de salvo-conduto para escapar à prisão ou como garantia numa transação ilícita\", argumenta.\nEm 2013, o FBI afirmou estar confiante de que conhecia a identidade dos assaltantes, que tinham ligações ao crime organizado local. Segundo a agência, as obras foram transportadas para Connecticut e, posteriormente, os assaltantes tentaram vendê-las em Filadélfia, antes de se perder o rasto.\nKelly considera que o facto de o FBI e as autoridades locais não terem conseguido efetuar detenções nem recuperar as peças, apesar de acreditarem que sabiam quem tinha cometido o crime, se deve à excessiva atenção mediática e pública em torno do caso.\n\"Três, provavelmente quatro pessoas envolvidas no assalto foram assassinadas no espaço de um ano e meio após o roubo\", alega Kelly. \"Penso que isso acaba por ter um efeito intimidatório sobre qualquer pessoa que pudesse estar a pensar avançar com informações.\"\nEm 2015, Peter Kowenhoven, agente especial adjunto responsável pelo gabinete do FBI em Boston, afirmou à Associated Press que os assaltantes estavam mortos, mas recusou revelar as suas identidades.\nO caso mais difícil de resolver\nKelly foi destacado para a investigação ao roubo do Museu Gardner 12 anos depois do crime e sete anos depois de ter expirado o prazo de prescrição, ou seja, o período durante o qual alguém poderia ser acusado pelo assalto.\n\"Deixa de haver alguma coisa com que possamos pressionar alguém e tudo se torna muito mais difícil\", sublinha, acrescentando que o caso já estava praticamente arquivado.\nA missão de Kelly era recuperar as obras de arte de valor incalculável.\nNa maioria dos roubos de arte, as obras são normalmente recuperadas pouco tempo depois do crime, esclarece Kelly. Por outro lado, acrescenta, por vezes as peças só voltam a aparecer muitos anos mais tarde.\n\"Se não conseguirmos recuperar as obras durante esse período limitado, imediatamente após o assalto, então a situação passa a prolongar-se por gerações. A recuperação pode acontecer porque alguém morre, alguém é preso, uma família revê os pertences do avô depois da sua morte e encontra alguma coisa no sótão, ou abre um cofre bancário\", explica.\nKelly acredita que as 13 obras continuam algures no mundo e que, um dia, serão recuperadas.\n\"Há tantos exemplos de obras de arte que foram recuperadas décadas, ou até séculos, depois de terem sido roubadas\", lembra.\nComo exemplo, Kelly aponta uma pintura original de Leonardo da Vinci, intitulada \"Salvator Mundi\", que desapareceu depois de um leilão, em 1763, mas foi recuperada 242 anos mais tarde pelos negociantes de arte norte-americanos Robert Simon e Alexander Parish.\nHistórias como esta dão esperança a Kelly de que as obras do Museu Gardner também venham a ser encontradas.\n\"Foram roubadas 13 peças e sou o primeiro a admitir que há algumas das obras do assalto ao Gardner sobre as quais nunca ouvi ninguém dizer que as tenha visto... Embora tenhamos recebido informações muito credíveis sobre avistamentos de 'Cristo na Tempestade no Mar da Galileia', a paisagem marítima de Rembrandt\", observa Kelly.\nO responsável pela segurança e pelas investigações do Museu Gardner partilha a mesma posição.\n\"Muitas vezes, o público e os meios de comunicação social partem do princípio de que, por não terem ouvido falar de nada, nada está a acontecer. A realidade é bastante diferente\", afirma Amore. \"Não acredito que seja um caso impossível de resolver. Nesta fase, trata-se de descobrir onde estão as obras de arte.\"\nA dificuldade de recuperar joias roubadas\nUma vez que as obras-primas mais conhecidas são, em geral, impossíveis de vender no mercado legal, os especialistas acreditam que os assaltantes do Museu Gardner, na época, terão sido obrigados a esconder as pinturas intactas, tratando-as como uma moeda paralela ou como uma forma de pressão para o futuro. Amore considera que os roubos de arte mais recentes e mediáticos são ainda mais preocupantes, uma vez que representam uma mudança em relação a este padrão.\n\"O roubo do Gardner envolveu um estratagema e os assaltantes tiveram tempo para agir. Os outros foram brutais e rápidos\", aponta Amore.\nNa Europa, \"a grande maioria tem sido constituída por crimes rápidos, em que os assaltantes entram, destroem e levam o que conseguem\", destaca.\nKelly considera \"preocupante\" o aumento dos roubos de joias com elevado significado cultural, incluindo o assalto de 2025 ao mundialmente famoso Museu do Louvre, em Paris. Os assaltantes utilizaram uma rebarbadora e uma ferramenta elétrica portátil de corte e desbaste para partir uma janela, entraram numa das salas mais ornamentadas do museu e partiram duas vitrinas, levando nove peças de joalharia da época napoleónica. Entre elas estavam tiaras, colares e brincos adornados com safiras, esmeraldas e diamantes, usados pelas rainhas francesas do século XIX. Os procuradores afirmaram que os assaltantes demoraram quatro minutos a entrar e a sair com o saque.\n\"No caso do Louvre, foram, naturalmente, roubar joias porque, embora não se possa pegar num Rembrandt, cortá-lo em 100 pedaços e vender cada um deles, é possível pegar numa joia de um milhão de dólares, desmontá-la, voltar a lapidar as pedras preciosas e derreter as armações. Naturalmente, para além do valor monetário, estas peças têm um significado e uma importância cultural\", indica Kelly.\nSegundo Kelly, esta é a forma como os criminosos conseguem transformar joias roubadas em dinheiro, algo que não conseguem fazer com pinturas ou esculturas famosas.\nA tentação de roubar joias em vez de pinturas é reforçada por uma desvantagem evidente para os assaltantes, pelo menos nos Estados Unidos.\n\"A legislação sobre bens roubados determina que nunca se pode ter um título de propriedade legítimo sobre um bem roubado\", explica Kelly. \"A vítima terá sempre mais direitos sobre esse objeto do que qualquer comprador terceiro, mesmo que tenha agido de boa-fé. É por isso que o FBI continua a investigar este caso.\"\nCom poucas exceções, não existe um limite temporal para o direito do verdadeiro proprietário de reclamar uma obra de arte roubada. De acordo com Kelly, a investigação do FBI já não tem como objetivo levar os responsáveis a julgamento, mas sim devolver as obras ao Museu Gardner.\nA esperança mantém-se\nQuanto às obras de arte de valor incalculável desaparecidas no assalto ao Museu Gardner, os dois especialistas ouvidos pela CNN concordam que as obras-primas acabarão por ser recuperadas.\n\"As obras de arte de elevado valor e facilmente reconhecíveis têm uma maior probabilidade de recuperação do que as menos conhecidas. Há razões para acreditar que todas estas peças acabarão por regressar aos seus legítimos proprietários. Mas pode ser um processo demorado\", antecipa Amore.\n\"Os investigadores e os museus nunca devem desistir das suas obras-primas\", defende.\nQuanto aos assaltos na Europa, as polícias francesa e italiana são, para Amore, \"excelentes na investigação de roubos de arte\" e acredita que acabarão por recuperar grande parte das peças roubadas.\nDepois de recordar como outras obras de arte foram devolvidas centenas de anos mais tarde, como aconteceu com o \"Salvator Mundi\", de Leonardo da Vinci, Kelly resume a sua convicção de outra forma.\n\"Estão algures por aí. Tenho a certeza de que não foram destruídas\", afirma.\nO valor de algumas das obras com maior importância cultural do mundo nem sempre se reflete no seu preço de mercado, observa Kelly, que passou mais de duas décadas à procura das obras-primas do Museu Gardner. Ainda assim, estas continuam a ser fundamentais para a humanidade.\n\"Fazem parte da nossa história comum... São aquilo que somos. Definem-nos e são muito importantes.\"",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Esperada ação militar em Cuba \"não é nada de novo na história dos EUA\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/esperada-acao-militar-em-cuba-nao-e-nada-de-novo-na-historia-dos-eua/6b3036240cf22114c912c685",
+   "publicada": "2026-12-26T21:57+00:00",
+   "vista": "2026-12-26T22:44+00:00",
+   "resumen": "&lt;p&gt;Rui Henrique Santos, comentador de Internacional da CNN Portugal, criticou a aus&#xea;ncia de declara&#xe7;&#xf5;es dos l&#xed;deres europeus em rela&#xe7;&#xe3;o &#xe0; potencial a&#xe7;&#xe3;o dos EUA em Cuba.&lt;/p&gt;",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"Os EUA invocaram o derrube de uma aeronave que se dirigia para Cuba em 1996 para agora acusarem Raúl Castro do alto dos seus 95 anos\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/os-eua-invocaram-o-derrube-de-uma-aeronave-que-se-dirigia-para-cuba-em-1996-para-agora-acusarem-raul-castro-do-alto-dos-seus-95-anos/6b3035d70cf294b9345ef3cb",
+   "publicada": "2026-12-26T21:53+00:00",
+   "vista": "2026-12-26T22:44+00:00",
+   "resumen": "&lt;p&gt;Jos&#xe9; Azeredo Lopes, comentador de Internacional da CNN Portugal, afirma que &quot;todos os sinais apontam&quot; para que os EUA venham a realizar uma a&#xe7;&#xe3;o militar em Cuba, ficando por saber qual o alcance e dimens&#xe3;o da mesma.&lt;/p&gt;",
+   "texto": "\"Os EUA invocaram o derrube de uma aeronave que se dirigia para Cuba em 1996 para agora acusarem Raúl Castro do alto dos seus 95 anos\"\n\t                Há 43 min\n\t            \nJosé Azeredo Lopes, comentador de Internacional da CNN Portugal, afirma que \"todos os sinais apontam\" para que os EUA venham a realizar uma ação militar em Cuba, ficando por saber qual o alcance e dimensão da mesma.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Mais frio e possibilidade de chuva na passagem de ano. Temperaturas podem chegar aos zero graus no interior",
+   "enlace": "https://cnnportugal.iol.pt/temperaturas-descem/previsao-meteorologica/mais-frio-e-possibilidade-de-chuva-na-passagem-de-ano-temperaturas-podem-chegar-aos-zero-graus-no-interior/20261226/6b3036ca0cf2c0fc744bb1ba",
+   "publicada": "2026-12-26T21:51+00:00",
+   "vista": "2026-12-26T22:44+00:00",
+   "resumen": "O IPMA prev&#xea; uma descida mais significativa das temperaturas nos dias 30 e 31 de dezembro e possibilidade de chuva fraca, sobretudo nas regi&#xf5;es Norte e Centro",
+   "texto": "O IPMA prevê uma descida mais significativa das temperaturas nos dias 30 e 31 de dezembro e possibilidade de chuva fraca, sobretudo nas regiões Norte e Centro\nAs temperaturas deverão descer nos últimos dois dias do ano em Portugal continental, estando também prevista a possibilidade de chuva fraca, sobretudo nas regiões Norte e Centro, informou o Instituto Português do Mar e da Atmosfera (IPMA).\nEm comunicado sobre a previsão meteorológica para a semana de fim de ano, entre 28 de dezembro e 01 de janeiro, o IPMA adiantou que o estado do tempo será condicionado por um anticiclone localizado na região dos Açores, permitindo a aproximação e passagem de perturbações frontais pelo norte da Península Ibérica.\n\"O céu irá apresentar períodos de muito nublado, com formação de neblina ou nevoeiro matinal em alguns locais. A partir de dia 30, o céu tornar-se-á muito nublado, em especial nas regiões Norte e Centro, com possibilidade de ocorrência de precipitação fraca\", referiu a nota.\nO vento será em geral fraco de leste, passando a soprar de oeste, fraco a moderado, a partir de quarta-feira, podendo ser por vezes forte na faixa costeira ocidental e nas terras altas na quinta-feira, último dia do ano.\nDe acordo com o IPMA, a temperatura não deverá sofrer grandes alterações nos próximos dias, estando prevista uma descida mais significativa nos dias 30 e 31 de dezembro.\n\"Os valores da temperatura mínima deverão variar entre 5 e 10°C (graus Celsius) no litoral e entre 0 e 5°C nas regiões do interior. A temperatura máxima deverá oscilar entre 15 e 20°C no litoral e entre 5 e 10°C no interior\", indicou.\nRelativamente à agitação marítima, estão previstas ondas de noroeste com dois a três metros, diminuindo para 1,5 a dois metros e voltando a aumentar para 2,5 a 3,5 metros no último dia do ano, em especial a norte do Cabo Raso.\nO IPMA ressalvou, contudo, que ainda existe alguma incerteza relativamente às condições meteorológicas na noite de passagem de ano.\n\"Dada a distância temporal para a noite de passagem de ano, esta previsão tem alguma incerteza associada, aconselhando-se, por isso, o acompanhamento da previsão\", salientou.\nO instituto deverá atualizar a previsão meteorológica para a semana de fim de ano até às 19:00 de domingo.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Esta biblioteca contempla o maior número de autores portugueses fora de Portugal e é uma das mais belas do mundo",
+   "enlace": "https://cnnportugal.iol.pt/videos/esta-biblioteca-contempla-o-maior-numero-de-autores-portugueses-fora-de-portugal-e-e-uma-das-mais-belas-do-mundo/6b2fe8160cf2c0fc744bb169",
+   "publicada": "2026-12-26T20:36+00:00",
+   "vista": "2026-12-26T22:44+00:00",
+   "resumen": "&lt;p&gt;O Real Gabinete Portugu&#xea;s no Rio de Janeiro &#xe9; a biblioteca com mais livros de autores portugueses fora do Portugal. Foi agora considerada a melhor da Am&#xe9;rica Latina e &#xe9; descrita como uma das mais belas do mundo. Entre o acervo est&#xe1; um manuscrito de Camilo Castelo Branco e a primeira edi&#xe7;&#xe3;o dos Lus&#xed;adas, de Cam&#xf5;es. &lt;/p&gt;&lt;p&gt;&lt;/p&gt;",
+   "texto": "Esta biblioteca contempla o maior número de autores portugueses fora de Portugal e é uma das mais belas do mundo\nNasceu em Lisboa, em 1992, mas não esconde as fortes ligações ao Alentejo, mais concretamente a Nisa. Sonhou trabalhar no entretenimento, mas foi no jornalismo que ganhou a verdadeira paixão em comunicar com o outro. \nFormou-se em Ciências da Comunicação, pela Universidade Autónoma de Lisboa, onde também fez uma pós-graduação em Jornalismo e Multiplataforma. Começou a trajetória nas rádios locais, passou pela imprensa e entrou na televisão pela CMTV. \nEstá na TVI desde setembro de 2020. Passou pelo espaço criminal dos programas da manhã e está agora da editoria Sociedade.\n\t                Há 2h e 4min\n\t            \nO Real Gabinete Português no Rio de Janeiro é a biblioteca com mais livros de autores portugueses fora do Portugal. Foi agora considerada a melhor da América Latina e é descrita como uma das mais belas do mundo. Entre o acervo está um manuscrito de Camilo Castelo Branco e a primeira edição dos Lusíadas, de Camões.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "O gesto de Rúben Dias para com Donnarumma que já se tornou viral",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3105252/o-gesto-de-ruben-dias-para-com-donnarumma-que-ja-se-tornou-viral#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-26T22:32+00:00",
+   "vista": "2026-12-26T22:44+00:00",
+   "resumen": "",
+   "texto": "O Manchester City venceu este sábado o Newcastle, por 2-1, em St. James\" Park, em jogo da 17.ª jornada da Premier League e colocou pressão sobre o líder Arsenal. Erling Haaland inaugurou o marcador aos 17 minutos, na sequência de uma assistência do croata Josko Gvardiol, mas o que viria depois acabaria por ser um dos lances que marcou o encontro. Donnarrumma, criticado por algumas exibições recentes na baliza do Manchester City, voltou a errar e colocou a bola nas mãos de Murphy que repôs a igualdade. Imediatamente após o erro do italiano, o capitão Rúben Dias correu para junto do companheiro de equipa para lhe dar um abraço, num gesto que já se tornou viral. Confira o vídeo. Outra vez arroz. Erro monumental de Donnarumma vale golaço de Murphy Guarda-redes italiano do Manchester City voltou a meter as mãos pelos pés e deu razão às críticas que lhe têm sido feitas pelas recentes exibições na baliza dos citizens. Jogador do Newcastle agradeceu a prenda. Notícias ao Minuto | 22:31 - 26/12/2026",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Outra vez arroz. Erro monumental de Donnarumma vale golaço de Murphy",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3105248/outra-vez-arroz-erro-monumental-de-donnarumma-vale-golaco-de-murphy#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-26T22:31+00:00",
+   "vista": "2026-12-26T22:44+00:00",
+   "resumen": "",
+   "texto": "O Manchester City saiu vitorioso da visita deste sábado ao terreno do Newcastle (2-1), num encontro da 17.ª jornada da Premier League, e ficou, à condição, a três pontos do Arsenal. A partida ficou marcada por um erro crasso do italiano Donnarumma no lance que valeu o golo do empate aos magpies. Depois de segurar uma bola na sequência de pontapé um livre, o guarda-redes italiano preparava-se para lançar o ataque... mas houve uma trabalhada à mistura. É que a bola atirada à mão por Donnarumma acabou direitinha nos pés de Jacob Murphy. Em tempos de Natal, o extremo do Newcastle não desperdiçou esta oferta e, de fora da área, aplicou um chapéu perfeito de trivela ao guarda-redes, restabelecendo o empate na partida. Confira o vídeo. Man. City arruma com trapalhada de Donnarumma e pressiona Arsenal Na visita deste sábado ao terreno do Newcastle, o Manchester City teve de dar a volta a (mais) um erro do italiano Gianlugi Donnarumma para regressar ao segundo lugar da tabela. Rodrigo Querido | 21:59 - 26/12/2026",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Polónia denuncia violação do seu espaço aéreo por drone russo",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3105251/polonia-denuncia-violacao-do-seu-espaco-aereo-por-drone-russo#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-26T22:24+00:00",
+   "vista": "2026-12-26T22:44+00:00",
+   "resumen": "",
+   "texto": "A Polónia denunciou hoje a violação do seu espaço aéreo durante dois minutos e meio por um drone provavelmente russo que terá sido desviado da rota após interferência do Exército ucraniano, segundo o Ministério da Defesa. \"Foi encontrado um drone, provavelmente russo, 13 quilómetros a sul de Hrubieszów\" , anunciou na rede social X o ministro da Defesa polaco, Władysław Kosiniak-Kamysz. O aparelho caiu numa zona onde decorrem operações do Exército e da polícia polaca, longe de edifícios, na localidade de Mietkie-Kolonia, tendo o seu voo sido aparentemente afetado por uma intervenção das forças ucranianas, acrescentou o ministro. O drone permaneceu no espaço aéreo polaco durante cerca de dois minutos e 30 segundos, percorrendo aproximadamente 20 quilómetros até cair, precisou Kosiniak-Kamysz, adiantando que os sistemas das Forças Armadas polacas acompanharam o aparelho desde o início. O Comando Operacional das Forças Armadas da Polónia indicou que a violação do espaço aéreo ocorreu às 18:24 (hora de Lisboa). \"De acordo com as primeiras conclusões, a entrada do objeto no espaço aéreo polaco deveu-se, muito provavelmente, à ação dos meios ucranianos\", afirmou aquele órgão militar, também numa publicação na rede social X. As autoridades locais disseram à agência francesa AFP que o aparelho terá sido neutralizado por sistemas de interceção eletrónica e, em consequência, desviado da sua trajetória. Caças polacos intercetaram também hoje um avião de reconhecimento russo Il-20 sobre águas internacionais do mar Báltico, a cerca de 140 quilómetros a norte de Leba. O aparelho voava sem um 'transponder' [dispositivo eletrónico que transmite automaticamente um sinal de rádio com dados de identificação] ativo nem plano de voo, mas não violou o espaço aéreo polaco. As ocorrências coincidem com novos ataques russos contra a Ucrânia, após a trégua de Natal alcançada com a mediação dos Estados Unidos, e com a violação, na sexta-feira, do espaço aéreo finlandês por uma aeronave militar russa. Na sequência desse incidente, o Ministério dos Negócios Estrangeiros da Finlândia convocou o embaixador russo em Helsínquia, Pavel Maratovich Kuznetsov, para pedir esclarecimentos sobre a entrada de um avião militar russo AN-124 no espaço aéreo do país nórdico, quando se dirigia para o enclave russo de Kaliningrado. Também na sexta-feira, o Presidente finlandês, Alexander Stubb, afirmou que um engenho voador abatido na quarta-feira, no centro do país, era \"muito provavelmente\" um míssil de cruzeiro russo com explosivos. Nesse dia, Stubb declarou, numa conferência de imprensa, que não havia \"razões para acreditar\" que o incidente tivesse sido um \"ato deliberado e dirigido contra a Finlândia, pelo menos até agora\". Leia Também: Estados Unidos ponderam construir navios de guerra na Turquia",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Olhão: EN398 reaberta à circulação após acidente que fez um ferido grave",
+   "enlace": "https://www.noticiasaominuto.com/pais/3105247/en398-em-olhao-ja-foi-reaberta-a-circulacao-apos-acidente-que-causou-um-ferido-grave#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-26T22:09+00:00",
+   "vista": "2026-12-26T22:44+00:00",
+   "resumen": "",
+   "texto": "A circulação rodoviária na Estrada Nacional (EN) 398 em Olhão já foi retomada, de forma condicionada, após um acidente que provocou hoje quatro feridos, um deles grave e helitransportado para Lisboa, disse fonte da Proteção Civil. A EN398, no concelho de Olhão, distrito de Faro, \"foi reaberta à circulação, ainda que de forma condicionada, cerca das 21:15\", afirmou à Lusa fonte do Comando Regional de Emergência e Proteção Civil do Algarve. A via esteve cortada ao trânsito na sequência de um acidente entre um autocarro, que seguia sem passageiros, e dois veículos ligeiros, com alerta dado às 15:59, e que causou um total de quatro feridos. O ferido grave esteve a ser estabilizado pelas equipas de socorro e seguiu, no helicóptero do Instituto Nacional de Emergência Médica (INEM), para uma unidade hospitalar da zona de Lisboa, adiantou, cerca das 18:05, fonte da Proteção Civil. Fonte do Comando Territorial de Faro da GNR indicou, entretanto, à Lusa que o ferido grave é um homem de 31 anos, de nacionalidade portuguesa, e que foi helitransportado para o Hospital de Santa Maria. A colisão causou ainda três feridos leves, todos transportados de ambulância para o Hospital de Faro, segundo a Proteção Civil. Todos os feridos seguiam nos veículos ligeiros, enquanto o motorista do autocarro escapou ileso a ferimentos, acrescentou a mesma fonte. As causas do acidente estão a ser investigadas pelo Núcleo de Investigação Criminal de Acidentes de Viação (NICAV) da GNR. A ocorrência mobilizou um total de 26 operacionais dos bombeiros, GNR e INEM, apoiados por oito meios terrestres e pelo helicóptero do INEM. Leia Também: Colisão de autocarro e dois ligeiros em Olhão: Há 4 feridos (um grave)",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Oficial: Arouca anuncia renovação de uma das estrelas da equipa",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3105245/oficial-arouca-anuncia-renovacao-de-uma-das-estrelas-da-equipa#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-26T22:07+00:00",
+   "vista": "2026-12-26T22:44+00:00",
+   "resumen": "",
+   "texto": "O futebolista Naïs Djouahra prolongou hoje contrato com o Arouca até 2030, depois de se afirmar como uma das principais figuras da equipa da I Liga desde a chegada ao clube, em julho de 2025. O extremo francês, que chegou aos arouquenses após conquistar dois campeonatos consecutivos, ao serviço do Leganés, de Espanha, e do HNK Rijeka, da Croácia, contabilizou sete golos e três assistências na primeira temporada. Em 2026/27, soma já cinco assistências, mantendo-se entre os jogadores em destaque na I Liga. Com mais de meia centena de jogos disputados pelo Arouca, Djouahra, de 27 anos, participou em todos os encontros do campeonato desde a sua chegada. O extremo é o sexto jogador a prolongar o vínculo com os arouquenses desde o início da temporada, juntando-se a Barbero, Tiago Esgaio, Trezza, Dylan Nandín e Brian Mansilla. Iván Barbero atinge 50 jogos pelo Arouca e promete continuar a marcar O futebolista espanhol Iván Barbero atingiu os 50 jogos oficiais pelo Arouca e igualou Cristo González e Trezza no segundo lugar dos melhores marcadores do clube na I Liga, apenas atrás de Rafa Mujica. Lusa | 14:07 - 26/12/2026",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Man. City arruma com trapalhada de Donnarumma e pressiona Arsenal",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3105242/man-city-arruma-com-trapalhada-de-donnarumma-e-pressiona-arsenal#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-26T21:59+00:00",
+   "vista": "2026-12-26T22:44+00:00",
+   "resumen": "",
+   "texto": "O Manchester City retomou o segundo lugar na Premier League - o Brighton tinha, horas antes, roubado de forma provisória esse mesmo posto aos citizens -, depois de ter vencido, na noite deste sábado, na visita ao terreno do Newcastle United, por duas bolas a uma, num jogo que foi válido para a jornada 17 da prova, o tradicional Boxing Day. Num duelo que teve lugar em St. James' Park, no norte de Inglaterra, os citizens foram a jogo com Rùben Dias de início, sendo que Matheus Nunes arrancou o encontro no banco de suplentes. Do lado dos magpies, destaque para a titularidade de Nico González, antigo jogador do FC Porto que jogou contra a sua ex-equipa, e do ex-Sp. Braga Hornicek. A turma orientada por Enzo Maresca começou desde bem cedo a vencer na partida. Após um passe a rasgar de Josko Gvardiol, a bola encontra Erling Haaland. O avançado norueguês fez o que melhor sabe e, dentro da área, atirou a contar para o seu sétimo jogo seguido a marcar em todas as competições. Foi o 16.º golo do ponta de lança na Premier League esta temporada. Mas se Erling Haaland confirmou que vive um excelente momento de forma, Gianlugi Donnarumma foi também ele sublinhar que, uma vez mais, é capaz do melhor e do pior na baliza dos citizens. O italiano cometeu um clamoroso erro que valeu o empate à equipa da casa à passagem do minuto 41. Depois de segurar uma bola na sequência de pontapé um livre, o guarda-redes italiano preparava-se para lançar o ataque... mas houve uma trabalhada à mistura. É que a bola atirada à mão por Donnarumma acabou direitinha nos pés de Jacob Murphy. Em tempos de Natal, o extremo do Newcastle não desperdiçou esta oferta e, de fora da área, aplicou um chapéu perfeito de trivela ao guarda-redes, restabelecendo o empate na partida. No entanto, e ainda dentro da primeira parte, esta fífia do guardião dos citizens seria corrigida pelos companheiros de equipa, com a ajuda de Erling Haaland. O norueguês arrastou consigo a marcação e serviu o belga Jérémy Doku que, à entrada da área, atirou um arco perfeito para dar os três pontos aos visitantes. Na segunda parte, nota de destaque para o choque de cabeças entre os companheiros de equipa Joelinton e Malick Thiaw, que obrigou à saída da dupla por volta do minuto 70. Contas feitas, o Manchester City passa a somar 34 pontos no segundo lugar e coloca-se a três do líder Arsenal que apenas entra em campo este domingo. O Newcastle segue na nona posição com 25 pontos. O que falta jogar neste Boxing Day? Esta ronda do campeonato britânico de futebol só irá terminar no domingo, com o Coventry City-Chelsea (às 14h00), o Manchester United-Nottingham Forest (às 16h30) e, finalmente, o Crystal Palace-Arsenal (às 19h00). Pós-Natal estragado para o Liverpool. Reds empatam e falham o pódio O Liverpool visitou, ao final da tarde deste sábado, o Hull City, uma das grandes surpresas da temporada na Premier League, e não foi capaz de segurar a vantagem diante dos tiggers. Rodrigo Querido | 19:24 - 26/12/2026",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Netanyahu apelou e milhares protestaram em Telavive contra novo governo",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3105243/israel-milhares-de-manifestantes-em-telavive-em-novo-protesto-antigovernamental#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-26T21:49+00:00",
+   "vista": "2026-12-26T22:44+00:00",
+   "resumen": "",
+   "texto": "Milhares de pessoas responderam ao apelo do antigo primeiro-ministro israelita Benjamin Netanyahu e participam hoje em Telavive em mais um protesto contra o novo Governo de Gadi Eisenkot, uma semana depois de uma manifestação marcada por incidentes particularmente violentos. Pouco depois do início do protesto, manifestantes romperam os perímetros de segurança policial e entraram na autoestrada Ayalon, o mesmo local onde já houve distúrbios em protestos anteriores, enfrentaram os agentes, lançaram pirotecnia e atearam fogos, segundo a polícia. A polícia, que anunciou a mobilização de mais de 2.000 agentes, indicou que alguns \"amotinados\" tinham \"acionado engenhos pirotécnicos e ateado fogos\". Momentos depois, a polícia divulgou que cinco agentes tinham ficado feridos em confrontos com manifestantes. Citada pela agência francesa AFP, a polícia acrescentou ter detido \"três agitadores\" e que continuava os seus \"esforços para restabelecer a ordem\". Jornalistas da AFP no local relataram que manifestantes incendiaram detritos numa das principais artérias da cidade e lançaram foguetes. As tensões aumentaram em Israel desde a tomada de posse, a 10 de dezembro, do Governo de Eisenkot, que obteve a aprovação do parlamento com o apoio de deputados árabes israelitas. Afastado da liderança do país, após quase duas décadas no poder, desde 1996, Netanyahu, visado em processos judiciais, tem multiplicado os apelos à mobilização para derrubar o executivo de Eisenkot, cuja legitimidade contesta. Os protestos ocorridos nos dois sábados anteriores deram origem a distúrbios na autoestrada Ayalon, e foram marcados com cânticos de \"Morte aos árabes\" e agressões a polícias, jornalistas, condutores e transeuntes árabes. Na semana passada, os confrontos foram particularmente violentos e provocaram 43 feridos entre os agentes policiais e cerca de 45 detenções, segundo o The Times of Israel. O líder da oposição e ex-primeiro-ministro, Benjamin Netanyahu, pediu aos apoiantes que não atacassem os cidadãos árabes, mas tem criticado a dependência do Governo do apoio parlamentar do partido árabe Ra'am, que considera uma ameaça à existência de Israel. Na sequência da escalada de violência, Eisenkot convocou para domingo uma reunião especial do Conselho de Segurança Nacional, com a participação do Ministério da Educação, para analisar a violência contra os cidadãos árabes e a necessidade de uma resposta coordenada e prolongada entre vários ministérios. Na sexta-feira, o primeiro-ministro tinha advertido que as mensagens de incitamento político estavam a transformar-se em ameaças e atos concretos, defendendo uma distinção clara entre o direito legítimo à manifestação e o incitamento à violência. Veja as imagens na galeria acima. Leia Também: Eisenkot anuncia reuniões regulares com Netanyahu",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Jovem de 18 anos baleado no peito por suspeitos que seguiam em TVDE",
+   "enlace": "https://www.noticiasaominuto.com/pais/3105244/jovem-de-18-anos-baleado-no-peito-por-suspeitos-que-seguiam-em-tvde#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-26T21:42+00:00",
+   "vista": "2026-12-26T22:44+00:00",
+   "resumen": "",
+   "texto": "Um jovem de 18 anos foi baleado no peito, na madrugada deste sábado, tendo sido hospitalizado em estado muito grave no Hospital de São Francisco Xavier, em Lisboa. A notícia foi avançada pela CNN Portugal, que refere que os suspeitos seguiam numa viatura TVDE. Contactada pelo Notícias ao Minuto , a Polícia Judiciária explicou que estava a investigar o caso. Tudo terá acontecido ao início da madrugada, por volta da 1h, de acordo com o que explica a publicação acima citada. Na mesma zona, na Amadora, um outro homem foi baleado horas antes, quando, na sexta-feira, desacatos aconteceram num café. Não é conhecido se os casos estão interligados, mas, neste primeiro caso, os disparos aconteceram depois de um desentendimento começar num café, com cerca de 20 pessoas. Nesta situação, houve uma pessoa que se barricou, uma atingida na cabeça por um objeto e um homem de 28 anos que foi encontrado, nas redondezas, baleado na perna. Teria fugido do local e ficou com ferimentos ligeiros, tendo sido hospitalizado no Amadora-Sintra. Leia Também: Homem baleado após desacatos em café com cerca de 20 pessoas na Amadora",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Drone russo viola espaço aéreo da Polónia e cai perto da fronteira com a Ucrânia",
+   "enlace": "https://rr.pt/noticia/mundo/2026/12/26/drone-russo-viola-espaco-aereo-da-polonia-e-cai-perto-da-fronteira-com-a-ucrania/498973/?utm_medium=rss",
+   "publicada": "2026-12-26T22:16+00:00",
+   "vista": "2026-12-26T22:44+00:00",
+   "resumen": "Governo polaco avança que dispositivo esteve em território polaco durante cerca de dois minutos e meio, ao longo de aproximadamente 20 quilómetros, antes de cair numa zona afastada de habitações.",
+   "texto": "Guerra na Ucrânia\nDrone russo viola espaço aéreo da Polónia e cai perto da fronteira com a Ucrânia\n26 dez, 2026 - 22:16 • Diogo Camilo\nGoverno polaco avança que dispositivo esteve em território polaco durante cerca de dois minutos e meio, ao longo de aproximadamente 20 quilómetros, antes de cair numa zona afastada de habitações.\nA Polónia acusou este sábado a Rússia de violar o seu espaço aéreo com um drone que acabou por cair no sudeste do país, perto da fronteira com a Ucrânia.\nO incidente foi registado a 13 quilómetros da cidade de Hrubieszów, pelas 19h24 locais (18h24 em Portugal Continental) e não há registo de feridos ou de danos materiais.\nSegundo o Ministério da Defesa da Polónia, o drone russo terá permanecido em território polaco durante cerca de dois minutos e meio, ao longo de aproximadamente 20 quilómetros, antes de cair numa zona afastada de habitações.\nNas redes sociais, o ministro polaco Wladyslaw Kosiniak-Kamysz avançou também que a trajetória do drone foi alterada pelas forças ucranianas através de meios de guerra eletrónica. \"Tudo indica que o seu voo foi perturbado pelos militares ucranianos\", escreveu.\nO estrondo do impacto levou à emissão de um alerta de segurança para grande parte da região de Lublin, entretanto levantado.\nA NATO confirmou estar em contacto permanente com as autoridades polacas e a acompanhar o incidente.\nA violação do espaço aéreo acontece no mesmo dia em que a Finlândia acusa a Rússia de ter violado o espaço aéreo finlandês no dia de Natal, sexta-feira.\n- Noticiário das 22h\n- 26 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Manchester City ganha fora e reforça segundo lugar",
+   "enlace": "https://rr.pt/bola-branca/noticia/futebol-internacional/2026/12/26/manchester-city-ganha-fora-e-reforca-segundo-lugar/498974/?utm_medium=rss",
+   "publicada": "2026-12-26T22:24+00:00",
+   "vista": "2026-12-26T22:44+00:00",
+   "resumen": "Rúben Dias foi titular e Matheus Nunes não saiu do banco.",
+   "texto": "Inglaterra\nManchester City ganha fora e reforça segundo lugar\n26 dez, 2026 - 22:24\nRúben Dias foi titular e Matheus Nunes não saiu do banco.\nO Manchester City derrota o Newcastle, por 2-1, e reforça o segundo lugar da Premier League.\nPelos azuis de Manchester marcaram Erling Haaland e Jeremy Doku, ambos na primeira parte.\nJá pela equipa da casa ainda empatou Jacob Murphy, com um chapéu, aproveitando (mais) um erro de Gianluigi Donnarumma.\nO português Rúben Dias foi titular. Matheus Nunes não saiu do banco.\nCom este resultado, o Manchester City chegou aos 34 pontos, a três do Arsenal que, este domingo, vão defrontar o Crystal Palace.\n- Bola Branca 12h44\n- 24 dez, 2026\nComentários",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Cinco detidos em Israel por ameaças e agressões contra novo Governo",
+   "enlace": "https://rr.pt/noticia/mundo/2026/12/26/cinco-detidos-em-israel-por-ameacas-e-agressoes-contra-novo-governo/498971/?utm_medium=rss",
+   "publicada": "2026-12-26T21:58+00:00",
+   "vista": "2026-12-26T22:44+00:00",
+   "resumen": "Últimas semanas têm sido marcadas por manifestações da direita contra o Governo de Eisenkot, que depende do apoio parlamentar de partidos árabes.",
+   "texto": "Médio Oriente\nCinco detidos em Israel por ameaças e agressões contra novo Governo\n26 dez, 2026 - 21:58 • Lusa\nÚltimas semanas têm sido marcadas por manifestações da direita contra o Governo de Eisenkot, que depende do apoio parlamentar de partidos árabes.\nAs autoridades israelitas detiveram esta semana pelo menos cinco pessoas por ameaçarem, agredirem ou planearem atacar titulares de cargos eleitos, incluindo o novo primeiro-ministro de Israel, Gadi Eisenkot, durante a atual vaga de protestos da direita contra o Governo.\n“A Polícia de Israel continuará a atuar com determinação e tolerância zero contra as ameaças a titulares de cargos eleitos e aos seus familiares, levando os envolvidos perante a justiça”, afirmou a polícia israelita num comunicado.\nEste sábado, os agentes detiveram um residente de Kiryat Bialik, no norte do país, de 28 anos, por ameaçar de morte um deputado nas redes sociais e incitar à violência.\nNa sexta-feira, tinha sido detido um homem de 30 anos por agredir um titular de um cargo eleito na localidade de Azur, perto de Telavive, segundo comunicados policiais.\nEmbora a polícia não tenha identificado a vítima, o jornal Haaretz noticiou que ambos os casos envolvem o deputado Yonatan Shalev, de 24 anos, o mais jovem de sempre do parlamento israelita, o Knesset, e membro do partido Yashar!, de Eisenkot.\nNa quinta-feira, a polícia tinha detido também um homem de 35 anos, residente em Acre, no norte de Israel, por ameaçar Shalev e a sua família, segundo o mesmo jornal.\nAinda na sexta-feira, foi detido um residente de Bat Yam, de 29 anos, por ter chamado “traidor” ao ministro da Segurança Pública e vice-primeiro-ministro, Yair Golan, numa publicação nas redes sociais, onde o ameaçou de morte.\n“Precisas de uma bala na cabeça e vais recebê-la em breve. Ámen”, escreveu o suspeito, segundo o portal de notícias Ynet.\nA segurança de Golan, responsável pela tutela da polícia, foi elevada esta semana para o nível máximo, depois de manifestantes terem tentado chegar à sua residência, em Rosh Haayin, onde procuraram agredir um motorista de autocarro árabe e incendiaram uma árvore.\nPor outro lado, um jovem colono de 20 anos detido na madrugada de quinta para sexta-feira pelo Shin Bet, serviço de segurança interna israelita, tinha como alvo o primeiro-ministro, segundo a estação pública Kan.\nAs suspeitas contra o jovem são consideradas graves e vão além de ameaças ou incitamento nas redes sociais, de acordo com a mesma fonte, estando os pormenores da investigação sujeitos a segredo de justiça.\nAs detenções ocorrem numa altura de crescente tensão política e social em Israel, marcada por manifestações da direita contra o Governo de Eisenkot, que depende do apoio parlamentar de partidos árabes.\nNos dois sábados anteriores, os protestos deram origem a confrontos na autoestrada Ayalon, em Telavive, com palavras de ordem como “Morte aos árabes” e agressões a agentes policiais, jornalistas, condutores e transeuntes árabes.\nNa semana passada, os confrontos provocaram 43 feridos entre os agentes policiais e cerca de 45 detenções, segundo o jornal The Times of Israel.\nO líder da oposição e ex-primeiro-ministro, Benjamin Netanyahu, pediu aos apoiantes que não atacassem os cidadãos árabes, mas tem criticado a dependência do Governo do apoio externo do partido árabe Ra’am, que considera uma ameaça à existência de Israel.\nNa sequência da escalada de violência, Eisenkot convocou para domingo uma reunião especial do Conselho de Segurança Nacional, com a participação do Ministério da Educação, para analisar a violência contra os cidadãos árabes e a necessidade de uma resposta coordenada e prolongada entre vários ministérios.\nNa sexta-feira, o primeiro-ministro tinha advertido que as mensagens de incitamento político estavam a transformar-se em ameaças e atos concretos, defendendo uma distinção clara entre o direito legítimo à manifestação e o incitamento à violência.\n- Noticiário das 22h\n- 26 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Nuno Moreira troca Vasco da Gama pelo Santos Laguna",
+   "enlace": "https://rr.pt/bola-branca/noticia/futebol-internacional/2026/12/26/nuno-moreira-troca-vasco-da-gama-pelo-santos-laguna/498972/?utm_medium=rss",
+   "publicada": "2026-12-26T21:50+00:00",
+   "vista": "2026-12-26T22:44+00:00",
+   "resumen": "Médio português vai ser treinado por técnico luso.",
+   "texto": "Nuno Moreira troca Vasco da Gama pelo Santos Laguna\n26 dez, 2026 - 21:50\nMédio português vai ser treinado por técnico luso.\nO médio Nuno Moreira está a caminho dos mexicanos do Santos Laguna.\nSegundo a imprensa brasileira, o português, de 27 anos, vai custar cerca de dois milhões de euros.\nEste ano, pelo Vasco da Gama, Nuno Moreira disputou 39 jogos, marcou dois golos e fez três assistências.\nO treinador do Santos Laguna é Renato Paiva.\n- Bola Branca 12h44\n- 24 dez, 2026\nComentários",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Dos mexicanas denuncian agresiones sexuales bajo custodia del ICE en Estados Unidos",
+   "enlace": "https://www.laprovincia.es/videos/internacional/2026/12/26/mexicanas-denuncian-agresiones-sexuales-custodia-137848471.html",
+   "publicada": "2026-12-26T22:38+00:00",
+   "vista": "2026-12-26T22:44+00:00",
+   "resumen": "La Secretaría de Relaciones de Exteriores (SRE, Cancillería) de México, a través del Consulado General de México en Atlanta, denunció dos casos de agresión sexual contra dos migrantes mexicanas durante sus traslados bajo custodia de autoridades migratorias de Estados Unidos.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Inauguración del XXX Torneo Internacional LaLiga FC Futures, en la plaza de Santa Ana",
+   "enlace": "https://www.laprovincia.es/videos/las-palmas-de-gran-canaria/2026/12/26/inauguracion-xxx-torneo-internacional-laliga-137848410.html",
+   "publicada": "2026-12-26T22:32+00:00",
+   "vista": "2026-12-26T22:44+00:00",
+   "resumen": "Inauguración del XXX Torneo Internacional LaLiga FC Futures, en la plaza de Santa Ana.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Dos mexicanas denuncian agresiones sexuales bajo custodia del ICE en Estados Unidos",
+   "enlace": "https://www.laprovincia.es/espana/2026/12/26/mexicanas-denuncian-agresiones-sexuales-custodia-137848340.html",
+   "publicada": "2026-12-26T22:13+00:00",
+   "vista": "2026-12-26T22:44+00:00",
+   "resumen": "La Secretaría de Relaciones de Exteriores (SRE, Cancillería) de México, a través del Consulado General de México en Atlanta, denunció dos casos de agresión sexual contra dos migrantes mexicanas durante sus traslados bajo custodia de autoridades migratorias de Estados Unidos.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Cinco policías heridos y tres detenidos en una protesta de los seguidores de Netanyahu en Tel Aviv",
+   "enlace": "https://www.laprovincia.es/mundo/2026/12/26/cinco-policias-heridos-tres-detenidos-137848246.html",
+   "publicada": "2026-12-26T21:53+00:00",
+   "vista": "2026-12-26T22:44+00:00",
+   "resumen": "Cientos de manifestantes que protestaban este sábado en Tel Aviv contra el Gobierno del primer ministro israelí, Gadi Eisenkot, en una concentración convocada por el líder de la oposición, Benjamín Netanyahu, rompieron los perímetros de seguridad policiales y entraron en la autopista Ayalón, donde se enfrentaron a los agentes, lanzaron pirotecnia y prendieron fuegos, según la Policía. La movilización se ha saldado con cinco agentes heridos y tres manifestantes detenidos.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Gran Canaria busca coronar a los nuevos Rafa Cruz y Lamine Yamal",
+   "enlace": "https://www.laprovincia.es/deportes-canarias/2026/12/26/gran-canaria-busca-coronar-nuevos-137845618.html",
+   "publicada": "2026-12-26T21:46+00:00",
+   "vista": "2026-12-26T22:44+00:00",
+   "resumen": "Se busca talento generacional y en Gran Canaria se pone bajo el foco del torneo más importante del planeta la calidad de los futuros Rafa Cruz y Lamine Yamal. La 30ª edición de LaLiga FC Futures, que está organizada por LaLiga y la Fundación José Ramón de la Morena y es heredera del Torneo de Brunete, dio su pistoletazo de salida con un acto en la plaza de Santa Ana que reunió a los 16 equipos sub 13 participantes, que se darán cita desde hoy mismo en el Estadio de Gran Canaria hasta el próximo martes para buscar a una nueva camada de campeones.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Inauguración del XXX Torneo Internacional LaLiga FC Futures, en la plaza de Santa Ana",
+   "enlace": "https://www.laprovincia.es/fotos/deportes/2026/12/26/inauguracion-xxx-torneo-internacional-laliga-137848134.html",
+   "publicada": "2026-12-26T21:43+00:00",
+   "vista": "2026-12-26T22:44+00:00",
+   "resumen": "Inauguración del XXX Torneo Internacional LaLiga FC Futures, en la plaza de Santa Ana.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Dos mexicanas denuncian agresiones sexuales bajo custodia del ICE en Estados Unidos",
+   "enlace": "https://www.eldia.es/videos/internacional/2026/12/26/mexicanas-denuncian-agresiones-sexuales-custodia-137848462.html",
+   "publicada": "2026-12-26T22:38+00:00",
+   "vista": "2026-12-26T22:44+00:00",
+   "resumen": "La Secretaría de Relaciones de Exteriores (SRE, Cancillería) de México, a través del Consulado General de México en Atlanta, denunció dos casos de agresión sexual contra dos migrantes mexicanas durante sus traslados bajo custodia de autoridades migratorias de Estados Unidos.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Dos mexicanas denuncian agresiones sexuales bajo custodia del ICE en Estados Unidos",
+   "enlace": "https://www.eldia.es/nacional/2026/12/26/mexicanas-denuncian-agresiones-sexuales-custodia-137848342.html",
+   "publicada": "2026-12-26T22:13+00:00",
+   "vista": "2026-12-26T22:44+00:00",
+   "resumen": "La Secretaría de Relaciones de Exteriores (SRE, Cancillería) de México, a través del Consulado General de México en Atlanta, denunció dos casos de agresión sexual contra dos migrantes mexicanas durante sus traslados bajo custodia de autoridades migratorias de Estados Unidos.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "La Laguna Tenerife, a recuperar la fiabilidad en casa con posible premio copero",
+   "enlace": "https://www.eldia.es/deportes/cb-canarias/2026/12/26/la-laguna-tenerife-surne-bilbao-basket-liga-endesa-137848009.html",
+   "publicada": "2026-12-26T21:53+00:00",
+   "vista": "2026-12-26T22:44+00:00",
+   "resumen": "Nueve victorias en 13 jornadas y un average general de +68. Desde esa más que interesante situación encara La Laguna Tenerife su compromiso de este domingo ante el Surne Bilbao Basket (Santiago Martín, 12:00 hora canaria), el penúltimo del año, con la opción de sellar de forma virtual su clasificación para la Copa del Rey. Virtual, porque las cuentas todavía no serían matemáticas, pero sí decisivas. Un triunfo colocaría a los de Jaka Lakovic con diez victorias y, con el amplio colchón que les ofrece su diferencial de puntos, solo una enorme carambola les dejaría fuera de los ocho primeros pues",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Cinco policías heridos y tres detenidos en una protesta de los seguidores de Netanyahu en Tel Aviv",
+   "enlace": "https://www.eldia.es/internacional/2026/12/26/cinco-policias-heridos-tres-detenidos-137848245.html",
+   "publicada": "2026-12-26T21:53+00:00",
+   "vista": "2026-12-26T22:44+00:00",
+   "resumen": "Cientos de manifestantes que protestaban este sábado en Tel Aviv contra el Gobierno del primer ministro israelí, Gadi Eisenkot, en una concentración convocada por el líder de la oposición, Benjamín Netanyahu, rompieron los perímetros de seguridad policiales y entraron en la autopista Ayalón, donde se enfrentaron a los agentes, lanzaron pirotecnia y prendieron fuegos, según la Policía. La movilización se ha saldado con cinco agentes heridos y tres manifestantes detenidos.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Tejina muestra la cara más solidaria del deporte",
+   "enlace": "https://www.eldia.es/deportes-canarias/2026/12/26/tejina-muestra-cara-solidaria-deporte-137847928.html",
+   "publicada": "2026-12-26T21:31+00:00",
+   "vista": "2026-12-26T22:44+00:00",
+   "resumen": "El campo de fútbol Izquierdo Rodríguez, en Tejina, acogió ayer la decimocuarta edición del partido benéfico entre los Amigos de Pedro Gutiérrez y los Amigos de María José Pérez. Una cita ya consolidada en el calendario navideño de La Laguna que volvió a reunir a vecinos y vecinas en torno al deporte, la música y la solidaridad.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Partido solidario en Tejina entre Amigos de Pedro Gutiérrez vs Amigos de María José Pérez",
+   "enlace": "https://www.eldia.es/deportes/2026/12/26/partido-solidario-tejina-amigos-pedro-137848004.html",
+   "publicada": "2026-12-26T21:30+00:00",
+   "vista": "2026-12-26T22:44+00:00",
+   "resumen": "Partido solidario en Tejina entre Amigos de Pedro Gutiérrez vs Amigos de María José Pérez.",
    "texto": null,
    "texto_estado": "no_pedido (solo titulares)"
   }
