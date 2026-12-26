@@ -1894,6 +1894,322 @@
     }
    },
    "noticias_nuevas": 51
+  },
+  {
+   "hora": "2026-12-26T06:34+00:00",
+   "por_fuente": {
+    "Politico Europe": 0,
+    "Europa Press": 0,
+    "RTP": 0,
+    "Diário de Notícias": 0,
+    "BBC": 3,
+    "Al Jazeera": 4,
+    "DW": 0,
+    "NPR": 0,
+    "Euronews": 4,
+    "France 24": 1,
+    "EUobserver": 0,
+    "RTVE": 0,
+    "elDiario.es": 2,
+    "20minutos": 1,
+    "El Confidencial": 0,
+    "The Objective": 1,
+    "SIC Notícias": 0,
+    "CNN Portugal": 0,
+    "Notícias ao Minuto": 8,
+    "Renascença": 0,
+    "Canarias Ahora": 0,
+    "RTVC": 0,
+    "Diario de Avisos": 0,
+    "Canarias7": 14,
+    "La Provincia": 11,
+    "El Día": 8,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "Politico Europe",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/feed/"
+    },
+    {
+     "fuente": "Europa Press",
+     "error": "HTTPError: 403 Client Error: Forbidden!!! for url: https://www.europapress.es/rss/rss.aspx"
+    },
+    {
+     "fuente": "RTP",
+     "error": "ValueError: no se encontraron noticias en la portada"
+    },
+    {
+     "fuente": "Diário de Notícias",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.dn.pt/"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 23,
+     "repetidas": 19,
+     "antiguas": 1,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T05:23+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 21,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T06:09+00:00"
+    },
+    "DW": {
+     "leidas": 127,
+     "repetidas": 23,
+     "antiguas": 104,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T04:56+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T22:23+00:00"
+    },
+    "Euronews": {
+     "leidas": 50,
+     "repetidas": 46,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T06:02+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 23,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T06:05+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 1,
+     "antiguas": 19,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T06:00+00:00"
+    },
+    "RTVE": {
+     "leidas": 53,
+     "repetidas": 31,
+     "antiguas": 19,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 91,
+     "repetidas": 77,
+     "antiguas": 12,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T06:30+00:00"
+    },
+    "20minutos": {
+     "leidas": 194,
+     "repetidas": 151,
+     "antiguas": 41,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T05:00+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 14,
+     "repetidas": 8,
+     "antiguas": 6,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T04:00+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 19,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T06:30+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T23:48+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T22:50+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 340,
+     "antiguas": 352,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T06:23+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 25,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 92,
+     "repetidas": 40,
+     "antiguas": 52,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T20:55+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 38,
+     "antiguas": 12,
+     "descartadas": 0,
+     "no_noticias": 10,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Diario de Avisos": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T00:00+00:00"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 81,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 5,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T05:29+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 6,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T06:30+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T06:00+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 57,
+     "repetidas": 4,
+     "antiguas": 53,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 50,
+     "repetidas": 5,
+     "antiguas": 44,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 0,
+     "antiguas": 20,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T18:21+00:00"
+    }
+   },
+   "noticias_nuevas": 57
   }
  ],
  "noticias": [
@@ -3406,6 +3722,690 @@
    "publicada": "2026-12-26T05:25+00:00",
    "vista": "2026-12-26T05:33+00:00",
    "resumen": "Tenerife Vaciada: Fonsalía, Guía de Isora.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Harry Potter fans and critics give their verdicts on new TV show",
+   "enlace": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-25T17:42+00:00",
+   "vista": "2026-12-26T06:34+00:00",
+   "resumen": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
+   "texto": "Harry Potter fans and critics give their verdicts on new TV show\n- Published\nEpisodes of the long-awaited Harry Potter TV series have aired for the first time, with fans of the story saying they are a \"wonderful adaptation\" and \"darker and funnier\" than the book.\nReaction from TV critics has been mixed, with one saying the series \"just doesn't have the magic of the films\".\nTwo episodes of Harry Potter and the Philosopher's Stone were released simultaneously on HBO Max in multiple time zones around the world.\nAiring almost 30 years after the first book was published, and a quarter of a century on from the first film, the TV series will eventually span all seven of the books and take 10 years to make.\n\"I was emotional watching it and cried a few times,\" says Stockholm-based Harry Potter fan Jennifer Peiro.\nWarning: This article contains spoilers.\nPeiro - who is part of the so-called \"Pottergram\" community of people who run Instagram accounts dedicated to the stories - says it is a \"wonderful adaptation\" and \"more book-accurate\".\nThe creators had promised the TV show would explore new plot lines - which Peiro says she loves.\n\"In the books, Hermione tells us that when a Muggle-born [a wizard who has non-magical parents] receives their letter to Hogwarts, a teacher always comes to the house to explain,\" she says.\n\"And in the series we get to see that. I think that's brilliant.\n\"I liked that we got to see the back story of how Ron got that famous smudge on his nose on the Hogwarts Express,\" she adds.\nThe writers have also invented a whole new story for Hogwarts headmaster Dumbledore, who has to crack a new intractable problem over the series.\nThe TV show is made up of eight episodes over eight hours, and each series will cover one book, compared with the films which were around two-and-a-half hours each.\nIt leaves a lot more space to go into the back story of the main characters, and show them in their home environments.\n\"I loved it,\" says 12-year-old Harry Potter fan Anastasia from London, who read all the books when she was seven. \"Having seen all the films, I thought my brain would be stuck with the image of the old actors, but it's actually not like that.\"\nShe says the new Harry is \"more adorable\" and it is \"easier to empathise and feel sorry for him as you see the other kids being horrid to him at school.\"\nAnastasia thinks the new Hermione seems \"a bit more relatable and realistic and less confident. She's not just the over-the-top know-it-all character that she is in the films.\"\nShe says she loved the new plot twists about Hermione's home life that are not in the book, and that there is more room for details that couldn't fit into the films.\nIt was \"way funnier than the original movie,\" says Chicago-based Bhargav Chandramouli, 22, editor of Harry Potter news site Wizarding Press.\nHe stayed up until 02:00 local time to watch the first episode the moment it dropped. He thinks the pacing was a bit too quick - \"a lot of scenes operate at a 'blink-and-you-miss-it' pace,\" but says actor Dominic McLaughlin is the most \"expressive and sassiest actor for Harry we could ask for.\"\n\"The movies were a big part of my childhood,\" says 27-year-old Gaetano Setticasi, who runs a Harry Potter fan Instagram account from his home in Sicily. \"I had my concerns beforehand, but it was incredible. I was surprised at how emotional it was, especially when we see Harry trying to track down his family.\"\nAnother 'Potterhead', Suzanne Knill from Surrey, says she \"liked the 1990s details - the cars, the phone boxes, adverts on the streets, the inclusion of the Wimpy restaurant and speed walkers in shell suits,\" she says.\nJK Rowling - whose seven Harry Potter novels were published between 1997 and 2007, going on to sell more than 600 million copies worldwide - has said she is \"delighted\" with the series and she hopes \"fans love it as much as I do\".\nThe next episodes will be released weekly from 4 January.\nNewcomer Dominic McLaughlin plays Harry Potter, while Alastair Stout stars as Ron Weasley and Arabella Stanton as Hermione Granger.\nThey were chosen from more than 30,000 children who turned up for auditions.\nThey are joined by adult stars including John Lithgow as Dumbledore, Janet McTeer as Minerva McGonagall, Paapa Essiedu as Severus Snape and Nick Frost as Hagrid. Warwick Davis returns as Professor Filius Flitwick.\n\"I think fans will love the fact that the young cast are living on the set and totally immersed in it,\" Jake Kanter, who covers Harry Potter for Deadline magazine, tells the BBC.\n\"The actors are living in a crazy parallel world where they go to school at the studios, and they spend their days on set in Hogwarts,\" he says, adding that the set in Hertfordshire is actually a building just like Hogwarts that you can walk around.\nBut not everyone is a Harry Potter fan. The Daily Mail's review notes that \"for casual viewers, especially younger ones, this might all be a bit much.\"\nThe paper's TV critic Christopher Stevens gives the programme five stars. \"Watching once isn't nearly enough to take it all in,\" he says.\nIt will be \"bliss\" for fans of the books, especially the millennials who grew up with them, but it might feel like \"overload\" for Gen Z viewers, he writes.\nThe Times gives the TV series four stars, saying it is \"quite a thrill\" and feels \"deeper\" and more believable than the films.\nBut Anita Singh at The Telegraph writes there is an \"unsettling feeling that it's ultimately just a cash-grab,\" and gives the HBO series just three stars. The TV series \"just doesn't have the magic of the films,\" she says, adding that \"there is too much filler.\"\nThe Independent's Nick Hilton gives it two stars, saying the series \"looks beautiful\" and the \"attention to detail is breathtaking,\" but it's a \"pointless cash grab.\"\nFilming for the series began in 2025, with Francesca Gardiner as executive producer and head screenwriter.\n\"I think that any good story deserves a re-telling, but this is one of the best stories in the world,\" Gardiner said earlier this month.\nShe previously worked on high-profile dramas including HBO's Succession and His Dark Materials, as well as BBC America's Killing Eve.\nRowling was an executive producer on the show, but has reportedly had a hands-off approach.\nShe did not attend the London premiere earlier this month, saying this was for \"family reasons.\" The author has become known for her outspoken views on the issue of gender identity. She says she is defending women's rights and has denied accusations of transphobia.\nAnthony Lee from London told the BBC as a huge fan of the books and films, he was highly sceptical about the new series.\n\"But having watched episodes one and two... I find them funny, dark but most of all very realistic and more believable than the films.\"\nMeanwhile, Massachusetts-based Amanda Kirk, editor at The Leaky Cauldron, a Harry Potter news website said: \"Since I was 10 years old, I have not been this excited for a TV show.\"\nShe tells the BBC that when she first heard that HBO was doing a remake of Harry Potter \"I rolled my eyes and had low expectations\".\nIt was all about \"money, obviously\", she said, adding that \"the people in charge of the budgets want a sure thing\".\n\"But then I went and visited the set for the series, and I saw that all the people working on it - producers, directors, costume and set designers - deeply love the Harry Potter story and they really care,\" she says.\n\"I can see from the comments on the fan sites that people want this,\" she said.\n\"We've had the theme parks and the Harry Potter shops and the franchises. But those of us who love Harry's world jumped into it and we never wanted to leave.\"\nGet in touch\nShare your thoughts on the new series\nRelated topics\n  - Published16 December",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "At least 14 elderly killed in retirement home fire in southern Brazil",
+   "enlace": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-26T05:23+00:00",
+   "vista": "2026-12-26T06:34+00:00",
+   "resumen": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.",
+   "texto": "At least 14 elderly killed in retirement home fire in southern Brazil\n- Published\nAt least 14 people have been killed in a fire at a retirement home in southern Brazil, local officials have said.\nA number of other people were rescued from the Lírio do Campo facility in the municipality of Porto Belo, Santa Catarina state.\nThe Santa Catarina fire department said the blaze that started on Friday evening was \"now under control\", as a search continued for people who might be missing.\nIt was not immediately clear what caused the fire. Seven days of mourning have been declared in the municipality.\nThe local government confirmed that 14 people had been killed, in a statement on social media.\nIt also expressed its \"deepest condolences to the families and friends of those who have passed away\".\nThe government of Santa Catarina pledged a forensic investigation, and said it was working \"quickly to give answers to families\", in the town of about 32,000, AFP reported.\nBrazil's O Globo website reported that all the victims were elderly people.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Japan's defence minister admits communication failures in soldier's death",
+   "enlace": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-26T05:10+00:00",
+   "vista": "2026-12-26T06:34+00:00",
+   "resumen": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
+   "texto": "Japan's defence minister admits communication failures in soldier's death\n- Published\nJapanese Defence Minister Shinjiro Koizumi has acknowledged he did not properly communicate with top officials about the death of a soldier during a \"private training session\" two months ago.\nFive people have been arrested since the officer was allegedly beaten to death in the mountains of Matsumoto city in central Japan in September.\nKoizumi's comments on Friday came after an initial investigation into the death found the minister never approached officials about the case until it surfaced in the media earlier this month.\nOn Wednesday, Japanese Prime Minister Sanae Takaichi criticised the minister for taking more than two months to inform her about the incident.\nLast week, police arrested a 35-year-old former Self-Defence Force member and four active-duty personnel on suspicion of beating the male soldier with whips and bamboo swords and shocking him with a stun gun over a four-day period from 19 to 22 September.\nLocal media reported the alleged victim was a 25-year-old lieutenant and died on 24 September.\nKoizumi and defence officials have faced mounting criticism over why the incident was not publicly disclosed until media reports broke on 8 December, the same day Prime Minister Sanae Takaichi was notified.\nAt a press conference on Friday, Koizumi claimed \"ultimate responsibility\" for what happens in the defence ministry and Self-Defence Force, and pledged to reflect on the handling of the case to ensure such a thing would not happen again.\nHe acknowledged the investigation found that he was not proactive in seeking out information, and noted that it found that the report he received on the incident did not include all of the important information.\nKoizumi said earlier in the week he was informed on 25 September that the soldier had died after taking part in a martial arts event.\nKoizumi said he did not know that the possible cause of death was physical assault until the Yomiuri newspaper reported it, and he ordered an investigation into the death after he met the alleged victim's family on 14 December.\nOn Friday, Koizumi said investigations into the death would continue but countermeasures would also be implemented including that all Self-Defence Force deaths inside and outside official duties, excluding illness, be directly reported to him.\nTakaichi told reporters earlier on Friday that she expects \"Koizumi to put all his efforts into resolving the case and come up with preventive measures as a person in charge\".\nThe case has attracted significant attention in Japan, and opposition lawmakers have condemned the handling of the situation, with some demanding Koizumi's resignation.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Government versus Hezbollah: Can Lebanon’s political system change?",
+   "enlace": "https://www.aljazeera.com/news/2026/12/26/government-versus-hezbollah-can-lebanons-political-system-change?traffic_source=rss",
+   "publicada": "2026-12-26T06:09+00:00",
+   "vista": "2026-12-26T06:34+00:00",
+   "resumen": "The Lebanese political system could once again be in a period of transition, analysts say.",
+   "texto": "Government versus Hezbollah: Can Lebanon’s political system change?\nThe Lebanese political system could once again be in a period of transition, analysts say.\nBeirut, Lebanon – Since the end of Lebanon’s civil war in 1990, the country’s political system has centred around a power-sharing agreement between Christians and Muslims.\nBut that political status quo has increasingly been called into question by controversial judicial cases and an evolving domestic and regional political reality.\nThe dominance of the Shia group Hezbollah is less secure than it was in 2023, when its conflict with Israel began, and its domestic opponents – who now lead the Lebanese government – see an opportunity to weaken the group and establish the primacy of the Lebanese state.\nHezbollah, seeing the threat as existential, has challenged the government’s moves by sending its supporters into the streets.\nAnalysts now believe that Lebanon may be going through a period of political transition that reshapes its power-sharing formula.\n“There are people saying that Hezbollah knows it is at the end of its road and is now trying to create a lot of pressure to translate [its disarmament] into a change of the Lebanese system,” Issam Kayssi, a Beirut-based analyst at the Carnegie Middle East Center, told Al Jazeera.\nHe outlined how Hezbollah may be able to benefit from the change by “going from a Christian-Muslim parity to a three-way division between Sunni, Shia, and Christian [giving] Hezbollah more influence”.\nTaif Agreement\nBefore Lebanon’s civil war, the National Pact ensured that the president of Lebanon was a Maronite Christian, the prime minister a Sunni Muslim, and the speaker of parliament a Shia Muslim, while parliament held six Christian seats for every five Muslim ones.\nIn 1989, Lebanese leaders met in Taif, Saudi Arabia, where they signed the Taif Agreement, which paved the way to end the civil war. The agreement laid out a number of changes to the Lebanese system, many of which have yet to be implemented more than 30 years later.\nThe agreement did, however, retain the sectarian division among the country’s leadership positions, while changing the Christian advantage in parliamentary seats to a division that ensured seats were equally distributed between Christians and Muslims.\nAnother aspect of the Taif Agreement was the stipulation that all militias would lay down their arms. However, that has never been fully implemented, as the Iranian-backed Hezbollah kept its weapons. The exception was justified because southern Lebanon was occupied by Israel at the time of the agreement.\nThe Israelis withdrew in 2000, but Hezbollah, who had since entered politics and had members in parliament, kept their weapons.\nSyria, which also had troops in Lebanon for decades, also withdrew from the country in 2005\nIn the post-Syrian period, Hezbollah emerged as the dominant power after its 2006 war with Israel and the May 7, 2008, street battles that pitted Hezbollah against Sunni and Druze forces in Beirut and other areas and ended in the 2008 Doha Agreement.\nGovernment versus Hezbollah\nHowever, as the war with Israel continued, Hezbollah began to sustain heavy losses. An Israeli escalation of the conflict in 2024 killed much of Hezbollah’s senior leadership, including its iconic leader Hassan Nasrallah. Israeli strikes over that period killed almost 4,000 people and displaced one million more. As a result, Hezbollah’s role as protector and political hegemon came into question.\nWhen Joseph Aoun and Nawaf Salam were elected Lebanese president and prime minister, respectively, both said they planned to bring Hezbollah’s weapons under the control of the state. Hezbollah’s position that its weapons were necessary to defend Lebanon and resist Israel was being challenged.\nIn March 2026, Israel escalated its war on Lebanon again, after Hezbollah fired six rockets at Israel for the first time in over a year. The Iranian-backed group said it had fired at Israel as retaliation for months of ceasefire violations and for the killing of Iran’s Supreme Leader Ayatollah Ali Khamenei.\nMore than one million people were displaced again in the resulting fighting.\nIsrael reinvaded southern Lebanon, where it now occupies approximately 700 square kilometres (270sq miles) of territory, 6 to 10 percent of the country, and has completely destroyed about 60 border villages that analysts say could take a generation to rebuild and reinhabit.\nIn Beirut, the Lebanese government responded to Hezbollah’s rocket attacks on Israel in March by banning the group’s military activities. Then, in October, the Lebanese Army stopped a van smuggling explosives at a checkpoint and arrested the transporters. Hezbollah admitted that the explosives were its own and would be used to fight Israel. The group requested that the explosives be returned, but the Lebanese government refused and instead, on December 1, referred the case to Lebanon’s highest security court.\nHezbollah responded by sending its followers into the streets, where it conducted more than 20 days of protests, including a large rally on December 20 that attracted thousands to downtown Beirut.\n“It is the ongoing struggle between two projects,” Munir Rabih, a Lebanon-based political writer and analyst, wrote recently on social media. “Diplomats say [Hezbollah] may propose rotating the presidency, creating a vice president of the republic from the Shia community, having a Shia army commander or rotating that post among the sects, and constitutionally reserving the Finance Ministry for the Shia community, among other demands. Others object to these proposals, insisting on parity and on leaving the structure of the system unchanged.\n“In such cases, the balance of power on the ground usually decides the outcome,” Rabih added, explaining why Hezbollah has put so much stock in its street protests. “This is what the Lebanese state considers its main challenge, so it is seeking to prevent Hezbollah from achieving its goals through force and by mobilising the street.”",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Clarence Munyai, South Africa’s men’s 200m record holder, dies at 28",
+   "enlace": "https://www.aljazeera.com/sports/2026/12/26/clarence-munyai-south-africa-athletics-men-200m-record-holder-dead?traffic_source=rss",
+   "publicada": "2026-12-26T05:47+00:00",
+   "vista": "2026-12-26T06:34+00:00",
+   "resumen": "Munyai had set the South African 200m record of 19.69 seconds in Pretoria in March 2018, a mark that remains unbeaten.",
+   "texto": "Clarence Munyai, South Africa’s men’s 200m record holder, dies at 28\nMunyai had set the South African 200m record of 19.69 seconds in Pretoria in March 2018, a mark that remains unbeaten.\nSouth Africa’s 200 metres record holder Clarence Munyai, who recently switched to the doping-friendly Enhanced Games, has died at the age of 28, Athletics South Africa said Friday.\nMunyai died on Christmas Eve, the association said, quoting a statement from his family.\n“Clarence ‌was a much-loved son, brother and family member, and his passing has left a great void in our hearts,” his family said in a statement, without giving the cause of his death.\nMunyai made headlines earlier this year when he stepped away from traditional athletics to join the Enhanced Games, a competition that allows athletes to use medically supervised performance-enhancing substances.\nEarlier, he had set the South African 200m record of 19.69 seconds in Pretoria in March 2018, a mark that remains unbeaten.\nHe also won bronze in the 200m at the 2022 African Championships in Mauritius.\nMunyai was part of the South African 4x100m relay quartet that set an African record of 37.65 seconds at the 2019 World Athletics Championships in Doha, Qatar.\nThe team later won gold at the 2021 World Athletics Relays, but was stripped of the medal after Thando Dlodlo tested positive for a banned substance.\nMunyai made his Olympic debut at the 2016 Rio Games before representing South Africa at the Tokyo 2020 Olympics and multiple World Athletics Championships.\nHis achievements also included an African U-20 title and a world U-20 best over 300m in 2017.\nActing Athletics South Africa president Jean Verster eulogised Munyai as an exceptional talent who represented the country with distinction.\n“His speed, determination and contribution to South African athletics will remain part of our sporting history,” Verster said.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "North Korea’s leader attends opening of ski resort with daughter in tow",
+   "enlace": "https://www.aljazeera.com/news/2026/12/26/north-koreas-leader-attends-opening-of-ski-resort-with-daughter-in-tow?traffic_source=rss",
+   "publicada": "2026-12-26T05:32+00:00",
+   "vista": "2026-12-26T06:34+00:00",
+   "resumen": "Kim Jong Un's daughter, Kim Ju Ae, widely seen as his heir, has been increasingly seen at his side.",
+   "texto": "North Korea’s leader attends opening of ski resort with daughter in tow\nKim Jong Un’s daughter, Kim Ju Ae, widely seen as his heir, has been increasingly seen at his side.\nNorth ‌Korean leader Kim Jong Un has attended the grand opening of a ski resort near the country’s border with China, and his teenage daughter has been captured skiing down one of its slopes, according to state media.\nKim cut the ribbon at the opening ceremony of the Samjiyon mountain resort on Thursday with his wife and daughter, the state-run Korean Central News Agency (KCNA) reported on Saturday.\nThe leader praised the resort as proving the success of the ruling Workers’ Party’s construction policy, KCNA said.\n“He hoped that the area will be renowned as an attractive ski resort conducive to the promotion of the physical training of the DPRK people and their civilised life,” the news agency said, using the acronym of the country’s official name, the Democratic People’s Republic of Korea.\nThe isolated country has been stepping up efforts to develop its tourist destinations as it seeks to secure new sources of revenue in the face of significant international sanctions.\nKCNA also released photos of Kim’s daughter, Kim Ju Ae, during the visit, including one showing her skiing. Widely believed to be his heir, she has been increasingly seen at her father’s side during state business.\nThe city of Samjiyon, where the resort is located, is close to Mount Paektu, considered by North Koreans to be the sacred birthplace of Kim Jong Un’s father, Kim Jong Il, the second member of the Kim family to rule North Korea.\nKim Jong Un has overseen the development of a number of large-scale building projects, including resorts, water parks and apartment complexes since he came to power in 2011.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "US warship spotted near Cuba as military tensions escalate",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss",
+   "publicada": "2026-12-26T05:16+00:00",
+   "vista": "2026-12-26T06:34+00:00",
+   "resumen": "US Navy warship Hershel \"Woody\" Williams was spotted off the Cuban coast as tensions rise amid fears of a US strike.",
+   "texto": null,
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "Euronews",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Meet the Europeans who brought data centre plans to a halt in 2026",
+   "enlace": "https://www.euronews.com/2026/12/26/meet-the-europeans-who-brought-data-centre-plans-to-a-halt-in-2026",
+   "publicada": "2026-12-26T06:02+00:00",
+   "vista": "2026-12-26T06:34+00:00",
+   "resumen": "European citizens have proved that even a single petition can derail a billion-euro AI data centre project.",
+   "texto": "European citizens have proved that even a single petition can derail a billion-euro AI data centre project.\n2026 will go down as the year that Europeans said no to data centres.\nWidespread concerns over the industry’s enormous appetite for energy, water and land have fuelled protests from Finland to Italy. In some cases, they led to change.\nAccording to the European Data Centre Monitor, more than 70 projects were rejected or restricted between January and April 2026 – more than in all of 2025.\nWhile many of the battles are far from over, some grassroots campaigns have already secured some major victories. This year, a citizens’ petition, a court challenge and even a single planning appeal have proven enough to halt major developments.\nFrench citizens get an AI data centre put on pause\n“We learned about this project through the national press,” says Gaby, a member of Assez DC Rovaltain – pronounced like ‘AC/DC’ – who asked to be identified by a pseudonym amid ongoing legal proceedings.\nHer citizens’ collective is opposing the construction of an AI supercomputer in Alixan, near Valence. The lack of information, warning and even time to respond left the group scrambling to organise its opposition.\nMembers of the public had just two months to gather documents, find a lawyer and file their legal challenge, Gaby says.\nWorking with French associations such as Friends of the Earth, they managed to get developer Sesterce’s construction permit suspended on 10 July, after a court in Grenoble ruled that the project failed to undergo an environmental impact assessment.\nThe suspension is a temporary victory, though. Gaby estimates that a final judgment could come in late 2027 or early 2028, but the battle looks far from over no matter the result.\n“We’re not only taking legal action,” she tells Euronews Earth. “We also organise public events to raise awareness about what data centres are, what this industry is made of and what its impacts are. We should all ask whether we want this – and on what terms.”\nEnvironmentalists halt work at two Google sites in Finland\nIn September, Google announced a €13 billion investment in Finland – its biggest in Europe to date – to expand its AI infrastructure.\nLess than a month later, Finnish regulators ordered the company to stop work at two planned data centres in Muhos and Kajaani.\nThe Finnish Association for Nature Conservation alerted local authorities that the company had sidestepped the law by quietly clearing more than 300 hectares of forest in Muhos the previous winter.\nUnder Finnish law, developers have to complete an environmental impact assessment before clearing more than 200 hectares of forest for development.\n“Such flagrant disregard for the law is extremely rare,” the association said in a statement back in X.\nThe Finnish police are currently investigating whether the company violated environmental laws, and the suspension will stay in place until Google completes the necessary environmental impact assessments.\nThe police expect to conclude their investigation in 2027. So far, Google hasn’t provided an expected date to resume construction.\nAn Italian town forces a developer to scrap plans for a 120 MW data centre\nIn July, about 300 people protested outside a council meeting in Travagliato – near the Lombardy city of Brescia – over plans to build one of Italy’s largest data centres.\nThe facility would have occupied 14 hectares of farmland and could have used as much electricity as 300,000 homes every year, according to Corriere della Sera.\nTwo local citizens’ groups called on the authorities to reject the project over concerns about water consumption, the loss of farmland and rising local temperatures. It worked.\nIn August, the mayor came out against the development after the company failed to provide sufficient information about its environmental impact. By September, developer East Gate had withdrawn its planning application.\nJust one person overturns plans for a €1.5 billion data centre in Ireland\nIn Ireland, a single citizen’s appeal was enough to stop a multimillion-euro data centre.\nMayo County Council had approved plans for a 29,000-square-metre facility in Killala in 2025. The data centre would have needed 50 megawatts of electricity – enough to power more than 100,000 Irish homes every year.\nAt the time, there were five public objections – one of them from bestselling novelist Sally Rooney, who described the project as a “wasteful consumption of electricity”.\nAll it took was one to stop it.\nColin Doyle, a resident of County Clare, appealed the decision. In September, Ireland’s national planning authority sided with him.\nThey said the developer – US firm Avaio Digital – had failed to prove that the local grid could support the data centre or that the project aligned with Ireland’s climate commitments.\nIn December, Avaio Digital announced it was closing its sole Irish subsidiary.\nA German town chooses farmland over data centre expansion\nIn May, a citizens’ initiative led by Steffi Wiegand submitted a petition opposing a data centre near Stockhausen, on the outskirts of Eisenach, in the German state of Thuringia.\nThe group wanted to protect 80 hectares of farmland, wildlife habitats and a corridor that channels cool air into the city.\nThe petition gathered 432 valid signatures. Under regional law, the city council had two months to respond – in a reversal of trends, it agreed with the petitioners.\nIn July, the council voted 19-16 in favour of preserving the farmland, prompting the mayor to withdraw his planning proposal. In November, the city confirmed it would respect the decision, although it has not ruled out building data centres elsewhere.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Euronews",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Latest news bulletin | December 26th, 2026 – Morning",
+   "enlace": "https://www.euronews.com/video/2026/12/26/latest-news-bulletin-december-26th-2026-morning",
+   "publicada": "2026-12-26T06:00+00:00",
+   "vista": "2026-12-26T06:34+00:00",
+   "resumen": "Catch up with the most important stories from around Europe and beyond this December 26th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+   "texto": "Catch up with the most important stories from around Europe and beyond in this Euronews news bulletin. In just a few minutes, our newsroom brings you the latest news and breaking news across world affairs, business, politics, culture, entertainment and travel, with the context you need to make sense of a fast-moving day. Reported with the independence and the European perspective that define Euronews, this regular round-up gives you a clear and reliable overview of the stories shaping our world right now, wherever you are watching from.\n          \n          ADVERTISEMENT\n        \n          \n          ADVERTISEMENT",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Euronews",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Europe’s best hikes and treks for outdoor adventures in 2027",
+   "enlace": "https://www.euronews.com/2026/12/26/europes-best-hikes-and-treks-for-outdoor-adventures-in-2027",
+   "publicada": "2026-12-26T06:00+00:00",
+   "vista": "2026-12-26T06:34+00:00",
+   "resumen": "From challenging trails to scenic coastal walks, here’s some of the best places in Europe to explore on foot in 2027.",
+   "texto": "From challenging trails to scenic coastal walks, here’s some of the best places in Europe to explore on foot in 2027.\nAre you looking to swap city breaks for hiking and walking trails in 2027?\nWith a wealth of routes across the continent, Europe has plenty to offer adventurous travellers.\nFrom leisurely strolls featuring volcanic landscapes and dramatic mountain peaks to coastal trails and historic pilgrimage paths, here are some of the best hikes and walks to add to your adventure travel bucket list for 2027.\nAlpe Adria Trail, Segment 25: Bovec-Drežnica (Kobarid), Slovenia\nIn Slovenia, the Alpe Adria Trail, Segment 25 from Bovec to Drežnica spans 22.5 kilometres and takes no longer than about six and a half hours to complete.\nFor adventure tourists who are also set-jetters at heart, the route’s Bovec Valley lent its picturesque scenery to 2008 film \"The Chronicles of Narnia: Prince Caspian\".\nFollowing the emerald-green Soča River, hikers will also see canoeists and visitors on rafts navigating around Mount Polovnik.\nBlue Eye Trail via Ndërlysaj, Albania\nAccording to AllTrails’ 2027 trends report, Albania will be one of Europe’s “next big hiking destinations”, with summer 2026 interest in Albanian trails having skyrocketed to 129%. A scenic route like the Blue Eye Trail via the mountainous village of Ndërlysaj in southern Albania makes it easy to see why.\nWinding 7.2 kilometres in length, the path leads to Syri i Kaltër, otherwise known as the Blue Eye from the striking colour of the water. The spring is made of rich karst water and is surrounded by hectares of lush greenery.\nBrennisteinsalda Loop from Landmannalaugar, Iceland\nRanked No.7 on AllTrails’ highest-rated trails of 2026, this Icelandic route loops 9.3 kilometres in the country’s southern highlands.\nAlong the way, hikers will pass the Laugahraun lava field full of obsidian, as well as the Vondugil Canyon – a valley of small streams.\nA landmark not to miss, however, is the colourful Brennisteinsalda volcano. Standing at 855 metres above sea level, it features yellow and orange sulphur spots alongside green mosses and blue and black hues from lava and ash.\nDue to deep snow and other seasonal hazards, mark June to mid-September in your calendar to take this hike.\nCoast to Coast Walk, England\nFor views of rural England, the Coast to Coast Walk stretches 306 kilometres from the Irish Sea to the North Sea, passing by the Lake District, the peaks of the Yorkshire Dales and the North York Moors.\nListed as a National Trail in March 2026, hikers will enjoy sights of high fells, upland hay meadows, upland rivers and moorland.\nFor history buffs, there are also iron age hillforts, medieval castles and a Cold War military base along the way.\nGR132 Circular, La Gomera, Spain\nLocated on La Gomera in the Canary Islands, and listed among Lonely Planet’s selection of the world’s best hikes, the GR132 Circular is a challenging route that takes roughly 49 hours to complete on foot and engulfs the island's perimeter.\nThe circular trail begins at the island’s capital, San Sebastián de La Gomera. This historical quarter is adorned with protected landscapes, including the Benchijigua Integral Nature Reserve, which is home to endemic and endangered species.\nAcross terraced slopes, small hamlets, natural viewpoints, and striking coastal stretches, hikers may be able to see Tenerife and Mount Teide, an active volcano on the Canary Islands, on clear days from the north and northeastern parts.\nGR20, Corsica, France\nFor breathtaking landscapes of the Corsican mountains, the challenging GR20 spans 200 kilometres and takes approximately 14 to 16 days to trek across its rocky terrain.\nThe southern section stretches across 80 kilometres and is the most accessible. It leads to the jagged peaks, high rocky cliffs and pine trees of Aiguilles de Bavella, to reach the Incudine Summit – the highest point in southern Corsica at 2,134 metres. While to the north, hikers can expect high altitude gaps full of technical passages.\nLake Oeschinen - Oberbärgli, Switzerland\nIn southwestern Switzerland, in the Bernese Oberland, this 7.6 kilometre-long loop starts at the mountainous landscape of Oeschinensee. Lake Oeschinen’s turquoise blue water can be experienced from rowing a boat, while in the summer months, the lake is open for bathing.\nThe loop also offers sweeping views of peaks, such as Doldenhorn and the Blüemlisalp range. Along the way, especially from Oberbärgli, it leads to steep rocky steps on the way to Unterbärgli.\nPremužić Trail, Croatia\nSelf-styled by the country’s tourism board as “the most beautiful hiking trail in Croatia”, this 57 kilometre route leads hikers to the Velebit Mountain chain. The latter is replete with untamed landscapes, including dramatic cliffs, forests and diverse wildlife.\nAlthough accessible year-round, during the warmer months hikers are treated to vibrant greens in the meadows and valleys along the way, as well as in the coniferous forest. Hikers can also detour to explore the Northern Velebit National Park, which covers an area of 2,200 square metres – making it the largest single protected area of land in Croatia.\nThe construction of this historic trail dates back to 1930, where it was built over four years.\nThree Peaks of Lavaredo, Italy\nIn the heart of the Dolomites, this 10.1 kilometre-long circuit crosses panoramic mountain passes – this includes the jagged peaks of the Cadini di Misurina group, Mount Paterno, Sesto Dolomites, Mount Cristallo and Mount Antelao.\nAt the foot of the mountains, hikers will find the crystal clear waters of Lake Misurina and Lake Santa Caterina.\nThe loop can take around three to four hours to complete and with modest elevation gain, it’s suitable for even less experienced hikers.\nVia Francigena, England, France, Switzerland and Italy\nFancy a hike that takes you across history, and four countries?\nThe Via Francigena was once a pilgrimage and trade route that connected Canterbury in England with Rome in Italy. Today, across 3,000 kilometres, it takes hikers across some of Europe’s oldest paths, stretching from England to France, Switzerland and Italy.\nWith a choice of plains, hills and mountain routes with varying levels of challenge, taking the route during spring offers a mild climate and sight of lush landscapes. During the autumn, it’s less crowded, but mountain areas, like St. Bernard Pass, tend to get snow early before winter starts.\nYr Wyddfa (Snowdon) via Llanberis Path, Wales\nRanking the ninth most-visited trail for AllTrails members in 2026, the Llanberis Path to Yr Wyddfa (Snowdon) in Eryri National Park offers visitors a 15 kilometre route across scenic Welsh landscapes.\nThe route is the most gradual ascent to the summit of Yr Wyddfa and is particularly popular with first-time visitors to the mountain, with a “long, gradual ascent up to the summit, where breathtaking views await”.\nWith more than 7,000 reviews in 2026, the Llanberis Path was often described as both “spectacular” and “magical”.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Euronews",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "The 'AI dollar' is crushing the euro. Could parity be next in 2027?",
+   "enlace": "https://www.euronews.com/2026/12/26/the-ai-dollar-is-crushing-the-euro-could-parity-be-next-in-2027",
+   "publicada": "2026-12-26T05:18+00:00",
+   "vista": "2026-12-26T06:34+00:00",
+   "resumen": "The euro has lost 9.1% against the dollar in 2026, its worst year since 2015, despite three ECB rate rises. Here is what banks expect for 2027.",
+   "texto": "The euro has lost 9.1% against the dollar in 2026, its worst year since 2015, despite three ECB rate rises. Here is what banks expect for 2027.\nThe euro has survived a debt crisis, a pandemic and an energy shock. In 2026, it faced a different challenge: the resurgence of the US dollar, fuelled in part by America's artificial intelligence boom.\nThe euro fell below $1.07 on 16 December, touching $1.0662, its weakest level since March 2025. It had recovered to around $1.0704 by 22 December.\nThe euro has fallen nearly 9% against the dollar in 2026, putting it on track for its steepest annual decline since 2015, when it lost just over 10%.\nThat marks a sharp reversal from January, when the euro climbed above $1.20 to its highest level in more than four years.\nDeutsche Bank has described the phenomenon as the \"AI dollar\": a currency supported by the artificial intelligence boom and the foreign investment flowing into US assets.\nThree rate rises, and a wider gap\nIn theory, higher interest rates support a currency because they reward investors for holding it. On that score the European Central Bank did more than its US counterpart this year. It raised borrowing costs three times, in June, September and December, taking its deposit rate from 2% to 2.75%. The Federal Reserve moved twice, to a range of 4% to 4.25%.\nCurrency traders, however, look at where rates are going. At its December meeting the Fed pencilled in two more increases for 2027, while many economists believe the ECB has finished.\nThe bond market shows the gap.\nGermany's two-year government bond yield stood at around 3.09% on 22 December, while the US equivalent was around 4.86%. The extra return for holding short-term American debt was therefore almost 1.8 percentage points.\nThat extra yield works like a magnet. Large investors can move cash quickly to wherever it earns more, and to buy American debt they first have to buy dollars. Every time the gap widens, the pull gets stronger, and the euro pays for it.\nAn economy running at a different speed\nBehind that gap is growth. The US economy expanded at an annualised pace of 4.3% in the third quarter. The eurozone grew 0.4% on the quarter, or about 1.6% on the same annualised basis, which makes the American pace nearly three times as fast.\nIt is not a one-off. Measured year on year, US growth has beaten the eurozone's for 15 consecutive quarters, a run that began in early 2023.\nAI is doing much of the work. Investment in computers, other information-processing equipment and software accounted for roughly 1.5 points of the 4.3% growth rate, or about a third. In the eurozone, investment barely contributed at all.\nWall Street, the dollar's new best customer\nTo buy American shares, foreign investors generally need dollars, and they have been buying on a huge scale.\nFor decades US government bonds were the main gateway for foreign money. In 2025 the order was reversed: overseas investors bought a net $740 billion of US shares, against $428 billion of Treasury notes and bonds, according to US Treasury data.\nIn 2026 the race has been much closer. In the first 10 months of the year, foreigners bought a net $314 billion of shares and $341 billion of Treasuries. What they already own tells the bigger story: about $24.8 trillion of American equities, three times their holdings of longer-term Treasuries.\nThe appetite for shares came in a burst. Between April and June, net purchases reached $427 billion, almost four times those of Treasuries. They then slowed sharply, to just $19 billion between July and October.\nThe slowdown has not yet hurt the dollar. When technology shares tumbled in November, Deutsche Bank's tracker of more than 100 foreign-based funds recorded the largest wave of buying of the year.\nThat dependence is also the dollar's weak spot. George Saravelos, Deutsche Bank's global head of currency research, compared it with the dotcom era, when the currency kept rising for well over a year after US shares had peaked, then entered a long decline. This time, he said, the turn could come faster, because money invested in shares is quicker to leave.\nHow close is parity?\nThe last time the euro traded below one dollar, in 2022, it sank as low as $0.9536.\nNone of the analysts reviewed by Euronews has parity as their central scenario for 2027, but they disagree on the direction.\nBank of America is among those urging caution on the euro. Its currency strategists, led by Adarsh Sinha, advise clients not to fight the dollar until US interest rates peak and oil prices fall. They also see political risk in Paris, where a presidential election is due in the spring, as a threat to the single currency. \"France skews EUR risks lower,\" the bank said in its 2027 outlook.\nThe growth gap is part of the argument. Claudio Irigoyen, the bank's head of global economics, expects the US economy to expand by 2.3% next year and the eurozone by just 0.8%. While the Fed is set to keep raising rates, Bank of America believes a weak eurozone economy will eventually push the ECB to cut them.\nIn one of its latest reports, the bank acknowledged that the dollar has climbed further than interest rates alone would justify. Even so, it expects any pullback to be shallow, because investors have not yet built up large bets on the currency.\nJ.P. Morgan is the most pessimistic of the banks reviewed. It sees the euro at $1.07 in March and $1.05 by the end of 2027, as US yields pull further ahead. Dutch bank ABN AMRO also expects the euro to stay weak next year, with a recovery only in 2028.\nOthers expect the euro to suffer first and recover later. Deutsche Bank sees it at around $1.08 through the first half of 2027 and back at $1.15 by the end of the year. \"The Euro looks unable to recover recent losses until there is resolution in French politics,\" Saravelos and his colleague Tim Baker said in the bank's outlook, adding that the balance of risks should improve as the year goes on.\nJapan's MUFG has almost the same path, with the euro at $1.08 in March and $1.15 by December. ING warns of a possible dip to between $1.05 and $1.07 in January, followed by a climb to $1.16 by the end of the year as US inflation cools.\nUBS also has $1.16 as its central forecast for the end of 2027. Its scenarios show how closely the exchange rate is now tied to AI: if the boom turned to bust, the Swiss bank would expect the euro to reach $1.20.\nEbury, a financial services firm specialising in currencies, leans towards a rebound too. \"We remain cautiously bullish on the euro,\" its lead FX strategist Roman Ziruk said, adding that the recent sell-off had gone too far.\nWhat could bring parity back\nThe scenario that would put parity back on the table also comes from Bank of America, this time from its chart analysts. Technical strategist Paul Ciana said a decisive break higher in the dollar index, which tracks the currency against six peers, could open the way to 110, then 114.78 and potentially 120.\nThe dollar index slipped to 106.18 on Monday, 21 December. The last time it stood near 114.78, in September 2022, the euro was worth about 96 cents.\n\"In this scenario, euro is very vulnerable,\" Ciana said.\nFor that to happen, the US economy would probably have to keep outrunning Europe and foreign savers would have to keep paying for it. The strength of the US economy, the direction of interest rates and the appetite for American assets will all help determine whether the dollar's rally has further to run.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "France 24",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Ukraine war live: Russian missiles hit Kyiv after Christmas truce ends",
+   "enlace": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
+   "publicada": "2026-12-26T06:05+00:00",
+   "vista": "2026-12-26T06:34+00:00",
+   "resumen": "Russian ballistic missiles struck Kyiv about an hour after the 48-hour Christmas ceasefire expired on Friday night. Explosions rocked the Ukrainian capital and residents were urged to take shelter, Kyiv Mayor Vitali Klitschko said. Follow our liveblog for the latest developments.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends"
+  },
+  {
+   "fuente": "elDiario.es",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "De transportar medicamentos a evaluar los daños: así podrían ayudar los drones a las ciudades azotadas por tifones",
+   "enlace": "https://www.eldiario.es/spin/transportar-medicamentos-evaluar-danos-ayudar-drones-ciudades-azotadas-tifones-pm_1_13757632.html",
+   "publicada": "2026-12-26T06:30+00:00",
+   "vista": "2026-12-26T06:34+00:00",
+   "resumen": "Investigadores chinos han desarrollado mapas de exclusión aérea para identificar posibles rutas seguras para los drones durante fenómenos meteorológicos extremos Drones y aviones: obligados a entenderse para compartir los cielos Los fenómenos meteorológicos extremos como tifones, monzones, lluvias torrenciales o inundaciones, suelen dificultar las labores de los servicios de emergencia, sobre todo cuando estas ponen en peligro la integridad física de los trabajadores. En este contexto, los drones no tripulados podrían convertirse en grandes aliados para hacer determinadas tareas . Sin embargo,",
+   "texto": "De transportar medicamentos a evaluar los daños: así podrían ayudar los drones a las ciudades azotadas por tifones\n0\nLos fenómenos meteorológicos extremos como tifones, monzones, lluvias torrenciales o inundaciones, suelen dificultar las labores de los servicios de emergencia, sobre todo cuando estas ponen en peligro la integridad física de los trabajadores. En este contexto, los drones no tripulados podrían convertirse en grandes aliados para hacer determinadas tareas. Sin embargo, garantizar su seguridad durante el vuelo en condiciones de viento extremo sigue siendo uno de los principales desafíos del sector.\nUn equipo de investigadores de la Universidad Sun Yat-sen, la Administración Meteorológica de China, la Universidad Metropolitana de Hong Kong y el Observatorio de Hong Kong ha estudiado cómo podrían utilizarse los drones en entornos urbanos durante el paso de un tifón, identificando las zonas en las que las condiciones meteorológicas permitirían su circulación.\nLa investigación, publicada en la revista científica Physics of Fluids, explora las posibilidades de utilizar estos dispositivos para entregar suministros de emergencia, transportar medicamentos o evaluar los daños provocados por el fenómeno meteorológico sin necesidad de exponer directamente a los seres humanos.\nHasta ahora, los vehículos aéreos no tripulados se han utilizado generalmente en condiciones meteorológicas favorables, mientras que las investigaciones sobre los efectos de los tifones en las ciudades se han centrado principalmente en analizar la resistencia de los edificios en relación a los fuertes vientos.\nLa influencia de los edificios en las condiciones de vuelo\n“Los vientos fuertes y las turbulencias pueden afectar la estabilidad del vuelo, aumentar el consumo de energía y reducir la autonomía”, explica Ziyong Cao, autor del estudio. “Estos desafíos se complican aún más en las ciudades, donde los edificios pueden alterar significativamente la velocidad y la dirección del viento local”.\nPara intentar solucionar este problema, los investigadores realizaron una serie de simulaciones que combinaban datos de pronósticos meteorológicos con las condiciones locales del viento. A partir de esta información, elaboraron mapas de exclusión aérea que tienen en cuenta la velocidad del viento, las turbulencias y la distribución de los edificios.\nLa presencia de estas construcciones puede crear diferencias considerables entre distintos puntos de una misma ciudad. Mientras que algunas zonas pueden quedar parcialmente protegidas de las fuertes corrientes de aire, otras pueden experimentar un aumento de la velocidad del viento, dificultando el desplazamiento de los drones.\nEn una de las simulaciones realizadas, los investigadores comprobaron que un cambio en la dirección del viento provocaba que la superficie de exclusión aérea a 90 metros de altura pasara de aproximadamente un 5% a casi un 16%. Esta circunstancia obligaba al dron a modificar su trayectoria para evitar las zonas consideradas peligrosas.\nEntender las condiciones locales ayuda a realizar con éxito la operación\nOtro de los aspectos analizados por los científicos fue el consumo energético de estos dispositivos. En una de las simulaciones, un dron que regresaba a su base después de entregar su carga necesitó más energía durante el trayecto de vuelta que durante el de ida, pese a transportar menos peso, debido a los cambios en las condiciones del viento. “Al considerar cómo interactúan los vientos cambiantes con los edificios, podemos identificar mejor los posibles riesgos de vuelo y planificar rutas adecuadas”, señala Cao.\nLos investigadores advierten de que su trabajo no pretende demostrar que los drones puedan operar de forma segura durante cualquier tifón. El objetivo es identificar las circunstancias en las que las condiciones locales permiten realizar determinadas operaciones y reconocer cuándo es necesario suspender los vuelos por motivos de seguridad.\nEsta informacion es especialmente relevante teniendo en cuenta que las condiciones meteorológicas pueden cambiar rápidamente, tanto durante el transcurso de una operación como entre diferentes puntos del recorrido. Una trayectoria inicialmente adecuada podría dejar de serlo antes de que el dispositivo completara su misión.\n“Un mensaje importante que hemos visto durante la investigación es que una ciudad no experimenta los vientos de un tifón de manera uniforme”, afirma Cao. “Incluso dentro de un área urbana relativamente pequeña, algunas zonas pueden estar expuestas a fuertes vientos, mientras que otras están parcialmente protegidas por edificios”.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "elDiario.es",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Roma abre al público por primera vez una histórica red de túneles subterráneos escondida bajo el Capitolio",
+   "enlace": "https://www.eldiario.es/spin/roma-abre-publico-primera-vez-historica-red-tuneles-subterraneos-escondida-capitolio-pm_1_13757900.html",
+   "publicada": "2026-12-26T05:59+00:00",
+   "vista": "2026-12-26T06:34+00:00",
+   "resumen": "El nuevo recorrido turístico de la Ciudad Eterna permitirá descubrir los restos de un barrio demolido por orden de Mussolini y otros vestigios de la antigua Roma Dónde se esconde la muralla romana oculta que podrás visitar en el centro de Barcelona Roma ha ampliado su oferta cultural y turística con la apertura de un espacio que hasta ahora no había estado abierto al público. Se trata de la Gruta Capitolina , una histórica red de túneles subterráneos situada bajo el Capitolio , una de las siete colinas sobre las que se asentaba la antigua Roma y uno de los lugares más emblemáticos de la capita",
+   "texto": "Roma abre al público por primera vez una histórica red de túneles subterráneos escondida bajo el Capitolio\n0\nRoma ha ampliado su oferta cultural y turística con la apertura de un espacio que hasta ahora no había estado abierto al público. Se trata de la Gruta Capitolina, una histórica red de túneles subterráneos situada bajo el Capitolio, una de las siete colinas sobre las que se asentaba la antigua Roma y uno de los lugares más emblemáticos de la capital italiana.\nBajo la plaza diseñada por Miguel Ángel, las oficinas históricas del ayuntamiento y las instalaciones museísticas del Capitolio se esconde un entramado de galerías que ha desempeñado diferentes funciones a lo largo de los siglos, tambien conocido como Grottoni del Campidoglio. Ahora, tras un proceso de restauración de dos años, los visitantes podrán adentrarse por primera vez en este espacio y descubrir algunos de los vestigios del pasado de la Ciudad Eterna. “En esencia, son las entrañas de la colina Capitolina, lo que se podría llamar el corazón primordial de esta ciudad”, afirmó Claudio Parisi Presicce, superintendente arqueológico jefe de Roma, durante la presentación del nuevo recorrido.\nEl proyecto de restauración ha contado con una inversión de 2,34 millones de euros procedentes de los fondos de recuperación de la Unión Europea tras la pandemia de coronavirus. Los trabajos han permitido acondicionar las galerías para recibir visitantes y recuperar espacios de especial interés arqueológico que permanecían ocultos para el público.\nDe cantera a refugio antiaéreo durante la Segunda Guerra Mundial\nEl origen de estas galerías subterráneas se remonta a siglos atrás, cuando fueron excavadas para extraer toba, una roca volcánica utilizada como material de construcción en Roma. Con el paso del tiempo, las grutas fueron adquiriendo nuevas funciones en respuesta a las necesidades de los habitantes de la ciudad.\nAdemás de servir como almacenes y bodegas, los túneles llegaron a utilizarse como refugios antiaéreos durante la Segunda Guerra Mundial. Su historia está estrechamente vinculada a las transformaciones urbanísticas que ha experimentado la capital italiana y, especialmente, a las que tuvieron lugar durante el régimen fascista de Benito Mussolini.\nEn la década de 1930, Mussolini ordenó derribar buena parte del centro de Roma para construir amplias avenidas que reflejaran sus ambiciones imperiales. Estas actuaciones supusieron la desaparición de un barrio que se extendía por las laderas de la colina Capitolina y que albergaba viviendas particulares, talleres e iglesias.\nLa desaparición de este entramado urbano también modificó el uso de los espacios subterráneos. “En ese momento, las grutas perdieron el papel activo que habían desempeñado hasta entonces y se convirtieron en espacios de almacenamiento de materiales. Se siguieron utilizando como almacén hasta que llevamos a cabo los trabajos de restauración”, añadió Ersilia D’Ambrosio, la arqueóloga que ha dirigido el proyecto de restauración de las galerías.\nLos restos del templo más importante de la antigua Roma\nUno de los principales atractivos del nuevo recorrido se encuentra en una sala con techo abovedado que alberga parte de los cimientos del Templo de Júpiter Capitolino, considerado el templo más importante de la antigua Roma. Su incorporación a las visitas permitirá descubrir parte del patrimonio arqueológico que se conserva bajo la emblemática colina.\nLos visitantes también podrán contemplar vestigios de las construcciones que hace siglos poblaban la zona cercana al Capitolio, entre los que se incluyen piezas de cerámica y estucos, además de fragmentos de mármol pertenecientes a la época romana.\nLas visitas comenzarán hoy sábado y consistirán en recorridos guiados de 45 minutos. Debido a las características de las galerías subterráneas, el acceso estará estrictamente controlado y los grupos estarán formados por un máximo de diez personas, una limitación que responde a cuestiones de espacio, seguridad, ventilación y conservación del patrimonio.\nEl precio de la entrada general será de ocho euros, mientras que los residentes locales podrán acceder gratuitamente a este nuevo espacio cultural de la capital italiana.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Clint Eastwood rodó hace ocho años su película peor valorada como director: una joya olvidada que puedes ver en Netflix",
+   "enlace": "https://www.20minutos.es/cinemania/noticias/clint-eastwood-netflix-15-17-tren-paris-pelicula-peor-valorada-filmografia_6980121_0.html",
+   "publicada": "2026-12-24T11:14+00:00",
+   "vista": "2026-12-26T06:34+00:00",
+   "resumen": "Disponible en Netflix España, Clint Eastwood se reinventó en este largometraje a los 87 años, cuando ya no tenía nada que demostrar.",
+   "texto": "La peor noticia que podíamos recibir relacionada con Clint Eastwood se ha hecho realidad: el actor, director, productor y antiguo alcalde ha fallecido a los 96 años. La leyenda de Hollywood , cuya familia había confirmado recientemente su retirada del cine, ha dicho adiós definitivamente . Aunque muchos todavía quisiéramos pensar que en el cargador de su mágnum a 24 fotogramas por segundo, como en la secuencia que abre Harry el Sucio , quedaba al menos una bala. La jubilación de Eastwood, que ya colgó las botas como actor en Cry Macho , llegó tras Jurado nº2 , un magnífico drama judicial maltratado por su distribuidora . Sin destriparte nada de su argumento, solo te diremos que Jurado nº2 acaba como empezó verdaderamente la carrera de Eastwood: como un western. Sin embargo, la película que hoy venimos a reivindicar no es Jurado nº2 , que se reivindica sola, sino 15:17 Tren a París , disponible en Netflix . Junto, quizá, a Firefox: El arma definitiva o El principiante , 15:17 Tren a París es la película de cuantas Eastwood ha dirigido con peor reputación. La crítica la machacó, el público salió espantado de la sala y, suponemos, si no la nominaron a un Razzie fue porque los Razzie , con Harry Callahan, no se atreven. 15:17 Tren a la juventud El largometraje de Eastwood narra una historia muy Eastwood: la de tres amigos, dos de ellos militares, que recorren Europa en uno de los breves periodos de tregua que les concede el ejército. En su viaje, concretamente en el tren que los lleva a París, los tres chicos detectan que un terrorista pretende inmolarse en el vehículo y llevarse consigo a medio millar de personas. Así narrada, uno puede hacerse una idea de lo que va a mostrarle Eastwood en su película: la clásica biografía del héroe anónimo, del personaje con luces y sombras que, no obstante, da un paso en la dirección correcta cuando todos quedan paralizados. Algo similar a El francotirador . Pero en absoluto. En el contexto que enriquece a 15:17 Tren a París , no cabe olvidar que Clint Eastwood la rodó con 87 años . Es decir, con un legado a sus espaldas ya prácticamente finiquitado, nada que demostrar y un estilo que le permitía filmar cualquier cosa sin que tal cosa no fuese, al menos, una cosa a tener muy en cuenta. En cambio, Clint Eastwood decidió ser joven . Una película que rompió nuestras expectativas En lugar de tres actores consagrados para dar vida a los heroicos amigos (cuántos intérpretes habrían trabajado gratis en esta película), Eastwood se sirvió de las personas reales para que se “encarnasen” a sí mismas . A su alrededor, en cambio, dispuso a actores profesionales, como Jenna Fischer ( The Office ). Este giro le permite ensamblar la narración con el documental sin que el espectador sea consciente de la transición. Esta noción casi de la nueva ola francesa , en la que Eastwood jamás metió acaso un dedo en su carrera, viene acompañada por los detalles que el director prefiere contarnos de los soldados y su amigo. En lugar de partir del atentado y evolucionar hacia la gloria (breve) de quienes lo impidieron, Eastwood retrocede para contarnos su infancia, el nacimiento de su amistad, sus llamadas por Skype y, lo que es aun más interesante, para reflexionar sobre el destino del héroe . Durante el viaje ocioso de los chicos por Europa, no deja de plantearse una cuestión casi homérica: ¿puede el azar convertir a un hombre corriente en un hombre único? ¿O confluyen nuestras vidas, voluntariamente, hacia un punto aunque quienes las vivimos lo ignoremos? Pues todo eso es 15:17 Tren a París , cuya media en Filmaffinity es un 4’8 y un 5’3 en la mucho más generosa IMDb.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "The Objective",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Adiós a ‘Emily en París’: la tendencia que deja Lily Collins y que ya puedes encontrar en Zara",
+   "enlace": "https://theobjective.com/lifestyle/moda/2026-12-26/adios-a-emily-en-paris-la-tendencia-que-deja-lily-collins-y-que-ya-puedes-encontrar-en-zara/",
+   "publicada": "2026-12-26T06:30+00:00",
+   "vista": "2026-12-26T06:34+00:00",
+   "resumen": "La despedida de Emily en París llega con algo más que nuevos romances y escenarios de película. La serie de Netflix vuelve a convertir el vestuario […]",
+   "texto": "La despedida de Emily en París llega con algo más que nuevos romances y escenarios de película. La serie de Netflix vuelve a convertir el vestuario de sus protagonistas en uno de los grandes atractivos de la temporada. Y es que, una vez más, los estilismos de Emily Cooper, interpretada por Lily Collins, adelantan algunas de las tendencias que veremos durante los próximos meses. Después de conquistar París y Roma, la protagonista se adentra en nuevos escenarios con un armario en el que conviven estampados llamativos, prendas de inspiración mediterránea y combinaciones cromáticas atrevidas. Una selección de looks que ya deja algunas pistas sobre cómo vestiremos en 2027 y que podemos recrear sin necesidad de gastar demasiado. Marta Ortega: «La primera semana que trabajé en Zara de King’s Road pensé que no iba a sobrevivir; luego, te vuelves un poco adicto a la tienda» Marina Ochoa Los lunares vuelven al armario de Lily Collins Uno de los estampados que reclama protagonismo es el de lunares. Emily recupera este clásico con un conjunto de inspiración vintage, formado por un top ajustado y unos shorts de cintura alta en blanco y negro. Una estética que recuerda a los años 50 y que vuelve a demostrar que los topos nunca pasan de moda. Ver esta publicación en Instagram Una publicación compartida por Emily In Paris (@emilyinparis) Para incorporar esta tendencia al armario, Zara propone diferentes alternativas. Entre ellas destaca la WIND RESISTANT PUFFER JACKET , en tonos marrones y crudos, por 35,95 euros (ref. 3046/222/087). WIND RESISTANT PUFFER JACKET (3046/222/087) También cuenta con el VESTIDO MIDI LUNARES LAZO , por 35,95 euros (ref. 4387/108/087). VESTIDO MIDI LUNARES LAZO (4387/108/087) Mango también se suma a esta apuesta con su Blusa cruzada topos , por 19,99 euros, confeccionada en tejido plisado y perfecta para combinar con unos pantalones flare negros. BLUSA CRUZADA TOPOS El estilo mediterráneo y bohemio conquista la serie La inspiración griega también tiene su reflejo en los estilismos de Emily. Los tejidos ligeros, los bordados calados, los tonos naturales y las prendas de aire artesanal protagonizan algunos de sus looks más veraniegos. Las tendencias que deja ‘Emily en París’ para 2027 Una estética mediterránea que regresa cada temporada y que encuentra en los shorts bordados una de sus prendas imprescindibles. @EMILYINPARIS Zara cuenta con los ZW COLLECTION EMBROIDERED SHORTS , por 49,95 euros (ref. 6895/248/330). ZW COLLECTION EMBROIDERED SHORTS (6895/248/330) Mango, por su parte, propone unos Shorts de algodón bordados calados en color crudo y otros Shorts calados bordados en verde, dos alternativas que también se pueden encontrar rebajadas. SHORTS DE ALGODÓN BORDADOS CALADOS- SHORTS CALADOS BORDADOS Los estampados étnicos, los abalorios y los vestidos de inspiración artesanal completan esta tendencia. Zara reúne cuatro propuestas que encajan con ese espíritu bohemio. Por un lado, el VESTIDO LENCERO ABALORIOS ZW COLLECTION (ref. 3210/243/303) y el VESTIDO HALTER ESTAMPADO (ref. 8021/158/330). VESTIDO LENCERO ABALORIOS ZW COLLECTION ( 3210/243/303) – VESTIDO HALTER ESTAMPADO (8021/158/330) Por otro, el VESTIDO BORDADOS ABALORIOS ZW COLLECTION (ref. 6895/264/300) y el VESTIDO TERCIOPELO BORDADOS ZW COLLECTION (ref. 6895/261/615). VESTIDO BORDADOS ABALORIOS ZW COLLECTION (6895/264/300) – VESTIDO TERCIOPELO BORDADOS ZW COLLECTION (6895/261/615) Los colores vibrantes vuelven a ser protagonistas Si algo define el armario de Emily Cooper es su capacidad para arriesgar con el color. En esta nueva temporada, la protagonista apuesta por una combinación especialmente llamativa: una americana de inspiración ochentera, unos shorts amarillo intenso y unos zapatos de tacón azules. La mezcla de tonalidades vibrantes vuelve a ganar terreno y demuestra que los estilismos más atrevidos también pueden convertirse en una apuesta para el día a día. Amarillo y azul, rosa y naranja o verde y rojo son algunas de las combinaciones que permiten jugar con el armario y salir de los tonos más neutros. Con estos primeros estilismos, Emily en París vuelve a confirmar que la moda es uno de los grandes protagonistas de la ficción. Una despedida que, al menos en cuestión de tendencias, promete seguir inspirando nuestros próximos looks.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Benfica ataca mercado de inverno. Os três desejos de Marco Silva",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3105094/benfica-ataca-mercado-de-inverno-os-tres-desejos-de-marco-silva#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-26T06:23+00:00",
+   "vista": "2026-12-26T06:34+00:00",
+   "resumen": "",
+   "texto": "O mercado de transferências de inverno abre dentro de, sensivelmente, uma semana, e o Benfica já está ativo em busca de dar alguns retoques no plantel principal, depois de Marco Silva ter identificado as principais lacunas do mesmo, de acordo com informações veiculadas pela edição deste sábado do jornal A Bola. O grande objetivo passa por segurar as 'jóias da coroa' (entre elas, Gianluca Prestianni, que, ainda esta semana, assinou um novo contrato, válido até junho de 2031 e com uma cláusula de rescisão no valor de 110 milhões de euros), e, em simultâneo, dar outra profundidade a um plantel onde, acredita a direção liderada por Rui Costa, faltam alternativas. O grande sinal de alerta para este facto surgiu no passado dia 26 de novembro, aquando da pesada derrota sofrida na deslocação à Doosan Arena, perante o Viktoria Plzen, por 4-0, em partida a contar para a quinta jornada da fase de liga da Liga Europa, uma competição na qual os encarnados mantêm grandes ambições. O sucessor de Marco Silva promoveu uma autêntica 'revolução' no onze inicial, dando a titularidade a alguns dos jogadores menos utilizados, como foi o caso de Alessandro Circati ou Jakub Kaminski, que acabaram por não corresponder às expetativas, fazendo soar o alerta quanto à qualidade das segundas linhas. Os três desejos de Marco Silva A mesma publicação acrescenta que a maior preocupação de Marco Silva reside nas alas do ataque do Benfica. Gianluca Prestianni e Andreas Schjelderup vão terminar o ano civil de 2027 como titulares indiscutíveis, sendo que elementos como Dodi Lukebakio, Jakub Kaminski ou até mesmo Rafa Silva não dão garantias. No entanto, as 'dores de cabeça' do treinador das águias não se ficam por aqui, e prolongam-se ao centro da defesa, onde, acredita, seria positivo dar outro tipo de concorrência a Clément Lenglet e Tomás Araújo, já que o 'plano B' assenta sobre os jovens Alessandro Circati e Gabriel Índio, aos quais falta experiência ao mais alto nível. Há, finalmente, que ter em conta o cenário da baliza. Samuel Soares começou a época como titular, estatuto que entretanto, perdeu para Anatoliy Trubin, sem que nenhum dos dois tenha convencido a 100%, dados os erros individuais acumulados, pelo que também aqui poderá surgir uma 'cara nova'. Há (pelo menos) duas saídas no horizonte Em sentido inverso, há pelo menos dois jogadores com a 'porta aberta' para deixarem o Benfica, já no próximo mês de janeiro, entre eles Dodi Lukebakio, que tem vindo a ser apontado a diversos clubes, como Besiktas ou Valencia, agora que vive um período de menor utilização (foi lançado em 24 jogos, mas em apenas sete na condição de titular). O outro é Jakub Kaminski, internacional polaco contratado, no passado defeso de verão, a troco de uma verba na ordem dos 17 milhões de euros, ao Eintracht Frankfurt, emblema alemão que, agora, veria com bons olhos um eventual regresso, a título de empréstimo, dada a demora a 'pegar de estaca', no Estádio da Luz. Leia Também: Benfica entra numa luta de 'tubarões' pelo passe... de Gustavo Varela",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Mundo Segundo & Sam The Kid e Força Suprema atuam hoje em Guimarães",
+   "enlace": "https://www.noticiasaominuto.com/cultura/3105092/mundo-segundo-sam-the-kid-forca-suprema-e-regula-atuam-hoje-em-guimaraes#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-26T06:22+00:00",
+   "vista": "2026-12-26T06:34+00:00",
+   "resumen": "",
+   "texto": "Mundo Segundo & Sam The Kid, Força Suprema, Regula e Bezegol com a Rude Bwoy Banda estão entre os artistas que atuam hoje em \"A Primeira Depois da Ceia\", \"encontro inédito que vai muito além da música\", em Guimarães. A promotora da iniciativa refere, em comunicado, que o Multiusos de Guimarães reunirá hoje \"alguns dos nomes mais marcantes do hip-hop nacional numa celebração da cultura urbana que junta música, novos talentos, arte e diferentes expressões underground\". Os concertos serão distribuídos por dois palcos, com Mundo Segundo & Sam The Kid, Força Suprema, Regula e Bezegol com a Rude Bwoy Banda a atuarem no principal. O palco RAP \"dará protagonismo à cena underground, à cultura das batalhas e a diferentes gerações de artistas\", com uma Batalha do Berço e um 'showcase' da editora 2.º Piso, \"que reúne quatro artistas com identidades e percursos distintos: Gabi, Nameless, Guima e Buster\". \"Gabi representa uma nova geração de artistas com uma sonoridade assente no boom bap, Nameless, com mais de duas décadas de percurso no hip-hop nacional, leva a Guimarães a irreverência da sua escrita e a ligação às raízes underground, Guima cruza um percurso ligado ao breakdance, ao graffiti e às batalhas escritas com a afirmação musical do seu álbum de estreia, 'Nova Era', e Buster representa uma das vozes do hip-hop do Porto, com uma escrita genuína e uma abordagem crua à realidade\", refere a promotora Double Vision. \"A Primeira Depois da Ceia\" começa no 'foyer', passa pelo palco principal e prolonga-se por uma 'after party', estando a abertura de portas marcada para as 19:00. Além dos concertos, a programação inclui \"'Gaming', 'B-Boys', Dança Urbana, Arte, 'Tattoo Art' e 'Barber Culture', que convidam o público a mergulhar nesta experiência\". O preço dos bilhetes para \"A Primeira Depois da Ceia\" varia entre os 32 e os 55 euros. Leia Também: The Legendary Tigerman cumpre tradição de Natal na ZDB",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Macau avisa: \"Não há espetadores\" a combater \"forças hostis\"",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3105095/macau-avisa-que-nao-ha-espetadores-no-combate-a-infiltracao-de-forcas-hostis#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-26T06:18+00:00",
+   "vista": "2026-12-26T06:34+00:00",
+   "resumen": "",
+   "texto": "O líder do Governo de Macau, Sam Hou Fai, alertou que não pode haver \"espetadores, apenas guardiões\" na defesa da segurança nacional da China, face à \"infiltração, subversão ou sabotagem por parte de forças hostis\". O aviso surge num artigo, divulgado na sexta-feira pelas autoridades de Macau, que foi incluído num número especial da revista Nova Segurança, ligada ao jornal estatal chinês Diário do Povo. No artigo, o chefe do Executivo prometeu \"prevenir rigorosamente e reprimir com severidade as atividades de infiltração, subversão e sabotagem por parte de forças hostis\". Sam recordou a primeira condenação ao abrigo da lei de defesa da segurança do Estado e garantiu que irá \"resistir resolutamente à interferência de forças externas nos assuntos de Macau\". O antigo deputado pró-democracia e cidadão português Au Kam San foi condenado a 12 anos e seis meses de prisão por crimes que incluem subversão contra o poder do Estado. A sentença, proferida em 06 de novembro, após um julgamento à porta fechada, foi criticada pela União Europeia (UE), Parlamento Europeu, Portugal, Estados Unidos e ONU. Na mesma revista, o Secretário para a Administração e Justiça de Macau diz que as reformas legais eleitorais serviram para prevenir que \"elementos anti-China se infiltrem na estrutura de governação\". O artigo de Wong Sio Chak, divulgado pelo Governo da região, menciona ainda a revisão dos estatutos do pessoal de direção e chefia e dos trabalhadores da administração pública, que entrou em vigor em novembro de 2025. A revisão obrigou todos os funcionários públicos, incluindo os de nacionalidade portuguesa, a prestar um juramento de lealdade à China e à região, sendo que a recusa implicaria automaticamente a anulação da nomeação ou a demissão. As estatísticas oficiais não revelam quantos trabalhadores da função pública têm nacionalidade portuguesa, mencionando apenas que 226 nasceram em Portugal. No final de setembro, a Associação dos Trabalhadores da Função Pública de Macau disse, em comunicado, que, entre julho de 2025 e agosto passado, a organização tinha registado \"739 novos associados de nacionalidade portuguesa\". Sam Hou Fai defendeu que, \"no que toca à salvaguarda da segurança nacional, não existem meros espetadores, apenas guardiões\" e recordou os esforços de \"educação para a segurança do Estado\", nomeadamente junto das escolas. Em agosto, o Governo da região semiautónoma chinesa anunciou que irá publicar, em 2027, a versão em português dos manuais sobre a educação para a segurança nacional da China. O terceiro Plano Quinquenal de Desenvolvimento Económico de Macau tem como meta \"intensificar a (…) divulgação e aplicação\" dos manuais no ensino básico e superior, \"alcançando a cobertura total da educação sobre a segurança nacional\". O plano não confirma, no entanto, se a educação patriótica irá abranger as escolas internacionais e a Escola Portuguesa de Macau, tutelada pelo Ministério da Educação de Portugal. Sam Hou Fai defendeu ainda a importância de \"salvaguardar firmemente a segurança cultural\", que descreveu como \"a promoção da excelência da cultura tradicional chinesa\". Ainda assim, garantiu que Macau continuará a ser \"um ponto de encontro entre as culturas chinesa e ocidental\", com uma sociedade marcada por \"um espírito de abertura e inclusão\". Os censos de 2021 indicam mais de 2.200 pessoas nascidas em Portugal a viver em Macau. A última estimativa dada à Lusa pelo Consulado-geral de Portugal apontava para cerca de 155 mil portadores de passaporte português entre os residentes de Macau e Hong Kong. Leia Também: Imigração filipina \"trouxe vida\" à comunidade católica de Macau",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Evanilson vai do \"lampião\" ao FC Porto: \"Deixei a porta aberta\"",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3105093/evanilson-vai-do-lampiao-ao-fc-porto-deixei-a-porta-aberta#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-26T06:06+00:00",
+   "vista": "2026-12-26T06:34+00:00",
+   "resumen": "",
+   "texto": "Evanilson concedeu uma extensa entrevista à edição deste sábado do jornal O Jogo, na qual abordou diversos temas, começando, desde logo, pelo período passado ao serviço do FC Porto, entre 2020 e 2024, no qual somou 60 golos e 17 assistências ao cabo de 154 jogos, e no qual conquistou um título de campeão nacional, três Taças de Portugal, uma Taça da Liga e uma Supertaça Cândido de Oliveira. \"Tinha o sonho de jogar num grande clube europeu, e o FC Porto abriu-me essa porta. Desfrutei de todos os momentos que passei lá, ganhei muitos títulos e, quando saí, deixei a porta aberta. Não tive problemas com ninguém, pelo contrário, os adeptos gostavam de mim, apoiaram-me sempre\", começou por afirmar. \"Passei lá momentos incríveis, conquistou o carinho dos adeptos, dos dirigentes, arranjei muitos amigos. Continuo a acompanhar sempre os jogos (...). Deixei a pele em campo. Não sou assim tão perfeito, mas dei tudo e não me arrependo de nada. Deixei tudo lá. Ganhei títulos, que é importante para a história de um clube vencedor como é o FC Porto. Fiquei muito feliz por ter jogado tanto tempo pelo FC Porto\", prosseguiu. \"Nesses anos em que joguei pelo FC Porto, dei tudo de mim, ajudei a ganhar troféus e títulos. Fiz o meu trabalho, saí de cabeça erguida e é um clube que adoro do fundo do coração. Serei sempre adepto do FC Porto e estarei sempre a acompanhá-lo\", completou. \"Final entre Bournemouth e Benfica? Os adeptos portistas iriam estar ao meu lado a apoiarem-me\" O internacional brasileiro virou, de seguida, baterias para aquilo que o 'seu' Bournemouth tem vindo a fazer, desde o arranque da presente temporada desportiva de 2026/27, particularmente, na Liga Europa, onde ocupa o segundo lugar da fase de liga, com os mesmos 15 pontos de Bayer Leverkusen e Benfica, e apenas menos um do que o líder, a Juventus. O momento é positivo, de tal maneira que o próprio acredita que \"é perfeitamente possível\", vir a conquistar a prova: \"Temos feito bons jogos, estamos no topo da classificação, mas temos noção de que há outras equipas difíceis, como Benfica, AC Milan e Juventus, entre outras. Mas esses adversários também já perceberam que é igualmente muito difícil jogar contra nós. Queremos disputar a final da Liga Europa, vamos ver\". Já sobre um eventual reencontro com o Benfica, na final, o avançado atirou: \"Acho que os adeptos portistas iriam estar ao meu lado a apoiarem-me, nesse jogo. É possível acontecer essa final, e iremos certamente jogar olhos nos olhos, mesmo sabendo a qualidade e grandeza do Benfica. Estamos a fazer bem o nosso trabalho, já mostrámos a nossa força contra grandes equipas, como o AC Milan, em que ganhámos, por 3-0, acho que temos um nível muito alto na prova e podemos enfrentar qualquer adversário\". \"Mando fotos com o António Silva e eles ficam doidos e chamam-lhe lampião\" A terminar, o jogador de 27 anos de idade confessou que mantém uma relação de proximidade com vários dos jogadores com os quais se cruzou, no Estádio do Dragão... que não esquecem, inclusive, a rivalidade com o Benfica, à 'boleia' do facto de, agora, este partilhar balneário com o português António Silva. \"Tenho um grupo no WhatsApp com o Pepê, o Galeno e o Wendell. Todos os dias trocamos mensagens, fotos das camisolas e do que estamos a fazer nos clubes. Mando fotos com o António Silva e eles ficam doidos e chamam-lhe lampião [risos], perguntam-me o que estou a fazer com o lampião. Brincamos bastante\", apontou. \"Ele acompanha todos os jogos do Benfica, até quando estamos juntos à mesa ele mete o jogo. Eu digo-lhe 'Eh... vais perder'. Ele fica louco [risos]. Está sempre doido para que o Benfica ganhe, o António adora o Benfica, acompanha todos os jogos, é muito bom da parte dele fazer isso\", concluiu. Leia Também: \"Às vezes sinto um bocadinho a falta da exigência que havia no Benfica\"",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Myanmar. Líder da junta militar visita China após decisão sobre genocídio",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3105091/lider-da-junta-militar-de-myanmar-visita-a-china-apos-decisao-sobre-genocidio#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-26T05:39+00:00",
+   "vista": "2026-12-26T06:34+00:00",
+   "resumen": "",
+   "texto": "O chefe do Governo militar de Myanmar (antiga Birmânia) inicia no domingo uma visita à China, anunciou hoje a presidência birmanesa, depois do Tribunal Internacional de Justiça (TIJ) ter declarado que o país cometeu genocídio. Segundo um comunicado da porta-voz do governo militar de Myanmar, Min Aung Hlaing vai participar na quinta reunião de líderes da Cooperação Mekong-Lancang, num novo esforço do regime para obter legitimidade internacional. A cimeira, copresidida pelo primeiro-ministro chinês, Li Qiang, e pelo homólogo tailandês, Anutin Charnvirakul, vai reunir na cidade chinesa de Guilin, no sul da China, os líderes do Camboja, Laos, Myanmar e Vietname, com o objetivo de reduzir a pobreza e as disparidades de desenvolvimento nos países da bacia do rio Mekong. Min Aung Hlaing vai reunir-se em Guilin com Li Qiang e outras autoridades chinesas. Posteriormente, fará uma escala em Hong Kong para se encontrar com o líder do Governo da região, John Lee Ka-chiu, e com líderes empresariais locais. A viagem insere-se na estratégia do Governo militar para conquistar apoios internacionais, cinco anos depois de o golpe de Estado de 2021 ter posto fim à transição democrática, intensificado a guerra civil, que se prolonga há décadas, e mergulhado o país numa espiral de violência. Após a dissolução da junta militar e a sua autoproclamação como Presidente, em abril, Min Aung Hlaing iniciou uma digressão pelo continente asiático, com visitas à China, Índia, Tailândia e Malásia, numa tentativa de quebrar o isolamento diplomático. Em junho, Pequim recebeu Min Aung Hlaing numa visita de Estado, elevando o nível do tratamento protocolar dispensado ao regime de Myanmar, cujo líder já se tinha deslocado ao gigante asiático antes de assumir formalmente a presidência. A China, com a qual a Birmânia partilha mais de dois mil quilómetros de fronteira, foi um dos poucos países que apoiou as eleições da junta, um pleito realizado sob um clima de repressão, questionado internacionalmente e que resultou numa ampla vitória do partido ligado ao Exército. A nova viagem à China acontece no meio de um debate sobre as relações da comunidade internacional com o Governo militar de Naypyidaw, depois do TIJ, sediado em Haia, ter determinado, em novembro, que o Estado birmanês cometeu genocídio contra a minoria rohingya. Numa decisão histórica, a mais alta instância judicial das Nações Unidas concluiu que o Estado birmanês foi culpado de genocídio contra os rohingya, uma minoria muçulmana em Myanmar. A decisão estabelece a responsabilidade do Estado — e não dos indivíduos — na campanha de violações, massacres e perseguições conduzida pelo exército contra os rohingya. Cerca de 750 mil membros desta minoria birmanesa tiveram de fugir para o país vizinho Bangladesh no início da ofensiva. Min Aung Hlaing comandava o exército quando a campanha contra os rohingya foi lançada, em 2017, sob o governo da presidente democraticamente eleita Aung San Suu Kyi. As aldeias rohingya foram \"sistematicamente destruídas\" e os seus habitantes substituídos por populações não rohingya, observou o tribunal, concluindo que a \"única dedução razoável\" era a de que Myanmar tinha a intenção de destruir esta população — um critério determinante para caracterizar um genocídio. Em resposta, Min Aung Hlaing disse que \"Myanmar tomará as medidas que cabem a um país responsável, mas não cumprirá exigências que considera inapropriadas\" do TIJ. Leia Também: China, Myanmar e Tailândia detêm 478 suspeitos de burlas informáticas",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Kyiv sofre ataque de mísseis pouco depois do fim da trégua de Natal",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3105075/ucrania-kiev-sofre-ataque-de-misseis-pouco-depois-do-fim-da-tregua-de-natal#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-26T02:18+00:00",
+   "vista": "2026-12-26T06:34+00:00",
+   "resumen": "",
+   "texto": "Um ataque com mísseis atingiu Kyiv, a capital ucraniana, pouco depois da meia-noite de sábado, passada uma hora do fim do cessar-fogo de Natal entre a Rússia e a Ucrânia. O autarca de Kyiv, Vitali Klitschko, relatou explosões na cidade às 00h11 (22h11 de sexta-feira em Lisboa) na plataforma de mensagens Telegram, onde informou ainda que o ataque atingiu as infraestruturas da capital, sem fornecer mais detalhes. Posteriormente, as autoridades emitiram um novo alerta de mísseis e reportaram danos num edifício residencial. Órgãos de imprensa locais, como o jornal Kyiv Independent, também relataram ataques. A confirmação surge horas depois de explosões terem sido ouvidas em Kyiv, após um alerta de mísseis russos, constataram os jornalistas da France-Presse na capital ucraniana. Pelo menos duas explosões foram ouvidas depois desta trégua de 48 horas que tinha levado a uma diminuição significativa das hostilidades, apesar de violações relatadas pelos dois lados do conflito. Vitali Klitschko, tinha alertado os moradores para que permanecessem em abrigos, porque a capital estava \"sob um ataque balístico\", numa altura em que milhares de casas em Kyiv, cidade que enfrenta temperaturas próximas dos zero graus Celsius, estão sem aquecimento. Esta primeira trégua, alcançada após mediação dos Estados Unidos, entrou em vigor na quarta-feira à noite e terminou às 23h01 de sexta-feira (21h01 em Lisboa), de acordo com os termos acordados pelas duas partes. Durante esse período ambos os lados relataram violações pontuais do cessar-fogo, mas reconhecendo que não houve ataques em larga escala. Segundo o Ministério da Defesa russo, as forças ucranianas romperam o cessar-fogo 3.556 vezes ao longo destas 48 horas. Do lado ucraniano, as autoridades da região oriental de Donetsk, uma das zonas críticas dos combates, reportaram duas mortes provocadas por ataques com drones explosivos, concretamente em Sloviansk, uma cidade-guarnição situada a cerca de 15 quilómetros da linha da frente. \"Agradecemos a todos os que trabalham o respeito pelo cessar-fogo das festas de fim de ano e esperamos que estes dias de paz marquem o início de uma longa série\", comentou na rede social X o emissário norte-americano Jared Kushner, que participou nas negociações entre Moscovo e Kyiv. Na tradicional bênção de Natal, o Papa Leão XIV rezou, na sexta-feira, pela paz, sobretudo na Ucrânia, \"onde o número de vítimas entre a população civil aumenta cada vez mais\". Estão previstas mais duas breves pausas nos combates para o Ano Novo e para o Natal ortodoxo, celebrado a 07 de janeiro. Apesar dos apelos de Kyiv e aliados europeus para manter o silêncio das armas, Moscovo voltou a recusar essa possibilidade na sexta-feira. \"Três cessar-fogos foram acordados com o presidente Trump: para o Natal ocidental, o Ano Novo e o Natal ortodoxo. Por enquanto, estes são os três períodos estabelecidos\", declarou o porta-voz do Kremlin, Dmitri Peskov. Leia Também: Explosões ouvidas em Kyiv após fim da trégua de Natal",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "IPMA prolonga aviso laranja de chuva forte em São Miguel e Santa Maria",
+   "enlace": "https://www.noticiasaominuto.com/pais/3105070/ipma-prolonga-aviso-laranja-de-chuva-forte-em-sao-miguel-e-santa-maria#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-26T01:30+00:00",
+   "vista": "2026-12-26T06:34+00:00",
+   "resumen": "",
+   "texto": "O Instituto Português do Mar e da Atmosfera (IPMA) prolongou até às 05h00 (06h00 em Lisboa) o aviso laranja para as ilhas do grupo Oriental dos Açores, devido à previsão de chuva forte. O IPMA já tinha emitido aviso laranja para São Miguel e Santa Maria, tendo em conta as previsões de precipitação forte até às 23h00 (00h00 em Lisboa). Num comunicado, o instituto confirmou o prolongamento do aviso, o segundo mais grave, para aquelas duas ilhas do grupo Oriental. A partir das 05h00, as duas ilhas ficarão sob aviso amarelo, o menos grave de uma escala de três, devido a \"precipitação por vezes forte\" e vento de nordeste, sinal que deverá permanecer em vigor até às 08h00 (09h00 em Lisboa). O aviso laranja é emitido pelo IPMA quando existe uma situação meteorológica de risco moderado a elevado, enquanto o aviso amarelo, o menos grave, é emitido sempre que existe uma situação de risco para determinadas atividades dependentes da situação meteorológica. Leia Também: IPMA eleva para laranja aviso de chuva forte em São Miguel e Santa Maria",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Irão: Relatório de ONG indica que 7.068 morreram durante protestos",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3105068/irao-relatorio-de-ong-indica-que-7068-pessoas-morreram-durante-vaga-de-protestos#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-26T00:15+00:00",
+   "vista": "2026-12-26T06:34+00:00",
+   "resumen": "",
+   "texto": "A organização Ativistas dos Direitos Humanos no Irão revelou na sexta-feira, no seu relatório preliminar anual, que 7.068 pessoas morreram durante os protestos de dezembro passado e início deste ano na República Islâmica, relacionados com a crise económica. De acordo com esta organização não-governamental (ONG), com sede nos Estados Unidos, desse total 6.548 eram manifestantes, incluindo 236 crianças. Os protestos, que começaram a 28 de dezembro e rapidamente se espalharam por várias zonas do Irão, após o colapso da moeda (o rial), também contabilizaram 30.762 feridos e 59.712 detidos por atividades civis ou ideológicas políticas, entre estes 687 menores, um aumento de 1.232 em relação a 2025, adiantou o documento da ONG. O relatório, que abrange vários âmbitos, baseia-se na análise feita pela organização de 17.424 registos entre 01 de janeiro e 20 de dezembro deste ano. A maior parte, 9.529, foi apresentada em janeiro. Os dados do relatório indicam ainda que foram executadas 1.303 pessoas, o segundo registo anual mais alto dos últimos 11 anos, embora 32,2% menos do que em 2025. Entre as execuções, 76 ocorreram por acusações políticas ou relacionadas com a segurança, e outras 41 devido a processos ligados aos protestos. A grande maioria, 92,1%, das execuções foram realizadas em segredo ou sem aviso público prévio. A organização referiu ainda que os ataques militares dos Estados Unidos e de Israel, que começaram a 28 de fevereiro - quando se iniciou a guerra que ainda persiste e que se espalhou a várias zonas do Médio Oriente -, causaram pelo menos 3.620 mortes, destas 1.634 civis e 381 crianças. Leia Também: Milícias iraquianas reivindicam ataque contra base dos EUA no Kuwait",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Los bomberos de La Oliva, con los perros por adoptar",
+   "enlace": "https://www.canarias7.es/canarias/fuerteventura/bomberos-oliva-perros-adoptar-20261226072900-nt.html",
+   "publicada": "2026-12-26T05:29+00:00",
+   "vista": "2026-12-26T06:34+00:00",
+   "resumen": "El calendario da la oportunidad a los bomberos para que presenten a unos perros que siguen esperando una familia en el albergue municipal del norte de Fuerteventura",
+   "texto": "Los bomberos de La Oliva, con los perros por adoptar\nEl calendario da la oportunidad a los bomberos para que presenten a unos perros que siguen esperando una familia en el albergue municipal del norte de Fuerteventura\nPuerto del Rosario\nEn el calendario solidario de Fuerteventura, los Bomberos de La Oliva figuran con los perros en adopción del albergue municipal de animales del municipio del ... norte de Fuerteventura. Estas imágenes dan la oportunidad de los bomberos presenten a unos perros que siguen esperando una familia.\n«Si alguno les ha robado el corazón, pueden contactar con el albergue para conocerlo».\nEl albergue municipal de La Oliva lo gestiona Gesplan a través de un equipo humano de seis personas entre veterinarios, auxiliares veterinarios y operarios de mantenimiento y limpieza. Este personal atienden perros, gatos y hasta alguna cabra que llegan al centro, con el fin de darles las mejores atenciones hasta que encuentren una familia que les dé un hogar.\nGracias a su empeño y dedicación, los animales tienen una segunda oportunidad, y un número muy importante son recuperados de heridas y enfermedades que hacían peligrar su vida.\nEntre sus objetivos se encuentra incrementar el número de adopciones promoviendo las adopciones mediante programas generales de sensibilización, fomentando la tenencia responsable. El calendario de los bomberos de La Oliva es un ejemplo.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "La campaña 'Zapatillas Solidarias' durará hasta mediados del mes de mayo",
+   "enlace": "https://www.canarias7.es/canarias/lanzarote/campana-zapatillas-solidarias-durara-mediados-mes-mayo-20261226071400-nt.html",
+   "publicada": "2026-12-26T05:14+00:00",
+   "vista": "2026-12-26T06:34+00:00",
+   "resumen": "El material se enviará a Guinea Ecuatorial, como en años precedentes",
+   "texto": "La campaña 'Zapatillas Solidarias' durará hasta mediados del mes de mayo\nEl material se enviará a Guinea Ecuatorial, como en años precedentes\nCANARIAS7\nArrecife\nEl Cabildo y la Fundación Martínez Abolafio han puesto en marcha la 13ª edición de 'Zapatillas Solidarias', iniciativa destinada a llevar calzado a jóvenes de ... Guinea Ecuatorial. Ya está abierto el plazo para la entrega de material, estando previsto que se mantenga activo hasta el 14 de mayo.\nLa campaña cuenta nuevamente con la implicación activa de la comunidad educativa vinculada a Lanzarote Recicla, así como de clubes deportivos y diferentes colectivos sociales. El calzado será sometido a un proceso de clasificación y preparación para su posterior envío, mediante una operativa logística que se coordinará directamente por la Fundación Martínez Abolafio.\nSe aspira a llegar a los 2.015 pares de zapatillas en condiciones de reutilización que se sumaron el campaña hecha en los primeros meses de este año, gracias a la participación de 54 centros escolares e instituciones insulares.\nCon este último resultado, la campaña alcanzó un acumulado de 15.737 pares gestionados desde su puesta en marcha en 2014, consolidándose como un proyecto de referencia en la unión entre educación ambiental, economía circular y cooperación social.\nCondiciones a cumplir\nPara garantizar que el material donado pueda aprovecharse y optimizar las labores de clasificación y transporte, la organización establece una serie de recomendaciones que deben tenerse en cuenta antes de realizar las aportaciones.\nEl calzado deberá entregarse limpio y en condiciones que permitan su reutilización inmediata. No se admitirán pares con suelas desprendidas, roturas visibles o un desgaste estructural severo.\nSe recogerán principalmente zapatillas deportivas, modelos casuales y calzado funcional, como el destinado al trabajo, siempre que resulte adecuado para el entorno climático tropical de Guinea Ecuatorial.\nQuedan excluidas las botas altas de invierno, el calzado elaborado con tejidos de abrigo como el terciopelo, los zapatos de vestir no funcionales, el calzado con tacón, las chanclas de piscina y las zapatillas de estar por casa.\nAsimismo, cada par deberá entregarse unido mediante sus propios cordones, cinta adhesiva o cordel, con el objetivo de evitar que los zapatos se separen durante las distintas fases de manipulación y transporte marítimo.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "El hotel de lujo junto a Los Ancones, para 2028",
+   "enlace": "https://www.canarias7.es/canarias/lanzarote/hotel-lujo-junto-ancones-2028-20261226070700-nt.html",
+   "publicada": "2026-12-26T05:07+00:00",
+   "vista": "2026-12-26T06:34+00:00",
+   "resumen": "La construcción se viene ejecutando desde 2019",
+   "texto": "El hotel de lujo junto a Los Ancones, para 2028\nLa construcción se viene ejecutando desde 2019\nTeguise\nEl hotel de lujo que se edifica desde 2019 entre Costa Teguise y Los Ancones va a menor ritmo del marcado. Así las cosas, parece ... poco factible que el estreno pueda acontecer en el verano de 2027, como se planteó al cierre del pasado año. Se asume que podrá ser muy probablemente ya entrado 2028.\nCon abundancia de grúas, ya son apreciables varias estructuras, pero van menos avanzadas las zonas más cercanas al mar. Tendrá un zona especial de talasoterapia.\nEl proyecto que avala Touring Europeo contempla la abundancias de habitaciones dobles, 252 en concreto, de las cuales 7 estarán especialmente adaptadas; y la presencia de 40 habitaciones de alta gama. También 60 suites con piscina propia, varias de ellas especialmente adaptadas; y una suite tipo premium con piscina. Asimismo, hay incluidas 3 habitaciones individuales. En conjunto, con una capacidad para dar acomodo a más de 700 clientes en caso de alcanzar el lleno. De inversión se marcó de inicio un desembolso de más de 100 millones de euros.\nDedicado a la sal\nLa iniciativa lleva cierto retraso con respecto a los planes iniciales, toda vez que hubo que adoptar medidas durante la pandemia, primeramente; así como en 2023, al sufrirse carencia de materiales, aspecto achacable a la invasión rusa de Ucrania, se dijo entonces por fuentes empresariales. En fechas más recientes, como CANARIAS7 contó, hubo un tercer gran parón de las faenas, en este caso por un conflicto, con mediación judicial, sobre la titularidad de los terrenos del hotel. Y este año se han dado algunos nuevos imprevistos.\nEl futuro complejo tendrá en la sal su temática diferencial, con instalaciones adaptadas al aprovechamiento de este concepto. Habrá un spa singular, diseñado para tener vínculo directo con el mar, con una superficie útil de 4.811,33 metros cuadrados, según la propuesta que se presentó en su día en el Ayuntamiento de Teguise. En las zonas comunes se cuenta con que pueda haber una salina.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Arrecife toma medidas para estrenar el ecobulevar de Valterra en un año",
+   "enlace": "https://www.canarias7.es/canarias/lanzarote/arrecife-toma-medidas-estrenar-ecobulevar-valterra-ano-20261226070600-nt.html",
+   "publicada": "2026-12-26T05:06+00:00",
+   "vista": "2026-12-26T06:34+00:00",
+   "resumen": "La actuación, centrada en la calle Pérez Galdós, ha sido licitada por 3,65 millones de euros. Irá la mejora desde Cuatro Esquinas a la Medular",
+   "texto": "Arrecife toma medidas para estrenar el ecobulevar de Valterra en un año\nLa actuación, centrada en la calle Pérez Galdós, ha sido licitada por 3,65 millones de euros. Irá la mejora desde Cuatro Esquinas a la Medular\nArrecife\nDurante la primavera es bastante factible que se dé arranque al plan destinado a que la calle Pérez Galdós de Arrecife se transforme en ecobulevar, ... dado una nueva imagen al barrio de Valterra. La actuación, dotada con casi 3,65 millones de euros, está en fase de licitación, con el 11 de enero de tope para sumar ofertas.\nLas obras se deberán ejecutar en siete meses, de modo que se espera que puedan estar listas en las navidades venideras, dentro de justo un año, según la previsión anunciada por el alcalde, Yonathan de León.\nLa iniciativa tiene apoyo del Gobierno de Canarias, con una aportación de 2 millones de euros, como anunciara en febrero de 2025 el vicepresidente, Manuel Domínguez, en una visita al espacio a remodelar, junto con concejales capitalinos.\nLa iniciativa está planteada como una estrategia para crear una atractiva zona comercial abierta con conexión directa con el centro de la ciudad. Partirá el ecobulevar desde Cuatro Esquinas, con enlace con Jacinto Borges, para tener remate en un punto no alejado de la Vía Medular.\nEliminación de barreras\nSe hará una plataforma única, similar a las creadas en varias vías del centro; con lo que se hará especial hincapié en la eliminación de barreras arquitectónicas. Hay previstos cambios de cara a reducir la velocidad circulatoria, destacando a este efecto la presencia de dos pasos de peatones inteligentes. Además, habrá ajustes a nivel de alumbrado y de la red bajo suelo de saneamiento.\nEn el proyecto destaca, asimismo, la estrategia orientada a eliminar el sistema actual de recogida de residuos mediante contenedores convencionales, como los que afean la fachada de la Casa Cabrerón. La alternativa será la presencia de tres conjuntos de contenedores semienterrados, de modelo prismático.\nLa propuesta, por último, incluye la presencia de nuevo arbolado, a tenor de los parámetros establecidos en el proyecto que lleva la firma de Luis Manuel Ibrahim Árias.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "«Nuestro mayor orgullo», la UD nos dice",
+   "enlace": "https://www.canarias7.es/opinion/firmas/jose-ramon-sanchez-lopez-mayor-orgullo-dice-20261226070500-nt.html",
+   "publicada": "2026-12-26T05:05+00:00",
+   "vista": "2026-12-26T06:34+00:00",
+   "resumen": "«Me vuelvo a preguntar cómo se hace para aún mantener la ilusión con una mercantil que gusta de chotearse de la buena gente»",
+   "texto": "El triángulo\n«Nuestro mayor orgullo», la UD nos dice\n«Me vuelvo a preguntar cómo se hace para aún mantener la ilusión con una mercantil que gusta de chotearse de la buena gente»\nComo ha quedado patente en esta sección en más de una ocasión, soy bastante forofo de la UD. Y como un servidor, unos cuantos más ... que hacemos nuestra morada cotidiana fuera de Gran Canaria. Y desde el club nos suelen responder. En este orden, su reciente mensaje de felicitación, que literalmente indica: «En estas fechas queremos agradecerte tu apoyo y tu fidelidad a nuestros colores. Hay sentimientos que no se pueden explicar, solo se sienten, y se hacen más fuertes cuando se comparten. Esa unión entre el club y su afición es nuestro mayor orgullo y el motor de cada temporada. Siente la Navidad. Siente la Unión, de corazón. La UD Las Palmas te desea una Feliz Navidad».\nComo mensaje precioso, emotivo. Lástima que sea muy poco sincero. Porque si realmente se quisiera contar con nosotros, si realmente se apreciara nuestro cariño al representativo, ni por asomo se les habría ocurrido poner los precios para el partido ante el Tenerife a los valores anunciados. Como poco, por el mero acceso al estadio se demanda por persona la cantidad de 42 euros, en Naciente, con entradas que no están realmente a la venta. Por ende, en realidad, la localidad más económica está a 50 euros, en Curva Alta.\nLuego hay que sumar el viaje desde Fuerteventura o Lanzarote, más los desembolsos para llegar a Siete Palmas, junto con el regreso. Y dada la hora del choque, con final ya bien entrada la noche, con la posible necesidad de tener que hacer estancia. Total, por persona se puede ir la cosa a los 200 euros en adelante. Y eso para ver un partido entre dos equipos de media tabla en Segunda. Y cuando hago cálculos y releo el mensaje de felicitación, me vuelvo a preguntar cómo se hace para aún mantener la ilusión con una mercantil que gusta de chotearse de la buena gente.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "La médico de familia Yaiza Ramírez, sobre las listas de espera: «Puedes pedir cita en agosto y que la valoren en diciembre»",
+   "enlace": "https://www.canarias7.es/sociedad/salud/medico-familia-yaiza-ramirez-sobre-listas-espera-20261226070100-nt.html",
+   "publicada": "2026-12-26T05:01+00:00",
+   "vista": "2026-12-26T06:34+00:00",
+   "resumen": "La doctora del centro de salud de San Gregorio, en Telde, explica el recorrido invisible de una derivación y por qué a veces hay que tramitarla de nuevo",
+   "texto": "Embajadora de la salud\nLa médico de familia Yaiza Ramírez, sobre las listas de espera: «Puedes pedir cita en agosto y que la valoren en diciembre»\nLa doctora del centro de salud de San Gregorio, en Telde, explica el recorrido invisible de una derivación y por qué a veces hay que tramitarla de nuevo\nNélida Cedrés\nLas Palmas de Gran Canaria\nCuando un paciente quiere saber qué ha pasado con su cita con el neurólogo, a menudo vuelve al despacho del que salió la petición. Allí ... está Yaiza Ramírez, su médica de familia. Puede que el especialista todavía tenga pendiente revisar la solicitud, que haya pedido una prueba previa o que considere que el caso debe verlo otro servicio. Entre la primera consulta y la cita en el hospital caben varias gestiones. Y, mientras tanto, la persona que pidió ayuda sigue con el problema que la llevó al centro de salud.\nYaiza lleva años en el centro de salud de San Gregorio, en Telde, y tiene a su cargo a unos 1.500 pacientes. A muchos los conoce desde hace tanto que muchos la sienten parte de la familia. Todavía hay quien le lleva naranjas de Telde o una caja de bombones. Los años de trato también le han enseñado algo que cuesta ver desde la sala de espera: algunos mayores llegan solos a consulta y cuentan con una familia pendiente de ellos. Con otros, es ella quien acaba llamando a los hijos o hablando con la trabajadora social. En esta entrega de Embajadores de la Salud, habla de lo que sucede durante la espera y de lo que cambia cuando el médico conoce la vida del paciente fuera de la consulta.\n-El médico de familia solicita una valoración. ¿Qué ocurre a partir de ese momento?\n-Nosotros enviamos lo que llamamos una interconsulta y el especialista tiene que revisar esa petición. Puede pasar que la envíes en agosto y que la valoren en diciembre. Después queda todavía la espera hasta la cita. Para el paciente, todo ese tiempo cuenta desde el día en que su médico de familia pidió la valoración.\n-¿Y si el especialista pide una prueba o considera que el caso debe verlo otro servicio?\n-Puedo pedir una valoración a traumatología por un problema de rodilla y que me respondan que antes hace falta una radiografía o que el caso debe ir a rehabilitación. Entonces tengo que retomar la gestión y llamar al paciente para explicarle qué ha pasado. Eso forma parte del trabajo que hacemos sin nadie delante, igual que revisar resultados, hacer informes o atender llamadas. Desde la sala de espera es difícil saber todo lo que está ocurriendo ahí dentro.\n-¿A quién recurre el paciente mientras espera?\nA nosotros, porque somos a quienes tiene más a mano y con quienes tiene confianza. Piensa en una persona con una hernia discal que ya ha hecho fisioterapia y sigue sin mejorar. Pides que la valore neurocirugía y le dan cita con mucha demora. Esa persona puede seguir de baja y, cuando quiere saber qué pasa con su cita, vuelve al centro de salud.\n-¿En qué situaciones te pesa más esa espera?\nEn salud mental, por ejemplo. En medicina de familia podemos atender problemas de ansiedad o depresión. Cuando los síntomas son más graves o vemos que la persona no termina de mejorar, necesitamos el apoyo de la unidad de salud mental. En mi experiencia hay pacientes que han esperado más de seis meses para una cita. Algunas personas buscan ayuda por privado si pueden pagársela. En mi centro no tenemos psicólogo clínico y hay otros centros de salud que sí cuentan con ese apoyo. También echo en falta tener fisioterapia en el centro para los pacientes que necesitan rehabilitación.\n-Cuando una persona mayor entra sola en tu consulta, ¿qué sabes de quién la acompaña fuera de allí?\n-En mi cupo, la mayoría de los mayores que atiendo tiene apoyo. Hay hijos que están trabajando a la hora de la consulta y que luego están pendientes de sus padres. Con los años aprendes a conocer esas circunstancias. Yo me siento privilegiada por llevar tanto tiempo con los mismos pacientes, porque conoces a la persona, a su familia y el recorrido que ha hecho a lo largo de su vida.\n-¿Y ves mucha soledad no deseada entre tus pacientes?\n-Hay casos, aunque en mi cupo son pocos. Eso puede variar según la zona y los pacientes de cada médico. A veces sí me toca estar detrás de los hijos, hablar con la trabajadora social e insistir un poco. Ahí ayuda mucho llevar años atendiendo a esa persona y saber con quién cuenta.\n-¿Cuándo se hace especialmente visible ese respaldo familiar?\n-Con la medicación, por ejemplo. Cuando una persona toma muchas pastillas, revisamos cómo las está tomando. Hay quien, al hacerse más frágil, empieza a perder la noción de cuál le toca. En esos casos puede ayudar un hijo o un cuidador, por ejemplo, preparando un pastillero. También hay pacientes que dejan el tratamiento porque se encuentran bien. Revisar esas cosas forma parte de nuestro trabajo.\n-Con unos 1.500 pacientes a tu cargo, ¿qué gesto ayudaría a aprovechar mejor las citas del centro de salud?\n-Si sabes que no vas a venir, cancela la cita. Yo se lo repito mucho a mis pacientes. Ahora estoy dando cita para dentro de una semana y ese hueco puede aprovecharlo otra persona que lo necesita.\n-¿Qué es lo mejor de ser médica de familia?\nVer que el paciente mejora. Y también que, aunque su problema siga ahí, vea que has estado pendiente y que has intentado ayudarle. Eso lo agradecen mucho. En el fondo, no todo es curar. Es acompañar y estar ahí.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Qué hacer con las sobras de Navidad: las mejores recetas para aprovecharlo todo",
+   "enlace": "https://www.canarias7.es/gastronomia-c7/recetas/sobras-navidad-mejores-recetas-aprovecharlo-20261226070000-nt.html",
+   "publicada": "2026-12-26T05:00+00:00",
+   "vista": "2026-12-26T06:34+00:00",
+   "resumen": "Croquetas, ropa vieja, empanadillas, salpicones o pasteles de pescado son algunas de las propuestas para transformar los restos de las comidas navideñas en platos nuevos y deliciosos",
+   "texto": "Recetas para Navidad\nQué hacer con las sobras de Navidad: las mejores recetas para aprovecharlo todo\nCroquetas, ropa vieja, empanadillas, salpicones o pasteles de pescado son algunas de las propuestas para transformar los restos de las comidas navideñas en platos nuevos y deliciosos\nLas Palmas de Gran Canaria\nSuperadas la cena de Nochebuena y la comida de Navidad, toca hacer inventario de todo aquello que ha quedado en la nevera. ... Unas lonchas de jamón, un trozo de solomillo, algo de pavo, unos cuantos langostinos, parte del pescado que servimos como plato principal o las carnes con las que elaboramos la tradicional sopa de Navidad son el punto de partida de numerosas recetas que, además, tenemos prácticamente a medio camino.\nY es que contar con buena parte de los ingredientes ya cocinados nos permite ahorrar tiempo en los fogones, algo que, después de varios días de intenso trajín en la cocina, también se agradece. Bastará con preparar una buena bechamel para convertir los restos de carne o pescado en unas deliciosas croquetas, elaborar un sofrito para dar forma a unas empanadillas o picar unas verduras y preparar una vinagreta para disfrutar de un estimulante salpicón.\nLa cocina de aprovechamiento forma parte de nuestra cultura gastronómica y en las Islas Canarias tenemos uno de sus mejores exponentes en la ropa vieja. Una auténtica joya de nuestro recetario popular que nace precisamente del ingenio de quienes supieron sacar partido a las carnes y los garbanzos sobrantes del puchero.\nDurante las últimas semanas hemos compartido numerosas recetas para vestir de fiesta nuestras mesas, desde los aperitivos y entrantes hasta los grandes clásicos de la cocina navideña, sin olvidarnos de los postres. Hoy volvemos a nuestro recetario para recuperar aquellas elaboraciones que nos permitirán dar una segunda vida a los ingredientes que han sobrado de estas celebraciones.\nLa idea es adaptar las recetas originales a lo que tengamos en casa, teniendo en cuenta que las carnes y los pescados ya están cocinados, por lo que podremos prescindir de algunos pasos de la elaboración y acortar considerablemente los tiempos de preparación.\nEso sí, es fundamental que los alimentos se hayan refrigerado correctamente tras las comidas y se hayan mantenido en buenas condiciones de conservación, especialmente en el caso del pescado, el marisco y las elaboraciones con salsas.\nCon un poco de imaginación y sin necesidad de volver a llenar la cesta de la compra, tenemos por delante unos cuantos días de buena cocina con estas recetas y seguir disfrutando de los sabores de la Navidad.\nLas croquetas siempre son un sí\n- 30 minutos Tiempo de preparación\n- 20 minutos Tiempo de cocción\n- 50 minutos Tiempo total\n- 8 Comensales\n- Media Dificultad\nIngredientes\n- 200 g del ingrediente que dará sabor, ya sea jamón serrano, pavo, pollo, pescado o marisco (previamente pasado por picadura eléctrica)\n- 170 g de harina simple de trigo\n- 600 ml de leche a temperatura ambiente\n- 20 ml de aceite de oliva\n- 100 g de mantequilla\n- Pimienta negra\n- 1/2 cebolla\n- Pan rallado\n- Leche\n- Aceite de oliva para freírlas\nPreparación\n- Picamos la cebolla en brunoise.\n- En una sartén con buen diámetro, calentamos a fuego medio la mantequilla hasta que se derrita. Una vez derretida, incorporamos los 20 ml de aceite de oliva y seguimos manteniendo a fuego medio/bajo (a potencia 5, ideal) Es importante que la mantequilla no coja color, si la mantequilla se quemara, el resto de la receta no sirve.\n- Una vez incorporado el aceite, pochamos la cebolla picadita en la sartén con la mantequilla y el aceite. Vamos dando vueltas con tranquilidad. Las croquetas precisan de algo de tiempo y mucho cariño.\n- Cuando la cebolla esté blandita, incorporamos la harina. Lo ideal es incorporarla desde un colador, así la estaremos tamizando y no se nos formarán grandes grumos. Todo esto sin parar de remover.\n- Mezclamos bien la harina, veremos que se va haciendo un mazacote y automáticamente, vamos vertiendo los 600 ml de leche del tiempo, no fría ni caliente. Temperatura ambiente. Seguimos removiendo, nunca paramos de hacerlo.\n- Veremos como el conjunto se va convirtiendo en una pasta que a medida que va recibiendo calor y nosotros vamos mezclando, se va suavizando. Cuando la masa se despegue con facilidad, retiramos del fuego.\n- Una vez conseguido el punto y sin fuente de calor, echamos todo el ingrediente elegido picado, pimienta negra recién molida al gusto, mezclamos y dejamos reposar la masa, al menos unas 6 horas antes de formarlas.\n- A la hora de formarlas, porque esta masa queda muy suave, lo mejor es humedecerse las manos para que no se nos pegue masa entre los dedos.\n- Daremos la forma que más guste, ovaladas o redondas o más alargadas\n- Una vez las tengamos todas empanadas, lo ideal es congelarlas al menos unas 4 horas antes de freírlas y para freírlas se ponen en aceite bien caliente, directamente desde el congelador, no precisa que las descongelemos previamente.\nEl salpicón, la mejor receta de aprovechamiento\n- 15 minutos Tiempo de preparación\n- 0 Tiempo de cocción\n- 15 minutos más frío Tiempo total\n- 6 Comensales\n- Fácil Dificultad\nIngredientes\n- 1 pimiento rojo\n- 1 pimiento verde\n- 1 cebolla morada\n- 30 langostinos cocidos (o el ingrediente principal que prefiramos, pero ya cocinado)\n- Sal gruesa\n- 4 cucharadas de aceite de oliva virgen\n- 3 cucharadas de vinagre de manzana\nPreparación\n- Comenzaremos pelando y separando por gajos la cebolla para dejarla en remojo, con ello restaremos el picor.\n- Mientras tanto, iremos pelando y cortando en pedacitos los langostinos o el marisco que tengamos de sobras. Puede ser cualquiera de los que tengas.\n- Haremos lo mismo y procurando los cortes del mismo tamaño con los dos pimientos, a los que retiraremos los nervios. Una vez cortados los mezclaremos con el marisco.\n- Escurriremos la cebolla y la colocaremos sobre papel secante, para ir retirando esa capa extrafina, más un papel porque así será más agradable en textura.\n- Cortaremos la cebolla en pedacitos, procurando el mismo tamaño en el que hemos cortado los ingredientes anteriores. Mezclaremos con estos.\n- Taparemos y dejaremos enfriar en la nevera porque el aliño no lo prepararemos hasta el momento de servir. Para ello, dispondremos en un tarro de cristal, primeramente, el aceite, verteremos a continuación el vinagre y, por último, el toque de sal al gusto.\n- Taparemos el tarro y agitaremos, así conseguiremos que el aliño emulsione mejor y se mezclen perfectamente.\n- Verteremos el aliño de manera uniforme por todo el salpicón.\n- Mezclaremos bien con ayuda de una cuchara, hasta que todo el salpicón esté bien hidratado con el aliño.\n- Y ya solo nos quedará servirlo en una fuente bonita para que además de delicioso también quede aparente y deslumbre como receta.\nEmpanadillas con la carne de la sopa\n- 15 minutos Tiempo de preparación\n- 10 minutos Tiempo de cocción\n- 25 minutos Tiempo total\n- 6 Comensales\n- Fácil Dificultad\nIngredientes\n- 1 paquete de doce obleas de masa de empanadillas\n- 1 kg de la carne que hayamos empleado en la sopa desmenuzada\n- 2 huevos\n- 1 lata pequeña de aceitunas\n- 1 cucharada tamaño postre de comino en polvo\n- ½ cucharada de postre de pimentón picante\n- ½ cucharada de postre de ají molido\n- 1 cebolla grande\n- 1 pimiento rojo\nPreparación\n- Comenzaremos cociendo el huevo hasta que quede duro y mientras tanto picaremos la cebolla y el pimiento rojo, lo más pequeño posible. Yo me ayudo de picadora eléctrica.\n- Una vez tengamos el huevo ya cocido, lo reservaremos hasta que se enfríe. En una sartén o caldero bajo, pondremos a calentar el fondo con aceite de oliva y una vez caliente, incorporaremos la cebolla y el pimiento picados y los sofreiremos a temperatura media.\n- Una vez tengamos lista la fritura, incorporaremos la carne, subiremos la potencia del fuego y mezclaremos bien.\n- Cuando tengamos la carne bien integrada en la fritura, bajaremos de nuevo la potencia del calor a temperatura media e iremos añadiendo las especias, el comino, el pimentón y el ají. Mezclaremos hasta integrarlo y ya podremos retirarlo del calor. Reservaremos hasta que se atempere.\n- Entre tanto, iremos picando muy pequeñitos las aceitunas y el huevo guisado. También suelo hacerlo en picadora.\n- Una vez tengamos atemperada la carne, le añadiremos las aceitunas y el huevo picado. Mezclaremos bien hasta que todo quede perfectamente integrado.\n- Ya podremos ir rellenando las obleas de las empanadillas y para ello dispondremos la oblea sobre una tabla, dispondremos relleno en el centro, como el tamaño de una cuchara sopera. Nos mojaremos ligeramente la yema del dedo índice y humedeceremos todo el borde de la oblea. Cerraremos bien e iremos enrollando el borde hasta llegar al relleno.\n- Una vez rellenas, pasaremos las empanadillas por huevo batido y la colocaremos sobre la bandeja de rejilla del horno. Para no ensuciar el horno, cubro antes la bandeja con papel vegetal. Antes de empezar a rellenarlas, debemos encender el horno, a 200º calor arriba y abajo, ya que el horno deberá estar caliente cuando introduzcamos la bandeja con las empanadillas.\n- Calcularemos unos 15 minutos a la misma temperatura y función, de todas maneras, a partir del minuto 10 es aconsejable vigilarlas para que no se nos quemen. Una vez estén listas, a la mesa y a disfrutarlas.\nRopa Vieja, la mejor receta canaria de aprovechamiento que existe\n- 20 minutos Tiempo de preparación\n- 25 minutos Tiempo de cocción\n- 45 minutos Tiempo total\n- 8 Comensales\n- Fácil Dificultad\nIngredientes\n- Restos de la carne de la sopa.\n- La zanahoria que hemos utilizado en la sopa\n- Los garbanzos que hemos cocido en la sopa\n- Una taza de salsa de tomate casera o dos tomates maduros\n- Una cebolla\n- Dos dientes de ajo\n- Un pimiento rojo pequeño\n- Una hoja de laurel\n- Una cucharadita, tamaño moka, de azafrán\n- Sal gruesa\n- Dos tazas de caldo colado, de la sopa\n- Aceite de oliva\nPreparación\n- Comenzaremos separando los ingredientes que habremos utilizado en la sopa. Yo utilizo la carne, la zanahoria y los garbanzos. El pollo, como hacían mi madre y mi abuela, lo guardo para unas croquetas (primera receta de esta serie) pero, si lo prefieren, pueden retirarle bien todos los huesos y añadirlo a la ropa vieja.\n- Seguidamente, cortaremos muy menudos los ajos y la cebolla. A los ajos les retiraremos el germen central. En un caldero amplio y bajo, sofreiremos ambos hasta que estén transparentes.\n- Del mismo tamaño que los ajos y la cebolla, cortaremos el pimiento y lo añadiremos a la fritura. Si van a emplear tomates enteros, deberemos añadirlos en este momento a la fritura, pero primero deberemos de retirarles la piel y las semillas.\n- Una vez tengamos la fritura en su punto, añadiremos la carne que previamente la habremos cortado en tamaño bocado.\n- Si emplean salsa de tomate casera, la añadiremos al caldero, inmediatamente después de la carne.\n- Mezclaremos bien e incorporaremos los garbanzos.\n- Mantendremos siempre la temperatura a potencia media y añadiremos la hoja de laurel y las dos tazas de caldo de la sopa, previamente colado.\n- Mezclaremos y añadiremos la cucharadita de azafrán.\n- Volveremos a mezclar y, manteniendo siempre una temperatura media constante, iremos viendo como la carne se irá deshilachando y el caldo se va consumiendo poco a poco.\n- Justo cuando apreciemos que queda poco caldo, añadiremos la zanahoria, cortada en rodajitas finas.\n- Mezclaremos bien y ya tendremos lista nuestra ropa vieja. Lo ideal es servirla bien caliente porque apreciaremos aún más, el increíble sabor de esta receta.\nCanelones, la receta de aprovechamiento más reconfortante\n- 20 minutos Tiempo de preparación\n- 30 minutos Tiempo de cocción\n- 55 minutos Tiempo total\n- 8 Comensales\n- Media Dificultad\nIngredientes\n- Pasta de canelones (puede ser seca o fresca)\n- Aceite de oliva\n- 1 cebolla grande\n- 1 diente de ajo\n- 100 ml de salsa de tomate casera o tomate triturado\n- 250 g de las sobras de la carne o pollo de nuestra receta navideña (molida)\n- 1 lata de paté pequeña\n- Sal\n- Pimienta\n- 1 hoja de laurel\n- 20 ml de Jerez o Brandy\n- Queso rallado\n- Bechamel\n- 50 g de harina\n- 200 ml de leche\nPreparación\n- Empezaremos cortando en pedacitos menudos la cebolla y el diente de ajo. Pocharemos ambos a fuego medio en un caldero bajo, pero con buen diámetro.\n- Una vez estén pochados, incorporaremos la salsa de tomate y mezclamos. Mantendremos a fuego medio unos 2 minutos, integrado todo.\n- Incorporamos los restos de la carne o el pollo a la fritura y seguimos trabajando siempre a fuego medio.\n- Incorporamos la lata pequeña de paté y mezclamos bien hasta que quede integrado todo el conjunto.\n- Vertemos el chorrito de Jerez o Brandy y la hoja de laurel y mantendremos a fuego bajo durante 10 minutos, dando vueltas de vez en cuando al conjunto.\n- Pasados 10 minutos, añadimos la harina y removemos de nuevo.\n- Una vez integrada, incorporamos la leche y volvemos a mezclar bien.\n- Mantenemos a fuego bajo unos 3 minutos más y ya podemos apartar del fuego y dejar que se atempere para rellenar nuestros canelones sin quemarnos.\n- Yo en este caso utilicé pasta seca de unos canelones que ya vienen montados en redondo. Quizás con pasta fresca como para lasaña y contándola en cuadrados, sea más sencillo. En cualquier caso, ambas son entretenidas.\n- Rellenamos los canelones, pero antes de colocarlos en la bandeja para hornear, cubriremos todo el fondo de la bandeja con salsa bechamel.\n- Iremos rellenando los canelones y los iremos colocando en la bandeja.\n- Cuando ya los tengamos todos, cubriremos los canelones con más salsa bechamel y toda la superficie con queso rallado.\n- Hornearemos según el tiempo y potencia que indique el paquete de la pasta elegida y ya estarán listos.\nPastel de pescado, la opción con sobras más gourmet\n- 10 minutos Tiempo de preparación\n- 40 minutos Tiempo de cocción\n- 50 minutos Tiempo total\n- 8 Comensales\n- Fácil Dificultad\nIngredientes\n- 250 g del pescado que nos haya sobrado\n- 200 ml de leche evaporada\n- 4 rebanadas de pan de molde sin corteza\n- 2 huevos\n- Sal gruesa\n- Pimienta negra\n- Unas gotas de limón\n- Un chorrito de aceite de oliva\n- Mayonesa (opcional, para acompañar)\nPreparación\n- En un vaso de batidora incorporaremos las cuatro rebanadas de pan de molde partidas en trozos.\n- Verteremos sobre el pan, un chorrito de aceite de oliva virgen y seguidamente, verteremos la leche evaporada. Ayudándonos de una cuchara mezclaremos y dejaremos reposar durante 15 minutos.\n- Pasado el tiempo marcado, incorporaremos los huevos, todo el pescado desmenuzado, la sal gruesa y un toque de pimienta al gusto.\n- Verteremos sobre la mezcla unas gotas de zumo de limón y batiremos con batidora eléctrica, hasta que obtengamos una pasta.\n- Justo en ese momento, pondremos el horno a calentar a 200º calor arriba y abajo, para que ya esté caliente cuando metamos el pastel en el horno.\n- Prepararemos un recipiente, apto para horno, preferiblemente de cristal, y lo llenaremos de agua hasta la mitad de su capacidad. El agua en ningún momento tocará el alimento, tan solo es para cocinar al baño maría el pastel.\n- En otro recipiente, también apto para horno, preferiblemente alargado, colocaremos el contenido del vaso de la batidora al que previamente deberemos untarle mantequilla para que no se pegue, tanto por el fondo, como por los laterales.\n- Una vez lo tengamos listo, introduciremos el molde dentro de la bandeja de cristal con el agua para cocinarlo al horno y al baño maría.\n- Introduciremos las bandejas en el horno y cocinaremos durante 40 minutos a 180º. Una vez pasado el tiempo de cocción, mantendremos el pastel, tal cual, dentro de la bandeja con agua y esperaremos a que se enfríe. Esto tardará más o menos una media hora.\n- Pasado ese tiempo, ya podremos desmoldar el pastel y lo conservaremos en nevera hasta el momento de disfrutarlo. En frío, se conserva hasta tres días y se consume añadiéndole al gusto mayonesa como toque de alegría.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "La Aemet pone fecha de fin a la calima en Canarias",
+   "enlace": "https://www.canarias7.es/canarias/aemet-pone-fecha-fin-calima-canarias-20261226070000-nt.html",
+   "publicada": "2026-12-26T05:00+00:00",
+   "vista": "2026-12-26T06:34+00:00",
+   "resumen": "Se prevén posibles rachas de viento que podrían alcanzar los 90 km/h",
+   "texto": "La Aemet pone fecha de fin a la calima en Canarias\nSe prevén posibles rachas de viento que podrían alcanzar los 90 km/h\nLas Palmas de Gran Canaria\nCanarias tendrá este sábado 26 de diciembre una jornada marcada por los cielos despejados, la presencia de calima y el viento intenso en algunas zonas ... del Archipiélago. Según la previsión de la Agencia Estatal de Meteorología (AEMET), el polvo en suspensión irá remitiendo a partir del mediodía o durante la tarde, mientras que las temperaturas apenas variarán o experimentarán un ligero descenso. El viento moderado del sureste, con intervalos fuertes, dejará rachas muy intensas en El Hierro y en la zona de El Paso, en La Palma, donde podrán alcanzar los 90 km/h. También se esperan o no se descartan rachas muy fuertes en zonas altas de otras islas montañosas, especialmente en Tenerife. Además, existe una baja probabilidad de heladas débiles en El Teide.\nEl último domingo del año dejará un tiempo mayoritariamente estable en Canarias, con cielos poco nubosos o despejados y algunos intervalos de nubes en el norte. Las temperaturas se mantendrán sin grandes cambios, aunque las máximas podrían subir ligeramente en las islas más orientales. El viento del nordeste soplará con intervalos fuertes en las vertientes sureste y noroeste de las islas montañosas, donde no se descartan rachas muy intensas. Las más destacadas se esperan al comienzo de la madrugada en la zona de El Paso, en La Palma.\nEl tiempo estable continuará este lunes en Canarias, con cielos poco nubosos o despejados en la mayor parte del Archipiélago. La excepción estará en el norte de las islas de mayor relieve, donde se esperan intervalos nubosos y no se descartan algunas lluvias débiles y ocasionales al final del día, especialmente en las medianías del nordeste de La Palma. Las temperaturas apenas experimentarán cambios y el viento soplará moderado del nordeste.\n25/12 10:30 AVISOS PASADO MAÑANA | Canarias: vientos. Nivel máximo de aviso: amarillo.Actualizaciones en https://t.co/mtfTh5gIwW https://t.co/XpWyugb88P\n— AEMET Canarias (@AEMET_Canarias) December 25, 2026\nPredicción por islas para este sábado\nLanzarote\nDespejado con calima significativa en superficie y niveles bajos, que irá remitiendo a partir del mediodía. Temperaturas con pocos cambios. Viento moderado del sureste, rolando a nordeste por la tarde.\nTemperaturas mínimas y máximas previstas (°C):\nArrecife 18 21\nFuerteventura\nDespejado con calima significativa en superficie y niveles bajos, que irá remitiendo a partir del mediodía. Temperaturas con pocos cambios. Viento moderado del sureste, rolando a nordeste por la tarde.\nTemperaturas mínimas y máximas previstas (°C):\nPuerto del Rosario 18 20\nGran Canaria\nDespejado con calima, con mayores concentraciones en medianías. Remitiendo a partir de la tarde. Temperaturas con pocos cambios en la vertiente este y sur, y en ligero a moderado descenso en el resto. Viento moderado del sureste, ocasionalmente fuerte en extremos nordeste y sur. Por la tarde se espera que role a nordeste y arrecie en cumbres y medianías del noroeste y sur, donde no se descartan las rachas muy fuertes.\nTemperaturas mínimas y máximas previstas (°C):\nLas Palmas de Gran Canaria 18 21\nTenerife\nDespejado salvo algún intervalo en zonas de interior. Calima, con mayores concentraciones en medianías, remitiendo al final de la tarde. Temperaturas con pocos cambios o en ligero descenso. Baja probabilidad de heladas débiles en El Teide. Viento moderado del sureste, ocasionalmente fuerte en extremos nordeste y sur donde no se descartan rachas muy fuertes. A partir de la tarde se espera que role a nordeste y arrecie en cumbres centrales, de la dorsal y zonas altas a sotavento de esta. En esas zonas son probables las rachas muy fuertes, que pueden alcanzar localmente los 90 km/h.\nTemperaturas mínimas y máximas previstas (°C):\nSanta Cruz de Tenerife 18 22\nLa Gomera\nDespejado con calima. Remitiendo a últimas horas. Temperaturas con pocos cambios o en ligero descenso. Viento del sureste moderado soplando fuerte durante la madrugada, cuando no se descartan rachas muy fuertes en las vertientes noroeste y suroeste. Tendiendo a flojo y variable a partir de la tarde.\nTemperaturas mínimas y máximas previstas (°C):\nSan Sebastián de La Gomera 18 23\nLa Palma\nPoco nuboso o despejado con calima. Remitiendo a últimas horas del día. Temperaturas con pocos cambios o en ligero descenso. Viento del sureste moderado, arreciando por la tarde a este, con intervalos de fuerte en extremos norte y sur, en El Paso y medianías de la vertiente oeste, donde no se descartan rachas muy fuertes a últimas horas.\nTemperaturas mínimas y máximas previstas (°C):\nSanta Cruz de La Palma 17 22\nEl Hierro\nDespejado con calima. Remitiendo a últimas horas del día. Temperaturas con pocos cambios o en ligero descenso. Viento moderado a fuerte del sureste y rachas muy fuertes en medianías y zonas bajas de la vertiente norte. En esas zonas no se descarta que se alcancen localmente los 90 km/h. A últimas horas del día, el viento rola a este.\nTemperaturas mínimas y máximas previstas (°C):\nValverde 14 16",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Canarias tiene cuatro islas 'gafes' donde nunca ha tocado el primer premio de la Lotería del Niño",
+   "enlace": "https://www.canarias7.es/loteria/el-nino/canarias-cuatro-islas-gafes-nunca-tocado-primer-20261226070000-nt.html",
+   "publicada": "2026-12-26T05:00+00:00",
+   "vista": "2026-12-26T06:34+00:00",
+   "resumen": "Nunca ha caído el primer premio del sorteo",
+   "texto": "Canarias tiene cuatro islas 'gafes' donde nunca ha tocado el primer premio de la Lotería del Niño\nNunca ha caído el primer premio del sorteo\nLas Palmas de Gran Canaria\nEl sorteo de El Niño está a la vuelta de la esquina. Poco después de abrir los regalos el día de Reyes, muchos canarios estarán ... atentos al sorteo para ver si les toca algunos de los premios del último gran sorteo de las navidades.\nEl primer premio reparte 200.000 euros al décimo, la mitad que el sorteo de Navidad. En 2026, el número agraciado con el primer premio se vendió en 15 municipios canarios. Nueve de ellos se estrenaron.\nDesde que se celebra el sorteo, el primer premio de El Niño se ha vendido en 29 municipios canarios. Tenerife (18) y Gran Canaria (8) son las islas más agraciadas. Hay otras dos islas que han tenido esa suerte, y ambas se estrenaron en 2024: Lanzarote y Fuerteventura.\nEn las otras cuatro (La Palma, La Gomera, El Hierro y La Graciosa) no ha caído nunca el primer premio.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Un árbol cambado como símbolo de vida ya vivida",
+   "enlace": "https://www.canarias7.es/opinion/firmas/nicolas-guerra-aguiar-arbol-cambado-simbolo-vida-vivida-20261226070000-nt.html",
+   "publicada": "2026-12-26T05:00+00:00",
+   "vista": "2026-12-26T06:34+00:00",
+   "resumen": "Allí me crecieron entre 'gigantescos' árboles (pero aquella fantasía de las primeras edades solo tuvo proyección mágica en mí, sin más impactos)",
+   "texto": "Voces, palabras\nUn árbol cambado como símbolo de vida ya vivida\nAllí me crecieron entre 'gigantescos' árboles (pero aquella fantasía de las primeras edades solo tuvo proyección mágica en mí, sin más impactos)\nLas Palmas de Gran Canaria\nHay estampas callejeras, estimado lector, que durante tiempos pasan desapercibidas. Pero un día, como si se produjera una explosión en nuestras células cerebrales, dejan de ... ser lo que son para convertirse en símbolos. Y vienen a representar abstracciones, ideas o conceptos ajenos a la propia esencia -en este caso- de la calle pública.\nEso fue lo que días atrás me dejó entrever el árbol que muestra la imagen. Más curioso y apropiado: a la vez me vino a la memoria un cuarteto de Domingo Rivero, ya con setenta años: «¿Por qué no te he de amar, cuerpo en que vivo, / por qué con humildad no he de quererte, / si en ti fui niño, y joven, y en ti arribo / viejo, a las tristes playas de la muerte?».\nApunta el Diccionario RAE que las voces torcer, curvar, encorvar... pueden usarse como sinónimas o afines a las también formas verbales cambar - combar (esta última, variante dialectal). E incluye, con parecidos significados, otras dos (achiguarse, guatearse) exclusivas del español chileno. Pero lo importante, a pesar de la variedad léxica, está en el sentido aplicable a todas: 'Doblar y torcer algo poniéndolo curvo' o 'perder una cosa su dirección vertical'.\nY aunque el Diccionario básico de canarismos incluye el anterior significado, registra otro con valor pronominal, tal enseña nuestro glosario, científico trabajo de estudio. Así, valga como ejemplo la construcción «tenía buenas perspectivas, pero el destino le cambó la suerte'. (Diccionario..., por cierto, editado por la Academia Canaria de la Lengua y a cuyos autores -Gonzalo Ortega Ojeda, Yolanda Arencibia Santana, María González Aguiar, Marcial Morera Pérez y Antonio Machado Carrillo- les agradezco tan imprescindible trabajo mancomunado.)\nEste árbol fue para mí, durante años, uno más. Pero de repente descubro algo curioso: la inicial curvatura y su caída me atraen. Tal es así que algunos atardeceres vuelvo a la misma acera donde luce su copa cargada de verdores y, de cuando en cuando, deja caer sobrias pero contundentes notas musicales, algún mirlo despistado. Pero mi natural instinto me lleva (¿o acaso me protege?) a dar los pasos por el otro extremo de la misma... para nunca tenerlo sobre mi cabeza.\nEs como un poderosísimo imán que atrae mi mirada y algunas veces, las más, mi caminata deja de ser mía y me impone una parada en seco para reconocer como perfecta obra de la Naturaleza un detalle físico: a pesar del grandísimo peso que cae desde la izquierda, la fuerza de las raíces lo mantiene enhiesto en una parte... por el momento. O, para ser más preciso, semitumbado, curvado, cambado, arqueado o encorvado se revuelve contra la lógica: a fin de cuentas bastante esfuerzo hacen aquellas como para detenerse en precisiones lingüísticas.\nAlgo de él me seduce. Estoy seguro de que va mucho más allá de su propia estructura física, tan normalita como las de otros miles también compuestos, a su vez, de un poderoso tronco que propaga sus ramas. (¿Será acaso su rebeldía al romperse la normal verticalidad aunque esta, debido a su especie, no permita compararlo con un ciprés como el de Silos, al cual calificó Gerardo Diego como «enhiesto surtidor; mástil que a las estrellas casi alcanza; negra torre; flecha; saeta; delirios verticales»? ¿O quizás me identifico con él por algo personal, avanzada cronología próxima a los árboles de la Plaza de Santiago, Gáldar, mi niñez y primera juventud?)\nAllí me crecieron entre 'gigantescos' árboles (pero aquella fantasía de las primeras edades solo tuvo proyección mágica en mí, sin más impactos). Estaban vigilados desde las cuatro esquinas por las inmensas araucarias, tan visibles desde lontananza como las torres y las cúpulas eclesiales, de igualada altura. Algunos de ellos permanecen aún en la plaza, por donde correteaba y perdía siempre los retos de intentar subir a alguno, a fin de cuentas no teníamos la virtud sobrehumana de lanzarnos con lianas como Tarzán en las películas del Cine de Pepito Molina o el Guaires, el de 'los Lópeces'. (Panchito 'el jardinero' los mimaba como si de seres vivos se tratara, aunque para todos nosotros solo eran eso, monumentales estacas clavadas con fuerza en el suelo.)\nSus troncos elevaban, hasta los infinitos, brazos cargados de ramas para cerrar en estrujones o apretones, como al unísono, las copas. Y así, durante las calufas veraniegas, vetaban la entrada a «los dardeantes cohetes solares […] mientras el Sol maduro / exprime como una pompa henchida / cálidas gotas horadantes / sobre los torsos curvados», al decir de un poeta vanguardista. (Pero con frío, sol o penumbras, mediodías o iniciales atardeceres, «Nosss, don Antoñón desss losss Ríosss», sacaba a pasear en torno a ellos sus bombines, chaquetas de corto corte y rojas rosas en la solapa mientras, a paso de cansino chuchango, esnifaba el polvillo de tabaco protegido en una latita siempreviva, tan viva y vivaracha que había perdido incluso su pardo color, decían que por pura coquetería.)\nLa serena y ordenada razón, las inteligentes y admirables perspectivas de futuro de quienes gobernaban en el pueblo allá en el siglo XIX (¡cuatro mil habitantes!) habían terminado una obra iniciada muchísimo antes, colosal para tales fechas (es más: quizás incluyeron la pétrea fuente, acaso novedad frente al plano inicial). Y todavía me pregunto intrigado, admirado y AGALDAcido a tan preclaras mentes: «¿A qué se debió tal visión del pasadomañana para que con cuatro piedras, tres escuadras y cartabones, sin recursos técnicos y económicos como hoy, fueran capaces de idear y dar vida a obras como la inmensa plaza, llena de laureles de Indias cobijados por las centinelas araucarias?» (Más asombroso aún: su arboleda no era la única. Estaban también las inmensas sombras proyectadas en 'La Oficina', final de la Calle Larga, allí donde paraba el coche de hora… ¡hoy aparcamientos!)\nPero vuelvo al ahora, lector. (A mis decenios y pìco sabrá usted disculparme esta digresión, personal evocación de un tiempo ya pasado, edades y espacios de mi tierra galdense donde fui inmensamente feliz y conseguí espabilar... a pesar de quienes decían que los niños de la misma cogolla del pueblo éramos toletes y sanacas.)\nSí: el árbol de la foto llega ya a una posición más próxima a la horizontalidad, paralelo a la acera. Su escoramiento cada vez más pronunciado terminará arrancándolo de la tierra con suavidad o ruda y ronca fuerza para dejarlo, definitivamente, fuera de la vida. Y a esa altura aproximada de hoy, apreciado lector, andan ya los cuerpos y las vidas de quienes los hemos vivido intensamente... pues sabíamos -lo aprendí desde los entierros por mis calles galdenses- de su limitadísima duración. Pero siete décadas y pico siguen dando para mucho, muchísimo, si uno no es vanamente exigente.\n(¡Ay!, si este árbol simbólico fuera el del verso de Miguel Hernández, «Porque soy como el árbol talado, que retoño»...)",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Desigualdad",
+   "enlace": "https://www.canarias7.es/opinion/firmas/luis-nanton-diaz-desigualdad-20261226070000-nt.html",
+   "publicada": "2026-12-26T05:00+00:00",
+   "vista": "2026-12-26T06:34+00:00",
+   "resumen": "Yolanda Diaz anuncia por enésima vez que abandona la política. A ver si en esta ocasión es la definitiva. La principal duda es que anuncia un retorno a su ocupación anterior ¿Alguien sabe a qué se dedicaba?",
+   "texto": "Tribuna libre\nDesigualdad\nYolanda Diaz anuncia por enésima vez que abandona la política. A ver si en esta ocasión es la definitiva. La principal duda es que anuncia un retorno a su ocupación anterior ¿Alguien sabe a qué se dedicaba?\nLas Palmas de Gran Canaria\nEn nuestro día a día estamos rodeados de asimetrías. Asimetrías en el esfuerzo, en el éxito, en la capacidad de sacrificio o en las obligaciones. ... La vida es por definición impredecible y en ocasiones la fortuna o el infortunio modifican los planes que uno hace. Lo que resulta lamentable es que haya grupos organizados que viven fomentando el enfrentamiento y la división basándose en esas desigualdades.\nEste gobierno que se va a trompicones, como el año que termina, empezó indultando a los corruptos secesionistas que se han apoderado de Cataluña cuyo líder regresa del exilio como si se tratara de la segunda venida de nuestro señor Jesucristo. Anuló las condenas a todos los políticos mafiosos de los ERE que dilapidaron millonarias fortunas de todos los españoles. Ahora, por último, premia al que fue Fiscal General del estado, condenado por un delito de revelación de secretos, con un indulto. Estos tipos han institucionalizado la patente de corso en pleno siglo XXI, cuesta ver cómo se normaliza el delito y la corrupción.\nSi alguien ha fomentado las asimetrías en España es Zapatero. Invirtió ingentes cantidades de recursos en dividir a los españoles, en enfrentarnos, para ir modelando su nicho de votantes, a expensas de refrescar cicatrices que ya estaban cerradas. Si recordamos, 'Bambi' y su partido, llegaron al poder, gracias a uno de los peores atentados que ha sufrido nuestra nación, que nunca ha sido aclarado, y que tuvo un beneficiario muy claro. Un tipo que gracias a valientes investigaciones ha pasado de ser un 'prócer de la paz' a un capo en la sombra responsable de una red de influencias.\nNo debemos olvidar que tanto Zapatero, como su Sanchidad han arruinado el país\nNo debemos olvidar que tanto Zapatero, como su Sanchidad han arruinado el país. Pese a todos esos relatos, las cifras son números y la realidad termina por imponerse. Viven de la propaganda y promueven la inacción como hicieron durante la crisis del 2007 – 2010; negaron la crisis y se limitaron a no hacer nada. Su especialidad. Fue el 'presidente joyero' quien realizó la primera regularización masiva de inmigrantes, promoviendo de forma caótica y desordenada, el efecto llamada iniciado por Aznar con sus políticas pro-inmigración.\nNo debemos olvidar que fueron estos 'mamelucos' quienes fomentaron el más burdo guerracivilismo, pasa satisfacer a una izquierda casposa a la que se le había parado el reloj en 1936. Si con esto no bastaba, vino el 'enfoque de género' que distorsionó la violencia doméstica, criminalizó a la mitad de la población y eliminó la presunción de inocencia. Creo que la muestra más visible del producto de estas tendenciosas políticas es la segregación de voto entre mujeres y hombres, en jóvenes de 18 a 32 años. Una enorme brecha alimentada artificialmente que tardaremos en reparar.\nFernando del Pino Calvo-Sotelo publicó recientemente un libro genial: 'Una vida tranquila y sosegada'. En sus páginas demuestra como el bien común es destruido por un sufragio universal abierto a la manipulación más torticera. El hecho de que las decisiones no se tomen en función de lo que es correcto, sino en función de la opinión de la mayoría —en este caso determinada por la pirámide demográfica—, tiende a promover las desigualdades más flagrantes. Así nos encontramos con la dicotomía entre las perspectivas de ciudadanos mayores de 65 años y los más jóvenes. Generalmente los mayores votan a quienes prometen subir las pensiones, aunque sean insostenibles. Es lógico, tras toda una vida pagando impuestos, entienden que se ha generado un derecho al que no quieren renunciar. Lo malo es que sólo es una promesa electoral porque la caja está vacía. En el otro lado de la barra están las nuevas generaciones que saben que no hay cotizaciones, solo préstamos para atender gastos corrientes, y que saben que les toca a ellos pagar la factura. La caja está vacía, como tantas cosas, porque los partidos la han esquilmado a base de incompetencia y voracidad.\nLos partidos políticos han convertido España en un auténtico infierno fiscal. Se requiere una valiente política de reducción del tamaño del Estado para reducir un gasto publico sideral. Pero es que no tienen limites, el Gobierno en funciones obligará a los autónomos familiares colaboradores y a los autónomos societarios(1.300.000 contribuyentes)) a pagar una cuota mínima de 474€ desde enero de 2027. Una autentica salvajada al incrementar su base mínima más de un 50% en solo dos ejercicios. Y en nuestro país, los autónomos son el soporte de nuestra economía.\nFue el 'presidente joyero' quien realizó la primera regularización masiva de inmigrantes\nHay una profunda asimetría entre el relato político y la realidad. Nos hablan de sanidad y educación, pero lo que pagamos no se corresponde con lo que diariamente percibimos. Lo que nos encontramos es el despilfarro y la estrategia de compra de votos. Por eso debemos promover el traspaso del poder desde los partidos políticos de siempre, a la sociedad civil. Resulta inaudito que los ciudadanos tengamos que solicitar permiso a la administración, para cualquier iniciativa, bajo la amenaza de durísimas sanciones. En cambio, la administración no está sujeta a obligación alguna, y disfrutan de una impunidad casi total. Una propuesta para eliminar esta asimetría es generalizar el silencio administrativo positivo y así romper la tiranía burocrática en la que estamos inmersos.\nCierto que continúan las buenas noticias. Yolanda Diaz anuncia por enésima vez que abandona la política. A ver si en esta ocasión es la definitiva. La principal duda es que anuncia un retorno a su ocupación anterior ¿Alguien sabe a qué se dedicaba?. Pero resulta reconfortante que este próximo año 2027 no tendremos que aguantar sus insoportables peroratas sobre todas las cosas 'chulis' que promovía. Seguro que sufriremos menos desigualdades…\nA lo que importa, ahora toca pensar en todo lo que nos une como españoles, y pensar en el futuro. Debemos recuperar todo lo perdido en estas décadas de dominio de los dos partidos de siempre, los que han concebido a la nación, como un feudo dónde son dueños de vidas y haciendas. Con ilusión y con ganas podemos empezar a recomponer todo aquello que nos han devuelto roto.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "La apuesta por Álvarez de Toledo",
+   "enlace": "https://www.canarias7.es/opinion/firmas/francisco-suarez-alamo-apuesta-alvarez-toledo-20261226070000-nt.html",
+   "publicada": "2026-12-26T05:00+00:00",
+   "vista": "2026-12-26T06:34+00:00",
+   "resumen": "El PP encumbra a una persona a la que se ha identificado como antisanchista contundente",
+   "texto": "Del director\nLa apuesta por Álvarez de Toledo\nEl PP encumbra a una persona a la que se ha identificado como antisanchista contundente\nLas Palmas de Gran Canaria\nLa legislatura ha empezado a caminar y lo hace con Cayetana Álvarez de Toledo como presidenta del Congreso y Pedro Rollán repitiendo al frente del ... Senado. En el escalafón protocolario, están entre lo más alto, aunque no es menos cierto que en este caso medio siglo de parlamentarismo democrático ha habido momentos en que ambas presidencias han tenido un papel casi testimonial.\nCon Álvarez de Toledo al frente del Congreso, el Partido Popular apuesta, de entrada, por alguien que conoce la dinámica del trabajo parlamentario, que no es cosa menor. De paso, el PP encumbra a una persona a la que se ha identificado como antisanchista contundente, con firmes convicciones ideológicas pero también alejada de los populismos libertarios de la extrema derecha. Para entendernos: digamos que es alguien que a veces puede parecer que piensa como Vox pero que ha sabido distanciarse del partido de Abascal. De hecho, es un poco el perfil de Isabel Díaz Ayuso, que vence a la izquierda al tiempo que deja sin espacio a los de Santiago Abascal en Madrid.\nA todo ello hay que añadir un ingrediente muy comentado estos días: Álvarez de Toledo llevaba semanas promocionándose fuera de España, como si aspirase a ser ministra de Asuntos Exteriores, de manera que igual Feijóo ha optado por apartarla de esa carrera y maquillar la decisión asignándole un puesto con mucha visibilidad pero menor margen ejecutivo.\nPero ¿se puede hacer política desde el sillón presidencial del Congreso? Si queremos una respuesta clara, no hay más que recordar el mandato de Francina Armengol y también el de Pedro Rollán. Ambos se encargaron en estos tres últimos años de recordarnos en qué partidos militan, llevando a sus respectivas cámaras a un choque jurídico e institucional sin precedentes. Es evidente que eso no se va a repetir en la legislatura que está dando sus primeros pasos. Pero también lo es que la presidenta del Congreso deberá hacer equilibrios con Vox y ahí veremos si, además de su conocida contundencia, cuenta con la flexibilidad necesaria.\nAhora queda ver cómo digieren algunos diputados la presencia de Álvarez de Toledo al frente de la Mesa, en especial Gabriel Rufián, porque entre ambos la química es como la que dio origen a la dinamita.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Lo que le debemos a nuestra ciudad",
+   "enlace": "https://www.canarias7.es/opinion/firmas/jose-carlos-naranjo-sintes-debemos-ciudad-20261226065500-nt.html",
+   "publicada": "2026-12-26T04:55+00:00",
+   "vista": "2026-12-26T06:34+00:00",
+   "resumen": "Devolverle a la capital parte de lo que nos regala empieza por algo tan cotidiano como cuidar su comercio y su paisaje humano",
+   "texto": "Lo que le debemos a nuestra ciudad\nDevolverle a la capital parte de lo que nos regala empieza por algo tan cotidiano como cuidar su comercio y su paisaje humano\nJosé Carlos Naranjo Sintes\nEconomista-Auditor y exconsejero de la Audiencia de Cuentas de Canarias\nQuienes caminamos habitualmente por Las Palmas de Gran Canaria somos testigos de su transformación y hablamos de movilidad, digitalización o de una ciudad más amable ... y sostenible. Todo ello necesario, claro que sí, porque todos agradecemos unas guaguas más puntuales, unas calles mejor iluminadas o unos barrios mejor conectados. Sin embargo, en medio de este impulso modernizador, a veces siento la necesidad de detenerme y cambiar la mirada para hacerme una pregunta que va más allá de las obras y los proyectos: ¿qué podemos darle nosotros a nuestra ciudad para devolverle todo lo que nos ha dado?\nLa identidad de esta ciudad no cabe en una sola postal, sino que late a la vez en las piedras históricas de Vegueta y Triana, en el aire salitroso de San Cristóbal, La Isleta o Guanarteme, en el verde señorial de Tafira y en esa vida vecinal tan nuestra de Schamann, Los Riscos, Escaleritas, Almatriche o Tamaraceite. Cada barrio guarda su propia memoria y su manera de estar en el mundo.\nY permítanme que, al hablar de los barrios de nuestra ciudad, me detenga en Ciudad Jardín, el barrio donde me crie. No sé que tendrá la Navidad que, por estas fechas, vuelvo a verme en aquellas calles jugando al escondite, a la piola, a los boliches, al trompo o al fútbol con las chapas, utilizando las alcantarillas como porterías. Eran otros tiempos, en los que la calle era una prolongación de nuestras casas y el lugar donde, sin saberlo, aprendíamos a convivir, a compartir, a hacer amigos y a sentirnos parte de un barrio y una ciudad.\nPrecisamente porque queremos a nuestra ciudad, nos duele verla sucia, contemplar el deterioro de algunos espacios públicos o asistir al abandono de edificios que forman parte de nuestra historia. Es justo exigir a quienes nos gobiernan una gestión eficiente, sin olvidar que también nosotros tenemos una responsabilidad en la forma en la que la habitamos y cuidamos.\nDevolverle a la capital parte de lo que nos regala empieza por algo tan cotidiano como cuidar su comercio y su paisaje humano, entendiendo que la comodidad de la compra digital o de las grandes superficies puede convivir perfectamente con el apego hacia le ferretería de toda la vida, la cafetería donde todavía nos saludan por nuestro nombre o los puestos con solera de nuestros mercados. Seguir haciendo hueco en nuestra rutina al comercio de cercanía no es nostalgia, es una manera de mantener vivos nuestros barrios y de conservar esos pequeños refugios donde transcurre la vida en común y nadie se siente un extraño.\nDel mismo modo, le devolvemos vida cuando respetamos nuestra arquitectura y cuidamos los espacios que compartimos cada día, sabiendo que reclamar la rehabilitación de nuestro patrimonio, más zonas verdes o un transporte ágil entre distritos cobra todo su sentido cuando nosotros mismos protegemos el entorno y valoramos la historia silenciosa que guardan nuestras fachadas. Es precisamente en esas plazas, calles y paseos donde sigue latiendo lo mejor de nuestras tradiciones, porque el Carnaval, las fiestas patronales de cada rincón del municipio o la sana costumbre de charlar sin prisas al caer la tarde no sobreviven por decreto, sino porque decidimos participar en ellas y transmitírselas con cariño a quienes vienen detrás.\nEse mismo compromiso es el que nos une de forma íntima a nuestro mar, a nuestra emblemática Playa de Las Canteras y a nuestro Puerto de La Luz, que además de ser nuestro gran motor económico y nuestra puerta abierta al mundo, forma parte inseparable de nuestra biografía sentimental. Cuidar el litoral, mimar esa joya natural que es nuestra bahía y sentir orgullo por nuestra cultura portuaria son, al fin y al cabo, formas de agradecerle al océano todo lo que ha significado para generaciones de palmenses.\nLas Palmas de Gran Canaria tiene el inmenso privilegio de contar con una identidad abierta, mestiza y profundamente ligada a su historia como enclave tricontinental y a su vocación marinera y portuaria. Una ciudad que ha sabido acoger tanto a quienes nos visitan como a quienes un día decidieron quedarse y que generación tras generación hemos ido construyendo entre todos.\nAhora que acostumbramos a hacer balance y a formular buenos propósitos para el nuevo año, quizás no estaría de más reservarle uno a nuestra ciudad. Pedirle modernidad es reclamar eficiencia, conectividad y oportunidades en cada rincón del municipio, pero devolverle compromiso, cuidado y memoria es contribuir a que, dentro de veinte años, siga siendo ese hogar reconocible donde tú y yo nos sigamos encontrando al doblar cualquier esquina.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "En 2027, en lugar de hacer más, haz menos",
+   "enlace": "https://www.canarias7.es/opinion/firmas/juan-carlos-fernandez-2027-lugar-haz-20261226064900-nt.html",
+   "publicada": "2026-12-26T04:49+00:00",
+   "vista": "2026-12-26T06:34+00:00",
+   "resumen": "Si queremos dedicar más tiempo a lo importante, tendremos que aprender a renunciar a lo que no lo es",
+   "texto": "En 2027, en lugar de hacer más, haz menos\nSi queremos dedicar más tiempo a lo importante, tendremos que aprender a renunciar a lo que no lo es\nDirector de Tecnología de CANARIAS7 y autor del libro 'Inteligencia Artificial en la experiencia del cliente'\nCada 1 de enero repetimos el mismo ritual. Nos planteamos nuestros propósitos para el Año Nuevo. Y la verdad es que no suelen ser muy ... originales: aprender un idioma, hacer más deporte, dedicar más tiempo a nuestra familia, leer más libros o adquirir nuevos conocimientos. Lo curioso es que, aunque durante buena parte del año nos hemos estado quejando de que no tenemos tiempo para nada, llegamos a estas fechas dispuestos a incorporar nuevas actividades a nuestra vida. Y, salvo sorpresa, los días de 2027 seguirán teniendo veinticuatro horas.\nQuizá este año podríamos empezar al revés. Antes de plantearnos qué queremos hacer, dedicar unos minutos a pensar qué deberíamos dejar de hacer. Un ejercicio que, además de resultar interesante en nuestra vida personal, creo que deberíamos realizar con bastante más frecuencia en nuestras empresas.\nEn 2021, Gabrielle Adams, Benjamin Converse, Andrew Hales y Leidy Klotz publicaron en la revista científica Nature una investigación sobre nuestra tendencia a ignorar las soluciones que consisten en eliminar elementos en lugar de incorporarlos.\nEn uno de sus experimentos utilizaron una construcción de Lego en la que una plataforma superior descansaba sobre una pequeña pieza situada en uno de sus extremos. Los participantes tenían que conseguir que aquella estructura soportase peso sin derrumbarse. Podían incorporar nuevas piezas para reforzarla, aunque cada una de ellas tenía un coste económico, o retirar la pieza que provocaba la inestabilidad y permitir que la plataforma descansase directamente sobre la estructura inferior.\nA pesar de que retirar aquella pieza era la solución más económica, muchos participantes optaron por incorporar otras. Cuando los investigadores les recordaron expresamente que eliminar piezas no tenía coste, aumentó considerablemente el número de personas que eligieron esa alternativa. Los investigadores también observaron que, cuando los participantes estaban sometidos a una mayor carga cognitiva, tenían más dificultades para identificar soluciones que consistían en eliminar elementos.\nEs decir, precisamente cuando estamos más ocupados, podemos tener una mayor predisposición a resolver nuestros problemas incorporando cosas que terminarán ocupándonos todavía más.\nResulta interesante trasladar los resultados de esta investigación al funcionamiento de nuestras empresas. Cuando detectamos un problema de comunicación entre departamentos, convocamos una nueva reunión periódica. Cuando consideramos que no disponemos de suficiente información, solicitamos un nuevo informe. Cuando se produce un error, incorporamos un nuevo procedimiento de validación. Compramos herramientas para gestionar nuestros proyectos y, cuando tenemos demasiadas herramientas, terminamos necesitando otra para gestionarlas todas.\nCada una de esas decisiones puede estar perfectamente justificada en el momento en el que se adopta. Lo que pocas veces hacemos es revisar si, transcurridos unos meses o unos años, siguen existiendo los motivos que las justificaron.\nUna reunión semanal creada para resolver un problema puntual puede continuar celebrándose mucho después de que este haya desaparecido. Un informe puede seguir elaborándose cuando el directivo que lo solicitó ya ni siquiera trabaja en la empresa. Y un procedimiento establecido hace diez años puede seguir consumiendo horas de trabajo, aunque las circunstancias tecnológicas que motivaron su creación hayan cambiado por completo.\nSolemos exigir una justificación para incorporar un nuevo procedimiento, pero rara vez la exigimos para mantenerlo. Parece que, una vez que conseguimos introducir algo en el funcionamiento de una empresa, adquiere el derecho a permanecer en ella indefinidamente.\nQuizá deberíamos recuperar una pregunta que hacíamos constantemente de pequeños: ¿por qué? ¿Nos hemos parado realmente a pensar para qué hacemos todo lo que hacemos o seguimos haciéndolo por pura inercia? A veces dedicamos más tiempo a buscar la manera de realizar una tarea en menos tiempo que a preguntarnos si es necesario realizarla. Y si nadie es capaz de explicarnos para qué sirve, quizá merezca la pena plantearse cuánto tiempo llevamos dedicándole recursos que podríamos estar utilizando en otras cosas.\nEn enero de 2023, la compañía canadiense Shopify decidió comenzar el año eliminando de los calendarios de sus empleados las reuniones recurrentes de más de dos personas y recuperando su política de reservar los miércoles sin reuniones. La compañía estimó que las medidas adoptadas permitirían liberar más de 320.000 horas de trabajo a lo largo del año.\nEvidentemente, eso no significa que todas aquellas horas fueran a aprovecharse de forma productiva, ni que todas las reuniones eliminadas fueran innecesarias. Algunas tendrían que recuperarse. Pero lo que me parece especialmente interesante es que Shopify cambió el planteamiento. En lugar de pedir a sus empleados que justificasen por qué debían eliminar una reunión, obligó a quienes querían recuperarla a justificar por qué necesitaban celebrarla.\nTambién influye la manera en la que evaluamos el trabajo de nuestros directivos. Cuando alguien asume la responsabilidad de un departamento, solemos esperar que introduzca cambios, ponga en marcha proyectos e impulse nuevas iniciativas. Resulta bastante más sencillo presentar ante un comité de dirección diez nuevos proyectos que explicar que nuestro principal logro durante el último año ha consistido en eliminar diez actividades que no aportaban ningún valor.\nProbablemente, quien haya conseguido eliminar esas actividades haya contribuido más a mejorar los resultados de la empresa que quien ha puesto en marcha algunos de aquellos proyectos. Pero el segundo tendrá bastante más contenido para su presentación de PowerPoint.\nToyota lleva décadas trabajando sobre un concepto que los japoneses denominan muda, referido a aquellas actividades que consumen recursos sin aportar valor. Buena parte de su sistema de producción se desarrolló alrededor de la identificación y eliminación de esas actividades. En lugar de exigir continuamente a sus trabajadores que incrementasen su esfuerzo, trataba de reducir el trabajo necesario para fabricar sus productos.\nTampoco deberíamos confundir este planteamiento con la reducción indiscriminada de costes. Eliminar un puesto de trabajo sin revisar previamente las tareas que realizaba esa persona puede suponer que otros compañeros tengan que asumirlas. Eliminar una herramienta informática puede obligar a realizar manualmente procesos que estaban automatizados. Y prescindir de determinados controles puede terminar saliéndonos bastante más caro que mantenerlos.\nHace unos meses reflexionaba en estas mismas páginas sobre cómo la inteligencia artificial nos estaba permitiendo hacer cada vez más cosas en menos tiempo y cómo buena parte de ese tiempo recuperado podía terminar convirtiéndose en nuevas tareas. Ahora que disponemos de herramientas capaces de elaborar informes, presentaciones y análisis en cuestión de minutos, quizá deberíamos preguntarnos cuántos de ellos necesitamos realmente. Que podamos hacer algo prácticamente gratis no significa que alguien tenga que dedicar su tiempo a leerlo.\nAntes de elaborar el próximo plan estratégico de nuestra empresa, podría resultar interesante revisar el anterior. Identificar qué proyectos deberíamos abandonar, qué informes podríamos dejar de elaborar, qué reuniones no conducen a ninguna decisión y qué procedimientos mantenemos porque nadie se ha planteado eliminarlos.\nY quizá podamos hacer ese mismo ejercicio con nuestros propósitos para el Año Nuevo. Si queremos dedicar más tiempo a nuestra familia, hacer deporte o aprender un idioma, tendremos que decidir a qué actividades vamos a dedicar menos tiempo. De lo contrario, probablemente llegaremos a febrero con las mismas obligaciones que teníamos en diciembre y unas cuantas más que nos habremos impuesto nosotros mismos.\nAsí que, antes de plantearnos qué queremos empezar a hacer en 2027, podríamos preguntarnos qué cosas no queremos seguir haciendo. Tanto en nuestra vida personal como en nuestras empresas, quizá este año consigamos mejores resultados haciendo un poco menos.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Confirmado por la Ley de Propiedad Horizontal: los propietarios canarios pueden echar a un inquilino aunque el casero no quiera",
+   "enlace": "https://www.laprovincia.es/canarias/2026/12/26/confirmado-ley-propiedad-horizontal-propietarios-dv-137827735.html",
+   "publicada": "2026-12-26T06:30+00:00",
+   "vista": "2026-12-26T06:34+00:00",
+   "resumen": "Los propietarios de viviendas en Canarias cuentan con una herramienta legal para poner fin a los problemas de convivencia que generan determinados inquilinos en sus edificios.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Cinco escritores convierten los jueves en un refugio literario en Gran Canaria",
+   "enlace": "https://www.laprovincia.es/cultura/2026/12/26/cinco-escritores-convierten-jueves-refugio-137799439.html",
+   "publicada": "2026-12-26T06:30+00:00",
+   "vista": "2026-12-26T06:34+00:00",
+   "resumen": "Antes de escribir, leían. Durante al menos cuarenta minutos, las palabras de Chéjov, Hemingway, García Márquez o Galdós ocupaban un espacio que, poco a poco, cedía terreno a las historias propias. Los jueves dejaron así de ser un día más en el calendario para convertirse en un territorio reservado a la imaginación, un punto de encuentro alrededor del cual comenzaron a orbitar cinco escritores de distintas procedencias y trayectorias vitales.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Canarias decide",
+   "enlace": "https://www.laprovincia.es/opinion/2026/12/26/canarias-decide-137832566.html",
+   "publicada": "2026-12-26T06:00+00:00",
+   "vista": "2026-12-26T06:34+00:00",
+   "resumen": "Cuando observas el resultado de las elecciones generales, y ves, como lo ha representado los medios de comunicación, todo el territorio peninsular, en un noventa y cinco por ciento de color azul y las islas apartadas y pequeñas de color rojo, me hizo reflexionar, que cuando alguien piensa de manera diferente a la mayoría normalmente se equivoca.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Lotta o la magia de la Navidad",
+   "enlace": "https://www.laprovincia.es/opinion/2026/12/26/lotta-o-magia-navidad-137832565.html",
+   "publicada": "2026-12-26T06:00+00:00",
+   "vista": "2026-12-26T06:34+00:00",
+   "resumen": "De vez en cuando, me lo pedían. Y cuántos más años me caían encima, más firme se hacía la petición. El aspecto físico ya lo tenía, incluso desde bastante joven, pero no así la edad. Ahora que ambos requisitos estaban a la par hasta los propios familiares hacían fuerza para que accediera.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "José González Melián, especialista en Aparato Digestivo en el Hospital Vithas Las Palmas",
+   "enlace": "https://www.laprovincia.es/videos/2026/12/26/jose-gonzalez-melian-especialista-aparato-137628329.html",
+   "publicada": "2026-12-26T06:00+00:00",
+   "vista": "2026-12-26T06:34+00:00",
+   "resumen": "El especialista analiza los principales problemas alimenticios de las cenas navideñas",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Qué alimentos están detrás de las intoxicaciones alimentarias en Navidades: estos son los más frecuentes",
+   "enlace": "https://www.laprovincia.es/canarias/2026/12/26/alimentos-detras-intoxicaciones-alimentarias-navidades-137825437.html",
+   "publicada": "2026-12-26T06:00+00:00",
+   "vista": "2026-12-26T06:34+00:00",
+   "resumen": "Las sobremesas largas, los platos que permanecen varias horas fuera de la nevera y las sobras que se reservan para los días posteriores son algunas de las situaciones que se repiten en las fiestas navideñas y que pueden favorecer las intoxicaciones alimentarias.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Más del 15% de los adolescentes hace un uso problemático del teléfono móvil, alertan los pediatras",
+   "enlace": "https://www.laprovincia.es/sociedad/2026/12/26/adolescentes-telefono-movil-telefono-problemas-137832934.html",
+   "publicada": "2026-12-26T06:00+00:00",
+   "vista": "2026-12-26T06:34+00:00",
+   "resumen": "Más del 15% de los adolescentes hace un uso problemático del teléfono móvil, según la Asociación Española de Pediatría (AEP), que alerta de los riesgos del abuso de pantallas para la salud y el desarrollo de los menores. Su uso excesivo se relaciona con problemas de sueño, falta de atención, bajo rendimiento académico, sedentarismo, obesidad y dificultades en las relaciones sociales. Ante esta situación, agravada por los malos resultados del informe PISA 2025, los especialistas recomiendan limitar el tiempo de exposición según la edad, evitar las pantallas durante las comidas y antes de dormir",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "La ferias agrícolas mantienen su tirón en plena era digital",
+   "enlace": "https://www.laprovincia.es/videos/sociedad/2026/12/26/ferias-agricolas-mantienen-tiron-plena-era-digital-137832897.html",
+   "publicada": "2026-12-26T06:00+00:00",
+   "vista": "2026-12-26T06:34+00:00",
+   "resumen": "En plenas navidades, las familias se reúnen alrededor de la mesa dispuestas a degustar productos de proximidad que conservan todo el sabor de nuestra tierra y que llegan al consumidor, en muchos casos, a través de las ferias agrícolas. Estos mercados mantienen vivo el vínculo entre el campo y la ciudad en una sociedad cada vez más urbana, digitalizada y acostumbrada a comprar en grandes cadenas de distribución.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Más del 15% de los adolescentes hace un uso problemático del teléfono móvil, alertan los pediatras",
+   "enlace": "https://www.laprovincia.es/sociedad/2026/12/26/ninos-pantallas-prevenir-problematico-nuevas-tecnologias-137832928.html",
+   "publicada": "2026-12-26T06:00+00:00",
+   "vista": "2026-12-26T06:34+00:00",
+   "resumen": "Más de un 15% de la población adolescente hace un uso problemático del teléfono móvil, según la Asociación Española de Pediatría (AEP). Un porcentaje que evoluciona al alza y cada vez es más preocupante. El creciente protagonismo de las pantallas en la vida cotidiana ha convertido su uso en una de las cuestiones que más preocupa a padres y especialistas.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "\"Un sello de confianza\" en plena era digital: por qué las ferias agrícolas mantienen su tirón",
+   "enlace": "https://www.laprovincia.es/sociedad/2026/12/26/sello-confianza-plena-digital-claves-exito-feria-agricolas-137832899.html",
+   "publicada": "2026-12-26T06:00+00:00",
+   "vista": "2026-12-26T06:34+00:00",
+   "resumen": "En plenas navidades, las familias se reúnen alrededor de la mesa dispuestas a degustar productos de proximidad que conservan todo el sabor de nuestra tierra y que llegan al consumidor, en muchos casos, a través de las ferias agrícolas. Estos mercados mantienen vivo el vínculo entre el campo y la ciudad en una sociedad cada vez más urbana, digitalizada y acostumbrada a comprar en grandes cadenas de distribución.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Multa de 200 euros por llevar este accesorio en la parte trasera del vehículo e impedir su identificación: la Guardia Civil vigila a los conductores canarios",
+   "enlace": "https://www.laprovincia.es/canarias/2026/12/26/multa-200-euros-llevar-accesorio-impedir-identificacion-matricula-dv-137730376.html",
+   "publicada": "2026-12-26T05:45+00:00",
+   "vista": "2026-12-26T06:34+00:00",
+   "resumen": "La bola del remolque es un accesorio con el que cuentan muchos vehículos, que permite enganchar un remolque y transportar más carga en el automóvil. Sin embargo, este elemento no se puede instalar de cualquier manera. La normativa establece una serie de requisitos que deben cumplir para evitar sanciones económicas y asegurarse de que no les podrán problemas al pasar la Inspección Técnica de Vehículos (ITV).",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Palabras reales",
+   "enlace": "https://www.eldia.es/opinion/2026/12/26/palabras-reales-137832570.html",
+   "publicada": "2026-12-26T06:00+00:00",
+   "vista": "2026-12-26T06:34+00:00",
+   "resumen": "Los abetos de navidad son tan artificiales como las bolas y adornos que cuelgan de sus ramas. La nieve es de algodón y la estrella de plástico. Todo tan falso como el simulacro de paz y amor de esta insoportable hipocresía invernal. Un tiempo en que el jefe del Estado, el Rey, envía un tradicional mensaje a todos los ciudadanos de este país. Un discurso muy genérico, donde habla de valores y grandes retos, para que todo el mundo se pueda sentir representado.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Canarias también lee a Dickens",
+   "enlace": "https://www.eldia.es/opinion/2026/12/26/canarias-lee-dickens-137832569.html",
+   "publicada": "2026-12-26T06:00+00:00",
+   "vista": "2026-12-26T06:34+00:00",
+   "resumen": "Todos los 24 de diciembre leo Cuento de Navidad, la novela icónica de Charles Dickens. Es un ritual que practico desde hace más de 20 años. Mientras algunos eligen con esmero y cuidado el vino para la cena, yo preparo mi rincón de lectura para volver a escudriñar un año más al extraordinario Ebenezer Scrooge. Leo la edición de 144 páginas de Casals. Vuelvo a Londres, a 1843, a la niebla que se colaba por las cerraduras y al despacho helado donde el prestamista cascarrabias racionaba el carbón a su escribiente como quien dosificaba la caridad. Es un placer pequeño y exacto, como comerse una reb",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Cuando dos son menos que uno",
+   "enlace": "https://www.eldia.es/opinion/2026/12/26/son-137832568.html",
+   "publicada": "2026-12-26T06:00+00:00",
+   "vista": "2026-12-26T06:34+00:00",
+   "resumen": "La primera paradoja que ofrece la nueva legislatura al nacionalismo canario es que dos diputados parecen pesar menos que uno. Cristina Valido, que durante los últimos tres años ha representado en solitario a Coalición en el Congreso, dispone ahora de la estimable compañía de Teo Sosa, fruto de la recomposición del nacionalismo en Gran Canaria impulsada por Clavijo. Pero entre los dos -Valido y Sosa- tendrán aún menos capacidad de condicionar las decisiones del próximo Gobierno que la que tuvo Valido durante la pasada legislatura. Son las curiosidades de la aritmética parlamentaria, una discipl",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "La confianza y el diálogo son infraestructuras fundamentales para el progreso",
+   "enlace": "https://www.eldia.es/opinion/2026/12/26/confianza-dialogo-son-infraestructuras-fundamentales-137832567.html",
+   "publicada": "2026-12-26T06:00+00:00",
+   "vista": "2026-12-26T06:34+00:00",
+   "resumen": "Hay infraestructuras que no aparecen en los presupuestos públicos, que no necesitan cemento ni acero, pero sin las cuales ninguna sociedad puede avanzar con firmeza. Son la confianza y el diálogo. Sobre ellas se construyen la inversión, el empleo, la convivencia y la prosperidad colectiva.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Más del 15% de los adolescentes hace un uso problemático del teléfono móvil, alertan los pediatras",
+   "enlace": "https://www.eldia.es/sociedad/2026/12/26/adolescentes-telefono-movil-telefono-problemas-137832977.html",
+   "publicada": "2026-12-26T06:00+00:00",
+   "vista": "2026-12-26T06:34+00:00",
+   "resumen": "Más del 15% de los adolescentes hace un uso problemático del teléfono móvil, según la Asociación Española de Pediatría (AEP), que alerta de los riesgos del abuso de pantallas para la salud y el desarrollo de los menores. Su uso excesivo se relaciona con problemas de sueño, falta de atención, bajo rendimiento académico, sedentarismo, obesidad y dificultades en las relaciones sociales. Ante esta situación, agravada por los malos resultados del informe PISA 2025, los especialistas recomiendan limitar el tiempo de exposición según la edad, evitar las pantallas durante las comidas y antes de dormir",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "La ferias agrícolas mantienen su tirón en plena era digital",
+   "enlace": "https://www.eldia.es/videos/sociedad/2026/12/26/ferias-agricolas-mantienen-tiron-plena-era-digital-137832894.html",
+   "publicada": "2026-12-26T06:00+00:00",
+   "vista": "2026-12-26T06:34+00:00",
+   "resumen": "En plenas navidades, las familias se reúnen alrededor de la mesa dispuestas a degustar productos de proximidad que conservan todo el sabor de nuestra tierra y que llegan al consumidor, en muchos casos, a través de las ferias agrícolas. Estos mercados mantienen vivo el vínculo entre el campo y la ciudad en una sociedad cada vez más urbana, digitalizada y acostumbrada a comprar en grandes cadenas de distribución.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Más del 15% de los adolescentes hace un uso problemático del teléfono móvil, alertan los pediatras",
+   "enlace": "https://www.eldia.es/sociedad/2026/12/26/ninos-pantallas-prevenir-problematico-nuevas-tecnologias-137832969.html",
+   "publicada": "2026-12-26T06:00+00:00",
+   "vista": "2026-12-26T06:34+00:00",
+   "resumen": "Más de un 15% de la población adolescente hace un uso problemático del teléfono móvil, según la Asociación Española de Pediatría (AEP). Un porcentaje que evoluciona al alza y cada vez es más preocupante. El creciente protagonismo de las pantallas en la vida cotidiana ha convertido su uso en una de las cuestiones que más preocupa a padres y especialistas.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "\"Un sello de confianza\" en plena era digital: por qué las ferias agrícolas mantienen su tirón",
+   "enlace": "https://www.eldia.es/sociedad/2026/12/26/sello-confianza-plena-digital-claves-exito-feria-agricolas-137832895.html",
+   "publicada": "2026-12-26T06:00+00:00",
+   "vista": "2026-12-26T06:34+00:00",
+   "resumen": "En plenas navidades, las familias se reúnen alrededor de la mesa dispuestas a degustar productos de proximidad que conservan todo el sabor de nuestra tierra y que llegan al consumidor, en muchos casos, a través de las ferias agrícolas. Estos mercados mantienen vivo el vínculo entre el campo y la ciudad en una sociedad cada vez más urbana, digitalizada y acostumbrada a comprar en grandes cadenas de distribución.",
    "texto": null,
    "texto_estado": "no_pedido (solo titulares)"
   }
