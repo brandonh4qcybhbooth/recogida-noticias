@@ -5086,6 +5086,322 @@
     }
    },
    "noticias_nuevas": 55
+  },
+  {
+   "hora": "2026-12-26T16:39+00:00",
+   "por_fuente": {
+    "Politico Europe": 0,
+    "Europa Press": 0,
+    "RTP": 0,
+    "Diário de Notícias": 0,
+    "BBC": 1,
+    "Al Jazeera": 4,
+    "DW": 4,
+    "NPR": 0,
+    "Euronews": 1,
+    "France 24": 0,
+    "EUobserver": 0,
+    "RTVE": 1,
+    "elDiario.es": 0,
+    "20minutos": 8,
+    "El Confidencial": 1,
+    "The Objective": 2,
+    "SIC Notícias": 0,
+    "CNN Portugal": 3,
+    "Notícias ao Minuto": 6,
+    "Renascença": 5,
+    "Canarias Ahora": 0,
+    "RTVC": 3,
+    "Diario de Avisos": 2,
+    "Canarias7": 1,
+    "La Provincia": 5,
+    "El Día": 5,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "Politico Europe",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/feed/"
+    },
+    {
+     "fuente": "Europa Press",
+     "error": "HTTPError: 403 Client Error: Forbidden!!! for url: https://www.europapress.es/rss/rss.aspx"
+    },
+    {
+     "fuente": "RTP",
+     "error": "ValueError: no se encontraron noticias en la portada"
+    },
+    {
+     "fuente": "Diário de Notícias",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.dn.pt/"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 27,
+     "repetidas": 25,
+     "antiguas": 1,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T16:14+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 21,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T15:46+00:00"
+    },
+    "DW": {
+     "leidas": 127,
+     "repetidas": 21,
+     "antiguas": 102,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T16:36+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T15:10+00:00"
+    },
+    "Euronews": {
+     "leidas": 50,
+     "repetidas": 49,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T16:38+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T14:18+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 4,
+     "antiguas": 16,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T12:04+00:00"
+    },
+    "RTVE": {
+     "leidas": 55,
+     "repetidas": 33,
+     "antiguas": 18,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 93,
+     "repetidas": 81,
+     "antiguas": 12,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T14:09+00:00"
+    },
+    "20minutos": {
+     "leidas": 183,
+     "repetidas": 143,
+     "antiguas": 31,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T16:32+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 15,
+     "repetidas": 11,
+     "antiguas": 3,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T16:02+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T16:26+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T14:04+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 47,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T16:00+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 420,
+     "antiguas": 274,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T16:17+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 82,
+     "repetidas": 42,
+     "antiguas": 40,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T13:54+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 38,
+     "antiguas": 9,
+     "descartadas": 0,
+     "no_noticias": 10,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Diario de Avisos": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T16:20+00:00"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 94,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 5,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T15:13+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 15,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T16:35+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 15,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T16:35+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 60,
+     "repetidas": 7,
+     "antiguas": 53,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 49,
+     "repetidas": 6,
+     "antiguas": 42,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 0,
+     "antiguas": 20,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T18:21+00:00"
+    }
+   },
+   "noticias_nuevas": 52
   }
  ],
  "noticias": [
@@ -15370,6 +15686,630 @@
    "publicada": "2026-12-26T14:37+00:00",
    "vista": "2026-12-26T15:38+00:00",
    "resumen": "Una mujer de 50 años ha perdido la vida en la noche del pasado jueves, durante la Nochebuena, tras una posible una intoxicación por gases en localidad jiennense de Beas de Segura (Jaén).",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+   "enlace": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-26T16:14+00:00",
+   "vista": "2026-12-26T16:39+00:00",
+   "resumen": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
+   "texto": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return\n- Published\nThousands of supporters of ousted former Bangladeshi Prime Minister Sheikh Hasina have blocked major roads, as unrest intensifies ahead of her planned return to the country on Monday.\nActivists from her Awami League party, which is banned in Bangladesh, erected barricades on roads in the central Faridpur district, a stronghold of the former prime minister.\nMore than 20 districts in the south and south-west of the country have been cut off from the capital as a result.\nSheikh Hasina, 79, was ousted following a student-led mass uprising in 2024 and went into exile in India. She was later sentenced to death in absentia over the violent crackdown on the protests.\nThe UN has estimated that up to 1,400 may have been killed during the violence.\nWhile living in exile in India, Hasina has repeatedly vowed to return to Bangladesh.\nOn Saturday, she sounded a defiant note, saying in a statement that \"a death warrant does not frighten me\".\n\"No force has ever been able to keep me apart from my people,\" the Reuters news agency quoted her as saying.\nTensions have escalated in the Benapole area, which is on the border with India, following an announcement on Friday that she planned to return via the crossing point there.\nBorder Guard Bangladesh (BGB) has increased routine patrols, installed high power lights and erected wired fences along key points.\nBenapole Port police say they have set up 43 checkpoints along the highway leading to the town, in expectation that Awami League activists may try to gather here.\nPolice have also ordered all the hotels to vacate, to prevent outsiders apart from journalists from staying there.\nAll import and export activities through the land port have been suspended for the next two days.\nThe BGB said three of its vehicles had been set on fire in Faridpur and police said two people suffered gunshot wounds during the violence, although it did not clarify how this happened. Several others were also injured.\nIt has also been reported that a local office of the ruling Bangladesh Nationalist Party (BNP) was vandalised, and a residence of a local leader set on fire.\nAccording to police and local journalists, Awami League activists and supporters arrived in the Bhanga area - about 130km (80 miles) from Benapole - and took up positions at a roundabout and surrounding highways. Police said the protesters threw petrol bombs and set fire to piles of tyres.\nAdditional reporting by Nagib Bahar in Benapole\nRelated topics\n  - Published2 days ago\n  - Published27 November",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
+   "publicada": "2026-12-26T15:46+00:00",
+   "vista": "2026-12-26T16:39+00:00",
+   "resumen": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
+   "texto": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau\nNewsFeed\nAl Jazeera responds to Pakistan’s closure of its Islamabad bureau\nPakistan’s government has shut down Al Jazeera’s office in Islamabad over terminology used by the network with which the government disagrees. Al Jazeera English Director of News Ibrahim Helal responds to the decision.\nPublished On 26 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
+   "enlace": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss",
+   "publicada": "2026-12-26T15:43+00:00",
+   "vista": "2026-12-26T16:39+00:00",
+   "resumen": "A crowd surged through a gate at an event in Bauchi state, a day after 19 people are killed in a crush in Calabar.",
+   "texto": "At least 20 dead as Nigeria suffers second Christmas crush in two days\nA crowd through a gate at an annual gift event in Bauchi state, a day after 19 people are killed in a crush in Calabar.\nAt least 20 people have been killed and several others injured in a crowd crush at a Christmas gathering in Nigeria’s northern Bauchi State, according to the state governor.\nThe crush took place on Saturday at the Government House, where gifts were due to be handed out.\nIt was the second such disaster in two days, and comes amid a prolonged cost-of-living crisis, weeks before a presidential election.\n‘The gate was broken’\nBauchi Governor Bala Mohammed told reporters that most attendees were Christian women. He said the crowd surged and broke through the main gate, setting off the crush.\n“The stampede was too much. The gate was broken, and so we are now handling the emergency”, Mohammed said, adding that the event had been suspended.\nBauchi is a mostly Muslim state with a sizeable Christian minority. Since 2019, its government has handed out food and other gifts to Christians at Christmas, in an annual initiative to promote religious harmony.\nThousands of people had turned up, according to Bauchi police spokesperson Nafiu Habib, who said officers were investigating the circumstances.\nAmnesty International’s Nigeria chapter also put the toll at 20, saying the prospect of food giveaways had “triggered an unprecedented crowd”.\nOn Friday, 19 people were killed and 12 injured in the southern city of Calabar, where crowds had gathered in the hope of receiving Christmas rice.\nOpposition candidate Peter Obi called the Calabar deaths “a national disgrace”, saying “this cycle of hunger, humiliation and preventable death must end.”\nSoaring living costs\nAmnesty said it had recorded at least 180 deaths in food stampedes in Nigeria since 2023, not including those in Bauchi.\n“The current economic crisis, amidst rampant corruption and mismanagement, is depriving people of the right to life with minimal dignity”, the group said on social media.\nPresident Bola Tinubu, who is seeking re-election on January 16, scrapped fuel subsidies and floated the naira. The reforms attracted investors but sent living costs soaring.\nFood inflation slowed to 18 percent in November from a record 41 percent in 2024, but 63 percent of Nigerians live in poverty.\nIn December 2024, 35 children were killed in a crush at a Christmas fair in the southwestern city of Ibadan.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Hezbollah supporters block Beirut airport road as protests resume",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
+   "publicada": "2026-12-26T15:42+00:00",
+   "vista": "2026-12-26T16:39+00:00",
+   "resumen": "Travellers were forced to haul their luggage on foot as Hezbollah supporters blocked roads leading to Beirut’s airport.",
+   "texto": "Hezbollah supporters block Beirut airport road as protests resume\nNewsFeed\nHezbollah supporters block Beirut airport road as protests resume\nTravellers were forced to haul their luggage on foot as Hezbollah supporters blocked roads leading to Beirut’s main airport. The anti-government protests resumed after a two-day Christmas pause.\nPublished On 26 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Ukrainian war widow joins border guards after husband’s death",
+   "enlace": "https://www.aljazeera.com/features/longform/2026/12/26/ukrainian-war-widow-joins-border-guards-after-husbands-death?traffic_source=rss",
+   "publicada": "2026-12-26T15:27+00:00",
+   "vista": "2026-12-26T16:39+00:00",
+   "resumen": "Mother of two Svitlana Trubacheva buried her husband, a Ukrainian border guard, twice. Now, she also serves as a guard.",
+   "texto": "Before the war, she grew thousands of flowers in a small town near the Russian border. Her husband now lies buried in Kyiv, far from the home they built together. Today, Svitlana Trubacheva is a senior sergeant in the border guards, the service in which her husband was killed, and a psychology student who works with other war widows. As she raises their two children, she continues to struggle with loss, displacement and a lingering sense of not quite belonging.\nOn September 15, 2024, inside the Church of the Holy Apostles Peter and Paul in Kyiv, Svitlana lay almost across her husband's coffin, her arms wrapped around the lid draped in the blue-and-yellow Ukrainian flag. Beside her sat a green beret, like the one he had worn during his military service. Throughout the ceremony, she remained pressed against the coffin, unwilling to let go. A few metres away, their children, 12-year-old Ihor and six-year-old Polina, sat watching their mother, witnessing a farewell they had all been denied for more than two years.\nShe deliberately chose the date of his funeral. Svitlana and Volodymyr Trubachev married on September 15, 2007, and had since made it a day around which other family traditions revolved, including their children’s baptisms. Seventeen years later, Svitlana had chosen their wedding anniversary to bury her husband for a second time.\nVolodymyr, a career border guard, was killed on April 13, 2022, when Russian mortar fire struck his position near Kreminna, in Ukraine's eastern Luhansk region. He was 36. He held the rank of staff sergeant at the time of his death and was posthumously promoted to master sergeant. Before Russia’s full-scale invasion, the family had lived in Troitske, a town in the same region.\nFollowing his death, Volodymyr’s body was taken to Dnipro, where, according to Svitlana, the morgue was overwhelmed by fallen soldiers from some of the war's fiercest battlefields, including Mariupol. She pleaded for her husband's body to be properly prepared for burial. When he was laid to rest on April 20, seven days after his death, he was buried in a joint funeral with some 25 other soldiers, their identities were largely lost amid the sheer number of dead.\n“I couldn't even call it a funeral for him,” Svitlana recalls. “They didn't say who they were burying. There were just plaques with numbers.”\nShe had also been unable to attend. Russian forces occupied Troitske in early March 2022, leaving Svitlana and her two young children trapped in their home, where soldiers repeatedly appeared, already aware of her husband's service in the Ukrainian military.\n“I couldn’t leave. They knew who I was, whose wife I was,” she says. She had hoped to follow the funeral remotely, if only over the telephone, but renewed attacks left the family without electricity for two days.\nA second farewell\nAfter escaping the occupation that mid-2022, Svitlana and her children settled in Kyiv, but she continued travelling to Volodymyr's grave in Dnipro, sometimes twice a month, despite the expense and exhaustion of the journeys. Over time, the distance became increasingly difficult, and she began considering bringing him to the city where she and the children were trying to rebuild their lives.\n“I just wanted him to be close to me,” she says.\nWith Russian attacks continuing and the course of the war uncertain, Svitlana worried that even his resting place might one day be threatened. “I couldn't lose him a second time.”\nStill, the decision to have his remains exhumed was not one she made lightly. For months, she questioned whether disturbing his grave was the right thing to do, but she eventually travelled to Dnipro determined to accompany her husband back to Kyiv.\nKnowing that Volodymyr had been buried for more than two years, she tried to prepare herself for what she might encounter when his coffin was opened. “I asked a friend to send me photographs of dead bodies beforehand, so I would be prepared for what I might see.”\nIn the end, she was not permitted to witness the exhumation, but she remained closely involved as Volodymyr's body was transferred into another coffin. With the help of his former comrades, Svitlana set off in a convoy of two vehicles, one of which broke down along the way, leaving her stranded in the countryside with her husband's remains for hours.\n“We stood there with him in the fields all night,” she recalls.\nAt his funeral in Kyiv, one speaker declared that Volodymyr had come home. Svitlana objected. He belonged to Luhansk, the region where they had both been born and built a life together, and where he died defending Ukraine. Even today, Svitlana struggles to call Kyiv home.\n“It feels as if someone pulled me out of the ground by my roots and planted me somewhere else,” she says.\nFrom the church, a procession of more than 20 vehicles made its way through the streets, carrying Volodymyr's coffin and those who had come to honour him. The convoy stopped at Maidan Nezalezhnosti, the capital's central square, where the mourners observed a minute of silence before continuing to his final resting place.\nMore than two years after his death, she had finally been able to give Volodymyr a funeral of her choosing, on the anniversary of the day they had married.\n“I'm proud of myself for having done it,” she says. “I did it for both of us.”\nA nation learning to grieve\nNow in its fifth year, Russia’s full-scale invasion has left many Ukrainian families grieving. As of October 2026, the country's Ministry of Veterans Affairs recorded more than 120,000 people as family members of fallen defenders, while the charity Children of Heroes alone was supporting more than 16,000 children who had lost one or both parents to the war.\n“Let’s first win the war, and then we will talk about this,” says Robert van Voren, a professor of Soviet and post-Soviet studies at Lithuania’s Vytautas Magnus University in Kaunas, summarising what he sees as a reluctance among authorities to confront the war’s long-term psychological and social consequences. “Then, it’s too late.”\nVan Voren, a Dutch human rights activist who heads the Federation Global Initiative on Psychiatry and has worked across Eastern Europe for nearly 40 years, sits on the 15th floor of Kyiv’s City Hotel as the city fades into a grey haze beyond the rain-streaked windows.\n“The kids of today are the ones who will have to rebuild the country tomorrow,” he says. “And so the mental health of these younger generations is absolutely vital for the survival of Ukraine as such.”\nVan Voren also sees a tension between the way Ukraine publicly honours its fallen soldiers and the more complicated private realities of the families they leave behind. “The authorities prefer to have a one-dimensional picture of the heroic Ukrainian warrior.” For those closest to the dead, however, that public image tells only one part of the story.\nLiving with absence\nBy late 2026, Russia’s aerial assault on Kyiv had entered a particularly alarming phase. Increasingly, attacks extended well beyond dark, interrupting the ordinary rhythms of the workday.\nIn the entrance hall of her second-floor apartment, Svitlana, now 39, points out where she and her children take refuge during air raids. Like many of the city’s residents, they have grown accustomed to the constant threat. When an alert sounds, the precautions they take are simple: they spread a blanket on the floor and sit together. With some attacks allowing only minutes of warning, there is often little time to reach an underground shelter.\nFurther inside, the kitchen smells of freshly brewed coffee. Svitlana sits at the table as her eight-year-old daughter, Polina, comes and goes, while her son Ihor, 14, remains in his room. His mother describes him as outgoing, but when it comes to his father, Ihor withdraws into silence, unwilling to speak of him even with her, let alone look at old photographs.\nPolina is more forthcoming about her feelings. On the first day of school, when she sees other girls being carried on their fathers' shoulders, she demands to know why her own father cannot be there.\nGrief, van Voren explains, is a complex process but necessary for healing. “The person will not come back, but the memories and the connection with the dead parent can remain and can be a permanent element in a person’s life.”\nAfter escaping Russian-occupied Luhansk, Svitlana repeatedly sought professional help.\n“I went through 15 psychologists, individual courses and group therapies. But none of them could really help me,” she says.\nFor a long time, she struggled to sleep.\n“I loaded myself with everything, just so I wouldn’t have to feel anything. After work, I would run until I could barely walk any more,” she says, explaining her efforts to stay busy.\n“It’s a scar,” van Voren says of bereavement. “It’s maybe a severe scar, but you can live with scars.”\nTo this day, Svitlana rarely has an ordinary weekend and estimates that 95 percent of her life is now devoted to other people. She seeks the company of fellow war widows, women with whom she shares an experience that is often difficult to convey to others.\nThrough a photography project she initiated, she encourages them to rediscover a sense of themselves beyond their grief and to allow themselves moments of pleasure again – something she herself still struggles with.\n“I'm learning to see myself as a woman again. To allow myself to wear a dress, to buy something for myself.”\nYet the steps she has taken are shaped less by the lightness of a new beginning than by the memories she holds on to.\nOn February 24, 2024, the second anniversary of Russia’s full-scale invasion, she joined Ukraine’s State Border Guard Service, the institution to which Volodymyr devoted much of his adult life and in whose ranks he was killed.\nWhile undergoing the medical examinations required for enlistment, she sat down with Ihor and Polina to explain what she was planning to do, knowing that the prospect of another parent entering the military would be difficult for them.\nHaving already lost his father to the war, Ihor was particularly frightened by the possibility of his mother embarking on a similar career. Despite the risks, Svitlana promised both children she would be all right.\nWhatever challenges she was prepared to take personally, she knew the consequences were not hers alone.\n“I have my children. There is no one I can simply leave them with,\" she says.\nStill, Svitlana’s decision stood, and she has forged a career as a border guard.\nWhile usually based in Kyiv, Svitlana has made repeated journeys to eastern Ukraine while on duty and remains determined to engage in those zones near the front line again. She says her eagerness has puzzled her superiors, who have questioned why she is so drawn to places others are trying to leave.\n“I really wanted to continue his path,” she says.\nWhen she is away from Kyiv, her sister or a friend looks after Ihor and Polina.\nThe life they built\nSvitlana and Volodymyr settled in Troitske, a town some 15 kilometres (9.3 miles) from the Russian border, where he was stationed. “In my entire life, I had only left the Luhansk region two or three times,” she recalls.\nLong before she wore a border guard’s uniform, Svitlana had built a life around flowers.\nEven as a child, she had a small patch of ground to grow flowers, an interest that would eventually lead to a successful business. “I had large collections of tulips, irises and peonies. There were 125 varieties of tulips and more than 200 varieties of irises,” she says. Over 13 years, Svitlana built a flower-growing business on her land in Troitske, selling bulbs and roots to customers across Ukraine through an online shop, while also producing bouquets and propagating rare varieties.\n“I didn’t just lose my husband; I lost my business, too. It was like a third child to me,” she says.\nFrom the outset, Volodymyr encouraged her ambitions, even when the couple could barely afford the expenses of their newly established household.\nTheir life together had begun with an incorrectly dialled telephone number. At the time, military personnel were being issued SIM cards with almost identical numbers, differing only in their final digits. In trying to reach her sister, whose husband was also in the military, Svitlana inadvertently called Volodymyr. She apologised for the mistake and hung up.\n“He called me back that evening and said, ‘I really like your voice. Would you mind talking to me?’” she recalls.\nLiving about 140km (87 miles) apart, the two spoke by phone for two months before meeting in person. Not long afterwards, they were married.\nMoney was scarce in the early years of their married life. The house they bought was in poor condition, and while the couple struggled to repay the loan, Volodymyr carried out much of the renovation himself.\nThe financial pressures eventually prompted him to leave the border guard service for better-paid work in construction, but he soon found himself longing to return to the border patrol, which he found more fulfilling. His attachment to the military — the State Border Guard Service is part of Ukraine’s broader Defence Forces — predated Russia’s invasion by many years: he joined in 2005, when he was still a young man.\n“For me, it was flowers. For him, it was his service,” Svitlana says.\nSince leaving behind everything she had built in Troitske, Svitlana has not returned to her former occupation.\n“Here in Kyiv, I don’t have my land any more. And even if I did, it would be too painful to start again,” she says.\nSitting at her kitchen table, Svitlana reveals how much of what once brought her joy remains inseparable from her late husband.\n“Almost five years have passed, but I still don’t see in other men the man I saw in him.”\nTears begin to run down her cheeks.\n“He is no longer physically here, but every day, I feel his presence.”\nThe last goodbye\nIn Troitske, the war had never been quite as distant as it was for many Ukrainians farther west. Since 2014, the conflict with Russian-backed separatists in the Donbas had been part of Volodymyr’s everyday life as a border guard. On February 23, 2022, he returned home with news from his unit.\n“He said there would be war, that they were going to attack. But we laughed. How could someone simply come and start a full-scale war? We couldn’t believe it,” she says.\nAt around five the following morning, the telephone rang. Volodymyr was ordered to report for duty, hastily gathering his things while their children were still asleep.\n“He turned to me and asked, ‘What should I wear?’ I told him, ‘Dress warmly.’”\nThere was little time for a proper goodbye. Shortly after he left, Svitlana began hearing explosions.\nVolodymyr called and told her to turn on the television. The images revealed the scale of the invasion, with Russian forces advancing across Ukraine. He urged her to gather their belongings and leave with the children, but as travel became increasingly dangerous, she saw no safe way out.\nLater that day, unaware it would be her last chance to see him, Svitlana tried to reach his convoy before it left the area.\n“I knew which road the column would take, and I ran to meet it. But he called and said, ‘Don’t run. I’ve already passed.’”\nOn March 6, Russian troops took control of Troitske, establishing checkpoints and imposing restrictions on everyday life. Residents were told when they could leave their homes and when they were permitted to switch on their lights.\nVolodymyr’s service led to Svitlana being heavily scrutinised. Russian soldiers repeatedly entered the family’s home, searching through cupboards and pressing her for answers.\n“They wanted to know where the Ukrainian positions were, what the soldiers were preparing and what they were doing,” Svitlana recalls. “I didn’t know.”\nKeeping in touch with Volodymyr became increasingly difficult. At one point, his unit spent days around Lysychansk, where intense fighting repeatedly disrupted communications. In occupied Troitske, meanwhile, Russian soldiers inspected residents’ phones. Even the messages that reached Svitlana could put her at risk, forcing her to delete parts of their correspondence.\nAmong the last messages she received from her husband was one sent approximately three days before his death.\n“If anything happens to me, don’t let anyone hurt you or the children,” he told her.\nA post manned by just two or three soldiers, Volodymyr’s forward position was intended to warn Ukrainian forces of approaching Russian troops, giving them time to prepare or withdraw. The blast buried him beneath several metres of earth.\n“He died so that other men could survive,” Svitlana says.\nThe following morning, she received a telephone call and understood almost immediately what had happened. “Nobody knew how to tell me.”\nAll the while, her nine-year-old son, Ihor, had been awake.\n“When I finally told him his father had died, he said, ‘I already know. I heard everything.’”\nPolina, meanwhile, was turning four. Balloons had been prepared for her birthday, but the people who gathered in the house sat in silence, overcome by the news of Volodymyr’s death. The little girl could not quite grasp why nobody was celebrating.\nMore than four years later, Ihor knows what his mother is discussing at the kitchen table but has chosen not to join her.\nTerror behind closed doors\nWhat Ihor and Polina endured in Troitske did not end with their father’s death. Russian soldiers continued to enter the family home, sometimes two or three times a week, often arriving drunk and helping themselves to food and whatever else they wished to take.\n“They beat me,” Svitlana recalls. The children were spared physical violence, though the men repeatedly threatened to harm them, knowing how deeply their mother’s fear for them ran.\n“Say thank you that we don’t do anything with your kids,” she remembers the soldiers telling her.\nWhen Svitlana fought back during one of the assaults, a soldier pressed the barrel of his rifle against her head before another intervened and disarmed him.\nParticularly interested in anything bearing Ukrainian symbols, the men also sought Volodymyr’s military clothing, pulling his uniforms from the wardrobes and gathering them into a heap to be burned. Little Polina had grown accustomed to seeing Ukrainian soldiers around her father and initially mistook the armed visitors for men serving on his side. When she spotted his green beret among the discarded clothes, she seized it and pressed it tightly against her chest.\n“This is my daddy’s. What are you doing?” she cried.\nHer mother pleaded with the soldiers to leave them at least one possession by which to remember Volodymyr. They refused, taking the beret from Polina and burning it along with the rest of his clothes.\n“They like to break people psychologically, very slowly,” Svitlana says.\nOver the years, Svitlana and Volodymyr had made a tradition of gathering decorations for the family Christmas tree.\n“When they found the boxes with our Christmas ornaments, they destroyed them with pleasure.”\nAt night, she would sit at the window, listening for the dogs whose barking might warn her the Russians were approaching. Often, she remained there until morning, unable to sleep for fear of another visit. During the occupation, her despair grew so profound that she contemplated taking her own life more than once. At her lowest moments, she found the thought difficult to shake.\nUnited Nations investigators have documented how Russian occupation authorities encouraged denunciations, dismantled Ukrainian institutions and systematically suppressed expressions of national identity. Svitlana says that among those who helped lead soldiers to her home was a man she had regarded as a friend for almost 20 years.\nAt the same time, Russia’s efforts to reshape life in the occupied territories have increasingly reached into classrooms. A 2026 Human Rights Watch report found that children were being compelled to attend Russian-run schools, where teachin",
+   "texto_estado": "cortado: el artículo tiene más de 20000 caracteres"
+  },
+  {
+   "fuente": "DW",
+   "bloque": "Internacional / Europa",
+   "bloque_principal": "Internacional",
+   "titulo": "Mada Masr case in Egypt puts independent journalism on trial",
+   "enlace": "https://www.dw.com/en/mada-masr-case-in-egypt-puts-independent-journalism-on-trial/a-80285705?maca=en-rss-en-all-1573-rdf",
+   "publicada": "2026-12-26T16:36+00:00",
+   "vista": "2026-12-26T16:39+00:00",
+   "resumen": "A prison sentence for Lina Attalah, a court order to shut down the news portal Mada Masr and terrorism charges against an entire newsroom: Egyptian authorities are stepping up their clampdown on independent media.",
+   "texto": "Mada Masr case in Egypt puts independent journalism on trial\nDecember 26, 2026\nLina Attalah is exhausted. The editor-in-chief of the independent Egyptian news portal Mada Masr has been fighting for the survival of her newsroom and for her own freedom since October 27.\n\"I am trying to do what matters, work with the lawyers, keep the team together, keep the hope. But a part of me is tired, and part of me is angry that we have to deal with all of this. But I guess that is the price one has to pay for choosing to do this job,\" Attalah told DW.\nOn October 27, a court in Cairo fined Attalah 3 million Egyptian pounds (€48,000, or $53,300) and ordered the closure of Mada Masr. The charge: operating a news website without a government license.\nIn a separate 2024 case, the journalist was sentenced in absentia to one year in prison and a fine of two million Egyptian pounds. In this case, the authorities also accused her of spreading \"misinformation.\"\nMada Masr resumes its work for time being\nIn the meantime, the editorial staff has resumed its work. \"We thought the moment the appeal was accepted, the verdict was not final, which gives us legal room,\" she said.\nMeanwhile, Mada Masr is once again applying for a license. On November 30, the Supreme Council for Media Regulation (SCMR) stated that it had asked the editorial staff to complete their application documents.\nOn December 6, the editorial team complied with this request \"to show the intention that we want to work under the protection of the law by applying for a license again,\" Attalah said. Mada Masr has been seeking such a license since 2018.\nTwo trial dates in late December\nTwo important trial dates are scheduled before the end of the year, with potentially far-reaching consequences for Attalah's personal future and for the continued existence of her newsroom.\nOn Sunday, a decision is expected on a motion to recuse the judge in the case against Attalah. Her lawyers are seeking the replacement of Judge Mohamed Mubarak, who had already convicted the journalist on October 27 for operating a website without a license.\nOn December 30, the appeal against the ruling to shut down Mada Masr will be heard again before an appeals court in New Cairo.\nAmnesty International is calling for all charges against Attalah and Mada Masr to be dropped in a petition. The Committee to Protect Journalists (CPJ) views the shutdown ruling as an escalation of repression against independent media.\nEgypt's media law restricts independent journalism\nAccording to Article 70 of the Egyptian Constitution, newspapers may be established after filing the appropriate notification with the authorities. Article 71 generally prohibits the closure and seizure of media outlets.\nHowever, Media Law No. 180, passed in 2018, requires news websites to obtain a license from the Supreme Council for Media Regulation. Anyone who publishes without a license risks heavy fines and the closure of their media outlet.\nFor independent newsrooms, this has become a legal trap. The authorities require a license but sometimes leave applications unanswered for years or reject them — and then prosecute the newsrooms for lacking that same authorization.\nThe fact that Mada Masr has been trying to obtain a license for years did not interest the judge on October 27, Attalah explains.\n\"He kept asking me 'are you running a website without a license, yes or no?' And you know, of course the answer cannot be no,\" she said.\n\"Part of the law is intentionality, but I do not have the intention to run a website without a license. The story is, I applied and didn't get an answer. But the judge kept saying that he doesn't care about the details and all he cares about is whether we are running a website with or without a license.\"\nWhat's behind the authorities' crackdown?\nSince its founding in 2013, Mada Masr has made a name for itself through investigative reporting and political analysis. The editorial staff has repeatedly been targeted by raids and arrests. The website has been blocked in Egypt since 2017.\n\"It seems to me that it wasn’t anything specific with the content but more generally a desire to silence independent media in a moment challenging for the country,\" she told DW.\nIn late September, Egyptian security forces arrested the six journalists working in Egypt for the independent fact-checking platform Matsadaash — which translates to \"Don't believe it\" in Arabic. Attalah had worked closely with four of them and mentored some.\n\"It is heartbreaking to see them facing these kinds of charges that are not related to their work as journalists. They are terror charges,\" she said.\nThe Egyptian Interior Ministry described Matsadaash as part of the \"media committees of the terrorist Muslim Brotherhood.\" It alleged that the platform is operated from abroad without a license, spreads false reports and distorts the facts. The public prosecutor's office also claims that investigations have revealed links to the Muslim Brotherhood.\nHowever, Matsadaash itself has repeatedly refuted misinformation spread by media outlets affiliated with the Muslim Brotherhood. Attalah said that in their economic investigations, the journalists sometimes even relied on official government data.\nFor Timothy Kaldas, deputy director of the Tahrir Institute for Middle East Policy, the decision to arrest an entire newsroom of Egyptian journalists is unprecedented in Egyptian history.\n\"Many of these journalists report having been subjected to torture and to recording forced confessions against their will. This is a remarkable escalation,\" he told DW.\nThe trial of the six journalists will resume on December 27, 2026. Two have since been released on bail. Among other charges, they are accused of financing terrorism, a crime that can carry the death penalty in Egypt.\nWhat a society loses without independent media\n\"It would be much better for Egypt and the Egyptian population if the president and government focused more on adjusting their approach and their policies to respond to legitimate needs and grievances of the Egyptian population and improving conditions for the country and its people,\" Kaldas noted.\nFor Attalah, the survival of independent media is about much more than just access to information. Especially in difficult times, she says, we need in-depth analysis and journalistic context. However, in her view, the authorities' actions send a clear message to young people who want to become journalists: under these conditions, they should give up the profession.\nNevertheless, Attalah does not believe that they will succeed. She believes in the future of independent journalism in Egypt.\n\"I absolutely see a future for independent journalism. We have a society with high-level media literacy, there is organic intelligence, and people want quality information,\" she told DW.\n\"I believe in the dynamism of society. I believe in how there will always be youth who want to do something different and want to swim against the current.\"\nThis article was originally published in German.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "DW",
+   "bloque": "Internacional / Europa",
+   "bloque_principal": "Internacional",
+   "titulo": "Russians snap up new homes built on Ukraine 'graveyard'",
+   "enlace": "https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176?maca=en-rss-en-all-1573-rdf",
+   "publicada": "2026-12-26T16:03+00:00",
+   "vista": "2026-12-26T16:39+00:00",
+   "resumen": "Russia is constructing high-rises in the occupied Ukrainian city of Mariupol on the sites of buildings destroyed in the invasion. Who's buying these properties? And what happened to the Ukrainians who used to lived here?",
+   "texto": "Russians snap up new homes built on Ukraine 'graveyard'\nDecember 26, 2026\nHalyna Artemova, an English teacher, lived in Mariupol for almost 40 years, at Metallurgy Avenue 87.\n\"It's my beloved city. When I look at the photos, it brings tears to my eyes. I know every crack in the asphalt, every tree,\" she told DW. Her apartment block in the city on the Sea of Azov was struck by a missile during a Russian attack in March 2022.\nPhotographer Yevhen Sosnovsky and his wife lived in the house next door, Metallurgy Avenue 85, for 20 years. \"I did everything myself, all the interior renovations, and the furniture,\" he said. \"We invested a lot in it; we planned to spend our twilight years there, living quietly.\" His building also caught fire during the missile attack, and residents were driven out by Russian troops. They weren't even allowed to take food or clothing with them.\nNow there's a parking lot where Sosnovsky's apartment block used to be. Next door, where Artemova once lived, stands a new building. The Russian building contractor Su-2007, which operates in the Ukrainian regions occupied by Russia, cleared several buildings on Metallurgy Avenue that were destroyed in the war and constructed high-rise apartment blocks in their place. These form part of a residential complex now known as the Leningradsky Kvartal.\n\"They're building on human bones, and fast, to eradicate the traces of their crimes,\" said Sosnovsky.\nDW is not allowed in to the Russian-occupied parts of Ukraine, so cannot report directly from city. However, it is possible to get an idea of what life is like in Mariupol today by talking to people who used to live there, studying satellite images, and doing research online.\nNewcomers benefit from cheap mortgages\nMany people who have moved into the new apartments on Metallurgy Avenue communicate with each other online in neighborhood forums. From these forums, it's clear that the majority bought the apartments either to live in themselves, or to rent out.\nIn chats, they ask how they can get furniture delivered from Russia, or which kindergarten or school they should choose for their children. People are reminded that the most important thing when submitting documents is that they should be of Russian origin.\nNot everyone has finished remodeling their apartments, and some people with small children take the opportunity to complain: \"It's too late! Stop the goddamn renovations! Or maybe you're pro-Ukrainian and oppose Russian laws?\"\nEconomist Vyacheslav Shiryaev said apartments in the new buildings in Mariupol are being bought primarily by incomers: Russian security personnel, officials and people working in military logistics. \"In addition, there are some who would just like to live by the sea but can't afford Crimea or Sochi,\" he said.\nIn the Russian-occupied regions, people are offered cheap mortgages at an annual interest rate of 2% for the whole period of the mortgage — provided the borrower has Russian citizenship. The maximum they can borrow is 6 million rubles (around €63,000/$72,000), and they must be able to put down a deposit of at least 2%.\nProperty prices have soared\nDozens of apartment blocks are being built in Mariupol, and many are already occupied. Russian banks report that the port city in the occupied region tops the list for mortgage loans. Property prices have risen by a third in just one year, primarily because of the coastal location.\nYou won't find a location like this in Russia, said Shiryaev. However, he pointed out that the apartments are of very bad quality. \"Construction companies are cutting corners wherever they can, but still demanding exorbitant prices,\" he said.\nThe Leningradsky Kvartal residential complex, 15 buildings of 12 to 15 floors each, is near the center of town and just 10 minutes' drive from the sea. One- and two-room apartments cost between 7.5 million and almost 10 million rubles (€104,000). Three-room apartments can be bought for upwards of 10 million rubles. Newcomers to the region are offered discounts of up to 12%.\nIn the chats, people living in the complex say they have insured their mortgages \"against war risks.\" If their building is destroyed, they won't have to pay back their loan. They will, however, lose their apartment.\nNobody in the forum talks about the fact that there were other people living on the site of Leningradsky Kvartal just a few years ago.\nDead and wounded in Mariupol\nAccording to the United Nations, 90% of the buildings in Mariupol were damaged or destroyed in the 2022 siege. Media outlets estimate that tens of thousands of people were killed. Former residents of Metallurgy Avenue told DW of neighbors who were killed or injured.\n\"A man and his son from the building next door were killed when they went out to fetch water,\" said Artemova. \"In house number 89, a woman was buried beneath a concrete slab after a missile strike and died. A missile struck the first floor of house number 91, and a family was killed.\"\nArtemova herself was wounded by shrapnel, but managed to leave Mariupol with her elderly mother and her son. Sosnovsky was hit by a bullet. He too fled the city, with his wife and mother-in-law.\nMany of those who lived in buildings that were hit, but whose apartments were not destroyed, have remained in the city. However, DW was told that the occupying authorities demanded they leave their apartments nonetheless. They were promised new apartments in exchange.\nBut a source told DW that none of the inhabitants of the former blocks on Metallurgy Avenue was allocated an apartment in the new Leningradsky Kvartal buildings. And those who had lost everything in the attacks could not afford a mortgage. Another source told DW that people were put in accommodation on the outskirts of town, or else in hostels.\n'We were robbed of our good life'\nThe majority of those who fled do understand why their former neighbors stayed in the city. Not everyone had the possibility of leaving Mariupol and starting again elsewhere.\n\"The local population is being pushed out of Mariupol,\" said Artemova, who now lives in Kyiv with her son. Like others DW spoke with who had left the city, she said Mariupol had started to develop rapidly a few years before the Russian invasion in early 2022. People wanted to live there.\n\"We were robbed of our ordinary life, which may have been uninteresting for some, but it was a good life. We'd go to market, knew where to buy what; we'd have a coffee, bump into a school friend with her dog and say hello,\" she remembered.\nNeither Artemova nor Sosnovsky are considering returning to their hometown and re-registering their apartments according to the regulations of the Russian occupying authority. It's not even clear whether or not they would be allowed to enter the zone. But Ukraine is not compensating people for the loss of property there, as its authorities can't assess the situation without access to the occupied region.\n\"They're building their shiny new houses on what used to be a graveyard. I'd like nothing better than to bomb them, but only when no one's in the buildings. It's enough to drive you to despair,\" said one former resident of Metallurgy Avenue. He too lived there for decades, and remembers his child's first steps, taken in an apartment that no longer exists.\nThis is how he describes the city today: \"In the center it's still OK, but if you go just a little to the left or right it smells of death.\"\nThis article was originally written in Russian and published in English on August 15, 2026. It was republished on December 26, 2026.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "DW",
+   "bloque": "Internacional / Europa",
+   "bloque_principal": "Internacional",
+   "titulo": "Fact check: Did you fall for these viral fakes in 2026?",
+   "enlace": "https://www.dw.com/en/fact-check-did-you-fall-for-these-viral-fakes-in-2026/a-80270048?maca=en-rss-en-all-1573-rdf",
+   "publicada": "2026-12-26T15:50+00:00",
+   "vista": "2026-12-26T16:39+00:00",
+   "resumen": "From election interference and AI-generated fakes to wartime propaganda and heat wave myths, DW Fact Check debunked more than 100 viral falsehoods in 2026. Here are the narratives that defined the year.",
+   "texto": "Fact check: Did you fall for these viral fakes in 2026?\nDecember 26, 2026\nWars, elections, record heat and deeply polarized politics gave misinformation constant fuel in 2026. Artificial intelligence made fabricating claims and spreading narratives faster and cheaper. DW Fact check investigated hundreds of claims over the year — these are the trends that stood out.\nElections as targets: How Matryoshka set the playbook\nElections in 2026 were major targets of misinformation. Voters in Germany, Israel, Brazil, Spain, Taiwan and the United States all faced waves of false claims, often following the same playbook adapted to local contexts.\nOne of the year's most persistent campaigns came from Matryoshka, a pro-Russia influence operation also known as Operation Overload. Its signature move is imitation. It produces short fake videos and mock news pages that copy the logos and looks of real outlets, including DW, with AI-generated voices and invented headlines.\nThe \"overload\" comes when accounts with very few followers tag newsrooms and fact-checkers, asking them to verify the fakes, which overwhelms the very people who debunk them. DW Fact check investigated more than 180 Matryoshka fakes on X, Bluesky and TikTok aimed at German voters.\nIn Germany's regional elections, which carried national weight because the far-right Alternative for Germany (AfD) was poised to win its first state government, DW debunked misleading narratives about postal voting and an invented story about ballots being destroyed in Berlin.\nThe misinformation pattern repeated elsewhere. In the US, false narratives resurfaced after the November midterms, amplified by Russian influence operations. In Spain, old rally videos were recycled and falsely tied to the vote. Ahead of Israel's election, AI content, bots and deepfakes shaped online debate. Every election was followed by a wave of posts that questioned its transparency and integrity.\nThe rise of \"slopaganda\"\nOn December 1, Oxford University Press named \"slopaganda\" its 2026 Word of the Year. The term blends \"AI slop\" and \"propaganda\" and describes low-quality, AI-generated propaganda spread widely online. Oxford said the word's relative frequency rose 1,300 percent over the past year.\nDW's fact-checkers saw why. The material ranged from AI footage of supposed Chinese humanoid war robots to entertaining but misleading clips about the war in Iran. Sometimes satire and disinformation blurred so completely that DW debunked the videos anyway.\nMore troubling were sexualized deepfakes aimed at female politicians. DW's research found that women in public life worldwide have been targeted, with the aim of damaging their reputations and pushing them out of politics.\nEpstein files, real and fake\nWhen the US Justice Department released about 3 million more pages of Epstein files on January 30, bringing the total published to roughly 3.5 million, the documents sent shockwaves through the United States and abroad. Social media lit up, and so did the fakes: AI-generated photos and videos, and doctored real images. DW Fact check debunked many, but they keep resurfacing.\nThe story is still unfolding. The department says it holds about 6 million pages in total, and lawmakers and survivors accuse it of withholding millions more. Congress overrode President Donald Trump's veto on December 17, enacting a bill that lets Epstein survivors and others sue the Justice Department over withheld files.\nHeat waves and a fake air conditioning ban\nEurope's deadly summer heat sparked a different wave of rumors. Researchers at Imperial College London and the London School of Hygiene and Tropical Medicine estimated more than 50,000 heat-related deaths in 854 European cities, making summer 2026 the deadliest on record. About two-thirds were attributed to human-caused climate change.\nOnly about 20 percent of European homes have air conditioning, compared with about 90 percent in the United States. Memes mocking the gap spread for weeks.\nSo did false claims. One viral post said countries including Spain had restricted the use of private air conditioners. DW Fact check found many such claims to be unfounded.\nCeuta: How rumors fueled an emergency\nIn late July, an estimated 72,000 people crossed from Morocco into Spain's Ceuta enclave in less than 48 hours, the largest such crossing in the territory's history. At least 100 people died, according to Spanish authorities. The crossing created an emergency in Spain.\nSpanish officials, including Interior Minister Fernando Grande-Marlaska, pointed to misinformation as a factor. Posts falsely claimed that migrants who reach Ceuta could stay in Spain. Migrants told Reuters and DW that videos had persuaded them to set off.\nDW reviewed dozens of Facebook and TikTok posts in the days before the surge. Most cited a Spanish Supreme Court ruling without enough context. They claimed that migrants arriving by sea could not be deported. But that was not the case. The court ruled that Spain cannot immediately push back migrants intercepted at sea, because the rule allowing it covers only physical barriers like fences. It did not give them a right to stay or bar deportations in general.\nThe FIFA World Cup\nMajor sporting events attract misinformation, and the 2026 World Cup, hosted by the United States, Canada and Mexico, was no exception.\nDW Fact check reviewed many claims including those that targeted Germany. After the team's opener against Curaçao on June 14, an image circulated that appeared to show a Hitler look-alike among the German fans, but DW found it was doctored, and the original broadcast footage showed a different man. An AI-made video went further, depicting fans making Nazi salutes. The real fan, from Alsfeld, filed a police report.\nThe tournament's end brought more. After Spain beat Argentina 1-0 in the July 19 final, posts claimed Spain's federation had edited Trump out of its trophy photo. That was false. DW found the image was neither AI-generated nor altered. It was a tighter shot focused on the winning team, and photo agencies distributed the same image without him.\nInformation vacuums\nWhere reliable information was scarce, falsehoods filled the gap. The US-Israeli war on Iran, which began with strikes on February 28, was a prime example. Filming was restricted in most of the countries involved, and authentic footage was hard to come by. Recycled clips and AI fakes rushed in, among them old tanker footage passed off as new attacks.\nDW Fact Check found that satellite imagery had become a key battleground, as major providers restricted images of Iran and the Gulf, and fakes took their place. Iranian state media shared an AI-generated \"after\" image of a drone strike, and a fake account posing as a Chinese satellite company posted doctored images.\nWhether it was elections, wars, heat waves or football, the playbook rarely changed: Trigger emotion, borrow credibility, spread fast. AI made that cheaper in 2026, and the volume made debunking harder. The best defense remains the oldest one: Check before you share.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "DW",
+   "bloque": "Internacional / Europa",
+   "bloque_principal": "Internacional",
+   "titulo": "Iraq vows 'iron fist' response as militia threatens US embassy",
+   "enlace": "https://www.dw.com/en/iraq-vows-iron-fist-response-as-militia-threatens-us-embassy/a-80298358?maca=en-rss-en-all-1573-rdf",
+   "publicada": "2026-12-26T15:45+00:00",
+   "vista": "2026-12-26T16:39+00:00",
+   "resumen": "Iraq has vowed a tough response after Iran-backed Kataeb Hezbollah threatened the US embassy in Baghdad and the business interests of Prime Minister Ali al-Zaidi amid a government crackdown on the militia.",
+   "texto": "Iraq vows 'iron fist' response as militia threatens US embassy\nDecember 26, 2026\nIraq's government has vowed a tough response to security threats after the Iran-backed armed group Kataeb Hezbollah warned residents to stay away from the US embassy in Baghdad and threatened the business interests of Prime Minister Ali al-Zaidi.\nThe country's Counter-Terrorism Service said on Saturday it would act against anyone threatening Iraq's security and state institutions, following a warning by the powerful militia over the government's arrest of its members.\nIn a statement, the service said it would respond \"with an iron fist\" to threats from what it described as \"certain outlaws.\"\n\"No party will be above the law,\" it said, adding that \"the authority of the state is not to be tested.\"\nThe warning came shortly after Kataeb Hezbollah's security chief, Abu Mujahid al-Assaf, urged residents to stay at least 250 metres away from the US embassy in Baghdad from 6 p.m. local time (1500 GMT).\nThe group accused the government of crossing a \"red line\" by detaining its members.\nThe US embassy is located in Baghdad's heavily fortified Green Zone, which also houses government institutions and the residences of senior officials.\nAn Iraqi security source told AFP that the government had launched a campaign of arrests targeting Kataeb Hezbollah leaders on Saturday. The source said the operation would continue \"until all the leaders are arrested.\"\nThe latest confrontation marks an escalation in tensions between the government and one of Iraq's most powerful armed factions.\nMilitia threatens prime minister's business interests\nKataeb Hezbollah also issued threats against businesses and financial interests it linked to Prime Minister al-Zaidi.\nIn his statement, Assaf called on depositors at Al-Janoub Bank, which the group said was affiliated with the prime minister, to withdraw their money within three days.\n\"After that, regret will be of no use,\" he warned.\nHe also demanded that employees at companies associated with al-Zaidi stop reporting to work permanently within the same period.\nThe prime minister has been seeking to bring powerful armed factions and their weapons under the authority of the central government.\nIran calls for restraint\nMeanwhile, Iran has called for calm amid the growing confrontation between the Iraqi government and the militia.\nIranian Foreign Minister Abbas Araghchi expressed concern over the latest developments during a telephone conversation with his Iraqi counterpart on Saturday, according to Iranian state media.\nHe urged all Iraqi parties to exercise restraint, avoid escalating their differences and pursue dialogue and peaceful solutions. Tehran's appeal comes as Baghdad faces mounting pressure to rein in Iran-aligned armed groups operating on Iraqi territory.\nKataeb Hezbollah, also known as Kataib Hezbollah, is a powerful Shiite armed faction with close ties to Tehran. The United States has designated it a terrorist organization.\nThe group has claimed responsibility for several attacks on US diplomatic facilities in Baghdad following the outbreak of the war in the Middle East. It was also targeted by US airstrikes during the height of the fighting.\nBaghdad faces pressure over armed factions\nThe latest developments highlight the Iraqi government's challenge in asserting control over armed groups that have considerable military and political influence.\nZaidi has been trying to bring these factions under state authority while facing pressure from Washington to curb Tehran's influence in Iraq.\nEarlier this month, he ordered Kataeb Hezbollah fighters to withdraw from their strongholdin Jurf al-Sakhar, a town about 60 kilometres southwest of Baghdad, and demanded that the group disarm and disband.\nThe militia expressed defiance after the deadline passed. It remains unclear whether it has complied with the withdrawal order.\nIran-backed Iraqi militias have also claimed attacks on US bases across the region in support of Tehran since the United States and Israel launched the war against Iran in late February.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Euronews",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "At Turin's Molinette hospital a custom titanium jaw lets 18-year-old open his mouth",
+   "enlace": "https://www.euronews.com/2026/12/26/at-turins-molinette-hospital-a-custom-titanium-jaw-lets-18-year-old-open-his-mouth",
+   "publicada": "2026-12-26T16:38+00:00",
+   "vista": "2026-12-26T16:39+00:00",
+   "resumen": "A custom-made titanium jaw, created at Molinette hospital in Turin, has allowed an eighteen-year-old with a rare malformation to regain the ability to open his mouth",
+   "texto": "A custom-made titanium jaw, created at Molinette hospital in Turin, has allowed an eighteen-year-old with a rare malformation to regain the ability to open his mouth\nA titanium jaw designed on a computer and custom-built has enabled an eighteen-year-old to overcome a severe congenital malformation that had practically prevented him from opening his mouth. The particularly complex operation was carried out at the Molinette hospital in Turin, where a team of maxillofacial surgeons reconstructed the missing part of the bone and separated the structures that had fused with the base of the skull.\nThe young man, who lives in Lombardy, was suffering from a rare congenital abnormality of the facial skeleton: part of the jaw had never formed and the bone present was fused to the base of the skull. This highly disabling condition compromised fundamental everyday functions such as chewing and maintaining proper oral hygiene.\nIn order to feed himself, the boy was forced to resort to straws and other makeshift solutions, as he was unable to open his mouth normally.\nEight hours in theatre and a 3D-designed prosthesis\nThe operation, which lasted about eight hours, was performed by the team led by Guglielmo Ramieri, together with Emanuele Zavattero. The surgeons first separated the bone structures fused with the skull, then reconstructed the missing portion of the jaw using a personalised titanium prosthesis.\nA result made possible by lengthy preparatory work based on radiological images, three-dimensional reconstructions and virtual simulations. The new jaw was designed on a computer, taking into account the patient's specific anatomy, in order to create a tailor-made device and to plan the bone resections with precision.\nAndrea Novaresio, an engineer who has long been part of the team, also contributed to the design, together with specialists from the Irccs San Gerardo in Monza, Fabio Mazzoleni and Costanza Meazzini, who had been following the boy since birth.\nA challenge for anaesthesia too: impossible to manage the airways in the usual way\nThe complexity of the operation did not concern only the reconstruction of the bone. The impossibility of opening the mouth was in fact a major obstacle for the management of anaesthesia and the airways, making close cooperation between maxillofacial surgeons, anaesthetists and operating theatre staff necessary.\nThe Città della Salute highlights that it was precisely the integration of different skills that proved decisive in tackling a case of exceptional complexity.\n\"We are convinced that modern maxillofacial surgery cannot do without the integration between medical and engineering skills\", explains Ramieri. He adds that the possibility of simulating the operation and designing personalised devices is a key tool for treating particularly difficult anatomical situations.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "RTVE",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Lanzarote declara la prealerta por riesgo de contaminación marítima tras encallar un barco con 1.500 litros de combustible",
+   "enlace": "https://www.rtve.es/noticias/20261226/lanzarote-declara-prealerta-por-riesgo-contaminacion-maritima-tras-encallar-barco-con-1500-litros-combustible/17374901.shtml",
+   "publicada": "2026-12-26T15:43+00:00",
+   "vista": "2026-12-26T16:39+00:00",
+   "resumen": "",
+   "texto": "Lanzarote declara la prealerta por riesgo de contaminación marítima tras encallar un barco con 1.500 litros de combustible\n- Se ha detectado una vía de agua en una embarcación varada cerca de Playa Honda\n- Canarias activa el plan de emergencias ante un \"posible derrame de combustible ligero\"\nEl Gobierno de Canarias ha declarado la situación de prealerta por un \"posible episodio de contaminación marítima\" en San Bartolomé, Lanzarote, tras encallar una embarcación en Playa Honda con hasta 1.500 litros de combustible en su interior.\n\"Se ha activado el Plan Marítimo Nacional en fase de Emergencia Situación 0 a las 13:30 en previsión de un posible derrame de combustible ligero (gasoil)\", afirma el comunicado de la Dirección General de Emergencias de este sábado. El único tripulante alertó de que la embarcación había escorado.\nSegún han informado fuentes del Consorcio de Seguridad y Emergencias de Lanzarote, el aviso se recibió sobre las 08:00 horas, después de detectarse una vía de agua en la embarcación, situada a unos 200 metros de la costa.\nTraslado de la embarcación al puerto\nEn el operativo participan efectivos de la Guardia Civil, la Policía Local, los Bomberos de Arrecife y Salvamento Marítimo, con el propósito de evaluar el estado de la embarcación y determinar la forma más adecuada de trasladarla al puerto de Arrecife.\nPor ahora, no se ha detectado contaminación marina al no haber derrame de combustible y la operación se emplaza a la próxima bajamar, para poder reflotar el barco con la ayuda de bombas de achique y el cierre de una escotilla.\nDurante la tarde se reunirá el Consorcio de Emergencias de la isla para ver cómo proceder. El plan es esperar a este domingo para sacar el agua y luego trasladar el velero al puerto.\nA finales de noviembre el buque Med Emre naufragó entre Valencia e Ibiza con 7.000 toneladas de gasóleo en sus tanques y unas 160 toneladas de combustible y se remolcó hasta el puerto de Cartagena y este pasado jueves se completaron los trabajos de trasvase de la carga principal.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Un choque de dos turismos en Madrid hace que uno salga despedido y atropelle a un octogenario",
+   "enlace": "https://www.20minutos.es/madrid/un-choque-dos-turismos-madrid-hace-que-uno-salga-despedido-atropelle-un-octogenario-una-parada-bus_7077934_0.html",
+   "publicada": "2026-12-26T16:17+00:00",
+   "vista": "2026-12-26T16:39+00:00",
+   "resumen": "El hombre, de 84 años, ha sufrido fracturas abiertas en ambas piernas y ha sido trasladado al Hospital de La Paz.",
+   "texto": "Un choque de dos turismos en Madrid hace que uno salga despedido y atropelle a un octogenario en una parada de bus\nBasado en hechos observados y verificados directamente por nuestros periodistas o por fuentes informadas.\nElígenos como tu fuente preferida en Google.\nEl hombre, de 84 años, ha sufrido fracturas abiertas en ambas piernas y ha sido trasladado al Hospital de La Paz.\nEl choque entre dos turismos en la avenida de Pío XII, en el distrito madrileño de Chamartín, ha hecho que uno de los vehículos haya perdido el control y atropellado a un octogenario que se encontraba esperando en una parada de autobús, ha informado Emergencias Madrid.\nEl herido sufre una fractura abierta de ambas piernas y ha sido trasladado potencialmente grave al Hospital de la Paz. El accidente se ha producido este sábado a la altura del número 48 de la avenida Príncipe Pío.\nTras la colisión entre dos turismos, uno de ellos ha salido despedido sin control y ha acabado atropellando a un hombre de 84 años que estaba esperando en una parada de autobús. Los profesionales del Samur-PC lo han estabilizado antes de trasladarle potencialmente grave a La Paz.\nLos primeros en llegar han sido agentes de Policía Nacional de una comisaría cercana. La unidad judicial de Tráfico de Policía Municipal de Madrid está investigando el suceso.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Luto en la Guardia Civil de Navarra por la muerte de Aroa, una agente de 44 años",
+   "enlace": "https://www.20minutos.es/navarra/luto-guardia-civil-navarra-muerte-aroa-agente_7077924_0.html",
+   "publicada": "2026-12-26T15:42+00:00",
+   "vista": "2026-12-26T16:39+00:00",
+   "resumen": "La mujer, natural de Galicia y afincada en Pamplona desde hacía siete años, trabajaba en la atención y formación de colectivos vulnerables.",
+   "texto": "Luto en la Guardia Civil de Navarra por la muerte de Aroa, una agente de 44 años\nBasado en hechos observados y verificados directamente por nuestros periodistas o por fuentes informadas.\nElígenos como tu fuente preferida en Google.\nLa mujer, natural de Galicia y afincada en Pamplona desde hacía siete años, trabajaba en la atención y formación de colectivos vulnerables.\nLa Guardia Civil de Navarra está de luto por la muerte de Aroa Rodríguez, una agente de 44 años que ha fallecido tras sufrir un infarto. \"Nos deja con el corazón encogido y un vacío enorme, pero también con el orgullo de haber compartido camino con ella\", ha publicado el Instituto Armado en sus redes.\nLa agente, natural de Galicia, residía en Pamplona desde hacía siete años. Durante su trayectoria profesional en Navarra había trabajado en varios destinos de la comandancia y en la unidad de violencia de género, tal y como han informado medios locales.\nEn su última etapa desempeñaba labores de formación y atención dirigidas a distintos colectivos vulnerables, entre ellos escolares, personas con discapacidad y personas mayores.\nSu trabajo estaba especialmente vinculado a la prevención y a la protección de personas que necesitan una atención específica, una labor por la que sus compañeros han querido recordarla tras conocerse su fallecimiento.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Una incidencia obliga a regresar al vuelo Valencia-Montreal 30 minutos después de despegar",
+   "enlace": "https://www.20minutos.es/comunidad-valenciana/valencia/una-incidencia-obliga-regresar-vuelo-valencia-montreal-30-minutos-despues-despegar_7077932_0.html",
+   "publicada": "2026-12-26T16:13+00:00",
+   "vista": "2026-12-26T16:39+00:00",
+   "resumen": "El avión ha tenido que regresar a Manises media hora después del despegue y su salida ha sido reprogramada para esta tarde.",
+   "texto": "Una incidencia obliga a regresar al vuelo Valencia-Montreal 30 minutos después de despegar\nBasado en hechos observados y verificados directamente por nuestros periodistas o por fuentes informadas.\nElígenos como tu fuente preferida en Google.\nEl avión ha tenido que regresar a Manises media hora después del despegue y su salida ha sido reprogramada para esta tarde.\nUna incidencia técnica ha obligado a regresar al aeropuerto de Manises al vuelo que cubre la ruta entre Valencia y Montreal una media hora después del despegue, según han confirmado fuentes de Aena.\nLa salida de este vuelo, el único que opera esta ruta, estaba prevista inicialmente a las 10:50 horas de este sábado 26 de diciembre, pero se ha retrasado hasta las 12:21.\nUna media hora después del despegue el vuelo ha tenido que regresar y aterrizar en Manises, por una \"incidencia técnica\" que Aena no ha precisado. El operador aeroportuario remite a la aerolínea canadiense que, por el momento, no ha informado al respecto.\nLa salida se ha reprogramado, de modo que está previsto que el vuelo pueda volver a despegar esta misma tarde, ha confirmado Aena. Transat opera la ruta entre Valencia y Montreal con una frecuencia semanal en una aeronave Airbus A321.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Samantha Vallejo-Nágera responde a las críticas por la exposición de su hijo Roscón: \"Tengo la conciencia tan tranquila\"",
+   "enlace": "https://www.20minutos.es/television/samantha-vallejo-nagera-responde-las-criticas-por-exposicion-su-hijo-roscon-tengo-conciencia-tan-tranquila_7077926_0.html",
+   "publicada": "2026-12-26T16:06+00:00",
+   "vista": "2026-12-26T16:39+00:00",
+   "resumen": "La cocinera ha asegurado que no le afectan los comentarios y que tanto ella como su hijo están cómodos con la exposición mediática.",
+   "texto": "Samantha Vallejo-Nágera responde a las críticas por la exposición de su hijo Roscón: \"Tengo la conciencia tan tranquila\"\nBasado en hechos observados y verificados directamente por nuestros periodistas o por fuentes informadas.\nElígenos como tu fuente preferida en Google.\nLa cocinera ha asegurado que no le afectan los comentarios y que tanto ella como su hijo están cómodos con la exposición mediática.\nEn el día de Navidad, Samantha Vallejo-Nágera ha sido una de las invitadas de ¡De viernes! La cocinera, que ha ido acompañada por su hijo Roscón, ha respondido a los que la critican por exponerlo desde que es pequeño.\n\"Nunca he hecho mucho caso a las críticas\", ha señalado Samantha Vallejo-Nágera, comentando que, por el contrario, su marido \"sí estaba un poco impresionado porque no estaba acostumbrado\".\n\"Tengo la conciencia tranquila de que he hecho las cosas bien con mi hijo desde que es pequeño\", ha asegurado contundente, aclarando que lo muestra en las redes porque siempre le ha gustado guardar esos recuerdos y \"compartirlos\".\n\"Desde que tenemos las redes sociales al final compartes tu vida. Y a él le gusta, le encanta hacer los vídeos conmigo, él mismo hace vídeos solo cuando me coge el teléfono\", ha explicado la cocinera, añadiendo que a ella no le afectan los comentarios porque tiene \"la conciencia tan tranquila de que Roscón es un niño súper feliz\".\nPero Samantha no solo tiene claro que Roscón es muy feliz, sino que también puede asegurar que a su hijo le encanta la televisión y el teatro, algo para lo que ya se está formando. Es más, el pequeño ya ha participado en alguna que otra obra teatral y su madre lo anima a dedicarse al teatro musical.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Maite Galdeano muestra su dolor por su distanciamiento de Sofía Suescun: \"Sigo con la esperanza todos los días\"",
+   "enlace": "https://www.20minutos.es/television/maite-galdeano-muestra-su-dolor-por-su-distanciamiento-sofia-suescun-sigo-con-esperanza-todos-los-dias_7077928_0.html",
+   "publicada": "2026-12-26T16:13+00:00",
+   "vista": "2026-12-26T16:39+00:00",
+   "resumen": "La televisiva lleva dos años sin tener contacto con su hija.",
+   "texto": "Maite Galdeano muestra su dolor por su distanciamiento de Sofía Suescun: \"Sigo con la esperanza todos los días\"\nBasado en hechos observados y verificados directamente por nuestros periodistas o por fuentes informadas.\nElígenos como tu fuente preferida en Google.\nLa televisiva lleva dos años sin tener contacto con su hija.\nEn unas fechas tan señaladas, Maite Galdeano ha expresado ante las cámaras de ¡De viernes! su dolor por el distanciamiento con su hija, Sofía Suescun, con la que no tiene contacto desde hace dos años.\n\"Me está costando el no estar con mi hija, es muy duro para mí\", ha comenzado expresando Maite Galdeano en el plató del programa de Telecinco, donde ha expresado que le encantaría recibir en cualquier momento una llamada de Sofía Suescun.\n\"Sigo con la esperanza todos los días. Es más, cada vez que me suena el teléfono miro a ver si es mi niña del alma, y lo miro y me pongo un poco triste cuando no es\", ha señalado la televisiva.\nA pesar de su rifirrafe con Kiko Jiménez, Galdeano solo ha dedicado buenas palabras a la pareja de su hija. \"Con Kiko he tenido también buenas situaciones, nos hemos reído mucho juntos cuando estábamos en buena vibra. Éramos una familia, una tribu como me gustaba a mí\", ha expresado.\nLa invitada de ¡De viernes! ha aclarado que lo que le ha hecho cambiar su mentalidad no ha sido el espíritu navideño, sino estos dos años en los que ha estado sola. \"He reflexionado como cualquier otra madre y tengo que aceptar lo que a mi hija le guste\", ha explicado.\n\"Yo quiero solamente la felicidad de mi niña y tengo que aceptar lo que a ella le guste y lo que le haga feliz, porque si ella es feliz yo también lo soy\", ha concluido.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Un incendio provoca el derrumbe parcial del tejado de una vivienda en Mutxamel en Nochebuena",
+   "enlace": "https://www.20minutos.es/comunidad-valenciana/alicante/un-incendio-provoca-derrumbe-parcial-tejado-una-vivienda-mutxamel-nochebuena_7077936_0.html",
+   "publicada": "2026-12-26T16:32+00:00",
+   "vista": "2026-12-26T16:39+00:00",
+   "resumen": "Los bomberos tuvieron que intervenir de nuevo durante la mañana de Navidad tras reavivarse el fuego, que no dejó heridos.",
+   "texto": "Un incendio provoca el derrumbe parcial del tejado de una vivienda en Mutxamel en Nochebuena\nBasado en hechos observados y verificados directamente por nuestros periodistas o por fuentes informadas.\nElígenos como tu fuente preferida en Google.\nLos bomberos tuvieron que intervenir de nuevo durante la mañana de Navidad tras reavivarse el fuego, que no dejó heridos.\nUn incendio originado en Nochebuena ha derrumbado parte del tejado de una vivienda en Mutxamel, según ha informado el Consorcio Provincial de Bomberos de Alicante.\nEl fuego se inició la noche del 24 de diciembre y sobre la una de la madrugada, ya del día 25, los efectivos del Consorcio finalizaron su intervención. Sin embargo, pasadas las 7.30 horas volvieron a ser requeridos, ya que se originaron dos nuevos focos que fueron extinguidos a las once de la mañana del día de Navidad.\nDe acuerdo al Consorcio, el fuego, que se originó en la segunda planta del domicilio, afectó al tejado de la vivienda, donde no se encontraba ninguna persona en su interior. Parte del tejado se desprendió tras ser afectado por el fuego.\nEl Consorcio movilizó una unidad mando jefatura, una bomba urbana pesada, una autoescalera con un suboficial, así como un sargento, un cabo y seis bomberos del parques de San Vicente.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Sevilla celebra la Navidad con el belén de Playmobil más grande de España",
+   "enlace": "https://www.20minutos.es/andalucia/sevilla/sevilla-celebra-navidad-con-belen-playmobil-mas-grande-espana_7077923_0.html",
+   "publicada": "2026-12-26T15:36+00:00",
+   "vista": "2026-12-26T16:39+00:00",
+   "resumen": "La exposición reúne más de 50.000 piezas y 20.000 figuras y destina toda su recaudación a un proyecto solidario para personas con discapacidad.",
+   "texto": "La Fundación Valentín de Madariaga y Oya acoge hasta el próximo 4 de enero la exposición 'Navidad entre Playmobil' , una muestra que reúne recreaciones históricas, literarias y de fantasía junto al que se presenta como el belén de Playmobil más grande de España. El presidente de la Asociación Andaluza de Clics, Manuel Rivero , ha explicado que la propuesta articula nueve maquetas vinculadas a este universo, con escenarios que van de La Odisea a La ciudad de Londres o el antiguo Egipto , además de un nacimiento que \"no puede faltar\" cada Navidad. Según ha indicado, la muestra acumula ya más de 15.000 visitas y destina toda su recaudación a un proyecto solidario orientado a personas con discapacidad, referido en sus declaraciones como proyecto Dix. El montaje principal recrea el nacimiento de Jesús con escenas de mercados, comerciantes, pastores, animales y la llegada de los Reyes Magos. A este núcleo tradicional se suman dioramas dedicados a la Londres navideña, las aventuras inspiradas en Homero y el antiguo Egipto, junto a guiños a la Ruta 66, el universo pirata y fantasías cercanas a Juego de Tronos . La organización incorpora también en el recorrido una maqueta centrada en la propia Fundación Valentín de Madariaga y Oya y en su programa Distra, con el fin de trasladar su actividad social a un formato accesible para el público familiar. Rivero ha apuntado asimismo que la muestra supera las 50.000 piezas y las 20.000 figuras en su conjunto , y ha destacado la presencia de una torre de más de dos metros y medio elaborada con piezas exclusivas. Como aliciente para los visitantes, el recorrido mantiene el juego de localizar personajes infiltrados , con referencias a la mascota del 92 entre los elementos por detectar, y comprobar las reacciones a la salida de las salas.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Barcelona amplía hasta finales de 2027 las ayudas a comunidades de vecinos que prohíban los pisos turísticos",
+   "enlace": "https://www.20minutos.es/cataluna/barcelona/barcelona-amplia-hasta-finales-2027-las-ayudas-comunidades-vecinos-que-prohiban-los-pisos-turisticos_7077931_0.html",
+   "publicada": "2026-12-26T16:07+00:00",
+   "vista": "2026-12-26T16:39+00:00",
+   "resumen": "Las ayudas cubren hasta el 50% de los gastos de modificación de los estatutos vecinales, con subvenciones de hasta 2.500 euros.",
+   "texto": "El Ayuntamiento de Barcelona ha ampliado a todo 2027 el plazo para solicitar subvenciones destinadas a aquellas comunidades de propietarios que quieran prohibir los pisos turísticos en sus estatutos. Según ha informado este sábado el Ayuntamiento de Barcelona en un comunicado, el plazo se ha extendido para dar cobertura a la demanda que ha generado la iniciativa. Se trata de unas ayudas que cubren hasta el 50% de los gastos de gestión (notaría, registro u honorarios profesionales) con un máximo de 1.500 euros para modificar estatutos existentes y de 2.500 euros, en caso de estatutos de nueva creación. Desde la puesta en marcha de la convocatoria, en febrero de este año, el consistorio ha recibido 211 solicitudes , de las que este diciembre ya se han resuelto las primeras concesiones. La iniciativa, gestionada a través del Instituto Municipal de Vivienda y Rehabilitación de Barcelona (IMHAB), cuenta con un presupuesto de 256.000 euros , después de que el Ayuntamiento lo ampliara desde los 56.000 euros iniciales el pasado verano. El teniente de alcalde de Economía, Vivienda, Hacienda y Turismo, Jordi Valls , ha explicado que la medida pretende \"contribuir a poner freno a los pisos turísticos en la ciudad, una actividad que en muchos casos genera efectos negativos en las comunidades de vecinos y reduce el número de pisos que se destinan a vivienda residencial\". Valls ha señalado que la ampliación del plazo busca dar cobertura a la demanda registrada desde febrero y evitar que ninguna comunidad interesada en blindarse frente a los usos turísticos quede excluida. Las subvenciones permiten sufragar gastos de notaría, registro y honorarios profesionales. Para acceder a ellas, las comunidades deben aprobar la creación o modificación de sus estatutos para incluir expresamente la prohibición del uso turístico o de actividades económicas que puedan alterar la convivencia. Además, la cláusula debe ser homologable al modelo establecido por la Cámara de la Propiedad Urbana, el Colegio de Administradores de Fincas de Barcelona-Lleida y el Ayuntamiento. Los nuevos estatutos deben elevarse a documento público e inscribirse en el Registro de la Propiedad, y la comunidad debe estar al corriente de sus obligaciones tributarias y con la Seguridad Social. La convocatoria también contempla subvenciones para los profesionales que asesoren a las comunidades en la aprobación o modificación de los estatutos, siempre que el cambio se formalice finalmente. El consistorio mantiene su decisión de no prorrogar más allá de 2028 las licencias de los más de 10.000 pisos turísticos que hay en la ciudad.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "El Confidencial",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Rescatado en helicóptero un escalador herido en una pierna en Vegarada (Aller)",
+   "enlace": "https://www.elconfidencial.com/espana/2026-12-26/rescate-escalador-herido-vegarada-1tna-1tps_4494297/",
+   "publicada": "2026-12-26T16:02+00:00",
+   "vista": "2026-12-26T16:39+00:00",
+   "resumen": "El afectado, que iba solo, sufrió una lesión en el tobillo al desprenderse el dispositivo durante una ruta y fue llevado al HUCA por los equipos de emergencias",
+   "texto": "Rescatado en helicóptero un escalador herido en una pierna en Vegarada (Aller)\nEl afectado, que iba solo, sufrió una lesión en el tobillo al desprenderse el dispositivo durante una ruta y fue llevado al HUCA por los equipos de emergencias\nEl helicóptero de Bomberos de Asturias ha evacuado este sábado a un escalador de 36 años que sufrió una lesión en una pierna mientras realizaba una ruta por Vegarada, en Aller, después de perder un crampón.\nEl equipo de rescate del Servicio de Emergencias del Principado de Asturias (SEPA) llevó al herido al Hospital Universitario Central de Asturias (HUCA). La lesión se produjo en el tobillo izquierdo, al desprenderse el crampón que llevaba en ese pie.\nDe acuerdo con la información del 112 consultada por Europa Press, el propio escalador contactó con los servicios de emergencias sobre las 13.30 horas. Se encontraba solo y no pudo continuar la ruta porque el crampón izquierdo se le había atascado. El helicóptero llegó al HUCA a las 14.33 horas, mientras que el equipo de rescate regresó a la base a las 14.49 horas.\nEl helicóptero de Bomberos de Asturias ha evacuado este sábado a un escalador de 36 años que sufrió una lesión en una pierna mientras realizaba una ruta por Vegarada, en Aller, después de perder un crampón.\n- Detenido un hombre en Sevilla casi dos meses después de apuñalar a otro en el corazón Europa Press\n- Detenidas 19 personas por pertenecer a una organización criminal que cultivaba marihuana en Toledo Europa Press\n- Detenido un hombre de 38 años por apuñalar a tres ancianos en el Parque Etxebarria de Bilbao Europa Press",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "The Objective",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Un choque entre dos coches en Madrid acaba con un anciano herido en una parada de bus",
+   "enlace": "https://theobjective.com/sociedad/suceso/2026-12-26/choque-coches-madrid-anciano-herido/",
+   "publicada": "2026-12-26T16:26+00:00",
+   "vista": "2026-12-26T16:39+00:00",
+   "resumen": "El choque entre dos coches en la avenida de Pío XII –en el distrito madrileño de Chamartín– ha provocado que uno de los vehículos pierda el […]",
+   "texto": "Un choque entre dos coches en Madrid acaba con un anciano herido en una parada de bus\nEl hombre, de 84 años, sufre fractura abierta en ambas piernas y ha sido trasladado potencialmente grave\nEl choque entre dos coches en la avenida de Pío XII –en el distrito madrileño de Chamartín– ha provocado que uno de los vehículos pierda el control y atropelle a un anciano que esperaba en una parada de autobús, según ha informado Emergencias Madrid y recoge Europa Press.\nEl herido sufre una fractura abierta de ambas piernas y ha sido trasladado potencialmente grave al Hospital de la Paz; el suceso se ha producido este sábado a la altura del número 48 de la avenida de Pío XII.\nTras la colisión entre dos turismos, uno de ellos ha salido despedido sin control y ha acabado arrollando a un hombre de 84 años que aguardaba en la marquesina, donde los sanitarios de Samur-PC lo han estabilizado antes de evacuarlo potencialmente grave a La Paz. Los primeros en llegar han sido agentes de la Policía Nacional de una comisaría cercana, mientras la unidad judicial de Tráfico de la Policía Municipal de Madrid investiga las circunstancias del accidente.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "The Objective",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Zelenski acusa a Putin de socavar los esfuerzos de EEUU para alcanzar la paz",
+   "enlace": "https://theobjective.com/internacional/2026-12-26/zelenski-acusa-putin-socavar-esfuerzos-eeuu-paz/",
+   "publicada": "2026-12-26T15:50+00:00",
+   "vista": "2026-12-26T16:39+00:00",
+   "resumen": "El presidente de Ucrania, Volodímir Zelenski, acusó este sábado a su homólogo ruso, Vladímir Putin, de buscar desacreditar los esfuerzos diplomáticos iniciados por Estados Unidos para […]",
+   "texto": "El presidente de Ucrania , Volodímir Zelenski , acusó este sábado a su homólogo ruso, Vladímir Putin , de buscar desacreditar los esfuerzos diplomáticos iniciados por Estados Unidos para lograr la paz y acusó al inquilino del Kremlin de dificultar la vida de los ucranianos incluso durante la tregua navideña . « Putin hace deliberadamente todo lo posible para desacreditar los esfuerzos diplomáticos de la parte estadounidense y dificultar enormemente la vida de los habitantes de nuestras ciudades y comunidades, incluso durante el alto el fuego acordado », dijo Zelenski en Telegram , tras reunirse con las autoridades de Ucrania después de los últimos ataques rusos . «El alto el fuego debe suponer un alivio real para la población. La táctica rusa de socavar la tregua y la diplomacia debe recibir una respuesta justa y contundente », agregó Zelenski en alusión a la tregua de 48 horas acordada entre Ucrania y Moscú bajo mediación de Estados Unidos . Putin asegura que Rusia no ha recibido ninguna petición para ampliar la tregua navideña THE OBJECTIVE Durante la tregua, según acusaciones del Estado Mayor de las Fuerzas Armadas de Ucrania , Rusia incumplió su compromiso 7.383 veces con ataques de diversa índole que dejaron un civil muerto y doce heridos , además de bajas entre militares ucranianos . En su mensaje en Telegram , Zelenski denunció que, tras acabar el alto el fuego para los días 24 y 25 de diciembre , Rusia empleó misiles balísticos y decenas de drones contra Ucrania . «Los rusos han empleado once misiles balísticos y decenas de drones de propulsión a reacción », agregó Zelenski , en un mensaje en el que lamentó las víctimas mortales de los últimos bombardeos, que dejaron desde la madrugada de este sábado al menos cuatro muertos y una veintena de heridos . Putin accede a una tregua navideña y a un canje de prisioneros con Ucrania, según Trump THE OBJECTIVE El jefe de Estado ucraniano , además de mostrar su pésame a los familiares y allegados de las víctimas, denunció que las tropas de Moscú atacaron «el sector energético , el suministro de agua y las instalaciones logísticas ». «También se emplearon misiles balísticos de fabricación norcoreana contra el sector energético », precisó. «Han resultado dañadas centrales eléctricas , la red de transmisión de electricidad y una de las estaciones de bombeo que abastecen de agua a Kiev . Al menos 3.000 edificios de viviendas de Kiev están sin calefacción como consecuencia de este ataque y de los anteriores», abundó. Además, Zelenski afirmó que informará a los socios internacionales de Kiev sobre las consecuencias de los últimos ataques . «Confiamos en que la parte estadounidense actúe más decididamente para proteger los esfuerzos diplomáticos e impedir una escalada », concluyó el mandatario ucraniano .",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Balanço do ano. PRR cumpriu meta no património embora obras continuem em vários museus e monumentos",
+   "enlace": "https://cnnportugal.iol.pt/prr-patrimonio-cultural/meta-europeia-prr/balanco-do-ano-prr-cumpriu-meta-no-patrimonio-embora-obras-continuem-em-varios-museus-e-monumentos/20261226/6b21886f0cf294b9345ee036",
+   "publicada": "2026-12-26T16:00+00:00",
+   "vista": "2026-12-26T16:39+00:00",
+   "resumen": "Portugal cumpriu a meta europeia do Plano de Recupera&#xe7;&#xe3;o e Resili&#xea;ncia (PRR) para o patrim&#xf3;nio cultural p&#xfa;blico, com empreitadas validadas em 83 equipamentos e sete reaberturas registadas este ano, mas h&#xe1; museus e monumentos que ainda continuam em obras",
+   "texto": "Portugal cumpriu a meta europeia do Plano de Recuperação e Resiliência (PRR) para o património cultural público, com empreitadas validadas em 83 equipamentos e sete reaberturas registadas este ano, mas há museus e monumentos que ainda continuam em obras\n2026 foi marcado pelo esforço para cumprir o prazo europeu de 31 de agosto, com cerca de 180 empreitadas e dez aquisições de bens e serviços de grande envergadura distribuídas por museus, monumentos, palácios, teatros e o Arquivo Nacional do Som, num processo sob liderança do instituto público Património Cultural.\nEm agosto, a poucos dias do fim do prazo, João Soalheiro garantiu, em entrevista à agência Lusa, que estava em execução 99% do financiamento contratualizado, no valor de 243.220.517,94 euros, e que a meta europeia do PRR seria cumprida.\n\"Para mim, é uma máxima: nós vamos executar rigorosamente os 243.220.517,94 euros ao cêntimo\", afirmou, ressalvando que a conclusão das intervenções necessárias para cumprir a meta não significava que todas as obras estivessem integralmente terminadas ou que os equipamentos pudessem reabrir de imediato.\nO investimento envolveu 195,1 milhões de euros para a requalificação e conservação de museus, monumentos e palácios públicos e construção do Arquivo Nacional do Som, 46,3 milhões para os teatros nacionais e 1,76 milhões para o programa Saber Fazer, numa operação que o responsável classificou como a maior de reabilitação e conservação do património cultural realizada em Portugal num período tão curto.\nEntre os equipamentos que voltaram a receber público este ano estão a Biblioteca do Palácio Nacional de Mafra, a Torre de Belém, o Teatro Nacional D. Maria II, em Lisboa, o Museu da Terra de Miranda, em Miranda do Douro, e o Mosteiro de São Bento da Vitória, no Porto.\nA estes juntaram-se a reabertura do Museu Nacional de Arte Antiga (MNAA), em Lisboa, após uma intervenção de 8,5 milhões de euros, e a abertura faseada do Museu Nacional Machado de Castro, em Coimbra, que encerrou em fevereiro e começou a receber visitantes em novembro, com a expectativa de reabrir integralmente até ao final do primeiro trimestre de 2027.\nNo MNAA, a intervenção, que decorreu durante um ano, permitiu renovar espaços expositivos e recuperar a Capela das Albertas, com um novo percurso pelas artes decorativas, embora várias áreas permaneçam encerradas, estando a reorganização da pintura europeia prevista para o segundo semestre de 2027 e a área das grandes exposições temporárias para o final desse ano.\nO Museu Nacional do Teatro e da Dança, em Lisboa, tem reabertura oficial anunciada para hoje, depois de obras no edifício e jardim, num investimento de 2,77 milhões de euros, enquanto o Arquivo Nacional do Som, em Mafra, deveria estar pronto a inaugurar até ao final do ano, após a conclusão da estrutura e dos acabamentos, segundo o presidente do Património Cultural.\nEm agosto, João Soalheiro admitiu que alguns equipamentos não poderiam funcionar de imediato por exigirem novas fases de intervenção, como o Museu Nacional de Arqueologia (MNA), o primeiro a encerrar, em abril de 2022, e o Teatro Nacional de São Carlos, fechado desde o verão de 2024.\nO MNA recebeu cerca de 20 milhões de euros do PRR para a primeira fase de reabilitação estrutural, estando prevista a continuação dos trabalhos na ala que ocupa no Mosteiro dos Jerónimos, com um reforço de 27 milhões de euros anunciado pelo Governo, incluindo museografia e acabamentos, e reabertura estimada para 2030.\nJá o Teatro Nacional de São Carlos, que recebeu cerca de 27 milhões de euros do PRR, terá a sala de espetáculos pronta, mas não poderá retomar de imediato uma programação regular devido à intervenção nos edifícios contíguos, tendo o Governo aprovado mais 17,5 milhões de euros para a terceira fase de obras e apontado a reabertura para 2028.\n\"Cada um dos equipamentos irá reabrir quando puder\", indicou Soalheiro, explicando que os trabalhos de acabamentos e preparação continuariam após o cumprimento da meta europeia, embora as intervenções financiadas pelo PRR devessem ficar concluídas até ao final do ano.\nO Museu Rainha D. Leonor, em Beja, permanece encerrado desde 2023, e o Museu Nacional de Lamego, encerrado desde maio de 2025, continua em obras de reabilitação de coberturas, caixilharias, climatização, acessibilidade e museografia, tal como o Museu Nacional do Azulejo, em Lisboa, encerrado desde novembro de 2025, com trabalhos nas fachadas, torres, claustro, coro alto e revestimentos azulejares.\nTambém o Museu Nacional do Traje, encerrado desde junho de 2024, ficou sem a obra de reabilitação prevista no PRR, com um valor previsto de 7,4 milhões de euros, por não ter sido possível concluir em tempo útil o projeto de execução. No início de dezembro, o Governo anunciou que será instalado no Palácio Foz, em Lisboa.\nApesar dos constrangimentos de prazos, custos e capacidade do mercado de obras públicas, João Soalheiro destacava, em agosto, a mobilização das equipas e das entidades envolvidas, lembrando que o programa abrangeu intervenções em todo o território, incluindo Açores e Madeira, e exigiu reajustes de financiamento entre equipamentos para assegurar a execução dentro do calendário europeu.\n\"Não preciso de ter tudo pronto, mas o necessário para cumprir a meta\", afirmou em agosto, distinguindo o cumprimento dos objetivos do PRR da conclusão integral das obras, num processo que continuará a exigir investimento, acompanhamento e preparação das reaberturas que se preveem para 2027.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Finlândia alerta para comportamento \"agressivo\" do Kremlin e não descarta \"qualquer cenário\" após incidente com míssil russo",
+   "enlace": "https://cnnportugal.iol.pt/missil-russo/finlandia/finlandia-alerta-para-comportamento-agressivo-do-kremlin-e-nao-descarta-qualquer-cenario-apos-incidente-com-missil-russo/20261226/6b2fdf680cf29f111c0f827f",
+   "publicada": "2026-12-26T15:38+00:00",
+   "vista": "2026-12-26T16:39+00:00",
+   "resumen": "H&#xe4;kk&#xe4;nen garante, no entanto, que h&#xe1; &quot;um par de fatores que ainda n&#xe3;o foram divulgados&quot; que apontam para que a entrada do proj&#xe9;til no espa&#xe7;o a&#xe9;reo finland&#xea;s se tenha devido a &quot;um ato involunt&#xe1;rio&quot;",
+   "texto": "Häkkänen garante, no entanto, que há \"um par de fatores que ainda não foram divulgados\" que apontam para que a entrada do projétil no espaço aéreo finlandês se tenha devido a \"um ato involuntário\"\nO ministro da Defesa da Finlândia, Antti Häkkänen, afirmou este sábado que não se pode descartar nenhum cenário relativamente ao incidente com o míssil russo que foi abatido na quarta-feira após ter entrado no espaço aéreo do país do nordeste europeu.\nEm declarações à agência finlandesa STT, Häkkänen afirmou que, de uma forma geral, o comportamento da Rússia é \"agressivo\" e que \"isso faz com que não se possa descartar nenhum cenário\".\nSegundo o ministro da Defesa finlandês, há \"um par de fatores que ainda não foram divulgados\" que apontam para que a entrada do projétil no espaço aéreo finlandês se tenha devido a \"um ato involuntário\".\nEntre esses fatores está, segundo Häkkänen, \"o aviso da torre de controlo de São Petersburgo\" recebido por Helsínquia.\nNa quarta-feira, um avião da Força Aérea finlandesa abateu um míssil de cruzeiro sobre o lago Pyhäjärvi, no centro do país nórdico.\nA arma russa abatida era um míssil de cruzeiro Kh-101, semelhante aos que a Rússia costuma utilizar contra a Ucrânia.\nInicialmente, a violação do espaço aéreo de quarta-feira tinha sido atribuída a um drone.\nNa sexta-feira, o presidente finlandês, Alexander Stubb, afirmou numa conferência de imprensa que não há motivos para pensar que se tenha tratado de um ataque deliberado da Rússia contra a Finlândia, mas alertou que \"o risco de uma escalada não intencional\" é real e apelou à Europa para que atue de forma unida.\nNa sequência desse incidente, Stubb manteve contactos com países aliados, nomeadamente com o presidente norte-americano, Donald Trump, bem como com o secretário-geral da NATO, Mark Rutte, e os principais responsáveis da União Europeia (UE).\nEste sábado, o Ministério dos Negócios Estrangeiros finlandês convocou o embaixador da Rússia em Helsínquia, Pavel Maratovich Kuznetsov, para prestar esclarecimentos sobre a mais recente violação do espaço aéreo do país nórdico por um avião militar russo no golfo da Finlândia.\nNa sexta-feira, dia de Natal, Kuznetsov já tinha sido convocado para prestar esclarecimentos sobre a incursão do míssil.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Míssil russo na Finlândia: \"O alvo em si é legítimo\" do ponto de vista do Direito Internacional",
+   "enlace": "https://cnnportugal.iol.pt/videos/missil-russo-na-finlandia-o-alvo-em-si-e-legitimo-do-ponto-de-vista-do-direito-internacional/6b2fdb2a0cf29f111c0f827c",
+   "publicada": "2026-12-26T15:19+00:00",
+   "vista": "2026-12-26T16:39+00:00",
+   "resumen": "&lt;p&gt;Isabel Tavares explica a diferen&#xe7;a entre a legitimidade de um alvo militar e a viola&#xe7;&#xe3;o do territ&#xf3;rio de um pa&#xed;s que fornece armamento &#xe0; Ucr&#xe2;nia. A especialista em Direito Internacional lembra que &quot;nem tudo o que o direito permite &#xe9; politicamente aceit&#xe1;vel&quot;&lt;/p&gt;",
+   "texto": "Míssil russo na Finlândia: \"O alvo em si é legítimo\" do ponto de vista do Direito Internacional\n\t                Há 1h e 18min\n\t            \nIsabel Tavares explica a diferença entre a legitimidade de um alvo militar e a violação do território de um país que fornece armamento à Ucrânia. A especialista em Direito Internacional lembra que \"nem tudo o que o direito permite é politicamente aceitável\"",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Árvore de Natal em São Petersburgo ilumina-se com as cores da Ucrânia",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3105185/arvore-de-natal-em-sao-petersburgo-ilumina-se-com-as-cores-da-ucrania#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-26T16:17+00:00",
+   "vista": "2026-12-26T16:39+00:00",
+   "resumen": "",
+   "texto": "Uma árvore de Natal em São Petersburgo, na Rússia, iluminou-se com as cores da Ucrânia, não tendo ainda as entidades municipais feito qualquer declaração em relação ao assunto. As imagens estão a circular nas redes sociais, com comentários a demonstrar apoio a Kyiv. Alguns utilizadores escrevem ainda que os responsáveis deverão ser detidos. A árvore em questão foi colocada na ilha de Vassiliev, que fica no rio Neva, o rio que passa em São Petersburgo. A árvore fazia parte de uma instalação que representava o número de regiões sobre as quais a Rússia considera ter controlo (número no qual estão incluídos territórios ucranianos, disputados nos últimos anos, como Donetsk ou Lugansk). Um dos objetivos da instalação na qual está incluída a árvore, com milhares de LED's era, inicialmente, mostrar que a Rússia estava unida. Ainda este sábado a Ucrânia deu conta de novos ataques com drones e mísseis da Rússia, que fizeram pelo menos quatro mortos e cerca de 20 feridos, após a trégua de Natal. Zelensky já tinha acusado o homólogo russo, Vladimir Putin, de tentar descredibilizar os esforços diplomáticos dos Estados Unidos para alcançar a paz, após o regime de Kyiv denunciar 7.383 violações do cessar-fogo de Natal por parte da Rússia. O presidente da Ucrânia alertou ainda que a Rússia se prepara para fazer novos ataques \"massivos\" até ao final do ano, apelando a uma \"desescalada\" e a que se priviligie a diplomacia. Veja as imagens na galeria acima. Leia Também: Zelensky alerta para ataque russo de grande escala até ao fim do ano",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Cuba \"defender-se-á militarmente até o fim\" contra os EUA",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3105184/cuba-defender-se-a-militarmente-ate-o-fim-contra-os-eua#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-26T16:07+00:00",
+   "vista": "2026-12-26T16:39+00:00",
+   "resumen": "",
+   "texto": "Caso haja uma intervenção militar dos EUA em Cuba, a ilha \"defender-se-á militarmente até o fim\", afirmou, este sábado, a embaixadora cubana em França, Yurielkys Sarduy-Martinez. As afirmações acontecem depois de Donald Trump ter afirmado que irá ponderar nas \"próximas semanas\" sobre a necessidade de uma intervenção militar em Cuba, num contexto de crescente tensão entre Washington e Havana. \"Não sabemos, mas nas próximas semanas vamos determinar isso\", afirmou o presidente dos EUA. Já hoje a embaixadora do país da América do Sul disse que tal decisão \"seria um crime contra a humanidade, uma violação do direito internacional, contra as cartas das Nações Unidas\" e é preciso que todos se oponham \"a tal agressão\". \"A prioridade é a negociação, porque [uma intervenção militar americana] seria um crime contra toda a população\", acrescentou em declarações à BFMTV. Nas últimas semanas, Donald Trump e vários responsáveis da administração republicana norte-americana têm intensificado a retórica sobre uma eventual intervenção militar em Cuba. Na quarta-feira, porém, numa entrevista ao jornal The Wall Street Journal, o presidente norte-americano desvalorizou essa possibilidade, salientando que os Estados Unidos têm menos interesses económicos em Cuba do que na Venezuela, país onde as forças militares atuaram a 3 de janeiro de 2026, capturando, inclusive, o então presidente da Venezuela, Nicolás Maduro. \"Cuba não tem petróleo. Tem uma costa lindíssima, mas a costa geralmente não é tão valiosa como o petróleo. É bonita, mas não é a mesma coisa\", afirmou Trump. No encerramento da cimeira do bloco das maiores economias mundiais G20, na semana passada, em Miami, Donald Trump tinha assegurado que algo de \"muito espetacular e positivo\" aconteceria em Cuba nos próximos dois anos, ou eventualmente mais cedo. Em resposta, o presidente cubano, Miguel Díaz-Canel, prometeu o \"inferno na Terra\" para qualquer eventual agressor, segundo a agência France-Presse (AFP). \"Não existe qualquer motivo militar, de segurança ou de qualquer outra natureza que justifique uma agressão militar norte-americana contra Cuba\", afirmou Miguel Díaz-Canel, considerando que uma intervenção constituiria um \"crime contra a humanidade\". As forças armadas norte-americanas anunciaram na terça-feira a realização de exercícios militares nas proximidades da base naval de Guantánamo, em Cuba. Os rumores sobre uma eventual intervenção militar intensificaram-se com a aproximação de 3 de janeiro, data em que a oposição democrata assumirá o controlo do Congresso norte-americano, podendo tentar limitar a margem de atuação militar da administração de Donald Trump. Desde a captura do líder venezuelano, Nicolás Maduro, no início do ano, Washington tem intensificado a pressão sobre Havana, aliada de Caracas, impondo um quase total bloqueio petrolífero e reforçando as sanções contra dirigentes e instituições cubanas. Segundo o jornal The New York Times, Washington terá proposto a vários dirigentes cubanos que se exilassem na Turquia, uma proposta que terá sido rejeitada. O secretário-geral das Nações Unidas, António Guterres, manifestou na quarta-feira a sua \"profunda preocupação com a retórica cada vez mais violenta\" em torno de Cuba. Por sua vez, o ministro dos Negócios Estrangeiros cubano, Bruno Rodríguez, acusou hoje os meios de comunicação social norte-americanos de \"cumplicidade\" com Washington na \"construção de uma sensação de agressão iminente\" contra a ilha. Leia Também: Díaz-Canel pede plano para tornar Cuba \"um inferno\" caso seja atacada",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "As 10 dicas de Sandra Silva para quem quer visitar a Disneyland Paris",
+   "enlace": "https://www.noticiasaominuto.com/fama/3101228/as-10-dicas-de-sandra-silva-para-quem-quer-visitar-a-disneyland-paris#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-26T16:00+00:00",
+   "vista": "2026-12-26T16:39+00:00",
+   "resumen": "",
+   "texto": "Está a pensar visitar a Disneyland Paris em breve e precisa de sugestões? Sandra Silva tem 10 dicas que podem ser-lhe úteis. A atriz e criadora de conteúdo digital esteve recentemente no parque de diversões francês com o filho, Vasco, de quatro anos, o atual namorado e o enteado. Foi, aliás, durante esta viagem que Sandra Silva mostrou pela primeira vez o rosto do companheiro. Dicas para visitar a Disneyland \"Compra os bilhetes com antecedência e descarrega a app, vais usar muuuito; Se fores só à Disney, fica nos hotéis mais perto ou utiliza os transportes, mas conta com o tempo que vais demorar nas viagens!; Compra o premier acess: tempo é dinheiro e vais poupar muito tempo em filas, mesmo! Reserva os restaurantes com pelo menos 2 meses de antecedência. ou fica em cima da app. Nós conseguimos 15 min antes o do ratatouille. Opta por roupa confortável e se for no inverno opta por roupa térmica! Com criancas pequenas, pelo menos vão 3 dias, nós só fomos 2 e achámos pouco! Leva comida (snacks, água, sandes, fruta) pelo menos para uma refeição e lanches. comer lá é caro! Poupa dinheiro e leva espaço na mala porque vais querer comprar tudo Vê as filas na app e vais gerindo o tempo consoante isso, organiza prioridades! Os espetáculos em ambos os parques são imperdíveis! Apesar de tudo isto, vale tuuuudo! não deixes de ir, eu só quero voltar!\" Sandra Silva revela rosto do novo namorado em viagem de família à Disney Sandra Silva partilhou pela primeira vez o rosto do seu novo namorado durante uma viagem de família à Disneyland Paris. A atriz e criadora de conteúdo digital assumiu a relação em outubro deste ano, seis meses depois de revelar estar separada do agora ex-marido. Notícias ao Minuto | 09:52 - 07/12/2026",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Hezbollah interrompe trégua de Natal e bloqueia o aeroporto de Beirute",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3105182/medio-oriente-hezbollah-interrompe-tregua-de-natal-e-bloqueia-o-aeroporto-de-beirute#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-26T15:48+00:00",
+   "vista": "2026-12-26T16:39+00:00",
+   "resumen": "",
+   "texto": "O grupo xiita Hezbollah, pró-Irão, bloqueou hoje as vias de acesso ao aeroporto de Beirute, no Líbano, retomando a mobilização contra o governo libanês após uma breve trégua para o Natal. Segundo descreve a agência de notícias internacional AFP, o cenário inclui pneus em chamas, ruas cobertas de destroços e viajantes a pé. Desde o início dos protestos, no início de dezembro, os apoiantes do movimento pró-Irão têm interrompido repetidamente as principais vias da capital, principalmente as que levam ao aeroporto internacional. As manifestações foram desencadeadas pela decisão das autoridades de remeter o caso da apreensão de meia tonelada de explosivos do Hezbollah para o mais alto tribunal penal excecional do Líbano. O movimento alega que esta carga se destinava à sua luta contra Israel, cujas forças ainda ocupam parte do sul do Líbano. Após alguns confrontos menores durante a noite de sexta-feira para sábado perto da sede do governo, os apoiantes do movimento xiita bloquearam todas as vias de acesso ao aeroporto ao meio-dia, segundo um comunicado dos organizadores do protesto. Dezenas de manifestantes, alguns a agitar as bandeiras do Hezbollah, reuniram-se perto do local onde estavam a ser queimados pneus, observou um fotógrafo da AFP. Durante este período de pico de viagens, com a diáspora libanesa a regressar em grande número para as festas de fim de ano, os viajantes foram obrigados a continuar a pé, arrastando as malas no meio do caos. Em Khalde, a sul de Beirute, as forças de segurança intervieram para restabelecer a calma após intensos tiroteios quando apoiantes do Hezbollah tentaram bloquear uma estrada, segundo a Agência Nacional de Notícias (NNA). Na quarta-feira, os apoiantes do Hezbollah realizaram os seus maiores bloqueios de estradas desde o início das suas ações, a 1 de dezembro, antes de declararem uma trégua de Natal. Na sexta-feira, o presidente libanês, Joseph Aoun, apelou ao movimento armado para \"dar prioridade à razão em vez da lógica da força\". \"O que está a acontecer nas ruas é inaceitável\", disse o governante. Leia Também: Irão ameaça paralisar produção regional de petróleo e gás se for atacado",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "IPMA prolonga aviso amarelo de chuva em São Miguel e Santa Maria",
+   "enlace": "https://www.noticiasaominuto.com/pais/3105177/mau-tempo-ipma-prolonga-aviso-amarelo-de-chuva-em-sao-miguel-e-santa-maria#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-26T15:46+00:00",
+   "vista": "2026-12-26T16:39+00:00",
+   "resumen": "",
+   "texto": "O Instituto Português do Mar e da Atmosfera (IPMA) prolongou, até ao final da noite de hoje, o aviso amarelo para as ilhas do grupo Oriental (São Miguel e Santa Maria), dos Açores, devido a \"precipitação pontualmente forte\". As ilhas de São Miguel e Santa Maria estavam com aviso amarelo, de \"precipitação por vezes forte\", até às 14:00 locais de hoje (15:00 em Lisboa), que é prolongado até às 23:00 locais deste sábado (00:00 em Lisboa), tendo em conta as previsões de \"precipitação pontualmente forte\". O aviso amarelo é emitido pelo IPMA sempre que existe uma situação de risco para determinadas atividades dependentes da situação meteorológica. Devido ao mau tempo a Proteção Civil dos Açores já registou um total de nove ocorrências, oito das quais na ilha de São Miguel e uma na ilha do Faial, sobretudo pequenas derrocadas e inundações em vias, sem causar feridos. Segundo acrescentou à agência Lusa a fonte do Serviço Regional de Proteção Civil e Bombeiros dos Açores, a ocorrência na ilha do Faial esteve relacionada com a queda de uma chapa de proteção de uma habitação devoluta. De acordo com a Proteção Civil dos Açores, todas estas situações não provocaram danos graves nem feridos. Leia Também: IPMA prolonga aviso laranja de chuva forte em São Miguel e Santa Maria",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Zelensky alerta para ataque russo de grande escala até ao fim do ano",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3105181/zelensky-alerta-para-ataque-russo-de-grande-escala-ate-ao-fim-do-ano#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-26T15:42+00:00",
+   "vista": "2026-12-26T16:39+00:00",
+   "resumen": "",
+   "texto": "O Presidente da Ucrânia, Volodymyr Zelensky, alertou hoje que a Rússia se prepara para fazer novos ataques \"massivos\" até ao final do ano, apelando a uma \"desescalada\" e a que se priviligie a diplomacia. \"Um ataque de grande amplitude poderá acontecer alguns dias antes do ano novo\", disse Zelensky, na sua mensagem diária publicada através das redes sociais, citada pela agência France-Presse (AFP). O líder ucraniano disse que é necessária \"uma grande desescalada e, pelo menos, um pouco de respeito por parte da Rússia pelos resultados provisórios da diplomacia\". \"O chefe dos serviços secretos de Defesa da Ucrânia informou que a Rússia está a preparar outro ataque em grande escala. Os russos estão a armazenar mísseis para os últimos dias deste ano\", disse Zelensky no seu canal de Telegram, citado pela agência EFE. O Presidente ucraniano assinalou que as informações são coerentes com as ações das forças de Moscovo face à trégua de Natal acordada entre a Ucrânia e a Rússia com a mediação dos Estados Unidos, um cessar-fogo que prevê também a suspensão das hostilidades nos dias 31 de dezembro e 01 de janeiro. \"Os ataques russos ocorreram tanto antes como imediatamente depois da 'pausa'\", lembrou Zelensky ao referir-se à trégua de 48 horas da véspera e o dia de Natal, e aos ataques da passada quarta-feira e de hoje. Segundo Zelensky, \"esta é uma tática específica da Rússia para garantir que a população não sente alívio e que as perdas de energia e logística são sentidas mesmo em dias sem ataques\". Hoje, a Ucrânia deu conta de novos ataques com drones e mísseis da Rússia, que fizeram pelo menos quatro mortos e cerca de 20 feridos, após a trégua de Natal. Zelensky já tinha acusado o homólogo russo, Vladimir Putin, de tentar descredibilizar os esforços diplomáticos dos Estados Unidos para alcançar a paz, após o regime de Kyiv denunciar 7.383 violações do cessar-fogo de Natal por parte da Rússia. \"[O presidente russo] está deliberadamente a fazer tudo o que pode para desacreditar os esforços diplomáticos do lado americano e tornar a vida extremamente difícil para os habitantes das nossas cidades e comunidades, mesmo durante o cessar-fogo acordado\", disse Volodymyr Zelensky. Hoje de manhã, o Estado-Maior das Forças Armadas da Ucrânia também tinha acusado a Rússia de violar o cessar-fogo, mediado pelos Estados Unidos, 7.383 vezes, provocando a morte de um civil e mais 12 feridos. De acordo com a mesma fonte, nos dias 24 e 25 de dezembro a Rússia atacou a Ucrânia com 6.213 drones, além de ter realizado 1.041 bombardeamentos e 129 ataques aéreos. Na noite de sexta-feira, 25 de dezembro, após o fim do cessar-fogo, a Rússia lançou, segundo o Presidente ucraniano, mísseis balísticos e dezenas de drones contra a Ucrânia. Leia Também: Zelensky avisa Moscovo que responderá a violações do cessar-fogo",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "De Zerbi. “O meu arrependimento é não termos conseguido manter Palhinha”",
+   "enlace": "https://rr.pt/bola-branca/noticia/futebol-internacional/2026/12/26/de-zerbi-o-meu-arrependimento-e-nao-termos-conseguido-manter-palhinha/498943/?utm_medium=rss",
+   "publicada": "2026-12-26T16:19+00:00",
+   "vista": "2026-12-26T16:39+00:00",
+   "resumen": "De recordar que o internacional português marcou o golo decisivo para a permanência do Tottenham na Premier League.",
+   "texto": "Inglaterra\nDe Zerbi. “O meu arrependimento é não termos conseguido manter Palhinha”\n26 dez, 2026 - 16:19\nDe recordar que o internacional português marcou o golo decisivo para a permanência do Tottenham na Premier League.\nO treinador Roberto de Zerbi confessa um arrependimento: não ter conseguido segurar João Palhinha no clube.\n\"O meu arrependimento, no Tottenham, é não termos conseguido manter Palhinha connosco. Porque Palhinha é outro tipo de topo, outro jogador de topo, mas não conseguimos ficar com ele, naquele momento, por aspetos financeiros, e não, certamente, por decisões futebolísticas ou outras coisas\", confessa Roberto de Zerbi.\nO técnico explica-se: \"Precisávamos de jogadores diferentes e de mudar parte do plantel, mas, assim como não consigo esquecer o [Conor] Gallagher, não consigo esquecer o Palhinha. Foi um exemplo\".\nAo serviço do conjunto londrino, Palhinha marcou sete golos (incluindo o tento decisivo que garantiu a permanência) e fez duas assistências em 45 partidas.\nO Benfica acabou por contratar Palhinha por cerca de 14 milhões de euros ao Bayern Munique depois de o Sporting ter sido o primeiro clube a demonstrar interesse.\n- Bola Branca 12h44\n- 24 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Ataque com drones faz pelo menos 7 mortos e 60 feridas em escola do Iémen",
+   "enlace": "https://rr.pt/noticia/mundo/2026/12/26/ataque-com-drones-faz-pelo-menos-7-mortos-e-60-feridas-em-escola-do-iemen/498942/?utm_medium=rss",
+   "publicada": "2026-12-26T16:16+00:00",
+   "vista": "2026-12-26T16:39+00:00",
+   "resumen": "Alvo foi uma escola na cidade de Taiz, na região central do Iémen.",
+   "texto": "Médio oriente\nAtaque com drones faz pelo menos 7 mortos e 60 feridas em escola do Iémen\n26 dez, 2026 - 16:16 • Reuters\nAlvo foi uma escola na cidade de Taiz, na região central do Iémen.\nPelo menos 7 pessoas morreram e 60 ficaram feridas, este sábado, na sequencia de um ataque com drones dos rebeldes houthis no Iémen.\nO alvo foi uma escola na cidade de Taiz, na região central do Iémen.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\nO ataque ocorreu num contexto de intensificação dos combates entre os houthis do Iémen, alinhados com o Irão, e as forças governamentais apoiadas pela Arábia Saudita.\nSegundo a Reuters, as vítimas seriam refugiados que se abrigavam no edifício.\n- Noticiário das 16h\n- 26 dez, 2026\nComentários",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "IPMA prolonga aviso amarelo de chuva em São Miguel e Santa Maria",
+   "enlace": "https://rr.pt/noticia/pais/2026/12/26/ipma-prolonga-aviso-amarelo-de-chuva-em-sao-miguel-e-santa-maria/498940/?utm_medium=rss",
+   "publicada": "2026-12-26T16:10+00:00",
+   "vista": "2026-12-26T16:39+00:00",
+   "resumen": "Devido ao mau tempo a Proteção Civil dos Açores já registou um total de nove ocorrências, oito das quais na ilha de São Miguel e uma na ilha do Faial, sobretudo pequenas derrocadas e inundações em vias, sem causar feridos.",
+   "texto": "Mau tempo\nIPMA prolonga aviso amarelo de chuva em São Miguel e Santa Maria\n26 dez, 2026 - 16:10 • Lusa\nDevido ao mau tempo a Proteção Civil dos Açores já registou um total de nove ocorrências, oito das quais na ilha de São Miguel e uma na ilha do Faial, sobretudo pequenas derrocadas e inundações em vias, sem causar feridos.\nO Instituto Português do Mar e da Atmosfera (IPMA) prolongou, até ao final da noite de hoje, o aviso amarelo para as ilhas do grupo Oriental (São Miguel e Santa Maria), dos Açores, devido a \"precipitação pontualmente forte\".\nAs ilhas de São Miguel e Santa Maria estavam com aviso amarelo, de \"precipitação por vezes forte\", até às 14:00 locais de hoje (15:00 em Lisboa), que é prolongado até às 23:00 locais deste sábado (00:00 em Lisboa), tendo em conta as previsões de \"precipitação pontualmente forte\".\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\nO aviso amarelo é emitido pelo IPMA sempre que existe uma situação de risco para determinadas atividades dependentes da situação meteorológica.\nDevido ao mau tempo a Proteção Civil dos Açores já registou um total de nove ocorrências, oito das quais na ilha de São Miguel e uma na ilha do Faial, sobretudo pequenas derrocadas e inundações em vias, sem causar feridos.\nSegundo acrescentou à agência Lusa a fonte do Serviço Regional de Proteção Civil e Bombeiros dos Açores, a ocorrência na ilha do Faial esteve relacionada com a queda de uma chapa de proteção de uma habitação devoluta.\nDe acordo com a Proteção Civil dos Açores, todas estas situações não provocaram danos graves nem feridos.\n- Noticiário das 16h\n- 26 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Pelo menos oito mortos em Gaza após novo ataque israelita",
+   "enlace": "https://rr.pt/noticia/mundo/2026/12/26/pelo-menos-oito-mortos-em-gaza-apos-novo-ataque-israelita/498938/?utm_medium=rss",
+   "publicada": "2026-12-26T15:53+00:00",
+   "vista": "2026-12-26T16:39+00:00",
+   "resumen": "Desde que Gadi Eisenkot tomou posse como primeiro-ministro do país, no passado dia 10 de dezembro, os ataques israelitas a Gaza têm sido quase diários.",
+   "texto": "Médio oriente\nPelo menos oito mortos em Gaza após novo ataque israelita\n26 dez, 2026 - 15:53 • Reuters\nDesde que Gadi Eisenkot tomou posse como primeiro-ministro do país, no passado dia 10 de dezembro, os ataques israelitas a Gaza têm sido quase diários.\nOito pessoas morreram, incluindo uma criança, na sequência de novo ataque israelita a Gaza este sábado, avança a Defesa Civil de Gaza. A comunicação social palestiniana fala em pelo menos duas mortes e vários feridos.\nAs Forças de Defesa de Israel (IDF, na sigla em inglês) confirmaram os bombardeamentos. Desde que Gadi Eisenkot tomou posse como primeiro-ministro do país, no passado dia 10 de dezembro, os ataques israelitas a Gaza têm sido quase diários.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\nCitado pela Reuters, o porta-voz da Defesa Civil de Gaza diz que “houve pelo menos cinco bombardeamentos durante as primeiras horas da madrugada” deste sábado.\nSegundo as autoridades de saúde da Palestina, desde a chegada ao poder de Eisenkot, já foram assassinados mais de 57 palestinianos, incluindo sete crianças e quatro mulheres. De acordo com as IDF, desde 10 de dezembro foram mortos 20 militantes do Hamas.\nNo início desta semana, após reunir com o primeiro-ministro israelita, Donald Trump disse que apoiaria uma ação militar contra o Hamas, em Gaza, caso o grupo se recuse a desarmar.\nA mudança no governo israelita ainda não resultou em qualquer alívio das restrições à entrada de ajuda em Gaza, onde persiste a escassez de bens essenciais como medicamentos e alimentos.\nDesde o cessar-fogo de 2025, mais de 1.800 palestinianos foram mortos em ataques de Israel, diz o Ministério da Saúde de Gaza. Cinco soldados israelitas foram mortos em Gaza durante o mesmo período.\n- Noticiário das 16h\n- 26 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Reino Unido aperta cerco a casas de apostas",
+   "enlace": "https://rr.pt/bola-branca/noticia/futebol-internacional/2026/12/26/reino-unido-aperta-cerco-a-casas-de-apostas/498939/?utm_medium=rss",
+   "publicada": "2026-12-26T15:52+00:00",
+   "vista": "2026-12-26T16:39+00:00",
+   "resumen": "Novas medidas para a temporada 2027/28. Vários clubes da Premier League podem ser afetados.",
+   "texto": "Futebol\nReino Unido aperta cerco a casas de apostas\n26 dez, 2026 - 15:52\nNovas medidas para a temporada 2027/28. Vários clubes da Premier League podem ser afetados.\n- Dezasseis clubes da I Liga têm patrocínio de \"bets\". Proibição \"seria o caos\" mas situação limite pede medidas\n- “Precisava de ajuda rápido. Senão, ia matar-me\". Três histórias de quem caiu no vício das apostas online\n- Psiquiatra pede regulação do jogo online: \"Em 2025, portugueses apostaram 63 milhões de euros por dia\"\n- \"Teremos de arranjar alternativas\", diz presidente do Vitória de Guimarães\nO Governo britânico vai proibir as casas de apostas sem licença no Reino Unido de patrocinarem clubes desportivos, incluindo equipas da Premier League.\nA medida vai entrar em vigor em agosto de 2027, antes do início da época 2027/28, e sem exceções para contratos já existentes.\nA Premier League já tinha proibido os patrocínios de casas de apostas na frente das camisolas, mas a medida governamental também vai abranger os patrocínios nas mangas, a publicidade nos estádios e os direitos de nomeação.\nNa época passada, 11 clubes da Premier League tinham casas de apostas como patrocinadoras principais das camisolas. Três desceram ao Championship.\nO Everton, por exemplo, tem a Stake, que abandonou o mercado britânico em 2025, na manga, depois de ter sido patrocinador principal.\nTambém a 8Xbet, patrocinadora de clubes como Aston Villa, Chelsea e Ipswich, está fora do país, tal como a Chexx (Crystal Palace), e a Shuffle (Sunderland).\n- Bola Branca 12h44\n- 24 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "RTVC",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "La Copa del Mundo llega a Tenerife: cómo visitarla, horarios y hasta cuándo estará",
+   "enlace": "https://rtvc.es/copa-mundo-llega-tenerife-como-visitarla-horarios-hasta-cuando-estara-27-diciembre-2026/",
+   "publicada": "2026-12-26T16:05+00:00",
+   "vista": "2026-12-26T16:39+00:00",
+   "resumen": "",
+   "texto": "La exposición «Reyes del Mundo» acercará a los aficionados tinerfeños el trofeo conquistado por la Selección española en el Mundial de 2026 durante los días 27 y 28 de diciembre\nLa Copa del Mundo conquistada por la Selección española de fútbol en 2026 llega este domingo, 27 de diciembre, a Tenerife. Tras su paso por Gran Canaria, el Salón Noble del Cabildo de Tenerife, en Santa Cruz de Tenerife, acogerá durante dos jornadas la exposición itinerante «Reyes del Mundo», que permitirá a los aficionados contemplar el trofeo y revivir algunos de los momentos más destacados del campeonato.\nLa iniciativa, organizada por la Real Federación Española de Fútbol (RFEF), podrá visitarse hasta el lunes 28 de diciembre. Tenerife pondrá el broche final a una gira que arrancó en octubre y que ha recorrido distintos puntos de la geografía española.\n¿Cuándo y dónde se puede visitar la Copa del Mundo en Tenerife?\nLa exposición se instalará en el Salón Noble del Palacio Insular del Cabildo de Tenerife, situado en la plaza de España, en Santa Cruz de Tenerife, y permanecerá abierta durante dos jornadas en horario ininterrumpido.\nLos horarios de visita serán los siguientes:\n- Domingo 27 de diciembre: de 10:30 a 19:00 horas.\n- Lunes 28 de diciembre: de 09:30 a 19:00 horas.\nAntes de la apertura al público, este domingo tendrá lugar la inauguración institucional a las 09:30 horas, con la participación de representantes de las instituciones insulares, municipales, autonómicas y deportivas.\nEntre los asistentes previstos figuran la presidenta del Cabildo de Tenerife, Rosa Dávila; el alcalde de Santa Cruz de Tenerife, José Manuel Bermúdez; el presidente de la Federación Interinsular de Fútbol de Tenerife, Alejandro Morales Mansito; el viceconsejero de Actividad Física y Deportes del Gobierno de Canarias, Ángel Luis Sabroso, y la directora general de Deportes, María Rojas.\n¿Cómo se puede acceder a la exposición?\nLos aficionados que quieran visitar la Copa del Mundo deberán acceder al Palacio Insular por la entrada situada a la derecha de la puerta principal del Cabildo, junto al edificio de Correos. La organización ha establecido un sistema de acceso por estricto orden de llegada. Los visitantes tendrán que realizar un registro presencial para obtener el ticket de entrada a la exposición.\nNo será necesario inscribirse previamente por internet ni realizar reservas anticipadas. El registro se efectuará en el propio acceso, siguiendo las indicaciones del personal de la RFEF.\nLa Federación recuerda que la obtención del ticket no garantiza prioridad para entrar en la muestra.\n¿Qué se podrá ver en la exposición «Reyes del Mundo»?\nAdemás de contemplar el trofeo que otorgó a España su segunda estrella, los visitantes podrán descubrir diferentes recuerdos de la competición y conocer cómo vivieron los futbolistas la conquista del campeonato.\nLa muestra ofrece un recorrido interactivo narrado por el seleccionador nacional, Luis de la Fuente, que incluye imágenes del Mundial y objetos personales de los jugadores que integraron el combinado español.\nLa exposición permitirá recordar el camino de la Selección hasta la final frente a Argentina y los momentos que marcaron la conquista del título mundialista.\nUna Copa del Mundo con un significado especial para Tenerife\nLa llegada del trofeo tiene un significado especial para la isla por el protagonismo del futbolista tinerfeño Pedro González López, Pedri, natural de Tegueste, en la conquista del Mundial de 2026.\nDurante la presentación de la exposición, la presidenta del Cabildo de Tenerife, Rosa Dávila, recordó el multitudinario homenaje que recibió el centrocampista el pasado mes de agosto tras regresar a la isla como campeón del mundo. También destacó la participación del grancanario Yéremy Pino en el combinado nacional.\nSanta Cruz de Tenerife ya acogió la Copa del Mundo en 2010, tras la conquista del primer Mundial de la Selección española. Dieciséis años después, la capital tinerfeña volverá a recibir el trofeo, esta vez para celebrar la segunda estrella del fútbol español.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "RTVC",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Tejina reúne a leyendas del fútbol canario en una jornada solidaria",
+   "enlace": "https://rtvc.es/tejina-reune-leyendas-futbol-canario-jornada-solidaria-26-diciembre-2026/",
+   "publicada": "2026-12-26T16:31+00:00",
+   "vista": "2026-12-26T16:39+00:00",
+   "resumen": "",
+   "texto": "El tradicional partido entre los amigos de Pedro Gutiérrez y los amigos de María José Pérez destinará su recaudación a la Fundación Hospitalarias Tenerife\nEl campo de fútbol Izquierdo Rodríguez de Tejina, en La Laguna, acogió este sábado, 26 de diciembre, la XIV edición del partido benéfico entre los amigos de Pedro Gutiérrez y los amigos de María José Pérez. Una iniciativa que une deporte y solidaridad durante las fiestas navideñas.\nEn esta ocasión, la organización destinará todos los fondos recaudados a la Fundación Hospitalarias Tenerife, entidad sin ánimo de lucro que ofrece atención especializada a personas con discapacidad intelectual, diversidad funcional y daño cerebral adquirido. El precio de la entrada se ha fijado en tres euros.\nUna tradición solidaria de la Navidad\nCon catorce ediciones a sus espaldas, el encuentro se ha consolidado como una de las citas del calendario navideño de La Laguna.\n«Es un acto ya consolidado de las Navidades y cada año es más complicado, pero ha salido este año otra vez», explica el luchador Pedro Gutiérrez, uno de los impulsores de la iniciativa.\nPor su parte, María José Pérez, futbolista del CD Argual, destaca el compromiso de los participantes con esta iniciativa solidaria: «Es una causa bonita para todos los que participamos. Creo que se ve en el campo y alrededor que lo hacemos de corazón».\nLeyendas del fútbol canario por una buena causa\nEntre los participantes anunciados figuran exfutbolistas como Juan Carlos Valerón, Cristo Marrero, Pablo Paz y César Gómez, además de jugadores en activo como Jorge Sáenz, Cristo González, Iratxe Pérez y Ethyan.\nEl futbolista del CD Tenerife, David Rodríguez, también destaca la importancia de sumar apoyos a este tipo de iniciativas: «Cuantas más personas se unan, mayor va a ser la causa».\nLa cita también reúne a periodistas, artistas y representantes institucionales, como la presidenta del Cabildo de Tenerife, Rosa Dávila, quien destaca con humor su participación: «Aunque yo reconozco que soy una matada jugando al fútbol, alguna carrerita nos echamos».\nUna jornada de deporte, música y solidaridad\nEl programa de actividades incluyó una exhibición infantil de lucha canaria entre las escuelas de Valle de Guerra y Tegueste, así como las actuaciones musicales de Sislena, Ledes y Los Joroperos. El encuentro de fútbol estaba previsto para las 12:00 horas.\nUna jornada en la que la competición pasa a un segundo plano y el deporte se convierte en una herramienta para ayudar a quienes más lo necesitan.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "RTVC",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Gran Canaria, epicentro del fútbol base internacional",
+   "enlace": "https://rtvc.es/gran-canaria-epicentro-del-futbol-base-internacional-con-la-ud-las-palmas-y-el-cd-tenerife-como-protagonistas-26-diciembre-2026/",
+   "publicada": "2026-12-26T16:23+00:00",
+   "vista": "2026-12-26T16:39+00:00",
+   "resumen": "",
+   "texto": "La UD Las Palmas será la encargada de inaugurar la competición el domingo 27 de diciembre, a las 9:30 horas, frente al conjunto sevillista\nGran Canaria volverá a convertirse en el epicentro del fútbol formativo internacional durante estas Navidades. El Estadio de Gran Canaria acogerá, por segundo año consecutivo, una nueva edición del Torneo Internacional LALIGA FC FUTURES, que celebra su trigésimo aniversario con un cartel de primer nivel.\nLa competición reunirá a algunas de las mejores canteras de España, Italia, Alemania y Francia, con especial atención para los dos representantes del fútbol canario: la UD Las Palmas, como anfitriona, y el CD Tenerife, que participará como equipo invitado.\nLa UD Las Palmas y el CD Tenerife, la representación canaria\nEl conjunto amarillo, encuadrado en el grupo D, tendrá como rivales al Sevilla FC, al Real Betis y al Paris Saint-Germain. Los grancanarios serán, además, los encargados de inaugurar la competición el domingo 27 de diciembre, a las 9:30 horas, frente al conjunto sevillista.\nPor su parte, el CD Tenerife afrontará una exigente fase de grupos al quedar encuadrado en el grupo A junto al Real Madrid, el Atlético de Madrid y el Borussia Dortmund.\nEl conjunto blanquiazul rendirá también un homenaje a Jesús de Miguel, cuyo nombre lucirá en las camisetas de sus jugadores durante el torneo.\nHorarios de los equipos canarios\nUD Las Palmas\n| Fecha | Hora | Encuentro | \n|---|---|---|\n| 27 diciembre | 09:30 | Sevilla – UD Las Palmas | \n| 27 diciembre | 18:30 | Real Betis – UD Las Palmas | \n| 28 diciembre | 11:00 | UD Las Palmas – PSG | \nCD Tenerife\n| Fecha | Hora | Encuentro | \n|---|---|---|\n| 27 diciembre | 11:30 | Atlético de Madrid – CD Tenerife | \n| 27 diciembre | 19:00 | Real Madrid – CD Tenerife | \n| 28 diciembre | 10:30 | Borussia Dortmund – CD Tenerife | \nTres jornadas para conocer al campeón\nLa fase de grupos se desarrollará entre el domingo 27 y el lunes 28 de diciembre. Los cuartos de final comenzarán el lunes, a partir de las 17:30 horas, mientras que las semifinales están previstas para el martes 29, a las 11:00 y 11:45 horas.\nLa gran final se disputará ese mismo martes, a las 19:00 horas, en el Estadio de Gran Canaria.\nEl Atlético de Madrid llega a esta edición como defensor del título, después de imponerse al Villarreal en la final de 2025. Mientras tanto, la UD Las Palmas y el CD Tenerife tratarán de llevar la representación canaria lo más lejos posible en una cita que volverá a situar al archipiélago en el escaparate internacional del fútbol base.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "La Aemet adelanta cómo será el tiempo en Canarias para Nochevieja y Año Nuevo",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/aemet-tiempo-canarias-nochevieja-ano-nuevo/",
+   "publicada": "2026-12-26T16:20+00:00",
+   "vista": "2026-12-26T16:39+00:00",
+   "resumen": "La previsión de la Aemet para Canarias entre el 27 de diciembre y el 2 de enero, marcada por los alisios y las precipitaciones",
+   "texto": "Canarias despedirá 2026 y recibirá 2027 con el regreso de los alisios, la retirada de la calima y precipitaciones que ganarán intensidad durante los días de Nochevieja y Año Nuevo. Así lo recoge la última predicción especial de Navidad de la Agencia Estatal de Meteorología ( Aemet ) , elaborada este sábado, 26 de diciembre. El Archipiélago experimentará un cambio de tiempo tras varios días marcados por el polvo en suspensión y las fuertes rachas de viento. A partir de este domingo se restablecerá el régimen de alisios, que continuará durante la próxima semana y favorecerá las precipitaciones en las vertientes norte de las Islas. La calima remite en Canarias La Aemet prevé que este domingo, 27 de diciembre, remita la presencia de polvo sahariano en el Archipiélago, coincidiendo con el regreso de los vientos alisios. Durante el lunes 28 y el martes 29 se mantendrá este régimen de vientos, con probables precipitaciones débiles en el norte de las Islas. El tiempo en Canarias para Nochevieja y Año Nuevo De cara a los últimos días de 2026 y los primeros de 2027, la previsión meteorológica apunta a una continuidad de los alisios, acompañados de lluvias en las vertientes norte del Archipiélago. Según la Aemet, las precipitaciones serán más intensas durante dos jornadas especialmente señaladas: el jueves 31 de diciembre, día de Nochevieja , y el viernes 1 de enero, Año Nuevo . Por el momento, la predicción especial no concreta las cantidades de lluvia que podrían acumularse ni las franjas horarias en las que se producirán las precipitaciones. La evolución prevista para Canarias durante los próximos días es la siguiente: Domingo 27: remisión de la calima y regreso de los alisios. Lunes 28 y martes 29: probables lluvias débiles en el norte de las Islas. Miércoles 30: continuidad de los alisios y precipitaciones en las vertientes norte. Jueves 31 y viernes 1: intensificación de las precipitaciones. Sábado 2: persistencia del régimen de alisios y de las lluvias en las vertientes norte. Frentes atlánticos, nieve y heladas en la Península En el resto de España, la semana estará marcada por el paso de varios frentes, el descenso de las temperaturas y las precipitaciones en distintas zonas del país. El domingo se esperan nevadas a partir de los 1.400 metros en el extremo norte peninsular, así como un descenso acusado de las temperaturas. Tras dos jornadas de mayor estabilidad, el paso de sucesivos frentes entre el miércoles 30 de diciembre y el sábado 2 de enero dejará precipitaciones en el tercio norte peninsular, que podrían ser abundantes en el Cantábrico y el oeste de Galicia. También se esperan nevadas en zonas montañosas, heladas en numerosos puntos del interior y viento fuerte en los tercios norte y este peninsulares y en Baleares. La Aemet irá actualizando sus previsiones conforme se acerquen las principales celebraciones de fin de año.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Ryanair lanza una megaoferta de vuelos para 2027 desde 39,99 euros",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/ryanair-lanza-una-megaoferta-de-vuelos-para-2027-desde-3999-euros/",
+   "publicada": "2026-12-26T16:00+00:00",
+   "vista": "2026-12-26T16:39+00:00",
+   "resumen": "La aerolínea irlandesa activa una campaña de reservas anticipadas y recomienda diez destinos para viajar el próximo año",
+   "texto": "Ryanair ha lanzado este sábado, 26 de diciembre, una promoción de más de 20 millones de plazas para viajar en 2027, con billetes desde 39,99 euros. La aerolínea irlandesa mantendrá activa la oferta hasta el próximo lunes, 4 de enero, con el objetivo de incentivar la reserva anticipada de vuelos. La compañía , que dispone de una red de más de 235 destinos, advierte de que las tarifas promocionales podrían agotarse rápidamente y de que los precios podrían aumentar a lo largo del próximo año. La iniciativa coincide con las fiestas navideñas, un período en el que muchos viajeros comienzan a organizar sus vacaciones y escapadas para los próximos meses. Los destinos recomendados por Ryanair para 2027 Entre las propuestas de la aerolínea para viajar durante el próximo año destacan diez destinos de Europa y el norte de África: Agadir (Marruecos). Oporto (Portugal). Bari (Italia). Pula (Croacia). Bilbao (España). Sarajevo (Bosnia y Herzegovina). Bratislava (Eslovaquia). Sofía (Bulgaria). Budapest (Hungría). Tirana (Albania). La compañía también propone escapadas a ciudades como París o Venecia, así como vacaciones familiares en destinos españoles de sol y playa. Cómo conseguir los vuelos de Ryanair desde 39,99 euros Los billetes pueden adquirirse a través de la página web oficial de Ryanair o de su aplicación móvil hasta el lunes 4 de enero de 2027. La tarifa anunciada corresponde al precio de partida de la promoción, por lo que la disponibilidad y el importe de los billetes dependerán del trayecto y las fechas seleccionadas. En el caso de Canarias , el comunicado de la compañía no detalla qué conexiones desde los aeropuertos del Archipiélago están incluidas en la oferta, por lo que los viajeros deberán consultar la disponibilidad para cada ruta. La aerolínea recomienda formalizar las reservas antes de que finalice la campaña para acceder a las tarifas promocionales disponibles.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Planeta Gran Canaria abre sus puertas en el Anexo del Estadio de Gran Canaria",
+   "enlace": "https://www.canarias7.es/canarias/gran-canaria/planeta-gran-canaria-abre-puertas-anexo-estadio-20261226155428-nt.html",
+   "publicada": "2026-12-26T15:01+00:00",
+   "vista": "2026-12-26T16:39+00:00",
+   "resumen": "La feria permanecerá abierta hasta el 29 de diciembre, en horario de 10.00 a 20.30 horas",
+   "texto": "Planeta Gran Canaria abre sus puertas en el Anexo del Estadio de Gran Canaria\nLa feria permanecerá abierta hasta el 29 de diciembre, en horario de 10.00 a 20.30 horas\nLas Palmas de Gran Canaria\nPlaneta Gran Canaria ha abierto este sábado sus puertas en el Anexo del Estadio de Gran Canaria reconvertido en un enorme universo de aventuras. Hasta ... el próximo 29 de diciembre, los niños y niñas de la isla podrán disfrutar de un completo programa de actividades lúdicas y educativas, talleres y juegos para para celebrar las vacaciones navideñas.\nEl presidente del Cabildo de Gran Canaria, Antonio Morales, visitó este sábado esta «gran cita anual para las familias de esta isla» a la que la corporación sigue dando continuidad, a pesar del necesario cambio de ubicación. «Mantenemos viva la presencia de una feria en la que estamos volviendo a recuperar los datos anteriores a la pandemia», aseguró el presidente, quien recordó que el pasado año acudieron a la feria cerca de 36.000 personas.\nMorales animó a las familias a visitar el festival navideño, que cumple este año su 26ª edición con una programación que invita a niños y niñas de todas las edades a jugar con su imaginación, a estimular la creatividad y a fomentar el compañerismo y las relaciones entre pequeños y adultos; «una oportunidad para poder disfrutar en familia durante todos estos días de vacaciones y, por lo tanto, de tener, en Navidad, un lugar donde poder estar juntos y divertirse», dijo el presidente.\nLas actividades se distribuyen en cuatro planetas: en Planeta Desafío, los niños y niñas tendrán la oportunidad de ponerse a prueba y demostrar sus habilidades en las camas elásticas, la pista americana, los jumpings y súper jumpings, las atracciones hinchables y la pista de fútbol total (3x3).\nEn Planeta Diversión, los protagonistas son la creatividad y la imaginación, que tendrán su espacio en una carpa específica en la que se celebrarán talleres de slime, pintacaras, lettering o Hama. En este planeta también tienen cabida los juegos de mesa, ideales para compartir momentos en familia.\nLos planetas Recreo y Aventura reúnen actividades y juegos para todas las edades: en Planeta Aventura se encuentran los hinchables más divertidos, un rocódromo y una ludoteca gigante; mientras que Planeta Recreo reserva un espacio llamado Pequelandia para que los más pequeños desarrollen la motricidad y la creatividad. Además, podrán saltar en varios hinchables y aprender sobre movilidad en un circuito de bicicletas. En este planeta también se ubica un área de sensibilización, en la que la Fundación DISA propone su proyecto «Inclúye-t Canarias» con el que enseñan a las familias a conocer las barreras a las que se enfrentan las personas con discapacidad en su día a día y a comprender la importancia de construir una sociedad más accesible e inclusiva. Completa este planeta el espectáculo de dinamización familiar 'Las ayudantas disparatadas', en el que Carbonilla y Rosquilla mostrarán de manera divertida la importancia de cuidar el planeta.\nDada la nueva ubicación de Planeta Gran Canaria, el barrio de Siete Palmas, se recomienda acudir al recinto en transporte público, utilizando las Guaguas Municipales o de Global. Habrá también aparcamiento en el Gran Canaria Arena, para quienes deseen asistir en su propio vehículo, pero el aforo es limitado y será necesario mostrar la entrada para acceder al recinto.\nPlaneta Gran Canaria cuenta con dos puertas de entrada ubicadas en la calle Fondos de Segura (Grada Curva) y en el vial Matías Vega Guerra (a la altura de la tribuna del estadio). Solo la entrada de la calle Fondos de Segura cuenta con taquilla para adquirir las entradas, por lo que, con el fin de evitar colas, se recomienda comprarlas con antelación en la web planetagrancanaria.es.\nPara entrar al recinto es necesario adquirir una entrada por persona y día a un precio de 1,50 euros, excepto para pensionistas/jubilados, desempleados acreditados, menores de 3 años y personas con discapacidad, que podrán entrar gratuitamente al espacio.\nComo en años anteriores, Planeta Gran Canaria cuenta también con un espacio de restauración con food trucks, así como zonas de descanso en las que reponer fuerzas y aprovechar al máximo el tiempo.\nLa feria, que permanecerá abierta hasta el 29 de diciembre, en horario de 10.00 a 20.30 horas, está promovida por el Cabildo de Gran Canaria y organizado por Infecar, Feria de Gran Canaria. El evento cuenta con Cajasiete como colaborador oficial y con la Fundación DISA, El Corte Inglés y Fred.Olsen como patrocinadores.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Muere a los 86 años el último de los fundadores de las extintas FARC, Miguel Pascuas",
+   "enlace": "https://www.laprovincia.es/mundo/2026/12/26/muere-86-anos-ultimo-fundadores-137843293.html",
+   "publicada": "2026-12-26T16:35+00:00",
+   "vista": "2026-12-26T16:39+00:00",
+   "resumen": "Miguel Ángel Pascuas Cachaya, conocido como Sargento Pascuas y uno de los fundadores de las extintas Fuerzas Armadas Revolucionarias de Colombia (FARC), ha muerto a los 86 años, según informó el antiguo jefe de esa guerrilla Rodrigo Londoño, alias Timochenko.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Un anciano de 84 años sufre fracturas en ambas piernas tras un atropello cuando esperaba en una parada de autobús en Madrid",
+   "enlace": "https://www.laprovincia.es/sucesos/2026/12/26/anciano-84-anos-sufre-fracturas-137843177.html",
+   "publicada": "2026-12-26T16:24+00:00",
+   "vista": "2026-12-26T16:39+00:00",
+   "resumen": "Un hombre de 84 años ha resultado herido potencialmente grave este sábado tras ser atropellado en una parada de autobús en la avenida de Pío XII (a la altura del número 48), en el distrito madrileño de Chamartín, según han informado Emergencias Madrid y Emergencias 112.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Ojos en el cielo para salvar el agua de Canarias",
+   "enlace": "https://www.laprovincia.es/canarias/2026/12/26/ojos-cielo-salvar-agua-canarias-137842913.html",
+   "publicada": "2026-12-26T16:00+00:00",
+   "vista": "2026-12-26T16:39+00:00",
+   "resumen": "Cuando cae la noche y el asfalto comienza a enfriarse, los drones de Skynox despegan en busca de un recurso que desaparece bajo los pies de los canarios: el agua. Desde el aire, las cámaras termográficas de estas aeronaves son capaces de captar las huellas que dejan las fugas en la superficie sin que sea necesario levantar un solo centímetro de pavimento. La tecnología, desarrollada por una empresa lanzaroteña, nació de una conversación entre dos padres de colegio que sufrían los continuos cortes de suministro en la Isla y ha despertado ya el interés de las instituciones europeas y de mercados",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Una chimpancé da a luz a gemelos en el zoológico chino de Hangzhou",
+   "enlace": "https://www.laprovincia.es/videos/sociedad/2026/12/26/chimpance-da-luz-gemelos-zoologico-137842831.html",
+   "publicada": "2026-12-26T15:55+00:00",
+   "vista": "2026-12-26T16:39+00:00",
+   "resumen": "El zoológico de Hangzhou, en la provincia de Zhejiang (este de China), informó el pasado viernes que una chimpancé hembra dio a luz recientemente a gemelos. Tras una evaluación exhaustiva, un equipo se ha hecho cargo de su cuidado, brindándoles atención humana las 24 horas del día.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Imputado por asesinato y tentativa de asesinato el sospechoso de lanzar al vacío a dos bebés en las afueras de París",
+   "enlace": "https://www.laprovincia.es/mundo/2026/12/26/imputado-asesinato-tentativa-asesinato-sospechoso-137842619.html",
+   "publicada": "2026-12-26T15:40+00:00",
+   "vista": "2026-12-26T16:39+00:00",
+   "resumen": "El hombre sospechoso de haber lanzado el miércoles desde un tercer piso de las afueras de París a dos bebés gemelas de tres meses -de las que una falleció y la otra está muy grave-, presuntamente para vengarse de su expareja, ha sido imputado por asesinato y tentativa de asesinato y fue encarcelado provisionalmente, según informaron este sábado los medios franceses y recoge Efe.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Muere a los 86 años el último de los fundadores de las extintas FARC, Miguel Pascuas",
+   "enlace": "https://www.eldia.es/internacional/2026/12/26/muere-86-anos-ultimo-fundadores-137843297.html",
+   "publicada": "2026-12-26T16:35+00:00",
+   "vista": "2026-12-26T16:39+00:00",
+   "resumen": "Miguel Ángel Pascuas Cachaya, conocido como Sargento Pascuas y uno de los fundadores de las extintas Fuerzas Armadas Revolucionarias de Colombia (FARC), ha muerto a los 86 años, según informó el antiguo jefe de esa guerrilla Rodrigo Londoño, alias Timochenko.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Un anciano de 84 años sufre fracturas en ambas piernas tras un atropello cuando esperaba en una parada de autobús en Madrid",
+   "enlace": "https://www.eldia.es/sucesos/2026/12/26/anciano-84-anos-sufre-fracturas-137843176.html",
+   "publicada": "2026-12-26T16:24+00:00",
+   "vista": "2026-12-26T16:39+00:00",
+   "resumen": "Un hombre de 84 años ha resultado herido potencialmente grave este sábado tras ser atropellado en una parada de autobús en la avenida de Pío XII (a la altura del número 48), en el distrito madrileño de Chamartín, según han informado Emergencias Madrid y Emergencias 112.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Ojos en el cielo para salvar el agua de Canarias",
+   "enlace": "https://www.eldia.es/canarias/2026/12/26/ojos-cielo-salvar-agua-canarias-137842912.html",
+   "publicada": "2026-12-26T16:00+00:00",
+   "vista": "2026-12-26T16:39+00:00",
+   "resumen": "Cuando cae la noche y el asfalto comienza a enfriarse, los drones de Skynox despegan en busca de un recurso que desaparece bajo los pies de los canarios: el agua. Desde el aire, las cámaras termográficas de estas aeronaves son capaces de captar las huellas que dejan las fugas en la superficie sin que sea necesario levantar un solo centímetro de pavimento. La tecnología, desarrollada por una empresa lanzaroteña, nació de una conversación entre dos padres de colegio que sufrían los continuos cortes de suministro en la Isla y ha despertado ya el interés de las instituciones europeas y de mercados",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Una chimpancé da a luz a gemelos en el zoológico chino de Hangzhou",
+   "enlace": "https://www.eldia.es/videos/sociedad/2026/12/26/chimpance-da-luz-gemelos-zoologico-137842835.html",
+   "publicada": "2026-12-26T15:55+00:00",
+   "vista": "2026-12-26T16:39+00:00",
+   "resumen": "El zoológico de Hangzhou, en la provincia de Zhejiang (este de China), informó el pasado viernes que una chimpancé hembra dio a luz recientemente a gemelos. Tras una evaluación exhaustiva, un equipo se ha hecho cargo de su cuidado, brindándoles atención humana las 24 horas del día.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Imputado por asesinato y tentativa de asesinato el sospechoso de lanzar al vacío a dos bebés en las afueras de París",
+   "enlace": "https://www.eldia.es/internacional/2026/12/26/imputado-asesinato-tentativa-asesinato-sospechoso-137842635.html",
+   "publicada": "2026-12-26T15:40+00:00",
+   "vista": "2026-12-26T16:39+00:00",
+   "resumen": "El hombre sospechoso de haber lanzado el miércoles desde un tercer piso de las afueras de París a dos bebés gemelas de tres meses -de las que una falleció y la otra está muy grave-, presuntamente para vengarse de su expareja, ha sido imputado por asesinato y tentativa de asesinato y fue encarcelado provisionalmente, según informaron este sábado los medios franceses y recoge Efe.",
    "texto": null,
    "texto_estado": "no_pedido (solo titulares)"
   }
