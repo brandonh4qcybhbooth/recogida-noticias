@@ -946,6 +946,322 @@
     }
    },
    "noticias_nuevas": 2
+  },
+  {
+   "hora": "2026-12-26T03:31+00:00",
+   "por_fuente": {
+    "Politico Europe": 0,
+    "Europa Press": 0,
+    "RTP": 0,
+    "Diário de Notícias": 0,
+    "BBC": 1,
+    "Al Jazeera": 2,
+    "DW": 1,
+    "NPR": 0,
+    "Euronews": 0,
+    "France 24": 0,
+    "EUobserver": 0,
+    "RTVE": 1,
+    "elDiario.es": 0,
+    "20minutos": 0,
+    "El Confidencial": 0,
+    "The Objective": 0,
+    "SIC Notícias": 0,
+    "CNN Portugal": 0,
+    "Notícias ao Minuto": 2,
+    "Renascença": 0,
+    "Canarias Ahora": 0,
+    "RTVC": 0,
+    "Diario de Avisos": 6,
+    "Canarias7": 0,
+    "La Provincia": 0,
+    "El Día": 0,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "Politico Europe",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/feed/"
+    },
+    {
+     "fuente": "Europa Press",
+     "error": "HTTPError: 403 Client Error: Forbidden!!! for url: https://www.europapress.es/rss/rss.aspx"
+    },
+    {
+     "fuente": "RTP",
+     "error": "ValueError: no se encontraron noticias en la portada"
+    },
+    {
+     "fuente": "Diário de Notícias",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.dn.pt/"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 23,
+     "repetidas": 21,
+     "antiguas": 1,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T02:46+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 23,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T02:48+00:00"
+    },
+    "DW": {
+     "leidas": 127,
+     "repetidas": 22,
+     "antiguas": 104,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T03:09+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T22:23+00:00"
+    },
+    "Euronews": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T19:36+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T22:07+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 1,
+     "antiguas": 19,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T06:00+00:00"
+    },
+    "RTVE": {
+     "leidas": 53,
+     "repetidas": 30,
+     "antiguas": 19,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 96,
+     "repetidas": 81,
+     "antiguas": 15,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T23:01+00:00"
+    },
+    "20minutos": {
+     "leidas": 194,
+     "repetidas": 152,
+     "antiguas": 41,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T21:43+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 15,
+     "repetidas": 11,
+     "antiguas": 4,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T20:20+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T22:44+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T23:48+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T22:50+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 334,
+     "antiguas": 364,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T03:14+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 25,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 92,
+     "repetidas": 39,
+     "antiguas": 53,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T19:39+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 38,
+     "antiguas": 12,
+     "descartadas": 0,
+     "no_noticias": 10,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Diario de Avisos": {
+     "leidas": 20,
+     "repetidas": 14,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T00:00+00:00"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 95,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 5,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T23:43+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 17,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T01:17+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T01:18+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 57,
+     "repetidas": 4,
+     "antiguas": 53,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 50,
+     "repetidas": 5,
+     "antiguas": 44,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 0,
+     "antiguas": 20,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T18:21+00:00"
+    }
+   },
+   "noticias_nuevas": 13
   }
  ],
  "noticias": [
@@ -1283,6 +1599,162 @@
    "vista": "2026-12-26T02:33+00:00",
    "resumen": "",
    "texto": "Pelo menos 17 pessoas morreram na sequência de deslizamentos de terras provocados pelo fenómeno climático El Niño na província costeira de Esmeraldas, no norte do Equador, confirmou o ministro das Infraestruturas, Roberto Luque. As vítimas perderam a vida nos concelhos de Esmeraldas e Atacames na sexta-feira, um dia marcado por emergências provocadas por fortes chuvas em oito das 24 províncias do país. Luque, que também preside à Comissão de Operações de Emergência, anunciou, através da rede social X, a criação de dois centros de acolhimento temporário para os afetados e expressou condolências às famílias das vítimas. Horas antes, o comandante da Polícia em Esmeraldas (província que faz fronteira com a Colômbia), Richard Dávila Yepes, relatou que \"algumas montanhas caíram sobre as casas\", acrescentou que ainda há pessoas desaparecidas e que foi solicitado à câmara local maquinaria para atender à emergência. A secretária nacional de Gestão de Riscos, Carolina Lozano, informou na manhã de sexta-feira que as chuvas intensas, registadas durante a véspera e a manhã do dia de Natal, provocaram o desabamento de uma residência, o bloqueio de várias estradas e danos em serviços básicos na província de Esmeraldas. No município de Muisne, o transbordo de dois rios deixou várias comunidades inundadas e obrigou à interrupção do fornecimento de energia elétrica. Em Rioverde, foram registados danos em duas pontes, bem como um abatimento de solo com risco de colapso no acesso à localidade de Chontaduro. Além disso, ocorreram seis inundações nas províncias costeiras de Manabí, Los Ríos e Guayas, enquanto em Santo Domingo de los Tsáchilas foram relatadas uma inundação e um episódio de erosão hídrica. As precipitações provocaram ainda deslizamentos de terras nas províncias andinas de Azuay e Cotopaxi, além de um episódio de erosão hídrica em Cañar. Em 13 de dezembro, o Governo do Equador declarou estado de emergência nacional devido à intensificação dos impactos do El Niño sobre a população e, no dia seguinte, o Presidente, Daniel Noboa, declarou como prioridade a atenção a essa emergência, com o objetivo de mobilizar recursos. O episódio do fenómeno El Niño mais intenso já registado no Equador desde 1950 foi o de 1997-1998, que fez quase 300 mortos e cerca de 20 mil pessoas afetadas, de acordo com dados oficiais. Segundo a Organização Meteorológica Mundial, não existem provas de que as alterações climáticas aumentem a frequência ou a intensidade dos eventos El Niño, mas sabe-se que podem amplificar os seus impactos. Leia Também: Sobe para 88 o número de mortos no Equador devido às chuvas do El Niño",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Cockroaches, memes and cricket: What got India talking in 2026",
+   "enlace": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-26T02:46+00:00",
+   "vista": "2026-12-26T03:31+00:00",
+   "resumen": "Here are some of the memes, personalities and moments that defined the Indian internet this year.",
+   "texto": "Cockroaches, memes and cricket: What got India talking in 2026\n- Published\nFrom podcast catchphrases to live-streamed protests, social media shaped how Indians engaged with politics, popular culture and much else in 2026.\nThe year began with a wave of nostalgia-driven trends and retro filters. What followed were viral moments from parliament, cinema, sport and even the country's most unassuming street corners.\nHere are some of the memes, personalities and moments that defined the Indian internet this year.\nThe 'memefication' of political discourse\nUntil recently, it would have been hard to imagine Gen Z slang such as \"clock it\" (to spot or call something out) or \"rizz\" (charisma) making its way into India's parliament, where the average age of MPs is over 50. But that is exactly what happened in 2026.\nThe youth-led Cockroach Janta Party (CJP) took its online movement to the streets, bringing a new language of protest into mainstream politics.\nYoung protesters used social media to document their participation, sharing witty chants, viral clips and even \"get ready with me\" videos as they prepared to join demonstrations.\nAs the movement gained momentum, politicians tried to connect with a generation whose language and humour were markedly different from those of their traditional supporters. Their attempts sometimes became memes themselves.\nWhen Prime Minister Narendra Modi addressed protesters as his \"friends\" in a late-night Instagram video, a brief pause in his speech spawned a series of mocking clips.\nOpposition leader Rahul Gandhi, meanwhile, playfully hinted that he might be Batman during a round of question and answer on Instagram. Some found it funny, others found it embarrassing.\nPolitical parties also stepped up their social media efforts, sharing stylised fan videos of their leaders. Among those who stood out was Himanta Biswa Sarma, chief minister of the north-eastern state of Assam, who embraced AI-generated content to reach younger audiences.\nWhen a generation spoke in one-liners\nIf there was one thing Indian social media excelled at this year, it was turning throwaway celebrity remarks into viral catchphrases.\nBollywood star Salman Khan's \"it's done bro\", a remark made during the CJP protests, became a popular way of shutting down everything from pointless arguments to everyday frustrations. It even made its way into television news debates.\nWhen actor-turned-politician Ravi Kishan delivered the line \"money follows, my brother\" in his characteristically eccentric style on a podcast, it became an internet sensation – used in motivational videos, jokes about getting rich and parodies of self-help culture.\nRounding off the year was \"teri chachi thodayi hai\" (roughly, \"It's not like she's your aunt\") - actor Sara Ali Khan's deadpan response to her brother on the celebrity talk show Koffee with Karan. The line became a meme for teasing overly protective friends or cheekily reminding someone that not every argument is worth having.\nOrdinary people became internet stars\nThis year also proved that you didn't need a million followers or an established fan base to become an internet sensation. A fresh perspective, an unusual talent or a quirky idea could be enough.\nTake Pujarini Pradhan, a young mother and homemaker from a village in the eastern state of West Bengal. Often filming herself while doing household chores, she attracted hundreds of thousands of Instagram followers with her reflections in English on literature, world cinema, feminism and caste.\nPradhan, who reportedly studied English literature but had to abandon her master's degree after marriage, also sparked a wider conversation about stereotypes surrounding rural Indian women.\nThen there was Desi Batman (Indian Batman), who also spoke to the BBC , externaland found fame by placing the superhero in everyday Indian settings.\nThe Fat Dogs of Delhi competition was another unlikely hit. What began as a search for the capital's chubbiest dog turned into an election-style contest, with 64 canine candidates, campaign posters and supporters rallying votes for their favourites.\nAnd as the year drew to a close, Swalpa Swalpa Kannada (meaning a little, little Kannada), a song helping newcomers learn everyday phrases in the language of the southern state of Karnataka - went viral, sparking conversations about language, migration and belonging.\nIndian pop culture goes global\nIndian music has long enjoyed a global following, but this year its reach extended well beyond traditional audiences.\nPunjabi singer Diljit Dosanjh became the first Indian artist to perform at the Latin Grammys, while singer and composer Arijit Singh ranked ninth among the world's most-streamed artists in Spotify's annual Wrapped rankings.\nThe much-anticipated release of the video game Grand Theft Auto VI also brought an unlikely song into the spotlight - the 1980s Bengali disco track Aaj Shanibar, external, introducing it to a new generation of listeners.\nEven European football clubs embraced Indian pop culture on social media.\nManchester City, for instance, featured Indian songs in its Instagram videos. Some saw it as a savvy attempt to tap into India's vast online audience, while fans flooded the comments with delight and disbelief at hearing familiar tunes on their favourite club's feed.\nAnother viral hit was Kalyani, a remix of a 2025 Malayalam song featuring Shreya Ghoshal. It even made its way onto Snoop Dogg's Instagram Stories.\nFalling for Pakistani dramas - again\nIndia's love affair with Pakistani television dramas is hardly new, but this year, one fictional husband in particular had Indian fans swooning.\nAbu Bakar, played by Sheheryar Munawar in the romantic drama Dar-e-Nijaat (Door to Salvation), became the internet's favourite \"green flag\" - Gen Z shorthand for a desirable partner.\nHis tenderness towards his wife, a woman recovering from a romantic betrayal, inspired countless fan edits, with viewers joking that he had ruined their expectations of real-life romance.\nBut geopolitics soon intruded. Two screenings in the southern city of Bengaluru were cancelled following an online backlash and police scrutiny.\nThe controversy came against the backdrop of restrictions imposed by India on Pakistani entertainment following the military confrontation between the two neighbours in May 2025.\nThen, in December, Netflix's first Pakistani original series, Jo Bachay Hain Sang Samait Lo (All the Love Our Hearts Carry), starring Fawad Khan and Mahira Khan, was released globally but withheld from Indian subscribers following a government directive.\nYet fans continued to find ways to watch Pakistani dramas through alternative YouTube channels.\nPakistani music proved popular too - Alfaaz, by singer Hamza Malik and musical duo Zain Ali and Zohaib Ali, topped Spotify's daily charts in both India and Pakistan\nCricket ushered in a new generation\nNo round-up of India's internet obsessions would be complete without cricket.\nEven as fans continued to celebrate the Indian women's team's historic 2025 World Cup victory, a new star was capturing the country's imagination.\nTeenage sensation Vaibhav Sooryavanshi became one of the year's biggest sporting stories. His record-breaking batting for Rajasthan Royals in the Indian Premier League (IPL) made him a social media favourite, with clips of his explosive performances going viral.\nMeanwhile, one of Indian cricket's most beloved figures was preparing for a new innings off the pitch.\nAfter months of speculation over MS Dhoni's future, Chennai Super Kings announced that the former India captain would step away from playing in the IPL but remain with the team as a mentor.\nA superstar's political plot twist\nTamil Nadu has long had a close relationship with cinema and politics – and this year was no different.\nFilm superstar Vijay became the state's chief minister in one of the year's biggest political stories.\nHis trademark suits, famous film dialogues and hit songs became part of the political conversation.\nHis personal life also made headlines. Yet despite decades in the spotlight, Vijay remains an intensely private figure.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Families in DR Congo grieve over Christmas after deadly floods",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/26/families-in-dr-congo-grieve-over-christmas-after-deadly-floods?traffic_source=rss",
+   "publicada": "2026-12-26T02:48+00:00",
+   "vista": "2026-12-26T03:31+00:00",
+   "resumen": "Families in Kinshasa spent Christmas Day mourning loved ones killed in floods triggered by torrential rains.",
+   "texto": "Families in DR Congo grieve over Christmas after deadly floods\nNewsFeed\nFamilies in DR Congo grieve over Christmas after deadly floods\nFamilies in Kinshasa spent Christmas Day mourning loved ones killed in floods triggered by torrential rains that left 115 people dead this week. Thousands of homes and at least ten health facilities were also damaged, according to the health ministry.\nPublished On 26 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "US warship spotted off Cuban coast as fears of strike grow",
+   "enlace": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss",
+   "publicada": "2026-12-26T02:38+00:00",
+   "vista": "2026-12-26T03:31+00:00",
+   "resumen": "Tensions between Washington and Havana have been mounting for months, and President Trump has not ruled out an attack.",
+   "texto": "US warship spotted off Cuban coast as fears of strike grow\nTensions between Washington and Havana have been mounting for months, and President Trump has not ruled out an attack.\nA United States Navy ship has been spotted off the coast of Cuba, as tensions between the US and the embattled island nation continue to mount.\nA video taken by passengers on a cruise ship and shared on social media on Thursday showed the USS Hershel “Woody” Williams 12km (7.5 miles) from Playa Covarrubias, a town about a 10-hour drive from the Cuban capital, Havana, the Reuters news agency reported on Friday.\nReuters said it had verified the video.\nShip tracking data shows the US vessel passed right alongside the MS Volendam cruise ship, from which the footage was filmed.\nTensions between Washington and Havana have escalated for months since Washington cut off fuel supplies to Cuba, deepening an economic crisis and devastating the island’s tourism industry.\nOn Thursday, Trinidad and Tobago announced it was pulling its diplomatic personnel out of Cuba as concerns about a US strike mounted.\nUS President Donald Trump said on Thursday that he would decide in the “next couple of weeks” whether launching military operations against Cuba was necessary, while insisting the communist-led island cannot have any offensive weapons that threaten the US.\n“We don’t know if they are making weapons or anything, but we’ll figure it out,” he said.\nThe USS Hershel “Woody” Williams is an expeditionary sea base built to act as a floating staging hub for helicopters, special operations, mine countermeasures and command-and-control missions.\nThe Cuban people have been suffering under rolling blackouts and a collapse in the island’s economy, much of which relied on outside tourism.\nThe Trump administration has repeatedly hinted at a possible invasion but has offered no public blueprint for governing Cuba if it succeeds.\nHavana has vowed to resist any attempt to overturn its socialist system.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "DW",
+   "bloque": "Internacional / Europa",
+   "bloque_principal": "Internacional",
+   "titulo": "Ecuador floods and landslides kill at least 17",
+   "enlace": "https://www.dw.com/en/ecuador-floods-and-landslides-kill-at-least-17/a-80296630?maca=en-rss-en-all-1573-rdf",
+   "publicada": "2026-12-26T03:09+00:00",
+   "vista": "2026-12-26T03:31+00:00",
+   "resumen": "Torrential rains have triggered floods and landslides in the Latin American country, destroying homes, blocking roads and burying people.",
+   "texto": "Ecuador floods and landslides kill at least 17\nDecember 26, 2026\nAt least 17 people have been killed in landslides and flooding following heavy rains in Ecuador, authorities said on Friday.\nThe most recent floods began on Thursday, triggering landslides in the northwest coastal region of Esmeraldas.\nThey destroyed homes, blocked roads and buried people.\nImages shared on social media showed people as they walked through the streets, with water up to their waists, and searched through the rubble.\nInfrastructure Minister Roberto Luque said that the government had deployed heavy machinery, including pumping equipment, to clear the blocked roads and drain accumulated floodwater.\nIt also set up a temporary shelter in Esmeraldas and was preparing two additional shelters for affected families, he posted on X.\nEcuador grapples with El Nino effects\nThe Latin American country has been suffering from the effects of El Nino, a weather phenomenon which causes water temperatures in the tropical Pacific Ocean to rise, disrupting rainfall patterns worldwide.\nIt brings severe droughts to some areas of the world and intense flooding to others.\nThe UN's World Meteorological Organization says this year's El Nino is the strongest since modern recordkeeping began in 1950.\nEcuadoran President Daniel Noboa declared a 90-day state of emergency in mid-December to cope with the effects of El Nino.\nThe announcement freed up more resources to deal with the challenge.\nThe country's National Risk Management Secretariat recorded 89 fatalities due to extreme weather for the period between August 29 and December 24.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "RTVE",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "El Niño deja al menos 17 muertos en el norte de Ecuador por deslizamientos de tierras y lluvias torrenciales",
+   "enlace": "https://www.rtve.es/noticias/20261226/nino-17-muertos-ecuador-deslizamientos-lluvias-torrenciales/17374620.shtml",
+   "publicada": "2026-12-26T03:01+00:00",
+   "vista": "2026-12-26T03:31+00:00",
+   "resumen": "",
+   "texto": "El Niño deja al menos 17 muertos en el norte de Ecuador por deslizamientos de tierras y lluvias torrenciales\n- Se han registrado inundaciones, desbordamientos de ríos y deslizamientos de tierra\n- Un minero murió y 26 fueron rescatados por los efectos de El Niño en Bolivia\nLas intensas precipitaciones asociadas al fenómeno climático de El Niño están provocando emergencias en distintos puntos de América Latina, con inundaciones, desbordamientos de ríos y deslizamientos de tierra.\nEcuador afronta uno de los episodios más graves, con al menos 17 fallecidos en el norte del país, mientras Bolivia, Paraguay y Argentina también registran importantes daños y miles de personas afectadas. No obstante, la emergencia se extiende a otros países de América Latina, en un contexto de fuertes lluvias y crecidas de los cauces fluviales.\nEsmeraldas concentra los mayores daños por las intensas lluvias\nAl menos 17 personas han fallecido en la provincia costera ecuatoriana de Esmeraldas por deslizamientos de tierra derivados del fenómeno climático de El Niño, según ha confirmado el ministro de Infraestructura, Roberto Luque.\nLas víctimas se han registrado en los municipios de Esmeraldas y Atacames, en una jornada marcada por las emergencias provocadas por las fuertes lluvias en ocho de las 24 provincias del país.\nEl comandante de Policía en Esmeraldas, Richard Dávila Yepes, ha explicado que algunas montañas se desplomaron sobre viviendas y ha señalado que todavía hay personas desaparecidas. Ante la gravedad de la situación, las autoridades han solicitado maquinaria para atender la emergencia y pusieron en marcha dos centros de acogida temporal para las personas afectadas.\nEn el municipio de Muisne, el desbordamiento de dos ríos ha dejado varias comunidades inundadas y ha obligado a suspender el suministro eléctrico. En Rioverde, dos puentes resultaron dañados y se produjo un hundimiento con riesgo de colapso en el acceso a la localidad de Chontaduro.\nLa emergencia se ha extendido a otras zonas del país. Las provincias costeras de Manabí, Los Ríos y Guayas han registrado seis inundaciones, mientras que en Santo Domingo de los Tsáchilas se ha notificado otra inundación y un episodio de erosión hídrica. También hubo deslizamientos de tierra en las provincias andinas de Azuay y Cotopaxi, además de un episodio de erosión en Cañar.\nLas lluvias también golpean a otros países de América Latina\nLa emergencia también se extiende por otros países de la región, donde las inundaciones y las crecidas de los ríos han obligado a desplegar operativos de rescate y asistencia y han provocado desplazamientos de población. Bolivia, Paraguay y Argentina figuran entre los países afectados por estos episodios, aunque las consecuencias del fenómeno alcanzan también a otros países.\nEn Bolivia, alrededor de 300 militares trabajan en el norte del departamento de La Paz para atender las consecuencias de los desbordamientos de ríos. Nueve comunidades permanecen incomunicadas por las riadas, que han provocado la caída de al menos cinco puentes en municipios como Mapiri, Guanay, Tipuani y Sorata.\nEl balance provisional en esa zona asciende a nueve fallecidos y unas 700 familias afectadas. Entre las emergencias registradas figura la inundación de una mina en Sorata, donde quedaron atrapados 27 trabajadores. Uno falleció cuando intentaba salir del yacimiento y los otros 26 fueron rescatados.\nEn Paraguay, las muertes relacionadas con El Niño superan las 25. Según ha informado el presidente Pedro Alliana, ya son más de 45.000 las familias afectadas por las inundaciones. Ante la magnitud de la emergencia, Alliana declaró el 23 de diciembre la \"catástrofe climática\" durante 120 días en todo el territorio nacional.\nLa situación ha motivado incluso la intervención de Brasil, cuyo presidente, Luiz Inácio Lula da Silva, ha ordenado este viernes el envío de una misión humanitaria integrada por 38 bomberos militares especializados en inundaciones, equipados con vehículos, botes, drones y perros de búsqueda.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "China, Myanmar e Tailândia detêm 478 suspeitos de burlas informáticas",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3105078/china-myanmar-e-tailandia-detem-478-suspeitos-de-burlas-informaticas#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-26T03:14+00:00",
+   "vista": "2026-12-26T03:31+00:00",
+   "resumen": "",
+   "texto": "As polícias da China, de Myanmar (antiga Birmânia) e da Tailândia detiveram 478 suspeitos ligados a bulas informáticas na região birmanesa de Myawaddy (leste), numa série de operações conjuntas, avançou hoje a imprensa estatal chinesa. De acordo com a agência de notícias Xinhua, as operações foram realizadas no âmbito da Aliança Internacional para Combater a Fraude nas Telecomunicações e Ciberfraudes, uma iniciativa intergovernamental lançada por Pequim em setembro, numa altura em que os três países \"intensificaram os seus esforços para combater os crimes de burla na região\", indicou o Ministério da Segurança Pública chinês. Desde o início de 2025, as polícias dos três países realizaram \"várias rondas de operações coordenadas em Myawaddy\", região birmanesa na fronteira com a Tailândia, nas quais detiveram \"inúmeros suspeitos e demoliram centenas de edifícios nos principais complexos utilizados para fraudes\". No entanto, as atividades de fraude nas telecomunicações na área \"mostraram sinais de ressurgimento nos últimos meses\", segundo o Ministério da Segurança Pública chinês. No início de dezembro, o organismo coordenou-se com as autoridades de Jiangxi e Guangxi (sudeste) para \"escoltar os suspeitos de volta à China\". O caso faz parte de uma campanha lançada por Pequim contra redes de cibergolpes sediadas em Myanmar, onde grupos armados de origem chinesa controlaram, durante anos, enclaves dedicados a fraudes online, prostituição e jogo ilegal. No final de 2025, os tribunais chineses tinham julgado mais de 27 mil casos relacionados com fraudes nas telecomunicações com origem no norte de Myanmar e condenado mais de 41 mil pessoas, repatriadas daquele país para a China, segundo um relatório do Supremo Tribunal Popular do gigante asiático. Os centros de golpes cibernéticos proliferaram em Myanmar na sequência do golpe de Estado de fevereiro de 2021, que gerou grande instabilidade no país e favoreceu a atuação de vários tipos de grupos de crime organizado. Na terça-feira, o Ministério Público norte-americano anunciou que um cidadão chinês acusado de dirigir uma rede de burlas informáticas a partir de complexos em Myanmar, onde milhares de vítimas de tráfico humano eram alegadamente forçadas a defraudar cidadãos norte-americanos, foi extraditado para os Estados Unidos (EUA). A procuradora federal de Washington, Jeanine Pirro, anunciou a chegada aos EUA de Su Yuanmiao, cuja extradição resultou da cooperação entre a polícia federal norte-americana, o FBI, e as autoridades tailandesas e japonesas. \"Su dirigia operações fraudulentas nos complexos KK Park, Baoli Park e Shunda Park, em Myanmar, onde realizava burlas através da Internet relacionadas com investimentos em divisas\", afirmou Pirro, numa publicação nas redes sociais. Segundo a procuradora, mais de 10 mil trabalhadores vítimas de tráfico humano eram obrigados a defraudar cidadãos norte-americanos naqueles complexos, sob ameaça de violência e tortura. Leia Também: Alegado líder chinês de rede de burlas informáticas extraditado para EUA",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Incêndio em lar de idosos em Porto Belo causa pelo menos 13 mortos",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3105076/incendio-em-lar-de-idosos-em-porto-belo-causa-pelo-menos-13-mortos#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-26T02:45+00:00",
+   "vista": "2026-12-26T03:31+00:00",
+   "resumen": "",
+   "texto": "Pelo menos 13 pessoas morreram na sexta-feira num incêndio num lar de idosos na cidade de Porto Belo, no estado de Santa Catarina, no sul do Brasil, disse o Corpo de Bombeiros Militar local. Em comunicado, os bombeiros informaram que sete pessoas foram resgatadas e levadas para unidades de saúde próximas para receberem assistência médica. Até ao momento, não há detalhes sobre o seu estado de saúde. Para responder à emergência, que começou por volta das 19:30 (22:30 em Lisboa), as autoridades mobilizaram nove veículos, incluindo camiões de combate a incêndios, camiões-cisterna, um camião com escada mecânica, ambulâncias e uma unidade de socorro. Embora as chamas já tenham sido controladas, as forças de segurança informaram que as equipas de emergência permanecem no local a realizar buscas. Até ao momento, as causas do incêndio são desconhecidas. O governador de Santa Catarina, Jorginho Mello, lamentou o sucedido e anunciou que vai decretar luto oficial no estado. Leia Também: Incêndio em lar de Santarém obriga à retirada de 28 idosos",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "El coche eléctrico toma carrerilla en las Islas y ya roza el 50% de las matriculaciones",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/coche-electrico-canarias-matriculaciones-2026/",
+   "publicada": "2026-12-26T00:00+00:00",
+   "vista": "2026-12-26T03:31+00:00",
+   "resumen": "Uno de cada diez nuevos turismos que se dan de alta en el Archipiélago son enchufables puros, una proporción que se eleva en El Hierro y La Palma por encima de la media nacional",
+   "texto": "El sector del coche eléctrico cierra 2026 con un hito histórico en España: los vehículos 100% eléctricos han superado por primera vez en ventas mensuales a los de gasolina . Esta tecnología ya roza el 25% de la cuota de mercado en el conjunto de Europa, impulsada por la caída en el coste de las baterías y una nueva oleada de modelos más accesibles para 2027. Un ciberataque reciente a la DGT ha bloqueado temporalmente el sistema de matriculaciones, lo que podría retrasar la entrega de miles de unidades vendidas a final del presente año. Las matriculaciones de turismos eléctricos puros aumentaron un 49,1% en Canarias durante los once primeros meses de 2026. Las de coches con motores convencionales de gasolina y diésel, excluidos los híbridos, descendieron un 28,3%. Así se desprende de unos datos del Instituto Canario de Estadística (Istac) analizados por la agencia Efe. Uno de cada diez turismos nuevos que se matriculan en la región es eléctrico puro, una proporción que se eleva hasta el 16% en El Hierro y el 14% en La Palma, dos islas penalizadas por el sobrecoste de los carburantes y que superan la media española en cuota de mercado del coche eléctrico. Entre enero y noviembre se matricularon en el Archipiélago 5.259 turismos eléctricos, frente a los 3.528 del mismo periodo del año anterior. Los de gasolina no híbridos han pasado de 27.469 a 19.870, un 27,7% menos, y los de diésel, de 702 a 334, una reducción del 52,4%. Esta evolución se produce en un contexto de ligero retroceso del mercado automovilístico canario, con 49.235 matriculaciones de turismos en los once primeros meses de 2026, un 3,3% menos que un año antes. El cambio en las motorizaciones se observa con mayor claridad en la perspectiva temporal desde antes de la pandemia: en los once primeros meses de 2019 se matricularon en Canarias 396 turismos eléctricos, 46.555 de gasolina y 4.130 de diésel; estos dos últimos, sin contar los híbridos. Desde entonces, las matriculaciones de eléctricos se han multiplicado por 13, en tanto que las de gasolina han retrocedido un 57,3% y las de diésel, un 91,9%. Si en 2019 se matriculaban diez turismos diésel por cada eléctrico puro, ahora lo hacen casi 16 eléctricos por cada diésel. Los motores convencionales de gasolina y diésel representaban en 2019 el 94,3% de las matriculaciones de turismos. Han reducido su cuota al 41%, por el 10,7% de los eléctricos puros y el 48,3% del resto de motorizaciones alternativas, entre las que se incluyen los híbridos enchufables y no enchufables. La cuota de mercado de los coches eléctricos en Canarias se aproxima a la del global nacional, del 12,2% hasta noviembre, informa la Asociación Española de Fabricantes de Automóviles y Camiones (Anfac). Está todavía lejos de la media de la Unión Europea, del 23,4% hasta octubre. No obstante, los motores convencionales de gasolina y diésel pierden terreno más rápidamente en Canarias, con descensos respectivos en sus matriculaciones del 29,4%, el 22,1% y el 20,2% en los diez primeros meses. Por islas, Gran Canaria es donde más turismos eléctricos se matricularon hasta noviembre, 2.634; por delante de Tenerife, con 1.867, aunque aquí representan una mayor proporción del mercado, el 12,2%, en contraste con el 10,5% de la primera. El mayor crecimiento porcentual se registra en El Hierro(de 10 a 25 matriculaciones de eléctricos), seguida de La Gomera (76,2%), La Palma (68,1%), Fuerteventura (62%), Tenerife (56,6%), Gran Canaria (43,5%) y Lanzarote (32,1%). En las tres islas donde el Gobierno autonómico aplica una bonificación para compensar el sobrecoste de los carburantes (La Palma, La Gomera y El Hierro), las matriculaciones de turismos eléctricos se han incrementado un 74,7% (el 47,9%, en el resto). La Gomera es la única donde los motores convencionales de gasolina y diésel siguen siendo mayoritarios entre los turismos que se matriculan, con una cuota del 60,4%. En paralelo al avance de las matriculaciones de los nuevos, comienza a adquirir peso el mercado de coches eléctricos de segunda mano, con 2.289 cambios de titularidad en los once primeros meses en Canarias, un 21,7% más que en el mismo periodo de 2025. Pero eléctricos puros representan todavía el 1,7% de los cambios de titularidad de turismos en Canarias. El coche eléctrico acelera: supera el 20% de cuota entre particulares. Si en enero los particulares que adquirían un coche nuevo en Canarias elegían un eléctrico puro en apenas uno de cada diez casos, en noviembre eran más de dos de cada diez, con un aumento de las matriculaciones del 70,3% en los once primeros meses y del 91,4% en octubre y noviembre en relación a 2025. El coche eléctrico gana cuota de mercado entre los particulares, tanto en todas las islas menos La Graciosa como en 75 de los 88 municipios, con algunos como Tegueste (Tenerife) y Santa Brígida (Gran Canaria) en los que uno de cada tres coches matriculados por particulares este año funciona exclusivamente con baterías. De los 15.828 coches nuevos matriculados en Canarias para el alquiler sin conductor en los once primeros meses, solo trece son eléctricos puros.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Escapada a Tenerife de Courtois, portero del Real Madrid, con visita a Loro Parque",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/courtois-loro-parque-tenerife-navidad/",
+   "publicada": "2026-12-26T00:00+00:00",
+   "vista": "2026-12-26T03:31+00:00",
+   "resumen": "En estas fechas navideñas en las que el planeta fútbol deja de girar por unos días, muchos futbolistas aprovechan para desconectar y darse una escapada para cargar pilas antes de que el balón vuelva a rodar",
+   "texto": "En estas fechas navideñas en las que el planeta fútbol deja de girar por unos días, muchos futbolistas aprovechan para desconectar y darse una escapada para cargar pilas antes de que el balón vuelva a rodar. Es el caso del portero del Real Madrid THIBAUT COURTOIS, que esta semana ha visitado el Loro Parque, donde asistió al espectáculo de las orcas y, al final del número, se prestó a posar con los cuidadores de MORGAN y TENO, las dos ballenas, que también se sumaron al posado.\nalto voltaje\nEscapada a Tenerife de Courtois, portero del Real Madrid, con visita a Loro Parque\nEn estas fechas navideñas en las que el planeta fútbol deja de girar por unos días, muchos futbolistas aprovechan para desconectar y darse una escapada para cargar pilas antes de que el balón vuelva a rodar",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Moeve incluye a Tenerife en su programa ‘Caminos de futuro’",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/moeve-camino-taborno-anaga-tenerife/",
+   "publicada": "2026-12-26T00:00+00:00",
+   "vista": "2026-12-26T03:31+00:00",
+   "resumen": "La Reserva de la Biosfera de Anaga está presente en esta iniciativa nacional con la que la compañía quiere poner en valor los territorios rurales y generar oportunidades de desarrollo",
+   "texto": "Moeve ha incluido a Tenerife en su programa nacional Caminos de Futuro , que ensalza el valor de los territorios rurales, con el Camino a Taborno , ubicado en la Reserva de la Biosfera de Anaga. Se trata de una ruta que pretende poner en valor este enclave rural, en especial su patrimonio natural, cultural y etnográfico, fomentar el arraigo de sus habitantes y generar oportunidades de desarrollo local vinculadas a sus recursos y tradiciones, con la comunidad como protagonista. Este camino recorre uno de los paisajes más antiguos de la Isla, conectando senderos históricos y caseríos, donde generaciones de habitantes han aprendido a convivir con una abrupta orografía. El aprovechamiento del agua, la agricultura en bancales y el conocimiento del monte han modelado una forma de vida estrechamente ligada a este singular territorio, que define la identidad de Anaga. Un recorrido que discurre entre bosques de laurisilva, de los mejor conservados de Europa, con lluvia horizontal y niebla constante, además de barrancos profundos y laderas escarpadas, que explican la singularidad del paisaje y su gran biodiversidad. A ello se añaden caseríos tradicionales, como El Batán, Roque Negro, Afur, Taborno o Las Carboneras, que conservan un importante patrimonio natural, cultural y etnográfico ligado a la vida en Anaga. Para Isabel Martínez, responsable de Licencia Social de Moeve, “potenciar el sentimiento de pertenencia y que los vecinos de los enclaves rurales se sientan orgullosos y unidos al lugar donde viven y quieran quedarse ahí, por todo lo bueno que tienen, es lo que nos mueve con este proyecto de Caminos de Futuro”. “La importancia que tiene Tenerife para Moeve, al ser la isla que vio nacer a la compañía hace cerca de un siglo, nos ha llevado a escoger esta isla para poner en marcha uno de los primeros caminos del programa. Estamos muy satisfechos con la participación y aportaciones de los vecinos en la definición de esta ruta”, remarca. Una de las primeras actuaciones para dar a conocer el Camino a Taborno y poner en valor su entorno ha sido la incorporación de esta ruta a la sección dedicada a Caminos de Futuro en la web corporativa de Moeve. Desde ahí se puede explorar el itinerario de 12 kilómetros por la Reserva de la Biosfera de Anaga, desde el Pico del Inglés hasta el caserío de Taborno. Como primera acción de activación del Camino a Taborno, Moeve realizó, en el marco de su colaboración con el Anaga Biofest, festival que mantiene actividades en la zona durante todo el año, una jornada educativa dirigida al Colectivo de Escuelas Rurales de Anaga (CER Anaga). Y ello con el objetivo de acercar al alumnado y sus familiares al patrimonio cultural y natural de su entorno, transmitirles los saberes tradicionales y reforzar su sentimiento de pertenencia y arraigo al lugar donde viven. Desde la plaza de San José de Taborno, el vecino Antonio (Toño) Hernández guió al grupo, de unas treinta personas, por el sendero del Roque de Taborno, compartiendo la historia, costumbres y formas de vida del lugar. Durante el recorrido, los asistentes escucharon el cuentacuentos El secreto del Monte de La Hoya, con el que la docente Lucía Martínez les acercó al patrimonio de Anaga a través de la tradición oral. En una finca local, conocieron cómo se adapta la agricultura a las laderas de Anaga, descubrieron variedades como la papa borralla y prepararon semilleros de habas guanches y trigo. Descubrir la apicultura heroica Asimismo, aprendieron cómo se produce la miel en un territorio donde se practica la apicultura heroica, de la mano del apicultor y también vecino Alejandro Marichal. Un taller de alfarería tradicional, desarrollado por Desireé Reverón, enseñó a los participantes a trabajar el barro con técnicas artesanales canarias. La jornada propició así un espacio de encuentro entre generaciones en el que los habitantes de Taborno compartieron sus conocimientos y tradiciones. Para Javier Tejera, fundador y director del Anaga Biofest, “un camino es mucho más que un recurso turístico, porque guarda la memoria de quienes lo abrieron y lo siguen cuidando. Por eso quisimos que la activación del Camino a Taborno empezara por casa, con los niños y niñas de las escuelas rurales de Anaga y sus familias, para aprender de Anaga, en Anaga y de la mano de su gente. Agradecemos a Moeve que haya querido recorrer este camino junto a la comunidad”. Caminos de futuro cuenta con cinco itinerarios repartidos por España: Camino a Taborno, en Tenerife; el de la Miera, en Segovia; el Camino del Jiloca, en Teruel; el de las Tres Cumbres, en Huelva; y el Camino a Montgarri, en Lleida. Todos conectan municipios rurales, visibilizan negocios y ecosistemas locales, y ponen en valor el patrimonio de las comunidades que atraviesan. Cada ruta ha sido diseñada con un proceso de escucha y cocreación con las comunidades locales, con el propósito de incorporar sus conocimientos, necesidades y valores.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "El CES reclama una protección efectiva del mar ante el deterioro de los ecosistemas canarios",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/canarias-perdida-peces-areas-marinas-protegidas/",
+   "publicada": "2026-12-26T00:00+00:00",
+   "vista": "2026-12-26T03:31+00:00",
+   "resumen": "El órgano consultivo advierte de que menos del 1% de las aguas cuenta con conservación estricta y alerta de las consecuencias socioeconómicas de la pérdida de biodiversidad",
+   "texto": "La presión acumulada de factores como la sobrepesca, el desarrollo urbano del litoral, la contaminación , la introducción de especies invasoras y la intensidad de la actividad turística han reducido la biomasa de peces en un 90% durante las últimas seis décadas. Así lo advierte el Informe sobre el Estado de las Áreas Marinas Protegidas (AMP) en Canarias , elaborado por el Consejo Económico y Social (CES), que subraya la necesidad de ampliar la superficie marina protegida del Archipiélago y avanzar hacia una conservación efectiva de sus ecosistemas. La recuperación de esta biodiversidad “coadyuvará no solo a conservar el valor natural de las especies, sino que maximizará la contribución a la economía local”, sostiene el documento. Según el CES, el 21,7% de las aguas canarias cuenta con alguna figura de protección. Sin embargo, el 75% de esa superficie se encuentra todavía en fase de propuesta, el 14% carece de gestión activa y apenas el 11% dispone de una gestión efectiva. A ello se suma que el 90% de los planes de gestión llevan más de una década caducados. Ante este escenario, el organismo reclama pasar de la protección sobre el papel a medidas concretas, empezando por ampliar las áreas de reserva integral -en las que no se permite la extracción de recursos- hasta alcanzar al menos el 10% de protección estricta en 2030, frente a menos del 1% actual. Las recomendaciones también instan a los gobiernos autonómico y central a alinear sus instrumentos de ordenación con el objetivo internacional 30×30, recogido en el Marco Mundial de Biodiversidad de Kunming-Montreal, el Tratado BBNJ de Naciones Unidas -en vigor para España desde el 17 de enero de 2026- y el Pacto Europeo de los Océanos, aprobado en junio de 2025. Esta meta persigue preservar al menos el 30% de los océanos para 2030. En el ámbito estatal, el CES solicita declarar nuevas áreas marinas protegidas y reservas marinas de interés pesquero, así como ampliar las existentes en aguas exteriores, cuya competencia corresponde al Gobierno central. Por su parte, reclama a las autoridades autonómicas la creación de nuevas figuras de protección en el litoral, aprovechando la “continuidad ecológica” de las zonas costeras colindantes con parques y otros espacios naturales terrestres. El organismo considera, además, que la delimitación de estos enclaves debe sustentarse en “la mejor evidencia científica disponible”. Para ello, propone actualizar urgentemente los planes de conservación caducados e incorporar al diseño de las áreas protegidas los espacios identificados por la comunidad científica, como las zonas ISRA, de importancia para tiburones y rayas, o las IMMAs, relevantes para los cetáceos. Cogestión y vigilancia El informe plantea reforzar también la gobernanza participativa mediante la creación de mesas de gestión local o redes de cogestión en las que las cofradías de pescadores, la comunidad científica y las administraciones puedan acordar conjuntamente las decisiones. A estas medidas añade la constitución de fondos de transición justa y mecanismos de compensación económica para los pescadores y trabajadores del mar afectados por las restricciones derivadas de la protección ambiental. En materia de vigilancia, el órgano consultativo propone suscribir convenios con la Armada y las Fuerzas y Cuerpos de Seguridad para garantizar el control efectivo de las aguas y combatir la pesca furtiva y otros usos ilegales. Asimismo, plantea solicitar al Gobierno central que la sede de la Red de Áreas Marinas Protegidas de España (Rampo) se establezca en Canarias, dada la extensa superficie marítima del Archipiélago. El documento recuerda la posición singular de las islas y cita expresamente la Estrategia Europea para las Regiones Ultraperiféricas, que reconoce que estos territorios y las islas “sufren desventajas económicas considerables, pero tienen un alto potencial en lo que respecta a las actividades marítimas y la investigación marina”. En este sentido, destaca que sus amplias zonas marítimas “prestan servicios ecosistémicos de considerable interés para la Unión”. Un patrimonio natural En Canarias, la relevancia del medio marino para el desarrollo socioeconómico resulta especialmente significativa. El Archipiélago está considerado punto caliente de biodiversidad marina en el Atlántico centro-oriental, con más de 7.000 especies y numerosos endemismos macaronésicos, favorecidos por sus particulares condiciones biogeográficas. Su dimensión también es excepcional desde el punto de vista territorial: la Demarcación Marina Canaria (DM CAN) abarca 486.168 kilómetros cuadrados, el 45,3% de toda la superficie marítima española. Esta riqueza natural también desempeña un papel estratégico frente al cambio climático. El informe destaca la importancia de los ecosistemas costeros y, especialmente, de las praderas de plantas marinas, fundamentales para la productividad primaria y la captura de carbono. Por ello, considera que garantizar una protección efectiva de las aguas constituye un “desafío insoslayable” para construir, de aquí a 2030, una red funcional capaz de reforzar la resiliencia frente al calentamiento global. Construir un modelo sostenible El CES recalca que la protección del mar “no es solo un atractivo turístico”, sino una condición imprescindible para el futuro de las islas. De ella depende tanto la supervivencia de la pesca artesanal tradicional como el mantenimiento de los medios de vida de las comunidades costeras. Al mismo tiempo, revertir el deterioro ambiental permitiría abrir nuevas oportunidades de diversificación económica vinculadas a una economía azul sostenible. “No debemos dilatar más en el tiempo la implantación de un modelo que equilibre el desarrollo social y económico de la ciudadanía con la conservación de nuestras aguas, el fondo marino, la biodiversidad propia y los hábitats naturales concurrentes”, urge la entidad.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "La eclosión del tinerfeño Nico Paz",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/nico-paz-tenerife-como-real-madrid-futuro/",
+   "publicada": "2026-12-26T00:00+00:00",
+   "vista": "2026-12-26T03:31+00:00",
+   "resumen": "En su segunda temporada en Italia, el mediapunta de la selección argentina jugó 40 partidos, marcó 13 goles, y el Como terminó cuarto y se clasificó para la Champions League. Fue elegido mejor centrocampista de la Serie A",
+   "texto": "Nicolás Paz Martínez nació en Santa Cruz de Tenerife el 8 de septiembre de 2004. Su padre, Pablo Paz , fue defensa del CD Tenerife, medallista olímpico y mundialista con Argentina en 1998. Su madre es española. Nico empezó en el Atlético San Juan, del barrio de María Jiménez, pasó por la cantera del CD Tenerife y de ahí a La Fábrica del Real Madrid , donde recorrió todas las categorías hasta el Castilla. Debut de blanco Con el primer equipo blanco debutó en noviembre de 2023, en Champions ante el Braga, y marcó su primer gol ante el Nápoles. Formó parte de la plantilla campeona de Europa en 2024, pero jugó solo ocho partidos oficiales. En el Real Madrid, a esa edad, el camino estaba tapado. Así que en el verano de 2024 hizo lo que hacen los valientes: se fue. Fichó por el Como 1907, recién ascendido a la Serie A italiana, por unos 6 millones de euros por la mitad de sus derechos. El conjunto blanco se guardó opciones de recompra. Nadie imaginaba entonces lo que venía. Explosión en Italia En su primera temporada en Italia, la 2024/25, jugó 35 partidos, con 6 goles y 8 asistencias. En la segunda, la 2025/26, explotó: 40 partidos, 13 goles, y el Como terminó cuarto en la Serie A y se clasificó por primera vez en su historia para la Champions League. Fue elegido mejor centrocampista de la Serie A. Un chico de 21 años, de Santa Cruz de Tenerife, mandando en el fútbol italiano. Y esta temporada va a más. El Como es quinto en la Serie A, empatado a puntos con la Roma, y cuarto en la fase liga de la Champions, en puestos de acceso directo a octavos. Nico Paz lleva 5 goles y 5 asistencias en liga, y 3 goles y 5 asistencias en Europa. En el último encuentro del año, sin ir más lejos, marcó el gol del empate en San Siro ante el AC Milan, apareciendo en el segundo palo. Silenciar el mítico San Siro no es poca cosa. En diciembre ha sido elegido futbolista revelación del año en Italia en los premios de La Gazzetta dello Sport. Su impacto en el Como se entiende mirando a su entrenador. Cesc Fàbregas cambió el sistema del equipo para darle sitio: pasó a un 4-2-3-1 con Nico Paz de mediapunta, con el 10 a la espalda, libre para recibir entre líneas, girarse, filtrar el último pase y llegar al área con esa zurda que tiene. Fàbregas lo resume así: “Un jugador con personalidad y continuidad. La táctica es muy importante, pero las ganas y la personalidad también lo son”. Y el propio Nico devuelve el elogio: “El entrenador es fantástico. Ha jugado en la élite y sabe de lo que habla: es un orgullo escucharlo y aprender de él”. El pasado mes de junio, Real Madrid y Como acordaron que seguiría en Italia esta temporada, con el Real Madrid conservando una opción de recompra para 2027/28. La prensa habla de cifras enormes, 60 millones pagados por el Como por la totalidad de sus derechos y una recompra de 80, aunque ningún club lo ha confirmado oficialmente. El presidente del Como, Mirwan Suwarso, lo dijo con una sonrisa en diciembre: “Nosotros lo compramos por seis millones. Creo que hicimos un buen negocio al pasar de seis a 80”. Inter de Milán, Arsenal y Manchester United lo siguen muy de cerca, según la prensa. Pero Nico Paz lo tiene claro, y lo dijo al recoger el premio de La Gazzetta: “Creo que quedándome en el Como tomé la mejor decisión para esta etapa de mi carrera. Es el lugar ideal para mejorar”. Selección Queda su otra historia, la de la selección. Nacido en Tenerife, eligió Argentina, el país de su padre. Debutó con la absoluta en octubre de 2024 ante Bolivia y en su primer partido asistió a Leo Messi en un gol. “Cuando tenía cinco años, soñaba con jugar con él, pero no creía que lo conseguiría”, ha contado. En el Mundial de 2026 formó parte de la Argentina subcampeona, que perdió la final ante España (1-0) con el gol de Ferrán Torres, y hasta entró por el propio Messi en un partido. Hay informaciones que lo sitúan ya con el dorsal 10 de la albiceleste tras la etapa de Leo en la albiceleste. Palabras mayores. Así que tenemos a dos tinerfeños, Pedri y Nico Paz, ordenando el juego de dos equipos de Champions en España e Italia (Barça y Como). Uno de Tegueste, otro de Santa Cruz. La isla exporta talento, y del bueno. Próximo futuro El próximo futuro de Nico Paz tiene fecha, aunque todavía no tenga destino. El tinerfeño acabará la temporada en el Como, porque enero está cerrado y nadie en su entorno contempla una salida en invierno, y todo se concentrará en el verano de 2027, cuando el Real Madrid podrá ejercer la opción unilateral de recompra que conservó en el acuerdo de junio pasado. Ese acuerdo, anunciado oficialmente por los dos clubes, dejó a Nico en Italia esta temporada, a petición del propio jugador, y guardó para el Real Madrid la llave de su regreso en la temporada 2027-28. De todas formas, la decisión no parece tan cerrada como algunos titulares han querido vender. Citando fuentes del club blanco, todavía no hay una decisión tomada sobre ejecutar la recompra, mientras otras informaciones anteriores daban el regreso del tinerfeño por hecho.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Virgilio Díaz Rodríguez y el arte de hacer pequeño lo grande en Tacoronte",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/virgilio-diaz-maquetas-historia-tacoronte/",
+   "publicada": "2026-12-26T00:00+00:00",
+   "vista": "2026-12-26T03:31+00:00",
+   "resumen": "Virgilio Díaz Rodríguez es el autor del portal navideño de la Casa de la Cultura de Tacoronte, que incluye maquetas y miniaturas de quince inmuebles emblemáticos y espacios públicos que forman parte del pasado y el presente del municipio",
+   "texto": "La mezcla de estrés, aburrimiento y miedo provocada por la pandemia de covid-19 despertó en Virgilio Díaz Rodríguez una pasión que hasta ese momento desconocía: la construcción de maquetas y miniaturas en madera de inmuebles históricos y emblemáticos de Tacoronte . La idea inicial fue hacer una pintura, pero pronto comprobó que no era lo suyo, así que decidió reunir materiales reciclados de su casa y empezar a crear, apoyándose en libros, fotografías, internet, charlas con vecinos y su propia memoria. Trabajaba a ratos y en ocasiones, se alargaba “hasta las doce de la noche porque quería terminarlas cuanto antes”, comenta. La primera maqueta que hizo, inspirada en una fotografía, fue la del hotel Camacho, inaugurado en 1896 y recordado por haber alojado, entre sus visitantes ilustres, al rey Alfonso XIII durante su visita al municipio el 28 de marzo de 1906. Animado por un resultado que califica de “espectacular”, se atrevió con el santuario del Cristo, cuya fachada “sacó perfecta”. Todo es madera, salvo las tejas, elaboradas con caña silvestre, “esas que están por los barrancos”, precisa. Le siguió la iglesia de Santa Catalina, que define como “su joya” y también la que más tiempo y trabajo le exigió, al reproducir en madera los retablos, las columnas y las mismas imágenes que se encuentran en el templo. Hasta hace pocos años, las manualidades eran un terreno desconocido para Virgilio. Por eso, cuando los integrantes de su familia vieron las primeras maquetas, “casi no se lo creían”. “Todo el mundo está asombrado, hasta yo”, bromea. No es para menos, en cada trabajo cuida hasta el mínimo detalle, como el coche fúnebre que incorporó junto a la iglesia tras adaptar un juguete que le había regalado a su hijo de pequeño y buscar referencias en internet. Con la ayuda de fotografías fue completando las 15 maquetas que se exponen junto al portal navideño en la Casa de la Cultura, un inmueble que también reproduce. Natural de Santa Úrsula, del barrio de La Corujera, llegó muy joven a Tacoronte para trabajar como camarero, pero se enamoró de una mujer de El Pris y echó raíces. Durante los últimos 40 años ejerció como comercial de una conocida marca de helados hasta que, en 2013 y con 65 años, “lo jubilaron”. Durante todos estos años ha desarrollado un intenso trabajo de campo, entrevistando a vecinos y vecinas del municipio para recoger vivencias y detalles de edificios que ya no existen o que han sufrido una transformación profunda. A los ya citados se suman recreaciones de la plaza de la Caridad; el mercado y la antigua plaza de La Estación; el castillo de Óscar Domínguez; el edificio de La Alhóndiga; el restaurante Rotonda de París o la casa de don Manasés, el médico de Tacoronte, ubicada al lado del centro de salud del municipio, y que actualmente se encuentra abandonada. Virgilio muestra los jardines y el hall donde las personas esperaban a que el profesional los atendiera. “Dentro era una preciosidad, porque estaba llena de cristales y azulejos de colores”, apunta Virgilio. Una ensaladilla “de campeonato” También figuran la tienda de Pablo Morales, un comerciante muy conocido de la ciudad, y otro establecimiento de moda que cerró recientemente frente a la plaza de La Estación. “Antes en el mercado de la plaza había un bar que hacía una ensaladilla de campeonato”, detalla, mientras señala la parada de taxis, la entrada y todos los puestos, desde la carnicería de Imeldo, pasando por los locales de Pepe, Juanito, y la imprenta de Ángeles, entre otros. En su casa tiene un salón amplio que le sirve como almacén y taller improvisado. Guarda las piezas por bloques y las de menor peso las tiene ubicadas en una estantería “todas cubiertas con metacrilato, cristal y plástico para evitar el polvo”, ya él trabaja allí mismo. En el caso de las tejas, las deja uno o dos días en gasoil y las pone a secar “para quemar posibles bichitos”, además de aplicarles insecticida de vez en cuando para protegerlas frente a la polilla. Una de las maquetas que más llama la atención es la reproducción del Cine Capitol, en la que se pueden ver la pantalla, las butacas y carteles de las películas que allí se proyectaron junto a las fotos (todas proporcionadas por las familias) de Celedonio, el señor que cuidaba; Andrés, que era el programador y el que proyectaba las películas; y su dueño, Tarsis Morales, tío del actual concejal de Urbanismo, con quien comparte el mismo nombre y apellido. A esa memoria se suma el restaurante Rotonda de París, un local de cocina internacional en Mesa del Mar -hoy en completo estado de abandono-, donde trabajó recién salido del cuartel. Muchas noches se quedaba a dormir allí junto con otros compañeros porque había una habitación con unas camas. Su última obra terminada es una galería comercial frente al mercado de La Estación, con comercios que aún permanecen, como el de Nelly. A este recorrido de maquetas se une el portal navideño, que pueden visitarse de lunes a viernes de 08.00 a 13.00 y de 16.00 a 20.00 y los sábados de 08.00 a 14.00). Entre sus próximos retos figuran la iglesia de Nuestra Señora de Fátima, en Agua García, y la del núcleo costero de El Pris. “Ahora tengo el gusanillo y quiero seguir mientras pueda, porque esto me da vida y no molesto a nadie”, resume. Un puente entre generaciones Más allá de su arte para hacer pequeño lo grande y de haber convertido el encierro en un motivo para seguir mirando adelante, el trabajo de Virgilio es un testimonio que salva del olvido la memoria urbana de Tacoronte. Cada fachada, escaparate o rincón en miniatura funciona como un puente entre generaciones, ya que permite que quienes vivieron aquellos años reconozcan su propia historia y que los más jóvenes entiendan cómo era el municipio antes de transformarse. “Muchas personas mayores cuando ven las maquetas recuerdan cuando iban a los bailes o conocieron a su pareja”, sostiene este tacorontero de 78 años, quien en estos días disfruta estando un par de horas en la Casa de la Cultura, explicando al público su trabajo.",
    "texto_estado": "rss"
   }
  ]
