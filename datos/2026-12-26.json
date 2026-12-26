@@ -6365,6 +6365,322 @@
     }
    },
    "noticias_nuevas": 78
+  },
+  {
+   "hora": "2026-12-26T20:42+00:00",
+   "por_fuente": {
+    "Politico Europe": 0,
+    "Europa Press": 0,
+    "RTP": 0,
+    "Diário de Notícias": 0,
+    "BBC": 0,
+    "Al Jazeera": 1,
+    "DW": 1,
+    "NPR": 0,
+    "Euronews": 0,
+    "France 24": 2,
+    "EUobserver": 0,
+    "RTVE": 0,
+    "elDiario.es": 3,
+    "20minutos": 3,
+    "El Confidencial": 0,
+    "The Objective": 2,
+    "SIC Notícias": 1,
+    "CNN Portugal": 3,
+    "Notícias ao Minuto": 8,
+    "Renascença": 6,
+    "Canarias Ahora": 1,
+    "RTVC": 1,
+    "Diario de Avisos": 1,
+    "Canarias7": 3,
+    "La Provincia": 6,
+    "El Día": 3,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "Politico Europe",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/feed/"
+    },
+    {
+     "fuente": "Europa Press",
+     "error": "HTTPError: 403 Client Error: Forbidden!!! for url: https://www.europapress.es/rss/rss.aspx"
+    },
+    {
+     "fuente": "RTP",
+     "error": "ValueError: no se encontraron noticias en la portada"
+    },
+    {
+     "fuente": "Diário de Notícias",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.dn.pt/"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 30,
+     "repetidas": 29,
+     "antiguas": 1,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T19:03+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T19:31+00:00"
+    },
+    "DW": {
+     "leidas": 127,
+     "repetidas": 25,
+     "antiguas": 101,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T20:30+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T17:13+00:00"
+    },
+    "Euronews": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T19:36+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 22,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T19:35+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 4,
+     "antiguas": 16,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T12:04+00:00"
+    },
+    "RTVE": {
+     "leidas": 55,
+     "repetidas": 34,
+     "antiguas": 18,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 94,
+     "repetidas": 79,
+     "antiguas": 12,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T20:29+00:00"
+    },
+    "20minutos": {
+     "leidas": 183,
+     "repetidas": 152,
+     "antiguas": 27,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T19:58+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 15,
+     "repetidas": 12,
+     "antiguas": 3,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T18:07+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T20:27+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 9,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T19:40+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 47,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T20:31+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 454,
+     "antiguas": 238,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T20:16+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 19,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 81,
+     "repetidas": 44,
+     "antiguas": 36,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T19:49+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 41,
+     "antiguas": 9,
+     "descartadas": 0,
+     "no_noticias": 9,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Diario de Avisos": {
+     "leidas": 20,
+     "repetidas": 19,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T19:58+00:00"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 92,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 5,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T19:06+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 14,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T20:36+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 17,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T20:40+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 60,
+     "repetidas": 7,
+     "antiguas": 53,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 49,
+     "repetidas": 6,
+     "antiguas": 42,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 0,
+     "antiguas": 20,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T18:21+00:00"
+    }
+   },
+   "noticias_nuevas": 45
   }
  ],
  "noticias": [
@@ -19901,6 +20217,546 @@
    "publicada": "2026-12-26T18:58+00:00",
    "vista": "2026-12-26T19:40+00:00",
    "resumen": "¿Cómo nace Aerolaser?",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Paraguay announces evacuation of town before anticipated El Nino flooding",
+   "enlace": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
+   "publicada": "2026-12-26T19:31+00:00",
+   "vista": "2026-12-26T20:42+00:00",
+   "resumen": "Voluntary evacuation comes as powerful El Nino continues to fuel extreme weather and flooding across Latin America.",
+   "texto": "Paraguay announces evacuation of town before anticipated El Nino flooding\nThe voluntary evacuation comes as powerful El Nino continues to fuel extreme weather and flooding across Latin America.\nThe office of Paraguay’s president has announced the preventive evacuation of the town of Alberdi, where storms linked to the weather phenomenon El Nino are causing the Paraguay River to rise.\nIn a social media post on Saturday, the office’s official account stated that authorities are working with the armed forces and the police to facilitate a voluntary evacuation as rising waters threaten to cut access to the only road out of town.\n“In response to the rising waters of the Paraguay River, we have launched a preventive, orderly, and voluntary evacuation operation in Alberdi to keep families from being cut off,” the office said. “With the deployment of SEN, the Armed Forces and the National Police, we are ensuring safe transportation, shelters, humanitarian assistance and the protection of homes.”\nThe town has a population of 7,500 people and is located about 150 kilometres (93 miles) south of the capital city of Asuncion. The AFP news agency reported that the evacuation remains voluntary for the time being and covers Alberdi’s entire population.\n“I know how difficult it is for many families to leave their homes, but I URGE YOU IN THE STRONGEST TERMS,” Paraguayan President Pedro Alliana wrote on X Saturday.\n“The ultimate goal is a complete evacuation,” General Manuel Rodriguez, the military official overseeing the evacuation, told AFP. “We have a 48-hour window.”\nThe town has a single road in and out of town and risks becoming isolated if the route is flooded by the swollen river.\nThe government has said in recent days that it is preparing for the effects of the rising waters in communities along the Paraguay River, sharing photos of rows of sandbags and heavy equipment moving earth in the area of Cateura on Friday.\nThe evacuation comes as an unusually strong El Nino continues to fuel extreme weather, including heavy rain and flooding, across the Americas. The United Nations has said that El Nino will peak in January.\nParaguay’s government declared a “climate catastrophe” on December 23 in response to El Nino, which the presidency says has already forced the evacuation of 50,000 people across the country. At least 12 people were killed amid fierce storms in Paraguay earlier in December.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "DW",
+   "bloque": "Internacional / Europa",
+   "bloque_principal": "Internacional",
+   "titulo": "Syrian mother and toddler daughter deported from Germany",
+   "enlace": "https://www.dw.com/en/syrian-mother-and-toddler-daughter-deported-from-germany/a-80298655?maca=en-rss-en-all-1573-rdf",
+   "publicada": "2026-12-26T20:30+00:00",
+   "vista": "2026-12-26T20:42+00:00",
+   "resumen": "A woman and her four-year-old daughter had been detained at Munich Airport since November. The case has attracted national attention and even an intervention from a UN committee.",
+   "texto": "Syrian mother and toddler daughter deported from Germany\nDecember 26, 2026\nGermany deported a Syrian mother and child on Saturday after they had been stuck in limbo for six weeks at Munich Airport.\nThe two had applied for asylum, hoping to reunite with the child’s father, who has lived in Germany since 2023 with subsidiary protection status.\nBut after Germany repeatedly rejected their asylum applications, the dramatic case attracted national attention and even a rare intervention from the UN Committee for the Rights of the Child, which called on Germany to halt any deportation and free the mother and daughter from detention.\n\"They brought this four-year-old girl and her mother to Damascus even though the UN Committee on the Rights of Child had expressly requested two days earlier that it not do so,\" the family’s lawyer Anna Frölich told DW.\n\"So in my view, it's a clear breach of international law. A state like Germany that accepts a complaints procedure designed to protect children, but then creates irreversible effects before a decision has been made, renders that right worthless,\" she added.\nHowever, Germany's Interior Ministry said that \"the two individuals had previously attempted to enter Germany without authorization.\"\nMother, child held in Munich Airport\nThe mother and daughter, who are Syrian Kurds, flew to Germany last month to reunite with the child’s father.\nThe father has lived in Germany since 2023 under subsidiary protection status — a humanitarian residence permit for individuals who have been deemed not to qualify for full refugee status. It can be a pathway to permanent residency but individuals typically cannot leave the country without jeopardizing their status.\nIn 2025, the German government introduced a two-year suspension for family reunification visas for people with subsidiary protection status. Nevertheless, the mother and daughter flew to Munich on November 14.\nWhen the two were unable to present valid documents, they were denied entry to Germany and their asylum application — based on fear for their safety in Syria as members of an ethnic minority — was rejected.\nWhile they appealed to the Munich Administrative Court and Germany's Federal Constitutional Court, they remained detained inside the transit zone of Munich Airport for weeks.\nThe court ultimately upheld the judgement that the mother and daughter face \"neither persecution nor serious harm\" in Syria.\nAuthorities then attempted to deport the mother and daughter on Christmas Eve. They were taken onto a plane, handcuffed, and sat separately from one another.\nTheir lawyer, Frölich, told DW that the two began to panic, cry and shout, causing other passengers to have emotional reactions. The situation escalated to the point that the pilot refused to fly while the mother and daughter remained on board.\nAuthorities then made another deportation attempt on December 26, which was carried out successfully. Frölich told DW that the mother and daughter are now \"mentally, totally broken\" after arriving in Damascus.\nReligious leaders condemn Christmas deportation\nAs the mother and daughter remained in limbo at Munich Airport, their case attracted more and more attention, which came to a head over Christmas.\nÜwen Ergün, head of the non-profit Children's Right Forum (KRF), which sees itself as a kind of independent ombudsman for children's rights in Germany, made an appeal to Interior Minister Alexander Dobrindt on Christmas Day to halt the deportation.\n\"This is about whether Germany will keep its word to a four-year-old child,\" he said.\nOther groups including ProAsyl, the Bavarian Refugee Council and Christian asylum seeker support organization \"matteo\" have condemned the deportation, as have several prominent religious leaders.\n\"The deportation of a Syrian mother and her four-year-old daughter — and on Christmas, of all days — is deeply at odds with the Christian understanding of family and humanity,\" said Bavarian Protestant Bishop Christian Kopp in comments carried by the Süddeutsche Zeitung.\n\"In my view, it is also hardly compatible with the rights of the child. I urge political leaders to refrain from deporting this family or, at the very least, to suspend the deportation so that the case can be properly reviewed by the courts,\" he added.\nUN committee weighs in\nThe case caught the attention of the UN Committee on the Rights of the Child, which made a rare intervention on Christmas Eve.\nThe committee made an interim request to reunite the family while it formally analyzes the case.\nIn a document seen by DW, the committee specifically requested Germany \"to refrain from removing [the mother and child] to Syria, to immediately terminate their detention at the Combined Transit and Deportation Detention Facility (KTA) at Munich Airport, and to allow them to reunite with the child's father, pending the committee's examination of the communication.\"\nWhile the German government did not immediately issue a public response, the Federal Police told the lawyer that the UN committee's request was \"not legally binding.\"\nWhile typical avenues for appeal have been exhausted, Frölich said that \"there are so many small questions which are still not clarified\" in terms of both the UN committee's investigation as well as recent changes to European migration law. She said the family would not give up their fight.\n\"It’s really crazy that Germany violated international law,\" Frölich said. \"It’s really embarrassing that on Christmas Eve and December 26, they took these actions.\"",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "France 24",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Hezbollah supporters keep up Beirut airport roads blockade in fresh protests",
+   "enlace": "https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests",
+   "publicada": "2026-12-26T19:35+00:00",
+   "vista": "2026-12-26T20:42+00:00",
+   "resumen": "Hezbollah supporters blocked roads to Beirut's airport Saturday as the group demanded the release of people detained over seized explosives and the reversal of a March ban on its military and security activities. The blockade is the longest demonstration yet in weeks of protests against Lebanese authorities, who are seeking to disarm the Iran-backed group.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fr"
+  },
+  {
+   "fuente": "France 24",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Israeli strikes on Gaza kill at least 11, including child",
+   "enlace": "https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence",
+   "publicada": "2026-12-26T18:17+00:00",
+   "vista": "2026-12-26T20:42+00:00",
+   "resumen": "Israeli strikes in Gaza on Saturday killed at least 11 people, including a child, bringing to at least 78 the number of Palestinians killed since Gadi Eisenkot's new government took office on December 10, according to the territory's health ministry.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence"
+  },
+  {
+   "fuente": "elDiario.es",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Cientos de seguidores de Netanyahu se enfrentan a la Policía y cortan una autopista en Tel Aviv",
+   "enlace": "https://www.eldiario.es/internacional/cientos-seguidores-netanyahu-enfrentan-policia-cortan-autopista-tel-aviv_1_13760216.html",
+   "publicada": "2026-12-26T20:22+00:00",
+   "vista": "2026-12-26T20:42+00:00",
+   "resumen": "La Policía ha solicitado a los manifestantes que cumplan la ley y \"no conviertan una protesta legal en desórdenes violentos\", y ha advertido que no tolerará \"bloqueos ilegales de carreteras ni acciones que pongan en peligro vidas humanas\" Netanyahu recurre al racismo para incendiar la calle contra el nuevo Gobierno de Israel Cientos de manifestantes que protestaban este sábado en Tel Aviv contra el Gobierno del nuevo primer ministro israelí, Gadi Eisenkot, en una concentración convocada por el líder de la oposición, Benjamín Netanyahu , han roto los perímetros de seguridad policiales y han ocu",
+   "texto": "Cientos de seguidores de Netanyahu se enfrentan a la Policía y cortan una autopista en Tel Aviv\n1\nCientos de manifestantes que protestaban este sábado en Tel Aviv contra el Gobierno del nuevo primer ministro israelí, Gadi Eisenkot, en una concentración convocada por el líder de la oposición, Benjamín Netanyahu, han roto los perímetros de seguridad policiales y han ocupado la autopista Ayalón, donde se han enfrentado a los agentes, además de prender fuego y lanzar objetos pirotécnicos, según la Policía israelí.\n“Hacemos una clara distinción entre quienes protestan legalmente en el cruce de Begin-Kaplan y quienes entraron en la autopista Ayalón, bloquearon el tráfico y participaron en desórdenes violentos”, ha defendido la Policía en un comunicado, acompañado de un vídeo de los disturbios.\nLa Policía pidió a los manifestantes que cumplan la ley y “no conviertan una protesta legal en desórdenes violentos”, y advirtió de que no tolerará “bloqueos ilegales de carreteras ni acciones que pongan en peligro vidas humanas”.\nEn el cruce de Karkur, en el norte, los manifestantes cortaron el tráfico en todas las direcciones y la Policía detuvo a un hombre que agredió a un agente, mientras que otra protesta comenzó a la entrada de Jerusalén, según comunicados policiales.\nNetanyahu, que se dirigió a los asistentes en Tel Aviv desde un edificio contiguo, pidió a sus seguidores que no agredan a policías ni griten “muerte a los árabes”, pero acusó al Gobierno de vender el Estado a “partidarios del terrorismo”.\nEl líder de la oposición israelí ha arengado a los manifestantes a seguir luchando “hasta que caiga el Gobierno del engaño y el desastre” del nuevo primer ministro, Gadi Eisenkot.\n“Estamos manifestándonos aquí esta noche porque nuestro país está en peligro, porque nuestra democracia está en peligro. El Gobierno de Eisenkot-Líberman vende el Estado a los partidarios del terrorismo y quiere impedir a la mayoría del pueblo ejercer la libertad de expresión y la libertad de manifestarse”, dijo Netanyahu.\nLas protestas de los dos sábados anteriores derivaron también en disturbios en la Ayalón, con gritos de “Muerte a los árabes” y agresiones a policías, periodistas y conductores y transeúntes árabes, según el diario The Times of Israel.\nLa semana pasada, 43 agentes resultaron heridos y hubo unas 45 detenciones, y para este sábado por la noche la Policía había duplicado su despliegue, con unos 2.000 agentes, según el mismo medio.\nLos manifestantes y los líderes de la oposición acusan al Gobierno de Eisenkot de depender del apoyo externo de los partidos árabes, a cuyos diputados tachan de partidarios del terrorismo.\nHoras antes, Eisenkot había denunciado “campañas deliberadas y malintencionadas” de “mentiras y falsedades destinadas a incendiar las calles”. Esta semana las autoridades han detenido al menos a cinco personas por amenazar, agredir o planear atacar a cargos electos, entre ellos el propio Eisenkot.\nOla de detenciones en Israel por amenazas y agresiones contra cargos electos\nLas autoridades israelíes han detenido esta semana al menos a cinco personas por amenazar, agredir o planear atacar a cargos electos, entre ellos el primer ministro, Gadi Eisenkot, en plena ola de protestas de la derecha contra su Gobierno.\n“La Policía de Israel seguirá actuando con determinación y tolerancia cero contra las amenazas a cargos electos y sus familiares, y llevará ante la justicia a los implicados”, señaló la Policía en un comunicado.\nEste sábado, los agentes detuvieron a un vecino de Kiryat Bialik (norte) de 28 años por amenazar de muerte en las redes sociales a un diputado e incitar a la violencia, y el viernes a un hombre de 30 años por agredir a un cargo electo en la localidad de Azur, cerca de Tel Aviv, según dos comunicados policiales.\nLa Policía no identificó a la víctima, pero según el diario Haaretz se trata en ambos casos del diputado Yonatán Shalev, de 24 años, el más joven de la historia de la Knéset (Parlamento) y miembro de Yashar, el partido de Eisenkot. El jueves, además, la Policía había detenido a un hombre de 35 años de Acre (norte) por amenazar a Shalev y a su familia, según Haaretz.\nEl viernes fue arrestado también un vecino de Bat Yam de 29 años que llamó “traidor” en las redes sociales al ministro de Seguridad Pública, Yair Golán, y le amenazó de muerte, según el mismo diario. “Necesitas una bala en la cabeza y la recibirás pronto. Amén”, escribió el detenido, según el portal Ynet.\nLa seguridad de Golán, de quien depende la Policía, fue elevada esta semana al máximo nivel después de que manifestantes intentaran llegar a su casa en Rosh Haayin, donde intentaron agredir a un conductor de autobús árabe y prendieron fuego a un árbol.\nPor otro lado, el joven colono de 20 años detenido en la madrugada del jueves al viernes por el Shin Bet (servicio de seguridad interior) tenía como objetivo a Eisenkot, según la cadena pública Kan.\nLas acusaciones contra él implican “graves sospechas que no son meramente incitación o amenazas en las redes sociales”, según Kan, mientras que hay una orden de secreto sobre los detalles de la investigación.\nLas detenciones se producen en plena ola de protestas de la derecha contra el Gobierno de Eisenkot, que depende del apoyo externo de partidos árabes, y horas después de que el primer ministro alertara de que las “mentiras” contra su Ejecutivo se están traduciendo en “intenciones y actos”.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "elDiario.es",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Illa se compromete a reforzar el autogobierno, el catalán y la convivencia en su mensaje de Navidad",
+   "enlace": "https://www.eldiario.es/catalunya/illa-compromete-reforzar-autogobierno-catalan-convivencia-mensaje-navidad_1_13760183.html",
+   "publicada": "2026-12-26T20:05+00:00",
+   "vista": "2026-12-26T20:42+00:00",
+   "resumen": "El president extiende la mano al nuevo Gobierno \"para acordar todo aquello que sea bueno para el país\" y reclama \"poner la mirada en el futuro y no en el pasado\" tras la victoria de las derechas en las Generales Illa pierde a su interlocutor en La Moncloa y quedan en el aire la financiación autonómica y el traspaso de Rodalies El presidente de la Generalitat, Salvador Illa , se ha comprometido a reforzar “autogobierno, la lengua [catalana] y la convivencia” durante el tradicional mensaje navideño que ha pronunciado con motivo de la fiesta de Sant Esteve. Unas palabras que subrayan su compromis",
+   "texto": "Illa se compromete a reforzar el autogobierno, el catalán y la convivencia en su mensaje de Navidad\nEl presidente de la Generalitat, Salvador Illa, se ha comprometido a reforzar “autogobierno, la lengua [catalana] y la convivencia” durante el tradicional mensaje navideño que ha pronunciado con motivo de la fiesta de Sant Esteve. Unas palabras que subrayan su compromiso con algunos de los aspectos propios de la política catalana que podrían estar en peligro tras la llegada de PP y Vox al Gobierno. Illa, sin embargo, no se ha cerrado a acuerdos con el nuevo Ejecutivo, al que ha “alargado la mano para acordar todo aquello que sea bueno para el país”.\nEl discurso de este sábado ha seguido la pauta a la que el Govern se ciñe desde la resaca de las elecciones generales y que Illa ya puso de manifiesto en su última rueda de prensa: protección y reivindicación ante La Moncloa de aspectos de consenso en Catalunya, pero sin dar el mínimo oxígeno a un posible regreso a la retórica de la confrontación con el Estado que marcó el procés.\nAnte la posibilidad de que un Gobierno beligerante con Catalunya pueda volver a encender la llama del conflicto político, el president ha reclamado “poner la mirada y las energías en el futuro y no en el pasado”. Y ha celebrado, en una línea similar, la definitiva aplicación de la amnistía por la que Catalunya “ha recuperado la plena normalización política, social e institucional” gracias al “esfuerzo y generosidad”, según ha remarcado.\nIlla ha mostrado su total confianza con el futuro de Catalunya, que ha elogiado como una tierra admirada. “Somos un país reconocido en el mundo por nuestra calidad de vida, por nuestra capacidad de integrar y convivir, por nuestra cultura y por nuestra ciencia líder. Somos un país próspero, un país que cuida a las personas más vulnerables en un momento de creciente deshumanización”, ha destacado.\nEl president ha indicado que Catalunya pone la misma ambición “al culminar la Sagrada Família que al proteger a las personas y sus derechos, como es el acceso a la vivienda”. Una ambición que, según ha dicho, pasa por que todos los catalanes puedan disfrutar “de la mejor escuela, de la mejor sanidad, del mejor transporte público y de la mejor seguridad cerca de casa”.\nEn el plano global, el jefe del Govern ha llamado la atención contra el cambio geopolítico, con recuerdo para Gaza y Ucrania, y el cambio climático, que ha recordado que este año ha golpeado a seis comarcas catalanas.\nCuando aún no han pasado dos semanas del fallecimiento de Pasqual Maragall, el president también ha tenido un recuerdo para él, de quien ha recordado sus valores europeístas. “Seguimos plenamente comprometidos con esta primordial causa europea y humanista”, ha dicho Illa.\nEn un guiño al president de la Generalitat fallecido, la música elegida para acompañar el mensaje ha sido la primera de las Variaciones Goldberg, de Johann Sebastian Bach, una de las piezas preferidas de Maragall que en este caso ha interpretado Anna Maria Reverté en el carillón de Palau.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "elDiario.es",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Unamuno y sus viajes: los lugares que marcaron su vida y que todavía podemos visitar",
+   "enlace": "https://www.eldiario.es/viajes/unamuno-viajes-lugares-marcaron-vida-todavia-visitar_1_13752495.html",
+   "publicada": "2026-12-26T20:29+00:00",
+   "vista": "2026-12-26T20:42+00:00",
+   "resumen": "Viajó por curiosidad, por trabajo y también obligado por motivos políticos. A los 90 años de su muerte, seguimos las huellas de Miguel de Unamuno por algunos de los destinos que conoció y describió en sus libros Cómo organizar tu primer viaje a Japón en 2027: las mejores fechas para ir y otros ocho consejos clave Miguel de Unamuno fue un escritor de muchos lugares y también un viajero con distintas motivaciones. Nació en Bilbao, estudió en Madrid y encontró en Salamanca su hogar. Recorrió pueblos y montañas por pura curiosidad, viajó por motivos académicos y culturales y, en dos ocasiones, tuv",
+   "texto": "Unamuno y sus viajes: los lugares que marcaron su vida y que todavía podemos visitar\nMiguel de Unamuno fue un escritor de muchos lugares y también un viajero con distintas motivaciones. Nació en Bilbao, estudió en Madrid y encontró en Salamanca su hogar. Recorrió pueblos y montañas por pura curiosidad, viajó por motivos académicos y culturales y, en dos ocasiones, tuvo que alejarse por razones políticas. Primero fue desterrado a Fuerteventura por oponerse a la dictadura de Primo de Rivera y después vivió exiliado en París y Hendaya.\nEl 31 de diciembre de 2026 se cumplen 90 años de su muerte en Salamanca. Un buen motivo para seguir sus pasos por algunos de los destinos que marcaron su vida. En unos encontraremos casas, plazas y monumentos, mientras que en otros recorreremos los paisajes que le sirvieron de inspiración. Porque no todos sus viajes fueron iguales, y eso hace que seguir su rastro sea todavía más interesante.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Un hombre mata a su esposa y tres de sus hijos en Florida",
+   "enlace": "https://www.20minutos.es/internacional/un-hombre-mata-punaladas-su-esposa-tres-sus-hijos-florida_7077968_0.html",
+   "publicada": "2026-12-26T19:58+00:00",
+   "vista": "2026-12-26T20:42+00:00",
+   "resumen": "Otros dos menores, que han sobrevivido al ataque, y el agresor, de 40 años y que ha intentado quitarse la vida, han sido hospitalizados con heridas graves.",
+   "texto": "Un hombre mata a puñaladas a su esposa y tres de sus hijos en Florida\nBasado en hechos observados y verificados directamente por nuestros periodistas o por fuentes informadas.\nElígenos como tu fuente preferida en Google.\nOtros dos menores, que han sobrevivido al ataque, y el agresor, de 40 años y que ha intentado quitarse la vida, han sido hospitalizados con heridas graves.\nUn hombre presuntamente asesinó este sábado a puñaladas a su esposa y tres de sus hijos en Florida (Estados Unidos) y después intentó suicidarse, informó la policía.\nEl sospechoso y otros dos menores que sobrevivieron al ataque fueron hospitalizados con heridas graves, en un suceso que las autoridades investigan como un caso de \"violencia doméstica\".\nSegún la policía, el hombre, de 40 años y cuya identidad no ha sido revelada, llamó al servicio de emergencias poco después de las seis de la mañana para informar de que había matado a su familia.\nCuando los agentes llegaron al apartamento, situado en San Petersburgo, en el área metropolitana de Tampa, uno de los menores heridos consiguió abrirles la puerta.\nEn el interior encontraron los cuerpos sin vida de una mujer y tres niños, todos con heridas de arma blanca.\nEl subjefe de policía de San Petersburgo, Michael Kovacsev, indicó que los servicios de emergencia trasladaron a los otros dos menores y al sospechoso a un hospital de la zona.\nLas autoridades confirmaron que todos los niños implicados en los hechos tenían menos de 12 años.\nEl oficial calificó el suceso como \"uno de los incidentes más horribles\" a los que ha tenido que enfrentarse y señaló que la policía investiga si algún problema de salud mental pudo influir en el crimen.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Amador Mohedano desvela con quién ha pasado la Navidad: \"Yo nunca estoy solo\"",
+   "enlace": "https://www.20minutos.es/gente/amador-mohedano-desvela-con-quien-ha-pasado-navidad-yo-nunca-estoy-solo_7077966_0.html",
+   "publicada": "2026-12-26T19:57+00:00",
+   "vista": "2026-12-26T20:42+00:00",
+   "resumen": "El hermano de Rocío Jurado está pasando estos días junto a su hijo y a Jacqueline.",
+   "texto": "Amador Mohedano desvela con quién ha pasado la Navidad: \"Yo nunca estoy solo\"\nBasado en hechos observados y verificados directamente por nuestros periodistas o por fuentes informadas.\nElígenos como tu fuente preferida en Google.\nEl hermano de Rocío Jurado está pasando estos días junto a su hijo y a Jacqueline.\nHace un año, Amador Mohedano decidió pasar solo la Nochebuena y el día de Navidad y, un año después, el hermano de Rocío Jurado ha revelado en exclusiva para Fiesta cómo ha vivido estas fechas tan señaladas.\nMohedano ha comentado por teléfono que está \"tranquilito\" en Chipiona y ha confesado quién ha estado haciéndole compañía: \"Tengo un hijo mío que vive conmigo y una prima que está aquí también echándome una mano\".\nPero ellos no han sido los únicos junto a los que Amador Mohedano está pasando la Navidad. La mujer que marcó un antes y un después en su relación con Rosa Benito también lo ha acompañado estos días: \"Está Jacqueline, que la habéis escuchado alguna vez que también vendrá, y la hija también\".\nEl hermano de 'la más grande' ha comentado que quizá también iría \"una pandilla de gitanos a cantar\". \"A lo mejor por bulerías se pueden cantar varias canciones de Rocío Jurado\", ha comentado Mohedano a la reportera de Fiesta.\nEsta ha querido saber si se había sentido un poco solo en estas fechas tan señaladas, pero Amador Mohedano ha sido claro. \"Yo solo no, yo nunca estoy solo\", ha aclarado el entrevistado.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Recuperan casi 140.000 euros de una estafa a una empresa de Granada con 10 implicados",
+   "enlace": "https://www.20minutos.es/andalucia/granada/recuperan-casi-140-000-euros-una-estafa-una-empresa-granada-con-10-implicados_7077964_0.html",
+   "publicada": "2026-12-26T19:39+00:00",
+   "vista": "2026-12-26T20:42+00:00",
+   "resumen": "La operación de la Guardia Civil ha permitido detener a siete personas e investigar a otras tres por su participación en los delitos de estafa, falsificación de documento público y blanqueo de capitales.",
+   "texto": "La Guardia Civil ha recuperado más de 139.000 euros estafados a una empresa granadina mediante la técnica del 'Business Email Compromise' y ha desarticulado una organización criminal con al menos diez implicados. Según ha informado este cuerpo armado, la operación Sumapa ha permitido recuperar los 139.000 euros procedentes de la estafa, detener a siete personas e investigar a otras tres, además de a una empresa, por su participación en los delitos de estafa, falsificación de documento público y blanqueo de capitales. Los hechos se remontan a 2025, cuando una empresa de Padul (Granada) formalizó una denuncia como víctima de un fraude cometido con la manipulación de los datos bancarios de varias facturas comerciales. Como consecuencia del engaño, la empresa llegó a realizar tres transferencias a cuentas controladas por los presuntos autores, por un importe total que superó los 160.000 euros. Las actuaciones se han desarrollado en Lugo, Sanlúcar La Mayor (Sevilla), Sueca (Valencia), Andújar (Jaén), Tarragona y Murcia, además de en la Comunidad de Madrid, donde se encuentra la empresa investigada. Esta modalidad delictiva, conocida como BEC (Business Email Compromise o compromiso del correo corporativo) consiste en la manipulación o suplantación de comunicaciones electrónicas entre empresas con el objetivo de desviar pagos legítimos a cuentas bancarias controladas por los estafadores. Para la estafa los autores alteran los datos bancarios incluidos en las facturas, de manera que las víctimas realizan transferencias convencidas de que están abonando las auténticas. Tras recibir la denuncia, los agentes del EDITE realizaron una serie de gestiones para bloquear rápidamente el dinero transferido, lo que permitió recuperar de forma íntegra los dos primeros pagos efectuados por la empresa perjudicada, así como cerca de 14.570 euros del tercero. Las investigaciones revelaron que el importe correspondiente a esta última transferencia había sido distribuido entre siete cuentas bancarias, las de los seis detenidos y la empresa implicada en los hechos. La operación continúa abierta y no se descartan nuevas detenciones.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "The Objective",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Investigan la muerte de un matrimonio de ancianos en un portal de Salamanca",
+   "enlace": "https://theobjective.com/sociedad/suceso/2026-12-26/investigan-muerte-matrimonio-salamanca/",
+   "publicada": "2026-12-26T20:27+00:00",
+   "vista": "2026-12-26T20:42+00:00",
+   "resumen": "La Policía Nacional investiga la muerte de un matrimonio de ancianos cuyos cuerpos fueron encontrados la mañana del día de Navidad en el portal de un […]",
+   "texto": "Investigan la muerte de un matrimonio de ancianos en un portal de Salamanca\nTodo apunta a una caída accidental sin indicios de violencia en el barrio de La Chinchibarra\nLa Policía Nacional investiga la muerte de un matrimonio de ancianos cuyos cuerpos fueron encontrados la mañana del día de Navidad en el portal de un edificio de Salamanca –y aunque no se descarta ninguna hipótesis, todo apunta a una caída fortuita debida a sus edades avanzadas y sin etiología violenta–, según recoge EFE.\nAsí lo ha detallado este sábado la Subdelegación del Gobierno en Salamanca, que ha explicado que el caso está en manos de la Justicia. El aviso del incidente fue recibido por el Servicio de Emergencias 112 de Castilla y León en torno a las 12.11 de ayer, después de que una persona alertara de la presencia de dos personas tendidas en el interior del inmueble –situado en el número seis de la calle Lazarillo de Tormes, en el barrio de La Chinchibarra–.\nHasta el lugar se desplazaron efectivos de la Policía Nacional y de la Policía Local, así como servicios sanitarios de emergencia, que constataron el fallecimiento de ambas personas. Los primeros datos indican que los fallecidos –de unos ochenta años– eran un matrimonio, aunque las circunstancias en las que se produjeron las muertes continúan bajo investigación policial.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "The Objective",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Ryanair lanza una oferta de 20 millones de plazas para viajar en 2027 desde 39,99 euros",
+   "enlace": "https://theobjective.com/economia/2026-12-26/ryanair-oferta-20-millones-plazas-viajar-2027/",
+   "publicada": "2026-12-26T19:52+00:00",
+   "vista": "2026-12-26T20:42+00:00",
+   "resumen": "Ryanair ha lanzado este sábado, 26 de diciembre, una oferta de más de 20 millones de asientos para viajar en 2027, con precios desde 39,99 euros […]",
+   "texto": "Ryanair ha lanzado este sábado, 26 de diciembre , una oferta de más de 20 millones de asientos para viajar en 2027 , con precios desde 39,99 euros para quienes reserven con antelación, una promoción que estará disponible durante nueve días , hasta el próximo lunes 4 de enero , según ha informado la aerolínea irlandesa en un comunicado. Los billetes se podrán reservar a través de la página web y la aplicación móvil de Ryanair , que recomienda realizar las reservas antes del 4 de enero para aprovechar los precios promocionales y advierte de que las tarifas podrían subir más adelante durante el nuevo año y de que las ofertas podrían agotarse rápidamente . La compañía anima a los viajeros a aprovechar esta oferta para organizar sus viajes del próximo año, tanto para recorrer Europa con amigos como para realizar escapadas románticas a ciudades como París o Venecia y disfrutar de vacaciones familiares en destinos de sol y playa en España . Ryanair añade casi 565.000 plazas adicionales en España para la campaña de Navidad THE OBJECTIVE La portavoz de Ryanair para España , Alejandra Ruiz , ha señalado que, tras las fiestas navideñas, es el momento de reservar las vacaciones de 2027 . «Tanto si buscas sol, playa, ciudad o todo a la vez, la Mega Oferta de Asientos 2027 de Ryanair , con más de 20 millones de asientos disponibles desde 39,99 euros , ofrece una relación calidad-precio increíble», ha declarado. Además, ha destacado que la compañía cuenta con una red de más de 235 destinos y ha animado a los viajeros a reservar antes del lunes 4 de enero , ya que las ofertas podrían agotarse rápidamente. Ryanair gana un 15% menos y alerta de un sobrecoste de 2.000 millones en combustible THE OBJECTIVE Entre los destinos recomendados por Ryanair para visitar en 2027 se encuentran Agadir , en Marruecos; Oporto , en Portugal; Bari , en Italia; Pula , en Croacia; Bilbao , en España; Sarajevo , en Bosnia; Bratislava , en Eslovaquia; Sofía , en Bulgaria; Budapest , en Hungría, y Tirana , en Albania. La promoción empieza hoy, 26 de diciembre , y finalizará el lunes 4 de enero . Las reservas se pueden realizar a través de la página web o la aplicación móvil de Ryanair .",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "SIC Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Espaço aéreo da Polónia violado por drone russo",
+   "enlace": "https://sicnoticias.pt/mundo/europa/2026-12-26-espaco-aereo-polaco-violado-por-drone-russo-0d9072c3",
+   "publicada": "2026-12-26T19:40+00:00",
+   "vista": "2026-12-26T20:42+00:00",
+   "resumen": "É a segunda vez que acontece no espaço de um mês.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: HTTP Forbidden for url: https://sicnoticias.pt/mundo/europa/2026-12-26-espaco-aereo-polaco-violado-por-drone-russo-0d9072c3"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Presidente da República \"optou por uma decisão salomónica\" no Orçamento do Estado",
+   "enlace": "https://cnnportugal.iol.pt/videos/presidente-da-republica-optou-por-uma-decisao-salomonica-no-orcamento-do-estado/6b3021150cf2c0fc744bb1aa",
+   "publicada": "2026-12-26T20:31+00:00",
+   "vista": "2026-12-26T20:42+00:00",
+   "resumen": "&lt;p&gt;Francisco Rodrigues dos Santos, comentador da CNN Portugal, analisou a decis&#xe3;o do Presidente da Rep&#xfa;blica de aprovar o Or&#xe7;amento do Estado pedindo a fiscaliza&#xe7;&#xe3;o sucessiva de tr&#xea;s normas pelo Tribunal Constitucional.&lt;/p&gt;",
+   "texto": "Presidente da República \"optou por uma decisão salomónica\" no Orçamento do Estado\n\t                Há 9 min\n\t            \nFrancisco Rodrigues dos Santos, comentador da CNN Portugal, analisou a decisão do Presidente da República de aprovar o Orçamento do Estado pedindo a fiscalização sucessiva de três normas pelo Tribunal Constitucional.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Seguro \"tomou a decisão inevitável\" sobre o Orçamento do Estado",
+   "enlace": "https://cnnportugal.iol.pt/videos/seguro-tomou-a-decisao-inevitavel-sobre-o-orcamento-do-estado/6b30202a0cf2c0fc744bb1a9",
+   "publicada": "2026-12-26T20:16+00:00",
+   "vista": "2026-12-26T20:42+00:00",
+   "resumen": "&lt;p&gt;O comentador da CNN Portugal Pedro Costa analisou a decis&#xe3;o do Presidente da Rep&#xfa;blica de aprovar o Or&#xe7;amento do Estado pedindo a fiscaliza&#xe7;&#xe3;o sucessiva de tr&#xea;s normas.&lt;/p&gt;",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"A sensação que fica é que os dois lados aceitaram estas tréguas para agradar aos EUA\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/a-sensacao-que-fica-e-que-os-dois-lados-aceitaram-estas-treguas-para-agradar-aos-eua/6b30132c0cf29f111c0f82c0",
+   "publicada": "2026-12-26T19:39+00:00",
+   "vista": "2026-12-26T20:42+00:00",
+   "resumen": "&lt;p&gt;O comentador de Internacional da CNN Portugal Alberto Cunha analisou os mais recentes desenvolvimentos da guerra da Ucr&#xe2;nia.&lt;/p&gt;",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Ataque sem precedentes a Cristiano Ronaldo: \"Triste fim de carreira\"",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3105229/ataque-sem-precedentes-a-cristiano-ronaldo-triste-fim-de-carreira#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-26T20:16+00:00",
+   "vista": "2026-12-26T20:42+00:00",
+   "resumen": "",
+   "texto": "O diário Die Welt , um dos jornais com maior circulação na Alemanha, publicou, ao início da manhã deste sábado, um extenso artigo em que faz um balanço do que foi o ano desportivo de Cristiano Ronaldo e com palavras pouco meigas para o português. Numa peça intitulada \"O triste fim de carreira de Ronaldo no deserto\", a publicação germânica reflete sobre os feitos de CR7 no ano civil, mas também fala de um ano de 2026 \"profundamente manchado por desilusões sucessivas\". \"Após a sua humilhante saída da seleção portuguesa, Cristiano Ronaldo ficou apenas com a marca de 1000 golos. Mas a euforia em torno dele e do futebol saudita acabou. Um triste fim para a sua carreira aproxima-se\", começa por introduzir o jornal. \"Foi um ano repleto de marcos importantes para Cristiano Ronaldo. O jogador português tornou-se o primeiro a marcar pelo menos um golo em seis Campeonatos do Mundo diferentes e o jogador mais velho a ser titular num Mundial. A isto acrescentam-se o primeiro título de campeão da Arábia Saudita e uns impressionantes 33 golos em jogos oficiais no ano civil de 2026 - o que aproxima cada vez mais o jogador de 41 anos da sua meta tão almejada de 1000 golos\", recorda o jornal, antes de passar aos pontos negativos. \"Mas foi, acima de tudo, um ano de desilusões: primeiro, a derrota na final da Liga dos Campeões da Ásia 2 contra o Gamba Osaka, quando, frustrado, não compareceu à cerimónia de entrega de prémios. Depois, a eliminação nos oitavos de final do Mundial contra a Espanha, após exibições na sua maioria fracas. E, por fim, a saída da seleção nacional, marcada por desentendimentos. Na sequência de um desentendimento com o selecionador Jorge Jesus, partiu por iniciativa própria dos jogos internacionais em outubro e anunciou, em novembro, a sua despedida após 234 jogos pela seleção\", escreve o Die Welt. Com o vínculo contratual a expirar no próximo verão, e ainda sem novidades sobre esse capítulo, a publicação sugere que a ideia de Cristiano Ronaldo pode ser a de jogar ao lado do filho Cristiano Ronaldo Jr., antes de finalizar a carreira. \"Ainda não se sabe se Ronaldo irá renovar o seu contrato, que termina no verão, depois de atingir a marca dos 1000 golos. É possível que ele esteja à espera de disputar um jogo oficial ao lado do filho, Cristiano Jr. (16). Há três semanas, o jogador da equipa sub-17 do Al-Nassr teve a oportunidade de treinar pela primeira vez com os profissionais. Independentemente de quando ele se retirar: sem Ronaldo, o futebol do país perderá em breve o seu ícone. Embora a liga continue a investir em estrelas, os 497 milhões de euros gastos em transferências no verão representam o valor mais baixo desde a recuperação da liga em 2023 (na altura, 974 milhões)\", refere o artigo. \"No entanto, o Mundial2034 continua a ser o grande objetivo para o Estado, para quem a indústria do desporto e do entretenimento é uma das 13 áreas estratégicas de atuação, com vista a investir de forma orientada para o futuro os milhares de milhões provenientes da exploração de petróleo e gás. Contudo, até os pomposos planos para o Mundial estão a ser parcialmente revistos em baixa. Assim, a construção de cinco estádios foi suspensa por tempo indeterminado\", termina o artigo. És tu, Cristiano Ronaldo? Alisson vai à loucura após completar desafio Em pausa de Natal, e dias antes do tradicional Boxing Day, Alisson Becker, jogador brasileiro do Liverpool, foi filmado no jardim de casa a cumprir um desafio e a festejar como Cristiano Ronaldo. Notícias ao Minuto | 16:25 - 25/12/2026",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Jogador de Counter-Strike morto no Natal por familiar da namorada",
+   "enlace": "https://www.noticiasaominuto.com/tech/3105213/jogador-de-counter-strike-morto-no-natal-por-familiar-da-namorada#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-26T20:08+00:00",
+   "vista": "2026-12-26T20:42+00:00",
+   "resumen": "",
+   "texto": "Roope Simpanen, jogador profissional de Counter-Strike, foi morto na manhã de Natal, na Tailândia. O homem, de 32 anos, foi morto na sequência de uma desavença familiar, à entrada de um complexo residencial em Pattaya, na província de Chonburi, na Tailândia. Simpanen e a sua namorada tinham participado numa festa de véspera de Natal na casa da irmã mais nova desta. De acordo com o Khaosod English, o casal saiu após uma discussão e regressou para ir buscar um telemóvel que ela tinha deixado para trás. O autor do crime é um homem de 35 anos, marido da cunhada do jogador finlandês, que confessou o seu ato, e alegou ter agido por vingança em defesa da sua mulher. Quando as autoridades chegaram ao local, pelas 2h30 da madrugada de sexta-feira, encontraram Roope Simpanen ferido com gravidade. Apesar das tentativas de reanimação realizadas pelas equipas médicas, o óbito acabou por ser declarado no local. O jornal Thai Examiner informou que as autoridades ainda não divulgaram publicamente as acusações formais contra o suspeito. Leia Também: Colisão de autocarro e dois ligeiros em Olhão: Há 4 feridos (um grave)",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Tensão com Cuba. EUA mobilizam 20 aviões de reabastecimento para Florida",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3105230/eua-mobilizam-20-avioes-de-reabastecimento-para-a-florida-em-tensao-com-cuba#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-26T20:05+00:00",
+   "vista": "2026-12-26T20:42+00:00",
+   "resumen": "",
+   "texto": "As Forças Armadas norte-americanas mobilizaram nas últimas 24 horas cerca de 20 aviões de reabastecimento para a Florida, a menos de 150 quilómetros de Cuba, segundo uma análise de dados de voo divulgada hoje pela agência de notícias AFP. A movimentação de meios militares ocorre num contexto de crescente especulação sobre uma eventual intervenção militar norte-americana em Cuba, depois de o Presidente dos Estados Unidos (EUA), Donald Trump, ter afirmado, na quinta-feira, que tomaria uma decisão \"nas próximas semanas\". Vários órgãos de comunicação social noticiaram que a Casa Branca e as Forças Armadas norte-americanas estão a elaborar planos para uma eventual intervenção militar na ilha caribenha. Entre os aparelhos mobilizados estão aviões de reabastecimento KC-135 Stratotanker e KC-46A, provenientes de bases militares nos estados de Washington, Ohio, Kansas, Califórnia e Nova Jérsia. Os aviões aterraram na base aérea de MacDill, em Tampa, e no aeroporto Cecil, em Jacksonville, ambos no estado da Florida, cujo extremo sul fica a uma distância de apenas 145 quilómetros de Cuba. A análise dos dados da plataforma de monitorização de voos ADS-B Exchange não reflete necessariamente a totalidade das movimentações das Forças Armadas norte-americanas, que podem deslocar aparelhos sem que os seus trajetos constem dos registos públicos, segundo a AFP. Entretanto, vários congressistas norte-americanos, tanto democratas como republicanos, manifestaram nas últimas horas a sua oposição a uma eventual intervenção militar em Cuba. \"Não queremos mais mortes noutra guerra para mudar um regime, desta vez em Cuba\", escreveu hoje na rede social X o senador democrata Rubén Gallego. O senador democrata eleito Abdul El Sayed também advertiu que uma intervenção militar na ilha seria \"injustificada, injustificável e ilegal\", questionando os benefícios de uma operação para a população norte-americana. \"De que forma contribui isto para resolver a crise do custo de vida no nosso país? De que forma torna a gasolina ou os alimentos mais acessíveis? Não o faz\", afirmou Abdul El Sayed. Também o senador republicano Bill Cassidy manifestou a sua oposição a qualquer operação militar contra Cuba que não tenha a aprovação prévia do Congresso norte-americano. \"Um ataque preventivo contra Cuba deveria ser aprovado pelo Congresso, a menos que exista uma ameaça iminente para os Estados Unidos. Não foi feito qualquer esforço para demonstrar que Cuba representa um risco significativo para a segurança nacional dos Estados Unidos\", afirmou Bill Cassidy, do Partido Republicano de Trump. O congressista republicano Thomas Massie também manifestou a sua oposição às guerras no Irão, na Ucrânia e em Gaza, bem como à \"próxima guerra que está para vir\". Nos últimos dias, passageiros de um navio de cruzeiro avistaram um navio de guerra norte-americano ao largo da costa oriental de Cuba, um episódio que o Comando Sul dos Estados Unidos associou à realização de exercícios militares. A Administração Federal de Aviação dos Estados Unidos (FAA) também alterou algumas rotas de voos com destino ao sul da Florida, incluindo ligações internacionais para Miami, alegando a realização de \"operações especiais\", sem adiantar pormenores. Na semana passada, Donald Trump afirmou que algo \"muito espetacular e positivo\" aconteceria em Cuba nos próximos dois anos, ou talvez \"mais depressa\". Leia Também: Cuba \"defender-se-á militarmente até o fim\" contra os EUA",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"Que cara de sonsa\". Pipoca Mais Doce abre o álbum das suas fotos antigas",
+   "enlace": "https://www.noticiasaominuto.com/fama/3101266/que-cara-de-sonsa-pipoca-mais-doce-abre-o-album-das-suas-fotos-antigas#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-26T20:00+00:00",
+   "vista": "2026-12-26T20:42+00:00",
+   "resumen": "",
+   "texto": "Ana Garcia Martins, conhecida como A Pipoca Mais Doce, foi aos seus álbuns mais antigos e decidiu partilhar parte deles com os seguidores do Instagram. A criadora de conteúdo digital mostrou na sua conta oficial de Instagram imagens que vão desde a infância, passam pela adolescência e culminam na vida adulta. Atualmente com 45 anos, Pipoca Mais Doce mostrou fotos suas no infantário, durante as férias em família no Algarve, em Manta Rota, e outras com o pai ou os avós. \"Que cara de sonsa. Deus me ajude\", escreveu numa das imagens, que revelaram como era Ana Garcia Martins na adolescência. Veja na galeria todas as fotografias antigas partilhadas, que nos mostram versões até aqui desconhecidas de A Pipoca Mais Doce. \"Nunca passei por uma dor igual à da Judite, rezo para não passar\" Ana Garcia Martins, mais conhecida como A Pipoca Mais Doce, escreveu um emotivo texto na sequência da morte de Judite Sousa, partilhando uma reflexão sobre a morte e mencionando a grande perda da jornalista: a partilha do seu filho André em 2014. Notícias ao Minuto | 07:26 - 18/12/2026",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "O brutal arraso a Gonçalo Ramos: \"Vejo-o mais no Como do que no AC Milan\"",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3105224/o-brutal-arraso-a-goncalo-ramos-vejo-o-mais-no-como-do-que-no-ac-milan#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-26T19:57+00:00",
+   "vista": "2026-12-26T20:42+00:00",
+   "resumen": "",
+   "texto": "Gonçalo Ramos não tem vivido uma temporada fácil em Itália e a falta de golos com as cores do AC Milan continua a estar na ordem do dia. Ariedo Braida, antigo diretor-geral do conjunto de Milão, concedeu, no decorrer da tarde deste sábado, uma extensa entrevista ao jornal desportivo italiano La Gazzetta dello Sport , na qual, entre outros temas, não escapou ao tema do momento entre as hostes dos rossoneri. Antes de falar de Gonçalo Ramos, Ariedo Braida deixou elogios ao rumo que o clube tem tomado nos últimos tempos, sob a égide de Gerry Cardinale. \"A mudança de rumo é evidente, também porque foi o próprio proprietário a assumir o comando. O sinal mais importante, na minha opinião, foi a reaproximação a uma parte do passado, porque a história do AC Milan é fundamental. Estão a trazer a história de volta à tona para viverem o presente como protagonistas. É a partir daí que pode haver um relançamento. Não são apenas palavras e conceitos vazios, retóricos. E isto aplica-se em geral, não apenas ao AC Milan. Também trabalhei no Barcelona e posso atestar o grande respeito que existe lá por quem contribuiu para a grandeza do Barcelona\", começou por dizer. \"A história é fundamental para construir o futuro. Não pode ser esquecida, não é aceitável: o futebol é paixão e sentimento. Estão a ver o que o Gattuso está a fazer?. Para além das suas melhorias táticas, que são evidentes e resultam da experiência cada vez maior, Gattuso tem sucesso porque joga futebol com paixão, transmite o seu entusiasmo a todo o ambiente e a equipa absorveu-o. Esta é a essência do futebol. Nem sempre ganha o melhor, mas sim aquele que tem coração, que tem sentimentos\", acrescentou o dirigente. \"Por que razão há tanta gente no futebol que torce pelo AC Milan? Porque é um sentimento de amor pelo clube. E um primeiro passo para conferir uma identidade é devolver aquela identidade que o Milan de Berlusconi tinha. Cardinale deu o primeiro passo para regressar ao caminho certo deste grande clube\", sublinhou ainda Braida. Numa análise à época dos rossoneri, o dirigente deixou elogios ao trabalho de Ruben Amorim, mas considera que Gonçalo Ramos não se adequa ao estilo de jogo do treinador. \"O tempo o dirá se Amorim é a escolha certa. Certamente está a dar as suas provas no Milan. Tem potencial para se sair muito bem, mas ainda falta alguma coisa. Por exemplo, melhorar a finalização, na esperança de que alguém seja mais incisivo na frente da baliza. O [Gonçalo] Ramos é bom, mas vejo-o mais no Como do que no AC Milan. Atenção, refiro-me à forma de jogar. O Milan precisa de um Weah, de um Van Basten, de um Pippo Inzaghi. Pessoas mais presentes na área, enfim. Há alguém que, pelo contrário, me surpreendeu muito positivamente. Gosto muito do [Diego] Moreira porque tem uma grande qualidade: é um dos poucos no mundo que consegue ultrapassar o adversário daquela forma, que tem o drible. Ouçam como soa bem esta palavra um pouco fora de moda? No entanto, é uma arte que traz muitos benefícios\", finalizou. Zambrotta avisa Milan: \"Gonçalo Ramos não foi propriamente barato\" Gianluca Zambrotta, antigo jogador do AC Milan e campeão do mundo por Itália em 2006, acredita que Gonçalo Ramos pode estar a atravessar um problema psicológico, mas lembra o elevado investimento feito na sua contratação. Francisco Amaral Santos | 09:13 - 22/12/2026",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Detido em operação de trânsito da GNR era procurado nos Países Baixos",
+   "enlace": "https://www.noticiasaominuto.com/pais/3105226/gnr-detem-em-braga-neerlandes-de-43-anos-procurado-por-homicidio#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-26T19:53+00:00",
+   "vista": "2026-12-26T20:42+00:00",
+   "resumen": "",
+   "texto": "A GNR deteve em Braga um homem de 43 anos, de nacionalidade neerlandesa, \"sobre o qual pendia um mandado de detenção internacional por crime de homicídio nos Países Baixos\", foi hoje comunicado às redações. De acordo com um comunicado enviado hoje pela GNR, a detenção ocorreu no âmbito da operação Natal e Ano Novo 2026/2027, durante uma patrulha na autoestrada A3, no sentido sul-norte, na qual \"os militares da Guarda detetaram um veículo a circular a velocidade excessiva\". O \"condutor desrespeitou, por diversas vezes, as indicações dos militares para reduzir a velocidade\", indicam. O suspeito acabou por ser intercetado às 16:43 nas portagens de Celeirós, concelho de Braga, e \"no decorrer da fiscalização foi possível apurar que o condutor apresentava uma taxa de álcool no sangue (TAS) de, pelo menos, 1,078 g/l, após dedução do erro máximo admissível, não sendo portador do título de condução\". \"Verificou-se ainda que o veículo circulava sem inspeção periódica obrigatória válida, sem seguro de responsabilidade civil automóvel e com os vidros pintados\", detalha a GNR, que \"mediante consulta às bases de dados policiais\", apurou que \"sobre o condutor pendia um mandado de detenção internacional por crime de homicídio, tendo procedido à sua detenção\". A GNR refere que o detido \"permanecerá à guarda da GNR, nas instalações policiais de Lordelo, no concelho de Guimarães, até ser presente ao Tribunal da Relação de Guimarães, na segunda-feira, dia 28 de dezembro, pelas 09:00\". Para a GNR, \"esta detenção evidencia a importância do controlo dos fluxos rodoviários enquanto instrumento de prevenção, deteção e combate à criminalidade, incluindo aquela que assume uma dimensão transnacional\". A Guarda irá continuar \"a policiar o ambiente rodoviário de forma orientada para a prevenção, deteção e combate à criminalidade, contribuindo para o reforço da segurança rodoviária e para a promoção da concorrência leal no setor dos transportes\", refere. Leia Também: Eisenkot alerta que \"mentiras\" sobre Governo geram planos de assassinato",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Eisenkot alerta que \"mentiras\" sobre Governo geram planos de assassinato",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3105223/medio-oriente-eisenkot-alerta-que-mentiras-sobre-governo-geram-planos-de-assassinato#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-26T19:50+00:00",
+   "vista": "2026-12-26T20:42+00:00",
+   "resumen": "",
+   "texto": "O primeiro-ministro israelita, Gadi Eisenkot, alertou hoje que as recentes \"mentiras e falsidades\" difundidas contra o seu Governo pela oposição estão a transformar-se em \"intenções e atos\" de planos de assassinato. \"Não se trata de um receio infundado, mas de uma ameaça direta e imediata à estabilidade da nossa sociedade\", escreveu o novo chefe do Governo numa mensagem publicada na rede social X. Na mensagem, Eisenkot recordou que no último fim de semana foram detidos vários israelitas que ameaçaram titulares de cargos eleitos e chegaram a planear assassínios. Na madrugada de quinta para sexta-feira, o Shin Bet, serviço de segurança interna israelita, deteve um jovem de 20 anos suspeito de planear o assassinato de um alto responsável eleito, enquanto, na quinta-feira, um homem de 32 anos foi formalmente acusado de ameaçar matar Eisenkot, segundo o jornal The Times of Israel. Na segunda-feira, o gabinete do ministro da Segurança Pública, Yair Golán, anunciou também o reforço da sua escolta, devido a \"ameaças concretas de assassinato\". \"As mensagens que difundem encontram eco nos locais onde devem ser ouvidas e, por sua vez, traduzem-se em intenções e atos que deveriam tirar o sono a todos os cidadãos do Estado de Israel\", advertiu o primeiro-ministro. A declaração coincide com uma nova manifestação contra o Governo, convocada para hoje em Telavive pelo líder da oposição, Benjamin Netanyahu, levando a polícia a duplicar o dispositivo de segurança, com cerca de 2.000 agentes. Os protestos dos dois sábados anteriores deram origem a distúrbios na autoestrada Ayalon, com cânticos de \"Morte aos árabes\" e agressões a polícias, jornalistas, condutores e transeuntes árabes. Na semana passada, os confrontos provocaram 43 feridos entre os agentes policiais e cerca de 45 detenções, segundo o The Times of Israel. Netanyahu pediu aos seus apoiantes que não ataquem os árabes, mas considera que o apoio externo do partido árabe Raam ao Governo põe em perigo a existência de Israel. Por seu turno, Eisenkot denunciou \"campanhas deliberadas e mal-intencionadas\" que, apesar de terem sido desmentidas por si e pelos seus ministros, sustentam que o executivo pretende encerrar o Canal 14 e a estação Galei Israel, censurar as redes sociais, abandonar os drusos na Síria e criar obstáculos aos manifestantes. \"Nada disso é verdade, são mentiras e falsidades destinadas a incendiar as ruas e a dividir irmãos\", escreveu. O primeiro-ministro garantiu que o seu Governo defenderá \"o direito de cada cidadão a protestar e a expressar a sua opinião no quadro da lei\", mas sublinhou que \"é dever da liderança traçar uma linha clara entre o protesto legítimo e apropriado e o incitamento perigoso e mentiroso\". Eisenkot convocou para domingo uma reunião especial do Conselho de Segurança Nacional para analisar a escalada da violência no país, na qual participará também o Ministério da Educação. A reunião deverá abordar a violência contra os cidadãos árabes e a necessidade de uma resposta coordenada e prolongada entre vários ministérios. O anúncio foi feito na sexta-feira, depois de Netanyahu ter apelado explicitamente aos seus apoiantes para que deixassem de entoar palavras de ordem como \"Morte aos árabes\", embora tenha acusado o Governo de depender de partidos que classificou como apoiantes do terrorismo e inimigos de Israel. Na ocasião, Eisenkot advertiu que não é possível tentar \"apagar um incêndio com uma mão enquanto se continua a alimentá-lo com a outra\", numa aparente alusão a Netanyahu. Perante as manifestações previstas para hoje à noite, o chefe do Governo pediu que os protestos não degenerassem em \"distúrbios violentos e racistas\" e defendeu uma posição \"clara, firme e inequívoca\" contra o racismo e a violência dirigidos a qualquer grupo da sociedade israelita. O primeiro-ministro elogiou ainda uma carta subscrita por dezenas de presidentes de câmaras municipais, liderados pelo presidente da Federação das Autoridades Locais, Haim Bibas, contra o incitamento e a violência dirigidos aos cidadãos árabes. Eisenkot sustentou ainda que pretende ser \"o primeiro-ministro de todos\", tanto dos que o elegeram como dos que não o fizeram, e \"servir todos os cidadãos de Israel\". Leia Também: Eisenkot anuncia reuniões regulares com Netanyahu",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Autoridades moçambicanas alertam para risco de inundações no norte",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3105222/autoridades-mocambicanas-alertam-para-risco-de-inundacoes-no-norte-do-pais#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-26T19:34+00:00",
+   "vista": "2026-12-26T20:42+00:00",
+   "resumen": "",
+   "texto": "As autoridades moçambicanas alertaram hoje para o risco de inundações no norte do país, devido à persistência das chuvas, avisando que a barragem da província de Nampula poderá atingir a capacidade máxima de armazenamento nos próximos dias. Num comunicado divulgado hoje, a Direção Nacional de Gestão de Recursos Hídricos (DNGRH) explica que a região norte de Moçambique tem registado chuvas persistentes nos últimos quatro dias, sobretudo nas bacias hidrográficas do Rovuma, Messalo, Montepuez, Monapo e Licungo. \"As previsões meteorológicas indicam, para os próximos dias, a continuação de ocorrência de chuva, o que poderá provocar inundações moderadas e isoladas, com impactos na transitabilidade rodoviária em algumas estradas localizadas nestas bacias\", refere a instituição. Segundo a DNGRH, a barragem de Nampula, localizada na bacia do Monapo, apresenta atualmente um nível de armazenamento de 98%, podendo atingir a capacidade máxima nos próximos dias \"podendo nos próximos dias atingir os 100% e, desta forma, efetuar descargas pela superfície\". Face ao risco de inundações, a instituição recomenda às comunidades ribeirinhas que evitem atravessar os leitos dos rios e reforcem as medidas de precaução, sobretudo nas zonas consideradas críticas. \"Evitar a travessia do leito dos rios\", \"redobrar os cuidados na circulação rodoviária nas zonas críticas\" e \"tomar medidas de precaução no acesso às machambas\" (campos agrícolas) são algumas das recomendações deixadas pelas autoridades. A DNGRH apela ainda à população para \"acompanhar a informação hidrológica e seguir as orientações das entidades competentes\", perante a previsão de continuidade das chuvas nos próximos dias. Moçambique é considerado um dos países africanos mais vulneráveis aos efeitos das alterações climáticas, enfrentando regularmente cheias, ciclones tropicais e tempestades severas. Segundo o Instituto Nacional de Gestão e Redução do Risco de Desastres (INGD), a última época chuvosa, de outubro de 2025 a abril de 2026, provocou 311 mortos e afetou cerca de 1,07 milhões de pessoas. Em 10 de julho, o Inam anunciou a disponibilidade de mais nove drones e 30 operadores certificados para apoiar o mapeamento de áreas de difícil acesso durante eventos climáticos extremos, recolher dados e apoiar operações de busca e salvamento. \"Temos notado que, quando há um evento ou um desastre, cheias, fica difícil sabermos qual é a situação do outro lado, onde há cheias, o que está a acontecer, e há necessidade de fazer mapeamentos, se há lá pessoas por cima das árvores que é preciso retirar, quando ir para lá fica difícil\", disse na ocasião o diretor-geral do Inam, Adérito Aramuge. Leia Também: Ataque terrorista em Muidumbe, Moçambique, mata pelo menos oito pessoas",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Petit. Estrela “tem jogadores de qualidade”",
+   "enlace": "https://rr.pt/bola-branca/noticia/futebol-nacional/2026/12/26/petit-estrela-tem-jogadores-de-qualidade/498966/?utm_medium=rss",
+   "publicada": "2026-12-26T20:12+00:00",
+   "vista": "2026-12-26T20:42+00:00",
+   "resumen": "A partida entre Santa Clara e Estrela Amadora está marcada para o próximo domingo.",
+   "texto": "Santa Clara\nPetit. Estrela “tem jogadores de qualidade”\n26 dez, 2026 - 20:12\nA partida entre Santa Clara e Estrela Amadora está marcada para o próximo domingo.\nO treinador do Santa Clara, Petit, espera dificuldades na receção ao Estrela da Amadora.\n\"Temos visto ao longo destas jornadas, cada vez os pontos vão ficando mais caros. As equipas vão melhorando e vão-se conhecendo umas às outras. Vamos apanhar um adversário difícil\", afirmou.\nO técnico elogia os tricolores. \"[É] um adversário que faz golos, tem jogadores de qualidade, muito bem orientado. Esperamos um jogo extremamente difícil contra uma equipa boa, com processos bem definidos”.\nO Santa Clara está há três jogos sem vencer (empate com Vitória e FC Porto e derrota contra Estoril).\n\"Não jogamos sozinhos. Sabemos que estamos a fazer um bom campeonato, fruto da nossa qualidade e daquilo que temos vindo a trabalhar, mas, do outro lado, também temos defrontado equipas difíceis. Amanhã [domingo] é mais uma\", respondeu.\nPetit admitiu, entretanto, reajustes no plantel em janeiro.\n\"O mercado abrindo, tanto podem sair, como podem entrar jogadores. Agora estamos focados naquilo que é o projeto do clube, que é formar bem os nossos atletas, tanto na equipa de sub-23, como na equipa B e nos juniores\", explicou.\nA equipa açoriana está em quarto lugar da classificação, com 26 pontos. Já o Estrela da Amadora soma 15.\nO encontro da 16ª jornada está marcado para domingo, às 15h30.\n- Bola Branca 12h44\n- 24 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "GNR detém em Braga homem procurado por homicídio nos Países Baixos",
+   "enlace": "https://rr.pt/noticia/pais/2026/12/26/gnr-detem-em-braga-homem-procurado-por-homicidio-nos-paises-baixos/498965/?utm_medium=rss",
+   "publicada": "2026-12-26T20:10+00:00",
+   "vista": "2026-12-26T20:42+00:00",
+   "resumen": "Suspeito de 43 anos, de nacionalidade neerlandesa, tinha um mandado de detenção internacional e foi detido nas portagens de Celeirós, na A3.",
+   "texto": "Segurança\nGNR detém em Braga homem procurado por homicídio nos Países Baixos\n26 dez, 2026 - 20:10 • Lusa\nSuspeito de 43 anos, de nacionalidade neerlandesa, tinha um mandado de detenção internacional e foi detido nas portagens de Celeirós, na A3.\nA GNR deteve em Braga um homem de 43 anos, de nacionalidade neerlandesa, \"sobre o qual pendia um mandado de detenção internacional por crime de homicídio nos Países Baixos\", foi comunicado às redações.\nDe acordo com um comunicado enviado hoje pela GNR, a detenção ocorreu no âmbito da operação Natal e Ano Novo 2026/2027, durante uma patrulha na autoestrada A3, no sentido sul-norte, na qual \"os militares da Guarda detetaram um veículo a circular a velocidade excessiva\". O \"condutor desrespeitou, por diversas vezes, as indicações dos militares para reduzir a velocidade\", indicam.\nO suspeito acabou por ser intercetado às 16:43 nas portagens de Celeirós, concelho de Braga, e \"no decorrer da fiscalização foi possível apurar que o condutor apresentava uma taxa de álcool no sangue (TAS) de, pelo menos, 1,078 g/l, após dedução do erro máximo admissível, não sendo portador do título de condução\".\n\"Verificou-se ainda que o veículo circulava sem inspeção periódica obrigatória válida, sem seguro de responsabilidade civil automóvel e com os vidros pintados\", detalha a GNR, que \"mediante consulta às bases de dados policiais\", apurou que \"sobre o condutor pendia um mandado de detenção internacional por crime de homicídio, tendo procedido à sua detenção\".\nA GNR refere que o detido \"permanecerá à guarda da GNR, nas instalações policiais de Lordelo, no concelho de Guimarães, até ser presente ao Tribunal da Relação de Guimarães, na segunda-feira, dia 28 de dezembro, pelas 09:00\".\nPara a GNR, \"esta detenção evidencia a importância do controlo dos fluxos rodoviários enquanto instrumento de prevenção, deteção e combate à criminalidade, incluindo aquela que assume uma dimensão transnacional\".\nA Guarda irá continuar \"a policiar o ambiente rodoviário de forma orientada para a prevenção, deteção e combate à criminalidade, contribuindo para o reforço da segurança rodoviária e para a promoção da concorrência leal no setor dos transportes\", refere.\n- Noticiário das 20h\n- 26 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Bruno Pinheiro castigado com um jogo",
+   "enlace": "https://rr.pt/bola-branca/noticia/futebol-nacional/2026/12/26/bruno-pinheiro-castigado-com-um-jogo/498962/?utm_medium=rss",
+   "publicada": "2026-12-26T19:56+00:00",
+   "vista": "2026-12-26T20:42+00:00",
+   "resumen": "Em causa protestos na partida contra o Sp. Braga.",
+   "texto": "Académico Viseu\nBruno Pinheiro castigado com um jogo\n26 dez, 2026 - 19:56 • Lusa\nEm causa protestos na partida contra o Sp. Braga.\nO treinador do Académico de Viseu, Bruno Pinheiro, foi punido com um jogo de castigo pelo Conselho de Disciplina da Federação Portuguesa de Futebol, face à expulsão, por protestos, no encontro frente ao Sp. Braga.\nO técnico dos viseenses recebeu ordem de expulsão já na reta final da partida com os bracarenses, que venceram por 3-2 na 15ª jornada do campeonato, após protestar com a equipa de arbitragem, face à grande penalidade assinalada perto do fim, por uma suposta mão de Messeguem.\nDe acordo com o mapa de castigos, o treinador, que “saiu deliberadamente da sua área técnica para protestar/discutir com a equipa de arbitragem”, foi ainda multado em 1.530 euros.\nDesta forma, Bruno Pinheiro vai estar ausente do banco de suplentes do Académico, oitavo classificado, com 21 pontos, na deslocação ao terreno do Moreirense, da 16ª ronda, agendada para 3 de janeiro de 2027.\n- Bola Branca 12h44\n- 24 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Tem um BMW? Marca vai chamar até dois milhões de veículos à oficina",
+   "enlace": "https://rr.pt/noticia/economia/2026/12/26/tem-um-bmw-marca-vai-chamar-ate-dois-milhoes-de-veiculos-a-oficina/498961/?utm_medium=rss",
+   "publicada": "2026-12-26T19:56+00:00",
+   "vista": "2026-12-26T20:42+00:00",
+   "resumen": "Em causa está um problema no motor de arranque dos veículos, que pode representar um risco de incêndio. BMW aconselha clientes a estacionarem os seus carros apenas ao ar livre e longe dos edifícios.",
+   "texto": "Empresas\nTem um BMW? Marca vai chamar até dois milhões de veículos à oficina\n26 dez, 2026 - 19:56 • Lusa\nEm causa está um problema no motor de arranque dos veículos, que pode representar um risco de incêndio. BMW aconselha clientes a estacionarem os seus carros apenas ao ar livre e longe dos edifícios.\nAté dois milhões de veículos do fabricante automóvel alemão BMW terão de voltar à oficina devido a um problema técnico que pode representar um risco de incêndio, revelou a revista semanal de negócios alemã WirtschfatsWoche.\n“Milhares de clientes da BMW são aconselhados a estacionar os seus carros apenas ao ar livre e longe dos edifícios. Isto porque podem incendiar-se. Aparentemente, o culpado é um componente do fornecedor Valeo”, referiu a publicação alemã, citada pela agência espanhola EFE.\nDe acordo com o jornal Bild, o problema estará no motor de arranque dos veículos. “Na pior das hipóteses, o carro pode incendiar-se. Em certas avarias, mesmo com o motor desligado“, referiu o diário alemão, que salientou ainda que o problema não é novo para a marca bávara, pois “no outono de 2025 e em diversas ocasiões ao longo de 2026, a BMW teve de recolher vários veículos devido a defeitos no motor de arranque“.\nEstima-se que cerca de 214 mil automóveis na Alemanha sejam afetados por esta falha técnica. Até agora, não há informação sobre qual o procedimento para os veículos em Portugal.\nEm novembro passado, o grupo automóvel alemão BMW anunciou que obteve um lucro de 4,32 mil milhões de euros até setembro, menos 24,4% do que no ano anterior, após uma quebra nas vendas, principalmente na China.\n- Noticiário das 20h\n- 26 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Pepa quer \"resiliência\" para cumprir objetivos",
+   "enlace": "https://rr.pt/bola-branca/noticia/futebol-nacional/2026/12/26/pepa-quer-resiliencia-para-cumprir-objetivos/498960/?utm_medium=rss",
+   "publicada": "2026-12-26T19:25+00:00",
+   "vista": "2026-12-26T20:42+00:00",
+   "resumen": "O Estrela Amadora está atualmente no 14º lugar da I Liga.",
+   "texto": "Estrela Amadora\nPepa quer \"resiliência\" para cumprir objetivos\n26 dez, 2026 - 19:25 • Lusa\nO Estrela Amadora está atualmente no 14º lugar da I Liga.\nO treinador Pepa destaca a “resiliência” do plantel, estrutura e adeptos do Estrela da Amadora para dar continuidade ao seu percurso e atingir os objetivos pretendidos na I Liga portuguesa de futebol.\nO responsável técnico dos ‘tricolores’ aproveitou a época natalícia e proximidade do novo ano civil para deixar palavras de alento a todos os que representam o emblema da Reboleira, fazendo jus à sua “história dura” e reforçando a atitude combativa que o carateriza.\n“Deixo a palavra boa que me saiu, recentemente, na Sport TV – resiliência. Parece que fui eu que a escolhi, porque é uma palavra de que gosto e que me diz muito, resiliência para tudo e para todos. É uma cidade, clube e adeptos com muita resiliência, por tudo o que é a história do Estrela. Quem não conhece, que vá ver e pesquisar, é uma história dura. Portanto, ‘siga para bingo’, como costuma dizer-se”, atirou, na antevisão ao encontro frente ao Santa Clara, agendado para as 15h30 de domingo.\nEm véspera de iniciar um ciclo desgastante de dois jogos no espaço de cinco dias – após o embate nos Açores seguir-se-á nova deslocação, desta feita a Felgueiras, pelo acesso aos quartos de final da Taça de Portugal, no dia 31 (quinta-feira) –, Pepa reconhece que a situação “não é muito usual” e o facto de implicar duas viagens consecutivas dificulta a tarefa, mas direciona toda a atenção e disponibilidade do plantel que comanda para ambicionar a conquista de pontos em solo açoriano.\n“Até para quem joga Liga dos Campeões, competições europeias, essas equipas que até passam mais por isso, não é muito usual, mas sinceramente para nós até é mais a questão das viagens, porque vamos aos Açores e depois para Felgueiras, passado muito pouco tempo [quatro dias depois]. Há que colocar a energia toda no Santa Clara, esse é o nosso foco. Toda a nossa energia e foco vão apenas para aí”, assegurou.\nO treinador do Estrela da Amadora apontou à exigência da deslocação a São Miguel e a um opositor que antecipa “difícil”, dirigindo palavras de reconhecimento ao Santa Clara enquanto estrutura e, mais particularmente, ao seu técnico Petit, relativamente a quem enalteceu a sua experiência e conhecimento.\n“Eles estão de parabéns por tudo o que estão a fazer. São uma equipa que tem alguma estabilidade de há dois anos para cá e um treinador que, neste momento, é ‘só’ o treinador [no ativo] com mais jogos na I Liga, experiente também. Já lá está desde o ano passado, conhece bem o grupo, a equipa e os jogadores, portanto, para mim, o que estão a fazer não é uma grande surpresa”, salientou.\nO ‘timoneiro’ dos amadorenses não poderá contar com Eddy Doué, após este ter completado uma série de cartões amarelos, juntando-se às ausências, por lesão, de Max Scholze e Jeremy Arévalo, sendo que Jefferson Encada e Abraham Marcus se aproximam da plena recuperação dos problemas físicos que os têm afastado de competição e estão em dúvida para este jogo.\nO Estrela da Amadora, 14º classificado da I Liga portuguesa de futebol, com 15 pontos, visita no domingo o Santa Clara, quarto colocado, com 26, a partir das 15h30, no Estádio de São Miguel, em Ponta Delgada, sob arbitragem de Miguel Nogueira, da associação de Lisboa.\n- Bola Branca 12h44\n- 24 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Ataques israelitas mataram pelo menos 11 pessoas em Gaza",
+   "enlace": "https://rr.pt/noticia/mundo/2026/12/26/ataques-israelitas-mataram-pelo-menos-11-pessoas-em-gaza/498938/?utm_medium=rss",
+   "publicada": "2026-12-26T15:53+00:00",
+   "vista": "2026-12-26T20:42+00:00",
+   "resumen": "Desde que Gadi Eisenkot tomou posse como primeiro-ministro do país, no passado dia 10 de dezembro, os ataques israelitas a Gaza têm sido quase diários.",
+   "texto": "Médio oriente\nAtaques israelitas mataram pelo menos 11 pessoas em Gaza\n26 dez, 2026 - 15:53 • Lusa\nDesde que Gadi Eisenkot tomou posse como primeiro-ministro do país, no passado dia 10 de dezembro, os ataques israelitas a Gaza têm sido quase diários.\nPelo menos 11 pessoas foram mortas este sábado em ataques israelitas em diferentes zonas da Faixa de Gaza, segundo um novo balanço dos serviços de socorro locais, com o exército israelita a alegar que visou “terroristas” numa das áreas atingidas.\nDesde que Gadi Eisenkot tomou posse como primeiro-ministro do país, no passado dia 10 de dezembro, os ataques israelitas a Gaza têm sido quase diários.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\nSegundo uma contagem da agência francesa AFP, baseada em dados do Ministério da Saúde de Gaza, desde que o novo Governo de Israel, liderado por Gadi Eisenkot, chegou ao poder, a 10 de dezembro, pelo menos 78 palestinianos foram mortos.\nHoje, segundo a Defesa Civil, uma organização de primeiros socorros que opera sob a autoridade do Hamas, duas pessoas morreram num “bombardeamento da artilharia israelita” a oeste de Beit Lahia (norte).\nUma criança de 12 anos foi morta por tiros israelitas em Jabalia, também no norte, e outra pessoa em circunstâncias semelhantes em Khan Yunis (sul), acrescentou a mesma organização.\nEm três outros ataques israelitas na cidade de Gaza e arredores morreram sete pessoas, segundo a mesma fonte, duas das quais num ataque aéreo contra um campo de refugiados de Al-Chati, três noutro mais a norte e dois “num ataque de drone israelita” que atingiu o centro da cidade.\nQuestionado pela AFP sobre os ataques em Al-Chati e no norte da cidade de Gaza, o exército israelita afirmou ter “atingido vários terroristas nessas áreas”, mas não ter conhecimento de “incidentes” noutros locais.\nPelo menos 1.793 palestinianos foram mortos desde a entrada em vigor do cessar-fogo, segundo uma contagem da AFP baseada nos dados do Ministério da Saúde de Gaza, considerados fiáveis pela ONU.\nEste número eleva para mais de 74.000 o total de mortos desde o início da guerra.\nA mudança no governo israelita ainda não resultou em qualquer alívio das restrições à entrada de ajuda em Gaza, onde persiste a escassez de bens essenciais como medicamentos e alimentos.\nDesde o cessar-fogo de 2025, mais de 1.800 palestinianos foram mortos em ataques de Israel, diz o Ministério da Saúde de Gaza. Cinco soldados israelitas foram mortos em Gaza durante o mesmo período.\n[notícia atualizada às 19h53]\n- Noticiário das 20h\n- 26 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias Ahora",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "El plátano sigue perdiendo mercado en la Península a costa de la ‘banana’: ya solo oferta entre el 46 y el 35%",
+   "enlace": "https://www.eldiario.es/canariasahora/eldiario-agricola/agricultura/platano-sigue-perdiendo-mercado-peninsula-costa-banana-oferta-46-35_1_13759505.html",
+   "publicada": "2026-12-26T19:49+00:00",
+   "vista": "2026-12-26T20:42+00:00",
+   "resumen": "Los datos de Aduanas hasta octubre, primeros 10 meses de 2026, agudizan la tendencia negativa; de la semana 49 a la 51, el MAPA refleja estabilidad en el precio en origen, unos 0,70 euros/kilo, pero pérdidas para el cosechero, que ya recibe el regalo del primer pago de la ayuda Posei: 69,7 millones de euros El plátano de Canarias prosigue su viaje al infierno de los bajos precios percibidos No son buenos tiempos para el plátano de Canarias, que, según los datos más recientes de Aduanas del Gobierno central, los acumulados de los diez primeros meses de 2026, ha vuelto a perder cuota de mercado ",
+   "texto": "El plátano sigue perdiendo mercado en la Península a costa de la ‘banana’: ya solo oferta entre el 46 y el 35%\n0\nNo son buenos tiempos para el plátano de Canarias, que, según los datos más recientes de Aduanas del Gobierno central, los acumulados de los diez primeros meses de 2026, ha vuelto a perder cuota de mercado en la Península respecto a su único competidor, la banana. Al cierre de octubre pasado, la oferta disponible de esa fruta canaria en su casi único mercado exterior (fuera de las islas), el que absorbe en torno al 90% de la producción comercializada, osciló entre el 46,22 y el 35,56%, aunque casi seguro más cerca del límite inferior.\nEsa horquilla empeora la de 2025, del 47 al 36%, y lo que es peor: da cuenta de que Canarias lleva ya un tiempo, tendencia en los últimos años, dejando espacio, mercado peninsular, a la banana, un producto importado desde América y África que siempre se comercializa en España a un precio de venta al público más bajo que el del plátano de Canarias, una fruta con indicación geográfica protegida (IGP).\nComo se suele decir, pintan bastos, y a esta conclusión no solo se llega a través de las estadísticas oficiales que de forma periódica publica Aduanas, sino también por medio de las conocidas del operador especializado en mercados Kantar, que son las que suele utilizar la Asociación de Organizaciones de Productores de Plátanos (OPP) de Canarias (Asprocan), liderada por José Carlos Rendón, persona vinculada a la OPP Europlátano y ya con casi dos años en el puesto de presidente.\nConforme a la misma fuente, Kantar, en noviembre de 2026, tal y como ha publicado Asprocan en su cuenta de Facebook, el plátano de Canarias IGP aumentó un punto su cuota valor (euros por kilo en precio de venta al público) respecto al mismo mes de 2025, hasta alcanzar el 60,2%. Ahora bien, en cuota volumen (kilogramos vendidos a hogares en la Península y Baleares), la fruta canaria redujo su participación en 1,2 puntos porcentuales en el mismo periodo de análisis, hasta el 42,7% de cuota de mercado. Asprocan reconoce, en el mismo post, que “es necesario un mayor equilibrio entre valor y volumen”.\nPrimer pago, 69 millones, de la ayuda Posei\nA esta noticia reciente sobre el reparto del mercado del plátano‑banana en la Península, junto con Baleares y las dos ciudades autónomas, se ha unido estos días el clásico regalo de Navidad que reciben los plataneros canarios en forma de pago de casi la mitad de la ayuda directa que se abona con cargo al programa comunitario Posei.\nLo hace la Consejería de Agricultura del Gobierno de Canarias, que ya ha publicado una resolución con la primera cifra de reparto con cargo al año 2026, ejercicio que se abona dividido en semestres. Ese primer valor absoluto alcanza los 69,7 millones de euros, el 49,4% de los 141,1 millones totales que tiene la ficha financiera de la medida. La segunda parte llegará a los cosecheros locales antes del 30 de junio de 2027: el 50,6% restante.\nEstas dos importantes noticias han sido la cruz, en el caso del reparto actual del mercado en el resto del país (en Canarias, por barreras fitosanitarias, solo se comercializa la fruta local), y la cara, por lo del abono de casi el 50% de la ayuda por pérdida de renta del plátano correspondiente a 2026, que viene a representar, según el último cálculo fijado, un valor absoluto muy cercano a la mitad de 0,32 euros por kilo.\nEntretanto, el comportamiento del mercado en la Península sigue mostrando una cierta estabilidad en los precios medios semanales en origen desde la semana 49 hasta la 51, con valores promedios que están en torno a los 0,70 euros por kilo y que es el ingreso final que recibe el agricultor canario antes de pagar sus costes agrícolas en finca y tras previamente abonar las facturas de empaquetado y comercialización en el destino peninsular.\nEstabilidad dentro de la venta con pérdidas\nEl precio en origen de la semana 50, del 7 al 13 de diciembre, llegó a 0,7028 euros por kilo, mientras que el de la 51, del 14 al 20 del mismo mes, se mantuvo casi igual, con una levísima subida hasta los 0,7033. Se llegaba a la semana 50 con una mínima alza respecto a la 49, en 0,68 euros por kilo.\nEsa tendencia, que equivale a la entrada en un rellano de precios en origen durante tres semanas consecutivas, siempre en parámetros medios de venta con pérdidas para el agricultor local, si se tiene en cuenta que el coste agrícola de producción por kilo del plátano canario oscila entre los 0,80 y 0,90 euros por kilo. La coyuntura actual tiene que ver con una caída en las ventas atribuida a las fechas navideñas, cuando se produce un cambio en la preferencia del consumo.\nEn la semana 51 se embarcaron a la Península 6,6 millones de kilos. En la actual, la 52, que termina este domingo 27, la previsión ha sido bastante menor, con solo 5,8 millones, por los seis de la siguiente, la 53 y última de este año.\nEn la primera semana de 2027 se prevé expedir 6,8 millones, y en la segunda, ya se sube a 7,1, mucha más fruta. Ahora, queda por ver cómo se comportarán los precios en origen a finales de diciembre de 2026 y principios del año nuevo, en enero y febrero próximos.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "RTVC",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Louzán pide ser \"cautos\" ante la decisión final de la FIFA sobre las sedes españolas",
+   "enlace": "https://rtvc.es/louzan-pide-ser-cautos-decision-final-fifa-sedes-espanolas-26-diciembre-2026/",
+   "publicada": "2026-12-26T20:10+00:00",
+   "vista": "2026-12-26T20:42+00:00",
+   "resumen": "",
+   "texto": "Rafael Louzán destaca las posibilidades del Estadio de Gran Canaria de albergar el Mundial 2030, aunque recuerda que la FIFA tomará la decisión definitiva en 2027\nEl presidente de la Real Federación Española de Fútbol (RFEF), Rafael Louzán, ha manifestado este sábado que hay que mantener la cautela sobre la decisión que tomará la FIFA en 2027 acerca de las sedes españolas del Mundial 2030, entre ellas el Estadio de Gran Canaria.\nEl máximo dirigente del fútbol español ha visitado este sábado la isla para participar en distintos actos, como la inauguración de un Palco Sensorial en el recinto donde comenzarán de forma inminente los trabajos para su completa transformación, con un plazo de ejecución de dos años y medio.\nLas opciones del Estadio de Gran Canaria\nLouzán ha dicho que el Estadio de Gran Canaria, cuyo aforo pasará de los 32.400 asientos actuales a más de 40.000 para cumplir con uno de los requisitos exigidos, «va a ser un gran estadio y tiene todas las opciones para ser sede, pero hay que ser cautos y toca esperar».\nAdemás, ha informado de que la FIFA realizará entre enero y febrero de 2027 una nueva visita a la isla.\n«Estamos en fase previa todavía, tenemos diez sedes posibles para albergar el Mundial, y en 2027 se decidirá finalmente cuáles serán las que se van a quedar en España. La FIFA está en fase de análisis, no solo de estadios, sino de infraestructuras aeroportuarias, hoteleras, así como posibles subsedes, porque influyen muchos factores para la decisión final», ha añadido.\nMás de 2.500 millones de euros de inversión en los estadios españoles\nAhora bien, independientemente de que algunos de ellos sean descartados como sedes mundialistas, Louzán ha valorado que las obras para la puesta a punto de los estadios de España, con una inversión de más de 2.500 millones de euros, «vendrá realmente bien a los equipos de Primera y Segunda División».\nPor otra parte, el presidente de la RFEF ha reiterado que el Mundial 2030 «pertenece al continente europeo», y al no contar Portugal con un estadio con un mínimo de 80.000 espectadores, España debe ser quien albergue la gran final, y no Marruecos.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Valle Colino alerta sobre las devoluciones de perros adoptados: “No se devuelven”",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/valle-colino-devolucion-perros-adoptados/",
+   "publicada": "2026-12-26T19:58+00:00",
+   "vista": "2026-12-26T20:42+00:00",
+   "resumen": "El albergue de Tenerife reclama un mayor compromiso de las familias ante las dificultades de convivencia con los animales",
+   "texto": "El Albergue Comarcal Valle Colino , en Tenerife, ha lanzado un llamamiento a la adopción responsable ante las numerosas solicitudes de devolución de perros que habían encontrado un hogar hace apenas unos meses. La entidad lamenta que algunas familias decidan desprenderse de los animales al encontrarse con dificultades de convivencia. A través de una publicación en Facebook, el albergue explica que los motivos suelen repetirse: perros demasiado activos, ladridos, destrozos en casa o problemas de comportamiento que los adoptantes no saben gestionar. “Estamos cansados de que se trate la adopción con tanta ligereza”, reconoce la entidad, que insiste en la necesidad de valorar la disponibilidad de tiempo, paciencia y recursos económicos antes de incorporar un animal a la familia. El comportamiento puede cambiar al llegar a casa Desde Valle Colino recuerdan que, aunque sus profesionales observan y evalúan el comportamiento de los perros durante su estancia en las instalaciones, su conducta puede variar cuando llegan a un nuevo hogar. Los cambios de entorno y de rutinas pueden provocar la aparición de comportamientos que no se habían detectado previamente en el albergue. “No somos adivinos ni podemos garantizar cómo va a reaccionar cada animal en un hogar”, explica el albergue. Un llamamiento a la adopción responsable Valle Colino recomienda recurrir a un etólogo o educador canino profesional cuando surjan dificultades de adaptación o problemas de conducta, en lugar de optar directamente por la devolución. Asimismo, pide a quienes estén pensando en adoptar un perro que valoren si están preparados para asumir los gastos y el tiempo que puede requerir su educación. “Los animales no son productos que se devuelven porque no cumplen las expectativas que teníamos”, recuerda, que incide en el sufrimiento que supone para estos animales perder nuevamente su hogar. El albergue reclama un mayor compromiso por parte de las familias adoptantes y concluye con un mensaje: “Los perros no tienen la culpa de que algunas personas no hayan pensado bien lo que supone tenerlos”.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Illa promete «reforzar» el autogobierno y la lengua a las puertas del nuevo Gobierno de PP y Vox",
+   "enlace": "https://www.canarias7.es/nacional/politica/illa-promete-reforzar-autogobierno-lengua-puertas-nuevo-20261226210518-ntrc.html",
+   "publicada": "2026-12-26T19:06+00:00",
+   "vista": "2026-12-26T20:42+00:00",
+   "resumen": "El presidente de la Generalitat reivindica la Cataluña «normalizada» tras el retorno de Puigdemont y reclama «mirar al futuro»",
+   "texto": "Illa promete «reforzar» el autogobierno y la lengua a las puertas del nuevo Gobierno de PP y Vox\nEl presidente de la Generalitat reivindica la Cataluña «normalizada» tras el retorno de Puigdemont y reclama «mirar al futuro»\nBarcelona\nSalvador Illa se ha encomendado al optimismo en su tercer mensaje de Navidad como presidente de la Generalitat, el primero pronunciado con la expectativa de ... perder al que hasta ahora ha sido su mejor socio, el Gobierno de Pedro Sánchez. En este contexto, Illa se ha referido sin mencionarlos tanto al retorno de Carles Puigdemont a España como a la inminente llegada de Alberto Núñez Feijóo a la Moncloa para recetar firmeza ante el cambio de Gobierno y «generosidad» a un Puigdemont que se ha erigido ya como líder de la oposición en Cataluña.\nAnte la inminente llegada de un Gobierno del PP que promete ser combativo en un ámbito tan sensible para la política catalana como el de la lengua, Illa prometió «firmeza», pero evitó el tono combativo que sí utilizó el pasado martes ante la prensa, cuando auguró una defensa «radical» del catalán y de las competencias del autogobierno.\nTras la derrota de la izquierda en las elecciones generales del 29-N, Illa se ve sometido a la presión de sus socios de ERC y Comunes, que quieren ver en el Gobierno catalán el abanderado de la oposición al futuro Ejecutivo de PP y Vox. Este viernes, sin embargo, el líder socialista catalán optó por un tono más institucional en el mensaje navideño del día de San Esteban, festivo en Cataluña. “Reforzaremos lo que nos es propio”, aseguró, señalando “nuestro autogobierno, nuestra lengua y nuestra convivencia” en un momento de crecimiento de la extrema derecha en Cataluña con mensajes muy duros en contra de la inmigración.\nIlla defendió, por el contrario, su “plena confianza” en una Cataluña que ve “más cohesionada” tras dos años de Gobierno socialista al frente de la Generalitat. Cohesión social y también política, porque el presidente catalán insistió además en la “normalización política, social e institucional” de esta comunidad, que hace casi una década vivió su momento más convulso con el referéndum ilegal del 1 de octubre y la posterior proclamación unilateral de independencia, y que este otoño ha cerrado definitivamente los últimos coletazos del procés independentista con la aplicación de la amnistía a los dirigentes aún pendientes del perdón penal, entre ellos los fugados Puigdemont, Toni Comín y Lluís Puig.\nEl presidente catalán no mencionó expresamente a Puigdemont ni su reciente regreso a España libre de responsabilidades penales gracias a la aplicación de la ley de amnistía, pero sí defendió el “esfuerzo y la generosidad” que han permitido recuperar esa “plena normalización política” en esta comunidad. Se trata de una respuesta velada a los reproches que han trufado las intervenciones del líder de Junts desde su regreso. Desde su retorno el pasado 13 de diciembre, el líder de Junts ha insistido en reprochar a Illa sus negativas a aprobar una amnistía para los líderes independentistas, que tanto el líder del PSC como la cúpula del PSOE tachaban de inconstitucional hasta que Pedro Sánchez decidió hacer de la necesidad virtud para contar con los siete votos de Junts en la investidura de 2023 a cambio de la ley de amnistía.\n\"Éxito de todos\"\nAsí, si Puigdemont insiste en la necesidad de rearmar al independentismo para recuperar la senda iniciada en 2017, asegurando que tanto el referéndum como la declaración de independencia fueron legales y legítimos, Illa reclamó “poner la mirada y la energía en el futuro, no en el pasado”. En este sentido, recordó que esa normalización es “un éxito de todos”, frente a la lectura de Puigdemont, que ve en su retorno una victoria del independentismo sobre el Estado español a costa de los socialistas.\nIlla se refirió además al reciente fallecimiento del expresidente Pasqual Maragall, cuya despedida “ha puesto de manifiesto la solidez de nuestras instituciones y su capacidad de unirnos”, y a la visita del Papa León XIV para bendecir la Torre de Jesús de la Sagrada Familia en una ceremonia que “deslumbró al mundo”. En este contexto, defendió los motivos de orgullo por ser una región “reconocida en el mundo por nuestra calidad de vida, por nuestra capacidad de integrar y convivir, por nuestra cultura y por nuestra ciencia puntera”.\n“Somos un país próspero que cuida a los más vulnerables en un momento de creciente deshumanización”, añadió Illa, que reclamó a los catalanes “valorarlo como se merece”.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Ramírez rectifica: «Nos hemos equivocado, pido perdón a la afición. Necesitamos su calor en el derbi»",
+   "enlace": "https://www.canarias7.es/deportes/ud-las-palmas/ramirez-rectifica-equivocado-pido-perdon-aficion-necesitamos-20261226194852-nt.html",
+   "publicada": "2026-12-26T18:52+00:00",
+   "vista": "2026-12-26T20:42+00:00",
+   "resumen": "El presidente asume la culpa y espera que los seguidores de la UD Las Palmas «reconsideren» su decisión porque el derbi canario contra el CD Tenerife «es importante»",
+   "texto": "Ramírez rectifica: «Nos hemos equivocado, pido perdón a la afición. Necesitamos su calor en el derbi»\nEl presidente asume la culpa y espera que los seguidores de la UD Las Palmas «reconsideren» su decisión porque el derbi canario contra el CD Tenerife «es importante»\nLas Palmas de Gran Canaria\nRectificar, dicen, es de sabios. Y algo debió reflexionar Miguel Ángel Ramírez en la cena de Navidad, ya que su postura al respecto de ... las entradas de cara al derbi canario del domingo 3 de enero de 2027 en el Estadio de Gran Canaria cambió por completo. El mandamás de la entidad se disculpó públicamente con sus aficionados, asumió responsabilidades, dio su respectiva explicación y mostró el deseo de ver el campo lleno en el encuentro que medirá a la UD Las Palmas y al CD Tenerife.\nMiguel Ángel Ramírez trasladó este sábado sus disculpas a la afición de la UD Las Palmas por la controversia generada en torno al derbi canario y confesó que la medida podría no haber sido recibida como esperaba el club. «Parece ser que esta vez no hemos acertado y es una pena porque lo hemos hecho desde la mayor sensibilidad posible. Es una pena que lo que se haya percibido es otra cosa», señaló el presidente.\nEn paralelo, Ramírez asumió la responsabilidad tras la polémica de los precios de cara al derbi canario, considerado como 'día del club' y rectificó: «Yo le pido perdón, me disculpo con la afición de la UD Las Palmas porque nosotros lo que más queremos es que el día 3 el Estadio esté repleto. Pero necesitamos gestionar el club sabiendo que el aforo actual desaparece después del derbi por la obras», indicó.\n«Les pido a los aficionados que quieran y puedan, que reconsideren su posición»\nA la vez, se mostró optimista y consideró que, si la UDes capaz de ganar el derbi al Tenerife el domingo 3 de enero, «la segunda vuelta va a ser fantástica para nuestros aficionados y para nuestro equipo».\nPor último, Ramírez hizo una petición de apoyo a los aficionados que han decidido no acudir al partido. «Yo les pido a los aficionados de Las Palmas que, los que quieran y puedan, reconsideren su posición porque la UD necesita el calor de todos para un partido tan importante», dijo.\nNoticia relacionada\n- UD Las Palmas Kevin Fontecha Pérez\nEn cuanto a la previsión de asistencia de aficionados visitantes para el derbi, el presidente estimó que alrededor de 1.500 seguidores del CD Tenerife («tal vez más») podrían desplazarse hasta Gran Canaria. «Afortunadamente jugamos en nuestro campo y con nuestra gran afición. Nosotros seremos muchos más por muchos que vengan de Tenerife», aseveró el dirigente isleño.\nAdemás, cabe recordar que el día de Navidad, el 24 de diciembre por la mañana, en una entrevista concedida en la emisora oficial del club, avanzó que ya habían 18.000 entradas vendidas y que esperaba llegar a las 20.000.\nEl gestor analizó la cifra, algo escasa para el partido que es, un derbi, y señaló «tres circunstancias» que, a su juicio, son importantes: «Partido en abierto por la TV Canaria. El equipo no atraviesa un buen momento. Y la fecha en la que ha caído el derbi, que es complicada económicamente. Eso es básicamente el motivo por el que yo entiendo que se nos da esta situación. Seguro que si el derbi hubiese sido en otra fecha, si el partido no es en abierto y el equipo estuviese en puestos de promoción, con los mismos precios, tendríamos más gente», argumentó Miguel Ángel Ramírez, que ahora deja el orgullo atrás.\nNoticia relacionada\n- Ignacio Sánchez Acedo",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Cazas polacos interceptan un avión militar ruso en aguas del Báltico",
+   "enlace": "https://www.canarias7.es/internacional/europa/cazas-polacos-interceptan-avion-militar-ruso-aguas-20261226204601-ntrc.html",
+   "publicada": "2026-12-26T18:46+00:00",
+   "vista": "2026-12-26T20:42+00:00",
+   "resumen": "El Gobierno de Varsovia tacha de «provocación» el paso de la aeronave, que operaba sin sistema de identificación ni un plan de vuelo público",
+   "texto": "Cazas polacos interceptan un avión militar ruso en aguas del Báltico\nEl Gobierno de Varsovia tacha de «provocación» el paso de la aeronave, que operaba sin sistema de identificación ni un plan de vuelo público\nMoscú volvió el sábado a poner a prueba las defensas aéreas del flanco oriental de la OTAN, que desde hace meses asiste a una sucesión ... de incursiones sin que las advertencias de la UE y de la propia Alianza al Kremlin sobre el riesgo de escalada hayan dado frutos. En esta ocasión, el incidente se registró sobre aguas internacionales del mar Báltico y obligó al despliegue de dos cazas polacos desde la base de Malbork para interceptar a un avión militar ruso que operaba sin el transpondedor –el sistema de identificación– activado ni un plan de vuelo público, lo que hizo saltar las alarmas en suelo europeo sólo un día después de que Finlandia comunicara que había derribado un misil con explosivos lanzado desde Rusia en su territorio.\nEl incidente del sábado estuvo protagonizado por una aeronave Il-20, un modelo de la era soviética que se solía utilizar para misiones de recopilación de información de Inteligencia y de vigilancia electrónica. Fue detectada justo fuera del espacio aéreo polaco sobre el mar Báltico y los cazas lograron interceptarla a unos 140 kilómetros al norte de la ciudad costera de Leba, detalló el ministro de Defensa, Wladyslaw Kosiniak-Kamysz, quien denunció que «los rusos están provocando una vez más nuestras defensas».\nRosjanie po raz kolejny prowokują naszą obronę  powietrzną. Przed południem 140 km na północ od Łeby doszło do przechwycenia nad wodami miedzynarodowymi Bałtyku rosyjskiego samolotu rozpoznania Ił-20.\nSamolot poruszal się bez włącznej identyfikacji i planu lotu. Akcję… pic.twitter.com/RfX8xj9bjo\n— Władysław Kosiniak-Kamysz (@KosiniakKamysz) December 26, 2026\nMientras las operaciones rusas parecen estancadas en el campo de batalla ucraniano, Moscú incrementa sus incursiones en el espacio aéreo de la OTAN. Polonia –con la que comparte frontera en el enclave de Kaliningrado– se ha convertido en uno de sus principales objetivos y, de hecho, el anterior episodio de este tipo se había registrado el pasado miércoles, cuando otro avión de reconocimiento militar fue detectado asimismo sobre el mar Báltico. La Alianza Atlántica ha advertido en reiteradas ocasiones sobre el peligro que generan estas aeronaves en 'modo espía' –sin informar de su ruta y con el transpondedor apagado– para la aviación civil, al coincidir con vuelos comerciales.\nLa tensión en territorio de la OTAN, especialmente en los países que comparten frontera con Rusia o Ucrania, no para de crecer por acciones como la del sábado y por la detección, cada vez más a menudo, de drones y proyectiles de Moscú en el espacio aéreo europeo. En plena jornada de Navidad, el Gobierno finlandés tuvo que comparecer de urgencia para informar sobre el derribo de un misil de crucero ruso Kh-101 –con capacidad para destruir un edificio entero– en su territorio, sin que hubiera víctimas.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Luto en el fútbol italiano por la muerte de Samuele Esposito, de 19 años",
+   "enlace": "https://www.laprovincia.es/deportes/2026/12/26/luto-futbol-italiano-muerte-samuele-esposito-19-anos-137847490.html",
+   "publicada": "2026-12-26T20:36+00:00",
+   "vista": "2026-12-26T20:42+00:00",
+   "resumen": "La conmoción ha marcado las fechas navideñas en el futbol italiano tras la muerte repentina de Samuele Esposito, un futbolista de 19 años que vestía la camiseta del Portici 1906, un equipo de la quinta categoría italiana de la región de Campania, al sur de Italia. El joven futbolista falleció por causas todavía desconocidas durante la noche del 23 al 24 de diciembre. Su club anunció la noticia mediante un comunicado en el que destacó tanto su vínculo con los compañeros como su labor al frente de los equipos de las categorías inferiores.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Seguidores de Netanyahu se enfrentan a la policía y cortan una autopista en Tel Aviv",
+   "enlace": "https://www.laprovincia.es/mundo/2026/12/26/seguidores-netanyahu-enfrentan-policia-cortan-137847376.html",
+   "publicada": "2026-12-26T20:24+00:00",
+   "vista": "2026-12-26T20:42+00:00",
+   "resumen": "Cientos de manifestantes que protestaban este sábado en Tel Aviv contra el Gobierno del primer ministro israelí, Gadi Eisenkot, en una concentración convocada por el líder de la oposición, Benjamín Netanyahu, rompieron los perímetros de seguridad policiales y entraron en la autopista Ayalón, donde se enfrentaron a los agentes, lanzaron pirotecnia y prendieron fuegos, según la Policía.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Caja 87 - CB Gran Canaria, la previa: Savignani se mide a su ex discípulo en Sevilla",
+   "enlace": "https://www.laprovincia.es/cb-gran-canaria/2026/12/26/caja-87-cb-gran-canaria-137847061.html",
+   "publicada": "2026-12-26T20:06+00:00",
+   "vista": "2026-12-26T20:42+00:00",
+   "resumen": "El último partido del año para el Cajasiete Gran Canaria y el Insolac Caja 87 (11.30 horas, BalONcesto TV), viene marcado por el duelo directo entre maestro y discípulo en los banquillos. Bruno Savignani, en su etapa como entrenador del Betis (2023-24), tuvo como asistente al actual técnico del conjunto sevillano, Juani Díez, lo que le confiere un amplio conocimiento sobre el libreto de estilo del brasileño. El argentino también conoce a la perfección a uno de los jugadores referencia de los claretianos, Joaquín Rodríguez, quien coincidió con ambos en el desaparecido conjunto bético y que en s",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El hotel de Gran Canaria donde Jeff Goldblum (74 años) disfrutó de sus vacaciones: historia, lujo y tranquilidad",
+   "enlace": "https://www.laprovincia.es/gran-canaria/2026/12/26/hotel-gran-canaria-jeff-goldblum-dv-137839005.html",
+   "publicada": "2026-12-26T20:00+00:00",
+   "vista": "2026-12-26T20:42+00:00",
+   "resumen": "Lejos de los dinosaurios de Jurassic Park y de las invasiones extraterrestres de Independence Day, Jeff Goldblum también encuentra tiempo para disfrutar de los pequeños placeres de la vida. El actor estadounidense, que a sus 74 años sigue siendo uno de los rostros más reconocibles de Hollywood, eligió Gran Canaria para pasar unos días en familia durante las Navidades de 2024. Esta vez, sin criaturas prehistóricas de por medio y con un escenario muy diferente al de sus películas.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Rescatado en helicóptero un senderista extranjero tras sufrir una caída en Tinajo",
+   "enlace": "https://www.laprovincia.es/sucesos/sucesos-en-canarias/2026/12/26/rescatado-helicoptero-senderista-extranjero-sufrir-137846873.html",
+   "publicada": "2026-12-26T19:53+00:00",
+   "vista": "2026-12-26T20:42+00:00",
+   "resumen": "Un senderista de 71 años y de origen extranjero ha resultado herido este sábado tras sufrir una caída en Caldera Blanca, en Tinajo (Lanzarote), según ha informado el Centro Coordinador de Emergencias y Seguridad (Cecoes) 1-1-2.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "¿Cuánta industria podría tener Canarias y todavía no tiene?",
+   "enlace": "https://www.laprovincia.es/canarias/2026/12/26/industria-canarias-todavia-137846835.html",
+   "publicada": "2026-12-26T19:40+00:00",
+   "vista": "2026-12-26T20:42+00:00",
+   "resumen": "¿Qué productos que hoy importamos podríamos fabricar en Canarias dentro de cinco años? ¿Qué nuevas actividades industriales podríamos desarrollar? ¿Cuántas oportunidades empresariales estamos dejando pasar por no contar con las condiciones necesarias para hacerlas realidad?",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Lula coloca a Neymar como el último crack brasileño y plantea la duda sobre Vinicius: \"Veremos si Vini se forma de verdad\"",
+   "enlace": "https://www.eldia.es/deportes/2026/12/26/lula-coloca-neymar-ultimo-crack-137847566.html",
+   "publicada": "2026-12-26T20:40+00:00",
+   "vista": "2026-12-26T20:42+00:00",
+   "resumen": "El presidente de Brasil, Luiz Inácio Lula da Silva, afirmó este sábado que Neymar fue \"el último crack nacido en Brasil\" y dejó en duda si el delantero del Real Madrid Vinícius Jr. alcanzará esa categoría.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Luto en el fútbol italiano por la muerte de Samuele Esposito, de 19 años",
+   "enlace": "https://www.eldia.es/deportes/2026/12/26/luto-futbol-italiano-muerte-samuele-esposito-19-anos-137847492.html",
+   "publicada": "2026-12-26T20:36+00:00",
+   "vista": "2026-12-26T20:42+00:00",
+   "resumen": "La conmoción ha marcado las fechas navideñas en el futbol italiano tras la muerte repentina de Samuele Esposito, un futbolista de 19 años que vestía la camiseta del Portici 1906, un equipo de la quinta categoría italiana de la región de Campania, al sur de Italia. El joven futbolista falleció por causas todavía desconocidas durante la noche del 23 al 24 de diciembre. Su club anunció la noticia mediante un comunicado en el que destacó tanto su vínculo con los compañeros como su labor al frente de los equipos de las categorías inferiores.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Seguidores de Netanyahu se enfrentan a la policía y cortan una autopista en Tel Aviv",
+   "enlace": "https://www.eldia.es/internacional/2026/12/26/seguidores-netanyahu-enfrentan-policia-cortan-137847377.html",
+   "publicada": "2026-12-26T20:24+00:00",
+   "vista": "2026-12-26T20:42+00:00",
+   "resumen": "Cientos de manifestantes que protestaban este sábado en Tel Aviv contra el Gobierno del primer ministro israelí, Gadi Eisenkot, en una concentración convocada por el líder de la oposición, Benjamín Netanyahu, rompieron los perímetros de seguridad policiales y entraron en la autopista Ayalón, donde se enfrentaron a los agentes, lanzaron pirotecnia y prendieron fuegos, según la Policía.",
    "texto": null,
    "texto_estado": "no_pedido (solo titulares)"
   }
