@@ -318,6 +318,323 @@
     }
    },
    "noticias_nuevas": 17
+  },
+  {
+   "hora": "2026-12-26T01:32+00:00",
+   "por_fuente": {
+    "Politico Europe": 0,
+    "Europa Press": 0,
+    "Diário de Notícias": 0,
+    "Diario de Avisos": 0,
+    "BBC": 0,
+    "Al Jazeera": 4,
+    "DW": 0,
+    "NPR": 0,
+    "Euronews": 0,
+    "France 24": 0,
+    "EUobserver": 0,
+    "RTVE": 1,
+    "elDiario.es": 0,
+    "20minutos": 0,
+    "El Confidencial": 0,
+    "The Objective": 0,
+    "RTP": 0,
+    "SIC Notícias": 0,
+    "CNN Portugal": 0,
+    "Notícias ao Minuto": 0,
+    "Renascença": 1,
+    "Canarias Ahora": 0,
+    "RTVC": 0,
+    "Canarias7": 0,
+    "La Provincia": 1,
+    "El Día": 2,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "Politico Europe",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/feed/"
+    },
+    {
+     "fuente": "Europa Press",
+     "error": "HTTPError: 403 Client Error: Forbidden!!! for url: https://www.europapress.es/rss/rss.aspx"
+    },
+    {
+     "fuente": "Diário de Notícias",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.dn.pt/"
+    },
+    {
+     "fuente": "Diario de Avisos",
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='diariodeavisos.elespanol.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='diariodeavisos.elespanol.com', port=443)"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 23,
+     "repetidas": 22,
+     "antiguas": 1,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T01:15+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 21,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T01:08+00:00"
+    },
+    "DW": {
+     "leidas": 127,
+     "repetidas": 23,
+     "antiguas": 104,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T20:54+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T22:23+00:00"
+    },
+    "Euronews": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T19:36+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T22:07+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 1,
+     "antiguas": 19,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-24T06:00+00:00"
+    },
+    "RTVE": {
+     "leidas": 53,
+     "repetidas": 30,
+     "antiguas": 19,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 96,
+     "repetidas": 81,
+     "antiguas": 15,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T23:01+00:00"
+    },
+    "20minutos": {
+     "leidas": 194,
+     "repetidas": 152,
+     "antiguas": 41,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T21:43+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 15,
+     "repetidas": 11,
+     "antiguas": 4,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T20:20+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T22:44+00:00"
+    },
+    "RTP": {
+     "leidas": 5,
+     "repetidas": 5,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada (RSS vacío)"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T23:48+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T22:50+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 333,
+     "antiguas": 367,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T23:51+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 92,
+     "repetidas": 39,
+     "antiguas": 53,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T19:39+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 38,
+     "antiguas": 12,
+     "descartadas": 0,
+     "no_noticias": 10,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 95,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 5,
+     "sobran": 0,
+     "mas_reciente": "2026-12-25T23:43+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 16,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T01:17+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 16,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T01:18+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 57,
+     "repetidas": 4,
+     "antiguas": 53,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 51,
+     "repetidas": 5,
+     "antiguas": 45,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 0,
+     "antiguas": 20,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T18:21+00:00"
+    }
+   },
+   "noticias_nuevas": 9
   }
  ],
  "noticias": [
@@ -524,6 +841,114 @@
    "resumen": "Putin rechaza ampliar el alto el fuego hasta el 6 de enero, como ha propuesto Zelenski",
    "texto": "Ucrania y Rusia se acusan de «violaciones» en la primera de las tres treguas navideñas acordadas\nPutin rechaza ampliar el alto el fuego hasta el 6 de enero, como ha propuesto Zelenski\nMarta Martínez\nRusia y Ucrania se han acusado este viernes mutuamente de romper la primera de las tres treguas navideñas acordadas con la mediación de Estados Unidos. ... Kiev ha contabilizado un total de 4.033 incursiones con drones kamikaze y 665 bombardeos de artillería –incluidos nueve con sistemas de lanzamiento múltiple de cohetes– contra posiciones militares y localidades. Por su parte, el Ministerio de Defensa de Rusia aseguró en un comunicado que Ucrania vulneró el pacto en 3.556 ocasiones desde su declaración inicial, incluyendo 3.360 ataques con vehículos aéreos no tripulados. A pesar de estas denuncias, tanto el Kremlin como el Comando Europeo de Estados Unidos (EUCOM) –encargado de supervisar el acuerdo– coincidieron en señalar que el alto el fuego se mantuvo en líneas generales ante la ausencia de bombardeos masivos de largo alcance contra ciudades e infraestructuras críticas.\nEl presidente ucraniano, Volodímir Zelenski, respaldado por la Unión Europea y los gobiernos de Alemania, Francia, Italia, Polonia y Reino Unido, ha instado a una tregua única ininterrumpida hasta la Navidad ortodoxa, el 6 de enero. Sin embargo, su homólogo ruso, Vladímir Putin, ha desoído estos días los llamamientos para ampliar el cese de hostilidades, reafirmando sus planes militares sobre el Donbás y firmando ayer mismo un decreto que ordena la incorporación de 286.000 ciudadanos rusos al servicio militar obligatorio a lo largo de todo 2027.\nOleada de ataques previos\nHoras antes del inicio de la tregua, Rusia lanzó el miércoles una nueva oleada de ataques sobre varias regiones de Ucrania, que tuvieron como objetivo instalaciones energéticas y una central hidroeléctrica. «Putin no puede celebrar una Navidad sin muertes», denunció Zelenski. El mandatario detalló que, en total, Moscú lanzó seis oleadas de ataques, en las que empleó 76 proyectiles de distinto tipo y más de 240 drones. Destacó, asimismo, la dificultad que entraña interceptar misiles balísticos debido a la escasez de interceptores. «Solo se derribaron unos pocos», señaló.\n«Decenas de personas han resultado heridas», lamentó el presidente ucraniano, que informó de «daños importantes» en viviendas e infraestructuras en Zaporiyia y Kiev, donde la presa de la central hidroeléctrica de la ciudad, de la que «cientos de miles de personas dependen», fue objetivo de estos ataques.\nEn la capital ucraniana, donde la agresión dejó al menos cinco muertos, resultaron dañados varios edificios de viviendas, un centro de negocios, una gasolinera, tres centros docentes y otras infraestructuras, incluido el Puente Norte, mientras casi 700.000 personas se quedaron sin luz en pleno inicio del invierno, obligando a las autoridades municipales a activar de urgencia puntos de calefacción y suministro eléctrico de emergencia. El balance de víctimas se agravó en Zaporiyia, donde al menos diez personas murieron –incluidas dos niñas de 11 y 13 años y su madre– tras un ataque nocturno que se prolongó durante casi tres horas. «Un edificio de cinco plantas y tres coches se incendiaron», señaló el Servicio Estatal de Emergencias.\nEl presidente ucraniano adelantó que expondrán con detalle a sus socios «este terror ruso» y deseó que estos «no guarden silencio ante estas cosas durante las fiestas y sigan tomando las medidas necesarias para apoyar a Ucrania». «Es importante que el mundo no guarde silencio ante otro crimen de guerra más de Rusia: asesinatos y destrucción en vísperas de Navidad», concluyó. Este llamamiento llega en un momento de debate entre los aliados sobre cómo sostener la defensa antiaérea ucraniana: mientras Kiev presiona para acelerar entregas –con la expectativa de nuevos interceptores de Estados Unidos y proyectos conjuntos como la Coalición Antibalística europea–, los plazos industriales y los cuellos de botella en sistemas como los Patriot (con contratos de largo recorrido y retrasos puntuales en envíos) limitan la rapidez con la que pueden reponerse los arsenales sin descapitalizar otras reservas.\nAlto el fuego\nEl acuerdo alcanzado tras los contactos de mediados de diciembre entre Washington, Moscú y Kiev establece un alto el fuego de 48 horas durante la Navidad católica, del 24 al 26 de diciembre; Año Nuevo, del 31 de diciembre al 2 de enero; y la Navidad ortodoxa, del 6 al 8 de enero. Desde el Kremlin, el portavoz Dmitri Peskov aseguró que el primer alto el fuego navideño comenzaría a partir de la medianoche, durante el plazo acordado. «Por parte rusa, la tregua entrará en vigor. Si la parte ucraniana también lo respeta, la tregua se cumplirá», afirmó durante su rueda de prensa telefónica diaria. Sin embargo, también advirtió de que Rusia responderá atacando de «inmediato y a gran escala» si Ucrania lo infringe.\nEsa advertencia se ve alimentada por la dinámica de las horas previas, en la que Rusia y Ucrania intensificaron sus ataques contra sus respectivas capitales y el resto del territorio enemigo. Los intercambios de agresiones de largo alcance –incluido el despliegue masivo de drones ucranianos contra objetivos rusos– reflejan la desconfianza mutua antes de que entre en vigor la pausa. Mientras la capital rusa se preparaba para las fiestas, las defensas antiaéreas derribaron cerca de 600 drones que se dirigían a la ciudad de 13 millones de habitantes, un centenar de los cuales fueron interceptados en sus inmediaciones, denunció el alcalde, Serguéi Sobianin, en las redes sociales.\nEl historial de treguas en casi cinco años de guerra invita, de hecho, al escepticismo: apenas se han registrado un puñado de suspensiones temporales –como las de Navidad de 2023 o las de Pascua y el Día de la Victoria–, casi siempre marcadas por acusaciones cruzadas de incumplimiento y combates activos en el frente. Además, Moscú ha rechazado reiteradamente altos el fuego prolongados o indefinidos al sostener que resulta inviable verificar unos 1.200 kilómetros de línea de contacto y que Kiev aprovecharía el respiro para rearmarse.",
    "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Israeli military officer tells class to shoot four-year-old children",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israeli-military-officer-tells-class-to-shoot-four-year-old-children?traffic_source=rss",
+   "publicada": "2026-12-26T01:08+00:00",
+   "vista": "2026-12-26T01:32+00:00",
+   "resumen": "An Israeli military reserve officer was filmed telling a class they must be prepared to shoot children as young as four.",
+   "texto": "Israeli military officer tells class to shoot four-year-old children\nNewsFeed\nIsraeli military officer tells class to shoot four-year-old children\nAn Israeli military reserve officer was filmed undercover telling a class they must be prepared to shoot children as young as four. The footage was aired as part of an Israeli broadcaster’s investigation into religious Zionists’ efforts to influence the state.\nPublished On 26 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Iranians mark Christmas amid war and economic hardship",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss",
+   "publicada": "2026-12-26T01:01+00:00",
+   "vista": "2026-12-26T01:32+00:00",
+   "resumen": "Iranians mark the Christmas season in Tehran, expressing hopes for peace and a better year ahead.",
+   "texto": null,
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Iraqi Christians mark Christmas in Qaraqosh a decade after ISIL",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_iraqi-christians-mark-christmas-decade-after-isil-251226?traffic_source=rss",
+   "publicada": "2026-12-26T00:28+00:00",
+   "vista": "2026-12-26T01:32+00:00",
+   "resumen": "Christians gathered in Qaraqosh, Iraq, for Christmas Eve Mass and the lighting of the Christmas Flame.",
+   "texto": "Iraqi Christians mark Christmas Eve in Qaraqosh a decade after ISIL\nNewsFeed\nIraqi Christians mark Christmas in Qaraqosh a decade after ISIL\nChristians gathered in Qaraqosh, Iraq, for Christmas Eve Mass and the lighting of the Christmas Flame at the restored Great al-Tahira Church, 10 years after the town’s liberation from ISIL. Worshippers lit the fire in the courtyard where ISIL once burned manuscripts.\nPublished On 26 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "King Charles warns of technology’s potential for harm in Christmas message",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss",
+   "publicada": "2026-12-26T00:19+00:00",
+   "vista": "2026-12-26T01:32+00:00",
+   "resumen": "Britain’s King Charles III used his annual Christmas address to reflect on the potential harm that can be caused by tech",
+   "texto": "King Charles warns of technology’s potential for harm in his Christmas message\nNewsFeed\nKing Charles warns of technology’s potential for harm in Christmas message\nBritain’s King Charles III used his annual Christmas address to reflect on the rapid advancement of technology, warning of its potential for harm while emphasising the importance of human compassion and selflessness.\nPublished On 26 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "RTVE",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Ucrania denuncia nuevos ataques con misiles balísticos tras el fin de la primera tregua navideña",
+   "enlace": "https://www.rtve.es/noticias/20261226/alcalde-kiev-denuncia-nuevos-ataques-tras-fin-primera-tregua-navidena/17374611.shtml",
+   "publicada": "2026-12-26T00:33+00:00",
+   "vista": "2026-12-26T01:32+00:00",
+   "resumen": "",
+   "texto": "Ucrania denuncia nuevos ataques con misiles balísticos tras el fin de la primera tregua navideña\n- Un edificio residencial de cinco plantas en el distrito de Desnianskyi (Kiev) habría sufrido daños\n- La siguiente tregua pactada entre Ucrania y Rusia será durante la Nochevieja y Año Nuevo\nEl alcalde de Kiev, Vitali Klitschko, ha denunciado nuevos ataques con misiles balísticos contra la capital ucraniana después de finalizar el alto el fuego navideño de 48 horas entre Rusia y Ucrania. Klitschko ha pedido a la población que permanezca en los refugios ante las explosiones registradas en la ciudad.\nUn misil habría alcanzado una instalación de infraestructura\nEl alcalde de la capital, Vitali Klitschko, ha alertado de las explosiones y ha confirmado que la ciudad se encuentra bajo un ataque con misiles balísticos.\nA través de su cuenta en la red social Telegram, Klitschko ha instado a los residentes a permanecer en los refugios mientras continúa la amenaza. En otro mensaje, el regidor ha informado de que uno de los ataques ha alcanzado una instalación de infraestructura, aunque no ha facilitado más detalles sobre los daños ni sobre posibles víctimas.\nUna tregua de 48 horas marcada por las acusaciones cruzadas\nLa tregua, auspiciada por Estados Unidos, había establecido una pausa de 48 horas en los principales ataques de largo alcance entre ambos países. Se trataba del primero de los tres periodos de alto el fuego acordados con motivo de las celebraciones navideñas y de Año Nuevo.\nUcrania celebra la Navidad el 25 de diciembre, al igual que los países occidentales, mientras que Rusia mantiene la festividad el 7 de enero.\nEl acuerdo contempla también otros dos periodos de dos días para reducir las hostilidades durante las fiestas. La siguiente será durante la Nochevieja y Año Nuevo, mientras que la última tendrá lugar durante la navidad ortodoxa los días 6 y 7 enero.\nEl Ejército estadounidense había señalado el viernes que ambos países habían detenido los principales ataques de largo alcance durante la tregua. Sin embargo, tanto Moscú como Kiev se acusaron mutuamente de vulnerar el acuerdo, mientras que Rusia rechazó la petición ucraniana de prolongar el alto el fuego.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Paquistão retira autorização de funcionamento à estação Al Jazeera",
+   "enlace": "https://rr.pt/noticia/mundo/2026/12/25/paquistao-retira-autorizacao-de-funcionamento-a-estacao-al-jazeera/498910/?utm_medium=rss",
+   "publicada": "2026-12-25T23:58+00:00",
+   "vista": "2026-12-26T01:32+00:00",
+   "resumen": "\"A forma como a Al Jazeera descreve os terroristas como 'combatentes' e 'separatistas' na cobertura do ataque terrorista em Reko Diq é altamente condenável e inaceitável\", diz o ministro da Informação paquistanês.",
+   "texto": "Comunicação Social\nPaquistão retira autorização de funcionamento à estação Al Jazeera\n25 dez, 2026 - 23:58 • Lusa\n\"A forma como a Al Jazeera descreve os terroristas como 'combatentes' e 'separatistas' na cobertura do ataque terrorista em Reko Diq é altamente condenável e inaceitável\", diz o ministro da Informação paquistanês.\nO Governo do Paquistão anunciou esta sexta-feira a retirada da autorização de funcionamento à estação televisiva Al Jazeera, alegando que a emissora não solicitou a renovação da licença e criticando a terminologia utilizada na cobertura jornalística de ataques contra civis.\nSegundo um comunicado, citado pela agência espanhola Europa Press, o ministro da Informação paquistanês, Attaullah Tarar, afirmou que a estação televisiva com sede no Qatar terá de encerrar a sua delegação em Islamabad, apesar de ter tido várias oportunidades para corrigir os seus conteúdos.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\n\"Os terroristas devem ser chamados terroristas, onde quer que estejam. A forma como a Al Jazeera descreve os terroristas como 'combatentes' e 'separatistas' na cobertura do ataque terrorista em Reko Diq é altamente condenável e inaceitável\", afirmou o governante.\nAttaullah Tarar referia-se a um atentado perpetrado no início de dezembro pela Frente de Libertação do Baluchistão (FLB) que visou uma mina de Reko Diq, no distrito de Chagai, província do Baluchistão (sudoeste do Paquistão), e que provocou vários mortos e feridos.\nMédio Oriente\nAtaques paquistaneses causam 12 civis mortos e 20 feridos no Afeganistão\nO Governo talibã do Afeganistão condenou o inciden(...)\nPara o Governo paquistanês, a utilização daqueles termos para designar quem ataca \"civis inocentes e indefesos diminui a gravidade dos seus atos de terrorismo\" e é \"profundamente dolorosa\" para as vítimas e os seus familiares.\nO Ministério da Informação apresentou formalmente à Al Jazeera as suas reservas relativamente à cobertura noticiosa e exigiu uma retificação em 9 de dezembro, não tendo, segundo o governante, recebido qualquer resposta.\n\"Foram iniciadas ações judiciais após não termos recebido resposta\", afirmou o ministro, referindo ainda que foram enviados vários pedidos de documentação à estação televisiva para a renovação da autorização de funcionamento, o último dos quais na quinta-feira.\nEm reação à decisão das autoridades paquistanesas, a Al Jazeera condenou o encerramento da sua delegação em Islamabad, considerando tratar-se de uma \"grave escalada que compromete a liberdade de imprensa e a independência do jornalismo\".\nEm comunicado, a estação televisiva recordou que as suas emissões e o acesso à sua página na Internet no Paquistão estão interrompidos desde 5 de dezembro.\nNa mesma nota, a Al Jazeera apelou às autoridades paquistanesas para que revertam imediatamente a decisão, defendendo que o exercício do jornalismo nunca deve servir de justificação para a imposição de restrições ou a adoção de medidas contra os órgãos de comunicação social.\n- Noticiário das 1h\n- 26 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Postureando malestar",
+   "enlace": "https://www.laprovincia.es/opinion/2026/12/26/postureando-malestar-137832514.html",
+   "publicada": "2026-12-26T01:17+00:00",
+   "vista": "2026-12-26T01:32+00:00",
+   "resumen": "Es curioso y. sobre todo, sistemático, el cacareado malestar de varios diputados del grupo parlamentario socialista por la inclusión “de soslayo” de una disposición transitoria en la ley de presupuestos generales para 2027 que modifica le ley de Aguas de Canarias. En principio uno puede menos que pasmarse del mosqueo de sus señorías. De acuerdo, tal vez no pueda pedirse a todos los diputados que conozcan antes de votar todas y cada una de las partidas presupuestarias pero, ¿no siquiera les echan un vistazo a las disposiciones transitorias? ¿Ni medio minuto de su valioso tiempo?",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Postureando malestar",
+   "enlace": "https://www.eldia.es/opinion/2026/12/26/postureando-malestar-137832563.html",
+   "publicada": "2026-12-26T01:18+00:00",
+   "vista": "2026-12-26T01:32+00:00",
+   "resumen": "Es curioso y. sobre todo, sistemático, el cacareado malestar de varios diputados del grupo parlamentario socialista por la inclusión “de soslayo” de una disposición transitoria en la ley de presupuestos generales para 2027 que modifica le ley de Aguas de Canarias. En principio uno puede menos que pasmarse del mosqueo de sus señorías. De acuerdo, tal vez no pueda pedirse a todos los diputados que conozcan antes de votar todas y cada una de las partidas presupuestarias pero, ¿no siquiera les echan un vistazo a las disposiciones transitorias? ¿Ni medio minuto de su valioso tiempo?",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Femete impulsa el talento femenino en la industria canaria",
+   "enlace": "https://www.eldia.es/tenerife/2026/12/26/femete-impulsa-talento-femenino-industria-137832507.html",
+   "publicada": "2026-12-26T00:55+00:00",
+   "vista": "2026-12-26T01:32+00:00",
+   "resumen": "Reducir la desigualdad de género e impulsar el liderazgo y el emprendimiento de las mujeres en la industria canaria, especialmente en el metal y las nuevas tecnologías, es el objetivo de la nueva edición de «Femete en femenino», subvencionada por la Viceconsejería de Igualdad y Diversidad del Gobierno de Canarias.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
   }
  ]
 }
