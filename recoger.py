@@ -104,7 +104,11 @@ class RSSVacio(ValueError):
 
 
 def descargar(url):
-    r = requests.get(url, headers=CABECERAS, timeout=30)
+    try:
+        r = requests.get(url, headers=CABECERAS, timeout=30)
+    except requests.exceptions.Timeout:
+        time.sleep(5)            # un reintento con más tiempo de espera
+        r = requests.get(url, headers=CABECERAS, timeout=60)
     if r.status_code in (403, 406, 429):
         time.sleep(2)
         r = requests.get(url, headers=CABECERAS_2, timeout=30)
