@@ -1,0 +1,612 @@
+{
+ "fecha": "2026-12-27",
+ "zona_horaria": "Atlantic/Canary",
+ "recogidas": [
+  {
+   "hora": "2026-12-27T00:44+00:00",
+   "por_fuente": {
+    "Politico Europe": 0,
+    "Europa Press": 0,
+    "RTP": 0,
+    "Diário de Notícias": 0,
+    "BBC": 1,
+    "Al Jazeera": 6,
+    "DW": 0,
+    "NPR": 0,
+    "Euronews": 0,
+    "France 24": 0,
+    "EUobserver": 0,
+    "RTVE": 1,
+    "elDiario.es": 0,
+    "20minutos": 0,
+    "El Confidencial": 0,
+    "The Objective": 0,
+    "SIC Notícias": 1,
+    "CNN Portugal": 0,
+    "Notícias ao Minuto": 3,
+    "Renascença": 0,
+    "Canarias Ahora": 0,
+    "RTVC": 0,
+    "Diario de Avisos": 11,
+    "Canarias7": 1,
+    "La Provincia": 0,
+    "El Día": 0,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "Politico Europe",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/feed/"
+    },
+    {
+     "fuente": "Europa Press",
+     "error": "HTTPError: 403 Client Error: Forbidden!!! for url: https://www.europapress.es/rss/rss.aspx"
+    },
+    {
+     "fuente": "RTP",
+     "error": "ValueError: no se encontraron noticias en la portada"
+    },
+    {
+     "fuente": "Diário de Notícias",
+     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.dn.pt/"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 31,
+     "repetidas": 28,
+     "antiguas": 2,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-27T00:40+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 19,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-27T00:12+00:00"
+    },
+    "DW": {
+     "leidas": 123,
+     "repetidas": 24,
+     "antiguas": 99,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T23:28+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T23:30+00:00"
+    },
+    "Euronews": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T19:36+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T21:11+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 3,
+     "antiguas": 17,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T12:04+00:00"
+    },
+    "RTVE": {
+     "leidas": 57,
+     "repetidas": 28,
+     "antiguas": 25,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 95,
+     "repetidas": 73,
+     "antiguas": 22,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T23:06+00:00"
+    },
+    "20minutos": {
+     "leidas": 183,
+     "repetidas": 141,
+     "antiguas": 41,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T22:18+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 15,
+     "repetidas": 12,
+     "antiguas": 3,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T18:07+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T23:38+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 9,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T23:45+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T23:32+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 285,
+     "antiguas": 412,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T23:59+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 25,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 81,
+     "repetidas": 38,
+     "antiguas": 43,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T19:49+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 32,
+     "antiguas": 19,
+     "descartadas": 0,
+     "no_noticias": 9,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Diario de Avisos": {
+     "leidas": 20,
+     "repetidas": 9,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-27T00:00+00:00"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 91,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 8,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T23:05+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T23:16+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-26T23:30+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 60,
+     "repetidas": 4,
+     "antiguas": 56,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 49,
+     "repetidas": 3,
+     "antiguas": 45,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 0,
+     "antiguas": 20,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T18:21+00:00"
+    }
+   },
+   "noticias_nuevas": 24
+  }
+ ],
+ "noticias": [
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
+   "enlace": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-27T00:03+00:00",
+   "vista": "2026-12-27T00:44+00:00",
+   "resumen": "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?",
+   "texto": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes\n- Published\nAs Nigerians revel in the month-long festive celebrations, known in parts of West Africa as \"Detty December\", the rising costs of gigs and transport are forcing many young people to rethink how they participate in the party season.\nOutside a concert in Lagos headlined by Nigerian Afrobeats superstar Wizkid last week, Azeez was doing his best to enjoy the show.\nThe young man had hoped to watch his idol perform live, but the cost of a ticket put that dream beyond his reach.\nThe cheapest admission was 50,000 naira (£28, $36) - more than 70% of Nigeria's monthly minimum wage.\nInstead, he and his friends found a spot outside the venue, where they could still hear the music and soak up some of the atmosphere.\n\"I would like to enter inside this Wizkid's show, but just because I don't have enough money with me… I can be hearing Wizkid's voice from here now,\" he tells the BBC.\n\"So I feel the vibes. I believe I'm hearing his voice.\"\nDecember is traditionally one of the busiest and most anticipated months of the year. But in Nigeria, the festive season has developed into something much bigger, with a month-long wave of concerts, parties, weddings and nightlife dubbed Detty December.\nThe expression is a playful spelling of \"dirty\" and describes a season of uninhibited enjoyment.\nIn Lagos, Nigeria's commercial hub, the excitement is difficult to miss. Concerts, beach parties, art exhibitions, theatre performances and nightclub events compete for attention.\nOn the Saturday before Christmas Day alone, more than 50 events were advertised across the city.\nThousands of Nigerians living abroad have also returned home to reunite with family and friends, adding to the celebrations in cities such as Lagos and Nigeria's capital, Abuja.\nAccra, the Ghanaian capital, has also become a major destination for festive-season revellers.\nUS stars including Brandy, Lauryn Hill, Lil Baby, Kehlani and Young Thug are among the performers to have joined leading African acts on stages across the region.\nBut as the celebrations grow, so does the cost of taking part.\nFor 28-year-old Lawal Olakunle, December has always been a time to move between concerts, nightclubs and parties across Lagos.\nHe remembers paying $7 to enter a nightclub in the upmarket Lekki district last month. The same entrance fee now costs $14.\n\"I used to be a frequent visitor... but now I might just pick one or two dates in December to visit,\" he says.\n\"Things have changed and one has to be considering other expenses as well. But this is our ultimate month for enjoyment, so I won't lose guard,\" he adds, using a popular Nigerian expression to say he is not giving up on having fun.\nOthers are taking a different approach, embracing the \"you only live once\" (yolo) philosophy and putting money aside throughout the year to enjoy the festivities.\nSultan Ade is among them. The 22 year-old says he saved around $720 for this December and has already attended four concerts as the BBC caught up with him enjoying himself at the Detty December Fest Village, in Lagos last Monday.\n\"Yes, yes, yes, this year is more expensive than last year,\" he says.\nAsked what he thinks the government could do to make Detty December more affordable, he struggles to come up with an answer.\n\"I don't know, to be honest. What can they do? I think they should be sharing money for people to spend in December,\" he says.\nIt's quite sad that I can no longer spontaneously go out and enjoy myself without having to plan around the cost\"\nLagos-based lifestyle content creator Amaka Nzom says the reality is that enjoying December now requires more planning than spontaneity.\nShe says rising costs have changed how she celebrates Christmas, a period she once looked forward to spending freely with friends and loved ones.\n\"It's quite sad that I can no longer spontaneously go out and enjoy myself without having to plan around the cost,\" she tells the BBC.\nTransport always tends to be a problem for Lagos residents as the congested lagoon city is spread between the mainland, which has more residential areas, and the islands, with their more upmarket districts and where much of the nightlife is centred.\nFor Nzom it is one of her biggest expenses, particularly when travelling between the mainland and the islands. To save money, she combines train journeys with ride-hailing services and shares fares with friends.\n\"Since I live on the mainland, whenever I'm going to the island, I take the train to Marina and book a Bolt [taxi] from there to wherever I'm going, as it makes transportation more manageable,\" she says.\nOn one occasion, travelling to three locations on the Island cost $32 in transport alone.\nBy sharing the rides among three people, she reduced her personal taxi costs to $11 – though she still had to buy train tickets.\nShe has also become more deliberate about household spending, buying some items in bulk if doing so works out cheaper.\nFor her, the idea is not to abandon the festivities but to find ways of enjoying them without putting too much pressure on her finances.\nNonetheless Detty December remains a lucrative period, even when people are trying to cut back.\nMuyiwa Ogunsanwo, the owner of Mcrystal Cinema, says business in Lagos has been booming as people look for ways to relax with family and friends.\n\"It's a festive period. People save to have fun with their family, and so there's always a drive around entertainment at this time,\" he says.\n\"People want to unwind. It's been a long year, and people just want to relax. Most people are off work, so they tend to find a cool place to relax with their family.\"\nThe return of Nigerians living abroad is another factor shaping the festive economy.\nSocial commentator Anas Lookman says differences in purchasing power between some visitors with foreign currency to spend and residents who earn in naira can contribute to rising prices.\n\"They come back home with plenty of dollars and euros, so when it is changed into naira, that is big money and their friends here cannot compete for the same luxuries,\" he says.\n\"This is why entertainment and stuff become more expensive.\"\nQuestions are also being raised about value for money.\nNigeria's Federal Competition and Consumer Protection Commission (FCCPC) has urged event organisers and service providers to treat customers more fairly.\nIts warning followed public outrage over the experience of fans at a concert last Sunday featuring popular Afrobeats singer Ahmed Ololade, known professionally as Asake, at Oasis Ground on Lagos's Victoria Island.\nThe event, advertised to begin in the early evening, reportedly did not get under way until close to midnight, while the singer himself only arrived at about 03:00.\nBy then, many disappointed ticket holders had reportedly left the venue. Some of those who remained were said to have thrown bottles and other objects towards the stage before the performer appeared.\nDespite Nigeria's significant economic challenges of recent years, the appetite for celebration remains strong.\nDr Sanusi, an academic at Bayero University Kano, says festivities have long been an important part of Nigerian social life, arguing that large gatherings and celebrations offer people an opportunity to take a break from the pressures of everyday life.\n\"All the large parties and celebrations are part of Nigerian culture and give relief to many, considering the economic realities in the country,\" he says.\nIt seems the spirit of Detty December is unlikely to diminish, even on a budget.\nAdditional reporting by Mercy Frank\nYou may also be interested in:\n- Are Nigerians abroad widening the class divide back home? \n  - Published23 March 2025\n- Nigerians take to the streets for Calabar Carnival \n  - Published29 December 2024\nGo to BBCAfrica.com, external for more news from the African continent.\nFollow us on Twitter @BBCAfrica, external, on Facebook at BBC Africa, external or on Instagram at bbcafrica, external",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Arab bus driver attacked by group of yeshiva Jews",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss",
+   "publicada": "2026-12-27T00:12+00:00",
+   "vista": "2026-12-27T00:44+00:00",
+   "resumen": "An Arab bus driver was injured after being attacked in an illegal Israeli settlement on Saturday.",
+   "texto": "Arab bus driver attacked by group of yeshiva Jews\nNewsFeed\nArab bus driver attacked by group of yeshiva Jews\nAn Arab bus driver was injured after being attacked in an illegal Israeli settlement on Saturday. One suspect was arrested after throwing stones at police. The Transport Drivers’ Organisation suspended the route and warned it could halt all services if violence continues.\nPublished On 27 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Dominican Republic seizes Cuba-bound fuel shipment",
+   "enlace": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss",
+   "publicada": "2026-12-27T00:00+00:00",
+   "vista": "2026-12-27T00:44+00:00",
+   "resumen": "Dominican authorities confiscate diesel from Comoros-flagged vessel with help from two US government agencies.",
+   "texto": "Dominican Republic seizes Cuba-bound fuel shipment\nDominican authorities confiscate diesel from Comoros-flagged vessel with help from two US government agencies.\nThe Dominican Republic, with the support of the United States, has seized a vessel carrying fuel bound for Cuba, as Washington intensifies its pressure campaign against Havana.\nThe Dominican Ministry of Industry and Commerce said in a statement on Saturday that authorities confiscated 10 containers carrying 265,740 litres (70,200 gallons) of diesel from the Comoros-flagged vessel MV Grace.\nThe vessel entered the Dominican port of Haina, with Cuba listed as its destination, the ministry said.\nThe operation was carried out with the assistance of two US government agencies, Homeland Security Investigations and Customs and Border Protection, according to the statement.\nThe seizure comes as Cuba grapples with severe fuel shortages that have crippled its economy and left much of the population enduring prolonged blackouts.\nUS President Donald Trump’s administration has blocked nearly all oil imports into Cuba since January, seeking to force the island’s government from power.\nThe Dominican Commerce Ministry also said on Saturday that authorities had earlier intercepted five containers in Las Calderas, in the southern province of Peravia, which were being transported without the necessary permits and with documentation that did not match cargo records.\nIt said the seized shipment, valued at 31.6 million Dominican pesos ($516,000), bore tampered seals that did not correspond with the cargo manifest.\nGrowing fears of US military action\nTrump said on Thursday that he would decide in the “next couple of weeks” whether military action against Cuba was necessary.\nOn Tuesday, the US began military exercises near its naval base at Guantanamo Bay, on Cuba’s southeastern coast.\nA US military vessel has also been spotted less than 20km (12 miles) off the Cuban coast, while flight tracking data showed that nearly 20 aerial refuelling aircraft had been redeployed from across the US to Florida, according to the AFP news agency.\nFlorida lies just 145km (90 miles) from Cuba at its closest point.\nMeanwhile, Havana has stepped up its military preparations in anticipation of possible US attacks.\nOn Thursday, Cuban President Miguel Diaz-Canel shared photographs of himself in military fatigues alongside members of the country’s National Defence Council.\n“We have achieved high levels of combat readiness, but we must continue to step up our preparedness,” he said.\nDiaz-Canel has repeatedly expressed a willingness to engage in dialogue with Washington, while warning earlier this month that there would be “hell on Earth” if his country came under attack.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Iran war live: Israel claims killing Hezbollah official; Iraq on high alert",
+   "enlace": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
+   "publicada": "2026-12-27T00:00+00:00",
+   "vista": "2026-12-27T00:44+00:00",
+   "resumen": "Israel's military claims killing Hezbollah chief of staff as the group's supporters resume protests in Beirut.",
+   "texto": "Live updatesLive updates, \nIran war live: Israel claims killing Hezbollah official; Iraq on high alert\nIsrael’s military claims killing Hezbollah chief of staff as the group’s supporters protest in Beirut over a weapons smuggling case.\nPublished On 27 Dec 2026\n- Iran’s Foreign Minister Abbas Araghchi says Tehran remains committed to the nuclear Non-Proliferation Treaty, and that its “policy of using nuclear energy solely for peaceful purposes has not changed”.\n- Israel’s military says it has killed Hezbollah’s chief of staff, Bilal Abou Issa, in an air strike, as protests by the armed group continue in Lebanon’s capital, Beirut.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
+   "enlace": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss",
+   "publicada": "2026-12-26T23:53+00:00",
+   "vista": "2026-12-27T00:44+00:00",
+   "resumen": "Iraq deploys security forces as Kataib Hezbollah warns residents to avoid the US Embassy and banks linked to the PM.",
+   "texto": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know\nIraq deploys security forces as Kataib Hezbollah warns residents to avoid the US Embassy and banks linked to the PM.\nTensions have reached a fever pitch in Iraq as Kataib Hezbollah ordered residents living near the United States Embassy in Baghdad to avoid the area and demanded that people who have deposited money at banks linked to the government withdraw funds, prompting Baghdad to deploy security forces across the country.\nThe Iran-aligned Kataib Hezbollah armed group warned residents near the embassy to stay “at least 250 metres away” starting at 6pm local time (15:00 GMT) on Saturday.\nIn a statement, the group also gave a three-day deadline to depositors at a bank it said belonged to Iraqi Prime Minister Ali al-Zaidi, also a multimillionaire business figure, to withdraw their funds and to employees at companies linked to the prime minister to quit their jobs.\nKataib Hezbollah’s statement followed another round of government arrests, part of al-Zaidi’s campaign to crack down on unofficial armed groups in Iraq.\nSecurity forces carried out a wave of arrests targeting leaders of Kataib Hezbollah and the Huqooq Movement, a parliamentary bloc aligned with the armed group, an Iraqi official told Al Jazeera.\nTwo hours before Kataib Hezbollah’s 6pm local deadline, the Security Media Cell said in a statement that al-Zaidi ordered its forces to raise their alert and combat readiness to the highest levels nationwide.\nThe office also said that intelligence and field operations would be intensified to “detect any suspicious activity that could threaten citizens’ safety or critical infrastructure”.\nSajad Jiyad, an Iraqi political analyst, told Al Jazeera that the arrests of Kataib Hezbollah members are more significant than the deployment of security forces.\nHere’s what we know.\nWho are Kataib Hezbollah?\nKataib Hezbollah is widely regarded as one of Iraq’s most powerful armed groups, with thousands of fighters and a weapons arsenal that includes rockets, missiles and armed drones.\nFormed by Abu Mahdi al-Muhandis, the group initially fought US forces in Iraq. Al-Muhandis was later killed by a US drone attack on Baghdad in January 2020, alongside Qassem Soleimani, the leader of Iran’s Islamic Revolutionary Guard Corps (IRGC) elite Quds Force.\nThe US has designated Kataib Hezbollah as a “terrorist organisation”.\nThe group also has brigades within Iraq’s Popular Mobilisation Forces (PMF), an umbrella organisation of mostly Shia armed groups created in 2014 to fight ISIL (ISIS).\nKataib Hezbollah captured the town of Jurf al-Sakhar from ISIL in 2014 and transformed it into a closed military zone, displacing about 140,000 residents.\nWhy is the Iraqi government cracking down on Kataib Hezbollah?\nFeisal al-Istrabadi, who previously served as Iraq’s ambassador to the United Nations, told Al Jazeera the armed groups “represent a direct threat to the state of Iraq in ways they didn’t during the fight against ISIL”.\nWhile the US had a military presence in Iraq, the groups “could plausibly argue they were defending the state of Iraq against a foreign invader”, he said, adding that “as of late, they have been attacking Iraq’s neighbours from Iraqi territory”.\nThe armed group has repeatedly refused to disarm, saying it will not give up its weapons while foreign forces remain in Iraq. In November, however, Prime Minister al-Zaidi said security forces had reached a compromise with the group to establish a joint operations centre in Jurf al-Sakhar.\nOn December 18, Iraqi security forces said they seized weapons from the group’s stronghold as part of the government crackdown.\n“If the government still has to negotiate with Kataib Hezbollah over where it can deploy its forces, while the latter can move its fighters back in at will, then very little has changed,” Jiyad said.\n“For now, it seems Zaidi and the Iraqi government are in charge and becoming more assertive,” he added.\nWhat led to the existing escalation?\nSaturday’s escalation comes against the backdrop of recent attacks on Kataib Hezbollah positions and members.\nOn Thursday, explosions rocked Jurf al-Sakhar, a longstanding Kataib Hezbollah stronghold, also known as Jurf al-Nasr. Following the explosions, conflicting reports emerged about the casualties and nature of the incident.\nAn Iraqi military spokesperson told Al Jazeera that six people were killed in the explosions in the north of Iraq’s central Babil province. However, the head of the Security Media Cell, Lieutenant General Saad Maan, told Al Jazeera the incident had caused no casualties.\nIran blamed the US for a separate strike against a vehicle on a highway in Dhi Qar province that killed four people on Monday. At least three Iranian nationals were killed in the attack in southern Iraq, according to Iranian officials.\nWhile no one has officially claimed responsibility, US news outlets The Washington Post and Axios have reported that US forces were behind the attack, citing anonymous sources. Al Jazeera was not immediately able to verify the reports.\nHow has the Iraqi government responded?\nIraq’s Interior Ministry issued a quick response to Kataib Hezbollah’s statement, directing security forces to deploy across the Iraqi capital, Baghdad.\n“The Ministry of Interior affirms that its security units will carry out their duties with the utmost professionalism and resolve and will not tolerate any attempt to undermine security and stability, or to compromise the prestige of the state and the rule of law,” the ministry said in a statement.\n“The safety of Iraqi citizens is a red line that cannot be compromised or treated with complacency,” said the Security Media Cell, which is part of al-Zaidi’s office as Commander-in-Chief of Iraq’s Armed Forces.\nSabah al-Numan, spokesperson for the chief of the armed forces, reaffirmed the Security Media Cell’s announcement and promised to protect state institutions and diplomatic missions.\n“Our security forces are at the highest level of readiness. Any threat to Iraq’s security and sovereignty will be met with a legal deterrent response,” al-Numan said.\nIraq’s media regulator, the Defence Ministry and the intelligence service issued similar statements pledging to counter any actions deemed a national security threat.\nWhat role is Washington playing?\nRelations between the Iraqi government and the US remain strong, as US President Donald Trump expressed support for al-Zaidi following Iraq’s November 2025 parliamentary elections. Washington wields considerable influence over the country’s oil revenues, which account for about 90 percent of government revenues.\nJoey Hood, the former deputy chief of mission at the US Embassy in Iraq, said al-Zaidi’s government will seek to “reassert control and sovereignty over their own country” through partnerships with the US, diplomacy with Iran and, potentially, “direct military action” against armed groups.\n“There’s a great deal more business engagement. We saw this when the prime minister visited Washington and witnessed the signing of tens of billions of dollars of deals,” Hood said.\n“We’ve seen the recent return of big companies like Chevron and Exxon Mobil to Iraq, and JP Morgan, the biggest bank in the United States,” he added.\nTom Barrack, the US envoy to Iraq, accused unnamed actors of seeking to destabilise the country in a post on X just days earlier.\n“Iraq’s progress unsettles those who profit from its disorder. Some will seek to stage or misattribute events like these to divide Iraqis and Iraq from their supportive partners,” Barrack said.\nWhere does Iran stand?\nLater on Saturday, Iraq’s ambassador to Tehran, Yasser Abdulzahra al-Hajjaj, said a high-level delegation held talks in Tehran and that his country would proceed with the “path of dialogue”. Al-Hajjaj said the talks with the Iranian side were held in “a positive atmosphere”.\nMeanwhile, Iranian Foreign Minister Abbas Araghchi said he expressed his government’s concerns over the developments in Iraq to his Iraqi counterpart, Fuad Hussein, during a phone call.\n“Iraq’s internal issues and disputes should be resolved through dialogue, mutual understanding and peaceful means, with due regard for the best interests of the Iraqi people,” Araghchi said.\nAccording to his Telegram account, Araghchi also emphasised to Hussein the importance of Baghdad’s stability, as well as security for Iran and the entire region, saying Tehran was ready to provide assistance and play a constructive role in facilitating talks between Iraqi parties.\nJiyad said the government’s deployment of security forces “puts further strain on an already difficult relationship”.\n“The dilemma for Iran is how far it is willing to go in support of one of its Iraqi allies at the expense of its other allies,” he said, adding that he expects Tehran to exert pressure on Kataib Hezbollah to prevent confrontation.\nCould this lead to an armed confrontation?\nAl Jazeera’s Mahmoud Abdelwahed, reporting from Baghdad, said Iraq has not seen “this kind of escalation at this scale” between the Iraqi government and unofficial armed groups, including Kataib Hezbollah.\n“The situation is now tense, as the government has deployed security forces in and around the Green Zone area, which is home to diplomatic missions, including the US Embassy and the government offices,” Abdelwahed said.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
+   "enlace": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss",
+   "publicada": "2026-12-26T23:26+00:00",
+   "vista": "2026-12-27T00:44+00:00",
+   "resumen": "According to police, five officers hurt and three 'rioters' arrested after protesters clashed with security forces.",
+   "texto": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv\nAccording to police, five officers hurt and three ‘rioters’ arrested after protesters clashed with security forces.\nAbout 31 officers have been wounded, and 29 people arrested after thousands rallied in Tel Aviv against Prime Minister Gadi Eisenkot’s new government on Saturday, a week after a similar protest turned violent.\nPolice deployed more than 2,000 officers as the crowd gathered on Saturday evening at the call of former Prime Minister Benjamin Netanyahu, who now leads the opposition.\nAccording to police, protesters breached security perimeters, blocked one of the city’s main roads, and clashed “with police officers, setting off pyrotechnics and lighting fires”.\nCrowds held a sign calling Public Security Minister Yair Golan an “enemy from within”. His office said his security was at its highest level after assassination threats, The Associated Press news agency reported.\nNetanyahu addressed the crowd by live video from another location. “We will keep fighting,” he said, but he also told supporters: “Do not raise a hand against anyone. Do not chant ‘Death to Arabs.'”\nBezalel Smotrich, leader of the Religious Zionism party and Netanyahu’s former finance minister, and Itamar Ben-Gvir, the Otzma Yehudit leader and former national security minister, also took part, Israeli media reported. Both had been billed as main speakers.\nPolice said they also arrested at least two people suspected of threatening elected officials, including a member of parliament.\nOn Saturday, Eisenkot called the intimidation a “direct and immediate threat to the stability of our society”.\n“Just this past weekend, several Israelis were arrested for threatening elected officials and even planning murder,” he said. “This is no idle concern.”\nThe prime minister will convene a special National Security Council meeting on violence and incitement on Sunday, two days after he said he would restore regular security briefings for Netanyahu as opposition leader.\nMonth of unrest\nEisenkot’s minority government took office on December 10 after the Knesset approved it by 58 votes to 50. Right-wing protests have followed in an almost unbroken series since.\nLast Saturday’s rally, which drew more than 8,000 people, ended in riots. Demonstrators blocked the main highway and a rail line, chanted “Death to Arabs”, and attacked police officers and journalists.\nPolice said 43 officers were hurt and 45 people were arrested last week.\nPalestinian citizens of Israel, who make up a fifth of the population, have reported threats in recent weeks.\nEisenkot has promised to crack down on the violence at the protests, condemning it as racist.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Man City beat Newcastle despite Donnarumma howler, while Brighton win again",
+   "enlace": "https://www.aljazeera.com/sports/2026/12/26/man-city-beat-newcastle-despite-donnarumma-howler-while-brighton-win-again?traffic_source=rss",
+   "publicada": "2026-12-26T23:25+00:00",
+   "vista": "2026-12-27T00:44+00:00",
+   "resumen": "Manchester City close on Arsenal with 2-1 win against Newcastle, while Brighton beat Fulham, but Liverpool held by Hull.",
+   "texto": "Man City beat Newcastle despite Donnarumma howler, while Brighton win again\nManchester City close on Arsenal with 2-1 win against Newcastle, while Brighton beat Fulham, but Liverpool held by Hull.\nManchester City overcame another glaring error from goalkeeper Gianluigi Donnarumma to beat Newcastle 2-1 on Saturday and reduce Arsenal’s Premier League lead to three points.\nErling Haaland’s opener and Jeremy Doku’s stunning strike secured City’s first away league win since October.\nIn between, Jacob Murphy had brought Newcastle level after being gifted possession by Donnarumma, putting the Italian’s status as first choice in further jeopardy.\nThe gap as it stands at the top of the table may matter little unless City are successful in their appeal against widespread breaches of Premier League financial rules.\nThe appeal hearing ended this week, and a verdict is expected in January.\nBut City are expected to face swinging sanctions, including a severe points penalty, unless they overturn the independent commission’s guilty verdict.\nThe form of Enzo Maresca’s men has suffered since the ruling was first announced in September.\nThis was just City’s third win in their last 10 league games, and the visitors needed the brilliance of Haaland and Doku to overcome another night to forget for Donnarumma.\nHaaland netted for the seventh consecutive game when he sprinted onto Josko Gvardiol’s pass to accelerate past Lewis Hall and Dan Burn before finishing low under Lukas Hornicek.\nNewcastle had won four of their previous five games to turn around a difficult start to Matthias Jaissle’s time at St James’ Park.\nBut City had held the Magpies at bay until the latest moment of madness from their goalkeeper.\nMaresca has stood by Donnarumma despite a number of high-profile errors this season, including the gift of a consolation goal to Hull last weekend.\nDonnarumma attempted to release Doku with a quick throw, but only succeeded in presenting the ball to Murphy, who measured a chip over the Italy captain to perfection.\nDoku immediately spared his keeper’s blushes with a terrific finish into the top corner less than a minute after City got the game back under way.\nDown the other end, Donnarumma sank to his knees in a mixture of celebration and relief.\nCity had chances to add to their lead in the second period.\nAntoine Semenyo fired wide, and Nico O’Reilly was denied by Malick Thiaw’s goal-line clearance at the end of a flowing move.\nBut City also needed a moment of redemption from Donnarumma to secure all three points.\nMatias Fernandez-Pardo’s strike was arrowing towards the top corner before Donnarumma stretched his 1.96-metre (6ft 5in) frame to claw the ball to safety.\nRayan Cherki’s low shot was turned onto the post by Hornicek as City finished strongly.\nAnd victory does apply some pressure on Arsenal ahead of their trip to Crystal Palace on Sunday.\nBrighton thump Fulham, Liverpool held by Hull\nThird-placed Brighton & Hove Albion recorded a 4-0 away win at Fulham, but Liverpool lost ground as a 1-1 draw at Hull City left them in fourth place as the festive programme began earlier on Saturday.\nAston Villa moved into the top five with a 2-0 home win against Leeds United, while Tottenham Hotspur got back to their winning ways with a 1-0 defeat of Bournemouth.\nEverton’s slide down the table continued with a 2-0 home loss against Sunderland.\nBrighton’s season goes from strength to strength, and talk of Champions League qualification, or even a title tilt, no longer looks fanciful for Fabian Hurzeler’s side.\n“I don’t know if I’ll ever reach that stage during the season, because I’m so focused on the process,” the German said of the ambitions of his team.\n“If there comes a moment in the season when I start thinking about [Champions League qualification], I’ll tell you. But I can’t say that now. It’s about doing the simple things right and being brilliant at the basics. That’s what my team did today.”\nTwo goals from Jack Hinshelwood and one apiece from Charalampos Kostoulas and Yasin Ayari eased Brighton to the points at Craven Cottage, leaving them on 33 points from 17 games, four points behind leaders Arsenal, who play London rivals Crystal Palace on Sunday.\nHinshelwood slotted in from ‌close range to put the visitors in front after six minutes and doubled his side’s advantage five minutes after the interval.\nKostoulas scored in the 57th minute with a volley from Olivier Boscagli’s cross, before Ayari wrapped up the emphatic victory in the closing stages.\nThe win was Brighton’s 10th of the season and left them with a commanding goal difference of plus 25 – 11 better than Arsenal and 14 better than Manchester City, who are in action in a later kickoff against Newcastle United.\nLiverpool became the latest team to struggle at promoted Hull, who remain unbeaten at home after John Egan’s half-volley earned them a 1-1 draw. The visitors had taken the lead in first-half stoppage time with an Alexis Mac Allister header.\nVilla ended their Boxing Day jinx in a game notable for a horror own goal by Leeds’ Ilia Gruev.\nThe hosts had lost their four previous Boxing Day fixtures, the only club in the English league to do so, but were comfortable winners as Nicolas Jackson gave them the lead in the 16th minute courtesy of a superb Johan Manzambi pass.\nLeeds midfielder Gruev, making his first Premier League start of the season, then had a moment that will give him nightmares for some time.\nHe attempted a back-pass towards his own goal without looking up, but goalkeeper James Trafford had moved well away from his goal, and despite the latter’s best efforts to make up the ground, the ball ended up in the net.\nUnai Emery’s side climbed above Leeds to fifth place in the table with 28 points from 17 games, one point and one place ahead of the Yorkshire club. They are also unbeaten in 13 Premier League games, equalling their best run since the 2008-09 campaign.\nTottenham had gone four games without a league win after a surge up the table, but they began their holiday fixtures with a hard-fought win against Bournemouth.\nThe only goal for the Boxing Day crowd was not a classic, as James Maddison finished after several rebounds in the area.\nDominic Solanke hit the post late on for Tottenham as his struggles ‌in front of goal continued, but the hosts held out comfortably enough to put them on 23 points.\nEverton switched places as Sunderland left the hosts without a league win since early November.\nNilson Angulo scored the opening goal as half-time approached after a Kevin Danso long throw caused panic in the Everton defence. Noah Sadiki ‌fired ‌a fine effort past Jordan Pickford in the 70th minute to make it a miserable 600th game in charge of Everton for David Moyes.\nIpswich Town stopped a four-game losing streak as they drew 0-0 at home to Brentford, but remained in the bottom three.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "RTVE",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Serbia elige presidente este domingo en unas elecciones marcadas por la explosión en Baric",
+   "enlace": "https://www.rtve.es/noticias/20261227/serbia-elecciones-presidente-tras-explosion-fabrica-armamento/17375071.shtml",
+   "publicada": "2026-12-26T23:45+00:00",
+   "vista": "2026-12-27T00:44+00:00",
+   "resumen": "",
+   "texto": "Serbia elige presidente este domingo en unas elecciones marcadas por la explosión en Baric\n- Radomir Saicic parte como favorito con el respaldo del movimiento estudiantil\n- EE.UU. apunta a una posible implicación de Rusia en la explosión de la fábrica\nSerbia celebra este domingo elecciones presidenciales en un contexto de incertidumbre política y conmoción por la explosión de una fábrica de armamento cerca de Belgrado, que causó 20 muertos y dejó a cientos de personas sin hogar.\nEl profesor de Química Radomir Saicic, respaldado por el movimiento estudiantil, parte como favorito en unos comicios que podrían consolidar el cambio político iniciado tras la victoria de los estudiantes en las elecciones parlamentarias de octubre.\nSu victoria se considera probable, aunque, si no consigue más del 50% de los votos, deberá enfrentarse a un segundo candidato en una segunda vuelta.\nLos colegios electorales abren a las 7.00 horas y permanecerán operativos hasta las 20.00 horas. Unos 6,4 millones de ciudadanos están llamados a votar en cerca de 8.300 centros electorales. Los primeros resultados se esperan durante la noche.\nLa Presidencia serbia tiene competencias principalmente ceremoniales, ya que el poder ejecutivo recae fundamentalmente en el Gobierno y en el primer ministro. No obstante, el jefe del Estado también dirige las Fuerzas Armadas y dispone de atribuciones en materia diplomática.\nEl cambio político tras la salida de Vucic\nEstos comicios llegan después de la dimisión en septiembre de Aleksandar Vucic, una de las figuras más influyentes de la política serbia durante los últimos 12 años, tanto como primer ministro como presidente. Vucic abandonó el cargo para intentar regresar a la jefatura del Gobierno, pero su formación, el Partido Progresista Serbio (SNS), sufrió una derrota en las elecciones parlamentarias de octubre.\nFrente a Saicic concurren el ministro saliente del Interior, Ivica Dacic, antiguo aliado de Vucic, y el empresario Bogoljub Karic, que amasó su fortuna durante la década de 1990, cuando Serbia estaba sometida a sanciones internacionales. Sus posibilidades de victoria se consideran reducidas.\nLa candidatura de Saicic se enmarca en el movimiento de protesta contra la corrupción que ha sacudido Serbia durante los últimos dos años. Las movilizaciones comenzaron tras el derrumbe de una marquesina en una estación ferroviaria en 2024, un accidente que causó 16 muertos.\nDesde entonces, los estudiantes han encabezado las reivindicaciones de reformas institucionales y han exigido el restablecimiento del Estado de derecho, la libertad de prensa y la independencia judicial.\nLa explosión de Baric y las sospechas sobre Rusia\nLa tragedia de la fábrica de armamento ha condicionado el desarrollo de la campaña y ha abierto un nuevo frente de incertidumbre para el futuro político y diplomático del país.\nEl diario The New York Times publicó informaciones preliminares que apuntan a una posible implicación de los servicios de inteligencia militar rusos en el ataque contra la instalación, que habría sido perpetrado con un dron. Según el periódico, la comunidad de inteligencia estadounidense ha evaluado esa posibilidad. Sin embargo, Moscú ha rechazado cualquier participación y las autoridades serbias todavía no han determinado las causas de las explosiones.\nLa fábrica de Baric era una de las principales instalaciones europeas de producción de TNT y desempeñaba un papel relevante en el suministro de la industria de defensa serbia. Desde 2025, los servicios de inteligencia rusos acusan a Serbia de suministrar armamento a Ucrania.\nAnte las sospechas, las autoridades serbias han recurrido a países occidentales para solicitar ayuda en la investigación. Saicic, por su parte, ha pedido prudencia y ha calificado de \"irresponsable y superficial\" especular sobre el origen de la explosión antes de que concluya la investigación.\nEl candidato también ha defendido un cambio en el funcionamiento de las instituciones. En declaraciones a Reuters, denunció que el anterior régimen había introducido \"un método mafioso\" en la política serbia, subordinando los intereses del Estado y de los ciudadanos a los de determinados individuos. Su objetivo, según explicó, es construir un sistema basado en la verdad, la justicia y la libertad.\nEl futuro europeo, otro de los desafíos\nLa cuestión rusa supone un desafío para Serbia, un país candidato a ingresar en la Unión Europea que mantiene históricamente estrechos vínculos con Moscú. Su proceso de adhesión comunitaria permanece estancado por las preocupaciones sobre el Estado de derecho, las disputas pendientes relacionadas con Kosovo y su negativa a imponer sanciones contra Rusia.\nLa política exterior también ha irrumpido en una campaña que, hasta ahora, había estado centrada principalmente en las reformas internas.\nA la incertidumbre se suma la situación institucional: la nueva mayoría parlamentaria todavía no ha formado Gobierno y el país permanece bajo una administración provisional que carece del respaldo del Parlamento. Mientras tanto, el presidente del Parlamento ejerce también como jefe de Estado en funciones. El economista Dejan Soskic, de 59 años, ha sido designado para formar Gobierno.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "SIC Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"Desta vez, fizemos bem as coisas\": J.K. Rowling elogia nova série de 'Harry Potter' e deixa bicada aos filmes",
+   "enlace": "https://sicnoticias.pt/cultura/livros/2026-12-26-desta-vez-fizemos-bem-as-coisas-j.k.-rowling-elogia-nova-serie-de-harry-potter-e-deixa-bicada-aos-filmes-c0edd389",
+   "publicada": "2026-12-26T23:45+00:00",
+   "vista": "2026-12-27T00:44+00:00",
+   "resumen": "A autora da saga considera que a nova série faz justiça ao universo mágico que criou e apresenta uma nova geração de atores para dar vida a Harry, Hermione e Ron, numa adaptação que promete marcar uma nova era .",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: HTTP Forbidden for url: https://sicnoticias.pt/cultura/livros/2026-12-26-desta-vez-fizemos-bem-as-coisas-j.k.-rowling-elogia-nova-se"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Pelo menos 31 polícias feridos em protestos violentos em Telavive",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3105265/israel-pelo-menos-31-policias-feridos-em-protestos-violentos-em-telavive#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-26T23:59+00:00",
+   "vista": "2026-12-27T00:44+00:00",
+   "resumen": "",
+   "texto": "Pelo menos 31 polícias ficaram feridos em Telavive em confrontos com manifestantes que hoje responderam a mais um apelo do ex-primeiro-ministro israelita Benjamin Netanyahu para protestos contra o Governo de Gadi Eisenkot, segundo um novo balanço da polícia. Sem revelar se houve manifestantes feridos, a polícia acrescentou ter detido \"29 agitadores\" e disse estar a esforçar-se \"para restabelecer a ordem num contexto de distúrbios violentos\", ainda em curso. \"A polícia israelita encara com a maior seriedade a violência cometida contra os polícias, bem como os danos a bens e os distúrbios da ordem pública\", avisou num comunicado. Milhares de pessoas responderam ao apelo de Benjamin Netanyahu e participam em Telavive em mais um protesto contra o novo Governo de Israel liderado por Gadi Eisenkot, uma semana depois de uma manifestação marcada por incidentes particularmente violentos. No início da manifestação de hoje, Netanyahu voltou a encorajar manifestações \"até que caia o Governo do engano e do desastre\", embora pedindo que se evitasse a violência. Leia Também: Netanyahu encoraja manifestações: \"Até que caia o governo do engano\"",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Presidente de Cuba rejeita rendição face a ameaças de intervenção dos EUA",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3105263/cuba-presidente-diaz-canel-rejeita-rendicao-perante-ameacas-de-intervencao-militar-dos-eua#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-26T23:46+00:00",
+   "vista": "2026-12-27T00:44+00:00",
+   "resumen": "",
+   "texto": "O Presidente cubano, Miguel Díaz-Canel, afirmou hoje que o país não se renderá perante uma agressão militar dos Estados Unidos (EUA), numa altura de crescente tensão entre ambos, marcada por manobras militares norte-americanas nas proximidades da ilha. \"Estamos plenamente conscientes dos desafios que enfrentamos e do perigo latente de agressão ao país, para o qual nos temos vindo a preparar, porque aqui não haverá rendição nem surpresas\" , declarou Díaz-Canel durante uma sessão parlamentar municipal em Santa Clara, na província central de Villa Clara, segundo o jornal oficial Granma. O chefe de Estado afirmou que as pressões de Washington, incluindo o bloqueio energético imposto em janeiro e as sanções secundárias aplicadas desde maio, bem como as especulações sobre o futuro de Cuba, estão a ser enfrentadas \"com inteligência e serenidade\". Díaz-Canel defendeu ainda que a prioridade deve ser a recuperação económica, considerando-a uma forma de \"defender a pátria\", num país confrontado com uma crise prolongada, marcada pela escassez de alimentos, medicamentos e outros bens essenciais. Nesse sentido, insistiu na aplicação de 176 reformas económicas destinadas a liberalizar a economia, atrair investimento estrangeiro e dinamizar o setor privado, para que 2027 possa representar \"um ano de viragem\" e de mudança da situação do país. Também as Forças Armadas Revolucionárias de Cuba (FAR) reforçaram hoje as mensagens de preparação para a defesa, recuperando uma declaração do antigo líder Fidel Castro (1926-2016) para afirmar que a ilha será capaz de resistir e vencer uma eventual agressão militar. \"Não só somos capazes de resistir, como de vencer uma agressão dessa natureza. Não estamos a pensar no holocausto, estamos a pensar na resistência e na vitória\", escreveu na rede social X o Ministério das Forças Armadas, numa declaração acompanhada por imagens de exercícios militares. Nos últimos dias, as contas oficiais das Forças Armadas e do Ministério do Interior têm publicado várias mensagens sobre a defesa da soberania cubana, com expressões de Castro como \"a soberania respeita-se\" e \"não se negoceia\". A escalada de tensão ocorre depois de passageiros de um navio de cruzeiro terem divulgado imagens do navio norte-americano USS Hershel \"Woody\" Williams, uma base móvel expedicionária da Marinha dos Estados Unidos, que na quinta-feira se encontrava a cerca de 12 quilómetros da praia de Covarrubias, na costa oriental de Cuba, a aproximadamente 700 quilómetros de Havana. Um responsável do Comando Sul dos Estados Unidos explicou à estação ABC News que a presença do navio estava relacionada com exercícios de treino marítimo e anfíbio no Caribe, incluindo nas proximidades da base naval norte-americana da Baía de Guantánamo, em Cuba. Na quinta-feira, o Presidente norte-americano, Donald Trump, afirmou que decidirá \"nas próximas semanas\" se autoriza uma operação militar contra a ilha, embora tenha declarado que Cuba lhe interessa menos do que a Venezuela por não dispor de petróleo. Por seu lado, o ainda embaixador dos Estados Unidos junto das Nações Unidas, Mike Waltz, afirmou hoje que o Governo cubano está a \"perder terreno\", encontra-se \"mais isolado diplomaticamente do que nunca\" e está a perder a base de propaganda em que assentou durante quase sete décadas. Num vídeo divulgado publicamente, Waltz, que será o porta-voz da Casa Branca a partir de 01 de janeiro, apontou como exemplo a votação de outubro na Assembleia-Geral das Nações Unidas sobre uma resolução que pede o fim do embargo norte-americano a Cuba, que obteve 130 votos favoráveis, 17 contra e 25 abstenções, o menor apoio registado em duas décadas. O representante atribuiu esse resultado à política de Trump, em contraste com a aproximação diplomática promovida pelo antigo presidente Barack Obama, que, há uma década, se encontrou com o então líder cubano, Raúl Castro, em Havana. A pressão norte-americana sobre Cuba intensificou-se depois da operação militar dos Estados Unidos na Venezuela, em janeiro, que culminou na captura do então líder venezuelano Nicolás Maduro, levando Havana a reforçar os exercícios semanais de preparação para a defesa. Entretanto, a Administração Federal de Aviação norte-americana alterou temporariamente algumas rotas de voos internacionais com destino à região de Miami, invocando \"operações especiais\", sem esclarecer a sua natureza. A eventualidade de uma intervenção militar norte-americana tem também suscitado críticas de vários legisladores dos partidos Democrata e Republicano, que se pronunciaram contra um possível ataque à ilha. Leia Também: Navio dos EUA a 12 km de Cuba e reabastecimento de aviões: O que se passa",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "À atenção do Benfica. River Plate está atento à situação de Barrenechea",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3105262/a-atencao-do-benfica-river-plate-esta-atento-a-situacao-de-barrenechea#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-26T23:29+00:00",
+   "vista": "2026-12-27T00:44+00:00",
+   "resumen": "",
+   "texto": "O portal El Crack Deportivo , da Argentina, revelou, no decorrer da tarde deste sábado, que o Enzo Barrenechea, médio do Benfica, está na lista de potenciais alvos do River Plate na reabertura do mercado de transferências, que acontece no próximo mês de janeiro. Ainda de acordo com a mesma fonte, o River Plate já terá mesmo entrado em contactos com o emblema da Luz, de maneira a conseguir perceber as condições para avançar para um eventual negócio que leve à contratação do jogador argentino de 25 anos de idade. Leonardo Ponzio, treinador do gigante de Buenos Aires, foi quem deu o pontapé de saída no interesse no médio encarnado. O técnico reforçar o setor do meio-campo e procura jogadores com experiência no futebol europeu e capacidade tática para que entrem de caras no onze inicial dos millonarios. O El Crack Deportivo revela ainda que a estrutura diretiva do River Plate está a analisar os recursos financeiros que podem vir a ser necessários para uma negociação desta magnitude. O River Plate está a tentar perceber se existe viabilidade para uma cedência ou de uma compra partilhada, sempre tendo em conta as exigências financeiras dos encarnados em relação ao valor do passe do jogador. A mesma publicação explica ainda que a concretização do negócio pode ser muito complexa para os lados do River Plate devido ao investimento elevado que o Benfica fez na contratação de Barrenechea na última temporada. Barrenechea a perder espaço no Benfica Contratado na última temporada desportiva por empréstimo do Aston Villa, num acordo que contemplava uma compra definitiva por 12 milhões de euros, Enzo Barrenechea tem vindo a perder espaço nas escolhas de Marco Silva desde a contratação de João Palhinha. Após um arranque de época elogiado pelo treinador, a lesão afastou-o das opções da equipa técnica. O médio sofreu uma lesão no joelho esquerdo, que o obrigou a ser submetido a uma cirurgia, afastando-o das primeiras opções da equipa técnica. \"O Enzo é um jogador que tem vindo a crescer, é um atleta que tem algumas caraterísticas muito próprias, também em termos físicos\", disse em tempos Marco Silva. Já recuperado a cem por cento, Barrenechea voltou a ser titular no duelo com o Tondela (3-1), a contar para a Taça de Portugal. Recentemente, na vitória do Benfica sobre o Rio Ave, por 5-2, saltou do banco para render o norueguês Aursnes, tendo jogado apenas quatro minutos. O jogador de 25 anos, recorde-se, tem contrato com as águias até junho de 2030, sendo que não se conhece o valor da cláusula de rescisão. Na presente temporada desportiva foi utilizado em 16 encontros, sendo que 11 deles como titular. Ao todo, Barrenechea conta, até ao momento, com 59 jogos pelos encarnados, tendo marcado dois golos e assistido para outros três. O jogador do Benfica que o Tottenham queria: \"Não conseguimos...\" \"O meu arrependimento, no Tottenham, é não termos conseguido manter João Palhinha\", confessa Roberto de Zerbi, que considera o internacional português \"um exemplo\", por aquilo que fez, por empréstimo do Bayern Munique. Carlos Pereira Fernandes | 10:56 - 26/12/2026",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Pedro Suárez: “El puerto de Granadilla ya está registrando una actividad importante”",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/pedro-suarez-puerto-de-granadilla-actividad-importante/",
+   "publicada": "2026-12-27T00:00+00:00",
+   "vista": "2026-12-27T00:44+00:00",
+   "resumen": "El presidente de la Autoridad Portuaria de Santa Cruz de Tenerife repasa, en una entrevista en Atlántico Televisión, los inicios del que es actualmente el mayor recinto portuario industrial de Tenerife",
+   "texto": "El presidente de la Autoridad Portuaria de Santa Cruz de Tenerife, Pedro Suárez , ha concedido una entrevista al programa Atlántico Interviú, en la cadena Atlántico Televisión , en la que repasa los inicios del que es actualmente el mayor recinto portuario industrial de Tenerife hasta la actividad que registra en el presente, como trabajos de reparación naval u operaciones de carga y descarga de residuos metálicos. -¿Cuándo surge la idea de construir el puerto de Granadilla de Abona? En el Plan Insular de Ordenación del Territorio de Tenerife ya aparecía recogido en 1973. “Efectivamente, el Plan Insular de Ordenación del Territorio, aprobado por el Cabildo en 1973, ya contemplaba esta infraestructura. Creo que en aquella época había políticos con una gran capacidad de planificación a largo plazo, y es de agradecer que plantearan el puerto de Granadilla. El proyecto nace fundamentalmente de la necesidad de complementar el puerto de Santa Cruz de Tenerife. Se eligió Granadilla porque los responsables políticos de aquella época consideraban que era el lugar adecuado para impulsar el desarrollo del sur de Tenerife. Se trata de un enclave estratégico para la logística de la isla. Por eso, siempre reconozco el acierto de quienes, en 1973, empezaron a planificar el desarrollo de esta zona y a plantear la necesidad de diversificar la actividad del puerto de Santa Cruz de Tenerife”. -¿El puerto de Granadilla se concibió como una infraestructura complementaria para aliviar la actividad del capitalino? “Sí. El puerto de Granadilla fue concebido como un puerto complementario. El puerto de Santa Cruz había alcanzado un importante nivel de saturación industrial y era necesario derivar determinados tráficos hacia el Sur. El objetivo era liberar espacio en Santa Cruz para otras actividades. El tiempo nos ha dado la razón, porque en aquella época no existía, por ejemplo, el tráfico de cruceros que tenemos actualmente. Hay actividades industriales que pueden trasladarse perfectamente al puerto de Granadilla, como el movimiento de cemento o determinados tráficos de mercancías. También ocurre con la carga y descarga de chatarra, una actividad que puede resultar molesta para una ciudad que ha crecido alrededor de su puerto”. -Además de las dificultades propias de una obra de esta envergadura, ¿se han encontrado numerosos obstáculos burocráticos y medioambientales? “En 1973 se dibuja el proyecto y, en los años noventa, comienza a plantearse la necesidad de impulsarlo definitivamente. Las obras portuarias son muy largas, especialmente cuando se parte de cero. En este caso, el proceso se dilató todavía más debido a la contestación medioambiental que hubo que afrontar. Entre 2003 y 2004 se aprueba por primera vez el estudio de impacto ambiental presentado. Posteriormente, entre 2005 y 2006, comienza la proyección del puerto y, en 2010, se inician las obras del dique exterior”. -Estamos en 2026 y todavía hablamos de un puerto inacabado… “El dique exterior debió de finalizarse en torno a 2018. Fue inaugurado entonces por el que era presidente del Gobierno de España, Mariano Rajoy. Sin embargo, todavía queda por completar el Muelle de Ribera. Pero, a pesar de que el puerto no está terminado, ya está registrando actividad”. -Ha mencionado el impacto ambiental como uno de los principales factores que retrasaron la construcción. ¿Siguen existiendo actualmente esas objeciones? “Cada vez menos. Además, la dilación en la construcción ha tenido un efecto positivo porque ha permitido que el puerto de Granadilla sea una infraestructura medioambientalmente impecable. Ha superado todos los filtros medioambientales y, además, se ha creado un observatorio ambiental a petición de la Unión Europea para realizar un seguimiento de las especies que, en teoría, podían verse amenazadas. Hablamos de los sebadales, la tortuga boba y otras especies que habitaban en la zona y cuya protección era fundamental”. -En 2017 se destinaron 145 millones de euros al dique de abrigo del puerto de Granadilla. ¿Cómo se desarrolló esta obra? “Se llevó a cabo con grandes dificultades. El objetivo era disponer de un puerto de abrigo en pleno océano Atlántico con suficiente calado para albergar grandes embarcaciones. Estas características complican considerablemente las obras y también las exigencias de protección medioambiental. Por eso, una infraestructura que normalmente podría haberse construido en menos tiempo, terminó prolongándose durante tantos años debido a las garantías ambientales que requería”. -¿Qué cambiará cuando esté terminado el muelle de Ribera? “Cuando finalice la obra, realizaremos el relleno necesario para ganar 600.000 metros cuadrados de superficie. Paralelamente, ya estamos trabajando en todas las licencias de construcción dentro del puerto. Entre los proyectos previstos, se encuentra el conocido depósito de combustible de Moeve, que ya cuenta con la declaración de impacto ambiental y está pendiente únicamente de una licencia municipal. Además, estamos licitando y redactando los pliegos para contratar los servicios portuarios de remolque, practicaje y amarre. El objetivo es que esta dársena pueda funcionar plenamente. No obstante, el puerto ya registra una actividad importante. Actualmente, se desarrollan trabajos de reparación naval y operaciones de carga y descarga de residuos metálicos. DISA dispone de un depósito en el polígono industrial para realizar descargas periódicas de gas butano. Trabajamos también para incorporar el gas natural licuado, etc. Considero que la actividad que estamos desarrollando es muy importante”. -¿Cómo vivió la Autoridad Portuaria la llegada a Granadilla del buque MV Hondius, afectado por el brote de hantavirus? “Como presidente de la Autoridad Portuaria, no entendía por qué ese barco tenía que llegar a Canarias. El buque había fondeado en Praia, en Cabo Verde, donde también existía un aeropuerto internacional. Considerábamos que no era necesario someter a sus pasajeros a un viaje de casi cuatro días hasta un puerto europeo, concretamente, en Granadilla, que reunía las mejores condiciones. Y no me refiero únicamente a sus infraestructuras, sino también a los recursos humanos disponibles. Al final la situación se solventó con éxito y me siento tremendamente orgulloso de la respuesta que dieron los servicios portuarios”. -Granadilla ocupa una posición estratégica en el océano Atlántico y puede generar importantes oportunidades económicas para Canarias. ¿Está de acuerdo? “Sin duda. Por eso, al comienzo de esta entrevista, quise reconocer el mérito de aquellos políticos que fueron capaces de planificar a 40 o 50 años vista una infraestructura de estas características. Siempre recuerdo especialmente a Adán Martín, una persona que no pensaba únicamente en la siguiente legislatura, sino en las décadas posteriores. Tenía una visión y una planificación de Canarias en general, y de Tenerife en particular, realmente envidiables”. -La Autoridad Portuaria ha aprobado recientemente una nueva formulación del Plan Especial del Puerto. ¿Qué supone este nuevo documento? “Es la base fundamental para completar el desarrollo del puerto. Este documento delimita qué usos se podrán desarrollar y de qué manera. El puerto de Santa Cruz ya cuenta con su propio plan, mientras que el de Granadilla tenía esta cuestión pendiente. En estos momentos, el documento se encuentra a la espera de que el Ayuntamiento de Granadilla realice el correspondiente estudio ambiental”. -Se habla mucho del empleo directo e indirecto que pueden generar todas estas infraestructuras. ¿Se ha realizado alguna estimación sobre cuántos puestos de trabajo podrían crearse en el puerto? “Me resulta imposible ofrecer una cifra concreta porque dependerá del tipo de industria y de las actividades que finalmente se implanten. Sin embargo, puedo asegurar que sectores como la reparación naval requieren una gran cantidad de mano de obra cualificada, especialmente profesionales con formación profesional específica que, actualmente, no tenemos en cantidad suficiente. Hablamos de soldadores especializados en distintos materiales, fontaneros, electricistas y muchas otras profesiones que hoy escasean dentro del ámbito portuario. Esta situación nos preocupa desde el comienzo de mi mandato. Por ese motivo, hemos firmado un convenio con FEMETE (Federación Provincial de Empresas del Metal y Nuevas Tecnologías de Santa Cruz de Tenerife); Talleres Quintana, una empresa centenaria del puerto; Gobierno de Canarias y Ayuntamiento. El objetivo es crear un espacio de formación dual dentro del puerto de Santa Cruz de Tenerife para formar a los profesionales que necesitará el sector”.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "El Cabildo de La Palma inicia el pago de las expropiaciones de la vía entre La Laguna-Las Norias",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/la-palma-pago-expropiaciones-carretera-la-laguna-las-norias/",
+   "publicada": "2026-12-27T00:00+00:00",
+   "vista": "2026-12-27T00:44+00:00",
+   "resumen": "El expediente contempla cerca de tres millones de euros por 138 parcelas privadas y regulariza los terrenos ocupados por la carretera",
+   "texto": "El Cabildo Insular de La Palma ha iniciado recientemente el pago de las expropiaciones forzosas que permiten la adquisición y regularización definitiva de los terrenos ocupados por la carretera de interés insular LP-213 , en su tramo entre La Laguna y Las Norias , un expediente que se cierra con la firma de 138 vecinos de Los Llanos de Aridane y Tazacorte . Con la culminación de este trámite, la corporación completa la normalización territorial de una vía estratégica cuyo trazado original fue destruido por las coladas de lava y cuya reconstrucción de emergencia comenzó a ejecutarse en abril de 2022, aunque el anterior gobierno insular dejó pendiente la correspondiente expropiación de los terrenos a sus propietarios. En próximos días y en respectivas tandas, le corresponderá realizar el mismo proceso de firma del acta de expropiación al resto de vecinos y vecinas afectados, hasta completar el total de 138 parcelas. Además, también se comenzarán a abonar los importes correspondientes a cada expediente tras su firma. “Con la conclusión de este procedimiento damos un paso definitivo para cumplir con un compromiso que llevaba demasiado tiempo pendiente tras la erupción volcánica, garantizando la plena seguridad jurídica tanto de los propietarios de estos terrenos como de una carretera fundamental para la conectividad y la recuperación económica y social”, señaló el presidente del Cabildo, Sergio Rodríguez. Una vez superadas las fases previas, la formalización de estas firmas permite consolidar plenamente la titularidad pública de la infraestructura y seguir avanzando en la resolución de los expedientes administrativos derivados de la emergencia volcánica.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Madrid Fusión prepara la mayor edición de su historia",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/madrid-fusion-2027-25-aniversario-gastronomia/",
+   "publicada": "2026-12-27T00:00+00:00",
+   "vista": "2026-12-27T00:44+00:00",
+   "resumen": "La cumbre gastronómica celebrará del 1 al 3 de febrero de 2027 un cuarto de siglo anticipando tendencias, descubriendo talento y compartiendo las ideas de la cocina",
+   "texto": "Madrid Fusión Alimentos de España celebrará del 1 al 3 de febrero de 2027 su 25 aniversario, con una edición extraordinaria que reivindicará su papel como gran espacio internacional de intercambio de conocimiento gastronómico e innovación . Bajo el lema ‘25 años liderando el intercambio de conocimiento gastronómico en el universo’, el congreso mirará hacia atrás para comprender las tendencias que han transformado la cocina contemporánea y, sobre todo, seguir anticipando las ideas que marcarán su futuro. Hubo un tiempo en que cocinar con nitrógeno líquido parecía ciencia ficción, la cocina nórdica era una desconocida y la gastronomía peruana todavía no había conquistado el mundo. Madrid Fusión fue el escenario donde esas revoluciones comenzaron a darse a conocer. Veinticinco años después, el congreso que ayudó a cambiar la manera de entender la cocina prepara su mayor desafío: celebrar su historia con la edición más grande y sorprendente que haya organizado nunca. Madrid Fusión celebrará su 25 aniversario con una ambiciosa renovación de su puesta en escena y una nueva distribución en los pabellones 12 y 14 de IFEMA Madrid, que permitirá ampliar la superficie del congreso, estrenar un nuevo auditorio, incorporar nuevos espacios y experiencias y reforzar su proyección internacional. Una edición concebida para marcar un punto de inflexión en la trayectoria del encuentro, con numerosas sorpresas y la participación de algunos de los cocineros que han protagonizado la gran revolución gastronómica de este siglo, entre ellos Ferran Adrià, René Redzepi, Gastón Acurio, Virgilio Martínez, Pía León, Massimo Bottura o Yoshihiro Narisawa. Grandes referentes de la cocina mundial que contribuirán a celebrar el camino recorrido y a dibujar el horizonte de la gastronomía de los próximos 25 años. La historia de Madrid Fusión comenzó a escribirse en 2003, cuando aquella primera Cumbre Internacional reunió a los grandes nombres de la cocina española como Ferran Adrià o Juan Mari Arzak con referentes internacionales como Paul Bocuse, Michel Bras, la familia Troisgros y Charlie Trotter. Aquella cita abrió un espacio de encuentro entre culturas culinarias y generaciones que se convertiría en un escaparate de las grandes transformaciones gastronómicas del siglo XXI. En 2005, Japón amplió en Madrid Fusión la mirada occidental sobre producto y técnica. La presencia de Gastón Acurio en 2006 anticipó la proyección internacional de la cocina peruana. En 2007, una demostración de Heston Blumenthal con nitrógeno líquido simbolizó el impulso de la experimentación científica; y en 2008, René Redzepi mostró las ideas de lo que iba a ser la Nueva Cocina Nórdica, centrada en territorio y naturaleza. Entre los momentos icónicos que forman parte de la memoria del congreso destaca el anuncio de Ferran Adrià, en 2010, del cierre de elBulli y su posterior transformación en un proyecto dedicado a la investigación, elBulli1846. “Nos estamos acostumbrando a sabores más fáciles y reconocibles” Madrid Fusión 2027 buscará el diálogo entre referentes históricos y las generaciones emergentes. El aniversario no será una sucesión de homenajes. Habrá espacio para las sorpresas. La organización prepara acontecimientos concebidos exclusivamente para este aniversario, reencuentros de protagonistas de distintas épocas y momentos que aspiran a formar parte de la memoria del congreso. Será una edición que quiere recuperar la capacidad de asombro que acompañó a Madrid Fusión desde sus primeros años: la emoción de descubrir algo inesperado, de escuchar una idea que cuestiona lo establecido, de asistir a una demostración capaz de cambiar nuestra forma de entender un producto, de probar algo nuevo… Madrid Fusión Alimentos de España 2027 aspira a ser la edición más grande, completa y sorprendente de sus 25 años de historia. Una celebración a la altura de su legado, pero, sobre todo, una nueva oportunidad para demostrar que las grandes revoluciones de la gastronomía están por llegar.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "PP y Vox encallan en su negociación y se dan más tiempo para acordar un pacto",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/pp-vox-negociacion-pacto-gobierno-investidura-feijoo/",
+   "publicada": "2026-12-27T00:00+00:00",
+   "vista": "2026-12-27T00:44+00:00",
+   "resumen": "Tres semanas después, ni siquiera se ha confirmado que el partido ultraderechista vaya a ser parte del Ejecutivo estatal de Feijóo",
+   "texto": "El PP y Vox se han dado más margen para acordar un pacto programático que incluya la aprobación anual de un proyecto de Presupuestos Generales del Estado (PGE) y permita dar estabilidad a la legislatura. Ese diálogo encara su recta final tras más de tres semanas de negociación, pero Santiago Abascal mantiene la incógnita de si su partido entrará en el Gobierno y se sentará en el Consejo de Ministros presidido por Alberto Núñez Feijóo. “Estamos tratando de llegar a un acuerdo programático y, en función de su fortaleza, de su alcance, tomaremos una decisión”, aseguró esta misma semana el ultraderechista presidente de Vox, que sí ha garantizado que los votos de su partido servirán para investir a Feijóo como presidente del Gobierno el próximo mes de enero. En el PP desconocen qué decisión tomará Vox, pero cargos populares consideran que los de Abascal apostarán por formar un Gobierno de coalición, máxime cuando han aceptado la invitación de Feijóo de participar en las reuniones del traspaso de poderes. Además, en las filas del PP creen que sería difícil explicar a su propio electorado que Vox no asumiera responsabilidades ejecutivas tras el resultado cosechado en las elecciones generales con el mandato de acometer un “cambio de rumbo” a las políticas del país. El pasado 29 de noviembre las dos formaciones de centroderecha sumaron casi 14 millones de votos (48,6%). Por lo pronto, Abascal sí que ha confirmado que si Vox apuesta por compartir Consejo de Ministros con el PP, él estará dentro. “Donde esté Vox, estaré yo, de eso pueden estar seguros, pero no está claro dónde estará Vox, por ahora está en el Parlamento”, declaró el pasado miércoles en los pasillos del Congreso. Feijóo ya reconoció públicamente a primeros de diciembre que prefiere que Vox se siente en el banco azul porque “una coalición bien acordada da estabilidad a la nación”. Abascal quiere garantías sobre el programa político y ha dejado en el aire su respuesta. Si se confirma esa entrada, se abriría una segunda negociación relativa al reparto de ministerios y podría incluir al líder de Vox al frente de una vicepresidencia. En el arranque de las negociaciones, el líder del PP también expresó su deseo de cerrar el acuerdo programático para el 23 de diciembre -día fijado para la constitución de las Cortes de la XVI legislatura- pero ese plazo no solo no se ha cumplido sino que ambos partidos han deslizado que puede llegarse a la ronda de consultas del Rey sin un pacto cerrado.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Impulso al proyecto del ‘parking’ en altura en El Cardonal",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/la-laguna-nuevo-aparcamiento-el-cardonal-350-plazas/",
+   "publicada": "2026-12-27T00:00+00:00",
+   "vista": "2026-12-27T00:44+00:00",
+   "resumen": "El Ayuntamiento aprueba el decreto para licitar la redacción del proyecto de ejecución y la posterior realización de las obras del futuro edificio, por cerca de ocho millones de euros",
+   "texto": "El Ayuntamiento de La Laguna ha aprobado el decreto para la contratación conjunta de la redacción del proyecto de ejecución y la posterior realización de las obras del futuro edificio dotacional con aparcamientos que se ubicará en un solar de la calle Vallehermoso (El Cardonal), con un presupuesto total de licitación de 7.991.905 euros (IGIC incluido), según recoge el decreto. También se aprobaron el Pliego de Cláusulas Administrativas Particulares y el Pliego de Prescripciones Técnicas que regirán el contrato. Un parking en altura, que contará con unas 350 plazas y se construirá, en concreto, en el solar de la calle Vallehermoso que se viene utilizando como estacionamiento provisional desde marzo del pasado año, después de que fuese acondicionado por el Ayuntamiento para tal uso. El alcalde de La Laguna, Luis Yeray Gutiérrez, recordó que “la creación de nuevas zonas de aparcamiento público en el municipio, ya sea a través de la compra de parcelas privadas o la rehabilitación de solares municipales, ha sido una de las prioridades que han marcado el trabajo de este grupo de Gobierno”. Ahora, con el impulso a este nuevo proyecto de parking en altura “implementamos una solución que consume menos suelo público y garantiza una considerable bolsa de aparcamientos, lo que contribuirá a aliviar esta situación en El Cardonal, tal y como nos venían demandando los vecinos y vecinas del barrio”, destacó. 350 plazas En concreto, según información desde el área de Obras, este futuro aparcamiento contará con un total de 350 plazas (algunas de las cuales se habilitarán para vehículos eléctricos), distribuidas entre dos plantas. En cuanto a las tarifas, indicaron que se intentará que sean lo más económicas posibles, en línea con las que tiene el parking de Las Quinteras, cuyo modelo de gestión también se tratará de replicar. Pero, además, el edificio, en el que se instalarán placas solares, tendrá una tercera planta que albergará una pista de pádel y un espacio diáfano e insonorizado para que pueda ser utilizado por los grupos y asociaciones del Carnaval, con capacidad para unas 300 personas. El presupuesto base de licitación es de 7.991.905 euros (127.222 euros son para la redacción del proyecto de ejecución y 7.864.682 euros para las obras), de los que 3.415.000 euros corresponden a una ayuda de la UE a través del Fondo Europeo de Desarrollo Regional (Feder), y el resto lo aporta el Ayuntamiento de La Laguna. La previsión municipal es que este futuro aparcamiento se ejecute durante el próximo ejercicio 2027.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "La doble apuesta de Astrid Pérez: un Parlamento cercano y una Canarias fuerte en Europa",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/doble-apuesta-astrid-perez-parlamento-canarias/",
+   "publicada": "2026-12-27T00:00+00:00",
+   "vista": "2026-12-27T00:44+00:00",
+   "resumen": "La presidenta de la Cámara cierra 2026 con avances en la modernización y apertura de la institución, la recuperación de su patrimonio y una mayor presencia del Archipiélago en los debates europeos, especialmente en materia de financiación comunitaria y migración",
+   "texto": "El Parlamento de Canarias cierra 2026 con un año de intensa actividad institucional, en el que la apertura a la sociedad, la modernización de sus estructuras, la recuperación de su patrimonio histórico y la proyección exterior han ocupado un lugar destacado. Al frente de esta etapa, la presidenta de la Cámara, Astrid Pérez, ha mantenido una doble línea de trabajo: acercar la institución a la ciudadanía y reforzar la presencia de Canarias en los principales espacios de decisión y debate europeos. Esta última vertiente ha cobrado especial relevancia con la continuidad de Pérez al frente de la Conferencia de Asambleas Legislativas Regionales de Europa (CALRE), tras su reelección por unanimidad en enero de 2026. Una responsabilidad que ha situado al Parlamento de Canarias en una posición destacada dentro del diálogo entre las asambleas legislativas regionales de la Unión Europea y que ha permitido dar mayor visibilidad a las particularidades del Archipiélago. Uno de los asuntos centrales de esta agenda es el próximo Marco Financiero Plurianual de la UE para el periodo 2028-2034. Ante las negociaciones que definirán el reparto de los fondos comunitarios para esos años, Astrid Pérez ha insistido en la necesidad de preservar los instrumentos específicos de financiación destinados a Canarias y al resto de regiones ultraperiféricas, teniendo en cuenta factores como la lejanía, la insularidad y la fragmentación territorial. «La negociación europea no puede traducirse en una reducción de los recursos destinados a las regiones ultraperiféricas ni diluir sus necesidades en grandes fondos estatales», ha señalado. En este escenario, la defensa del artículo 349 del Tratado de Funcionamiento de la UE, que reconoce un tratamiento diferenciado para estos territorios, constituye una de las principales prioridades de la presidencia canaria de la CALRE. La migración es otro de los grandes asuntos presentes en la agenda europea de la presidenta. Canarias preside el Grupo de Trabajo sobre Migración de la CALRE, un espacio desde el que se busca dar voz a las regiones situadas en primera línea de las rutas migratorias. Pérez ha defendido que «la respuesta no puede recaer exclusivamente en los territorios de llegada» y ha reclamado una mayor implicación de las instituciones europeas, así como mecanismos de cooperación y solidaridad que tengan en cuenta la situación de las islas y la presión que soportan sus servicios públicos y recursos de acogida. Mientras Canarias gana presencia en estos foros internacionales, el Parlamento también ha afrontado durante 2026 un proceso de transformación tecnológica. La digitalización de los procedimientos administrativos y parlamentarios se refleja en más de 84.000 documentos firmados electrónicamente y más de 6.000 enmiendas tramitadas por esta vía. A estos avances se añaden el subtitulado en tiempo real mediante inteligencia artificial y la incorporación de herramientas de visita virtual, medidas que contribuyen a mejorar la accesibilidad y facilitan el conocimiento de la actividad de la Cámara. La recuperación del patrimonio histórico ha sido otro de los capítulos relevantes del año. La restauración del óleo atribuido al pintor palmero Manuel González Méndez, que permaneció oculto durante más de cuatro décadas bajo distintas capas de pintura, ha permitido recuperar una obra vinculada a la historia artística del hemiciclo y devolverle su presencia en la sede parlamentaria. También en el terreno patrimonial y simbólico destaca la incorporación de La Graciosa al conjunto escultórico de la entrada principal del Parlamento. La obra del artista lanzaroteño Paco Curbelo completa la representación de las ocho islas junto a las piezas de José Abad. Una incorporación que actualiza la imagen de la Cámara y reconoce la realidad territorial del Archipiélago. En esa misma línea se sitúa la modificación del himno de Canarias para incluir expresamente a la octava isla. Una Cámara que escucha y da protagonismo a la sociedad La relación con la ciudadanía ha sido otra de las líneas que han marcado la presidencia de Astrid Pérez. A través del proyecto «Escuchar para Avanzar», la Cámara ha intensificado los contactos con asociaciones, fundaciones y colectivos sociales de las distintas islas. La iniciativa arrancó con una visita a la Fundación Canaria Alejandro Da Silva contra la Leucemia y busca trasladar al ámbito institucional las demandas y preocupaciones que las organizaciones conocen de primera mano en su trabajo diario. Uno de los momentos más destacados de esta apuesta por la participación social llegó en diciembre con la celebración del primer Pleno monográfico sobre discapacidad en los 44 años de autonomía de Canarias. La sesión, precedida de un proceso de trabajo con colectivos de las ocho islas, concluyó con la aprobación por unanimidad de la nueva Ley de Accesibilidad Universal y cinco iniciativas orientadas a mejorar los derechos y la calidad de vida de las personas con discapacidad. La participación también tuvo un espacio propio en el II Parlamento Canario de Mujeres con Discapacidad, que reunió a 80 mujeres de todas las islas para abordar cuestiones relacionadas con la autonomía, la igualdad, la maternidad y los derechos. A esta iniciativa se sumó el Pleno de las Personas Mayores de Canarias, con representantes de 24 centros de día, que pudieron trasladar sus propuestas y preocupaciones sobre asuntos como la soledad no deseada, la movilidad y el envejecimiento activo. La actividad educativa y cultural ha completado esta apertura de la institución. Los encuentros con universidades, las exposiciones, los reconocimientos a referentes sociales y profesionales y las iniciativas dirigidas a los jóvenes han contribuido a ampliar los espacios de participación y a acercar el funcionamiento de la Cámara a distintos sectores de la sociedad canaria. El balance de 2026 dibuja así una presidencia en la que Astrid Pérez ha tratado de combinar dos dimensiones: la proyección de Canarias en el ámbito europeo y la apertura del Parlamento hacia dentro, hacia la propia sociedad a la que representa.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "El roscón, un manjar de reyes",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/el-corte-ingles-roscon-reyes-elaboracion-variedades/",
+   "publicada": "2026-12-27T00:00+00:00",
+   "vista": "2026-12-27T00:44+00:00",
+   "resumen": "El Corte Inglés elabora 830.000 roscones con más de 700 toneladas de ingredientes de primera calidad en su centro de producción de Valdemoro, ubicado al Sur de la Comunidad de Madrid",
+   "texto": "No hay familia española que no entienda el día de reyes sin disfrutar del tradicional roscón de reyes acompañado de un café con leche o un chocolate bien caliente. Unos los consumirán a la hora del desayuno y otros en la merienda tras la ceremonial apertura de los regalos que ponen fin a la fiesta de la Navidad y siempre con la familia reunida. La tradición del roscón de reyes ha continuado, no así los rellenos de la misma que cada año nos sumergen en un mundo de sabores, aromas y texturas que cada año nos sorprende más y que pone fin al debate, ése si es eterno, de con relleno o sin relleno. El Centro de Elaboración de Productos de Alimentación de El Corte Inglés , que cuenta con unas modernas instalaciones de 7.200 metros cuadrados, en el municipio de Valdemoro, al Sur de la Comunidad de Madrid, elaborará este año, de manera artesanal, unos 830.000 roscones de reyes en los que empleará mas de 700 toneladas de ingredientes de primera calidad, según han informado durante una visita de este periódico Alfredo Arias, director del obrador y Luis Alberto González, responsable de la producción. El Corte Inglés ha preparado para esta campaña 21 variedades de diferentes sabores y rellenos, elaborados con materias primas de primera calidad siguiendo procesos que combinan las técnicas tradicionales de pastelería con la innovación. Con Alfredo Arias y Luis Alberto González realizamos un recorrido por estas modernas y amplias instalaciones en la que pudimos comprobar in situ el trabajo especializado de más de 200 profesionales de pastelería, quienes de manera artesanal están presentes en cada una de las fases de elaboración del roscón: La masa madre, fundamental en la recetas, que se prepara un día antes y que cuenta con ingredientes naturales de primera calidad como el agua de azahar, ralladuras de naranja y limón, mantequilla y harina de gran fuerza; el amasado para lograr la elasticidad adecuada, el reposo antes de darle la forma de rosca, la fermentación respetando tiempos, temperatura y humedad, y a decoración con huevo, fruta confitada, almendra y azúcar, antes de introducirse en el horno. Una vez fríos, los pasteleros lo abren en dos e incorporan los rellenos, entre los que destacan la nata pura, la trufa y la crema pastelera, y colocan las figuras del rey y el haba. El secreto de los roscones de Reyes de El Corte Inglés es por encima de todo el trabajo artesanal de sus pasteleros quienes trabajan con delicadeza y profesionalidad cada uno de estos clásicos pasteles de las fiestas navideñas. Tanto Arias como González destacan que los ingredientes empleados en el roscón proceden del territorio nacional: las harinas, de Castilla y León; los huevos, de Galicia; y las frutas de Aragón. El Corte Inglés combina los sabores tradicionales que permiten ampliar la oferta y responder a los diferentes gustos de los consumidores, que cada vez va en aumento. Este año la principal novedad ha sido el roscón de mandarina, una propuesta que incorpora el sabor cítrico de esta fruta a la receta tradicional. A esta innovación se suman las variedades clásicas como los roscones sin relleno, de nata, trufa o crema, junto a otras propuestas con sabores como pistacho, dulce de leche o Pedro Ximénez. La compañía empleará en esta campaña más de 700 toneladas de materias primas, cuidadosamente seleccionadas para garantizar la calidad y la homogeneidad de los productos ya que la elaboración de los 830.000 roscones es uno de los principales retos de la pastelería de El Corte Inglés. El obrador de El Corte Inglés en Valdemoro, inaugurado en marzo de 1974, constituye una pieza fundamental en la elaboración de los productos de pastelería de la compañía. Con más de 7.200 metros cuadrados de superficie, estas instalaciones permiten concentrar una parte esencial de la producción y garantizar el suministro diario a los centros comerciales. Su ubicación, próxima a la gran plataforma logística de El Corte Inglés, facilita la distribución de los roscones y contribuye a mantener la frescura de los productos durante toda la campaña. La creación de este obrador central respondió al crecimiento de la demanda de los productos de pastelería de la compañía, cuya elaboración se realizaba anteriormente en los propios centros comerciales. Más de cinco décadas después de su inauguración, continúa siendo un referente de la tradición pastelera de El Corte Inglés.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "En levare",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/en-levare/",
+   "publicada": "2026-12-27T00:00+00:00",
+   "vista": "2026-12-27T00:44+00:00",
+   "resumen": "La música empieza antes de sonar. En el gesto que el director levanta antes de dar la entrada, en el aire que toma quien va a cantar. En levare. Ahí se prepara la frase: su intención, su color, la manera de encontrarse con los demás. Cuando llega la primera nota, una parte del trabajo ya […]",
+   "texto": "La música empieza antes de sonar. En el gesto que el director levanta antes de dar la entrada, en el aire que toma quien va a cantar. En levare. Ahí se prepara la frase: su intención, su color, la manera de encontrarse con los demás. Cuando llega la primera nota, una parte del trabajo ya está hecha. Por eso creo que en los silencios hay más sentido musical del que alcanzamos a oír. En una partitura, los silencios se escriben con la misma precisión que las notas. Hay que saber cuánto duran y qué hacer mientras duran. Hay incluso un signo, el calderón, que prolonga una nota o un silencio y deja su duración al criterio de quien interpreta. Está escrito que hay que detenerse; cuánto, se decide escuchando. En el trabajo, la pausa tiene peor fama. Puede parecer que, mientras nadie produce algo visible, no está ocurriendo nada. Sin embargo, quien canta sabe cuánto se hace sin emitir una nota: recuperar el aire, escuchar al compañero, comprobar el ritmo, preparar la entrada. Toda resonancia necesita un silencio. Llamo resonancia a lo que ocurre entre quien trabaja, lo que su función le pide y el entorno en que lo hace, igual que entre una voz, la partitura que interpreta y la sala en que suena. En esa relación distingo cuatro ámbitos: el aliento, la afinación, la armonía y el temple. Cada uno necesita su levare. El aliento es con qué llega el cuerpo al trabajo y cómo se recupera. Su silencio es la pausa que se puede hacer de verdad. Una cajera puede tener un descanso previsto y una cola que no termina. Un conductor de guagua puede llegar al final del trayecto con el tiempo de recuperación consumido por el retraso. El descanso figura en el horario, pero hay que comprobar si cabe en la jornada. En un papel largo, el aire que no se toma a tiempo se paga dos frases después. La afinación es la precisión y la atención que el trabajo pide. Lo conté en la quinta entrega: el protocolo se escribe antes, para algo que todavía no ha ocurrido. Ordena lo conocido y permite coordinar; sin él no habría función. Pero hace falta comprobar si lo preparado sigue valiendo hoy. Ahí mira el observador. Un procedimiento puede ayudarle a decidir. También puede ocuparle tanto que apenas le deje mirar. La diferencia importa cuando llega algo que el papel no había previsto. La armonía es sonar con los demás. Mientras canta otro, uno cuenta compases, escucha y prepara su entrada. Ese silencio está lleno de trabajo. En una conversación tensa sucede algo parecido: hace falta escuchar hasta el final para saber a qué se está respondiendo. Si todo obliga a contestar de inmediato, podemos acabar respondiendo a lo que esperábamos oír. El compañero sigue hablando, pero nosotros ya estamos en nuestra frase. El temple es lo que permite sostenerse bajo presión. Tiene que ver con lo que uno sabe hacer cuando la situación aprieta y con el margen que siente para responder. En la cuarta entrega escribí sobre lo difícil que puede resultar decir “no puedo” cuando uno se siente garante de su trabajo. Aquí hace falta también el silencio de una escucha en la que sea posible contar cómo se está sin quedar señalado por ello. Que una voz no llegue no nos dice por qué falta. No permite concluir que todo esté bien, ni tampoco lo contrario. Quien organiza necesita una manera de escuchar que no dependa únicamente de que alguien se atreva a hablar delante de todos. Una organización compleja se parece a un coro. Una ópera reúne, además, coro, orquesta, solistas y equipos técnicos, con tareas y tiempos distintos que deben encontrarse. Nadie puede respirar por otro, pero sí se puede organizar cuándo y cómo toma aire cada uno. En un coro, las voces pueden respirar por turnos para sostener una nota larga. El sonido continúa porque el descanso se reparte. Eso también es organizar el trabajo: hacer posible la continuidad sin exigir que cada persona sea continua. Hay, sin embargo, un sonido que puede pasar inadvertido. En música, un bordón mantiene una nota; aquí me sirve para nombrar lo que, de tanto estar presente, hemos dejado de advertir. La interrupción constante, la prisa, la pausa que nunca llega. Acabamos diciendo “esto es así” y seguimos. Que nos hayamos acostumbrado no nos dice cuánto cuesta. También hay enarmonías: notas que suenan igual y se escriben distinto. Un mismo cansancio puede venir de lo que exige la función o de las condiciones en que se realiza, o de ambas cosas. Por eso importa distinguir la partitura de la sala. Reconocer el cansancio abre la pregunta; todavía no decide la respuesta. Quien organiza el trabajo puede escribir los silencios o dejarlos al azar. Puede reservar tiempo para recuperar, escuchar y revisar. Y dejar algún calderón: un margen que quien realiza la tarea pueda usar según lo que está pasando. El director levanta la mano. Todavía no suena nada, pero el coro ya está trabajando. Cada uno toma aire, mira y escucha. La entrada será de todos; el aliento tiene que alcanzarle a cada uno.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Repaso a 2026: el año de los conflictos, las tragedias y las malas noticias",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/adios-2026-mas-convulso-tragico-siglo-xxi/",
+   "publicada": "2026-12-27T00:00+00:00",
+   "vista": "2026-12-27T00:44+00:00",
+   "resumen": "DIARIO DE AVISOS selecciona sus portadas de mayor impacto de un año histórico que deparó en Canarias hitos como la visita del papa y el regreso del CD Tenerife al fútbol profesional, y dramas como la muerte de Jesús de Miguel y el repunte migratorio",
+   "texto": "DIARIO DE AVISOS cumple en esta edición la tradición de publicar un suplemento con la selección de sus mejores portadas del año que termina. Al repasar esta selección, queda bien patente que 2026 ha sido un año convulso y trágico que arrancó con la sorprendente captura del presidente venezolano Nicolás Maduro por EE.UU., cuyo presidente, Donald Trump , desencadenó poco después una guerra contra Irán, junto con Israel. Tragedias de todos tipo han sacudido el mundo en estos 12 meses, como los accidentes ferroviarios en Adamuz y Toledo , los devastadores terremotos en Venezuela, el repunte en la ruta atlántica de la migración con récord de muertes, el asesinato de una estudiante canaria en México y hasta el deporte se tiñó de luto, con el fallecimiento del jugador tinerfeñista Jesús de Miguel , tras un choque con el portero del Andorra en un partido en el Heliodoro. Fue también el año de la avalancha en la frontera de Ceuta, de las crisis del hantavirus y de las protestas por la vivienda, desencadenadas tras el desahucio y la muerte de la anciana Maricarmen. En lo positivo, la humanidad volvió a la Luna 50 años después, el CD Tenerife regresó al fútbol profesional y España ganó el Mundial de fútbol. El papa León XIV realizó una visita histórica a Canarias, Núñez Feijóo ganó las elecciones generales y DIARIO DE AVISOS se consolidó como el líder de la prensa en Tenerife según datos del EGM. Descarga el Especial Portadas 2026",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Aval ambiental a la creación de una planta de compost en Arona que el Cabildo de Tenerife cuestiona",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/arona-planta-compostaje-aval-ambiental-cabildo-tenerife/",
+   "publicada": "2026-12-27T00:00+00:00",
+   "vista": "2026-12-27T00:44+00:00",
+   "resumen": "Transición Ecológica descarta “efectos significativos” de la planta, junto a Parque de la Reina, y la exime de evaluación ordinaria",
+   "texto": "El Sur podría sumar una nueva planta para convertir residuos orgánicos en compost. El proyecto, promovido por Rego Ecoplanta en Arona , ha recibido el visto bueno ambiental del Gobierno de Canarias. La Dirección General del Medio Natural concluye que “no tendrá efectos significativos sobre el medio ambiente” si cumple las medidas fijadas, por lo que no deberá someterse a una evaluación ambiental ordinaria. El aval, vigente durante cuatro años, no autoriza las obras. La empresa aún debe obtener las licencias y afronta un obstáculo urbanístico, ya que un informe jurídico del Cabildo de Tenerife sostiene que la ley no permite esta actividad en la parcela elegida. La planta ocuparía 3.853 metros cuadrados y trataría hasta 15 toneladas diarias de residuos en biorreactores cerrados, que reducen los olores. Se ubicaría en el Camino Los Parlamentos, en el paraje de La Balsa y en el entorno de Parque de la Reina, a unos 220 metros al norte de la TF-1. Los núcleos más próximos son Roque Abejero, a unos 550 metros, y Oroteanda Alta, a unos 600. La resolución señala además que existe “una instalación de compostaje colindante en la que se produjo un incendio en 2024”, reclamando por ello una “gestión preventiva adecuada”. El reparo insular se apoya en el artículo 62.1 de la Ley 4/2017, del Suelo, que excluye de los terrenos con protección agraria los usos de interés público o social, categoría en la que encuadra la planta. La empresa, en cambio, aportó un documento del propio Cabildo, de abril de 2024, en el que el área de Residuos veía admisible allí una planta de compostaje agrícola. También favorece a la empresa el informe de la Dirección General de Agricultura del Gobierno canario, que descarta una pérdida de suelo productivo porque la finca es un erial, sin aprovechamiento agrario actual. El Cabildo considera “excesiva” la prohibición genérica de la ley y ha propuesto admitir estos usos cuando el planeamiento insular los regule con precisión, aunque la reforma no está en vigor. El compost es un abono natural que se obtiene al descomponer restos orgánicos y sirve para mejorar el suelo. Arona cuenta además con el centro logístico de Malpaso, que compacta la basura antes de enviarla al Complejo Ambiental de Tenerife. En Granadilla constan otros dos proyectos privados, de compostaje y biogás.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "El derbi canario capitaneado por Enric Gallego y Kirian Rodríguez",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/enric-gallego-kirian-rodriguez-capitanes-derbi-canario/",
+   "publicada": "2026-12-27T00:00+00:00",
+   "vista": "2026-12-27T00:44+00:00",
+   "resumen": "Enric Gallego, el delantero de 40 años que heredó el brazalete de Aitor Sanz, y Kirian Rodríguez, el tinerfeño de Candelaria de la UD tras superar dos linfomas, se cruzan otra vez en el derbi del 3 de enero",
+   "texto": "El derbi del 3 de enero en el Estadio de Gran Canaria también se juega en los brazaletes. Enric Gallego y Kirian Rodríguez son los primeros capitanes del CD Tenerife y de la UD Las Palmas , pero llegan al partido desde orillas opuestas del fútbol y de la vida: uno manda a goles con 40 años, el otro ordena el juego con 30 después de haber superado dos procesos de linfoma de Hodgkin. En enero de 2022, Kirian marcó el único gol del triunfo amarillo en el Heliodoro con Gallego titular enfrente, y cinco meses después, en la vuelta del play-off de ascenso en Gran Canaria, Gallego marcó los dos goles que eliminaron a Las Palmas con Kirian titular en el centro del campo. Cada capitán ya sabe lo que es ganarle un derbi al otro. Enric Gallego, liderazgo y goles Esta es su sexta temporada de blanquiazul y la primera como primer capitán, tras ser segundo de Aitor Sanz, su referente declarado, el compañero al que dejaría las llaves del vestuario. Sanz se retiró en julio de 2026 tras 13 años y 408 partidos, acompañado en la despedida por el propio Gallego y por David Rodríguez, y pasó al cuerpo técnico de Álvaro Cervera, que ya había manifestado su deseo de que Enric siguiera un año más como baluarte y tomara el relevo con el brazalete. Su liderazgo no viene de la cantera ni de ser el más veterano, sino del ejemplo, y nadie lo ha definido mejor que Luis Miguel Ramis, su entrenador en el Tenerife del play-off , al decir que Enric respeta, se cuida, ayuda a los demás, no se siente más que nadie juegue o no, le dice al entrenador que le pida lo que quiera sobre el campo, que él lo intentará, y con su trayectoria sigue queriendo ser el primero en hacer el esfuerzo. Ramis reveló además que quiso llevárselo a algún club al irse del Tenerife y que Enric no quiso porque está muy bien en la isla. David Rodríguez, tercero en el orden de capitanía, lo resume desde dentro al decir que tanto Aitor como Enric son referentes en el vestuario y que él intenta aprender de ellos cada día, y el propio Gallego lo ha señalado públicamente como preparado para asumir responsabilidades, un relevo generacional guiado por el capitán. Su liderazgo, en todo caso, se mide también en el área y, según Cervera, bastante más allá. Lleva nueve goles en Liga, el 43 por ciento de los 21 que ha marcado el Tenerife, a uno de los líderes del Pichichi de Segunda, y viene de firmar 19 goles y el ascenso la temporada pasada. Es la referencia ofensiva que fija a los centrales, baja los balones directos y asume los penaltis, pero cuando en diciembre estuvo sancionado Cervera explicó que su baja cambiaba la manera de jugar no por los goles, sino por todo lo que hace, porque siendo delantero centro es el que mejor defiende en la forma de defender del equipo y también el mejor a balón parado. En septiembre, un día después de cumplir 40 años, marcó dos goles al Leganés, provocó un penalti y Cervera lo despachó con una frase que ya es marca de la casa: sigue dando guerra. Es el único jugador de campo mayor de 40 años en Primera y Segunda. Con los nueve goles de esta temporada suma 64 oficiales con el Tenerife, en unos 208 partidos según el cómputo habitual del club, cifras que lo sitúan entre los grandes goleadores de la historia blanquiazul. En los derbis, su nombre ya está escrito con letras grandes. Ha jugado seis oficiales contra Las Palmas, ha ganado cuatro y ha marcado cuatro goles, con dos dobletes que la afición blanquiazul no olvida. En la ida del play-off de 2022 estrelló un remate en el larguero y Álvaro Valles le paró un mano a mano con el pie, y en la vuelta en Gran Canaria se cobró la revancha en cuatro minutos, cabeceando un centro de Corredera, y marcando después de penalti el 0-2 antes del descanso. En marzo de 2023, en el Heliodoro, abrió el 4-1 a los 15 segundos, el gol más tempranero en la historia de los derbis, y marcó el segundo en el minuto 5, convirtiéndose en el máximo goleador blanquiazul del derbi y en el único jugador del Tenerife con dos dobletes ante Las Palmas, en la primera vez que el Tenerife marcaba cuatro goles en un derbi oficial. Kirian Rodríguez, el tinerfeño que manda en amarillo Kirian es la paradoja del derbi: tinerfeño, de Candelaria, formado en la base del Tenerife entre los 11 y los 16 años, recogepelotas en el Heliodoro de infantil, y hoy primer capitán de Las Palmas, al frente de un grupo de cuatro capitanes junto a Álex Suárez, Sandro Ramírez y Enzo Loiodice. Kirian superó los 200 partidos oficiales con la UD en septiembre y tiene contrato hasta 2028. Heredó el brazalete de primer capitán tras la salida de Jonathan Viera en diciembre de 2023. Su liderazgo no viene del gol, porque esta temporada aún no ha marcado en Liga y suma una asistencia, aunque hizo dos en la Copa ante el Alcalá. Es el portavoz habitual del equipo, el arquitecto del juego amarillo desde el día en que García Pimienta le entregó los galones de capitán y de arquitecto con Viera aún en el banquillo. En los derbis, Kirian también tiene su página escrita. Suyo fue el único gol del último derbi navideño, el 0-1 de Las Palmas en el Heliodoro el 2 de enero de 2022, que rompió dos décadas sin ganar allí y fue la única victoria amarilla en los derbis jugados entre Navidad y Reyes. En la ida del play-off de ese año estrelló un disparo cerca del poste de Juan Soriano en el mejor momento amarillo, y en la vuelta fue titular en la derrota por 1-2 con doblete de Gallego. En la Copa de enero de 2024, con rotaciones, entró en el minuto 68 con el 2-0 ya en el marcador y generó las ocasiones finales de Las Palmas, con un remate rozando el poste y centros que remataron Sergi Cardona y Moleiro. Y en noviembre de 2026 dejó la imagen que mejor explica su condición de capitán puente entre islas: tras la muerte de Jesús de Miguel, saltó ante el Eldense con un brazalete que fusionaba el amarillo y el azul, el escudo de la UD en un extremo y el del Tenerife en el otro, unidos por una imagen de De Miguel celebrando un gol y la leyenda siempre en nuestro recuerdo, con Las Palmas jugando con la tercera equipación blanquiazul. Dos días antes, la delegación amarilla encabezada por los cuatro capitanes había recibido una de las ovaciones más cariñosas en el Heliodoro. Para un tinerfeño que manda en amarillo, no hay gesto que resuma mejor de dónde viene y dónde está. La historia de Kirian en 2026 es la de un capitán que ha hecho por fin una pretemporada completa, que suma más de 1.500 minutos entre Liga y Copa, cuarto de la plantilla, y que sigue buscando su mejor nivel. El 3 de enero, Gallego buscará su quinto gol en un derbi y Kirian llevar el peso del partido desde la sala de máquinas.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Alejandro Hernández Martín (Sandro)",
+   "enlace": "https://www.canarias7.es/servicios/esquelas/esquela-20261227000447-nt.html",
+   "publicada": "2026-12-26T23:04+00:00",
+   "vista": "2026-12-27T00:44+00:00",
+   "resumen": "",
+   "texto": "Alejandro Hernández Martín (Sandro)\nEL SEÑOR DON\nAlejandro Hernández Martín (Sandro)\nQUE FALLECIÓ EN LAS PALMAS DE GRAN CANARIA, EL DÍA 21 DE DICIEMBRE DE 2026, A LOS 81 AÑOS DE EDAD, DESPUÉS DE RECIBIR LOS ... SANTOS SACRAMENTOS Y LA BENDICIÓN APOSTÓLICA\nSu esposa: María Jesús Herrera Suárez; hijos: Sandra, Leticia y Jesús Hernández Herrera; hijos políticos: Pancho, Francis y Yurena; nietos: Alejandra y Javier Acevedo Hernández; y Ana Bautista Hernández\nRUEGAN a sus amistades y personas piadosas una oración por su eterno descanso y se sirvan asistir a la MISA FUNERAL, que tendrá lugar en la Parroquia del Corazón de María (sito en la calle Obispo Rabadán 11. Las Palmas de Gran Canaria), el DÍA 29-12-2026, A LAS 20:00 HORAS; favor por el cual les quedarán eternamente agradecidos\nLas Palmas de Gran Canaria, a 27 de diciembre de 2026",
+   "texto_estado": "descargado"
+  }
+ ]
+}
