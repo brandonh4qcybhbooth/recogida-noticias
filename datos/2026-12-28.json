@@ -1,0 +1,444 @@
+{
+ "fecha": "2026-12-28",
+ "zona_horaria": "Atlantic/Canary",
+ "recogidas": [
+  {
+   "hora": "2026-12-28T00:55+00:00",
+   "por_fuente": {
+    "Diario de Avisos": 0,
+    "BBC": 1,
+    "Al Jazeera": 3,
+    "DW": 0,
+    "NPR": 0,
+    "Euronews": 0,
+    "France 24": 1,
+    "EUobserver": 0,
+    "RTVE": 1,
+    "elDiario.es": 0,
+    "20minutos": 0,
+    "El Confidencial": 0,
+    "The Objective": 0,
+    "RTP": 0,
+    "SIC Notícias": 0,
+    "CNN Portugal": 0,
+    "Notícias ao Minuto": 0,
+    "Renascença": 1,
+    "Canarias Ahora": 0,
+    "RTVC": 2,
+    "Canarias7": 1,
+    "La Provincia": 0,
+    "El Día": 0,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "Diario de Avisos",
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='diariodeavisos.elespanol.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='diariodeavisos.elespanol.com', port=443)"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "Politico Europe",
+     "url": "https://www.politico.eu/",
+     "motivo": "bloquea a GitHub (403) desde el 23-dic-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "Europa Press",
+     "url": "https://www.europapress.es/",
+     "motivo": "bloquea a GitHub (403) desde el 18-dic-2026"
+    },
+    {
+     "fuente": "Diário de Notícias",
+     "url": "https://www.dn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 24,
+     "repetidas": 22,
+     "antiguas": 1,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-27T22:37+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 22,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-28T00:17+00:00"
+    },
+    "DW": {
+     "leidas": 122,
+     "repetidas": 21,
+     "antiguas": 101,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-27T20:31+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-27T21:12+00:00"
+    },
+    "Euronews": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-27T21:17+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 23,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-28T00:31+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 6,
+     "antiguas": 14,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-27T19:00+00:00"
+    },
+    "RTVE": {
+     "leidas": 54,
+     "repetidas": 24,
+     "antiguas": 25,
+     "descartadas": 0,
+     "no_noticias": 4,
+     "sobran": 0,
+     "mas_reciente": "2026-12-27T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 103,
+     "repetidas": 77,
+     "antiguas": 22,
+     "descartadas": 4,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-27T21:45+00:00"
+    },
+    "20minutos": {
+     "leidas": 186,
+     "repetidas": 155,
+     "antiguas": 30,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-27T22:25+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 15,
+     "repetidas": 13,
+     "antiguas": 2,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-27T21:59+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-27T23:33+00:00"
+    },
+    "RTP": {
+     "leidas": 50,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 30,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-28T00:25+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-27T23:24+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-27T23:39+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 314,
+     "antiguas": 386,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-27T23:50+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 87,
+     "repetidas": 31,
+     "antiguas": 56,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-27T19:50+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 26,
+     "antiguas": 20,
+     "descartadas": 0,
+     "no_noticias": 12,
+     "sobran": 0,
+     "mas_reciente": "2026-12-27T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 93,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 6,
+     "sobran": 0,
+     "mas_reciente": "2026-12-27T23:05+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-27T22:59+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-27T23:15+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 60,
+     "repetidas": 4,
+     "antiguas": 56,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 49,
+     "repetidas": 2,
+     "antiguas": 46,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 0,
+     "antiguas": 20,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T18:21+00:00"
+    }
+   },
+   "noticias_nuevas": 10
+  }
+ ],
+ "noticias": [
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Why are tensions high between the US and Cuba right now?",
+   "enlace": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-26T17:10+00:00",
+   "vista": "2026-12-28T00:55+00:00",
+   "resumen": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+   "texto": "Why are tensions high between the US and Cuba right now?\n- Published\nUS President Donald Trump has repeatedly suggested the possibility of military action to topple the communist government of Cuba, a country that his administration portrays as a national security threat to the United States.\nWashington's \"maximum pressure\" campaign against its Caribbean neighbour, including an oil blockade imposed in January, has plunged the island nation's economy further into crisis.\nOn 22 December, Trump told Politico there was no \"immediate situation\" that would require military action in the country but suggested plans could change.\nTwo days later, he told NBC News that he would review the situation and decide \"over the next couple of weeks\".\nSpeculation over what other steps the US might take has intensified, particularly following news in late December that the US military was conducting a series of training exercises near Cuban waters.\nTrump's repeated threats have drawn renewed attention, particularly after his administration seized Venezuelan President Nicolás Maduro from inside his compound in Caracas in January.\nHere's a look at what is driving the escalating tensions between the two neighbours.\nWhy is Trump suggesting action in Cuba?\nThe Trump administration accuses Cuba of posing a national security threat to the US.\nIn an executive order in January, Trump alleged that Havana was supporting hostile governments, including Russia and Iran, and sharing defence and intelligence capabilities with China.\nSince then, Trump has repeatedly threatened the island nation, leaving open the possibility of military action.\n\"They have no money,\" Trump said in February. \"They have no anything right now, but they're talking with us, and maybe we'll have a friendly takeover of Cuba.\"\nA month later, the president suggested \"it may not be a friendly takeover\".\nThe rhetoric has since hardened, alongside the imposition of further US sanctions.\nOn 18 December, he said \"something very dramatic and positive\" could happen in Cuba within the next two years.\n\"I don't want to be talking about toppling a regime or anybody else right now, but there are some that are going to topple. They're not going to have a choice but to topple,\" he said.\nIn his remarks to Politico, external, Trump said that for now, US engagement with Cuba is solely \"diplomatic\".\nSecretary of State Marco Rubio, who is of Cuban descent, has also pushed for political change, accusing Havana of corruption.\n\"It's a failed state, and it has to change,\" Rubio told Fox News. \"Our hope is that they'll do it now. We're going to do everything we can to accelerate that.\"\nWhether the US could pursue an operation targeting Cuba's leadership, as it did in Venezuela, where it seized President Maduro and his wife, remains to be seen.\n\"Cuba is next,\" Trump teased during a speech in Miami in March, after touting the US's military action in Venezuela and Iran.\n- Top Democrat says a US invasion of Cuba would be an 'invitation to disaster' \n  - Published5 days ago\nWhat has the US been doing in the region?\nWashington has enforced an oil blockade against Cuba since January, threatening tariffs on countries that supply the island with fuel.\nIt has also imposed additional sanctions on Cuban officials and businesses linked to the government.\nBeyond economic pressure, there are growing concerns about possible US military action.\nBBC Verify has found no obvious build-up of US ships or aircraft on publicly available tracking sites.\nBut a US Southern Command spokesperson told the BBC in late December that US forces were conducting training exercises near Cuban waters.\nThe training included exercises to strengthen the military's ability to \"operate across a range of maritime and amphibious operations\", the spokesperson said.\nOn 24 December, passengers aboard a cruise ship spotted the US Navy warship Hershel \"Woody\" Williams off the coast of Cuba.\nA spokesperson for US Southern Command said the activity is part of a series of \"maritime and amphibious training events in the Caribbean\" including near the US Naval Station Guantanamo Bay, Cuba.\nThe scale and duration of these exercises was not immediately clear.\nMeanwhile, the New York Times , externaland CNN both reported, citing sources, that military planning was under way for a potential US operation, with CNN reporting the use of special operations forces, external is being considered.\nUS media also reported that US Marines were being sent to the country's base at Guantanamo Bay for training exercises.\nIn recent months, several US Navy and Coast Guard vessels have rotated through the region. Washington has maintained a permanent military base at Cuba's Guantanamo Bay since 1903.\nAlso, in May, the Department of Justice charged Raúl Castro, Cuba's former president and brother of longtime leader Fidel Castro, with murder for his alleged role in a 1996 attack on two humanitarian planes.\nThe indictment was widely viewed as potentially laying the groundwork for a law enforcement operation to arrest Castro. The US took a similar approach ahead of the raid in which Maduro was seized in January.\nWhat has Cuba said?\nCuba's government and state media have accused the US of waging a \"psychological war\" against the island, pointing to persistent US media reports announcing Washington's plans for some kind of military action.\nPresident Miguel Díaz-Canel has promised to meet any potential attack with fierce resistance, saying that any invader would face \"hell on earth\".\nCuba's Revolutionary Armed Forces Ministry (Minfar) also struck a defiant note, posting on X a quote attributed to Díaz-Canel, external in which he said that \"if what they are seeking is to intimidate us as a people or to make the leadership of the Revolution weaken in their resolve, then they should accept that they have not achieved this, nor will they\". The post was illustrated with a photo of Cuban militia troops firing AK automatic rifles.\nCuban leaders have also been emphasising their own military defence plans and preparations, based on the Cuban Revolution's war-of-all-the-people concept, which foresees a guerrilla-war response to an external invasion.\nA 13 December analysis published by website Razones de Cuba, which is believed to be closely affiliated to the Cuban security services, acknowledged that the US armed forces had \"indisputable\" military superiority over their Cuban counterparts. But the outlet argued that the \"material superiority\" of the US would not necessarily be equivalent to \"victory\" and it predicted a \"military, political and global cost\" if Washington decided to attack Cuba.\n\"The US air and naval superiority would destroy the Cuban navy and air force in hours. This is not in discussion. The problem is not winning the initial battle, but winning the following peace,\" Razones de Cuba said. It added that, faced with Cuban war-of-all-the-people guerrilla resistance, \"the US army would have to confront a massive and diffuse insurgency in every city and every field\".\nRazones de Cuba argued that the Trump administration would have \"more to lose than to gain\" in launching an attack on Cuba.\nCuba's ambassador to the UN, Ernesto Soberón Guzmán, told CBS News on 24 December that he did not believe the US would intervene soon.\n\"We are here, and we are planning to be here for a long, long time,\" he said.\nHe added that the US government should understand that \"Cuba is an independent country and sovereign country, and they don't have the right to tell us what we have to do\".\n- Cubans' mental health at breaking point as US blockade bites \n  - Published11 December\nWhat are the political risks for Trump?\nAny US military action in Cuba carries significant political risks for Trump as he enters the final two years of his presidency.\nTrump began his second term promising no new wars. Yet in 2026 alone, he launched a raid to seize Venezuela's Nicolás Maduro and started a war with Iran that has no end in sight - costing Republicans dearly in the midterm elections.\nAn intervention in Cuba, even a limited one, could deepen division within Trump's Maga base. It could also spark an outcry from Democrats if the president intervenes in Cuba without seeking congressional authorisation.\nThe backlash could grow if a regime change operation in Cuba leads to a prolonged conflict. Experts warn that a swift, Venezuela-style raid would be far harder to execute in Cuba, and could trigger a humanitarian crisis.\nThe island is already grappling with crippling US sanctions, economic collapse and widespread power outages.\nWashington could also face challenges in replacing Cuba's existing regime with new, democratic leadership after nearly 70 years of Communist rule. There is no clear successor who could step in and deliver the political and economic reforms the US is seeking.\nWith additional reporting from Joshua Cheetham\nRelated topics\n  - Published5 days ago\n  - Published4 December\n  - Published21 August",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "How Trump’s fuel embargo is devastating healthcare in Cuba",
+   "enlace": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
+   "publicada": "2026-12-28T00:17+00:00",
+   "vista": "2026-12-28T00:55+00:00",
+   "resumen": "UN warns a deepening healthcare crisis under US sanctions has pushed Cuba into most difficult year in recent history.",
+   "texto": "How Trump’s fuel embargo is devastating healthcare in Cuba\nThe UN warns that a deepening healthcare crisis under US sanctions has pushed Cuba into its most difficult year in recent history.\nCuba’s healthcare system, once regarded for its low infant mortality rate and preventive care, is facing tremendous strain from expanded US sanctions that are impeding the delivery of essential medicines and equipment to vulnerable patients.\nAfter US special forces abducted Venezuela’s former President Nicolas Maduro in January, Washington imposed a fuel blockade on Cuba that cut it off from vital Venezuelan imports.\nThe prolonged electricity outages that followed, sometimes lasting up to 20 hours, have left Cuban hospitals unable to perform elective surgeries. The United Nations warned earlier this year that more than 100,000 patients, including 11,000 children, were left to wait for operations.\nThe US has since ramped up its pressure campaign and sanctions against the communist island nation. An Al Jazeera analysis found the USS Hershel “Woody” Williams warship sailing near Cuba last week as speculation mounts that the US could invade Havana.\nHere’s what we know about Cuba’s healthcare system and how it has been impacted by the US fuel embargo:\nWhat is unique about Cuba’s healthcare system?\nHavana established a programme to send thousands of medical personnel to provide care for people abroad in 1959, following the Cuban Revolution.\nCuba enshrined universal medical coverage in its constitution in 1976, and was lauded by experts for its preventive care approach.\nBefore the economic sanctions imposed by US President Donald Trump and his predecessor, Joe Biden, Cuba had a lower infant mortality rate than neighbouring countries and the United States. This was widely attributed to its free, universal healthcare and highly trained medical professionals, despite supply shortages and the country’s battered infrastructure.\nEven while under US sanctions, Cuba has managed to build a robust biotechnology industry. In 2021, Cuban scientists developed a meningococcal meningitis vaccine, later forming the basis for one of the country’s COVID-19 candidates.\nAnother Cuban COVID-19 vaccine, the Abdala, showed an efficacy rate exceeding 92 percent, on par with the US’s Pfizer and Moderna vaccines, according to a report from The Lancet medical journal.\nOn Saturday, the country’s medicine regulator approved definitive registration for a treatment for mild to moderate Alzheimer’s disease developed by Havana’s Center of Molecular Immunology.\nHowever, several international rights organisations report that Cuban doctors in the well-regarded overseas medical programme work under repressive conditions that infringe on human rights.\nThe US State Department said in a 2026 report that “The Cuban labour export programme is inherently coercive based on the regime’s tactics to use manipulation, deception, and threats of retaliation to get workers to participate and remain in the programme”.\nAbout 15 countries pay the Cuban government directly for the medical personnel services, including Algeria, Mexico, Qatar and Uruguay, according to the State Department.\nHow have US sanctions affected Cuba’s healthcare?\nThe UN’s resident coordinator in Cuba, Pablo Ruiz Hiebra, warned earlier in December that Cuba is facing “what may be the most difficult year in the country’s recent history”.\nUN deliveries of essential supplies and services have been hampered by fuel shortages and international banks are being overly cautious to avoid additional sanctions on financial transactions, Hiebra said.\nBob Schwartz, executive director at the US nonprofit Global Health Partners, which has supplied medical aid to Cuba, told Al Jazeera that inventories of essential medicines have dramatically decreased over the last three years. Cuba can no longer buy active pharmaceutical ingredients or other necessary medical supplies, he said.\n“People are dying as a result of the sanctions,” Schwartz said.\n“More than three decades ago, the infant mortality rate was 4.8 per 1,000 live births. Today, it’s up to 14, and that number is going to continue to increase because there’s nothing to put the brakes on it,” he added.\nThe sanctions do not officially ban medical supplies and services, but they can get caught up in the complex web of restrictions on Cuba.\nA British Medical Journal (BMJ) report in February found that US sanctions contributed to the increase in the under-five child mortality rate through shortages of medicines, testing reagents and equipment tied to restrictions on US-made components to Cuba.\nThe US Treasury Department’s Office of Foreign Assets Control, which issues and enforces sanctions, maintains the restrictions “are not focused on disrupting the delivery of food, medicine, or medical devices to Cuba” and that Washington does not punish suppliers of medicine, medical equipment or food to Cuba.\nBut critics say the fuel embargo has been devastating.\nViral diseases have become widespread throughout Cuba as fuel shortages have prevented the government from collecting or fumigating rubbish, said William LeoGrande, a professor and specialist in US foreign policy towards Latin America.\n“Malnutrition is becoming common in rural and eastern Cuba, making people vulnerable to disease,” LeoGrande said.\nCargo and fuel shipments are only tightening. Two of the world’s largest container shipping companies, the European-based CMA CGM and Hapag-Lloyd, have suspended cargo bookings since May after Trump signed an executive order broadening sanctions in Cuba.\nOn Sunday, the Dominican Republic seized a vessel carrying fuel bound for Cuba, with the assistance of two US government agencies: Homeland Security Investigations and Customs and Border Protection.\nMounting pressure from the US has also led several countries to terminate medical partnerships with Cuba, including Guatemala, Honduras, Jamaica and Guyana.\nIn August 2025, the US revoked the visas of Brazilian, Caribbean and other officials for having links to Havana’s overseas medical missions.\nWhat are the solutions to the crisis?\nSchwartz said the most effective solution would be to lift the US fuel embargo.\n“There’s a range of issues related to sanctions that make it extremely difficult for nonprofits and commercial vendors to do business with the island,” he said.\nThe head of the World Health ‌‌‌‌‌‌‌‌Organization (WHO), Tedros Adhanom Ghebreyesus, has repeatedly called for the blockade to be removed, warning the sanctions were endangering children’s lives.\nDuring his three-day visit to Cuba in November, Tedros said life expectancy had fallen from 78.8 years in 2020 to 74.4 years in 2025, the first decline since records began in 1950.\nIn mid-May, the US said it was prepared to distribute $100m in direct humanitarian assistance to Cuba, in coordination with the Catholic Church and other partners.\nHowever, the offer came with a caveat: neither the communist Cuban government nor its military would be able to manage its distribution. Havana has not accepted the deal.\nThe UN General Assembly voted 130-17 in favour of a resolution in late October demanding an end to the US-imposed economic restrictions against Cuba. The vote saw a decline in support from 2024, when 187 member countries voted in favour of the resolution.\nTrump declined to rule out forcing regime change in Cuba when asked by reporters on Thursday at his Mar-a-Lago estate in Florida. He said Secretary of State Marco Rubio has been speaking to Cuba “a lot”, without providing details.\nThe State Department did not immediately respond to Al Jazeera’s request for comment.\nHavana’s top diplomat in Washington, Lianys Torres Rivera, told Al Jazeera last week that Cuba was “not a threat” to the US and remained open to dialogue, despite the ongoing sanctions.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
+   "enlace": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss",
+   "publicada": "2026-12-28T00:09+00:00",
+   "vista": "2026-12-28T00:55+00:00",
+   "resumen": "The president accused the Export Controls Modernization Act of 2026 of harming the US's relationship with China.",
+   "texto": "Trump refuses to sign US Congress’s effort to restrict chip sales to China\nThe president accused the Export Controls Modernization Act of 2026 of harming the US’s relationship with China.\nUnited States President Donald Trump has refused to sign a bill that Congress passed to restrict China’s access to semiconductor chips and other advanced technology parts used in artificial intelligence (AI).\nBut, as the Republican leader explained on Sunday, he has decided not to block the Export Controls Modernization Act of 2026 from becoming law.\n“I will allow this misguided Legislation to move forward, but will not sign it, because it is so bad and dangerous for our Country, and its National Security,” Trump wrote in a social media post that stretched to 495 words.\nIt is unclear whether Trump would have had the power to stop the bill in the first place.\nThe Export Controls Modernization Act was the subject of a rare show of bipartisan force in the final days of the 119th Congress.\nOn December 20, the Senate passed the bill through a fast-track process called “unanimous consent”, wherein any senator could raise concerns to stop the measure – but none did. The very next day, the House of Representatives took up the legislation and passed it by a vote of 331 to zero.\nWhat’s inside the Export Controls Modernization Act?\nThe bill proposes several steps to tighten how certain US technology can be exported and distributed abroad.\nOne of its central requirements is that certain products should be outfitted with a “chip security mechanism” that would allow the US government to verify whether they have been “illegally diverted to destinations of concern”.\nIt also seeks to strengthen the government’s enforcement efforts by increasing the penalties for export violations, with certain fines leaping from $300,000 to $1.2m, or roughly four times the previous amounts.\nIn addition to heightening restrictions, the Export Controls Modernization Act would also compel the Trump administration to produce reports and audits about export licensing decisions.\nThose requirements come after Congress has clashed with certain high-profile members of the Trump administration over how they handled chip exports.\nSince late October, much of the scrutiny has fallen on the US-based semiconductor firm Nvidia, whose CEO Jensen Huang was accused of having an affair with Alice Huang, an alleged Chinese intelligence asset.\nUnder Alice Huang’s leadership, the Singaporean company Megaspeed reportedly diverted Nvidia’s chips to China without US authorisation, according to media reports.\nIn a hearing earlier this month, US senators pressed Commerce Secretary Howard Lutnick about why the Trump administration failed to place Megaspeed on a government blacklist before the scandal burst into the open.\nLutnick, meanwhile, maintained that the Commerce Department was not to blame for any chip diversions, and he denied any delay in carrying out export investigations.\n“The Commerce investigation was not being slow-walked,” he told Senator Catherine Cortez Masto.\nChina, meanwhile, has denied using Alice Huang to seek US technology. In a statement this month from Foreign Ministry spokesperson Guo Jiakun, it called on the US “to stop politicising and weaponising economic, trade and technological issues”.\nIt also asked Washington “to refrain from pushing forward the implementation of this legislation”, warning it would seek to retaliate with measures of its own.\nA sudden reversal\nIn the days leading up to Sunday’s post, Trump appeared poised to sign the Export Controls Modernization Act. In a December 24 conversation with reporters, however, he indicated he had not yet read the bill.\n“I’ll be reading it tonight. I’ll be reading it shortly before Christmas,” he said, emphasising that the US should guard its “elite chips”.\n“I’ll sign it,” he continued as he discussed the legislation, before adding, “But a lot of the details are up to the president. You know that.”\nIn Sunday’s post, Trump justified his decision not to sign the bill by arguing it would cause “serious damage to our relationship with China”. He gestured to a recent meeting he held with Chinese President Xi Jinping at his golf resort in south Florida, on the sidelines of the Group of 20 (G20) summit.\n“One week ago, we had the Best Relationship with China in our History. Now, because of this hostile and insulting Legislation, that is all washed away,” Trump said.\nThe Republican leader also claimed the legislation may cause China to withdraw its commitments to increasing purchases of US agricultural products like soya beans.\n“China was preparing to double its purchase of Agriculture, including Soybeans, Wheat, Corn, Pork, and everything else, with the Biggest Ag Order, by far, in American History,” Trump wrote. “Now, all of that is DEAD.”\nTrump has publicly endorsed the idea of selling certain, lower-grade chips to China, and in August 2025, his administration struck a deal that would allow Nvidia to sell H20 microchips to the Asian superpower in return for receiving 15 percent of the revenue.\nCritics have warned that allowing China to have access to top US chips could put the US technology sector and military at a disadvantage.\nBut proponents of relaxing US technology restrictions argue that allowing more Chinese purchases could bolster sales and make Beijing more reliant on the US.\nTrump adopted that argument in Sunday’s post. “At a minimum, China will end up making their own Chips, and not at all be reliant, as it is now, on the U.S.A,” he wrote.\nWithout Trump’s signature or a presidential veto, the Export Controls Modernization Act of 2026 is expected to automatically become law in early January.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Iran war live: Tehran to boost defence spending, claims to down US drone",
+   "enlace": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
+   "publicada": "2026-12-28T00:00+00:00",
+   "vista": "2026-12-28T00:55+00:00",
+   "resumen": "Iran says it shot down a US drone and that two oil tankers have caught fire after hitting mines in the Strait of Hormuz.",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "France 24",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "US lawmakers warn against military action in Cuba as fears of attack grow",
+   "enlace": "https://www.france24.com/en/americas/20261228-us-lawmakers-warn-against-cuba-military-action",
+   "publicada": "2026-12-28T00:31+00:00",
+   "vista": "2026-12-28T00:55+00:00",
+   "resumen": "US lawmakers warned on Sunday against military action in Cuba as a US military buildup in the region fuelled concerns about a possible attack. President Donald Trump told Fox News that Washington had “a chance to free Cuba” and expressed concern over the country's growing arsenal of drones and missiles.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/americas/20261228-us-lawmakers-warn-against-cuba-military-action"
+  },
+  {
+   "fuente": "RTVE",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Uruguay rechaza una intervención militar en Cuba mientras Milei respalda la \"liberación\" de la isla",
+   "enlace": "https://www.rtve.es/noticias/20261228/uruguay-rechaza-intervencion-militar-cuba-milei-respalda-liberacion-isla/17375603.shtml",
+   "publicada": "2026-12-28T00:42+00:00",
+   "vista": "2026-12-28T00:55+00:00",
+   "resumen": "",
+   "texto": "Uruguay rechaza una intervención militar en Cuba mientras Milei respalda la \"liberación\" de la isla\n- El presidente cubano ha agradecido las muestras de solidaridad de distintos países\n- Trump dice que EE.UU. tiene la oportunidad de \"liberar Cuba\"\nLas posiciones de Uruguay y Argentina vuelven a evidenciar las diferencias políticas en América Latina ante la creciente tensión entre Estados Unidos y Cuba.\nMientras el Frente Amplio, la coalición gobernante uruguaya, condena las amenazas de intervención militar de EEUU, el presidente argentino, Javier Milei, considera que apoyar la \"liberación\" de la población cubana es un \"deber moral\".\nUruguay condena las amenazas de intervención militar\nEl Frente Amplio, la coalición de izquierda que gobierna Uruguay, ha expresado este domingo su \"condena enérgica a las recientes amenazas de intervención militar y las acciones hostiles\" contra Cuba. La formación política también ha convocado una concentración para este lunes frente a la Embajada de Estados Unidos en Montevideo.\nEn una declaración, el partido ha defendido que el destino de Cuba \"debe ser decidido única y exclusivamente\" por su pueblo. Asimismo, ha considerado que las amenazas de intervención y las \"reiteradas violaciones\" del espacio aéreo cubano \"constituyen un ataque directo a la legalidad internacional\".\nEl Frente Amplio también ha manifestado su preocupación por la situación humanitaria de la isla, que ha atribuido al \"cerco energético provocado por Estados Unidos\", agravado por las sanciones y el bloqueo económico. Ante esta situación, ha exigido \"el levantamiento inmediato de estas medidas coercitivas\". La coalición uruguaya ha insistido, además, en que América Latina y el Caribe \"deben continuar siendo una zona de paz\".\nMilei considera un \"deber moral\" apoyar su liberación\nDesde Argentina, el presidente Javier Milei ha defendido el apoyo a la \"liberación de la población cubana\" y ha asegurado que constituye un \"deber moral\".\nEn un mensaje publicado en la red social X, el mandatario ha justificado su posición al afirmar que \"la dictadura cubana ha sido particularmente cruel con su propio pueblo\".\n\"Millones de cubanos se han visto obligados a escapar de su patria en las condiciones más indignas y desesperantes que uno pueda imaginar, arriesgando su propia vida en busca de los derechos humanos más básicos y elementales\", ha dicho Milei.\nCuba cuenta actualmente con más de nueve millones de habitantes y ha atravesado diferentes oleadas migratorias desde la Revolución de 1959. Durante los tres años posteriores al triunfo revolucionario, unas 300.000 personas abandonaron el país, principalmente por motivos políticos. Posteriormente, otros 130.000 cubanos salieron de la isla en 1980 y 35.000 lo hicieron en 1994.\nLa crisis económica, que se ha agravado desde el final de la pandemia de la covid-19, ha provocado una nueva oleada migratoria sin precedentes.\nTrump afirma que EEUU tiene la oportunidad de \"liberar Cuba\"\nLa declaración se produce después de que el presidente estadounidense afirmara este domingo en una entrevista con la cadena Fox News que su país tiene la oportunidad de \"liberar Cuba\".\nEl mandatario republicano también ha acusado al Gobierno de La Habana de estar fabricando misiles y drones por todo el país, según ha detallado el periodista Trey Yngst tras hablar con el mandatario por teléfono.\nPor su parte, el presidente cubano, Miguel Díaz-Canel, ha agradecido este domingo las muestras de solidaridad recibidas desde distintos puntos del mundo ante la posibilidad de un ataque estadounidense y ha reiterado su disposición a mantener una relación de \"respeto\" con este país.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"Temos a oportunidade de libertar Cuba\": Trump volta a sugerir intervenção dos EUA",
+   "enlace": "https://rr.pt/noticia/mundo/2026/12/27/temos-a-oportunidade-de-libertar-cuba-trump-volta-a-sugerir-intervencao-dos-eua/499029/?utm_medium=rss",
+   "publicada": "2026-12-27T23:31+00:00",
+   "vista": "2026-12-28T00:55+00:00",
+   "resumen": "Presidente dos Estados Unidos sugeriu que Cuba está a construir e está a armazenar drones e mísseis, recusando detalhar quando poderá acontecer uma eventual operação militar dos EUA.",
+   "texto": "Tensão Cuba-EUA\n\"Temos a oportunidade de libertar Cuba\": Trump volta a sugerir intervenção dos EUA\n27 dez, 2026 - 23:31 • Diogo Camilo\nPresidente dos Estados Unidos sugeriu que Cuba está a construir e está a armazenar drones e mísseis, recusando detalhar quando poderá acontecer uma eventual operação militar dos EUA.\nO presidente norte-americano, Donald Trump, disse este domingo que os Estados Unidos têm a oportunidade de \"libertar Cuba\" e deu a entender que o país está a construir mísseis e drones, numa altura em que a tensão entre os dois países escala.\nEm declarações à Fox News, citado pelo seu correspondente no Médio Oriente, Trump falou ainda sobre o conflito com o Irão e as relações com Israel.\n\"Temos a oportunidade de libertar Cuba. Eles têm drones, têm mísseis. E estão a construir mísseis e drones. Têm-nos por todo o país\", afirmou, considerando que os Estados Unidos \"nunca deveriam estar nesta posição\".\nTrump recusou ainda detalhar como os EUA planeariam uma possível operação militar contra Cuba, ou quando tal poderá acontecer.\nAs declarações surgem numa altura em que os Estados Unidos estão a reforçar unidades junto a Cuba para uma eventual operação militar.\nNos últimos dias foram deslocadas mais de duas dezenas de aeronaves, incluindo aviões de reabastecimento em voo, aparelhos de busca e salvamento e helicópteros de operações especiais.\nUm navio de guerra norte-americano USS Hershel Williams, equipado para operações com helicópteros, foi avistado junto à costa oriental de Cuba, a apenas 12 quilómetros da costa cubana e junto à base naval de Guantánamo.\nTensão Cuba-EUA\nEUA reforçam forças junto a Cuba com unidade especial que participou na captura de Maduro\nOs Night Stalkers, que participaram na operação de(...)\n- Noticiário das 0h\n- 28 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "RTVC",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "El tiempo en Canarias: fotos y vídeos de diciembre 2026",
+   "enlace": "https://rtvc.es/el-tiempo-canarias-fotos-videos-diciembre-2026/",
+   "publicada": "2026-12-27T18:00+00:00",
+   "vista": "2026-12-28T00:55+00:00",
+   "resumen": "",
+   "texto": "Así se ve el tiempo en Canarias a través de los ojos de nuestra audiencia. El departamento de Meteorología de Televisión Canaria emite cada día las mejores imágenes que recibe por WhatsApp y correo electrónico. En esta galería recopilamos las mejores fotos y vídeos de diciembre en las islas. Podremos tener lluvia, nieve, calima, oleaje, amaneceres y mucho más.\nFotos y vídeos del tiempo en Canarias en diciembre\n27 diciembre\n26 diciembre\n25 diciembre\n22 diciembre\n20 diciembre\n19 diciembre\n18 diciembre\n17 diciembre\n16 diciembre\n15 diciembre\n13 diciembre\n12 de diciembre\n11 de diciembre\n10 de diciembre\n9 de diciembre\n8 de diciembre\n7 de diciembre\n4 de diciembre\n3 de diciembre\n2 de diciembre\n1 de diciembre\nCómo enviar tus fotos y vídeos a El Tiempo\nSi quieres participar en nuestra sección de Televisión Canaria de El Tiempo puedes enviar tus fotos y vídeos:\n- Tenemos habilitado un whatsapp para recibirlas en el 637 344 344\n- También se pueden enviar por correo electrónico a grupometeo@tvcanaria.tv\nConsejos para tus imágenes\n- Graba y fotografía en horizontal.\n- Indica la isla, el municipio y la fecha.\n- Añade tu nombre para poder citarte.\n- No te pongas en riesgo para conseguir una imagen.\nRecuerda que al enviar tus fotos y vídeos, estás dando el consentimiento para el uso de las mismas en los espacios del tiempo y canales digitales de RTVC.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "RTVC",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "El Cajasiete Gran Canaria obtiene la victoria ante Insolac Caja 87",
+   "enlace": "https://rtvc.es/caja-87-vs-cajasiete-gran-canaria-j13-primera-feb-26-27/",
+   "publicada": "2026-12-27T15:47+00:00",
+   "vista": "2026-12-28T00:55+00:00",
+   "resumen": "",
+   "texto": "Los amarillos visitaron al conjunto sevillano con el objetivo de sumar su séptima victoria consecutiva en Primera FEB y mantener el pulso por el liderato\nBruno Savignani repetía quinteto inicial una semana más, dándole la oportunidad de partida a Gudmundsson, Townes, Rodríguez, Pelos y Guerra. Los amarillos buscaban en un escenario ilustre como San Pablo cerrar el año 2026 con un nuevo triunfo que les permitiera seguir en la parte alta de la clasificación. Como rival, un Insolac Caja 87 especialmente sólido como local que tenía como objetivo vencer para seguir en el pelotón de equipos que luchan por los puestos de Playoff de ascenso.\nSe enfrentaban dos estilos en la pista sevillana, encontrándose el equipo más anotador y uno de los menos prolíficos en ataque. Los compases iniciales parecían indicar que estábamos ante una mañana de ritmo lento y bajo tanteo, algo que favorecía los intereses de los andaluces. La salida de los claretianos, pese a no tener acierto en el tiro, fue sólida gracias a un gran trabajo defensivo. Tanto fue así, que Insolac Caja 87 tuvo que esperar casi cuatro minutos para sumar su primera canasta. Los de Savignani mandaban en el marcador (4-10, minuto 5) merced a un tono físico ante el que los cajistas no tenían respuesta. La ventaja visitante llegó a ser de hasta nueve puntos, pero un parcial de 5-0 con canastas de Latorre y Soumbey-Alley en el último minuto y medio del primer acto mantuvo cerca a los anfitriones (11-15).\nPrimera parte\nEl triple de Soumbey-Alley había sido el primero de toda la mañana en San Pablo. La réplica la puso Rob Stumbris en el primer ataque del segundo parcial, clavando un lanzamiento desde más allá de 6,75 que buscaba abrir el tarro de las esencias ofensivas de un Cajasiete Gran Canaria lejos de sus habituales guarismos. Sin embargo, el acierto del letón no precedió a un deseado torrente ofensivo y el choque siguió moviéndose en tanteos bajos. Los amarillos mantenían su ventaja (14-20, minuto 14) en un partido en el que cada punto se celebraba ansiosamente. En un duelo de goteo lento, la irrupción de Sergio Cecilia infundió de ánimo a los cajistas.\nEl sevillano anotó ocho puntos consecutivos en un lapso de casi cinco minutos (22-20, minuto 19) para poner por delante a los suyos. Un buen ‘2+1’ de Fischer, y dos tiros libres de Christian Díaz, permitieron a los insulares cerrar la primera parte con una mínima ventaja en el luminoso (24-25).\nSistema ofensivo\nEl paso por vestuarios activó el sistema ofensivo de los amarillos. En apenas dos minutos y medio de tercer acto, los de Savignani fueron capaces de convertir 12 puntos con triples de Rodríguez y Pelos, y canastas fáciles tras buenas defensas. Juani Díez tenía que parar el choque (29-37, minuto 22) ante la seria amenaza claretiana de romper el choque. Los amarillos lograron consolidar la renta obtenida en el arranque de cuarto, y Joe Cremo se erigió en protagonista con cuatro puntos consecutivos y una asistencia para canasta de Fischer (35-47, minuto 27) que colocaba doce arriba a los amarillos. El Cajasiete Gran Canaria mantuvo el alto nivel defensivo para seguir maniatando la labor ofensiva de los hispalenses, que trataban de hallar la manera de evitar el despegue definitivo de los grancanarios. A falta de diez minutos, eso sí, la misión local se antojaba complicada ante un40-57).\nTras un 16-32 en el tercer cuarto, el Cajasiete Gran Canaria afrontaba los últimos diez minutos de juego del año 2026 en una posición perfecta para encadenar el séptimo triunfo consecutivo en liga. La ventaja amarilla llegó hasta la veintena de puntos tras un lejanísimo triple de Rob Stumbris. Buscaban los pupilos de Díez aferrarse a cualquier opción de milagrosa remontada, pero Cajasiete Gran Canaria no estaba dispuesto a dar margen a la sorpresa. Rodríguez se exhibía con un pase de fantasía para la canasta de Pelos (43-62, minuto 32) y el banquillo local paraba el encuentro en busca de una última respuesta.\nRestaban ocho minutos de partido, pero el desenlace estaba cantado. Los de Bruno Savignani no miraron atrás y completaron una sólida mañana en Sevilla, con una sobresaliente segunda mitad, para lograr una nueva victoria liguera y mantener el pulso por el primer puesto. El próximo domingo 3, en el Gran Canaria Arena, duelo ante el líder Iberolea Palencia.\nPrevia al encuentro\nEl Cajasiete Gran Canaria visitó este domingo, 27 de diciembre, al Insolac Caja 87 en el Palacio de los Deportes de San Pablo, en Sevilla, a partir de las 11:30 horas (hora canaria), en el encuentro correspondiente a la decimotercera jornada de la Primera FEB. Los de Bruno Savignani ocupaban la segunda posición de la clasificación, con un balance de diez victorias y dos derrotas, a un triunfo del líder, el Iberolea Palencia.\nPor su parte, el conjunto sevillano afrontó la cita desde la undécima posición, con cinco victorias y siete derrotas. Los andaluces buscaron reencontrarse con el triunfo ante su afición para acercarse a los puestos de promoción de ascenso, mientras que los amarillos trataron de consolidarse en la zona alta antes de recibir al líder en la primera jornada de 2027.\nCómo llegan ambos equipos\nEl conjunto grancanario encadenó seis victorias consecutivas en la competición liguera. En la última jornada, los amarillos se impusieron con contundencia al Grupo Alega Cantabria (100-82), con una destacada actuación de Joaquín Rodríguez. Un triunfo que se sumó a los conseguidos frente al Fibwi Mallorca Bàsquet Palma (88-69) y al Caja Rural CB Zamora (91-104). Entre estos compromisos, los insulares se despidieron de la Copa España tras caer ante el Palmer Basket Mallorca Palma (91-78) en los cuartos de final.\nEl equipo dirigido por Juani Díez afronta el encuentro tras encadenar dos derrotas consecutivas. Los sevillanos cayeron en su último compromiso ante el Alimerka Oviedo Baloncesto (99-71), después de perder en casa frente al HLA Alicante (58-64). Su última victoria se remonta al pasado 6 de diciembre, cuando superaron a domicilio al Inveready Askatuak Gipuzkoa (68-87). El conjunto andaluz intentará aprovechar el factor cancha para romper su dinámica negativa y despedir el año con un triunfo.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "La estafa a una viuda valenciana que compró una casa en Indonesia por amor",
+   "enlace": "https://www.canarias7.es/sociedad/estafa-viuda-valenciana-compro-casa-indonesia-amor-20261228005921-ntrc.html",
+   "publicada": "2026-12-27T23:00+00:00",
+   "vista": "2026-12-28T00:55+00:00",
+   "resumen": "La mujer denuncia al tripulante de un crucero que la engatusó para sacarle unos 70.000 euros tras descubrir que seguía viviendo con su esposa",
+   "texto": "La estafa a una viuda valenciana que compró una casa en Indonesia por amor\nLa mujer denuncia al tripulante de un crucero que la engatusó para sacarle unos 70.000 euros tras descubrir que seguía viviendo con su esposa\nHay locuras que solo se cometen por amor y engaños capaces de convertir la ilusión de una mujer viuda que creía haber encontrado de nuevo ... la felicidad en una auténtica pesadilla. Esto es lo que le ha ocurrido a Esperanza –nombre ficticio para preservar su anonimato–, una valenciana de 60 años que compró una casa en las paradisíacas playas de la isla de Java, a 12.000 kilómetros de distancia de su Valencia natal, para hacer realidad su romance de película con un tripulante indonesio que conoció en un crucero alrededor del mundo.\nCuando la mujer viajó allí para empezar su nueva vida junto a su supuesto novio –hasta un anillo de compromiso le había regalado– descubrió que su enamorado estaba casado, seguía conviviendo con su esposa e hijos y el dinero que le había transferido lo había invertido en una casa en ruinas junto a su vivienda familiar, donde iba a montar un negocio de hostelería.\nTras dos meses en el país indonesio sufriendo supuestos malos tratos físicos y psicológicos, sin ni siquiera ser en esas condiciones consciente de que había sido víctima de un engaño para lucrarse a costa de su patrimonio, Esperanza regresó a España con la ayuda de la embajada de España en Yakarta.\nPese a sus reticencias iniciales a presentar denunciar y sus problemas de salud mental derivados de este engaño prolongado desde que en marzo de 2023 conoció al presunto estafador indonesio, finalmente el pasado mes de abril la valenciana interpuso la pertinente denuncia en España. Un juzgado de la Sección de Instrucción del Tribunal de Instancia de Valencia ha incoado diligencias previas por un presunto delito de estafa, según ha podido confirmar este medio.\nRomance prohibido en alta mar\nEsta historia de amor -para Esperanza así lo era- y engaño comenzó en marzo de 2023, cuando la valenciana decidió embarcarse en un crucero de la compañía MSC para dar la vuelta al mundo. Su marido había fallecido a causa de un cáncer derivado de una enfermedad profesional por la que recibió una indemnización de 200.000 euros. Sin hijos y arrastrada por una profunda sensación de soledad, la mujer quiso descubrir mundo. A bordo conoció a un encargado de cocina, de nacionalidad indonesia, con quien inició una relación sentimental a espaldas de la empresa naviera que prohíbe este tipo de relaciones entre pasajeros y tripulación.\nLa normativa interna de la naviera establece que para que puedan darse este tipo de relaciones se debe tramitar un «pase familiar», que el ahora investigado por estafa nunca solicitó para no dejar rastro documental de su relación con la víctima.\nManipulación emocional\nAprovechando la vulnerabilidad afectiva de la mujer, el presunto estafador la estuvo cortejando tanto en dicho crucero como posteriormente durante cinco meses cuando el barco Magnífica tenía como base el puerto de Valencia para sus rutas por el Mediterráneo. Visitó a su supuesta amada en su domicilio y se fue ganando su confianza, incluso le regaló un anillo asegurándole que «lo había estado guardando para la mujer de su vida».\nEl presunto estafador la cortejaba en los viajes y le regaló un anillo que «había estado guardando para la mujer de su vida»\nLa ilusión de Esperanza era tal que, cuando el empleado fue destinado a otra embarcación, no dudó en contratar un nuevo crucero por Japón, Corea y China para poder reencontrarse con él. Mientras tanto, las llamadas diarias, videollamadas y mensajes de WhatsApp eran constantes, intercalados con pequeñas peticiones de dinero para gastos personales o para su familia, con la que decía que ya no convivía.\nLas transferencias de dinero\nEn mayo de 2025, cuando la pareja intentó que él viajara a España, la mujer tramitó una carta de invitación en la que tenía que acreditar sus medios económicos. Fue entonces, según la denuncia, cuando el presunto estafador supo que en la cuenta de su novia valenciana había 200.000 euros, procedentes de la indemnización por el fallecimiento de su esposo.\nLa primera transferencia que logró que le realizara, de 16.000 euros, eran supuestamente para poder él demostrar su solvencia ante el consulado de España en Yakarta y así poder obtener el visado, que le fue denegado. Posteriormente la mujer le envió otros 43.000 euros a su cuenta en Indonesia. Dicho dinero era para comprar una casa cerca de la playa en la isla de Java y montar un pequeño negocio de hostelería para empezar una vida juntos lejos de Valencia.\nLa vivienda, que no puede estar a nombre de la víctima, está en ruinas y situada junto al domicilio familiar del investigado\nAnte la imposibilidad administrativa de reunirse en España, Esperanza voló a Indonesia en octubre de 2025 con un visado de dos meses. Nada más llegar, su idílico romance se topó con la cruda realidad. La vivienda que había adquirido no estaba en el lugar prometido, sino que era una casa en ruinas situada en Cimaja, lindante y con acceso directo al domicilio familiar del denunciado. Al ser extranjera el bien inmueble no puede estar a nombre suyo y a todos los efectos legales es de su presunto estafador.\nEl ahora onvestigado, unos años más joven que la víctima, estaba casado y le decía a su esposa que la valenciana era una mujer casada que simplemente había viajado a Indonesia para hacer negocios e invertir. La actitud de él hacia ella era ya bien distinta a la que le había mostrado en los cruceros hasta ese momento.\nSecuelas psicológicas\nLa valenciana quedó aislada, encerrada en ocasiones y dependiente por completo del investigado para desplazarse. Su familia y amistades en España apenas sabían de ella e incluso temieron por su vida. Además, el hombre aprovechaba para llevarla a cajeros automáticos donde realizó numerosas extracciones de dinero. En total se calcula que entre transferencias y extracciones fraudulentas le habría causado un perjuicio económico de cerca de 70.000 euros.\nLa perjudicada, que ya ha declarado ante el juez que instruye la causa en España, asegura también haber sufrido malos tratos de la esposa del denunciado, a quien responsabiliza de todo, tratando de exculpar a su supuesto amado y aferrándose a la idea de que fue ella la que truncó su sueño de vida en común con este.\nHace justo un año, en diciembre de 2025, la valenciana regresó a su hogar en Valencia, pesando apenas 45 kilos y con graves secuelas físicas y psicológicas. De hecho intentó quitarse la vida y aún a día de hoy, cuando contacta con ella su presunto estafador pidiéndole más dinero, duda por si todavía la quiere.",
+   "texto_estado": "descargado"
+  }
+ ]
+}
