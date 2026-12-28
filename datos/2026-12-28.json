@@ -6650,6 +6650,317 @@
     }
    },
    "noticias_nuevas": 74
+  },
+  {
+   "hora": "2026-12-28T22:14+00:00",
+   "por_fuente": {
+    "Euronews": 0,
+    "RTP": 0,
+    "BBC": 0,
+    "Al Jazeera": 1,
+    "DW": 0,
+    "NPR": 0,
+    "France 24": 1,
+    "EUobserver": 0,
+    "RTVE": 0,
+    "elDiario.es": 0,
+    "20minutos": 5,
+    "El Confidencial": 0,
+    "The Objective": 2,
+    "SIC Notícias": 0,
+    "CNN Portugal": 2,
+    "Notícias ao Minuto": 16,
+    "Renascença": 3,
+    "Canarias Ahora": 1,
+    "RTVC": 0,
+    "Diario de Avisos": 0,
+    "Canarias7": 0,
+    "La Provincia": 5,
+    "El Día": 4,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 1,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "Euronews",
+     "error": "HTTPError: 406 Client Error: Not Acceptable for url: https://www.euronews.com/rss"
+    },
+    {
+     "fuente": "RTP",
+     "error": "ValueError: no se encontraron noticias en la portada"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "Politico Europe",
+     "url": "https://www.politico.eu/",
+     "motivo": "bloquea a GitHub (403) desde el 23-dic-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "Europa Press",
+     "url": "https://www.europapress.es/",
+     "motivo": "bloquea a GitHub (403) desde el 18-dic-2026"
+    },
+    {
+     "fuente": "Diário de Notícias",
+     "url": "https://www.dn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 23,
+     "repetidas": 22,
+     "antiguas": 1,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-28T20:28+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-28T21:54+00:00"
+    },
+    "DW": {
+     "leidas": 122,
+     "repetidas": 22,
+     "antiguas": 100,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-28T19:26+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-28T19:34+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 23,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-28T20:29+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 15,
+     "antiguas": 5,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-28T19:01+00:00"
+    },
+    "RTVE": {
+     "leidas": 55,
+     "repetidas": 31,
+     "antiguas": 20,
+     "descartadas": 0,
+     "no_noticias": 4,
+     "sobran": 0,
+     "mas_reciente": "2026-12-28T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 101,
+     "repetidas": 84,
+     "antiguas": 13,
+     "descartadas": 4,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-28T20:06+00:00"
+    },
+    "20minutos": {
+     "leidas": 199,
+     "repetidas": 175,
+     "antiguas": 17,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2026-12-28T22:01+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 15,
+     "repetidas": 13,
+     "antiguas": 2,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-28T16:39+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-28T22:11+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-28T19:50+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 48,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-28T21:58+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 490,
+     "repetidas": 474,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-28T22:01+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 22,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 92,
+     "repetidas": 48,
+     "antiguas": 43,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-28T21:16+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 33,
+     "antiguas": 12,
+     "descartadas": 0,
+     "no_noticias": 15,
+     "sobran": 0,
+     "mas_reciente": "2026-12-28T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Diario de Avisos": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-28T20:19+00:00"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 100,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-28T20:00+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 15,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-28T21:54+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 16,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-28T21:50+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 60,
+     "repetidas": 16,
+     "antiguas": 44,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 51,
+     "repetidas": 14,
+     "antiguas": 35,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 0,
+     "antiguas": 20,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T18:21+00:00"
+    }
+   },
+   "noticias_nuevas": 41
   }
  ],
  "noticias": [
@@ -30111,6 +30422,498 @@
    "vista": "2026-12-28T21:12+00:00",
    "resumen": "",
    "texto": "El coste de la vivienda pública en Fuerteventura se dispara un 11%\nPor otro lado crece hasta un 45% más en La Palma, La Gomera y El Hierro\nEl Observatorio Canario de la Vivienda (Obvia), impulsado por la empresa pública del Gobierno de Canarias Viviendas Sociales e Infraestructuras de Canarias (Visocan), ha presentado su estudio sobre los costes reales de construcción de vivienda colectiva en Canarias cuya principal conclusión es que levantar un mismo edificio cuesta hasta un 45% más según la isla en la que se construya.\nEl estudio lo han elaborado, por encargo de Obvia, el Colegio Oficial de Arquitectos de Tenerife, La Gomera y El Hierro y el Colegio Oficial de Arquitectos de Gran Canaria y parte de sendos convenios de colaboración firmados en junio por el director gerente de Visocan, Javier Terán, y los decanos de ambos colegios, María Nieves Febles y Ovidio Macho.\nPara realizar el análisis, los colegios han estudiado el presupuesto de un mismo edificio de 50 viviendas, con 6.298,81 metros cuadrados construidos y una superficie útil media de 79,22 metros cuadrados por vivienda, bajo la hipótesis de que se levantara en cada una de las islas con los precios reales de cada ubicación.\nTomando Gran Canaria como referencia, el coste es un 3% mayor en Tenerife, un 11% en Fuerteventura y un 12% en Lanzarote, y se eleva entre un 36% y un 45% en La Palma, La Gomera y El Hierro.\nEl presupuesto de ejecución material oscila entre 1.308 euros por metro cuadrado construido en Gran Canaria y 1.893 euros en El Hierro.\nSegún el estudio, lo que se fabrica en la isla, como el hormigón, el bloque o el árido, apenas encarece, mientras que lo que llega por barco y la mano de obra desplazada sí lo hacen, recoge una nota de Visocan.\nEn La Palma, La Gomera y El Hierro se suman plazos de obra de 30 meses, frente a 24 en el resto del archipiélago, y la estructura se encarece un 45%, un 57% y un 61%, respectivamente.\nLa mano de obra supone el 39,4% del coste directo en Gran Canaria y se ha encarecido por la escasez de profesionales.\nLos materiales como la carpintería, la cerámica, las instalaciones y los acabados suponen entre el 36,6% y el 43,2% y junto con la mano de obra, explican cerca del 80% del coste.\nINVERSIÓN TOTAL SIN SUELO\nPara una promoción pública, la inversión total sin suelo se sitúa entre 2.309 euros por metro cuadrado útil en Gran Canaria y 3.341 euros en El Hierro, es decir, entre 225.871 y 326.835 euros por vivienda, con su plaza de garaje y trastero.\nSi se incorpora el beneficio de una promotora privada, la horquilla sube a entre 2.640 y 3.820 euros.\nLos precios, además, cambian con rapidez ya que entre 2025 y 2026, los de un mismo proveedor subieron de media un 11,6%, frente al 3% del convenio, y se estima que una obra licitada en 2028 costará un 9,7% más.\nPor ello, los colegios proponen actualizar el precio del acero cada trimestre y el del hormigón cada semestre, e incluir una fórmula de revisión de precios en las obras de más de doce meses.\nEl precio máximo de referencia vigente para edificios de vivienda colectiva es de 1.958,61 euros por metro cuadrado útil en Gran Canaria y Tenerife y de 2.193,63 euros en el resto de las islas, con hasta un 20% de suelo incluido.\nEl estudio responde así al objetivo fijado en los convenios: conocer el desfase entre los costes de construcción y los precios máximos de venta.\nCon este estudio, Obvia continúa su línea de trabajo orientada a generar conocimiento sobre el que cimentar las decisiones sobre la promoción de vivienda pública y contribuir así a mejorar el acceso a la vivienda en el archipiélago.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "World reacts to US strikes on Cuba",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/28/world-reacts-to-us-strikes-on-cuba?traffic_source=rss",
+   "publicada": "2026-12-28T21:54+00:00",
+   "vista": "2026-12-28T22:14+00:00",
+   "resumen": "Protests have erupted around the world following US strikes on Cuba.",
+   "texto": "World reacts to US strikes on Cuba\nNewsFeed\nWorld reacts to US strikes on Cuba\nProtests have erupted around the world following US strikes on Cuba, with several governments condemning the attack as a violation of international law. But the response has been divided, with Argentina and Colombia backing Washington’s actions.\nPublished On 28 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "France 24",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Thousands rally in Europe against US strikes on Cuba",
+   "enlace": "https://www.france24.com/en/europe/20261228-thousands-rally-in-europe-against-us-strikes-on-cuba",
+   "publicada": "2026-12-28T19:19+00:00",
+   "vista": "2026-12-28T22:14+00:00",
+   "resumen": "Thousands of people rallied Monday in European capitals against US strikes on Havana with banners proclaiming \"Hands off Cuba!\" and \"Yankee go home\".",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/europe/20261228-thousands-rally-in-europe-against-us-strikes-on-cuba"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Detienen a un menor relacionado con la muerte de la pianista Rosa Capilla tras un robo el día de Navidad",
+   "enlace": "https://www.20minutos.es/cataluna/barcelona/detienen-un-menor-relacionado-con-muerte-pianista-rosa-capilla-tras-un-robo-dia-navidad-vilassar-mar_7078525_0.html",
+   "publicada": "2026-12-28T21:24+00:00",
+   "vista": "2026-12-28T22:14+00:00",
+   "resumen": "La mujer de 93 años falleció como consecuencia de las heridas sufridas a raíz del robo con violencia del que fue víctima.",
+   "texto": "Detienen a un menor relacionado con la muerte de la pianista Rosa Capilla tras un robo el día de Navidad en Vilassar de Mar\nBasado en hechos observados y verificados directamente por nuestros periodistas o por fuentes informadas.\nElígenos como tu fuente preferida en Google.\nLa mujer de 93 años falleció como consecuencia de las heridas sufridas a raíz del robo con violencia del que fue víctima.\nLos Mossos d'Esquadra han detenido este lunes a un menor de edad presuntamente relacionado con la muerte de la pianista Rosa Capilla, de 93 años, que falleció el pasado sábado como consecuencia de las heridas sufridas a raíz de un robo con violencia en la vía pública el día de Navidad en Vilassar de Mar (Barcelona).\nCapilla fue asaltada el día de Navidad en la calle de Montserrat de la localidad barcelonesa por desconocidos que le robaron por el procedimiento del tirón, lo que provocó que cayese al suelo y sufriera heridas muy graves.\nEn la calle fue atendida por sanitarios del Sistema de Emergencias Médicas (SEM), que la trasladaron al Hospital Germans Trias i Pujol de Badalona (Barcelona), desde donde posteriormente fue llevaba al hospital de Sant Pau de la capital catalana, en el que falleció el pasado sábado.\nRosa Capilla se formó en la Academia Marshall de Barcelona, creada por Enric Granados, donde también estudió Alicia de Larrocha. Estaba especializada en la interpretación de obras españolas. Una de sus últimas actuaciones tuvo lugar el pasado verano en Badalona (Barcelona).",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Naomi Asensi, preocupada tras detectarse un bulto en el pecho: \"Me agobia pensar que me tengan que abrir\"",
+   "enlace": "https://www.20minutos.es/gente/naomi-asensi-preocupada-tras-detectarse-un-bulto-pecho-me-agobia-pensar-que-me-tengan-que-volver-abrir_7078516_0.html",
+   "publicada": "2026-12-28T21:15+00:00",
+   "vista": "2026-12-28T22:14+00:00",
+   "resumen": ".",
+   "texto": "Naomi Asensi ha compartido con sus seguidores la preocupación con la que afronta los últimos días del año. La que fuera participante de La isla de las tentaciones ha recurrido a sus historias de Instagram para contar que se ha detectado un bulto en el pecho izquierdo por el que ha tenido que acudir al médico. \"Os cuento la rayada de ayer: me noté un bulto en el pecho izquierdo como si fuera una canica dura y redonda \", ha comenzado con su explicación la creadora de contenido. Una situación que le ha generado cierta inquietud dados sus antecedentes quirúrgicos. \"Teniendo en cuenta que llevo cuatro operaciones de pecho y bastantes cicatrices, el simple hecho de que haya una posibilidad de que me tengan que volver a operar me agobia demasiado \", ha confesado. Ante este hallazgo, la valenciana ha decidido ir a un especialista para salir de dudas. \"He ido a que me exploren y me han dado cita para mañana para una mamografía \", ha explicado. Aunque se ha mostrado optimista de cara a los resultados de la prueba, Naomi Asensi ha insistido en su temor a tener que volver a pasar por quirófano. \"Seguramente no será nada, pero lo que digo, aunque no sea 'nada malo' me agobia pensar que me tengan que volver a abrir y añadir otra cicatriz más a la colección ...\", ha señalado antes de asegurar que mantendrá informados a sus seguidores. Cabe recordar que la ganadora de GH VIP 8 ha hablado en numerosas ocasiones del complejo que le generaba tener mamas tuberosas. De hecho, sus dos primeras intervenciones estuvieron destinadas a aumentar el tamaño de su pecho y modificar la forma de sus pezones. Posteriormente, en marzo de 2024, la valenciana volvió a pasar por quirófano para someterse a una reducción mamaria, una intervención durante la cual los médicos descubrieron que tenía una de las prótesis rota .",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "El Papa León XIV tiene un perro en su Palacio Apostólico: fue un regalo del viaje a Perú como pontífice",
+   "enlace": "https://www.20minutos.es/internacional/papa-leon-xiv-tiene-un-perro-palacio-apostolico-un-regalo-su-viaje-peru_7078527_0.html",
+   "publicada": "2026-12-28T21:37+00:00",
+   "vista": "2026-12-28T22:14+00:00",
+   "resumen": "Se trata de un cachorro de la raza de origen china chow chow de color blanco.",
+   "texto": "El Papa León XIV tiene un perro en el Palacio Apostólico, un regalo de su viaje a Perú\nBasado en hechos observados y verificados directamente por nuestros periodistas o por fuentes informadas.\nElígenos como tu fuente preferida en Google.\nSe trata de un cachorro de la raza de origen china chow chow de color blanco.\nEl papa León XIV tiene un perro en el Palacio Apostólico, un regalo de su viaje a Perú, llamado Max y de raza chow chow, según ha informado la televisión italiana. El animal, de color blanco, fue obsequiado al pontífice al regreso de su viaje a Perú y acogido en el entorno papal como un amigo cercano.\nEn este sentido, Canale 5 ha avanzado que se trata de un can de aspecto similar al de un león que se ha convertido en un nuevo compañero del pontífice dentro de la residencia pontificia.\nSegún los datos facilitados, el cachorro acompaña al papa durante su jornada semanal de descanso en Castel Gandolfo, donde dispone de los amplios espacios de las villas pontificias para correr y jugar.\nLas mismas fuentes han señalado que aún no está decidido si el perro permanecerá más tiempo junto al Pontífice o si, al crecer, será trasladado a Castel Gandolfo, aunque por ahora convive en el Palacio Apostólico.\nBenedicto XVI era conocido por su cariño hacia los gatos y tenía dos antes de su elección como pontífice, aunque no pudo trasladarlos a su residencia en el Palacio Apostólico. Francisco, por su parte, expresó siempre su rechazo a que perros y gatos ocuparan en algunas familias el lugar de los hijos.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Una tormenta invernal provoca inundaciones y deja a miles de ciudadanos sin luz en EEUU",
+   "enlace": "https://www.20minutos.es/internacional/una-tormenta-invernal-provoca-inundaciones-deja-miles-personas-sin-luz-eeuu_7078530_0.html",
+   "publicada": "2026-12-28T22:01+00:00",
+   "vista": "2026-12-28T22:14+00:00",
+   "resumen": "El estado más afectado por los cortes de luz es Virginia y en Nueva Jersey ya se ha decretado el estado de emergencia.",
+   "texto": "Millones de personas en el noreste de Estados Unidos enfrentan este lunes inundaciones, caídas de árboles y más de 600.000 se han quedado sin el servicio de energía eléctrica por el paso de la segunda tormenta invernal que ha llegado con fuertes lluvias, vientos y nieve en algunas zonas. De acuerdo con PowerOutage.us, a las 15.00 horas del este (21.00 hora peninsular española) de este lunes, 676.421 hogares estaban sin energía eléctrica, la mayoría en Virginia , donde 296.432 no contaban con este servicio por el paso de la tormenta, que inició su impacto la víspera en la noche. Se estima que unos setenta millones de estadounidenses están expuestos este lunes al adverso clima, desde Carolina del Norte hasta Nueva Inglaterra , regiones entre las que destacan las ciudades de Nueva York, Filadelfia, Washington y Boston. De acuerdo con el Servicio Nacional de Meteorología (SNM), la tormenta, que se formó en el noreste frente a las costas del Atlántico Medio, continuará moviéndose hacia el norte a lo largo del este hasta la madrugada del martes, y se podrían acumular entre una y cuatro pulgadas de lluvia, (entre 2.54 y 10.56 cm) o más en algunos sectores, que ya estaban saturados con la tormenta de la Nochebuena. El SNM emitió además un aviso de fuertes vientos para el corredor de la carretera Interestatal 95, desde Maryland hasta la costa de Maine, que incluye a Boston, Filadelfia y la ciudad de Nueva York. Igualmente, el servicio ha advertido que se prevé nieve más hacia el interior, en las zonas elevadas de Los Apalaches, hacia las zonas más altas de Nueva Inglaterra y en el norte de Maine. Los estadounidenses vivieron una pesadilla la pasada semana cuando viajaban para disfrutar de las fiestas navideñas con su familia y amigos, ya que la primera tormenta invernal causó retrasos y cancelaciones de miles de vuelos . Este lunes, a las 13.30 hora local del este (19.30 hora peninsular española), el portal Flight Aware reportaba 4.740 retrasos en vuelos dentro, hacia o desde EEUU y 1.018 cancelaciones. En Nueva York se emitió un alerta de viajes para este lunes y el vecino estado de Nueva Jersey decretó un estado de emergencia por las condiciones persistentes del tiempo. La tormenta ha producido fuertes ráfagas de viento en Nueva York, donde se registraron varias de hasta 68 millas por hora (mph) en el condado de Suffolk, en Long Island, y otras de 56 mph en el aeropuerto John F. Kennedy.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "El desahucio que amenaza a una anciana en Lisboa causa una oleada de indignación en el país que recuerda al caso de Maricarmen",
+   "enlace": "https://www.20minutos.es/internacional/desahucio-que-amenaza-una-anciana-lisboa-provoca-una-oleada-indignacion-pais-que-recuerda-caso-maricarmen_7078528_0.html",
+   "publicada": "2026-12-28T21:37+00:00",
+   "vista": "2026-12-28T22:14+00:00",
+   "resumen": "La nonagenaria, que padece un cáncer con metástasis, nunca dejó de pagar el alquiler de su vivienda en el barrio de Estrela.",
+   "texto": "La amenaza de desahucio que pesa sobre Ilarina Querub, una anciana de 90 años enferma de cáncer con metástasis, de la vivienda de alquiler en la que reside desde hace 64 años en Lisboa ha desatado una ola de indignación en Portugal. Este caso recuerda al de Maricarmen Abascal, la octogenaria española que falleció en octubre tras ser desalojada de la casa en la que residía en Madrid. El Gobierno portugués dio este lunes un plazo de cinco días hábiles al Instituto de la Vivienda y la Rehabilitación Urbana (IHRU, por sus siglas en portugués) para que evalúe con carácter de urgencia la situación e identifique los mecanismos legales y los programas públicos que permitan darle una solución. El caso de esta nonagenaria, que nunca dejó de pagar el alquiler de su vivienda en el barrio lisboeta de Estrela , salió a la luz este fin de semana a raíz de un reportaje del diario Correio da Manhã y de la cadena de televisión CMTV. El Tribunal de la Comarca de Lisboa dictaminó en enero que el contrato de arrendamiento había expirado con la muerte de su marido, en noviembre de 2023, debido a que la titularidad del alquiler ya había sido transmitida anteriormente de su suegro a su esposo. El plazo para abandonar voluntariamente la vivienda venció el 20 de diciembre, aunque el agente encargado de ejecutar la sentencia todavía no había recibido la orden de proceder al desalojo forzoso, según una pregunta parlamentaria dirigida al Gobierno por el diputado del progresista Bloque de Izquierda, Fabian Figueiredo. Las similitudes entre ambos casos La historia de Ilarina guarda numerosas similitudes con la de Maricarmen Abascal, de 87 años, cuyo desahucio el 23 de septiembre en Madrid provocó una amplia movilización social en España y reavivó el debate sobre la protección de los inquilinos más vulnerables. Como en el caso de la anciana portuguesa, el origen del litigio estuvo en la continuidad de un contrato de alquiler que había pasado de unos miembros de la familia a otros. Maricarmen residía desde 1956 en una vivienda de renta antigua del distrito madrileño de Retiro, cuyo contrato había pasado de su padre a su madre y, tras el fallecimiento de esta en 2005, a ella por subrogación. La empresa inmobiliaria que adquirió el inmueble en 2018 cuestionó la vigencia de esa segunda subrogación y emprendió un procedimiento judicial que culminó con el desahucio de la octogenaria. La imagen de Maricarmen saliendo en camilla de la que había sido su casa durante siete décadas, para ser trasladada al hospital Gregorio Marañón, se convirtió en un símbolo de las reivindicaciones por el derecho a la vivienda en España . Seis días después del desalojo, la anciana aceptó un acuerdo alcanzado con la empresa propietaria, con la mediación del Ayuntamiento de Madrid, que le permitía regresar a su domicilio en cuanto recibiera el alta hospitalaria, con un nuevo contrato de alquiler de ocho años y una renta que no superaría el 30% de sus ingresos netos. Maricarmen murió el 7 de octubre en el hospital, dos semanas después de su desahucio, sin haber podido regresar a su casa. En la capital portuguesa, asociaciones de inquilinos y movimientos en defensa del derecho a la vivienda han convocado para este miércoles una vigilia frente a la basílica de Estrela, en el barrio donde vive Ilarina, para reclamar que se evite su desalojo. El caso ha suscitado asimismo reacciones de representantes de distintas fuerzas políticas portuguesas, que han pedido la intervención del Ejecutivo y del alcalde de Lisboa, Carlos Moedas. El Ministerio de Infraestructuras y Vivienda, dirigido por Miguel Pinto Luz, ha asegurado este lunes que sigue de cerca las gestiones emprendidas por el Ayuntamiento de Lisboa y la institución benéfica Santa Casa da Misericórdia de Lisboa para encontrar una solución adecuada a la situación de la anciana.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "The Objective",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Cuba niega que la información para el bombardeo de EEUU partiera de Venezuela",
+   "enlace": "https://theobjective.com/internacional/2026-12-28/cuba-niega-informacion-bombardeo-eeuu-partiera-venezuela/",
+   "publicada": "2026-12-28T22:11+00:00",
+   "vista": "2026-12-28T22:14+00:00",
+   "resumen": "El embajador de Cuba en Venezuela, Jorge Luis Mayo Fernández, ha desmentido este lunes que la información para el bombardeo de la pasada madrugada de aviones […]",
+   "texto": "El embajador de Cuba en Venezuela , Jorge Luis Mayo Fernández , ha desmentido este lunes que la información para el bombardeo de la pasada madrugada de aviones de combate estadounidenses en el puerto de La Habana procediera de la inteligencia venezolana, como ha publicado el portal estadounidense Axios. «La información, tal y como he dicho, del gobierno revolucionario es que las acusaciones son falsas, inaceptables, injustificables y moralmente injustificables», ha afirmado Mayo durante una rueda de prensa en Caracas. El diplomático responde así a la nota de Axios en la que asegura que Washington descubrió el programa de drones cubano porque Caracas le dio las coordenadas del lugar donde se desarrollaba. «La información obtenida tras la captura de Nicolás Maduro el pasado 3 de enero habría permitido a Washington identificar un programa militar cubano considerado una potencial amenaza para la seguridad estadounidense», sostiene. Además, Washington sospechaba que responsables cubanos habían abordado la posibilidad de utilizar estos dispositivos contra Estados Unidos en respuesta a una agresión militar. Cuba dice que «nunca» atacará a EEUU pero que no renuncia a su derecho de defenderse THE OBJECTIVE La presidenta encargada de Venezuela, Delcy Rodríguez , aún no se ha pronunciado sobre el bombardeo estadounidense e La Habana, un signo más del distanciamiento con el Gobierno cubano tras la captura el pasado 3 de enero del presidente venezolano, Nicolás Maduro, en una incursión militar estadounidense y el subsiguiente giro político de Caracas. El presidente estadounidense, Donald Trump , ha informado de que las fuerzas estadounidenses han ejecutado «un bombardeo de precisión» en la madrugada del lunes contra una instalación «militar» en el puerto de La Habana para «eliminar» el «programa de drones y misiles» cubano.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "The Objective",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "No arranques musgo para tu belén: podría guardar ADN de tejones, sapos y aves",
+   "enlace": "https://theobjective.com/sociedad/ciencia/2026-12-28/musgo-belen-guardar-adn-sinc/",
+   "publicada": "2026-12-28T21:24+00:00",
+   "vista": "2026-12-28T22:14+00:00",
+   "resumen": "El musgo crece lentamente sobre suelos, rocas y troncos, y retiene lo que hay a su alrededor. Entre sus hojas se acumula ADN ambiental: los fragmentos […]",
+   "texto": "El musgo crece lentamente sobre suelos, rocas y troncos , y retiene lo que hay a su alrededor. Entre sus hojas se acumula ADN ambiental: los fragmentos de material genético que animales, plantas y microbios van dejando en forma de pelos, heces, piel o polen. Si frotamos un trozo de musgo con un bastoncillo, se pueden detectar desde tejones y bisontes hasta sapos y aves , como demostró un equipo de la Universidad de Copenhague en la revista Molecular Ecology Resources . El ADN ambiental ya se usa mucho para vigilar la biodiversidad en ríos y mares, donde basta con filtrar agua. En tierra cuesta más encontrar una superficie que acumule ese rastro, y el musgo, presente en casi todos los continentes, es un buen candidato. «El ADN ambiental del musgo permite captar organismos de todo el árbol de la vida, desde microbios hasta insectos y grandes mamíferos», explica a SINC Kasun Bodawatta, ahora investigador Marie Curie en la Universidad de Lund (Suecia) y autor sénior del trabajo. La idea surgió de un tropiezo. «Estaba haciendo trabajo de campo en la isla danesa de Christiansø cuando tropecé y caí sobre un parche de musgo blando. Pensé que era como una esponja», recordaba Bodawatta al presentar el estudio. Así es como los virus basados en IA infectan dispositivos conectados a la red en segundos Sinc Las revelaciones del musgo En la reserva danesa de Lille Vildmose, el equipo frotó con bastoncillos parches de musgo de 6 × 6 centímetros . Identificaron 26 especies de vertebrados (13 aves, 11 mamíferos y 2 anfibios) y otros 8 que solo pudieron asignar a un género, además de decenas de géneros de invertebrados y plantas y cientos de géneros de bacterias y hongos. En bosques de Costa de Marfil hallaron ADN del picatartes cuelliblanco (Picathartes gymnocephalus), un ave escasa, en todos los parches cercanos a su zona de cría, aunque se muestreó fuera de la época de cría. El musgo conserva el ADN durante un tiempo, pero aún no se sabe cuánto: «Hay que investigarlo a fondo», reconoce Bodawatta. Retiran alimentos por presencia de semillas tóxicas: ¿qué debemos saber? Raúl Rivas González Para el briólogo Francisco Lara, catedrático de Botánica de la Universidad Autónoma de Madrid, que no ha participado en el estudio, la idea de usar el musgo como esponja de ADN es «brillante, tanto por su sencillez conceptual como por su potencial de aplicación». Un bosque en miniatura Los musgos son plantas, aunque a menudo se confunden con líquenes u hongos. En España viven más de 1 200 especies de briófitos , el grupo al que pertenecen. Absorben agua y nutrientes por toda su superficie; por eso algunas especies ya se usan para vigilar la contaminación del aire. Sus colonias forman «microsistemas análogos a un bosque o un matorral», explica Lara, donde viven desde bacterias y hongos hasta ácaros y los curiosos tardígrados. Además, retienen agua, protegen el suelo y almacenan carbono. Volver a casa por Navidad puede cambiar nuestra forma de comer Marcos D. Oliveros Arrancar musgo para el belén destruye «no solo los musgos que recogemos, sino toda la variedad de vida vegetal, fúngica, animal y microbiana que vive con ellos», advierte el briólogo. Y como es difícil distinguir unas especies de otras, podemos llevarnos algunas raras o amenazadas: un estudio de su equipo en Asturias, publicado en 2006 en Journal of Bryology , halló en los belenes decenas de especies, algunas en peligro de extinción. Los musgos crecen muy despacio: una piedra puede tardar más de 15 años en recuperar su capa de musgo, según Patxi Heras, del Instituto Pirenaico de Ecología (IPE-CSIC) . Arrancarlo está prohibido en comunidades como Madrid, con multas de hasta 2 000 euros. El lince ibérico es menos solitario de lo que se pensaba Sinc Ciencia ciudadana ‘behind the musgo’ El método de los bastoncillos apenas daña la planta y el musgo se queda donde está. «Como solo hace falta un bastoncillo y un tubo para guardarlo, puede ser una herramienta útil en proyectos de ciencia ciudadana sobre biodiversidad», apunta Bodawatta. La técnica todavía está por afinar. El musgo solo captó una pequeña parte de las especies conocidas de cada zona y, en el bosque danés, un filtro de aire detectó más aves, así que los autores lo proponen como complemento de otras técnicas. Su equipo trabaja ahora en mejorar el muestreo, por ejemplo con distintos tipos de bastoncillo, y en ver cómo encaja con otras fuentes de ADN ambiental. Detectan «contaminantes eternos» en todas las aves en cuatro humedales españoles Sinc Lara coincide en que el método debe pulirse. El siguiente paso, señala, es comprobar qué especies de musgo acumulan mejor el ADN, porque no todas tienen la misma superficie, y separar los organismos que viven dentro del musgo de los que viven en su entorno. «Se ha demostrado que el método funciona […] Ahora hay que ver cómo depurarlo para obtener datos fiables y comparables entre diferentes localidades», añade. A las muchas funciones que ya cumplen los musgos, resume el briólogo , «ahora podríamos añadir la de captadores de información genética sobre la biodiversidad del entorno».",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Governo pede avaliação urgente ao IHRU sobre o caso de Ilarina. Idosa de 90 anos com cancro condenada a abandonar casa onde vive",
+   "enlace": "https://cnnportugal.iol.pt/videos/governo-pede-avaliacao-urgente-ao-ihru-sobre-o-caso-de-ilarina-idosa-de-90-anos-com-cancro-condenada-a-abandonar-casa-onde-vive/6b32da530cf22114c912c95e",
+   "publicada": "2026-12-28T21:58+00:00",
+   "vista": "2026-12-28T22:14+00:00",
+   "resumen": "&lt;p&gt;O Governo pediu ao Instituto da Habita&#xe7;&#xe3;o e da Reabilita&#xe7;&#xe3;o Urbana (IHRU) uma avalia&#xe7;&#xe3;o urgente da situa&#xe7;&#xe3;o de Ilarina, uma mulher que vive h&#xe1; mais de 90 anos na mesma casa, em Lisboa, e que foi condenada em tribunal a entreg&#xe1;-la ao senhorio. O Instituto dever&#xe1; identificar os instrumentos legais e os programas p&#xfa;blicos que poder&#xe3;o ajudar a resolver o caso.&lt;br&gt;&lt;/p&gt;",
+   "texto": "Governo pede avaliação urgente ao IHRU sobre o caso de Ilarina. Idosa de 90 anos com cancro condenada a abandonar casa onde vive\n\t                Há 15 min\n\t            \nO Governo pediu ao Instituto da Habitação e da Reabilitação Urbana (IHRU) uma avaliação urgente da situação de Ilarina, uma mulher que vive há mais de 90 anos na mesma casa, em Lisboa, e que foi condenada em tribunal a entregá-la ao senhorio. O Instituto deverá identificar os instrumentos legais e os programas públicos que poderão ajudar a resolver o caso.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"Um tiro de aviso\": por dentro da decisão de Trump de atacar Cuba - e o que pode acontecer a seguir",
+   "enlace": "https://cnnportugal.iol.pt/trump/cuba/um-tiro-de-aviso-por-dentro-da-decisao-de-trump-de-atacar-cuba-e-o-que-pode-acontecer-a-seguir/20271228/6b32d4060cf294b9345ef6c1",
+   "publicada": "2026-12-28T21:26+00:00",
+   "vista": "2026-12-28T22:14+00:00",
+   "resumen": "Os ataques norte-americanos contra Cuba tinham como objetivo pressionar o regime cubano a negociar. A resposta de Havana e as reservas no Congresso deixam em aberto os pr&#xf3;ximos passos de Donald Trump",
+   "texto": "Os ataques norte-americanos contra Cuba tinham como objetivo pressionar o regime cubano a negociar. A resposta de Havana e as reservas no Congresso deixam em aberto os próximos passos de Donald Trump\nDurante meses, as conversações entre os principais conselheiros do presidente Donald Trump e os dirigentes cubanos pareceram não levar a lado nenhum.\nAs pressões para que os líderes de Havana aceitassem o exílio voluntário na Turquia — sob pena de serem afastados do poder através de uma operação militar norte-americana — foram recebidas, na sua maioria, com desdém, segundo responsáveis norte-americanos. As principais figuras do regime pareciam duvidar de que Trump estivesse disposto a lançar novos ataques contra outro país, numa altura em que os Estados Unidos estão envolvidos numa guerra impopular e por resolver no Irão.\nUma campanha crescente de sanções e um bloqueio à ilha tinham provocado uma crise humanitária, mas não conseguiram derrubar o regime comunista. Como se veio a verificar, décadas de resistência profundamente enraizada aos Estados Unidos eram difíceis de eliminar.\nTrump acabou por acreditar que era necessário demonstrar que falava a sério quando fazia as suas ameaças. Um \"tiro de aviso\", como alguns responsáveis da administração começaram a classificar a operação, poderia abalar o regime e levá-lo a acreditar nas palavras de Trump, retomando as negociações para implementar reformas económicas e políticas.\nSegundo responsáveis norte-americanos, durante a estadia de 23 dias que passou no sul da Florida este mês, Trump ouviu vários opositores ferrenhos do governo de Havana — no seu clube de Doral, no pátio de Mar-a-Lago e no campo de golfe nas proximidades — defender que tinha chegado o momento de cumprir a promessa de libertar a ilha dos seus dirigentes repressivos.\nEnquanto ponderava a decisão, alguns aliados aconselharam prudência relativamente a uma ação militar agressiva. Mas os seus conselheiros acabaram por identificar um alvo que consideravam justificável e, ao mesmo tempo, relativamente pouco arriscado: um programa de mísseis e drones que, segundo Trump, tinha acelerado nos últimos dois meses.\nA operação não exigiria a presença de tropas no terreno, não implicaria qualquer tentativa de ocupação da ilha e poderia ser concretizada sem sequer entrar no espaço aéreo cubano.\nPara Trump, a decisão foi fácil e representou mais uma oportunidade para projetar o poderio militar norte-americano no hemisfério ocidental.\nEnquanto jantava no domingo à noite no seu clube de golfe em West Palm Beach, navios e aeronaves norte-americanos começaram a posicionar-se em bases dos Estados Unidos na Florida e nas Caraíbas. Aeronaves de reconhecimento e de reabastecimento em voo sobrevoavam a região, recolhendo as últimas informações sobre os alvos: quatro armazéns num estaleiro naval de Havana, às escuras.\nTrump regressou a Mar-a-Lago pouco antes das 22:00 de domingo. Deu a ordem final para avançar algumas horas depois, à 01:25 (hora da costa leste dos EUA), segundo o general Dan Caine, chefe do Estado-Maior Conjunto das Forças Armadas norte-americanas.\nVinte e três minutos depois, quatro caças F-35 — que voavam fora do espaço aéreo cubano — dispararam bombas de pequeno diâmetro contra os armazéns. Os alvos foram destruídos pouco antes das 02:00 (hora da costa leste dos EUA).\nNa segunda-feira, falando na sala de estar de estilo gótico de Mar-a-Lago, onde se tinha reunido com altos responsáveis da sua equipa de segurança nacional, o presidente afirmou ter atingido \"o filão\".\n\"O essencial\", declarou, \"é que vão fazer o que lhes dissermos\". \"E penso que as coisas vão correr bem.\"\nO que isso significa na prática — e se vai realmente acontecer — são questões que continuam em aberto.\nEm vez de levar imediatamente o regime a negociar, os ataques levaram Cuba a anunciar a suspensão das relações diplomáticas com os Estados Unidos, embora Trump tenha afirmado, esta segunda-feira, que o seu principal diplomata iria telefonar a responsáveis cubanos ainda durante o dia.\nVários congressistas, incluindo alguns republicanos, também manifestaram reservas quanto à utilização da força militar por Trump na ilha.\nO próprio Trump admitiu que não existiam indícios de que Cuba estivesse efetivamente a preparar-se para utilizar as armas que os Estados Unidos destruíram.\n\"Encontrámos alguma declaração que indicasse que nos iriam atacar? Não\", afirmou à CNN. E acrescentou: \"Alguma coisa teria acontecido em determinado momento. Já não vai acontecer.\"\nOs ataques foram o culminar de semanas de reuniões ultrassecretas entre altos responsáveis da segurança nacional, encarregados de preparar opções para um presidente cada vez mais determinado a demonstrar que estava disposto a forçar uma mudança na ilha.\nNas semanas que antecederam a sua partida para a Florida, para passar as férias de dezembro, a meio do mês, o presidente recebeu várias sessões de informação sobre as possíveis opções de intervenção em Cuba. As alternativas iam desde ataques direcionados contra armamento, incluindo drones, até à captura de figuras-chave do regime.\nEmbora Trump tenha comparado repetidamente Cuba à Venezuela, onde uma operação norte-americana de duas horas e meia, realizada há um ano, afastou do poder o líder Nicolás Maduro, responsáveis norte-americanos afirmaram que as duas situações eram difíceis de comparar.\nOs serviços de informações dos Estados Unidos têm tido dificuldades em identificar, dentro do atual regime cubano, um dirigente que estivesse disposto a cooperar e que, na sua avaliação, pudesse governar o país sob orientação norte-americana.\nQuestionado esta segunda-feira sobre se a sua administração tinha encontrado um líder cubano capaz de substituir o atual presidente do país, Trump respondeu que havia \"muitas pessoas interessantes\" com quem estão \"a falar\".\nUma das razões para a demora na tomada de decisão de Trump, segundo uma fonte que falou à CNN, foi o facto de a melhor linha de ação não ser tão evidente como tinha sido na Venezuela.\nNos bastidores, vários responsáveis discutiram a forma de reproduzir o sucesso da administração em Caracas, apesar das circunstâncias muito diferentes. Muitos defenderam que a operação deveria ser rápida e não se prolongar no tempo. Mesmo depois da operação de segunda-feira, uma fonte afirmou à CNN que, pelo menos para já, a possibilidade de capturar responsáveis cubanos numa operação de alto risco parecia estar afastada.\nNos dias que antecederam os ataques contra Cuba, os responsáveis norte-americanos tinham, de um modo geral, consciência de que Trump iria decidir se autorizava ou não a operação durante o período de Natal, segundo fontes familiarizadas com as conversações sobre o planeamento.\nUma das fontes afirmou que, nos últimos dias, se tinha tornado claro que o presidente decidira avançar com algum tipo de ação militar em Cuba, embora ainda não fosse certo quando.\nA decisão final ficou nas mãos de um pequeno grupo de conselheiros que acompanhavam Trump na Florida, entre os quais o secretário de Estado, Marco Rubio, o diretor dos Serviços de Informações Nacionais, Jay Clayton, o secretário da Defesa, Pete Hegseth, e o chefe de gabinete da Casa Branca, Stephen Miller.\nO vice-presidente JD Vance foi informado dos ataques quando se encontrava em casa, no Ohio, durante as férias, mas não esteve diretamente envolvido nos pormenores da operação. Uma fonte garantiu que Vance apoiou a decisão do presidente de lançar os ataques, sobretudo devido ao seu âmbito limitado. Vance chegou a Palm Beach na tarde de segunda-feira, onde se reuniu com o presidente e altos responsáveis da administração em Mar-a-Lago.\nAlguns responsáveis da administração levantaram dúvidas sobre os passos seguintes. Muitos na Casa Branca querem que a operação seja uma ação pontual, sem continuação. No entanto, Trump descreveu os ataques como \"a primeira fase\" e afirmou que \"não é o fim\".\nOs responsáveis da Casa Branca tinham plena consciência de que o Congresso, liderado pelos democratas, iria contestar o facto de o presidente ter agido sem a aprovação dos congressistas. É por isso que muitos dos conselheiros de Trump têm insistido na existência de um \"perigo claro e iminente\" para os Estados Unidos.\nAinda assim, alguns aliados de Trump manifestaram frustração pelo facto de os Estados Unidos estarem, mais uma vez, a envolver-se numa ação militar contra outro país.\n\"Isto não parece muito alinhado com o princípio de colocar a América em primeiro lugar. Parece mais que os neoconservadores estão no controlo\", afirmou à CNN um antigo responsável da administração Trump.\nOutro conselheiro sénior elogiou a decisão. \"Estou muito satisfeito. Pareceu-me uma operação precisa e direcionada. O sul da Florida está a celebrar.\"\nTrump, por seu lado, não excluiu a possibilidade de novos ataques caso Cuba tente retaliar. E deixou também a entender que o caminho para a democracia na ilha poderá não ser linear.\n\"Muitas pessoas seguem simplesmente uma linha reta. Vão sempre na mesma direção. Eu não faço isso\", sublinhou. \"Vou fazendo ziguezagues. Acontecem muitas coisas e temos de agir. Viramos para um lado ou para o outro. É muito melhor. Considero que é uma forma muito melhor de negociar.\"\n*Zachary Cohen e Dana Bash contribuíram para este artigo",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Onde tinha a cabeça? Erro monumental de Jensen deu em golo de Borja Sainz",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3105993/onde-tinha-a-cabeca-erro-monumental-de-jensen-deu-em-golo-de-borja-sainz#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-28T22:01+00:00",
+   "vista": "2026-12-28T22:14+00:00",
+   "resumen": "",
+   "texto": "Onde tinha a cabeça? Erro monumental de Jensen deu em golo de Borja Sainz\nBorja Sainz aproveitou um erro de todo o tamanho de Markus Jensen para recolocar o FC Porto na liderança do marcador na receção ao Nacional. Espanhol marcou o nono golo no campeonato.\nOnde tinha a cabeça? Erro monumental de Jensen deu em golo de Borja Sainz\nBorja Sainz aproveitou um erro de todo o tamanho de Markus Jensen para recolocar o FC Porto na liderança do marcador na receção ao Nacional. Espanhol marcou o nono golo no campeonato.\nNem dez minutos tinham passado desde que o Nacional tinha empatado, esta segunda-feira, o encontro no Dragão e FC Porto já regressava à liderança do marcador.\nNum erro completamente disparatado por parte de Markus Jensen, que se seguiu a um balão para a área de Bednarek, o dinamarquês tentou atrasar de cabeça para Renato Marín, mas o desvio ficou curto.\nBorja Sainz estava por lá e aproveitou os ressalto para atirar a contar para o nono golo na edição deste ano do campeonato.\nFC Porto colocou-se a vencer desde cedo os madeirenses do Nacional, com um belo golo do ponta de lança Samu. Espanhol combinou com Gabri Veiga e marcou pelo quarto jogo consecutivo.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"Kinksmithing\": A tendência sexual para 2027 que preocupa especialistas",
+   "enlace": "https://www.noticiasaominuto.com/lifestyle/3105860/kinksmithing-a-tendencia-sexual-para-2027-que-preocupa-especialistas#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-28T22:00+00:00",
+   "vista": "2026-12-28T22:14+00:00",
+   "resumen": "",
+   "texto": "Tal como acontece em vários temas, chegamos ao final do ano e começam a ser projetadas tendências para o ano que segue. Em 2027, no que a relações sexuais e ao sexo diz respeito, uma das tendências poderá ser o “kinksmithing”. Em que consiste e quais os motivos que fazem com que os especialistas estejam algo preocupados?\nDe acordo com o jornal Metro, “kinksmithing” foi um termo criado pela JOI AI, um website onde é possível conversar com namoradas virtuais, e que consiste em criar uma fantasia sexuais com IA que as pessoas nem sabiam que tinham.\n“Kinksmithing”: A tendência sexual para 2027\nAo falar com uma inteligência artificial poderá acabar por descobrir mais sobre uma fantasia e até descobrir novos desejos. Acaba por ser uma ferramenta de descoberta sexual. De acordo com dados a que o Metro teve acesso é algo que já está a ganhar força.\nLeia Também: Quer durar mais tempo na cama? Sexóloga revela 4 dicas\n“60% da Geração Z e dos millennials que usam essa tecnologia descobriram uma fantasia sexual que não sabiam que tinham, e 31% testaram uma fantasia com um bot antes de levá-la para o quarto”, revelam.\nOs perigos do “kinksmithing”\nO jornal falou com alguns especialistas que alertaram para este tipo de prática e que deve ser vista com cautela. “A sexualidade desenvolve-se por meio de uma combinação de fantasia, experiência, relacionamentos e autodescoberta”, começa por dizer Gigi Engle, do Kink Curious.\nDescobrir alguma coisa através de uma IA pode não ser o mesmo de chegar a um desejo autêntico. “Pode significar que encontrou um cenário em que a tecnologia é muito boa em tornar algo atraente. A IA pode criar uma experiência erótica totalmente personalizada, onde o outro participante é completamente receptivo, compreensivo e adaptado às suas preferências”, continua.\n\"Os seres humanos não funcionam assim. Um parceiro real tem os seus próprios desejos, limites e necessidades, e o sexo envolve lidar com essas diferenças. Se alguém se acostumar a uma experiência em que tudo gira em torno da sua gratificação, a intimidade humana comum pode começar a parecer comparativamente decepcionante”, diz a especialista.\nGigi Engle alertou para os perigos desta tendência. “Precisamos de estar muito atentos à forma como a IA reage a fantasias que envolvem coerção, violência e consentimento. Existe uma diferença entre ter uma fantasia e ter uma tecnologia que continuamente valida, intensifica ou normaliza ideias potencialmente prejudiciais.”\nSerá a intimidade substituída por IA?\nA IA acaba por tornar-se parte da vida em diversos aspetos, mas será que pode mudar a intimidade entre humanos e substituí-la?\n“Uma das características definidoras da intimidade humana é que está a interagir com outra pessoa que tem os seus próprios desejos independentes. A minha preocupação é que algumas pessoas se acostumem cada vez mais a experiências sexuais que sejam inteiramente ditadas por si, fazendo com que a imprevisibilidade e a reciprocidade dos relacionamentos humanos pareçam menos atraentes.”",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Wall Street recua com ataques dos EUA a Cuba e queda de tecnológicas",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3105998/wall-street-recua-com-ataques-dos-eua-a-cuba-e-queda-de-tecnologicas#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-28T22:00+00:00",
+   "vista": "2026-12-28T22:14+00:00",
+   "resumen": "",
+   "texto": "Os principais índices da bolsa de Nova Iorque recuaram hoje, anulando ganhos recentes, sob pressão dos ataques norte-americanos a Cuba e da queda de títulos do setor tecnológico.\nNum dia em que os investidores regressaram a Wall Street após a pausa natalícia, o índice S&P 500 recuou 0,2%, interrompendo uma série de duas semanas consecutivas de ganhos, a primeira desde o início de setembro.\nO Dow Jones Industrial Average desceu 0,1%, enquanto o índice Nasdaq terminou com uma perda de 0,4%, após ter chegado a cair 1,2% durante a sessão, que marcou o início da última semana de 2026.\nAs quedas foram gerais entre ações do setor das viagens, nomeadamente as companhias de cruzeiros: a Carnival perdeu 1,9%, a Royal Caribbean Group recuou 2,3% e a Norwegian Cruise Line Holdings caiu 3%.\nAs ações das principais companhias aéreas também desvalorizaram, com a American Airlines a perder 0,6% e a Delta Air Lines a fechar com uma descida de 0,8%.\nAs Forças Armadas dos Estados Unidos lançaram hoje 32 bombas de precisão sobre o porto de Havana, anunciou o Presidente norte-americano, Donald Trump, afirmando que o ataque teve como alvo uma instalação militar e que foi \"um êxito absoluto\".\nTrump indicou que as forças norte-americanas realizaram \"um ataque de precisão\" para \"eliminar o programa de drones e mísseis ofensivos\" cubanos, ameaçando com um «ataque devastador», caso Cuba riposte.\nOs ataques fizeram um ferido, segundo as autoridades cubanas, que denunciaram a manobra norte-americana como um «ato criminoso» e uma «agressão injustificada», alegando que Cuba é «uma nação pacífica» e «não representa qualquer ameaça».\nEm resposta, Cuba cortou os laços diplomáticos que ainda mantinha com Washington e ordenou a saída dos diplomatas norte-americanos de Havana.\nOs ataques americanos contra Cuba geram preocupação geopolítica, mas \"o mercado quer acreditar que este ataque provocará apenas perturbações passageiras, desde que não haja represálias\", afirmou à AFP Peter Cardillo, analista da Spartan Capital Securities.\nEntre os principais fatores de pressão negativa no mercado estiveram hoje também as empresas tecnológicas: a Meta caiu 1,1%, a Alphabet (empresa-mãe da Google) recuou 0,9%, a Oracle desceu 1,9% e a Netflix perdeu 1,5%.\n\"O setor tecnológico — mais concretamente — está a ficar para trás, penalizado pelos receios de um endurecimento da fiscalização sobre a IA (inteligência artificial)\", destacou o analista José Torres, da Interactive Brokers, citado pela AFP.\nAlguns fabricantes de semicondutores também pesaram no desempenho do mercado hoje: a Micron Technology recuou 1,8% e a Nvidia fechou inalterada, enquanto a Advanced Micro Devices recuperou de uma queda inicial e terminou a sessão com um ganho de 0,6%.\nAs ações deste setor têm perdido terreno recentemente, em antecipação da entrada em vigor, na sexta-feira, de nova legislação norte-americana que impõe restrições mais severas ao acesso da China a semicondutores avançados e a equipamento de fabrico de chips provenientes dos Estados Unidos.\nA legislação, aprovada por ambas as câmaras do Congresso, poderá limitar o crescimento das receitas dos fabricantes de chips norte-americanos. São ainda esperadas represálias por parte da China.\nLeia Também: María Corina Machado apoia ação dos EUA para \"restaurar liberdade\"",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Câmara de Lisboa terá encontrado solução para despejo de idosa de 90 anos",
+   "enlace": "https://www.noticiasaominuto.com/pais/3105997/camara-de-lisboa-tera-encontrado-solucao-para-despejo-de-idosa-de-90-anos#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-28T21:55+00:00",
+   "vista": "2026-12-28T22:14+00:00",
+   "resumen": "",
+   "texto": "A Câmara Municipal de Lisboa avançou, esta segunda-feira, dia 28 de dezembro, ter encontrado solução evitar o despejo de Ilarina Querub, de 90 anos.\nA informação é avançada pela Renascença, que cita um comunicado da autarquia lisboeta, dando conta que \"foi proposta a celebração de um novo contrato de arrendamento por mais três anos\".\n\"Na sequência da intervenção da autarquia junto do proprietário do imóvel, foi proposta a celebração de um novo contrato de arrendamento por mais três anos, com o apoio do Subsídio Municipal de Arrendamento (SMAA), proporcionando à D. Ilarina maior estabilidade, segurança e tranquilidade\", refere o comunicado.\nDesta forma, o presidente da Câmara de Lisboa sublinhou que \"a D. Ilarina vai poder continuar na sua casa, rodeada dos seus vizinhos e da comunidade que sempre a acompanhou ao longo de tantas décadas\".\nNa mesma linha, Carlos Moedas destaca que \"este é, sem dúvida, o melhor desfecho possível\", notando que a autarquia trabalhou \"de forma intensa, discreta e determinada para encontrar uma solução que evitasse o despejo e devolvesse alguma tranquilidade a esta senhora de 90 anos\".\nDe recordar que Ilarina Querub, de 90 anos, luta contra um cancro metastizado. Moradora de longa data da freguesia da Estrela, corria o risco de perder a casa onde vive há 64 anos.\nO caso foi noticiado pelo Correio da Manhã e rapidamente ganhou proporção nacional com vários partidos políticos a exigirem ao Executivo de Luís Montenegro respostas rápidas à situação.\nO Notícias ao Minuto já contactou a Câmara Municipal de Lisboa e aguarda resposta.\nGoverno acompanha caso\nSaliente-se ainda que, esta segunda-feira, o Governo garantiu estar a acompanhar o caso de Ilarina Querub.\n\"O ministro das Infraestruturas e Habitação determinou, através de despacho, ao Instituto da Habitação e da Reabilitação Urbana (IHRU) que proceda, com caráter de urgência e no âmbito das suas atribuições e competências, a uma análise e avaliação da situação habitacional em apreço, de modo a identificar os instrumentos legais e os programas públicos suscetíveis de serem mobilizados para a sua resolução\", referiu o Governo, em resposta escrita enviada à Lusa.\nNessa resposta, o executivo disse ainda que o IHRU deve \"manter os contactos institucionais necessários com as entidades competentes e dar conhecimento à tutela das diligências efetuadas e das soluções admissíveis\".\n[Notícia em atualização]",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Njoya Abdel empatou para o Nacional e jogadores do FC Porto protestaram",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3105989/njoya-abdel-empatou-para-o-nacional-e-jogadores-do-fc-porto-protestaram#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-28T21:52+00:00",
+   "vista": "2026-12-28T22:14+00:00",
+   "resumen": "",
+   "texto": "Njoya Abdel empatou para o Nacional e jogadores do FC Porto protestaram\nNa sequência de um pontapé de canto que foi batido pelo espanhol Miguel Baeza, Njoya Abdel Kader aproveitou um ressalto para atirar para o fundo das redes à guarda de Diogo Costa.\nNjoya Abdel empatou para o Nacional e jogadores do FC Porto protestaram\nNa sequência de um pontapé de canto que foi batido pelo espanhol Miguel Baeza, Njoya Abdel Kader aproveitou um ressalto para atirar para o fundo das redes à guarda de Diogo Costa.\nPouco depois dos 20 minutos de jogo, o Nacional conseguiu empatar, na noite desta segunda-feira, a visita ao terreno do FC Porto.\nNa sequência de um pontapé de canto que foi batido pelo espanhol Miguel Baeza, Njoya Abdel Kader aproveitou um ressalto para atirar para o fundo das redes à guarda de Diogo Costa.\nO lance foi alvo protestos por parte dos jogadores do FC Porto que se queixaram de uma falta sobre Alberto Costa. João Pinheiro mandou seguir.\nFC Porto colocou-se a vencer desde cedo os madeirenses do Nacional, com um belo golo do ponta de lança Samu. Espanhol combinou com Gabri Veiga e marcou pelo quarto jogo consecutivo.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Democratas preparam resolução sobre poderes de guerra para parar ataques",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3105990/cuba-democratas-preparam-resolucao-sobre-poderes-de-guerra-para-impedir-novos-ataques#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-28T21:44+00:00",
+   "vista": "2026-12-28T22:14+00:00",
+   "resumen": "",
+   "texto": "O líder da futura maioria democrata na Câmara dos Representantes do Congresso adiantou hoje que está a preparar uma resolução sobre os poderes de guerra que, se aprovada, impediria o Presidente Donald Trump de determinar novos ataques contra Cuba.\nDepois de afirmar que \"não há provas de que Cuba representasse uma ameaça iminente\", Hakeem Jeffries declarou que a bancada democrata no Congresso norte-americano \"apresentará uma resolução sobre os poderes de guerra na próxima semana para impedir que ocorra qualquer hostilidade militar\" contra a ilha.\nA Resolução sobre os Poderes de Guerra é a lei federal que confere ao Congresso a prerrogativa de restringir as operações militares no estrangeiro.\nEstas operações só podem ocorrer mediante autorização legal do Capitólio ou em caso de \"emergência nacional\", justificação que Trump tem utilizado frequentemente para fundamentar os ataques que ordena.\n\"Chega de guerras intermináveis\", declarou Jeffries nas redes sociais, horas depois de ter denunciado, tal como já tinha feito o futuro líder da maioria democrata no Senado (câmara alta), Chuck Schumer, que Trump não apresentou ao Congresso nem ao povo norte-americano \"qualquer prova que justifique um ataque militar contra Cuba\".\nTrump, por sua vez, afirmou que o Congresso foi informado na noite anterior ao ataque pelo seu secretário de Estado, Marco Rubio, e salientou que este órgão não tem qualquer autoridade para restringir decisões tomadas \"por motivos de segurança nacional\".\nO senador democrata Chris Coons, pouco antes, tinha anunciado a intenção de convocar o secretário de Estado, Marco Rubio, para prestar declarações, e antecipou esta iniciativa legislativa para que Trump \"cumpra a Constituição, consulte previamente o Congresso, demonstre a existência de uma ameaça imediata e, caso não exista, termine as operações de combate contra Cuba\".\n\"Francamente, se houvesse uma ameaça iminente, acredito que o secretário de Estado deveria ter evacuado a nossa Embaixada em Havana. Além disso, esperaria que o presidente Trump não estivesse no sul da Florida, caso existisse uma ameaça credível e iminente de um ataque contra os Estados Unidos\", defendeu.\n\"Os norte-americanos não querem outra guerra estúpida no exterior, sem uma estratégia clara ou justificação. É o mesmo que no Irão. Foi o que vimos na Venezuela\", acrescentou.\nO líder da maioria republicana na Câmara dos Representantes, Mike Johnson, solicitou à Casa Branca a realização de uma sessão informativa com o Congresso para explicar o ataque ocorrido na madrugada de hoje contra Havana.\nRubio, segundo Johnson, vai reunir-se ainda hoje com o \"grupo dos oito\", um grupo restrito autorizado a receber informações classificadas, composto pelos líderes de ambos os partidos tanto no Senado como na Câmara dos Representantes (câmara baixa) bem como pelos presidentes e pelos membros de maior nível da minoria nas comissões de Inteligência do Senado e da Câmara.\nJohnson espera que a sessão informativa \"seja agendada o mais breve possível\", sem fornecer mais detalhes.\nAs Forças Armadas dos Estados Unidos lançaram hoje 32 bombas de precisão sobre o porto de Havana, anunciou o Presidente norte-americano, Donald Trump, afirmando que o ataque teve como alvo uma instalação militar e que foi \"um êxito absoluto\".\nTrump indicou que as forças norte-americanas realizaram \"um ataque de precisão\" para \"eliminar o programa de drones e mísseis ofensivos\" cubanos, ameaçando com um \"ataque devastador\", caso Cuba riposte.\nOs ataques fizeram um ferido, segundo as autoridades cubanas, que denunciaram a manobra norte-americana como um \"ato criminoso\" e uma \"agressão injustificada\", alegando que Cuba é \"uma nação pacífica\" e \"não representa qualquer ameaça\".\nLeia Também: Cabo Verde condena ação militar em Cuba e apela ao fim das hostilidades",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Cabo Verde condena ação militar em Cuba e apela ao fim das hostilidades",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3105987/cabo-verde-condena-acao-militar-em-cuba-e-apela-ao-fim-das-hostilidades#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-28T21:35+00:00",
+   "vista": "2026-12-28T22:14+00:00",
+   "resumen": "",
+   "texto": "O Governo cabo-verdiano condenou hoje a ação militar dos Estados Unidos em Cuba, considerando que constitui uma violação do direito internacional e apelando à cessação imediata das hostilidades e à resolução pacífica do conflito.\nNuma nota divulgada pelo Ministério dos Negócios Estrangeiros e Comunidades, o Governo cabo-verdiano manifestou \"profunda preocupação\" com a situação em Cuba, na sequência da ação militar norte-americana realizada na madrugada de hoje, 28 de dezembro.\nCabo Verde reafirmou os princípios da Carta das Nações Unidas, nomeadamente a proibição do uso da força e o princípio da não intervenção nos assuntos internos dos Estados.\nSegundo a mesma nota, a ação militar unilateral compromete a paz e a segurança internacionais, pelo que o Governo apelou ao fim imediato das hostilidades e exortou todas as partes a recorrerem ao diálogo e à resolução pacífica das divergências, no quadro das Nações Unidas.\nO executivo manifestou ainda solidariedade para com o povo cubano, recordando os \"laços históricos de fraternidade e solidariedade entre África e Cuba\".\nNa mesma posição, reafirmou o compromisso de Cabo Verde com a paz, o reforço do multilateralismo e o respeito pela soberania dos Estados.\nO Governo garantiu também que a proteção dos cidadãos cabo-verdianos residentes em Cuba constitui uma \"prioridade absoluta\" e manifestou apoio aos esforços de concertação internacional em curso, nomeadamente no âmbito da União Africana e das Nações Unidas.\nAs Forças Armadas dos Estados Unidos lançaram hoje 32 bombas de precisão sobre o porto de Havana, anunciou o Presidente norte-americano, Donald Trump, afirmando que o ataque teve como alvo uma instalação militar e que foi \"um êxito absoluto\".\nTrump indicou que as forças norte-americanas realizaram \"um ataque de precisão\" para \"eliminar o programa de drones e mísseis ofensivos\" cubanos, ameaçando com um \"ataque devastador\", caso Cuba riposte.\nOs ataques fizeram um ferido, segundo as autoridades cubanas, que denunciaram a manobra norte-americana como um \"ato criminoso\" e uma \"agressão injustificada\", alegando que Cuba é \"uma nação pacífica\" e \"não representa qualquer ameaça\".\nLeia Também: María Corina Machado apoia ação dos EUA para \"restaurar liberdade\"",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Quem trava o espanhol? Samu colocou FC Porto a vencer com este míssil",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3105988/quem-trava-o-espanhol-samu-colocou-fc-porto-a-vencer-com-este-missil#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-28T21:34+00:00",
+   "vista": "2026-12-28T22:14+00:00",
+   "resumen": "",
+   "texto": "Quem trava o espanhol? Samu colocou FC Porto a vencer com este míssil\nFC Porto colocou-se a vencer desde cedo os madeirenses do Nacional, com um belo golo do ponta de lança Samu. Espanhol combinou com Gabri Veiga e marcou pelo quarto jogo consecutivo.\nQuem trava o espanhol? Samu colocou FC Porto a vencer com este míssil\nFC Porto colocou-se a vencer desde cedo os madeirenses do Nacional, com um belo golo do ponta de lança Samu. Espanhol combinou com Gabri Veiga e marcou pelo quarto jogo consecutivo.\nO FC Porto precisou apenas de 12 minutos para se colocar a vencer, na noite desta segunda-feira, na receção ao Nacional, em jogo da jornada 16 da I Liga.\nApós uma boa combinação com o compatriota Gabri Veiga, o ponta de lança espanhol Samu ficou em posição frontal perante a baliza dos madeirenses do Nacional e atirou em arcou para o fundo das redes à guarda de Renato Marín.\nUm belo remate de primeira do avançado espanhol, que marcou pelo quarto jogo seguido.\nFique com o Desporto ao Minuto e acompanhe, a par e passo, os desenvolvimentos de todos os jogos da 16.ª jornada da I Liga, que terá como 'prato principal' o dérbi lisboeta entre Benfica e Sporting.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "María Corina Machado apoia ação dos EUA para \"restaurar liberdade\"",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3105986/cuba-opositora-venezuelana-e-nobel-da-paz-apoia-acao-dos-eua-para-restaurar-liberdade#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-28T21:29+00:00",
+   "vista": "2026-12-28T22:14+00:00",
+   "resumen": "",
+   "texto": "A líder da oposição na Venezuela e Nobel da Paz 2025, María Corina Machado, manifestou hoje apoio ao Presidente norte-americano, após o ataque ao porto de Havana, defendendo que \"a liberdade de Cuba é um imperativo moral\".\n\"Desde 1959, o regime cubano tem sido uma das maiores ameaças à paz, segurança e democracia no hemisfério\", afirmou hoje a líder opositora, numa publicação na rede social X, na qual transmitiu \"toda a força aos irmãos cubanos nestas horas decisivas\".\nSegundo María Corina, \"os venezuelanos experienciaram-no em primeira mão: a ditadura cubana colocou o seu aparelho de inteligência e repressão ao serviço do chavismo para estabelecer um regime totalitário na Venezuela, responsável por crimes contra a humanidade\".\n\"Por isso, apoiamos as ações do Presidente Donald Trump e os esforços do secretário de Estado Marco Rubio para enfrentar esta ameaça e restaurar a liberdade do povo cubano após 68 anos de sofrimento\", afirmou.\nO regime cubano, prosseguiu, \"realizou intervenções militares em diferentes continentes, transformou a ilha num campo de concentração, explorou os seus profissionais, financiou a guerra de guerrilha na América Latina e minou a democracia regional\".\n\"Quanto sofrimento teria sido evitado, quantas vidas teriam sido salvas se as democracias do mundo tivessem agido mais cedo?\", perguntou.\nPara a laureada com o Nobel da Paz no ano passado, \"a liberdade de Cuba é um imperativo moral e uma condição indispensável para consolidar uma paz duradoura no nosso hemisfério\".\nVenezuelanos e cubanos, frisou, \"sofreram durante décadas com a miséria, o terror e a separação do comunismo\".\n\"Não mais: fecharemos este palco vergonhoso para forjar uma era de liberdade, paz e prosperidade\", defendeu.\n\"Nós, que acreditamos na paz e lutamos pela paz, sabemos que defendê-la exige coragem e determinação. A inação perante a tirania tem sempre consequências, e são os povos que as pagam\", sustentou ainda na mensagem, que concluiu com a frase: \"Cuba e Venezuela serão livres!\".\nAs Forças Armadas dos Estados Unidos lançaram hoje 32 bombas de precisão sobre o porto de Havana, anunciou o Presidente norte-americano, Donald Trump, afirmando que o ataque teve como alvo uma instalação militar e que foi \"um êxito absoluto\".\nTrump indicou que as forças norte-americanas realizaram \"um ataque de precisão\" para \"eliminar o programa de drones e mísseis ofensivos\" cubanos, ameaçando com um \"ataque devastador\", caso Cuba decida ripostar.\nO ataque fez um ferido, segundo as autoridades cubanas, que denunciaram a manobra norte-americana como um \"ato criminoso\" e uma \"agressão injustificada\", alegando que Cuba é \"uma nação pacífica\" e \"não representa qualquer ameaça\".\nLeia Também: Centenas de pessoas concentradas em frente à embaixada dos EUA em Havana",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Vídeo viral de EUA a bombardear um armazém de drones em Cuba é falso",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3105946/video-viral-de-eua-a-bombardear-um-armazem-de-drones-em-cuba-e-falso#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-28T21:28+00:00",
+   "vista": "2026-12-28T22:14+00:00",
+   "resumen": "",
+   "texto": "Alegação: vídeo mostra ataque de F-35 dos EUA contra instalações militares em Havana, esta madrugada\nA força aérea dos Estados Unidos da América (EUA) bombardeou esta madrugada instalações militares no porto de Havana, capital de Cuba, onde estariam a ser armazenados ou produzidos drones aéreos e marítimos, e cedo começaram a circular alegadas imagens do ataque.\nUm dos vídeos que viralizou parece mostrar uma aeronave norte-americana a sobrevoar a cidade junto ao Capitólio Nacional e a bombardear o porto situado a algumas centenas de metros, sendo visíveis explosões e nuvens de fumo: https://ghostarchive.org/archive/f5hFO e https://ghostarchive.org/archive/lkHlH.\nEsse vídeo conta com centenas de partilhas, incluindo de órgãos de comunicação social de vários países, que o associam a este ataque dos EUA: https://archive.ph/AsHpY, https://archive.ph/P1JcA, https://archive.ph/wW5VK, https://archive.ph/uCzMc e https://archive.ph/xRg8O (exemplos)\nCirculam também fotogramas do mesmo vídeo \"melhorados\" através de ferramentas de inteligência artificial (IA) que estão também a ser publicados nas redes e em alguns media: https://archive.ph/vcgrO, https://archive.ph/UwRMO, https://archive.ph/x1wpx e https://archive.ph/htp14 (exemplos).\nFactos: são imagens com pelo menos cinco meses aparentemente geradas por IA\nApesar das silhuetas de alguns edifícios até poderem coincidir com alguns monumentos de Havana, nomeadamente o Capitólio, a análise do conteúdo das imagens e do ataque desta madrugada suscita vários alertas.\nNão só não existem outras imagens semelhantes que suportem aquele vídeo curto, como também não há notícia ou outros registos de que a cidade de Havana tenha sido sobrevoada por caças F-35 a baixa altitude, como as imagens sugerem, até porque o bombardeamento dos EUA terá sido lançado a partir do exterior do espaço aéreo cubano: https://archive.ph/KERX6.\nApós várias pesquisas reversas por fotogramas do vídeo e por palavras-chave de modo a tentar localizar a origem e o contexto das imagens, a Lusa Verifica constatou definitivamente que o vídeo não é do bombardeamento desta madrugada.\nAs imagens têm pelo menos cinco meses, dado que já circulavam no final de julho deste ano, com a legenda: \"começou o ataque a Cuba, abaixo a ditadura\", mas nessa ocorrência já se alertava que poderiam mostrar apenas \"um show de luzes\": https://archive.ph/UCvJX.\nEm publicações anteriores encontradas no Facebook e no TikTok, com data de 30 de julho, uma das quais com mais de 2 milhões de visualizações, coloca-se também a hipótese de serem luzes de \"um espetáculo de pirotecnia\": https://archive.ph/WK09G e https://archive.ph/d70kV.\nAlém disso, nestas e noutras publicações, vários utilizadores alertam que pode tratar-se de um vídeo gerado por IA, uma hipótese que ganha peso através do recurso a ferramentas de deteção de imagens artificiais ou manipuladas.\nNo Deploy Detect (ex-Hive Moderation), por exemplo, o detetor considera que há 99,7% de probabilidade daquele vídeo ter sido gerado (ou manipulado) por IA: https://archive.ph/TyN5H.\nNas últimas horas circulam também outros vídeos enganadores, como imagens de arquivo de locais como os EUA, a Sérvia, Israel ou a Turquia, como estão a alertar vários projetos de verificação de factos como o Newtral (https://archive.ph/TaMB3), a EFE Verifica: https://archive.ph/RPow0 e https://archive.ph/OHpuV ou o Factchequeado: https://archive.ph/uVF8e (exemplos).\nAvaliação Lusa Verifica: Falso\nTem milhares de partilhas e de visualizações e até está a ser partilhado por alguns órgãos de comunicação social, mas o vídeo viral que parece mostrar um caça norte-americano a bombardear a capital cubana na última madrugada não é atual. As imagens circulam pelo menos desde julho e apresentam sinais de terem sido geradas por IA.\nLeia Também: Ataque a Cuba. EUA prolongam restrições aéreas até terça-feira",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Pormenor de Cristiano Ronaldo salta à vista. As imagens dos Globe Soccer",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3105984/pormenor-de-cristiano-ronaldo-salta-a-vista-as-imagens-dos-globe-soccer#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-28T21:24+00:00",
+   "vista": "2026-12-28T22:14+00:00",
+   "resumen": "",
+   "texto": "Realizou-se esta segunda-feira a 17.ª edição dos Globe Soccer Awards com vários portugueses a serem premiados. Cristiano Ronaldo, por exemplo, foi distinguido como o melhor de sempre, mas houve mais lusos em destaque no Dubai, Emirados Árabes Unidos.\nTambém Vitinha, jogador do PSG, foi eleito o melhor médio do mundo, ao passo que Jorge Mendes o de melhor agente em 2025. João Félix sucedeu a CR7 como o melhor jogador do Médio Oriente. O craque madeirense foi visto com a mão por cima da esposa Georgina Rodríguez.\nO Hotel Atlantis The Royal foi, assim, palco de uma autêntica parada de estrelas, algumas delas já reformadas mas com um legado eterno no futebol.\nConfira a fotogaleria.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Brent cai 0,72% para 90,15 dólares perante dúvidas sobre diálogo EUA-Irão",
+   "enlace": "https://www.noticiasaominuto.com/economia/3105982/cotacao-do-brent-cai-0-72-para-90-15-dolares-perante-duvidas-sobre-dialogo-eua-irao#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-28T21:20+00:00",
+   "vista": "2026-12-28T22:14+00:00",
+   "resumen": "",
+   "texto": "A cotação do barril de petróleo Brent terminou hoje no mercado de futuros de Londres em baixa de 0,72%, para 90,15 dólares, numa fase de incertezas sobre o diálogo entre EUA e Irão e de ataques em Ormuz.\nO crude do Mar do Norte, de referência na Europa, fechou a sessão no Intercontinental Exchange a cotar 0,65 dólares abaixo dos 90,80 com que encerrou as transações em 24 de dezembro.\nO Irão divulgou hoje que respondeu à proposta dos Estados Unidos para negociações diretas, recebida no início de dezembro, reiterando que não iniciará conversações enquanto as suas exigências não forem satisfeitas.\nO país do Médio Oriente classificou a iniciativa norte-americana como uma manobra de propaganda, destinada a responsabilizar Teerão pelo impasse diplomático.\nSamer Hasn, analista da XS.com, observou que o mercado continua atento tanto aos incidentes que envolvem navios no estreito de Ormuz como às possibilidades de diálogo entre Washington e Teerão.\nNa sua avaliação, o ataque norte-americano contra instalações militares em Cuba \"não terá um efeito significativo nos preços do petróleo\".\nLouis Guy Detata, da UEXO, estimou que os receios quanto a possíveis interrupções no fornecimento foram, em parte, compensados pelas previsões da Agência Internacional de Energia (AIE), que estima que o mercado global registe um excedente de oferta de 2,5 milhões de barris por dia em 2027.\nLeia Também: Cotação do Brent para entrega em fevereiro sobe 3,63% para 93,90 dólares",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Centenas de pessoas concentradas em frente à embaixada dos EUA em Havana",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3105937/centenas-de-pessoas-concentradas-em-frente-a-embaixada-dos-eua-em-havana#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-28T21:19+00:00",
+   "vista": "2026-12-28T22:14+00:00",
+   "resumen": "",
+   "texto": "Centenas de cubanos estão hoje a concentrar-se em frente à embaixada dos Estados Unidos (EUA) em Havana, após o apelo do Presidente Miguel Díaz-Canel para um protesto contra o ataque norte-americano a Havana, esta manhã.\nA maioria dos manifestantes, reunidos no famoso Malecón de Havana, são funcionários públicos de organismos estatais, incluindo hotéis e bancos nas proximidades, e alguns transportam grandes bandeiras cubanas, segundo as agências internacionais.\nO apelo à população para se manifestar, lançado pelas autoridades cubanas, foi divulgado pela televisão estatal.\nOs organizadores planearam uma marcha simbólica de pouco mais de 100 metros, desde as imediações do Hotel Nacional de Havana até à conhecida Tribuna Anti-Imperialista José Martí, em frente à embaixada dos Estados Unidos em Havana.\nO próprio Díaz-Canel, que deverá comparecer, publicou esta manhã uma foto do anúncio do evento na rede social X, juntamente com o texto: \"Encontro-vos na histórica Tribuna Anti-Imperialista José Martí às 15:00 (hora local, 19:00 em Lisboa) para condenar o ataque militar injustificado e traiçoeiro dos EUA contra Cuba\".\nPor enquanto, o Malecón continua completamente fechado ao trânsito, com um cordão policial e militares a patrulhar a área, que atualmente só é acessível aos manifestantes.\nAs Forças Armadas dos Estados Unidos lançaram hoje 32 bombas de precisão sobre o porto de Havana, anunciou o Presidente norte-americano, Donald Trump, afirmando que o ataque teve como alvo uma instalação militar e que foi \"um êxito absoluto\".\nTrump indicou que as forças norte-americanas realizaram \"um ataque de precisão\" para \"eliminar o programa de drones e mísseis ofensivos\" cubanos, ameaçando com um \"ataque devastador\", caso Cuba decida ripostar.\nO ataque fez um ferido, segundo as autoridades cubanas, que denunciaram a manobra norte-americana como um \"ato criminoso\" e uma \"agressão injustificada\", alegando que Cuba é \"uma nação pacífica\" e \"não representa qualquer ameaça\".\nLeia Também: Ataque a Cuba. EUA prolongam restrições aéreas até terça-feira",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Bispos cubanos pedem ao país e aos EUA que priorizem \"bem-estar do povo\"",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3105980/cuba-bispos-cubanos-pedem-ao-pais-e-aos-eua-que-priorizem-bem-estar-do-povo#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-28T21:13+00:00",
+   "vista": "2026-12-28T22:14+00:00",
+   "resumen": "",
+   "texto": "A Conferência dos Bispos Católicos de Cuba (COCC) pediu hoje aos governos de Cuba e dos Estados Unidos que \"coloquem o bem-estar do povo cubano acima de qualquer outra consideração\", após o ataque norte-americanos no porto de Havana.\n\"Nestes momentos dolorosos para a nossa pátria, que aumentam as incertezas e temores em tantas famílias, especialmente nas mais pobres, os bispos cubanos pedem aos governantes de Cuba e dos EUA que coloquem o bem-estar do povo cubano acima de qualquer outra consideração\", afirmam numa carta.\nOs bispos cubanos também aconselham a que \"se evitem gestos e palavras que potenciem a beligerância, o confronto e as inimizades entre povos irmãos\".\nOs prelados recordaram a sua mensagem do passado dia 31 de janeiro na qual afirmaram que \"Cuba precisa de mudanças e estas são cada vez mais urgentes, mas de forma alguma precisa de mais angústias ou dor\".\nNesta carta, os bispos defendem \"uma Cuba renovada, próspera e feliz, mas sem aumentar o sofrimento dos pobres, dos idosos, dos doentes, das crianças cubanas\".\nOs Estados Unidos bombardearam hoje instalações no porto de Havana, anunciou o Presidente norte-americano, afirmando que o ataque teve como alvo uma instalação militar e que foi \"um êxito absoluto\".\nDonald Trump alegou que os Estados Unidos estão dispostos a ajudar Cuba a ser \"um país livre, feliz e bem-sucedido\", numa mensagem na rede social Truth Social.\nO secretário da Defesa norte-americano, Pete Hegseth, avisou que \"qualquer retaliação\" de Cuba terá uma resposta \"com força esmagadora\".\nO Governo cubano condenou o ataque como um \"ato criminoso\" e uma \"agressão injustificada\", afirmando que Cuba é \"uma nação pacífica\" e \"não representa qualquer ameaça\".\nLeia Também: Cuba: Senador democrata quer ouvir Rubio no Congresso sobre ataque",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Ataque a Cuba. Quem condena e quem apoia a ofensiva de Trump?",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3105961/sintese-cuba-ataque-norte-americano-a-porto-de-havana-recebe-ampla-condenacao-internacional#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-28T21:13+00:00",
+   "vista": "2026-12-28T22:14+00:00",
+   "resumen": "",
+   "texto": "O bombardeamento de instalações no porto de Havana pelas forças norte-americanas, hoje de madrugada, mereceu uma condenação internacional generalizada, sendo justificado pelo Presidente Trump com um alegado programa de armamento de Cuba, que cortou relações diplomáticas com Washington.\nA operação do Comando Sul dos Estados Unidos (Southcom), realizada com caças F-35 e com recurso a 32 bombas de precisão, teve início cerca das 02:00 locais (06:00 em Lisboa), com testemunhas a relatar terem ouvido seis explosões, deixando uma coluna de fumo na zona.\nO ataque fez um ferido, segundo as autoridades cubanas.\nO Presidente norte-americano acusou Cuba de ter desenvolvido um programa de armamento que \"incluía drones e mísseis ameaçadores e sistemas submarinos não-tripulados\", uma \"ameaça mortal\" que Washington não podia tolerar.\nAs forças dos Estados Unidos (EUA) realizaram \"um ataque de precisão\" que destruiu instalações militares e um estaleiro naval no porto da capital cubana, descrito por Trump como \"um êxito absoluto\".\nO Presidente norte-americano ameaçou voltar a atacar a ilha caribenha, afirmando que se Cuba ripostar, seguir-se-á um \"ataque devastador\" dos Estados Unidos.\nNa sequência do ataque, Cuba anunciou a rutura das relações diplomáticas com os EUA.\nAs autoridades cubanas negaram que o país tenha adquirido ou desenvolvido qualquer equipamento militar ofensivo que pretenda utilizar em território norte-americano.\nHavana denunciou o ataque norte-americano como um \"ato criminoso\" e uma \"agressão injustificada\", afirmando que Cuba é \"uma nação pacífica\" e \"não representa qualquer ameaça\".\nO Presidente cubano, Miguel Díaz-Canel, considerou que o ataque dos EUA foi \"limitado, mas totalmente injustificado\" e disse que as Forças Armadas cubanas \"encontram-se em plena prontidão de combate, prontas para repelir qualquer agressão\".\nDíaz-Canel apelou para um protesto junto à embaixada norte-americana em Havana, com centenas de pessoas a concentrarem-se no local pouco depois da hora marcada, às 15:00 locais (19:00 em Lisboa).\nO governante cubano, que marcou presença no protesto envergando farda militar, disse que Cuba \"nunca atacará\" os Estados Unidos.\n\"Cuba nunca atacará os Estados Unidos ou qualquer outra nação. Mas nunca renunciaremos ao nosso direito soberano de nos defendermos\", declarou Miguel Díaz-Canel na televisão cubana.\nCondenação internacional, com alguns países a apoiar\nDe Pequim a Moscovo, incluindo a ONU e a Europa, muitos líderes internacionais denunciaram uma grave violação do Direito internacional, apesar de a ofensiva ter merecido algum apoio, como na Colômbia ou na Argentina.\nO secretário-geral das Nações Unidas, António Guterres, condenou a ação como uma \"violação do Direito internacional\" e instou ambos os países a \"abster-se de qualquer nova ação militar\".\nA presidente da Comissão Europeia, Ursula von der Leyen, apelou \"à máxima contenção, rápida desescalada e respeito pelo Direito internacional\".\n\"O diálogo e a diplomacia continuam a ser o melhor caminho a seguir. A União Europeia está pronta para apoiar os esforços diplomáticos a este respeito\", disse o presidente do Conselho Europeu, António Costa, que defendeu que \"os direitos humanos devem ser respeitados e todos os presos políticos devem ser libertados.\"\nA União Africana manifestou \"profunda preocupação\", alertando para \"os riscos que uma nova escalada representa para a paz e a estabilidade na região das Caraíbas\".\nEntre os aliados tradicionais do regime cubano, Pequim sublinhou uma \"condenação firme\" do ataque, que considerou constituir \"uma grave violação do direito internacional\", reiterando o apoio a Cuba.\nA Rússia criticou \"uma agressão flagrante, que não foi causada por nada\" e denunciou \"as intenções\" dos Estados Unidos: \"destruir a ordem política legítima em Cuba, que se recusou a submeter-se ao ditado da força e do hegemonismo.\"\nO Irão condenou \"este crime, esta agressão militar, com a máxima firmeza\".\nEm sentido contrário, a Argentina, liderada por Javier Milei, disse partilhar \"com os Estados Unidos da América o objetivo de um hemisfério seguro, livre e próspero, promovido pelo Presidente Donald J. Trump\", enquanto o Presidente colombiano, Abelardo de la Espriella, saudou a ação militar dos EUA, considerando que \"o mundo livre não pode continuar a tolerar esta ditadura comunista e assassina\".\nOs Governos de França, Alemanha e Itália manifestaram preocupação com os ataques dos Estados Unidos a Cuba, condenando-os, e apelaram à máxima contenção para evitar uma escalada.\nEm Portugal, o Governo também pediu \"máxima contenção de todos\" e afirmou seguir os acontecimentos \"com séria preocupação\".\n\"Só a via da diplomacia respeita os princípios da Carta das Nações Unidas e do Direito internacional\", sublinhou o Ministério dos Negócios Estrangeiros, liderado por Paulo Rangel.\nLeia Também: Ataque a Cuba. EUA prolongam restrições aéreas até terça-feira",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Oposição cubana denuncia dispositivo policial em Havana e detenções",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3105971/cuba-oposicao-cubana-denuncia-dispositivo-policial-em-havana-e-detencoes#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-28T21:12+00:00",
+   "vista": "2026-12-28T22:14+00:00",
+   "resumen": "",
+   "texto": "A oposição cubana denunciou que nas últimas horas se registou um destacamento policial na cidade de Havana e que já foram detidos, pelo menos, quatro ativistas após o bombardeamento norte-americanos sobre o porto da capital cubana.\n\"As autoridades montaram uma operação policial em vários pontos da capital, incluindo no rés-do-chão do edifício onde está localizada a redação do 14ymedio\", informou este meio cubano, liderado pela ativista Yonai Sánchez.\nPor outro lado, ativistas cubanos denunciaram a detenção de três opositores nas últimas horas, entre eles está Ienelis Delgado Cué, conhecida como 'La Mambisa Agramontina' nas redes sociais, detida na manhã de hoje em Camagüey.\nIenelis Delgado \"foi detida violentamente por agentes policiais em plena via pública e transportada num veículo de patrulha\", segundo denunciou o Observatório Cubano de Direitos Humanos (OCDH).\nMais tarde, o ativista cubano residente no México José Raúl Gallego informou da prisão, em Las Mercedes, em Camagüey, de Egberto Ángel Escobedo Morales.\nAlém disso, foi denunciada a detenção em Havana do ativista David Espinosa, produtor audiovisual da Igreja Batista El Calvario.\nEspinosa terá sido detido por dois polícias sem que os agentes dessem qualquer explicação e foi levado para uma esquadra no bairro de El Vedado, segundo informou a ativista Anna Sofía Benítez Silvente, conhecida como 'Anna Bensi'.\nO OCDH também informou da detenção do ativista Fernando Vázquez Guerra, que foi preso neste domingo por agentes da Segurança do Estado.\nDe acordo com o testemunho da sua esposa, Alicia Manresa Rivera, os agentes chegaram à residência num veículo particular - não num de patrulha oficial - e vestidos à civil, conseguindo que ele saísse, por fingirem ser conhecidos que perguntavam por ele com o pretexto de pedir duas cervejas.\nEm paralelo, aquela organização denunciou a transferência do preso político Ibrahim Domínguez Aguilar, natural do município de Contramaestre, da prisão de Guanajay, efetuada à 00:00 (hora local) de sexta-feira, sem que haja confirmação oficial sobre a sua localização atual, de acordo com a confirmação da mãe do recluso.\nO Observatório recordou que Domínguez Aguilar é beneficiário de uma medida cautelar da Comissão Interamericana de Direitos Humanos (CIDH) solicitada pela própria organização, pelo que exigiu o respeito pela sua \"proteção internacional\", a sua libertação imediata e a de \"todos os presos políticos em Cuba\".\n\"Neste momento tão decisivo, exigimos a libertação imediata de todos os presos políticos, o fim da repressão e a vigência das liberdades civis e políticas\", afirmou o observatório.\nAs Forças Armadas dos Estados Unidos lançaram hoje 32 bombas de precisão sobre o porto de Havana, anunciou o Presidente norte-americano, Donald Trump, afirmando que o ataque teve como alvo uma instalação militar e que foi \"um êxito absoluto\".\nTrump indicou que as forças norte-americanas realizaram \"um ataque de precisão\" para \"eliminar o programa de drones e mísseis ofensivos\" cubanos, ameaçando com um \"ataque devastador\", caso Cuba decida ripostar.\nO ataque fez um ferido, segundo as autoridades cubanas, que denunciaram a manobra norte-americana como um \"ato criminoso\" e uma \"agressão injustificada\", alegando que Cuba é \"uma nação pacífica\" e \"não representa qualquer ameaça\".\nCentenas de cubanos estão hoje a concentrar-se em frente à embaixada dos Estados Unidos (EUA) em Havana, após o apelo do Presidente Miguel Díaz-Canel para um protesto contra o ataque norte-americano a Havana, esta manhã.\nA maioria dos manifestantes, reunidos no famoso Malecón de Havana, são funcionários públicos de organismos estatais, incluindo hotéis e bancos nas proximidades, e alguns transportam grandes bandeiras cubanas, segundo as agências internacionais.\nLeia Também: Cuba: Senador democrata quer ouvir Rubio no Congresso sobre ataque",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"A dona Ilarina vai poder continuar na sua casa\", garante Câmara de Lisboa",
+   "enlace": "https://rr.pt/noticia/pais/2026/12/28/a-dona-ilarina-vai-poder-continuar-na-sua-casa-garante-camara-de-lisboa/499140/?utm_medium=rss",
+   "publicada": "2026-12-28T21:38+00:00",
+   "vista": "2026-12-28T22:14+00:00",
+   "resumen": "Solução encontrada permitiu evitar o despejo da idosa de 90 anos, que luta contra um cancro.",
+   "texto": "Crise na Habitação\n\"A dona Ilarina vai poder continuar na sua casa\", garante Câmara de Lisboa\n28 dez, 2026 - 21:38 • Ricardo Vieira\nSolução encontrada permitiu evitar o despejo da idosa de 90 anos, que luta contra um cancro.\nA Câmara de Lisboa anunciou esta segunda-feira uma solução para a dona Ilarina, uma senhora de 90 anos, continuar a viver na casa arrendada há várias décadas na freguesia da Estrela.\nFoi possível encontrar uma solução que permite evitar o despejo da idosa, que luta contra um cancro.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\n\"Na sequência da intervenção da autarquia junto do proprietário do imóvel, foi proposta a celebração de um novo contrato de arrendamento por mais três anos, com o apoio do Subsídio Municipal ao Arrendamento Acessível (SMAA), proporcionando à D. Ilarina maior estabilidade, segurança e tranquilidade\", refere a Câmara de Lisboa, em comunicado.\nO autarca Carlos Moedas afirma que \"a D. Ilarina vai poder continuar na sua casa, rodeada dos seus vizinhos e da comunidade que sempre a acompanhou ao longo de tantas décadas\".\n\"Este é, sem dúvida, o melhor desfecho possível. Trabalhámos de forma intensa, discreta e determinada para encontrar uma solução que evitasse o despejo e devolvesse a tranquilidade a esta senhora de 90 anos. Conseguimos garantir mais três anos na sua casa, graças ao diálogo, à boa vontade e ao empenho de todos os envolvidos”, sublinha o presidente da Câmara de Lisboa.\nO autarca agradece o \"sentido de responsabilidade\" do senhorio e o acompanhamento da situação por parte da Santa Casa da Misericórdia de Lisboa e do Ministério das Infraestruturas e Habitação.\n\"Ao longo de todo o processo, a família da D. Ilarina foi acompanhando os desenvolvimentos, tendo manifestado satisfação com a solução alcançada e estando a avaliar em concreto a proposta\", indica a autarquia.\nO Governo garantiu esta segunda-feira que está a acompanhar o caso da idosa condenada a entregar a casa ao senhorio, dando ao Instituto da Habitação e da Reabilitação Urbana (IHRU) cinco dias para analisar a situação.\nO caso foi divulgado numa reportagem do jornal Correio da Manhã e da CMTV, a 26 de dezembro, que deu conta do caso de uma mulher de 90 anos, com doença oncológica metastizada, que vive há 64 anos num apartamento arrendado na zona da Estrela, em Lisboa, e foi condenada a entregar a casa ao senhorio.\nSegundo a reportagem, a inquilina nunca falhou o pagamento de uma renda, atualmente no valor de 768,68 euros, contudo, o Tribunal Judicial da Comarca de Lisboa decidiu, em janeiro deste ano, que o contrato de arrendamento caducou com a morte do marido, em novembro de 2023, \"porque a posição de arrendatário já tinha sido transmitida uma vez, do sogro da inquilina para o marido\", adiantou o deputado único do BE, Fabian Figueiredo.\n- Noticiário das 20h\n- 28 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "EUA querem \"exterminar\" Cuba, afirma Presidente Díaz-Canel",
+   "enlace": "https://rr.pt/noticia/mundo/2026/12/28/eua-querem-exterminar-cuba-afirma-presidente-diaz-canel/499135/?utm_medium=rss",
+   "publicada": "2026-12-28T21:30+00:00",
+   "vista": "2026-12-28T22:14+00:00",
+   "resumen": "Havana cortou relações diplomáticas com Washington. Presidente Díaz-Canel afirmou que Cuba não está a manter qualquer diálogo com os EUA, após ataque desta segunda-feira.",
+   "texto": "EUA atacam Cuba\nEUA querem \"exterminar\" Cuba, afirma Presidente Díaz-Canel\n28 dez, 2026 - 21:30 • Ricardo Vieira, com Reuters\nHavana cortou relações diplomáticas com Washington. Presidente Díaz-Canel afirmou que Cuba não está a manter qualquer diálogo com os EUA, após ataque desta segunda-feira.\nA Administração Trump quer \"exterminar\" Cuba e está em curso um \"genocídio\" contra o povo, acusou esta segunda-feira o Presidente cubano, em reação ao ataque norte-americano contra uma instalação militar em Havana.\nMiguel Diaz-Canel garante que a liderança cubana vai fazer tudo para defender o país e considera \"intolerável\" manter relações diplomáticas com os Estados Unidos após o ataque desta segunda-feira.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\nNuma declaração transmitida pela televisão de Cuba, o Presidente afirma que o país não pode ser governado por uma minoria na Flórida.\nVestido com farda militar, afirmou que o ataque dos Estados Unidos insere-se num contexto de décadas de sanções e outras medidas que, na sua perspetiva, podem ser classificadas como “um genocídio contra o povo cubano, um extermínio, uma vontade de exterminar o povo cubano e de apagar todos os vestígios da Revolução Cubana”.\n“Reafirmamos aquilo que a Revolução tem defendido ao longo dos seus anos de existência: a disponibilidade para estabelecer um diálogo construtivo com o Governo dos Estados Unidos, em condições de igualdade, com respeito pela nossa soberania”, declarou o Presidente cubano.\nDíaz-Canel reiterou, assim, posições anteriormente expressas pelo ministro dos Negócios Estrangeiros e sublinhou que distingue o povo norte-americano do seu Governo. “Que o futuro do nosso povo não seja a morte”, afirmou.\nMais tarde, durante uma intervenção no centro de Havana, perante um grupo de pessoas que começava a reunir-se para protestar contra a ação norte-americana, Díaz-Canel afirmou que Cuba não está a manter qualquer diálogo com Washington.\n“É falso que Cuba tenha procurado o diálogo com os Estados Unidos na sequência da agressão”, declarou. “Cuba não dialoga sob coação ou intimidação.”\nAs Forças Armadas dos Estados Unidos bombardearam esta segunda-feira instalações no porto de Havana, capital de Cuba, anunciou o Presidente norte-americano, Donald Trump, afirmando que o ataque teve como alvo uma instalação militar e que foi \"um êxito absoluto\".\nTrump indicou que as forças norte-americanas realizaram \"um ataque de precisão\" para \"eliminar o programa de drones e mísseis ofensivos\" de Cuba.\nO chefe de Estado alegou que os Estados Unidos estão dispostos a ajudar Cuba a ser “um país livre, feliz e bem-sucedido”, numa mensagem na rede social Truth Social.\nO Governo cubano denunciou o ataque como um “ato criminoso” e uma “agressão injustificada”, afirmando que Cuba é “uma nação pacífica” e “não representa qualquer ameaça”.\n- Noticiário das 20h\n- 28 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Max, o novo habitante de quatro patas do Vaticano",
+   "enlace": "https://rr.pt/noticia/religiao/2026/12/28/max-o-novo-habitante-de-quatro-patas-do-vaticano/499137/?utm_medium=rss",
+   "publicada": "2026-12-28T20:59+00:00",
+   "vista": "2026-12-28T22:14+00:00",
+   "resumen": "Leão XIV tem um cão chamado Max. Vaticano confirma que o animal foi oferecido ao Papa e está ao cuidado de religiosas.",
+   "texto": "Leão XIV\nMax, o novo habitante de quatro patas do Vaticano\n28 dez, 2026 - 20:59 • Redação\nLeão XIV tem um cão chamado Max. Vaticano confirma que o animal foi oferecido ao Papa e está ao cuidado de religiosas.\nO Papa Leão XIV tem um novo companheiro de quatro patas.\nChama-se Max, é um cachorro de pelo branco da raça chow-chow, e foi oferecido ao Papa, durante a visita ao Peru, pela Pro Ecclesia Sancta, uma família eclesial de vida consagrada de Lima.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui.\nA notícia, avançada no domingo pela televisão italiana \"Canale 5\",foi confirmada esta segunda-feira pela Sala de Imprensa da Santa Sé.\n\"É um presente. As religiosas encarregam-se de cuidar dele\", esclareceu o Vaticano.\nMax vive no Palácio Apostólico e acompanha o Papa nas deslocações a Castel Gandolfo, onde pode correr pelos jardins da residência pontifícia. Foi filmado no domingo num dos automóveis da comitiva papal.\nO chow-chow é uma antiga raça chinesa, conhecida pelo pelo abundante que, na idade adulta, lhe confere uma aparência semelhante à de um leão.\n- Noticiário das 20h\n- 28 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias Ahora",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "La agresión a Cuba certifica la muerte de la justicia internacional y el reparto imperial del mundo",
+   "enlace": "https://www.eldiario.es/canariasahora/opinion/agresion-cuba-certifica-muerte-justicia-internacional-reparto-imperial-mundo_132_13763235.html",
+   "publicada": "2026-12-28T21:16+00:00",
+   "vista": "2026-12-28T22:14+00:00",
+   "resumen": "La gravedad de lo sucedido no reside únicamente en el ataque contra una instalación militar, sino en el precedente político y jurídico que establece: una potencia se atribuye unilateralmente la facultad de decidir cuándo otro Estado constituye una amenaza y, sobre esa interpretación interesada, se arroga el derecho de bombardear su territorio La madrugada del 28 de diciembre de 2026, Estados Unidos ha perpetrado un ataque militar directo contra instalaciones militares y un astillero naval en el puerto de La Habana, en las inmediaciones de Casablanca, una comunidad densamente poblada en la que ",
+   "texto": "La agresión a Cuba certifica la muerte de la justicia internacional y el reparto imperial del mundo\n0\nLa madrugada del 28 de diciembre de 2026, Estados Unidos ha perpetrado un ataque militar directo contra instalaciones militares y un astillero naval en el puerto de La Habana, en las inmediaciones de Casablanca, una comunidad densamente poblada en la que residen alrededor de 6.000 personas. Washington ha justificado la operación alegando que pretendía destruir un supuesto programa cubano de drones y armamento ofensivo que representaría una amenaza para su seguridad nacional. Sin embargo, más allá de las explicaciones ofrecidas por la Casa Blanca, con fotogramas ridículos presentados, estamos ante un acto de fuerza unilateral contra un Estado soberano, sin autorización del Consejo de Seguridad de Naciones Unidas y sin que se haya acreditado la existencia de una agresión armada previa que pudiera justificar el ejercicio de la legítima defensa. No estamos, por tanto, ante una operación defensiva, sino ante una gravísima vulneración de los principios fundamentales que deben regir las relaciones internacionales.\nEl Gobierno cubano ha denunciado la agresión, anunciado la ruptura de las relaciones diplomáticas con Estados Unidos y activado sus mecanismos de defensa nacional. La gravedad de lo sucedido no reside únicamente en el ataque contra una instalación militar, sino en el precedente político y jurídico que establece: una potencia se atribuye unilateralmente la facultad de decidir cuándo otro Estado constituye una amenaza y, sobre esa interpretación interesada, se arroga el derecho de bombardear su territorio. Si semejante proceder termina aceptándose como una práctica legítima, habremos cruzado una frontera extremadamente peligrosa: la que separa un orden internacional basado en normas de otro gobernado por la voluntad de quienes disponen de mayor capacidad militar.\nEl ataque tampoco puede entenderse al margen de la estrategia del bloqueo y asfixia económica, comercial y financiera que Estados Unidos mantiene contra Cuba desde hace décadas, agravada recientemente por el cerco energético y las restricciones al suministro de petróleo. La presión económica, el aislamiento diplomático y la amenaza militar forman parte de una misma lógica de coerción destinada a debilitar las condiciones materiales de existencia de un país y reducir su margen de soberanía. Lo que ahora se manifiesta mediante la fuerza militar es la expresión más extrema de una política que nunca ha renunciado a condicionar el destino político de la sociedad cubana.\nEl silencio ante esta nueva agresión militar imperialista a Cuba no constituye neutralidad, sino una forma de complicidad con el crimen. La justicia internacional no ha desaparecido formalmente, pero su autoridad se encuentra profundamente erosionada cuando sus principios no se aplican al imperialismo estadounidense ni a la entidad sionista en el genocidio que perpetra contra el pueblo palestino. El problema no es la inexistencia de normas, sino la progresiva desaparición de los mecanismos políticos capaces de hacerlas valer frente al imperio estadounidense y sus agentes.\nLa agresión militar contra Cuba vulnera directamente los fundamentos de la Carta de las Naciones Unidas. Su artículo 2.1 consagra la igualdad soberana de los Estados; el 2.3 establece la obligación de resolver las controversias internacionales por medios pacíficos; y el 2.4 prohíbe expresamente la amenaza o el uso de la fuerza contra la integridad territorial o la independencia política de cualquier Estado. No son principios retóricos ni recomendaciones sujetas a la conveniencia de los gobiernos. Constituyen obligaciones jurídicas esenciales del sistema internacional contemporáneo.\nLa Carta contempla excepciones muy concretas a la prohibición del uso de la fuerza: la legítima defensa individual o colectiva, en los términos establecidos por su artículo 51, cuando se produce un ataque armado, y las medidas coercitivas autorizadas por el Consejo de Seguridad conforme al capítulo VII. Ninguna potencia puede sustituir unilateralmente esos mecanismos por su propia interpretación de lo que considera una amenaza futura o una necesidad estratégica. Tampoco puede convertir la seguridad nacional en una cláusula de excepción universal. Si cada Estado pudiera bombardear a otro porque considera que sus capacidades militares representan un peligro potencial, el sistema de seguridad colectiva quedaría reducido a una ficción jurídica.\nLa cuestión, por tanto, no es si Cuba tiene un determinado modelo político, si su Gobierno merece críticas o si su sistema económico satisface las aspiraciones de su población. Todo ello pertenece al debate político y al ejercicio de la libre determinación del pueblo cubano. La cuestión es si un Estado puede arrogarse el derecho de decidir por la fuerza el destino de otro. La respuesta jurídica es inequívoca: no. La soberanía no puede depender de la aprobación por parte del imperio estadounidense.\nLo sucedido en Cuba tampoco constituye un episodio aislado. Forma parte de una preocupante degradación de los mecanismos internacionales de contención de la fuerza, que hemos podido observar en escenarios tan diferentes como Gaza, Venezuela e Irán. La devastación de Gaza, las graves vulneraciones del derecho internacional humanitario y las denuncias de crímenes internacionales han puesto de manifiesto la incapacidad de la comunidad internacional para detener determinadas actuaciones militares, incluso cuando existen pronunciamientos y procedimientos ante las principales instancias judiciales internacionales.\nEn Venezuela, el ataque militar estadounidense bombardeando Caracas y donde 32 cubanos murieron en combate defendiendo la revolución bolivariana, del 3 de enero de 2026, que culminó con el secuestro y traslado forzoso del presidente Nicolás Maduro y de la diputada Cilia Flores volvió a plantear una cuestión esencial: ¿puede una potencia convertir sus procedimientos judiciales internos en título habilitante para intervenir militarmente en el territorio de otro Estado? Por supuesto que no, en un estado de derecho. Las actuaciones militares imperialistas y del sionismo contra Irán han añadido nuevos elementos de preocupación a una dinámica en la que la fuerza parece imponerse cada vez con mayor facilidad sobre los mecanismos de resolución pacífica de controversias.\nPero para comprender la dimensión estratégica de esta agresión es necesario ir más allá de la confrontación bilateral entre Washington y La Habana. El ataque se produce en un contexto de profunda transformación de las relaciones internacionales, marcado por la competencia entre Estados Unidos, Rusia y China por preservar y ampliar sus respectivas posiciones de poder e influencia. La política de Donald Trump hacia América Latina responde, en buena medida, a una reinterpretación particularmente agresiva de la Doctrina Monroe: reafirmar la primacía estadounidense sobre el continente y limitar la presencia e influencia de potencias extrarregionales. Cuba representa, en ese esquema, mucho más que un adversario ideológico. Constituye un símbolo histórico de resistencia a la subordinación política y estratégica de América Latina a los intereses estadounidenses.\nLa cuestión cubana tiene, por tanto, una dimensión que trasciende sus propias fronteras. Lo que Washington pretende reafirmar no es solamente su capacidad de presión sobre La Habana, sino una determinada jerarquía regional en la que la soberanía de los países latinoamericanos queda condicionada por los intereses estratégicos de Estados Unidos. La renovada pretensión de convertir América Latina en un espacio de influencia exclusiva constituye una expresión contemporánea de una concepción imperial de las relaciones internacionales.\nSin embargo, sería un error analizar esta ofensiva sin atender a los intereses de las otras grandes potencias. Rusia tiene un interés estratégico evidente en reducir el compromiso estadounidense en mantener la guerra en Ucrania y deje de apoyar definitivamente al régimen neonazi ucraniano. China, por su parte, concentra buena parte de sus prioridades en el Indo-Pacífico, donde se juega su competencia con Estados Unidos por la hegemonía económica, tecnológica y militar. En este contexto, no existen elementos suficientes para afirmar que haya un pacto secreto entre Washington, Moscú y Pekín para repartirse el mundo, pero sí indicios racionales. Por lo que resulta necesario examinar una realidad mucho más inquietante: la posibilidad de que sus respectivos cálculos estratégicos terminen generando una aceptación tácita de determinadas zonas de influencia y de las actuaciones que cada potencia desarrolla dentro de ellas.\nLa ausencia de una confrontación directa entre las grandes potencias no equivale necesariamente a la existencia de un orden internacional pacífico. Puede significar, sencillamente, que cada una procura evitar interferencias en los espacios que considera prioritarios para sus intereses. La estabilidad entre los poderosos puede construirse, de esta manera, sobre la inseguridad de los pueblos más vulnerables. Y ese es precisamente uno de los grandes peligros del actual escenario geopolítico: que la competencia entre potencias no desemboque en un orden más justo, sino en una nueva distribución de las áreas de influencia.\nEsta contradicción resulta especialmente evidente cuando examinamos el papel de los BRICS. Cuba forma parte de este espacio como país socio desde enero de 2025, una incorporación que representaba una oportunidad para reforzar la cooperación entre los países del Sur global y avanzar hacia una arquitectura internacional menos dependiente de los centros tradicionales de poder. Sin embargo, la agresión estadounidense coloca a este proyecto ante una prueba de credibilidad que no puede eludir.\n¿Qué significa construir un orden internacional multipolar si, cuando uno de sus países socios sufre una agresión militar, las principales potencias del bloque no consiguen articular una respuesta política capaz de trascender las declaraciones diplomáticas? Es cierto que los BRICS no constituyen una alianza militar ni un sistema de defensa colectiva, y no cabe exigirles obligaciones que no han asumido. Pero sí resulta legítimo interrogarse sobre la distancia entre su discurso político y su capacidad efectiva para defender los principios que proclaman.\nRusia y China no pueden presentarse como garantes de un orden internacional más equilibrado si su actuación queda permanentemente subordinada a sus propios intereses estratégicos. Tampoco basta con cuestionar la hegemonía estadounidense para demostrar que se está construyendo una alternativa verdaderamente emancipadora. La multipolaridad, por sí misma, no garantiza la justicia internacional. Tener varios centros de poder no significa haber superado las relaciones de dominación.\nEl problema no es únicamente quién ejerce la hegemonía, sino la propia existencia de un sistema de relaciones internacionales en el que los Estados más poderosos conservan la capacidad de decidir sobre el destino de los demás. La soberanía no puede ser un principio que se defienda cuando beneficia a los propios intereses y se relativice cuando entra en conflicto con ellos. Si los BRICS aspiran a representar una alternativa al orden existente, Cuba constituye una oportunidad para demostrar que su proyecto tiene verdadero contenido político y no es simplemente un instrumento de negociación entre potencias.\nMientras tanto, conviene no perder de vista la dimensión humana de lo sucedido. En Casablanca viven miles de personas que no participan en las negociaciones entre las grandes potencias ni tienen capacidad alguna para influir en sus cálculos estratégicos. Son familias que han visto cómo su seguridad quedaba expuesta a una decisión adoptada a miles de kilómetros de sus hogares. Como sucede en tantos otros escenarios de conflicto, la población termina soportando las consecuencias de decisiones que responden a intereses económicos, militares y geopolíticos que le son completamente ajenos.\nDefender la soberanía cubana significa reconocer que ninguna potencia extranjera tiene legitimidad para imponerle por la fuerza su modelo político, económico o institucional. Esta distinción es fundamental, porque permite situar el debate donde realmente corresponde: en la defensa de un principio universal que debe proteger a todos los pueblos, independientemente de sus sistemas económicos, políticos y de las relaciones que mantengan con las grandes potencias.\nLa respuesta a esta agresión debe ser firme y colectiva. Ante la muerte del derecho y la justicia internacional, corresponde a la sociedad civil internacional movilizarse, romper el silencio y exigir a sus gobiernos respectivos que la soberanía de Cuba sea respetada.\nPorque lo que hoy está en juego no es solamente el futuro de Cuba. Es la posibilidad misma de que los países pequeños y medianos puedan existir como sujetos soberanos y no como territorios sometidos a las decisiones de quienes concentran el poder económico y militar. La historia demuestra que los órdenes internacionales no se sostienen únicamente mediante tratados e instituciones, sino también a través de las relaciones de poder que determinan su aplicación. Cuando esas relaciones permiten que los Estados Unidos impongan, como ha sucedido con esta nueva agresión a Cuba, su voluntad mientras otros deben someterse a las reglas del imperio del dólar, la legalidad pierde su universalidad y se convierte en un instrumento selectivo de dominación.\nEl verdadero peligro no es únicamente que las grandes potencias se repartan sus respectivas áreas de influencia. Es que ese reparto termine consagrando un principio mucho más perverso: que la fuerza constituya el único límite de la fuerza y que la soberanía de los pueblos dependa de la tolerancia de quienes tienen capacidad para vulnerarla. La humanidad no sobreviviría en un conflicto nuclear.\nCuba no puede quedar a merced de esa lógica. Ningún país ni pueblo debería estarlo. El mundo no necesita sustituir una hegemonía por varias, ni cambiar los nombres de quienes ejercen la dominación. Necesita un orden en el que ningún Estado, por poderoso que sea, pueda decidir unilateralmente qué normas debe cumplir y cuáles puede ignorar.\nCuando la legalidad se somete a la conveniencia de los poderosos, lo que desaparece no es solamente la autoridad de las instituciones internacionales: desaparece la igualdad soberana que debería sostenerlas. Y entonces queda al descubierto la verdadera naturaleza del orden internacional que se pretende imponer: no el imperio del Derecho, la Igualdad y la Justicia, sino la barbarie.\nSobre este blog\nEspacio de opinión de Canarias Ahora",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El Supremo decidirá si Hacienda puede duplicar las sanciones por presentar facturas falsas",
+   "enlace": "https://www.laprovincia.es/canarias/2026/12/28/supremo-decidira-hacienda-duplicar-sanciones-137892547.html",
+   "publicada": "2026-12-28T21:54+00:00",
+   "vista": "2026-12-28T22:14+00:00",
+   "resumen": "Una factura de 83.413,08 euros por unos servicios de diseño y maquetación de cursos online que nunca llegaron a prestarse ha situado a una empresa de Tenerife en el centro de un próximo debate jurídico de alcance nacional. El Tribunal Supremo ha admitido un recurso de casación de la Abogacía del Estado contra una sentencia del Tribunal Superior de Justicia de Canarias (TSJC) que, pese a avalar las conclusiones de una investigación de Hacienda sobre operaciones simuladas entre sociedades vinculadas, eliminó la agravante que elevaba a 125.119,62 euros la sanción impuesta a Proyectos Empresariale",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Díaz-Canel, sobre el diálogo tras el ataque: \"Es totalmente falso; no dialogamos bajo presión\"",
+   "enlace": "https://www.laprovincia.es/mundo/2026/12/28/diaz-canel-dialogo-ataque-totalmente-137892507.html",
+   "publicada": "2026-12-28T21:50+00:00",
+   "vista": "2026-12-28T22:14+00:00",
+   "resumen": "El presidente cubano, Miguel Díaz-Canel, aseguró este lunes que es \"totalmente falso\" que Cuba haya \"recurrido a un diálogo\" con EE.UU. tras el ataque aéreo al Puerto de La Habana la pasada madrugada.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Los 44.764 cubanos de Madrid, pendientes de La Habana: \"He hablado con mi mamá y la pobre sin dormir\"",
+   "enlace": "https://www.laprovincia.es/sociedad/2026/12/28/44-764-cubanos-madrid-pendientes-137892390.html",
+   "publicada": "2026-12-28T21:34+00:00",
+   "vista": "2026-12-28T22:14+00:00",
+   "resumen": "\"Despierta, que están atacando en La Habana\". Una llamada de madrugada puso en alerta a la familia de Lorena, una cubana que lleva varios años viviendo en Madrid y trabaja en el sector de la hostelería. Desde entonces, las horas han transcurrido entre mensajes de WhatsApp, conversaciones familiares y noticias procedentes del extranjero. La incertidumbre por lo que pueda suceder en la isla convive con el deseo de un cambio político que comparten varios de los cubanos entrevistados por este periódico.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Detienen a un menor relacionado con el robo que causó la muerte de la pianista Rosa Capilla",
+   "enlace": "https://www.laprovincia.es/sucesos/2026/12/28/detienen-menor-relacionado-robo-causo-137892114.html",
+   "publicada": "2026-12-28T21:16+00:00",
+   "vista": "2026-12-28T22:14+00:00",
+   "resumen": "Los Mossos d'Esquadra han detenido a un menor de edad presuntamente relacionado con la muerte de la pianista Rosa Capilla, de 93 años, que falleció el pasado sábado como consecuencia de las heridas sufridas a raíz de un robo con violencia en la vía pública el día de Navidad en Vilassar de Mar (Barcelona).",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Lanzarote continúa en alerta tras fracasar el tercer intento de remolcar el barco encallado en Playa Honda",
+   "enlace": "https://www.laprovincia.es/canarias/2026/12/28/fracasa-tercer-intento-remolque-barco-playa-honda-137891881.html",
+   "publicada": "2026-12-28T21:15+00:00",
+   "vista": "2026-12-28T22:14+00:00",
+   "resumen": "Fracasa por tercer día consecutivo el operativo de emergencia desplegado para reflotar el barco encallado de Playa Honda, en el municipio lanzaroteño de San Bartolomé. La embarcación mantiene en alerta a las autoridades insulares debido a los 1.500 litros de combustible que alberga en su interior.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Díaz-Canel, sobre el diálogo tras el ataque: \"Es totalmente falso; no dialogamos bajo presión\"",
+   "enlace": "https://www.eldia.es/internacional/2026/12/28/diaz-canel-dialogo-ataque-totalmente-137892496.html",
+   "publicada": "2026-12-28T21:50+00:00",
+   "vista": "2026-12-28T22:14+00:00",
+   "resumen": "El presidente cubano, Miguel Díaz-Canel, aseguró este lunes que es \"totalmente falso\" que Cuba haya \"recurrido a un diálogo\" con EE.UU. tras el ataque aéreo al Puerto de La Habana la pasada madrugada.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Los 44.764 cubanos de Madrid, pendientes de La Habana: \"He hablado con mi mamá y la pobre sin dormir\"",
+   "enlace": "https://www.eldia.es/sociedad/2026/12/28/44-764-cubanos-madrid-pendientes-137892361.html",
+   "publicada": "2026-12-28T21:34+00:00",
+   "vista": "2026-12-28T22:14+00:00",
+   "resumen": "\"Despierta, que están atacando en La Habana\". Una llamada de madrugada puso en alerta a la familia de Lorena, una cubana que lleva varios años viviendo en Madrid y trabaja en el sector de la hostelería. Desde entonces, las horas han transcurrido entre mensajes de WhatsApp, conversaciones familiares y noticias procedentes del extranjero. La incertidumbre por lo que pueda suceder en la isla convive con el deseo de un cambio político que comparten varios de los cubanos entrevistados por este periódico.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Detienen a un menor relacionado con el robo que causó la muerte de la pianista Rosa Capilla",
+   "enlace": "https://www.eldia.es/sucesos/2026/12/28/detienen-menor-relacionado-robo-causo-137892102.html",
+   "publicada": "2026-12-28T21:16+00:00",
+   "vista": "2026-12-28T22:14+00:00",
+   "resumen": "Los Mossos d'Esquadra han detenido a un menor de edad presuntamente relacionado con la muerte de la pianista Rosa Capilla, de 93 años, que falleció el pasado sábado como consecuencia de las heridas sufridas a raíz de un robo con violencia en la vía pública el día de Navidad en Vilassar de Mar (Barcelona).",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El 10,4% de los coches en España arrastra fallos críticos",
+   "enlace": "https://www.elperiodico.com/es/motor/20261228/mas-10-coches-espana-arrastra-fallos-criticos-carly-137877818?utm_source=rss-noticias&amputm_medium=feed&amputm_campaign=motor",
+   "publicada": "2026-12-28T19:30+00:00",
+   "vista": "2026-12-28T22:14+00:00",
+   "resumen": "El conocido presentador del mundo del motor Richard Hammond, popular por Top Gear y The Grand Tour, se convierte en el nuevo embajador de Carly, la aplicación de diagnóstico utilizada por 250.000 conductores en España.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "Noticias Fuerteventura",
+   "bloque": "Fuerteventura",
+   "bloque_principal": "Fuerteventura",
+   "titulo": "Fuerteventura acondiciona barrancos para evitar inundaciones y aprovechar la lluvia",
+   "enlace": "https://www.noticiasfuerteventura.com/fuerteventura/fuerteventura-acondiciona-barrancos-para-evitar-inundaciones-y-aprovechar-la-lluvia",
+   "publicada": "2026-12-28T21:19+00:00",
+   "vista": "2026-12-28T22:14+00:00",
+   "resumen": "",
+   "texto": "Fuerteventura acondiciona barrancos para evitar inundaciones y aprovechar la lluvia\n Con estos trabajos, se garantizan las condiciones adecuadas para desaguar los caudales\nEl Consejo Insular de Aguas de Fuerteventura acondiciona los cauces de los barrancos de Gran Tarajal y Tarajalejo con trabajos de limpieza y mejora para mantenerlos en óptimas condiciones de desagüe, reducir los riesgos potenciales de inundación y potenciar el aprovechamiento del agua superficial.\nLa presidenta del Cabildo, Lola García, y el consejero de Aguas, Adargoma Hernández, han explicado este lunes en un comunicado que de esta manera se siguen promoviendo acciones para conservar, restaurar y limpiar los cauces públicos dependientes del Consejo Insular de Aguas, \"que son fundamentales para mejorar al aprovechamiento de un recurso tan necesario como el agua\".\nCon estos trabajos, se garantizan las condiciones adecuadas para desaguar los caudales, a través de la retirada de vegetación incontrolada, alguna arbustiva, que disminuye las secciones de paso y altera el funcionamiento hidráulico de las canalizaciones.\nAdemás, se acomete el acondicionamiento del lecho de los cauces mediante la redistribución de material de arrastre para evitar resaltes hidráulicos, evitando los riesgos de desbordamientos y afecciones a parcelas colindantes,\nTambién se aprovecha la actuación para mejorar la situación de conducciones hidráulicas existentes en los terrenos de dominio público hidráulico, evitando daños a los mismos y vertidos sin autorización, retirando incluso tramos de tuberías que han quedado en desuso o abandonadas, indica la nota.",
    "texto_estado": "descargado"
   }
  ]
