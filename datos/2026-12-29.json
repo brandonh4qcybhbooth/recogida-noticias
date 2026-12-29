@@ -1,0 +1,1063 @@
+{
+ "fecha": "2026-12-29",
+ "zona_horaria": "Atlantic/Canary",
+ "recogidas": [
+  {
+   "hora": "2026-12-29T00:18+00:00",
+   "por_fuente": {
+    "Euronews": 0,
+    "RTP": 0,
+    "BBC": 4,
+    "Al Jazeera": 1,
+    "DW": 0,
+    "NPR": 1,
+    "France 24": 0,
+    "EUobserver": 0,
+    "RTVE": 0,
+    "elDiario.es": 1,
+    "20minutos": 0,
+    "El Confidencial": 0,
+    "The Objective": 0,
+    "SIC Notícias": 3,
+    "CNN Portugal": 5,
+    "Notícias ao Minuto": 10,
+    "Renascença": 5,
+    "Canarias Ahora": 0,
+    "RTVC": 0,
+    "Diario de Avisos": 12,
+    "Canarias7": 5,
+    "La Provincia": 5,
+    "El Día": 10,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "Euronews",
+     "error": "HTTPError: 406 Client Error: Not Acceptable for url: https://www.euronews.com/rss"
+    },
+    {
+     "fuente": "RTP",
+     "error": "ValueError: no se encontraron noticias en la portada"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "Politico Europe",
+     "url": "https://www.politico.eu/",
+     "motivo": "bloquea a GitHub (403) desde el 23-dic-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "Europa Press",
+     "url": "https://www.europapress.es/",
+     "motivo": "bloquea a GitHub (403) desde el 18-dic-2026"
+    },
+    {
+     "fuente": "Diário de Notícias",
+     "url": "https://www.dn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 23,
+     "repetidas": 17,
+     "antiguas": 2,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T00:08+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-28T23:34+00:00"
+    },
+    "DW": {
+     "leidas": 121,
+     "repetidas": 20,
+     "antiguas": 101,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-28T19:26+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 9,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-28T23:12+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-28T20:29+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 12,
+     "antiguas": 8,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-28T19:01+00:00"
+    },
+    "RTVE": {
+     "leidas": 53,
+     "repetidas": 28,
+     "antiguas": 21,
+     "descartadas": 0,
+     "no_noticias": 4,
+     "sobran": 0,
+     "mas_reciente": "2026-12-28T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 101,
+     "repetidas": 78,
+     "antiguas": 18,
+     "descartadas": 4,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T00:01+00:00"
+    },
+    "20minutos": {
+     "leidas": 199,
+     "repetidas": 171,
+     "antiguas": 26,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2026-12-28T22:01+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 15,
+     "repetidas": 13,
+     "antiguas": 2,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-28T16:39+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-28T22:54+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 7,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-28T23:52+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 45,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-28T23:45+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 490,
+     "repetidas": 480,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T00:00+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 92,
+     "repetidas": 39,
+     "antiguas": 53,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-28T21:16+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 33,
+     "antiguas": 12,
+     "descartadas": 0,
+     "no_noticias": 15,
+     "sobran": 0,
+     "mas_reciente": "2026-12-28T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Diario de Avisos": {
+     "leidas": 20,
+     "repetidas": 8,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T00:01+00:00"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 90,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 5,
+     "sobran": 0,
+     "mas_reciente": "2026-12-28T23:05+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 13,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T00:07+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 8,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T00:16+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 60,
+     "repetidas": 13,
+     "antiguas": 47,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 51,
+     "repetidas": 14,
+     "antiguas": 36,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 0,
+     "antiguas": 20,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-20T18:21+00:00"
+    }
+   },
+   "noticias_nuevas": 62
+  }
+ ],
+ "noticias": [
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+   "enlace": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-29T00:02+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+   "texto": "Hasina's foiled homecoming tests India's gamble on Bangladesh\n- Published\nIndia has a Bangladesh problem again.\nJust when there were tentative signs of a reset with Dhaka, Sheikh Hasina's dramatic attempt to return home has threatened to derail it.\nThe ousted prime minister failed to cross the border on Monday, but managed to turn what might have been a question of extradition and accountability into a political spectacle - with India, once again, at its centre.\nStanding at the Petrapole border crossing in India, Hasina spoke to reporters twice, demanding: \"Why can I not be allowed to enter my own country?\"\nThe 79-year-old, who fled to India in August 2024 after a student-led uprising ended her 15-year rule, returned to the Indian side after the attempted crossing failed.\nBut she had made her point. Her son, Sajeeb Wazed, subsequently told Reuters that another attempt was unlikely, external until Bangladesh's government changed.\nThe political significance of the episode lies less in the failed crossing than in the change of narrative.\nHasina, sentenced to death in absentia for crimes against humanity over her government's deadly crackdown on protesters, has recast herself as a leader denied the right to return home.\nThe UN estimates that as many as 1,400 people were killed, mostly by security forces, during the uprising. Hasina rejects the conviction as politically motivated, while her trial raised questions about due process. Bangladesh, where her Awami League party is banned, says she will be arrested if she returns and has repeatedly sought her extradition from India.\nYet the border drama has given her a fresh political platform.\n\"We've seen multiple mass uprisings in recent years with unpopular leaders ousted. What makes the Bangladesh case unique is how a chastened leader bounced back so quickly to try to return. It doesn't usually work that way,\" Michael Kugelman, a senior fellow for South Asia at the Atlantic Council, told the BBC.\nPerhaps the more difficult question is what India hoped to achieve.\nDelhi has offered no public explanation of the episode. Claims that Indian agencies scripted the drama remain unsubstantiated. But Hasina has lived in India since fleeing Dhaka, and the spectacle has inevitably drawn attention to the political space she continues to enjoy there, despite Bangladesh's demands for her extradition.\nAvinash Paliwal, a scholar of South Asian politics at SOAS University of London, cautions against describing Hasina's foiled homecoming as \"unprecedented\".\n\"India has hosted Sheikh Hasina in exile before and helped curate her homecoming. What is unprecedented is Dhaka's measures to stop her from crossing the border. It has put Dhaka under immense pressure about next steps and what to do with the Awami League as a political party,\" Paliwal told the BBC.\nIndia had sheltered Hasina in exile from 1975 to 1981, following the assassination of her father, Sheikh Mujibur Rahman, before she returned to Bangladesh.\nFor Sreeradha Datta, a specialist in India-Bangladesh relations, the political outcome has been striking.\n\"India has turned an accused person into a hero. That is perhaps its biggest gain from this episode,\" she says. \"The narrative has changed completely.\"\nHasina can now claim she is willing to face even a death sentence, while portraying the government in Dhaka as unwilling to let her return.\n\"She says she isn't afraid of the death sentence. That will make headlines everywhere. India has handed her a powerful political platform,\" Datta says.\nIn the process, she argues, Hasina has managed to look politically bigger than Tarique Rahman, Bangladesh's new prime minister.\nThat is an uncomfortable development for Rahman's governing Bangladesh Nationalist Party (BNP).\nHaving emerged from years of political exclusion under Hasina, the party might have expected to dominate the post-uprising landscape.\nInstead, it has found itself reacting to her manoeuvres. \"The BNP has been caught completely unprepared. It didn't expect Hasina to turn up, and now it has helped make a hero out of someone it considers a fugitive,\" Datta says. \"I don't understand why the BNP didn't take the bait.\"\nBut the immediate risks are more serious than a political embarrassment.\nDhaka has warned that Hasina would be arrested on arrival. Allowing her to return could trigger unrest among parties and constituencies that demand accountability for the crackdown. Arresting her would raise difficult questions about her safety and the implementation of the death sentence.\nPaliwal sees a further danger. A crackdown on Awami League cadres could deepen the cycle of confrontation rather than contain it.\n\"The trigger for further unrest is very real and chances are high. Dhaka is likely to crack down against Awami League cadre harder and thus sow the seeds for an equally violent resistance,\" he says.\nDelhi's interest, Paliwal argues, is not confined to Hasina or her family. It wants the Awami League to return to mainstream national politics and is keen to prevent its political extinction.\n\"A Dhaka without Awami League as a political force is viewed as a national security risk by Delhi.\n\"From an Indian standpoint, it is better to use its influence to make this happen instead of having to deal with an unfriendly, right-wing Islamist coalition of parties in Bangladesh. This is a consensus issue in India across its political spectrum. The risk of making the BNP government more adversarial is less than an Awami League wipeout.\"\nFor India, the immediate calculation is also shaped by security.\nKeeping Hasina on its soil avoids the risks of handing her over to a government that has promised to execute her.\nKugelman says India would want assurances that, if she returned, she would be taken promptly to a safe place, with limited risk of violence.\n\"India appears to be prioritising its close relationship with Hasina over its important relationship with Bangladesh. Delhi's view is clearly that Hasina is not a fugitive and that on Indian soil she'll be treated as a respected guest - and afforded the freedoms given to the trusted friend that she is.\"\nThat is a potentially expensive choice.\nFor one thing, India has an entire country to engage with, not just one former prime minister. The episode risks reinforcing the perception in Dhaka that Delhi remains invested in the political fortunes of the Awami League rather than accepting Bangladesh's changed political landscape.\n\"If India chooses to place all its eggs in this one leaky basket, it will be making a blunder of monumental and historic proportions,\" noted Zafar Sobhan, editor of the Dhaka-based weekly newspaper Counterpoint.\nThe timing is particularly unfortunate.\nTarique Rahman had reportedly indicated an interest in visiting India in January, offering an opportunity to begin repairing relations.\n\"As far as India is concerned, the ball is now in Rahman's court. He can let this incident pass and still visit India as being discussed. Or he can continue making the demand for Hasina's extradition from India and cancel another visit,\" says Paliwal.\n\"If that happens, then the bilateral relationship will become outrightly hostile.\"\nThere is plenty of practical business to attend to, from energy co-operation and border management to transit, visas and the Ganges water-sharing treaty.\nThe economic relationship has also proved surprisingly resilient. Indian government figures put bilateral merchandise trade at $12.36bn in 2025-26, down from $13.49bn the previous year. Bangladesh remains India's largest trading partner in South Asia.\nShafiqul Alam, editor of the English-language daily Daily Waadaa and former press secretary to the Muhammad Yunus-led interim government that replaced Hasina's ousted administration, believes the damage from the latest episode \"appears permanent\".\n\"Will Tarique Rahman still go ahead with his planned tour to India? I doubt it.\"\nAlam also believes the border drama appeared \"carefully choreographed\" to portray Hasina as a leader attempting to return with dignity.\nWhat happens next is uncertain.\nHasina may try again, India may decide that keeping her on its soil is the safer option, or the two governments may eventually explore an arrangement.\nKugelman does not rule out a negotiated understanding, but believes Hasina is trying to mobilise her supporters and wait for a government under growing pressure to offer better terms.\n\"She is trying to fire up her base, get it angry at the government for creating conditions that make a return unsafe, and playing a long game with the hope that an increasingly beleaguered and besieged government would eventually be prepared to offer a deal with more favourable conditions for a return,\" he says.\nHasina may have failed to cross the border, but she has succeeded in reopening a much bigger contest over Bangladesh's political future - and India's place in it.\nWhether Delhi can preserve its influence without further alienating Dhaka, or whether Hasina's move will deepen the rupture, remains an open question. As Kugelman puts it: \"And who knows what tomorrow will bring?\"\nRelated topics\n  - Published24 November\n  - Published10 November\n  - Published28 August",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Funeral held for Hezbollah commander killed in Israeli strike",
+   "enlace": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-27T17:51+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+   "texto": "Funeral held for Hezbollah commander killed in Israeli strike\n- Published\nCrowds of supporters have taken to the streets of Beirut for the funeral of Hezbollah's top military commander who was assassinated in an Israeli air strike in the south of the Lebanese capital.\nThe Israel Defense Forces (IDF) said in a social media post on Saturday that it hit Bilal Abu Issa, chief-of-staff for the Iran-backed Shia Islamist group, \"at a hideout in the Mount Lebanon area in order to remove an immediate threat\".\nHezbollah confirmed the death of its \"senior Jihadi commander\" Abu Issa \"following a treacherous Israeli attack\".\nThe strike marks Israel's most significant attack on the Lebanese armed group since Gadi Eisenkot replaced Benjamin Netanyahu as prime minister this month.\nLebanese President Joseph Aoun condemned the strike that killed Abu Issa as \"unacceptable\", saying it \"adds to the series of violations by Israel\" of a US-brokered ceasefire deal.\nIsrael's Defence Minister Avigdor Lieberman said its military \"will act on all fronts to prevent our enemies from recovering, building up their strength and returning to threaten\" his nation.\nIsrael also killed a Hamas West Bank leader, Shakib al-Awiwi, in a strike near Gaza City on Saturday - one of 11 people Gaza's emergency services said were killed by Israel that day.\nAbu Issa was second in command to Hezbollah Secretary-General Naim Qassem, taking on the role about one year ago.\nSpeaking at the funeral, the head of Hezbollah's executive council, Ali Damous, said \"in loyalty to the blood\" of Abu Issa \"we will continue our action with full determination and strength in rejection of the government's unjust decisions\".\nHe also warned that the killing \"opens a new phase ... marked by US-Israeli escalation, and will have dangerous consequences and repercussions not only for Lebanon, but for the whole region\".\nHe is the third Hezbollah military chief to have been killed by Israel since October 2023, when the group began firing at Israeli positions in what it said was in support of Palestinians in Gaza.\nAfter an initial ceasefire beginning in November 2024, fighting resumed in March this year when Hezbollah launched rockets into Israel in retaliation for the killing of Iran's supreme leader in an Israeli strike at the start of the US-Israeli war against Iran.\nIsrael, Lebanon and the US agreed another ceasefire framework in June providing for Hezbollah's disarmament and the gradual withdrawal of Israeli forces from southern Lebanon.\nHowever, Hezbollah has rejected the plan, while Israeli forces continue to occupy dozens of towns and villages in southern Lebanon while carrying out strikes on what they say are Hezbollah fighters, weapons and infrastructure.\nIsrael says it is allowed to launch operations in Lebanon that prevent Hezbollah from attacking it under the terms of the ceasefire agreement.\nIt accused Abu Issa of directing combat operations and of being behind Hezbollah's \"force build up, operational planning and reconstruction efforts\".\nHezbollah said Abu Issa joined the ranks in the mid-1980s and participated in high-profile operations prior to the end of Israel's occupation of southern Lebanon in 2000.\nIt said he led the organisation's military operations during Israel's \"Operation Protective Edge\" - the 2014 Gaza war - and oversaw operations to build capacity in his final role as military commander.\nAt least 4,390 people have been killed in Israeli attacks in Lebanon since March, including 660 children and women, according to the Lebanese health ministry, whose figures do not differentiate between combatants and civilians.\nIsraeli authorities say at least 41 Israeli soldiers and one military contractor have been killed during combat operations in Lebanon, while two civilians have been killed by Hezbollah attacks in Israel and a third civilian by Israeli shelling.\nThe assassination of Abu Issa could have regional implications, Dr Randa Slim, head of the Middle East Program at the Stimson Center in Washington DC, told the BBC.\n\"Iran has vowed in the past that they would react to any attack on Beirut's southern suburbs, or any attack targeting senior Hezbollah people, with their own on Israel. We don't know if Iran will follow up on this claim, this vow, but we will see,\" she said.\nSeparately, Israel's military and ShinBet - Israel's domestic security agency - said in a joint statement that a strike near Gaza City had \"eliminated\" Shakib al-Awiwi, whom they described as the head of Hamas' West Bank headquarters.\nIt said Awiwi was among 1,000 individuals released in 2011 as part of a prisoner exchange for an Israeli soldier held hostage by Hamas, and had since been involved in \"directing Hamas efforts to advance attacks\" in the West Bank.\nHamas acknowledged Awiwi's death, according to news agency AFP, saying he was \"a member of the movement's West Bank leadership office\".\nThe Palestinian Civil Defence in Gaza said one other person was killed in the operation against Awiwi and nine more in other Israeli operations on Saturday. Among the reported deaths was a 12-year-old child in Jabalia, it said.\nThe IDF said it had \"eliminated [two] terrorists\" in northern Gaza who crossed the Yellow Line - which demarcates the two-thirds of the strip that Israeli troops occupy - and told AFP that it struck \"several terrorists\" in Gaza City and Al-Shati refugee camp.\nIt told AFP that it was not aware of any incidents in Jabalia, where the child was allegedly killed, nor Khan Younis, where the civil defence agency had said another man had been shot.\nPalestinian health officials have previously said at least 57 Palestinians have been killed in attacks since Eisenkot took office, among them at least seven children and four women. Israel says it has killed at least 24 Hamas and allied Islamic Jihad militants in that time.\nMore than 1,700 people in Gaza have been killed in Israeli attacks since the start of the ceasefire on 10 October last year, according to Gaza's Hamas-run health ministry, whose figures are considered reliable by the UN.\n  - Published1 day ago\n  - Published5 December\n  - Published6 August",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+   "enlace": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-27T09:13+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+   "texto": "Scores injured as pro-Netanyahu protesters clash with Israeli police\n- Published\nDozens of people including police officers have been injured after anti-government protests descended into violent clashes on the streets of Tel Aviv.\nIsraeli police used stun grenades as hundreds of right-wing demonstrators broke through security perimeters onto the city's main Ayalon Highway on Saturday.\nIsrael's Magen David Adom (MDA) ambulance service said it treated 123 people including 37 officers. The police said 29 \"rioters\" had been arrested.\nThe demonstrations, which have taken place over several weekends, are in support of ousted Prime Minister Benjamin Netanyahu, who was recently replaced by a minority government led by Gadi Eisenkot.\nNetanyahu has accused Eisenkot of entering office only by garnering the support of \"Israel's enemies\". His new government's appointment was supported by Arab-led parties.\nNetanyahu has vowed that rallies would continue until Eisenkot's ouster. His successor said he supported Israelis' right to protest but warned that a clear line must be drawn between legitimate rallies and \"dangerous, false incitement\".\nSeveral protesters threw rocks, set fires in the street, and set off firecrackers and flares, while police deployed water cannons.\nMDA said that 74 of the people it treated - including 23 police officers - required further hospital treatment. The other 49 people - including 14 officers - were treated on-site.\nIsraeli police said 31 officers had been injured in Saturday's protests.\n\"We will continue to allow everyone to make their voices heard and exercise their right to protest, but we will not allow violence, harm to police officers or endangerment of human life,\" they added.\nEisenkot also said on Saturday that several Israelis had separately been arrested for threatening elected officials and planning an assassination, calling the matter a \"direct and immediate threat\" to Israel's stability.\nThe office of Israel's internal security minister Yair Golan office said he was set to hold an emergency meeting with the prime minister on Sunday to \"address the escalation in violent incidents and attempted lynchings across the country\".\nAnti-government street protests over the past few weeks have often turned violent. Last weekend, more than 30 people were taken to hospital including 13 officers following protests in Tel Aviv, while dozens were arrested.\nNetanyahu has described such rallies against Eisenkot's coalition government - formed last month - as a \"fight\" for their home and identity, adding that the government should have a \"solid Jewish majority\".\nHe also rallied against the Arab-led parties during and after the election, claiming they were supporters of terrorism, which they rejected as unfounded and accused him of stoking racism.\nWhile Eisenkot's minority government was only able to win a confidence vote with the help of Israel's Arab parties, they are not part of his broad coalition, which includes ultra-Orthodox former partners of Netanayhu's right-wing administration.\nEisenkot, a former head of the Israeli military who leads the centrist Yashar party, called for calm after recent violence against Arab people and asked his opposition to \"act responsibly\".\nRecent protests have seen Israeli protesters repeatedly assault Arab citizens, who make up around a fifth of the country's population. Earlier this month, Arab motorists were pulled from their vehicles to racist chants.\nNetanyahu, Israel's longest-serving prime minister, who still commands significant domestic support, has become an increasingly divisive figure among Israelis over the past four years and has faced particular criticism over his handling of the Gaza war.\nEisenkot's election is seen by many - both inside Israel and outside it - as an important moment of change.\nRelated topics\n  - Published11 December",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "How Canada is turning its cultural hits into a soft power play",
+   "enlace": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-29T00:08+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.",
+   "texto": "How Canada is turning its cultural hits into a soft power play\n- Published\nSophy Romvari's debut feature film Blue Heron won critics' awards in New York and Chicago and made Barack Obama's list of favourite movies, external of the year.\nThe low-budget independent drama is also deeply Canadian: set on Vancouver Island, it's inspired by Romvari's upbringing as a child of Hungarian immigrants.\n\"It's very much based on human experience that I think is accessible to anyone who's experienced any level of grief, and we all do,\" the Toronto-based director told the BBC.\nCanada's film and television industry has made a lot of money providing generic backdrops for stories set in American cities (think American Psycho's New York or Mean Girls's Chicago, both filmed in Toronto, or Brokeback Mountain's Wyoming, filmed in Alberta).\nThis year, however, stories set and told in Canada by Canadians took the world by storm, from Blue Heron to the unstoppable ice hockey romance Heated Rivalry, to Nirvanna the Band the Show the Movie, a sci-fi comedy film set in Toronto that became a surprise cult hit in countries as far away as South Korea.\nThe soft power of cultural influence has long been used by countries as a way to expand global influence and attract investment.\nSouth Korea's K-pop is one obvious example, backed by government policies to expand the influence of Hallyu, or the \"Korean Wave\", where pop stars have sometimes doubled as public diplomats. It has translated to a significant jump in culture exports for South Korea now valued at nearly $15bn (£11.7bn), according to public data.\nNow, the Carney government is doubling down on support for the arts and betting on storytelling as its own soft power tool to strengthen Canada's sovereignty in the face of US President Donald Trump's tariffs and 51st state comments.\n- No big names. No big budget. But Heated Rivalry is a big hit \n  - Published8 February\nCanadian arts grants have existed for decades, in part due to Canada's sensitivity to the need to safeguard its own cultural identity to counter Hollywood's massive influence.\nThey helped Canadian artists survive — and in some cases thrive — though supporters and critics alike have said they can be bureaucratic, outdated, or push artists to make their visions grant-friendly.\nMark Carney announced in his latest budget another boost: a tax break for artists on up to $45,000 in annual business income derived from original creative work.\nIt promises to give Canadian filmmakers, musicians, writers and poets the financial breathing room to continue making art \"that makes Canada sound and feel like no other country on Earth\", the prime minister said in November.\nIt comes after Carney, who spent years living in the UK, successfully lobbied to get Canada into Eurovision, even though the song contest has little following in the country. That sets it apart from Australia, another Commonwealth country whose entry in 2015 was driven by a large domestic Eurovision fanbase.\nNot only will the country's talent be on full display to an audience of more than 130 million, but it will serve as a demonstration of the cultural connections between Canada and the European Union as Canada pushes to become the first-ever \"associate member\" of the bloc.\nFor Canada, Eurovision is a chance to reinforce its \"already positive image\" to millions of Europeans, said Dean Vuletic, a Luxembourg-based historian of contemporary Europe who has written a book about the contest.\nIt is also an opportunity to highlight its unique features like its French and English identity, its diversity and Indigenous cultures.\n\"It would be showing Canada as a cultural power, independent of the United States,\" said Vuletic.\nCarney is not the only prime minister wagering on culture as a viable export for Canada.\nHis predecessor, Justin Trudeau, launched a production company in September called Hope & Hard Work, focused on developing Canadian content, including television series, films and documentaries.\nThe goal, according to the company, is to support storytelling that \"inspires conversation and resonates in Canada and internationally\".\nCanada arguably had one of the biggest entertainment successes of 2026.\nHeated Rivalry, a television series set in a fictionalised world of professional ice hockey that follows a budding romance between two players, one of them a Canadian from Ottawa, took the world by storm early this year and launched its two stars into the A-list celebrity stratosphere.\nBased on a novel by Nova Scotia author Rachel Reid and filmed entirely in Ontario, episodes averaged 10.6 million viewers in the US alone, and HBO Max says it is the most-watched scripted series it has ever acquired. Its highly anticipated second season is due in the spring.\nCreators of the show credit its Canadian DNA for its success. The series tackles a same-sex relationship between two high-profile professional athletes head on — something that US studios approached about the project in its early stages wanted to tone down. Fearing he would lose creative control, creator Jacob Tierney kept the project in Canada.\nIn addition to creative freedom, producing the series on Canadian soil opened the door to more than C$3m in public funding. Fans of the show include Carney himself, who said it models \"a fundamental Canadian value … that people should be able to be whoever they want to be. To love whoever they want to love\".\nCanada is not unique in supporting its artists. The UK, Australia and France also offer tax credits for creative projects developed on their shores.\nBut its model has been hailed by outsiders as \"generous\" and effective, external in giving artists the freedom to take creative risks, while also achieving the policy objective of exporting Canadian culture globally.\nIt has been central to its survival as a distinct nation for decades, argued Mariane Bourcheix-Laporte, a cultural policy scholar with McMaster University in Hamilton, Ontario.\n\"From British Columbia to the Atlantic provinces, there are very different cultures, very different peoples, even languages, and you have to kind of make everybody come together under this idea of what Canada is,\" Bourcheix-Laporte said.\n\"Canada has always, as a nation and the state, intervened in order to create this sense of what is Canadian identity, which still is a difficult thing to define today.\"\nThere are any number of examples of shows and movies that never achieved great acclaim beyond Canada's borders but are loved at home, like long-running Toronto detective series Murdoch Mysteries or small-town sitcom Letterkenny (co-created by Heated Rivalry's Tierney).\nRomvari said she was still shocked by Blue Heron's global success - a film made on a shoestring budget of around $500,000 and funded mostly by Canada's arts grants - but she suspects its authenticity is what resonated with viewers.\n\"Perhaps being granted the opportunity to make exactly the film I wanted to make, I was able to make a film that did speak to more people more broadly because it's deeply personal,\" she said.\nCanadian grants are built to incentivise creators to tell such personal stories, and that can put the final product at odds with what Hollywood considers marketable, she said.\nBut it's that creative freedom that has allowed Canadian creators to push boundaries, sometimes to huge acclaim. Romvari cites Nathan Fielder's film You Can See Everything as one example.\nFielder, a Canadian from Vancouver who got his start on the CBC satirical news show This Hour Has 22 Minutes, made one of the most talked-about films of the year that fascinated audiences.\nBacked by Manhattan-based production firm A24, the film was made with a seven-person crew, echoing the scrappy, small-scale approach many Canadian filmmakers know well.\nThose limitations, Romvari said, have \"led to a lot of really interesting and engaging films that blend the genres of fiction and documentary\", like Fielder's hit.\n\"You don't have to have a huge celebrity to sell that concept, and I think that Canada is uniquely positioned for that kind of filmmaking,\" she said.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "British couple imprisoned in Iran plead for international help",
+   "enlace": "https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help?traffic_source=rss",
+   "publicada": "2026-12-28T23:34+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "Craig and Lindsay Foreman, on hunger strike in Evin Prison, urge governments and global bodies to help free them.",
+   "texto": "British couple imprisoned in Iran plead for international help\nCraig and Lindsay Foreman, on hunger strike in Evin Prison, urge governments and global bodies to help free them.\nA British couple who have been held in Iran since January 2025 have called on European governments, international bodies and the media to help secure their release.\nCraig and Lindsay Foreman made the appeal in a letter released by their supporters on Monday while on hunger strike inside Tehran’s Evin Prison, according to the AFP news agency.\nTwo other foreign detainees signed the letter: Turkish aid worker Serkan Eren and German documentary filmmaker Bastian Brusecke.\n“We are several innocent European citizens writing this letter from Evin Prison in Iran as an act of desperation to plead for help,” the four wrote, saying they risked “further harsh punishment for contacting the ‘outside world’”.\nThey said they had been “arbitrarily detained between 18-32 months” and subjected to “cruelty, lies, and injustice” over “completely false allegations”.\n“We are asking for help to find justice and our release to return home,” they added.\nJailed for espionage\nThe couple, both in their 50s, were arrested during a round-the-world motorcycle trip and handed 10-year prison sentences for “espionage” in February, charges they deny.\nIran’s judiciary news agency Mizan said in February 2025 that the pair had gathered information in several provinces while posing as tourists and were “cooperating with covert institutions linked to the intelligence services of hostile and Western countries”.\nAccording to his family, Craig Foreman’s sentence was lengthened by two years in mid-July after he spoke to the media.\nThe Foremans resumed a hunger strike in early December, having ended an earlier protest in August.\n‘Arbitrary’ detention\nIn mid-December, UK Foreign Secretary Ed Miliband described the couple’s imprisonment as “arbitrary”.\nJoe Bennett, Lindsay Foreman’s son and family spokesman, said he hoped Monday’s letter would lead to “a wider conversation between the governments involved about what can be achieved collectively”.\nThe pair entered Iran from Armenia in December 2024, despite warnings from relatives and the UK Foreign Office, which advises against all travel to the country. They acknowledged ignoring the advice during what they called their “slightly bonkers” motorbike journey.\nBefore their arrest, Lindsay Foreman wrote on Facebook that she had been having “an amazing time” in Iran, while Craig Foreman praised its “lovely people”.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "NPR",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Cubans in Florida rejoice, see glimmer of hope in US strike",
+   "enlace": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
+   "publicada": "2026-12-28T23:12+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. Many in the diaspora have long despaired that the U.S. has not taken more steps to bring down the Communist-led government.",
+   "texto": "Cubans in Florida rejoice, see glimmer of hope in US strike\nMIAMI — Before dawn, hundreds of Cubans gathered in the streets of Florida's Little Havana, outside a restaurant and bakery known as the hub of the diaspora in Miami.\nThey were euphoric at the news that President Donald Trump had launched a strike on Cuba to destroy a military facility. Many have been waiting decades for an end to Communist rule on the island.\nCubans and Cuban-Americans carried flags and signs of \"Patria y Vida,\" or \"Homeland and Life,\" the rallying cry for anti-government protests that erupted in Cuba in 2021. Others were banging pots and shouting \"Viva Cuba Libre\" outside the restaurant Versailles, a popular hangout spot for Cuban exiles.\n\"There hasn't been a glimmer of hope that the long nightmare of the Cuban people is going to finally be over until this morning,\" Miami Mayor Eileen Higgins told NPR. \"People are filled with joy about it.\"\nAs the crowds grew, Miami officials shut down a stretch of one of the main traffic arteries in Miami, known as Calle Ocho. They sang the lyrics to Cuban salsa artist Willy Chirino's \"Nuestro Dia (Ya Viene Llegando),\" which has evolved into an anthem for exiles' desire for a political change in Cuba.\nArtist Luis Manuel Otero Alcántara, who served five years as a political prisoner connected to his role in the 2021 anti-government protests, sought exile in Miami earlier this year, was among those celebrating.\n\"There's definitely a mix of happiness and concern because you know you have brothers, sons, and friends who are imprisoned, and the regime can retaliate against them,\" Otero Alcántara told Miami member station WLRN. \"And we feel happy because we know this is a big step toward freedom for Cuba.\"\nIn Tampa, Cubans gathered at a memorial that honors the four pilots known as Brothers to the Rescue whose two planes were shot down by the Cuban military in 1996. (Cuba said the planes were within their international airspace and were dropping anti-government leaflets.)\nSome Cubans also gathered near Mar-a-Lago, where Trump has been staying for the past few weeks, to demonstrate support, waving flags and signs that said \"freedom for Cuba.\"\nIn the Miami suburb of Hialeah, where three out of four residents are Cuban or Cuban-American, people were video-calling relatives and glued to their smart phones as they scrolled through news reports.\nHialeah Mayor Bryan Calvo told WLRN that there is a strong connection between the municipality and people who still live in Cuba.\n\"It's a good day,\" Calvo said. \"People have been waiting 68 years for something to happen with Cuba.\"",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "elDiario.es",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "España, en el epicentro de la factura climática mundial",
+   "enlace": "https://www.eldiario.es/sociedad/espana-epicentro-factura-climatica-mundial_1_13762441.html",
+   "publicada": "2026-12-29T00:01+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "El tren de borrascas del invierno y los incendios forestales son dos de los fenómenos extremos más costosos de 2026, con unas pérdidas de más de 7.000 millones de euros De criticar las soluciones a gestionar la “amenaza económica”: PP y Vox frente al agujero millonario de la crisis climática Dos de catástrofes climáticas más destructivas desde el punto de vista económico de 2026 golpearon a España. El tren de borrascas de principios de año y los incendios forestales del verano están entre los diez fenómenos extremos más costosos, según el cálculo anual de la organización Christian Aid. Solo es",
+   "texto": "España, en el epicentro de la factura climática mundial\nDos de catástrofes climáticas más destructivas desde el punto de vista económico de 2026 golpearon a España. El tren de borrascas de principios de año y los incendios forestales del verano están entre los diez fenómenos extremos más costosos, según el cálculo anual de la organización Christian Aid.\nSolo estos dos eventos le costaron a España más de 7.000 millones de euros, concluye el trabajo. La lista general incluye desde los graves episodios de tormentas en EEUU — el primero del ránking, con 54.000 millones de euros—, el tren de borrascas e inundaciones en Europa —que afectó a la península—, tifones, sequía, incendios o la tragedia del glaciar destruido en Nepal. Un calendario de desastre que abarca casi todos lo meses.\nLos datos de 2026 reafirman lo expuesta que está España y la factura que ya paga por la crisis climática. El país es el segundo de toda la Unión Europea en daños per cápita acumulados desde 1980. Y la previsión es que siga creciendo.\n    \n    Los costes económicos del cambio climático no son una amenaza distante, sino que están siendo pagados ya por las personas a lo largo del globo en forma de vidas e infraestructuras y economías destruidas\nEl director del Centro Nacional de Investigación Científica de Francia, Davide Faranda, explica que “los costes económicos del cambio climático no son una amenaza distante, sino que están siendo pagados ya por las personas a lo largo del globo en forma de vidas e infraestructuras y economías destruidas”.\nLa factura general es mil millonaria. Estos diez fenómenos extremos provocados por el cambio climático causado por los humanos suman unos 127.000 millones de euros en pérdidas, solo según los datos de las compañías de seguros, que “únicamente cuentan una parte de la historia” —explica este informe—. “Muchos de los países más empobrecidos tienen muy poca cobertura, por lo que sus pérdidas son difíciles de estimar”.\nEspaña es uno de los países europeos más vulnerables a la crisis del clima. Ya sea en forma de sequías más severas, inundaciones generadas por el incremento de las lluvias violentas, desertificación o incendios forestales, el calentamiento global afecta de manera aguda.\nLa sequía de 2023 fue calificada en su momento como uno de los impactos más costosos, al igual que lo fue la dana que asoló Valencia y Albacete en 2024. En este curso, lo han sido las tormentas consecutivas y los fuegos.\nEl tren de borrascas que cruzó la península ibérica a finales de enero y en febrero causó unas pérdidas directas a España de más de 3.500 millones de euros, recopilan los investigadores. Los científicos explicaron entonces que el debilitamiento de la corriente en chorro contribuía a que las tormentas que debían recorrer el norte bajaran hasta España. Y esa corriente se debilita porque el Ártico se calienta aceleradamente y la diferencia de temperatura entre el norte y el sur se estrecha.\nEn apenas seis semanas, seis borrascas de alto impacto obligaron a evacuar a miles de personas, hubo desbordamientos de ríos y cortes de carreteras. Leonardo dejó una fallecida en España.\nLa alteración de la corriente es “una de las expresiones de lo que está provocando el aumento de temperaturas por las emisiones de gases de efecto invernadero”, avisaban en ese momento los científicos.\nUnos meses después, la acumulación de semanas secas y severamente calurosas explotó en forma de incendios forestales devastadores. 2026 ha sido el segundo peor año en superficie quemada, pero ha registrado el mayor incendio forestal de la historia del país y, por primera vez, se declaró el estado de emergencia nacional por las llamas. Ahora, el cálculo económico sitúa las pérdidas en más de 3.700 millones de euros.\nEste tipo de estudios intentan poner números a la destrucción que ya está provocando el cambio climático. También indican que, en no pocas ocasiones, las poblaciones más empobrecidas son también las más dañadas. A veces es incluso difícil medir los impactos en esos territorios. Ilustra este fenómeno la riada mortal que padeció Nepal en agosto pasado.\nLos cálculos económicos hablan de más de 2.500 millones de euros perdidos, pero la factura en vidas humanas alcanza los 5.000 muertos. Ningún otro de los desastres climáticos de este ránking, ni los que suman más perjuicio económico, se acerca a ese volumen perdidas humanas.\n    \n    Más allá de los números, en este trabajo hay incontables historias de vidas perdidas, familias obligadas a dejar sus casas, agricultores en ruina y poblaciones intentando reconstruirse tras los desastres climáticos\nUn estudio del World Weather Attribution y glaciólogos internacionales ha confirmado que décadas de cambio climático debido a la quema de combustibles fósiles contribuyeron de forma decisiva al catastrófico derrumbe de rocas y hielo. El aumento de temperaturas aceleró el deshielo del permafrost y al adelgazamiento de los glaciares, lo que influyó en el catastrófico colapso.\nPatrick Watt, CEO de la organización que elabora el informe, recuerda que “más allá de los números, en este trabajo hay incontables historias de vidas perdidas, familias obligadas a dejar sus casas, agricultores en ruina y poblaciones intentando reconstruirse tras los desastres climáticos”.\nEn resumen: lo que muestra este informe es el creciente coste humano y económico del cambio climático, a medida que la quema continuada de combustibles fósiles provoca fenómenos meteorológicos cada vez más extremos.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "SIC Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Finlândia mantém investigação a entrada de míssil russo apesar de apelo de Putin",
+   "enlace": "https://sicnoticias.pt/mundo/2026-12-28-finlandia-mantem-investigacao-a-entrada-de-missil-russo-apesar-de-apelo-de-putin-27e96353",
+   "publicada": "2026-12-28T23:52+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "P residente russo telefonou ao homólogo finlandês, Alexander Stubb, pedindo desculpa e garantindo que se tinha tratado de \"uma falha técnica\".",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: HTTP Forbidden for url: https://sicnoticias.pt/mundo/2026-12-28-finlandia-mantem-investigacao-a-entrada-de-missil-russo-apesar-de-ap"
+  },
+  {
+   "fuente": "SIC Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Metro de Lisboa terá serviços mínimos durante greve na passagem de ano",
+   "enlace": "https://sicnoticias.pt/pais/2026-12-28-decretados-servicos-minimos-durante-passagem-de-ano-na-greve-do-metro-de-lisboa-00ef4026",
+   "publicada": "2026-12-28T23:50+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "Foram fixados serviços mínimos para a circulação de comboios entre as 19:00 de 31 de dezembro e as 02:00 de 1 de janeiro, período durante o qual haverá uma \" abertura seletiva de estações \" .",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: HTTP Forbidden for url: https://sicnoticias.pt/pais/2026-12-28-decretados-servicos-minimos-durante-passagem-de-ano-na-greve-do-metro"
+  },
+  {
+   "fuente": "SIC Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Vandalismo em Torres Vedras? Sete contentores de lixo incendiados, PSP está a investigar",
+   "enlace": "https://sicnoticias.pt/pais/2026-12-28-vandalismo-em-torres-vedras--sete-contentores-de-lixo-incendiados-psp-esta-a-investigar-ebe2753e",
+   "publicada": "2026-12-28T23:43+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "Incidente aconteceu na última madrugada em três ruas diferentes. V ários moradores da cidade de Torres Vedras relataram ter ouvido o barulho de explosões .",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: HTTP Forbidden for url: https://sicnoticias.pt/pais/2026-12-28-vandalismo-em-torres-vedras--sete-contentores-de-lixo-incendiados-psp"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"Borja Sainz foi um dos homens do jogo\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/borja-sainz-foi-um-dos-homens-do-jogo/6b32f48f0cf2c0fc744bb4d8",
+   "publicada": "2026-12-28T23:45+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "&lt;p&gt;Francesco Farioli, treinador do FC Porto, deixou elogios &#xe0; exibi&#xe7;&#xe3;o de Borja Sainz, que marcou um dos golos na vit&#xf3;ria frente ao Nacional (3-1). O t&#xe9;cnico italiano diz mesmo que o espanhol foi um dos &quot;homens do jogo&quot;.&amp;#xa0;&lt;/p&gt;",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"Recorde de vitórias? Diz muito sobre o que os jogadores têm feito\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/recorde-de-vitorias-diz-muito-sobre-o-que-os-jogadores-tem-feito/6b32f3e00cf2c0fc744bb4d7",
+   "publicada": "2026-12-28T23:42+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "&lt;p&gt;Francesco Farioli fez hist&#xf3;ria ao tornar-se no treinador com mais vit&#xf3;rias nos primeiros 50 jogos na Liga (43). Questionado sobre o recorde, o t&#xe9;cnico do FC Porto deu cr&#xe9;dito aos jogadores.&amp;#xa0;&lt;/p&gt;",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"A vitória desta noite fecha um capítulo\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/a-vitoria-desta-noite-fecha-um-capitulo/6b32f35e0cf2c0fc744bb4d6",
+   "publicada": "2026-12-28T23:40+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "&lt;p&gt;Francesco Farioli, treinador do FC Porto, afirmou que a vit&#xf3;ria desta segunda-feira frente ao Nacional &quot;fecha um cap&#xed;tulo&quot;, referindo-se ao ano de 2026. O t&#xe9;cnico italiano olhou ainda para um m&#xea;s de janeiro &quot;ocupado&quot;.&amp;#xa0;&lt;/p&gt;",
+   "texto": "\"A vitória desta noite fecha um capítulo\"\n\t                Há 37 min\n\t            \nFrancesco Farioli, treinador do FC Porto, afirmou que a vitória desta segunda-feira frente ao Nacional \"fecha um capítulo\", referindo-se ao ano de 2026. O técnico italiano olhou ainda para um mês de janeiro \"ocupado\".",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"Processo disciplinar? Agradeço o apoio do clube...\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/processo-disciplinar-agradeco-o-apoio-do-clube/6b32f2910cf22114c912c96d",
+   "publicada": "2026-12-28T23:36+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "&lt;p&gt;O Conselho de Disciplina da FPF confirmou a abertura de um processo disciplinar a Francesco Farioli, treinador do FC Porto. O t&#xe9;cnico dos drag&#xf5;es n&#xe3;o quis comentar o caso, mas agradeceu o apoio do clube.&amp;#xa0;&amp;#xa0;&lt;/p&gt;",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"O erro individual pesa muito...\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/o-erro-individual-pesa-muito/6b32efa10cf294b9345ef6d2",
+   "publicada": "2026-12-28T23:24+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "&lt;p&gt;Jo&#xe3;o Henriques, treinador do Nacional, em confer&#xea;ncia de imprensa ap&#xf3;s a derrota com o FC Porto. O t&#xe9;cnico dos insulares assumiu que o erro paga-se caro neste n&#xed;vel.&amp;#xa0;&lt;/p&gt;",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "UE manifesta preocupação com ação dos EUA e pede \"máxima contenção\"",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3106030/cuba-ue-manifesta-preocupacao-com-acao-militar-dos-eua-e-pede-maxima-contencao#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-29T00:00+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "",
+   "texto": "A União Europeia (UE) manifestou hoje à noite preocupação com a ação militar dos Estados Unidos em território cubano e defendeu \"máxima contenção\" entre todas as partes, sublinhando que tem defendido \"reformas pacíficas e democráticas\" em Cuba.\nNuma declaração apoiada por todos os Estados-membros, à exceção da Eslováquia, a chefe da diplomacia da UE, Kaja Kallas, instou as partes a \"evitarem novas ações militares e a promoverem a desescalada das tensões\".\n\"O direito internacional, incluindo os princípios da Carta das Nações Unidas, deve ser respeitado em todas as circunstâncias. O diálogo e a diplomacia são essenciais para preservar a paz e a estabilidade na região. A União Europeia está pronta a apoiar os esforços diplomáticos com este objetivo\", pode ler-se, na nota divulgada hoje à noite.\nO comunicado foi partilhado pelo Ministério dos Negócios Estrangeiros português, que sublinhou que teve \"parte ativa\" na declaração e que subscreveu \"por inteiro a posição coordenada com mais 25 parceiros europeus\".\nAinda de acordo com a declaração, a UE sublinhou também que a \"proteção dos civis e a segurança dos cidadãos da UE em Cuba são de importância primordial\".\n\"A UE acompanha de perto a evolução da situação e continuará a apoiar a população cubana, nomeadamente através de ajuda humanitária para responder às suas necessidades mais urgentes\", garantiu.\nKaja Kallas frisou também que a UE tem \"defendido, reiteradamente, a realização de reformas pacíficas e democráticas em Cuba\".\n\"A UE reitera o seu apelo à libertação imediata e incondicional de todos os presos políticos. A UE continuará a instar as autoridades cubanas a empreenderem reformas políticas, económicas, sociais e judiciais significativas e irreversíveis, e a apoiarem a aspiração legítima do povo cubano à liberdade, à democracia e à prosperidade\", pode ler-se.\nAs Forças Armadas dos Estados Unidos lançaram hoje 32 bombas de precisão sobre o porto de Havana, anunciou o Presidente norte-americano, Donald Trump, afirmando que o ataque teve como alvo uma instalação militar e que foi \"um êxito absoluto\".\nTrump indicou que as forças norte-americanas realizaram \"um ataque de precisão\" para \"eliminar o programa de drones e mísseis ofensivos\" cubanos, ameaçando com um \"ataque devastador\", caso Cuba riposte.\nOs ataques fizeram um ferido, segundo as autoridades cubanas, que denunciaram a manobra norte-americana como um \"ato criminoso\" e uma \"agressão injustificada\", alegando que Cuba é \"uma nação pacífica\" e \"não representa qualquer ameaça\".\nLeia Também: Lula condena ataques dos EUA e \"paralisia\" do Conselho de Segurança",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Lula condena ataques dos EUA e \"paralisia\" do Conselho de Segurança",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3106028/lula-condena-ataques-dos-eua-a-cuba-e-critica-paralisia-do-conselho-de-seguranca-da-onu#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-28T23:59+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "",
+   "texto": "O Presidente brasileiro, Lula da Silva, divulgou hoje uma carta aberta aos membros permanentes do Conselho de Segurança da ONU, na qual condenou os ataques dos Estados Unidos a Cuba, e criticou a «paralisia» do organismo internacional.\n«Quem paga pelas ações e omissões dos mais poderosos, no mundo todo, são civis inocentes, sobretudo mulheres, idosos e crianças», escreveu ao pedir uma reunião urgente do organismo para defender o multilateralismo e a paz.\nNa carta, Lula afirmou que as ações militares norte-americanas «afrontam a preservação da América Latina e do Caribe como zona de paz» e desafiam novamente o Conselho de Segurança da ONU.\n«A verdadeira ameaça à paz e à segurança com a qual se confronta a comunidade internacional é o unilateralismo», escreveu o Presidente brasileiro, que também criticou a paralisia do Conselho, incluindo o uso abusivo do poder de veto.\nLula recordou ainda que Cuba é vítima, há décadas, de um embargo que classificou como ilegal, agora agravado pelo bloqueio energético imposto pelo Governo norte-americano.\nCritico da ineficiência do Conselho de Segurança da ONU, o político brasileiro chamou «tragédia» as guerras no Iraque, na Líbia, na Ucrânia, em Gaza e no Irão, como exemplo «de como as grandes potências distorcem a realidade para subordiná-la aos seus interesses».\n«No momento em que as Nações Unidas atravessam a pior crise de liderança da sua história, o Conselho tem a obrigação de resgatar a força do multilateralismo e a credibilidade da Organização», realçou.\n«A paralisia do Conselho de Segurança, causada inclusive pelo uso abusivo da prerrogativa do veto, só beneficia aqueles que desejam dividir o mundo em zonas de influência. Permitir esse anacronismo significa sujeitar todos a um futuro de instabilidade e de arbitrariedade», completou.\nMais cedo, o Governo brasileiro condenou «nos mais veementes termos» os ataques, que classificou como violação do Direito Internacional e da Carta das Nações Unidas, e rejeitou qualquer ingerência em assuntos internos através do uso ou da ameaça da força.\nLeia Também: Castro e Díaz-Canel \"vão lutar e morrer\" em Cuba \"se for necessário\"",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Greve do metro de Lisboa: Decretados serviços mínimos na passagem de ano",
+   "enlace": "https://www.noticiasaominuto.com/pais/3106027/decretados-servicos-minimos-durante-passagem-de-ano-na-greve-do-metro-de-lisboa#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-28T23:42+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "",
+   "texto": "O Conselho Económico e Social (CES) decretou serviços mínimos na greve dos trabalhadores do Metropolitano de Lisboa marcada para a véspera de Ano Novo, fixando-os entre as 19:00 de 31 de dezembro e as 02:00 de 01 de janeiro.\nDe acordo com uma nota do CES divulgada hoje, foram fixados serviços mínimos para a circulação de composições entre as 19:00 de 31 de dezembro e as 02:00 de 01 de janeiro \"com abertura seletiva de estações\".\nSegundo a decisão, na Linha Azul: Reboleira, Pontinha, Colégio Militar, Jardim Zoológico, São Sebastião, Marquês de Pombal, Baixa-Chiado e Santa Apolónia e na Linha Amarela: Odivelas, Campo Grande, Saldanha, Marquês de Pombal e Rato.\nJá na Linha Verde: Telheiras, Campo Grande, Alameda, Rossio, Baixa-Chiado e Cais do Sodré e na Linha Vermelha: Aeroporto, Oriente, Alameda, Saldanha e São Sebastião.\nNa semana passada, Sara Gligó, dirigente da Federação dos Sindicatos de Transportes e Comunicações (Fectrans) e do STRUP - Sindicato dos Trabalhadores dos Transportes Rodoviários e Urbanos de Portugal referiu à Lusa que os trabalhadores do Metropolitano de Lisboa iam cumprir a greve de 24 horas a 31 de dezembro devido a problemas persistentes nos postos de Comando Central (PCC) e de Tração, que a empresa \"não resolveu\".\nSara Gligó explicou que a \"motivação da greve é exatamente a mesma que levou os trabalhadores a marcar greves em outubro e dezembro\", depois desconvocadas.\nEntre os problemas identificados pelos sindicatos estão a falta de trabalhadores no PCC e na Tração, o recurso excessivo a trabalho suplementar, a existência de turnos prolongados, atrasos na formação de encarregados e inspetores e o que consideram ser um esvaziamento das funções das chefias.\nNa semana passada, o Metropolitano de Lisboa disse ter recebido o pré-aviso de greve apresentado por algumas das organizações sindicais representativas dos trabalhadores da empresa e divulgou que iria requerer a fixação de serviços mínimos, \"procurando minimizar o impacto da greve na mobilidade dos passageiros, sem prejuízo do exercício do direito à greve\".\nO Metropolitano de Lisboa lembrou que a greve irá decorrer numa data \"de elevada procura de transporte público, associada às celebrações da passagem de ano\".\nA circulação de comboios do Metropolitano de Lisboa decorre habitualmente entre as 06:30 e as 01:00.\nLeia Também: STCP garante operação contínua na noite de Ano Novo no Porto",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Bebé de um ano internado em Ceuta após testar positivo para haxixe",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3106024/bebe-de-um-ano-internado-em-ceuta-apos-testar-positivo-para-haxixe#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-28T23:39+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "",
+   "texto": "Um bebé de um ano foi internado no Hospital Universitário de Ceuta, depois de ter testado positivo para a ingestão de haxixe. O caso está a ser acompanhado pelas autoridades.\nSegundo a EFE, o bebé foi transportado para o hospital no domingo à noite pela mãe, que se terá apercebido de comportamentos estranhos.\nNo depoimento, a mãe do bebé afirmou ter suspeitado de envenenamento. Posteriormente, a criança foi submetida a testes toxicológicos, que detetaram a presença de haxixe no organismo.\nDesta feita, o caso foi transferido para a Polícia Nacional, que encaminhou um relatório para o Ministério Público da Infância e Juventude.\nA EFE, que cita fontes, adianta que o caso está a ser investigado por forma a esclarecer as circunstâncias em que o bebé terá sido exposto à droga. As autoridades procuram ainda apurar como ocorreu a situação que culminou no internamento do bebé de um ano.\nPara já, são ainda desconhecidas as razões de como é que o bebé ingeriu haxixe. O bebé continua internado, estando estável e sob observação médica.\nLeia Também: Marionetas de Alcobaça com mais de cem espetáculos e 14 mil espetadores",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Finlândia mantém investigação sobre míssil russo após apelo de Putin",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3106025/finlandia-mantem-investigacao-sobre-missil-russo-apos-apelo-de-putin#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-28T23:36+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "",
+   "texto": "O primeiro-ministro finlandês, Petteri Orpo, informou que as autoridades mantêm a investigação sobre o míssil russo abatido no passado 23 de dezembro no espaço aéreo finlandês, apesar do telefonema de hoje do presidente russo ao seu homólogo finlandês, Alexander Stubb.\n\"Segundo [Vladimir] Putin, a causa [do incidente] foi uma falha técnica. A investigação das autoridades finlandesas sobre a entrada do míssil de cruzeiro na Finlândia continua em curso. A chamada não afeta a investigação que as autoridades finlandesas estão a conduzir de forma independente\", afirmou Orpo numa mensagem publicada nas redes sociais.\nNesse sentido, adiantou que \"a Finlândia decidirá as medidas que tomará a seguir, tanto a nível nacional como em conjunto com os seus aliados da UE e da NATO\".\nOrpo destacou: \"a violação da nossa integridade territorial, seja qual for o motivo\" é levada a \"sério\".\nE realçou que \"apenas a Rússia é responsável por este incidente.\n\"Cada milímetro do nosso território é também território da NATO e da UE, que defendemos como parte da NATO e da UE\", avisou o primeiro-ministro finlandês.\nOrpo explicou que Stubb informou o Governo da sua decisão de aceitar a chamada do presidente russo, Vladimir Putin, e apoiou a mesma. \"Numa questão desta magnitude, considero justificada a decisão do presidente de aceitar a chamada\", referiu.\nNa chamada telefónica, Putin admitiu que foi um míssil russo que entrou no espaço aéreo finlandês no passado dia 23 de dezembro.\nO míssil de cruzeiro russo foi abatido após atravessar a fronteira oriental da Finlândia numa ação das Forças Aéreas finlandesas na região da Ostrobotnia do Norte.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Exposição da fotógrafa Inês d'Orey propõe novo olhar sobre o Panteão",
+   "enlace": "https://www.noticiasaominuto.com/cultura/3105877/exposicao-da-fotografa-ines-dorey-propoe-novo-olhar-sobre-o-panteao-nacional#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-28T23:33+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "",
+   "texto": "O Panteão Nacional, em Lisboa, inaugura, a 13 de janeiro, uma exposição da fotógrafa Inês d'Orey, que apresenta uma interpretação visual do monumento através de 12 imagens captadas a partir de perspetivas menos habituais do edifício.\nIntitulada \"Gravitas\", a exposição resulta de um projeto desenvolvido especificamente para o Panteão Nacional e reúne 12 caixas de luz com outras tantas imagens, que serão instaladas na nave central do monumento, segundo informação divulgada pela empresa pública Museus e Monumentos de Portugal.\nAtravés de enquadramentos menos comuns e de ângulos menos evidentes da arquitetura do edifício, Inês d'Orey propõe um outro olhar sobre o Panteão, explorando a sua identidade arquitetónica e a relação com a memória.\nO título \"Gravitas\", palavra associada a peso e seriedade, remete para a solenidade do edifício e para a dimensão simbólica do espaço, segundo a apresentação do projeto.\nNascida no Porto, em 1977, Inês d'Orey é uma fotógrafa cujo trabalho se centra na reflexão sobre a identidade arquitetónica e a memória no contexto da paisagem urbana.\nA investigação artística de Inês d'Orey centra-se na transformação da identidade patrimonial das cidades contemporâneas, abordando a arquitetura como lugar de memória e de construção de significados ao longo do tempo.\nO seu trabalho explora também as relações entre espaço público e privado e os contextos históricos e sociais dos lugares fotografados.\nInês d'Orey estudou na London College of Printing, em Londres, onde concluiu a formação em fotografia em 2002, com uma bolsa do Centro Português de Fotografia, e em 2007 recebeu o prémio Novo Talento Fotografia FNAC, tendo publicado os livros \"Mecanismo da Troca\" (2010) e \"Porto Interior\" (2011).\nCom um percurso expositivo em Portugal e no estrangeiro, a artista tem apresentado trabalhos em países como Dinamarca, França, Alemanha, Espanha, Reino Unido, Brasil, Japão e Estados Unidos.\nA sua obra está integrada em diversas coleções públicas e privadas, entre as quais a Coleção de Arte Contemporânea do Estado, a Fundação EDP e as bibliotecas de arte das fundações Calouste Gulbenkian e de Serralves.\nInês d'Orey é representada pela Galeria das Salgadeiras, em Lisboa, e pela Galeria Presença, no Porto.\n\"Gravitas\" é inaugurada em 13 de janeiro, às 18:30, e ficará patente ao público até 23 de maio de 2027, no Panteão Nacional.\nLeia Também: Museu Armando Martins dedica 2027 à arte africana com exposição Nebula",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Sobe para 12 n.º de mortos em ataques russos em várias zonas da Ucrânia",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3106022/ucrania-sobe-para-12-numero-de-mortos-nos-ataques-russos-de-hoje-em-varias-zonas#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-28T23:26+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "",
+   "texto": "Diversas autoridades ucranianas anunciaram hoje que pelo menos doze pessoas morreram e várias ficaram feridas nos bombardeamentos de hoje das forças russas, enquanto Kyiv alerta para um ataque de grande escala antes da trégua de Ano Novo.\nAssim, foi confirmada a morte de até seis pessoas em Zaporíjia e Jitómir, e outras quatro na cidade de Barvinkove, situada na região de Kharkiv, depois de um dos ataques com drones ter atingido dois veículos em que viajavam as vítimas.\nNa província de Dnipropetrovsk, duas pessoas morreram e outras cinco ficaram feridas como consequência dos ataques lançados sobre a região e para os quais as forças russas têm usado artilharia, drones, bombas aéreas, conforme precisou o governador provincial, Oleksandr Ganzha.\nPor outro lado, em Shostka, uma cidade da província de Sumi, as autoridades locais lamentaram a morte de duas pessoas após encontrarem os seus cadáveres entre os escombros de um dos edifícios que acabou por ser alvo dos ataques.\nO governador de Sumi, Oleg Grigorov, destacou, no entanto, nas redes sociais que algumas pessoas conseguiram ser resgatadas, embora ainda se esteja a analisar a dimensão do ataque.\nAo longo do dia, o presidente da Ucrânia, Volodymyr Zelensky, avisou que a Rússia está a preparar um novo ataque em grande escala pouco antes da segunda trégua de Natal marcada para o Ano Novo, tal como aconteceu na véspera do cessar-fogo do Dia de Natal.\nZelensky lamentou que o seu homólogo russo, Vladimir Putin, utilize estes períodos entre tréguas para realizar ataques desta envergadura e pediu maior pressão aos seus parceiros através de sanções à Rússia e apoio militar a Kyiv.\nLeia Também: Pelo menos quatro mortos e 12 feridos em ataque noturno da Rússia",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "João Henriques: \"FC Porto aproveitou os dois ou três erros que cometemos\"",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3106023/joao-henriques-fc-porto-aproveitou-os-dois-ou-tres-erros-que-cometemos#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-28T23:26+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "",
+   "texto": "Análise: \"O FC Porto soube aproveitar os dois ou três erros que cometemos e, com esses erros, fazer os golos. Durante a primeira parte, chegou ao intervalo em vantagem numa situação que normalmente não acontece, mas aconteceu, infelizmente para nós. Fizemos quase tudo bem, cometemos um erro numa excelente jogada do FC Porto. Sabíamos exatamente o que queriam fazer, mas saltámos no momento errado. Depois, cometemos um erro individual que deu o 2-1. Para além desses lances, só me lembro de mais uma situação de bola parada, uma cabeçada em que o Renato fez uma grande defesa. Queríamos chegar ao intervalo com a igualdade, que era importante para continuarmos a conceder o mínimo possível ao adversário e explorarmos os espaços que pretendíamos. Na segunda parte, voltámos a cometer um erro. Sabíamos exatamente o que o FC Porto ia fazer naquela bola parada, queríamos evitar isso, mas não conseguimos. Permitimos que o Bednarek estivesse sozinho naquele momento, com o bloqueio. É algo que temos de perceber melhor no futuro: quando é bloqueio, quando não é, quando é falta e quando não é. Há jogos em que é assinalado, outros em que não, e ficamos sempre um pouco na dúvida. Com todo o respeito pela análise da equipa de arbitragem, tivemos hoje um excelente árbitro, mas, para mim, houve um erro ao dar apenas dois minutos de compensação. Se tivéssemos feito o 3-2 na bola que foi ao poste, a realidade é que dois minutos não correspondiam ao que aconteceu no jogo. Tinha de haver mais tempo e não sabemos o que poderia ter acontecido. Fizemos um trabalho competente naquilo que tínhamos planeado. Estávamos perante uma equipa fortíssima, como é o FC Porto, mas podíamos ter feito um pouco melhor em alguns momentos. Fechámos as linhas que queríamos fechar, concedemos poucas oportunidades flagrantes ao adversário e fomos evitando que encontrasse os jogadores nas zonas de finalização. Uma ou outra vez, conseguimos chegar com qualidade à área. Não estamos satisfeitos com o resultado, obviamente, mas estamos a crescer. Há jogadores jovens, com as primeiras experiências a este nível, que fizeram um bom trabalho, apesar de pequenos erros de detalhe. Continuamos o nosso caminho, porque o próximo jogo é agora o mais importante. Queremos terminar a primeira volta com mais pontos do que aqueles que temos neste momento.\"\nErro de Jensen e o momento do jogo: \"Claro que foi um erro que aconteceu. É um jovem com um futuro fantástico, o Markus Jensen tem muita qualidade, está a crescer e é internacional pelas seleções jovens do seu país. Vai ser internacional pela equipa principal, com toda a certeza, porque tem qualidade para isso. Aconteceu, mas foi um momento decisivo no jogo. Chegar ao intervalo empatados era importante. Naquele momento estávamos estáveis e tínhamos o jogo controlado, com domínio consentido ao adversário e a sermos perigosos nas transições. Era muito daquilo que queríamos para este jogo. Não estávamos a dar espaço entre linhas, que é algo de que o FC Porto gosta muito, nem a permitir profundidade, que estávamos a controlar bem. Depois do golo, começámos a entrar no jogo com mais qualidade, dentro daquilo que tínhamos perspetivado. Disse ao intervalo que queríamos estar dentro do jogo até aos 90 minutos, mas sofremos um golo numa situação de bola parada em que também não podíamos sofrer. Sabíamos exatamente o que ia acontecer e o FC Porto soube aproveitar a questão dos bloqueios. Isso condicionou completamente o 3-1. Fizemos as alterações que tínhamos previsto para refrescar a equipa e dar-lhe outra diversidade. Depois surgiu uma situação de bola parada, trabalhada e muito bem executada pelos jogadores, que nos permitiu enviar a bola ao poste. Se tivesse entrado, não sabemos o que poderia ter acontecido. Acho que houve precipitação. Tal como nós cometemos erros, obviamente que o João Pinheiro também os pode cometer. O jogo, na cabeça dele, estava fechado, mas poderia não estar. É uma análise que todos temos de fazer para melhorar no futuro.\"\nAs ambições para a segunda volta: \"Imagino uma segunda volta muito boa do Nacional, porque temos jogadores com muita qualidade. Imagino também um percurso neste clube, que me acolheu tão bem e que, de uma forma familiar, consegue levar a água ao seu moinho. É uma estrutura fácil de lidar e tem jogadores com qualidade. Perspetivo que ainda vamos subir alguns degraus na tabela classificativa. Existe qualidade, muita vontade de fazer as coisas bem e um trabalho diário incansável de toda a gente. Só temos de agradecer a oportunidade que nos foi dada, a nós, jogadores e equipa técnica, de sermos recebidos desta forma e de estarmos numa das 18 equipas da primeira Liga. É um campeonato bom, que pode ser melhor se todos melhorarmos em conjunto. Não tenho dúvidas de que 2027 vai ser bom para a equipa técnica, para os jogadores e para a estrutura do Nacional, porque há matéria-prima, vontade e qualidade. Quando assim é, o caminho torna-se mais fácil.\"\nO reencontro com Zaidu: \"Felizmente, tenho alguns 'Zaidus' nas equipas por onde passei, jogadores que me ajudaram a ser melhor treinador. Quando termino a minha passagem por esses clubes, vejo-os subir na carreira e fazer coisas muito bonitas. Estava a dar-lhe os parabéns pela renovação do contrato, que é inteiramente merecida. É um jogador e, acima de tudo, um homem com um H muito grande. Sabe estar, sabe perceber os momentos que tem de percorrer para chegar onde chegou. É extremamente humilde e um menino fantástico. Felizmente, tenho encontrado muitos jogadores assim pelo caminho. Cruzámo-nos nestas alturas e, independentemente do resultado, enfrentamos um adversário, perdemos e aceitamos. É jogo, é futebol, é campeonato. Mas estas coisas são mais importantes e estão sempre acima de tudo isso.\"",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "FC Porto venceu, mas Farioli ficou insatisfeito: \"Não estamos felizes...\"",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3106021/fc-porto-venceu-mas-farioli-ficou-insatisfeito-nao-estamos-felizes#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-28T23:18+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "",
+   "texto": "Análise à partida: \"Em termos de controlo do jogo, acho que foi um jogo bem disputado, com maturidade e com boa qualidade. A jogada do primeiro golo é muito boa, muito bem jogada. Tivemos a paciência para atacar de um lado ao outro para tentar encontrar a combinação certa. Tivemos uma reação adequada depois do golo; claro que não estamos satisfeitos com o facto de voltarmos a sofrer golos. Mesmo sofrendo muito pouco, há seguramente algo que temos de fazer melhor: nos últimos quatro jogos sofremos oito golos, metade deles vindos de bolas paradas, é algo para trabalhar e reajustar. Mas, mais uma vez, feliz pelos resultados e por seguir em frente.\"\nProblema das bolas paradas: \"Podem ser muitas coisas, mas é seguramente algo que precisamos de analisar. Aquilo que tem sido um dos nossos pontos fortes, neste momento já não está lá. temos de ser muito exigentes connosco próprios, muito críticos. E, mais uma vez hoje, não sei quantos remates sofremos, mas houve um momento em que, nas primeiras duas vezes, eles chegaram lá três vezes e sofremos um golo e uma bola ao poste. Há seguramente algo que precisamos de fazer mais e melhor.\"\nGestão da equipa já a pensar o que aí vem em 2027? \"Sim e não. Na medida em que, seguramente, janeiro vai ser um mês muito, muito exigente. Mencionou a final four, que é claro que é um troféu para disputar e pelo qual competir; o jogo com o SC Braga, o jogo com o Alverca que é poucos dias depois, os dois jogos da Liga dos Campeões, teremos também a Taça. Vai ser um período muito congestionado. Por isso é muito importante agora ter uma descompressão adequada depois do trabalho incrível que estes jogadores fizeram nesta primeira parte da época. E depois, a partir do momento em que nos encontrarmos a 1 de janeiro diante dos nossos adeptos, estarmos mesmo cheios, com muita gasolina no depósito, porque janeiro vai ser um mês muito exigente e vamos precisar de toda a gente no seu máximo absoluto.\"\n50 jogos na Liga Portugal com 43 vitórias, cinco empates e duas derrotas: \"Acho que é um número bastante notável que vem através do trabalho incrível destes jogadores, que estão a fazer novamente muitas, muitas coisas boas, a trabalhar mesmo muito duro - mais uma vez, repito isto muitas vezes. Estamos sempre longe da perfeição, mas há seguramente um nível de esforço e consistência que é bastante notável.\"\nDesejos para 2027? \"O que temos de desejar a todos nós é um ano de saúde e energia. Estas são as duas coisas que nos podem ajudar a estar sempre no caminho certo, e é para aí que a nossa atenção tem de ir. E depois, mais uma vez, focarmo-nos verdadeiramente no dia a dia, não desperdiçar nenhuma oportunidade nem nenhum momento para melhorar. É isto que nós somos, isto é o FC Porto, e temos alguns meses pela frente em que precisamos de suar verdadeiramente tudo para alcançar o que queremos.\"\nDérbi lisboeta: \"Vou ver o jogo para analisar um adversário que vamos defrontar de certeza dentro de poucos dias. E depois outro que, se fizermos bem o nosso trabalho, poderemos defrontar dentro de 10-15 dias. Portanto, vai ser um jogo para analisar, para ver, e é tudo. Sabem o respeito que tenho por todos os clubes. Já disse várias vezes que vai ser uma época longa: temos clubes que são mesmo, mesmo fortes e que vão atuar em força no mercado para reforçar a equipa. Portanto, sim, amanhã vamos analisar o jogo para preparar o nosso próximo encontro.\"",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Gabri Veiga brilhou e explica porque não vai ver o dérbi Benfica-Sporting",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3106020/gabri-veiga-brilhou-e-explica-porque-nao-vai-ver-o-derbi-benfica-sporting#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-28T23:14+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "",
+   "texto": "Análise ao jogo: \"Sabíamos que ia ser um jogo com uma equipa muito defensiva, com um 5x4x1, não saem em momento nenhum, era difícil entrar nesse sistema, mas conseguimos entrar bem no jogo, sofremos um golo de bola parada, mas no fim acabamos no frente e estou contente com este 2026. Às vezes no futebol são centímetros, no fim foi ao poste ou às mãos do Diogo (Costa), por isso é bonito o futebol. São detalhes, há coisas a melhorar.\"\nMais duas assistências: \"O mérito é deles que fizeram grandes golos perante os meus passes, mas tenho de dar mais, sou quem exige mais de mim mesmo e no novo ano tenho de ser melhor.\"\nMais um golo de Samu: \"Estávamos a falar no banco que ele evoluiu muito. Às vezes, com uma pedra no caminho, pode-se ser melhor jogador. Muito contente por ele, trabalhou imenso e estou grato por estar com ele na equipa.\"\nForça dos adeptos: \"Temos de continuar a melhorar dia a dia, com estes adeptos tão grandes que temos, que são a nossa força diária, há que seguir com esta união, contra tudo e todos e o FC Porto acima de tudo.\"\nDérbi lisboeta: \"Não vou ver, a minha mulher faz anos, vamos celebrar com o nosso filho, o nosso trabalho está feito e como digo não me importo com os outros.\"",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Ataque informático à Repsol compromete dados de clientes em Portugal",
+   "enlace": "https://rr.pt/noticia/mundo/2026/12/29/ataque-informatico-a-repsol-compromete-dados-de-clientes-em-portugal/499157/?utm_medium=rss",
+   "publicada": "2026-12-29T00:10+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "Repsol confirma acesso indevido a dados pessoais de consumidores em Portugal. Empresa garante que não foram identificados dados bancários entre as informações comprometidas.",
+   "texto": "Ataque informático à Repsol compromete dados de clientes em Portugal\n29 dez, 2026 - 00:10 • Redação\nRepsol confirma acesso indevido a dados pessoais de consumidores em Portugal. Empresa garante que não foram identificados dados bancários entre as informações comprometidas.\nA Repsol foi alvo de um ataque informático que comprometeu dados de consumidores em Portugal.\nA empresa espanhola comunicou esta segunda-feira o incidente, ocorrido a 7 de dezembro, numa nota enviada aos clientes, avança a \"SIC Notícias\".\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui.\nO ataque visou uma plataforma tecnológica externa, utilizada pela Repsol em Portugal e gerida por um prestador de serviços.\nEntre os dados comprometidos estão nomes, números de telefone, endereços de correio eletrónico e números de identificação fiscal (NIF).\nA fuga de informação afeta consumidores que tiveram contactos comerciais com a Repsol para o fornecimento de eletricidade ou gás, independentemente de terem celebrado contrato com a empresa.\n\"Não foram identificados dados bancários nem categorias especiais de dados pessoais entre os dados afetados\", garante a multinacional.\nA Comissão Nacional de Proteção de Dados (CNPD) e o Centro Nacional de Cibersegurança (CNCS) terão sido informados.\n- Noticiário das 20h\n- 28 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "João Henriques desvaloriza derrota frente ao Porto: \"Estamos a crescer\"",
+   "enlace": "https://rr.pt/bola-branca/noticia/futebol-nacional/2026/12/28/joao-henriques-desvaloriza-derrota-frente-ao-porto-estamos-a-crescer/499156/?utm_medium=rss",
+   "publicada": "2026-12-28T23:44+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "Treinador do Nacional acredita que João Pinheiro deveria ter alargado a compensação. Apesar da derrota, acredita que a equipa vai \"subir na tabela classificativa\" em 2027.",
+   "texto": "Nacional\nJoão Henriques desvaloriza derrota frente ao Porto: \"Estamos a crescer\"\n28 dez, 2026 - 23:44 • Alexandre Cavalcante\nTreinador do Nacional acredita que João Pinheiro deveria ter alargado a compensação. Apesar da derrota, acredita que a equipa vai \"subir na tabela classificativa\" em 2027.\nO treinador do Nacional João Henriques desvalorizou a derrota por 3-1 frente ao FC Porto.\n\"Estávamos perante uma equipa fortíssima como o FC Porto, demos poucas oportunidades flagrantes ao FC Porto, uma ou outra vez chegámos com acerto à área, estamos em crescendo, foram erros de detalhe e estamos a crescer e queremos terminar a primeira volta com mais pontos do que aqueles que temos agora\", afirmou na flash interview.\nO técnico insular lamenta que a equipa não tenha conseguido reduzir nos últimos minutos, o que poderia ter dado outro alento, caso o tempo de compensação fosse mais alargado.\n\"O árbitro cometeu um erro ao dar apenas dois minutos de compensação. Se fizéssemos o 3-2 na bola que vai ao poste poderíamos fazer mais (...) Talvez na cabeça dele o jogo estivesse fechado. Todos erramos\", referiu.\nApesar da derrota, João Henriques acredita num futuro risonho para equipa no restante campeonato.\n\"Imagino uma segunda volta muito boa do Nacional porque temos jogadores de muita qualidade, temos uma estrutura fácil de lidar e perspetivo que vamos subir na tabela classificativa. Só temos a agradecer, a todos, as condições que nos permitem estar entre as 18 melhores equipas de Portugal. 2027 vai ser bom porque há matéria, há vontade e há qualidade\", concluii.\n- Bola Branca 18h14\n- 28 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Nota 4 para João Pinheiro. \"Arbitragem de bom nível\"",
+   "enlace": "https://rr.pt/bola-branca/noticia/futebol-nacional/2026/12/28/nota-4-para-joao-pinheiro-arbitragem-de-bom-nivel/499153/?utm_medium=rss",
+   "publicada": "2026-12-28T23:36+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "Resumo da análise de Tiago Rocha, VAR Bola Branca, ao FC Porto-Nacional.",
+   "texto": "VAR Bola Branca\nNota 4 para João Pinheiro. \"Arbitragem de bom nível\"\n28 dez, 2026 - 23:36 • Redação\nResumo da análise de Tiago Rocha, VAR Bola Branca, ao FC Porto-Nacional.\nO videoárbitro Bola Branca, Tiago Rocha, dá nota 4 a João Pinheiro, árbitro do FC Porto - Nacional, partida da jornada 16 da I Liga.\nO especialista explica que, embora Abdel toque no defensor do FC Porto no golo do empate, o \"contacto é natural\", sendo, na sua opinião \"tudo legal\".\nRelativamente ao golo de Bednarek, ao qual se sucederam protestos dos jogadores insulares, Tiago Rocha afirma que \"não se trata de um contacto faltoso\", pelo que a validação do golo é acertada.\nO único cartão amarelo foi mostrado a Song aos 70 minutos, após um puxão. Lance \"de livro\" e amarelo bem admoestado.\nO último lance do jogo contou com um remate que embateu no braço de Bednarek dentro de área. Tiago Rocha explica que o braço está \"junto ao corpo\" , \"não havendo motivo para qualquer infração\".\nO FC Porto derrotou o Nacional por 3-1.\n- Bola Branca 18h14\n- 28 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Farioli e os golos sofridos: \"Um dos nossos pontos fortes, neste momento, já não está lá\"",
+   "enlace": "https://rr.pt/bola-branca/noticia/porto/2026/12/28/farioli-e-os-golos-sofridos-um-dos-nossos-pontos-fortes-neste-momento-ja-nao-esta-la/499151/?utm_medium=rss",
+   "publicada": "2026-12-28T23:29+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "Treinador do FC Porto lembra no entanto que há pontos positivos a retirar da partida frente ao Nacional e classifica o dérbi entre Benfica e Sporting como uma \"oportunidade para estudar os adversários\".",
+   "texto": "FC Porto\nFarioli e os golos sofridos: \"Um dos nossos pontos fortes, neste momento, já não está lá\"\n28 dez, 2026 - 23:29 • Alexandre Cavalcante\nTreinador do FC Porto lembra no entanto que há pontos positivos a retirar da partida frente ao Nacional e classifica o dérbi entre Benfica e Sporting como uma \"oportunidade para estudar os adversários\".\nFrancesco Farioli refletiu sobre os oito golos sofridos nos últimos quatro jogos por parte da equipa azul e branca, após a partida frente ao Nacional.\n\"É seguramente algo que precisamos de analisar. Aquilo que tem sido um dos nossos pontos fortes, neste momento já não está lá. temos de ser muito exigentes connosco próprios, muito críticos (...) Há seguramente algo que precisamos de fazer mais e melhor\", admitiu na flash interview.\nApesar disso, o técnico italiano reconheceu que a exibição teve pontos positivos.\n\"Em termos de controlo do jogo, acho que foi um jogo bem disputado, com maturidade e com boa qualidade. A jogada do primeiro golo é muito boa, muito bem jogada. Tivemos a paciência para atacar de um lado ao outro para tentar encontrar a combinação certa\", assumiu.\nI Liga\nFC Porto fecha 2026 com vitória por 3-1 sobre o Nacional\nSamu, Borja Sainz e Bednarek marcaram os golos da (...)\nFarioli antevê ainda que o ano de 2027 vai começar de forma \"bastante exigente\".\n\"Vai ser um período muito congestionado. Por isso é muito importante agora ter uma descompressão adequada depois do trabalho incrível que estes jogadores fizeram nesta primeira parte da época\", explicou.\nRelativamente ao dérbi de terça-feira entre Benfica e Sporting, o treinador portista não mostrou ter um favorito e vai aproveitar a oportunidade para \"estudar\" os adversários.\n\"Vou ver o jogo para analisar um adversário que vamos defrontar de certeza dentro de poucos dias. Portanto, vai ser um jogo para analisar, para ver, e é tudo.\"\n- Bola Branca 18h14\n- 28 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Tiroteio em templo sikh na Califórnia faz um morto e cinco feridos",
+   "enlace": "https://rr.pt/noticia/mundo/2026/12/28/tiroteio-em-templo-sikh-na-california-faz-um-morto-e-cinco-feridos/499155/?utm_medium=rss",
+   "publicada": "2026-12-28T23:18+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "Uma pessoa morreu e cinco ficaram feridas num tiroteio num templo sikh, no estado norte-americano da Califórnia, segundo a Reuters.",
+   "texto": "Tiroteio em templo sikh na Califórnia faz um morto e cinco feridos\n28 dez, 2026 - 23:18 • Redação\nUma pessoa morreu e cinco ficaram feridas num tiroteio num templo sikh, no estado norte-americano da Califórnia, segundo a Reuters.\nUm homem morreu e cinco ficaram feridos na sequência de um tiroteio, no domingo, num templo sikh em French Camp, no norte da Califórnia.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui.\nSegundo a \"Reuters\", o tiroteio terá sido motivado por um desentendimento. A polícia considera tratar-se de um incidente isolado e afirma não existirem indícios de que a comunidade sikh tenha sido deliberadamente visada.\nUma pessoa chegou a ser detida pelas autoridades, mas foi entretanto libertada.\nO incidente ocorreu durante a Shaheedi Saptah, uma celebração religiosa anual do sikhismo.\nTópicos\n- Noticiário das 20h\n- 28 dez, 2026\nComentários",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "El Pleno de Güímar decidirá si los tránsfugas socialistas devuelven sus sueldos",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/el-pleno-de-guimar-decidira-si-los-transfugas-socialistas-devuelven-sus-sueldos/",
+   "publicada": "2026-12-29T00:01+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "La oposición reclama lo cobrado por Hernández y Encinoso tras su expulsión, entre 8.400 y 81.500 euros brutos estimados, según la fecha que se fije; Secretaría les impide votar",
+   "texto": "El pleno del Ayuntamiento de Güímar decidirá hoy si reclama a los concejales no adscritos José Miguel Hernández y Patricia Encinoso los sueldos que cobraron tras su expulsión del PSOE. La sesión extraordinaria, forzada por los socialistas, Coalición Canaria y el edil del Grupo Mixto César Bethencourt, llega precedida de un informe de la secretaria municipal que concluye que ambos no podían mantener la dedicación exclusiva . La cuantía depende de la fecha que se tome como referencia. Entre el escenario más favorable para los ediles y el que parte de diciembre de 2025, cuando el PSOE ratificó su expulsión, hay más de 70.000 euros de diferencia, según una estimación a partir de los sueldos publicados. El conflicto arrancó cuando Hernández y Encinoso firmaron con el PP y el edil Carlos Llarena la censura contra el entonces alcalde, Gustavo Pérez (CC). El PSOE aseguró que les reclamó por escrito que desistieran. Tras omitir las indicaciones de su partido y rechazar reunirse con la dirección insular, el anterior Gobierno municipal los cesó de sus competencias días antes de la votación. El 11 de agosto de 2025, Castro recuperó la Alcaldía. El partido los expulsó en septiembre. La Comisión Federal de Ética y Garantías desestimó en diciembre los recursos de ambos. La propuesta de la oposición se centra en el cumplimiento del artículo 28 de la Ley de los Municipios de Canarias, que veta a los no adscritos la dedicación exclusiva y parcial, además de reclamar que reintegren lo que consideran “indebidamente” percibido. La Secretaría sostiene que los dos afectados, por ser parte interesada, no pueden debatir ni votar y deben ausentarse del salón de plenos. Sus ausencias estrecharían el margen del Gobierno de Carmen Luisa Castro (PP), surgido de la censura que prosperó por 12 votos a 9. El debate de fondo parte de un baile de fechas que pueden servir como referencia. La condición de no adscrito se produce de forma automática por ley, según el informe de la Secretaría, “no precisando de un acto constitutivo posterior”. El Pleno, por tanto, se limita a tomar nota de una situación que ya existe. Si el cambio dependiera de esa sesión, advierte el informe, una “injustificada demora” en celebrarla podría servir “para prolongar el cobro de retribuciones”. También da por acreditado que ambos “conocían la decisión del partido desde septiembre de 2025” y señala que “no la comunicaron al Ayuntamiento”. No consta, sin embargo, cuándo se les notificó la resolución de su partido al rechazar sus recursos, dictada el 17 de diciembre de 2025. El PSOE defiende que la comunicación quedó acreditada con una anterior firma de los dos ediles. ¿Continuidad o mejora? El informe no cuantifica el montante. Si la propuesta prospera, la suma conjunta podría ir de 8.400 a 81.500 euros brutos, según se cuente desde el pleno del 29 de septiembre, que el Pleno tomó conocimiento de la expulsión de Hernández y Encinoso del PSOE, o desde la resolución. Defienden que su papel en el nuevo Gobierno era una “continuidad de sus anteriores funciones”, dado que conservaron áreas que ya dirigían. La oposición replica que ganaron competencias, con la limpieza municipal para Hernández y empleo para Encinoso. La Ley de los Municipios de Canarias, en su artículo 28.3, mantiene los derechos políticos y económicos propios de cualquier concejal, pero en ningún caso por encima de los que tendrían de haber seguido en su grupo de origen. El PSOE reclamó en varios plenos un informe sobre la situación de ambos. La toma de conocimiento llegó, pero los dos siguieron cobrando hasta octubre, prolongación que la Secretaría “no ve justificada”. Hernández renunció a su dedicación con efectos del 1 de noviembre. Encinoso fue cesada por la Alcaldía. En 2023, el PP ya exigió la devolución de sus sueldos a cuatro ediles de CC y PSOE.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Un espacio en desuso se transforma en el segundo huerto urbano de Puerto de la Cruz",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/segundo-huerto-urbano-puerto-de-la-cruz/",
+   "publicada": "2026-12-29T00:00+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "El terreno se ubica en la urbanización Quintana y cuenta con 11 parcelas, cuatro de ellas en bancales y accesibles para ser destinadas a personas mayores y con movilidad reducida",
+   "texto": "El área de Ciudad Sostenible del Ayuntamiento de Puerto de la Cruz ha recuperado un espacio sin uso para transformarlo en el segundo huerto urbano del municipio . Se trata de un paso más de la Red Municipal de Huertos Comunitarios, cuyo objetivo es incrementar las zonas verdes con vida, la agroecología y el encuentro vecinal en los barrios. Este segundo huerto, puesto en marcha con la Asociación MAYE-La Vereda, se ubica en la urbanización Quintana y contará con siete parcelas y cuatro bancales ubicados en lo alto, dado que una de las novedades es que son accesibles para personas mayores y con movilidad reducida. No obstante, la propuesta tiene un carácter más integrador y, además de fomentar la agricultura, busca que los y las participantes compartan experiencias y aprendan en un espacio abierto, fomentando la participación ciudadana, la educación ambiental y la inclusión social. Las parcelas están definidas, la tierra está preparada y la toma de agua lista, confirma el concejal del área, David Hernández. “En este caso no será necesario hacer un trabajo previo de mucho esfuerzo para acondicionar la tierra, como ocurrió con el terreno del primer huerto, en El Durazno, que estaba lleno de escombros. En esta ocasión, el trabajo es menor y está casi listo”, confirma. Será la misma empresa externa la que se encargue de organizar todo el trabajo, la gestión y la dinamización del huerto urbano. El objetivo es que a comienzos del próximo año se asigne a las personas según los criterios establecidos. Cabe recordar que las plazas se adjudican por orden de llegada y tienen prioridad las personas usuarias de los Servicios Sociales, con discapacidad, mayores de 70 años y asociaciones del municipio. Lista de espera No obstante, hay una lista de espera importante. Cerca de 25 personas que también han solicitado participar en alguna de estas parcela de la Quintana, aclara el edil. Al mismo tiempo, el área que dirige Hernández trabaja para asignar el tercer huerto. Hay varias propuestas pero todavía su ubicación no está decidida. “Eso sí, será en un barrio y con un espacio mayor, alrededor de 20 parcelas”, confirma. El huerto comunitario de El Durazno fue el primero en ponerse en marcha sobre un ámbito de 19.000 metros cuadrados de una zona eminentemente agrícola, que se ha convertido en un espacio vivo de encuentro vecinal, aprendizaje colectivo y fortalecimiento comunitario. Tras el éxito de la primera y la segunda convocatoria, la idea es hacer una red de huertos que permita recuperar espacios verdes y seguir trabajando en materia de sostenibilidad, economía circular y soberanía alimentaria, “aunque esto último sea simbólico, ya que queda mucho trabajo por hacer en esa línea”, sostiene.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Dávila acusa al PSOE de instigar la crisis del tranvía y los socialistas le exigen disculpas por mala gestión",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/crisis-tranvia-tenerife-pleno-cabildo/",
+   "publicada": "2026-12-29T00:00+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "El Gobierno insular defiende el decreto aprobado para garantizar el servicio y Ruano afirma que solo tres reguladores y diez conductores han sobrepasado las horas extraordinarias",
+   "texto": "La crisis del tranvía llegó ayer al Pleno del Cabildo, con una sesión extraordinaria a petición del PSOE que concluyó sin avances en la solución del conflicto y que se limitó a un debate político de acusaciones y críticas entre el Gobierno insular (CC-PP) y la oposición. Así, mientras desde el PSOE se exigió a la presidenta del Cabildo , Rosa Dávila , y a su Gobierno que asuman “responsabilidades” por la crisis del tranvía y pidan disculpas a la plantilla y la ciudadanía por su “mala gestión”; Dávila, en un comunicado, señaló a los socialistas como “instigadores” de una estrategia de confrontación en este asunto. El pleno finalizó con la aprobación (con solo los votos de CC y PP, la abstención de Vox y el rechazo del PSOE) de la enmienda presentada por el Gobierno insular a la moción del PSOE. Un texto que insta a Metropolitano a garantizar el cumplimiento de las condiciones de frecuencia, seguridad y regularidad del servicio de tranvía y a adoptar las medidas necesarias para ello, en línea con el decreto aprobado por Dávila el pasado miércoles para estas fechas navideñas. Además, se condiciona la continuación de la negociación del nuevo convenio colectivo a que se garantice la obligación de servicio público del tranvía. Durante el debate en el pleno, en el que no intervino la consejera de Movilidad y presidenta de Metrotenerife, Eulalia García; el vicepresidente segundo, José Miguel Ruano, insistió en que para el Cabildo “lo más importante” es que el servicio “se garantice de forma íntegra” durante estas fechas navideñas. Asimismo, argumentó que de la plantilla solo “tres reguladores se pasan de las 80 horas extraordinarias al año, y 10 de los 97 conductores”, y recordó que “por cada día trabajado se compensa con dos días”, en base a lo pactado en el último convenio y en el cierre de la huelga del pasado enero. Aun así, Ruano dejó la puerta abierta a “hacer mejoras” en el acuerdo, pero enfatizó que mientras tanto “no es posible interrumpir el servicio”. Mientras, desde Vox, Ana Salazar acusó al PSOE de “aprovecharse políticamente” de este problema “que viene de atrás”, y también criticó al actual Gobierno insular de haber tenido “tiempo y recursos para solucionarlo” y le pidió que asumiera responsabilidades. Vox había presentado una enmienda en la que exigía que se realizara una auditoría externa del servicio, pero no salió adelante. Por su parte, el portavoz del Grupo Socialista, Aarón Afonso, defendió que “la mala planificación y gestión por parte de CC y PP no pueden sustituirse con horas extraordinarias” obligatorias para la plantilla, lo que posibilita el decreto aprobado. Y enfatizó que Rosa Dávila y el grupo de gobierno “tienen que pedir disculpas a la ciudadanía y los trabajadores, porque con sus declaraciones han buscado enfrentarlos”. Asimismo, en un comunicado posterior, los socialistas denunciaron “nuevas suspensiones”, detallando que el pasado día 24 el tranvía dejó de funcionar a las 19.30 horas, una hora antes de lo previsto, mientras que el 25 el servicio finalizó también a las 19.30 horas, cuatro horas y media antes. Por su parte, Rosa Dávila, en otro comunicado, defendió el decreto aprobado y que, “mientras nosotros asumimos la responsabilidad de garantizar el servicio, otros parecen más preocupados por alimentar el conflicto y buscar rédito político”. “Basta ya de utilizar a los ciudadanos como rehenes. El tranvía no es patrimonio del PSOE ni de los sindicatos”, enfatizó. NC-BC y Unidas Desde otras formaciones criticaron ayer también la gestión que está haciendo el Cabildo de este conflicto. Así, el portavoz insular de NC-BC en Tenerife, Valentín Correa, valoró como “especialmente grave” que, ante el deterioro del servicio, el Cabildo esté intentando “trasladar a los trabajadores la responsabilidad de una crisis que tiene su origen en decisiones políticas y de gestión”. Mientras, Unidas se puede consideraba “contradictorio” que Metrotenerife promueva campañas de concienciación sobre seguridad mientras el Gobierno insular “pretende garantizar el servicio forzando la realización de jornadas extraordinarias”.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "La gripe se dispara en Canarias en plena Navidad: cuándo se espera el pico de contagios",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/gripe-canarias-navidad-pico-contagios/",
+   "publicada": "2026-12-29T00:00+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "La gripe A lidera el incremento de casi el 39% de los casos en diciembre, mientras aumentan la positividad del virus de la bronquiolitis y la de la COVID-19",
+   "texto": "La tasa de infecciones de los síndromes gripales continúan en ascenso en el Archipiélago, casi el 39% desde el inicio del último mes de 2026, al situarse en los 93,7 casos por 100.000 habitantes en la semana 51 (del 14 al 20 de diciembre) lo que supone un incremento del 27,5% con respecto a los 73,5 casos por 100.000 de la semana previa (entre el 14 y el 20), también el 8,73% más que los 67,6 casos/100.000 hab. registrados en la semana del 30 de noviembre al 6 de diciembre. Pese a este notable incremento, Canarias continúa en el nivel epidémico 1 de riesgo bajo. En esta temporada el pico de la gripe está cumpliendo los patrones estacionales habituales en el Archipiélago, y se estima que el pico llegará a partir del 10 o 15 de enero de 2027 , tras discurrir las reuniones familiares y sociales por estas fechas navideñas, y todavía lejos -cien puntos por debajo- de los registros gripales de la temporada epidemiológica, cuando en la temporada pasada se adelantó la onda de los virus de la influenza, que ya estaba en su apogeo por estas fechas en 2025. Impulsa este incremento principalmente la gripe A (que representa el 94,9 % de las muestras positivas), con sus variante AH1N1 en su repunte, junto a los subtipos ANS y AH3N2 . Los expertos inciden en el autocuidado en los mayores de 65 años, con mayor riesgo de que la infección respiratoria se convierta en grave y lleve a la hospitalización. De igual modo los diagnósticos de infecciones respiratorias en los centros de Atención Primaria y Hospitales del Servicio Canario de la Salud ( SCS ) han aumentado hasta 871,7 casos por 100.000 habitantes, 138 puntos más que la semana anterior, y casi el 29% superior a la media estatal (677,4 casos por 100.000). También ha crecido la positividad del virus respiratorio sincitial (VRS), causante de la bronquiolitis aguda , y los diagnósticos de Covid-19 . La subvariante Perijove (PJ.2.1) cursa con fiebre moderada, dolor de garganta, tos seca, congestión nasal, fatiga y dolores musculares. No se asocia a un aumento en la gravedad.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "El Ayuntamiento de Santa Cruz de Tenerife aplicará la IA para hacer llegar a los vecinos la información municipal ‘a la carta’",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/santa-cruz-tenerife-ia-informacion-municipal/",
+   "publicada": "2026-12-29T00:00+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "La Junta de Gobierno aprueba destinar casi 600.000 euros para implantar un sistema que acercará de forma individualizada a los vecinos las novedades sobre servicios y actividades",
+   "texto": "La inteligencia artificial ( IA ) irrumpe en el Ayuntamiento de Santa Cruz de Tenerife con el objetivo de modernizar los canales de comunicación con la ciudadanía, implantando un nuevo sistema que permitirá personalizar la información municipal y anticiparse a las necesidades de los vecinos. El proyecto contempla la incorporación de soluciones tecnológicas para gestionar de manera integrada las comunicaciones, identificar los intereses de la población a partir de sus interacciones con la Administración y hacer llegar información a través de canales digitales. La Junta de Gobierno ha aprobado destinar una cuantía de casi 600.000 euros para la contratación del proyecto de Comunicación Proactiva con la Ciudadanía, que permitirá evolucionar desde un modelo en el que las personas tienen que buscar la información municipal hacia otro en el que el propio Ayuntamiento pueda anticipar sus necesidades informativas y facilitarles contenidos relacionados con sus intereses. El alcalde, José Manuel Bermúdez, destacó ayer que “queremos que el Consistorio aproveche las posibilidades que ofrecen las nuevas tecnologías para mejorar la comunicación con las personas. No se trata únicamente de disponer de más canales, sino de que la información llegue a quien realmente le interesa, en el momento adecuado y de una manera sencilla y accesible, facilitando así el acceso a los servicios, actividades, convocatorias y novedades municipales”. La concejala de Presidencia, Purificación Dávila, detalló que “el Ayuntamiento da un paso más con la incorporación de la inteligencia artificial, que permitirá ofrecer a cada persona un trato personalizado. El sistema adaptará la información al perfil de cada vecino, en función de su historial de consultas y de los actos y servicios municipales en los que haya mostrado interés, de modo que cada persona reciba los contenidos que realmente le resultan útiles”. Dávila indicó que “la herramienta permitirá al Ayuntamiento adelantarse a las peticiones de información, haciendo llegar a la ciudadanía de forma proactiva los avisos y las novedades que puedan interesarle, sin que tenga que ser ella quien los busque. Las comunicaciones se enviarán a través de los canales de uso más habitual, como el correo electrónico, los SMS y WhatsApp”. El proyecto contempla la adquisición de licencias de distintas soluciones tecnológicas, entre ellas una plataforma de gestión de relaciones con la ciudadanía, un módulo de comunicaciones y herramientas de integración con los sistemas municipales que permitirá centralizar la información obtenida de las interacciones con la Administración y establecer perfiles en función de variables previamente definidas. El contrato se tramitará mediante procedimiento abierto y contempla una inversión total de 582.949 euros. De esta cantidad, 301.772 euros corresponden a las licencias informáticas y 281.177 euros a los servicios de consultoría y asistencia técnica necesarios para su implantación. El gasto se distribuye entre las anualidades de 2027 a 2029.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Una corporación muy dada al espectáculo",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/una-corporacion-muy-dada-al-espectaculo/",
+   "publicada": "2026-12-29T00:00+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "Un grupo de concejales ha tomado la escalinata del Ayuntamiento de Santa Cruz de Tenerife para echarse a bailar",
+   "texto": "Santa Cruz de Tenerife está para echarse a correr, pero algunos han preferido echarse a bailar. Con la ciudad convertida en una improvisada pista de obstáculos por el colapso del tranvía y un tráfico caótico, un grupo de concejales ha tomado la escalinata del Ayuntamiento para grabar una coreografía navideña de TikTok , al ritmo de un villancico que ya debería estar jubilado. El espectáculo tiene de todo, aunque ritmo precisamente no. Y en el cuerpo de baile no podía faltar, José Alberto Díaz Estébanez , que vuelve a entregarse a su pasión por los bailecitos virales con esa peculiar coordinación que parece necesitar asistencia tecnológica (o médica). O inteligencia artificial, como en otras ocasiones, cuando hasta el smoking de cantador de bingo parecía obra de un algoritmo con sentido del humor. Si la ciudad no funciona como debiera, al menos que funcione el espectáculo. Aunque sea de variedades. Ver esta publicación en Instagram Una publicación compartida de Charín González (@xagleca)",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "De Bahía de Cochinos a Trump, 65 años como piedra en el ‘patio trasero’",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/cuba-eeuu-revolucion-castrismo-ataque/",
+   "publicada": "2026-12-29T00:00+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "La ‘Revolución’ castrista, abrazada pronto a la URSS, repelió la invasión de 1961 ideada por la CIA con Eisenhower y asumida sin convicción por JFK",
+   "texto": "El triunfo de la llamada “Revolución cubana” , con Castro bajando de La Sierra y entrando en La Habana eufórico y en volandas de la mayoría del pueblo en el año nuevo de 1959 , con el entonces presidente Fulgencio Batista exiliándose esa misma noche, dejó atrás lo que se llamó el prostíbulo caribeño de Estados Unidos desde que Washington intervino en 1898 para respaldar la independencia de la isla de España. Comenzaba así una nueva etapa que multiplicó los símbolos mundiales de la izquierda, personificados en Fidel , pero aún más en el Che , y que abrió esperanzas (luego muchas frustradas) en otros pueblos en busca de soberanía y sus propias revoluciones, por mucho que Castro no parase de decir, al principio e incluso en Nueva York, que su Cuba no se alineaba con ninguna de las grandes potencias. Sin embargo, la postura muy dura desde el principio de EE.UU., aún con la Administración del republicano Eisenhower, hizo girar Cuba hacia el bloque del Este, hacia la URSS, dirigida entonces por Nikita Jrushchov. Así se llega a la única invasión real (hasta ayer) que ha sufrido Cuba durante el castrismo: la de abril de 1961, ya con Kennedy (JFK) en la Casa Blanca, a la que llegó por una ajustadísima victoria frente a Richard Nixon en 1960 (con el primer debate televisivo de la historia como clave). La invasión de Bahía de Cochinos (conocida en Cuba como la batalla de Playa Girón, con célebre canción de Silvio Rodríguez incluida) reunió a 1.500 exiliados entrenados por la CIA, pero su intento de derrocar a Castro resultó un estruendoso fracaso. El propio Kennedy, aunque esto trascendió más tarde, criticó a la CIA y a parte del Ejército, sintiéndose engañado con una operación penosamente planificada con Eisenhower. Kennedy cambiaría su política hacia la isla, pero todo se truncó en 1962 con la llamada crisis de los misiles, los siete días en que el mundo estuvo más cerca de una guerra nuclear, aunque luego hubo otros episodios críticos, algunos casi surrealistas salvados por la cautela de operadores que no se precipitaron ante errores de las máquinas detectoras de misiles. Desde entonces, y pese a la caída del Muro en 1989, la de la URSS en 1990, la crisis de los balseros de 1994 o administraciones de republicanos duros como Nixon (68-74), Reagan (80-88), Bush padre (88-92), Bush hijo (00-08) o el primer Trump (16-20), nadie se había atrevido a atacar la “piedra” en el zapato yanqui de su patio trasero hasta este Trump derrotado en el Congreso y Senado.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Óscar Camps carga contra Abascal por el ataque a Cuba: “Es un muñeco de ventrílocuo de Donald Trump”",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/oscar-camps-trump-abascal-ataque-cuba/",
+   "publicada": "2026-12-29T00:00+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "El fundador de Open Arms y Premio Taburiente 2026 recuerda su misión humanitaria en La Habana y reclama la protección de la población civil",
+   "texto": "El fundador y director de Open Arms, Óscar Camps , ha cargado contra el presidente de Estados Unidos, Donald Trump , y el líder de Vox, Santiago Abascal , tras el bombardeo estadounidense contra La Habana. El activista ha cuestionado los argumentos de Washington para justificar el ataque y ha reclamado la protección de la población cubana . Camps, Premio Taburiente 2026 de la Fundación DIARIO DE AVISOS en reconocimiento a la labor humanitaria de Open Arms, ha difundido un vídeo en el que exige al mandatario estadounidense que aporte pruebas de la supuesta amenaza que representaba Cuba. “Que no nos mientan más. Trump dice que ha bombardeado La Habana para proteger a los Estados Unidos. ¿De qué ataque, señor Trump?”, cuestiona el activista, antes de recordar que la Carta de las Naciones Unidas también obliga a Washington. Duras críticas a Santiago Abascal El fundador de Open Arms también ha dirigido sus críticas al presidente de Vox, Santiago Abascal , quien este lunes ha mostrado su respaldo a las acciones que limiten la capacidad ofensiva del Gobierno cubano. “Este solo mueve los labios, es un muñeco de ventrílocuo de Donald Trump”, afirma Camps tras conocer las declaraciones del dirigente de Vox. El activista cuestiona, además, la postura de Abascal respecto a la soberanía de otros países. “Mucho llenarse la boca de soberanía nacional, pero por lo visto Cuba no tiene ninguna soberanía”, reprocha. Su misión humanitaria en Cuba Camps ha recordado su visita a La Habana durante el pasado verano, cuando cruzó el Atlántico a bordo del velero Astral para entregar ayuda humanitaria al Hospital Pediátrico Juan Manuel Márquez. La expedición, impulsada en el marco de la iniciativa Rumbo a Cuba , trasladó siete toneladas de ayuda, entre ellas paneles solares, baterías y material sanitario para garantizar el suministro eléctrico en áreas esenciales del centro hospitalario. “Allí, cuando se va la luz, hay niños que dependen de que su respirador funcione”, explica Camps, que reconoce haber pensado en los menores y sus familias al conocer los bombardeos. Exige que Trump rinda cuentas El director de Open Arms ha reclamado el cese de los ataques, la protección de la población civil y que se garantice la llegada de ayuda humanitaria a Cuba. Asimismo, ha exigido que el presidente estadounidense asuma las consecuencias de sus decisiones: “Ya va siendo hora de que a su impunidad se le acaben los días”. Ver esta publicación en Instagram Una publicación compartida de Oscar Camps (@oscar.camps)",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "La demolición del Tenerife Tour se reactiva tras 20 días parada",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/demolicion-tenerife-tour/",
+   "publicada": "2026-12-29T00:00+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "La propiedad reanuda el derribo del complejo de bungalós después de recibir la autorización del Gobierno de Canarias para poder operar en la zona de servidumbre",
+   "texto": "Las máquinas vuelven a operar entre lo que queda del hotel Tenerife Tour , en Las Caletillas . Los trabajos de demolición se reanudaron ayer, como constató este periódico, después de casi tres semanas de parón a la espera de la autorización de la Dirección General de Costas y Gestión del Espacio Marítimo Canario del Gobierno autonómico para poder operar en la zona de servidumbre . Este extremo fue corroborado ayer por la alcaldesa de Candelaria, Mari Brito, durante el último pleno municipal del año. “Podemos confirmar que ya se ha recibido la autorización de la Dirección General de Costas del Gobierno de Canarias para actuar en la zona de servidumbre. En este caso, la afección al dominio público marítitimo-terrestre era menor, puesto que no había elementos que demoler en esa zona; la actuación afectaba principalmente a la zona de servidumbre”, indicó la regidora municipal. Brito recordó que los trabajos comenzaron por el área no afectada ni por la zona de servidumbre ni por el dominio público marítimo-terrestre, a la espera de contar con la correspondiente autorización de Costas para continuar con el resto de la actuación. NUEVOS DERRIBOS Gran parte del complejo ya ha sido derribado. La excavadora de demolición concentró ayer sus trabajos en tirar abajo los bungalós situados en la parte intermedia del hotel, ante la mirada de viandantes y curiosos. Las excavadoras comenzaron a demoler el hotel construido en 1964, cerrado y en ruinas desde el año 2011, el pasado 15 de octubre y la previsión es que el derribo, promovido por la entidad propietaria, Tenerife Tour S.L., se prolongue durante tres meses. En el lugar del histórico complejo hotelero, levantado en una parcela junto al mar de 8.359 metros cuadrados, se habilitarán nuevos usos comerciales (incluyendo un supermercado de Mercadona), residenciales (viviendas privadas) y espacios de esparcimiento que permitirá a la ciudadanía recuperar el área de dominio público marítimo-terrestre, donde se habilitarán un solárium, un paseo y un mirador en unos 1.500 metros cuadrados de espacio público.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Descendientes canarios en Cuba: “Esto ha sido tremendo; estamos muy preocupados por lo que pueda pasar”",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/descendientes-canarios-cuba-preocupacion/",
+   "publicada": "2026-12-29T00:00+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "Los isleños ven con inquietud el futuro inmediato después del primer ataque militar de Estados Unidos a la isla en 65 años: “Ojalá Dios nos ayude; una guerra nadie la desea”",
+   "texto": "La numerosa comunidad de descendientes de isleños en Cuba -en torno a 60.000 residentes , según el Gobierno de Canarias – ve con preocupación la situación en el país tras el ataque “de precisión”, como lo calificó Donald Trump , del Ejército de Estados Unidos a unas supuestas instalaciones militares en el puerto de La Habana . “Estamos muy preocupados por lo que pueda pasar; esto ha sido tremendo y una guerra nadie la desea, pero no sabemos las consecuencias, en todos los aspectos, que este ataque nos traerá”, manifestó ayer a este periódico Jorge Naranjo, cubano de raíces canarias que confía en que la sangre no llegue al río: “Aquí, en Santa Clara, hay normalidad, ojalá que Dios nos ayude y esto no vaya a más”. El Gobierno de Canarias reconoce estar “muy preocupado” después del primer ataque militar estadounidense sobre la isla caribeña desde el fracasado desembarco de Bahía Cochinos, en abril de 1961. El presidente Fernando Clavijo aseguró que su Ejecutivo permanece “atento” a la situación y al bienestar de la comunidad canaria. El viceconsejero de Acción Exterior, José Luis Perestelo, indicó ayer a DIARIO DE AVISOS que los ciudadanos descendientes de canarios con los que ha hablado le transmiten, sobre todo, el clima de “incertidumbre” que reina en la colonia isleña y en el resto de la población, especialmente en las horas posteriores a un ataque que no sintió la mayor parte del país, hasta que comenzaron a aparecer las primera informaciones. “La incertidumbre se multiplica, aunque el Gobierno cubano ha animado a la gente a seguir con su vida normal”, subrayó Perestelo, quien reconoció que la situación mantiene “muy preocupado” al Ejecutivo regional, aunque recordó que las relaciones internacionales corresponden al Estado. “Nosotros ofrecemos todo el apoyo que podemos a nuestra gente a través del consulado y la embajada”, indicó, tras remarcar que la ayuda institucional llega a “cuentagotas” por el bloqueo que ejerce Washington, que dificulta los envíos a través de entidades bancarias o de organizaciones no gubernamentales. El panorama social y económico del país se agudiza y asfixia a la población, víctima de la nueva vuelta de tuerca de Trump y del modelo económico ultraestatalizado del castrismo. Conseguir productos de primera necesidad, desde alimentos a medicinas, resulta una misión casi imposible por la escasez y los altos precios. “La situación es muy complicada; en Cuba tenemos una tragedia tremenda, falta de todo”, remarca el viceconsejero de Acción Exterior. Donald Trump justificó el ataque por necesidades de seguridad contra un “programa secreto de aviones y sistemas submarinos” no tripulados y exigió a las autoridades cubanas un giro radical en su política o “esto no se acabará aquí”. El Gobierno de La Habana, a través del ministro de Exteriores, Bruno Rodríguez, anunció la ruptura de relaciones diplomáticas con Washington, con un “plazo perentorio para la salida del personal diplomático estadounidense”. El ministro de Política Territorial y Memoria Democrática en funciones, Ángel Víctor Torres, tachó el ataque de “flagrante vulneración” del derecho internacional” y reivindicó “el diálogo, la paz y el respeto a la soberanía de los pueblos”. La presidenta de la Comisión Europea, Ursula von der Leyen pidió la “máxima contención” y una “desescalada” tras el bombardeo, mientras que el alto comisionado de la ONU para los Derechos Humanos, Volker Turk, pidió el fin del embargo contra Cuba y no ejecutar nuevas acciones militares. Un grupo de cubanos espera turno por fuera de un establecimiento bancario. DA",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "El CEO Guajara de Fasnia gana espacio con un ‘pulpo’ de accesos al polideportivo",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/ceo-guajara-fasnia-polideportivo/",
+   "publicada": "2026-12-29T00:00+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "La peatonalización mejora la seguridad de los cerca de 360 alumnos del centro educativo e incorpora una nueva zona de sombra",
+   "texto": "El CEO Guajara de Fasnia ya se encuentra unido al polideportivo municipal. El Ayuntamiento ha finalizado recientemente la obra de peatonalización y mejora de los accesos al centro educativo, una actuación que amplía el espacio disponible para el alumnado, crea nuevas entradas y suma una zona de sombra gracias a la cubierta del pabellón. El alcalde, Luis Javier González (PSOE), explicó que el proyecto responde al crecimiento del colegio, que ha pasado de unos 140 alumnos a cerca de 360. “Se había quedado con poco espacio”, señaló el regidor, quien detalló que de esa necesidad surgió la idea de incorporar el polideportivo al recinto escolar. La peatonalización ha permitido, además, reordenar las entradas. González comparó el resultado con “un pulpo que conecta los distintos accesos” del centro. El nuevo diseño cambia también la llegada del transporte escolar. La guagua accede ahora al recinto, se cierran las puertas y los alumnos bajan con mayor seguridad, según indicó el alcalde. Fuera del horario escolar, tanto el polideportivo como la zona peatonal permanecerán abiertos a la ciudadanía. El alcalde aseguró que la obra cuenta con el visto bueno de toda la comunidad educativa del CEO Guajara y de los representantes de padres y madres. El proyecto mantiene aún un tramo por ejecutar, un ramal, no realizado debido a la falta de presupuesto municipal. Dicha última fase conectará los nuevos accesos con el salón de actos y las aulas más recientes, y dará entrada directa a los alumnos y alumnas de Secundaria. Su coste ronda los 60.000 euros.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Diario de Avisos",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Denuncian el colapso de las Urgencias en Canarias: pacientes hacinados y falta de camas",
+   "enlace": "https://diariodeavisos.elespanol.com/2026/12/colapso-urgencias-canarias-2/",
+   "publicada": "2026-12-29T00:00+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "Intersindical Canaria atribuye la saturación al bloqueo de Atención Primaria, las listas de espera y la insuficiencia de recursos sanitarios",
+   "texto": "Intersindical Canaria denuncia la situación crítica que atraviesan los Servicios de Urgencias de los hospitales del Servicio Canario de la Salud ( SCS ). La normalizada situación de saturación asistencial se está viendo agravada por el incremento de la incidencia de las patologías respiratorias propias de esta época del año. Lo que debería ser una situación excepcional se ha convertido en una realidad cotidiana sobre un problema estructural: el bloqueo de la Atención Primaria, las listas de espera, la dificultad para ingresar a pacientes por falta de camas (tanto de hospitalización como sociosanitarias), la no adecuación de los recursos a las necesidades reales y el incremento demográfico generan un cuello de botella que tiene como resultado el hacinamiento y las prolongadas permanencias en las Urgencias de los pacientes que, en camillas, sillones y sillas, carecen de intimidad y confort, y sin que los sanitarios desarrollen su actividad con dignidad y seguridad.",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Los demócratas anuncian una resolución en el Congreso para impedir nuevos ataques",
+   "enlace": "https://www.canarias7.es/internacional/eeuu/democratas-anuncian-resolucion-congreso-impedir-nuevos-ataques-20261229010219-ntrc.html",
+   "publicada": "2026-12-28T23:02+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "Tras analizar las pruebas aportadas por el secretario de Estado, Marcos Rubio, consideran injustificada la acción militar estadounidense en Cuba",
+   "texto": "Los demócratas anuncian una resolución en el Congreso para impedir nuevos ataques\nTras analizar las pruebas aportadas por el secretario de Estado, Marcos Rubio, consideran injustificada la acción militar estadounidense en Cuba\nJosé Domínguez\nEl próximo 3 de enero, aproximadamente a partir de las seis de la tarde (hora española), se constituirá el nuevo Congreso de Estados Unidos donde, ... tras las elecciones de medio mandato de noviembre, la mayoría corresponderá al Partido Demócrata. Y el líder que presidirá esta Cámara de Representantes, el demócrata Hakeem Jeffries, ha anunciado este lunes que los miembros de su bancada ya han empezado los preparativos para elaborar una resolución que impida al presidente, Donald Trump, ordenar nuevos ataques, tanto a cuba como a otros países, sin la aprobación previa de esta institución.\nSe trata de una resolución que se denomina de 'poderes de guerra', una ley federal que deposita en el Congreso la potestad de restringir operaciones militares en el extranjero, que solo pueden realizarse tras una autorización legal por parte del Capitolio o, en el caso de una «emergencia nacional», excusa a la que ha recurrido en muchas ocasiones el presidente estadounidense para intentar justificar los ataques ordena. El objetivo es peresntarla «la semana que viene» para «impedir que ocurra cualquier hostilidad militar» contra la isla.\n«Basta de guerras sin fin», ha declarado Jeffries en las redes sociales horas después de denunciar (Como también ha hecho por su parte el próximo líder de la mayoría demócrata en el Senado, Chuck Schumer), que Trump no presentó al Congreso, «ni al pueblo estadounidense ninguna prueba que justifique un ataque militar contra cuba». «No hay pruebas de que Cuba representara una amenaza inminente para nuestra seguridad nacional», ha señalado tras sostener que no se ha presentado evidencia que justifique el ataque ante el Congreso ni ante la ciudadanía estadounidense.\nPiden la comparecencia de Rubio y Hegseth\nSi es cierto que el secretario de Estado, Marco Rubio, si informó sobre los ataques a un grupo de legisladores durante una llamada de aproximadamente una hora, según ha explicado el propio Schumer. El senador, sin embargo, ha remarcado que, de todo lo que les contó, no se puede obtener «la más mínima amenaza directa o inminente» contra Estados Unidos o sus intereses.\nSchumer ha criticado que el gabinete Trump tampoco ha explicado por qué no se consultó al Congreso antes de autorizar la operación y ha reclamado que Rubio y el secretario de Defensa, Pete Hegseth, comparezcan públicamente y bajo juramento para responder a las preguntas de los legisladores. «Estas son preguntas que deberían haberse respondido antes de que se autorizara el primer ataque», ha escrito en X.\nEl legislador demócrata por Delaware y futuro presidente del Comité de Relaciones Exteriores del Senado de Estados Unidos, Chris Coons, ha solicita ya a Marco Rubio, que comparezca en una audiencia el próximo 27 de enero. En una carta dirigida a Rubio, Coons ha señalado que el comité necesita conocer «qué motivó la decisión de lanzar un ataque contra Cuba y cuál es el plan del Gobierno para evitar una mayor escalada». El senador ha pedido explicaciones sobre los fundamentos de la operación y los pasos que la Administración Trump prevé adoptar tras la ofensiva. Coons busca así que Rubio dé cuenta, ante los senadores, de la justificación de la intervención y de sus posibles consecuencias para la seguridad regional.\nTrump ha defendido los ataques al asegurar que Cuba desarrollaba un programa de drones y misiles ofensivos que suponía una amenaza para Estados Unidos. Sin embargo, durante una comparecencia este lunes, ha reconocido que no había indicios de que la isla preparara un ataque inminente, aunque ha afirmado que existían señales de que «algo» podría haber ocurrido en el futuro.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Lista de antipropósitos: así puedes hacer el año nuevo más ligero",
+   "enlace": "https://www.canarias7.es/vivir/bienestar/lista-antipropositos-ano-nuevo-ligero-20261229163244-ntrc.html",
+   "publicada": "2026-12-28T22:22+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "No cargues con más obligaciones.Sobre todo, para abandonarlas antes de que llegue febrero. En su lugar, proponte dejar de hacer cosas.",
+   "texto": "Lista de antipropósitos: así puedes hacer el año nuevo más ligero\nNo cargues con más obligaciones.Sobre todo, para abandonarlas antes de que llegue febrero. En su lugar, proponte dejar de hacer cosas.\nIxone Díaz Landaluce\nCuando ya empiezas a ver la luz al final del túnel (solo queda una semana para dar la Navidad por finiquitada) llega el año nuevo ... con sus exigencias de siempre. En forma, cómo no, de propósitos. Con toda probabilidad, la tradición más irritante de la Navidad. Al parecer, la costumbre se remonta a la Babilonia de hace 4.000 años, aunque ellos lo hacían en primavera, para la siembra. Después, Roma adelantó el ritual al 1 enero para rendir tributo a Jano, el dios de los comienzos. Los rituales públicos, que buscaban, sobre todo, convocar la buena fortuna de cara a las cosechas, tornaron en exámenes de conciencia y, hacia finales del siglo XX, la cosa se nos empezó a ir de las manos hasta convertir las buenas intenciones en algo tan tradicional o más que los polvorones. Sin el subidón de azúcar, aunque con el mismo sentimiento de culpa.\nEn general, tiene que ver con empezar a hacer cosas que no haces –desde ir al gimnasio (un clásico entre los clásicos) hasta leer más o llamar más a menudo a tu madre–, pero también con abandonar tan nobles intenciones antes de que empiece febrero. Según Strava, la popular aplicación de registro de entrenamientos, no hablamos de un día 'random', sino de uno muy concreto: el 19 de enero, conocido ya popularmente como el Día del abandono. Pero, si ya sabemos el resultado antes de empezar, ¿por qué nos empeñamos?\n«Los seres humanos acostumbramos a ser demasiado optimistas. Sobre todo porque a menudo este tipo de propósitos se establecen sin una estrategia o sin saber exactamente lo que uno quiere conseguir de ellos. Un propósito, para ser alcanzado, debería ser concreto, alcanzable y medible. Si no, solo es un estrés añadido», explica el psicólogo y profesor de la Universitat Oberta de Catalunya Enric Soler. «Dejar de fumar, estudiar inglés, leer más, comer menos o ir al gimnasio son propósitos genéricos. No son tuyos, son un comodín. Un propósito mal planteado es garantía de despropósito, que no hace más que desmotivarte y generar frustración. Los estudios indican que el 60% de los propósitos se abandonan el primer mes. Y así es como a la cuesta de enero se suma la emocional de haber incumplido», desgrana el experto. Por eso son tan contraproducentes.\nEn su lugar, Soler propone cambiar de estrategia. Para eso sirven los antipropósitos. «Hay que dejar de cargar con responsabilidades que nadie nos impone. Desresponsabilizarnos y quitarnos obligaciones. ¿Primero de ellos? Deja de hacerte propósitos de año nuevo, estrena el año sin esa obligación. Además, son más fáciles de cumplir». Vamos con unos ejemplos prácticos aplicados a los 'greatest hits' del 1 de enero.\n«No voy a limpiar cada día»\nAnte el exigente propósito de «ser más ordenado», el antipropósito de que todo lo que tenga que ver con la casa, la limpieza y sus múltiples y agotadoras derivadas te dé un poco más igual de lo habitual. «Para quienes tienen un carácter obsesivo, puede funcionar muy bien porque ayudan a modificar una conducta. Si llevas veinte años imponiéndote tener el baño como un quirófano y sueltas esa obligación autoimpuesta, te darás cuenta de que no has contraído ninguna infección y que el mundo no se ha parado por eso», razona el experto.\n«No voy a leer... cualquier cosa»\nEn lugar del clásico «voy a leer más». Eso incluye, por ejemplo, permitirte dejar un libro a medias si no te interesa después de un par de capítulos. Lo mismo se aplica a otros hábitos o 'hobbies' que pretendemos iniciar en enero. Otro ejemplo: «El año pasado me 'antipropuse' no terminar de escribir un libro. Y lo he cumplido porque no lo he terminado, pero sí he conseguido empezar a escribirlo. Consiste en permitirte no obligarte a tanto», defiende Soler.\n«No voy a ahorrar más»\nQue la economía (la 'macro', desde luego, pero de rebote también su versión más cotidiana y familiar) no depende de nuestra voluntad ya lo sabemos. Y pese a todo, marcarnos metas financieras poco realistas es otro clásico navideño. Aunque construir un pequeño colchón de emergencia siempre es una buena práctica financiera, no siempre es posible. Sobre todo, cuando se formula de una manera tan estricta y genérica. «En lugar de proponerte ahorrar 200 euros al mes, quizá una forma de conseguir el mismo objetivo sea darte caprichos más pequeños. No vas a dejar de irte de vacaciones, pero quizá las hagas de otra manera o en otra época del año», explica el especialista.\n«No voy a adelgazar»\nTerminamos con el propósito entre los propósitos. Combinable o no con el otro 'hit' del 1 de enero sobre el regreso al gimnasio. A menudo, encierra una retahíla interminable de micropropósitos: comer menos, comer mejor (más verduras, menos azúcar; más proteínas, menos grasas) hacer más ejercicio y, finalmente, que todo eso tenga su consiguiente traducción en la báscula. «Es más fácil identificar una cosa que no estás haciendo bien, por ejemplo consumir zumos envasados o picar entre horas, que proponerte bajar diez kilos de golpe», razona el experto.\nOjo también con convertir los antipropósitos en algo tan rígido como los propósitos. «Al fin y al cabo, consiste en quererse un poco más, en no ser tan duros con nosotros mimos, en liberarse de algunas cosas. Que bastante tenemos: el coste de la vida, la cesta de la compra, el trabajo, la casa, los niños… No depende de mí que me suban el sueldo, que baje el precio de la gasolina, que el coste del alquiler esté disparado, pero sí depende de mí sacar pequeñas cosas de la mochila para andar más ligeros por la vida», concluye Soler.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Lo que de 'verdad' dice de ti el resumen musical de Spotify",
+   "enlace": "https://www.canarias7.es/vivir/tendencias/verdad-dice-resumen-musical-spotify-20261229001859-ntrc.html",
+   "publicada": "2026-12-28T22:21+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "Del subidón dopaminérgico a convertirlo todo en cifras. El 'Wrapped' que compartimos casi todos estos días no es tan 'cuqui' como parece",
+   "texto": "Lo que de 'verdad' dice de ti el resumen musical de Spotify\nDel subidón dopaminérgico a convertirlo todo en cifras. El 'Wrapped' que compartimos casi todos estos días no es tan 'cuqui' como parece\nJulia Fernández\nA estas alturas de la Navidad no solo estás empachado de comida, sino de los gustos musicales de tu entorno. Seguro que la mayoría de ... ellos (e incluso tú) usan la plataforma Spotify y habrán compartido (igual tú también) su 'Wrapped'. Por si hay algún despistado, se trata del resumen anual de lo que has escuchado por canciones, artistas y géneros, cuánto tiempo le has dedicado, qué podcasts son tus favoritos y hasta tu edad musical.\nEsto último tiene mucha gracia porque la estima en función de todo lo anterior y puedes pasar por 'viejoven' si te has puesto en bucle alguna canción de Serrat o de Charles Aznavour, o por 'adultescente' si a ti (como a mí) con quien te ha dado fuerte en los últimos meses es con Guitarricadelafuente y Cariño.\nSe supone que con este resumen –que, todo hay que decirlo, tiene una presentación ágil, divertida y hasta un poco gamberra– la app te da las gracias. A ti. Y, fíjate, puede que incluso te llegue algún mensaje de agradecimiento de uno de tus grupos preferidos. Personalizado... O no tanto ('spoiler': la grabación es la misma para todos los usuarios).\nEl caso es que te sientes importante, te sube la moral y lo compartes todo en redes sociales para que lo vean tu colega, tu madre, la vecina del quinto... Sin embargo, este gesto tan aparentemente 'blanco' esconde detrás un lado no tan luminoso. ¿De verdad eres ese que pinta el 'Wrapped'? ¿De verdad necesitas mostrar que escuchas música? ¿De verdad esos datos que ha recopilado de ti la app no 'violan' un poquito tu privacidad?\nExhibicionismo\nCompartir este 'Wrapped' (o las imitaciones que de él han hecho otras apps de lectura, películas y hasta de aprendizaje de idiomas) forma parte «de la hermenéutica, la manera de comprender la realidad de las generaciones más jóvenes», contextualiza Jorge Ramiro Pérez, profesor de Criminología Aplicada a Espacios Digitales en la Universidad Europea de Madrid. Pero que estamos imitando todos.\nEl problema no es compartir nuestro resumen de lo que sea, sino las implicaciones que tienen «en la esfera emocional y cultural», adelanta. La primera de ellas es el «subidón» que nos produce solo recibir ese recuento, apoya Silvia Martínez, profesora de Ciencias de la Información y de la Comunicación de la Universitat Oberta de Catalunya (UOC). Y esto es independiente de la edad.\nEn el caso de Spotify, es tan 'cuqui' que inmediatamente nos saca una sonrisa. ¿Cómo no compartirlo entonces con nuestro círculo? Pues bien, ese subidón es al final un chute de dopamina, que no es que esté mal. El problema viene cuando nos volvemos adictos a ellos, algo que en parte ya está sucediendo: es el motor que mueve las redes sociales y que tan dañino resulta cuanto más inmaduro es el cerebro del usuario.\nMercantilización del ocio\nLuego, ¿te has puesto a pensar a quién le importa de verdad si tu artista favorito es Arde Bogotá, Ángel Stanich o Lady Gaga? Seguramente, no. Tú lo compartes y te quedas tan a gusto. Pues en ese gesto también hay algo mucho más profundo. «Compartir estos resúmenes, sean de música, de lectura o de cine, contribuyen a la mercantilización de nuestro ocio», señala Pérez, que también es investigador en el grupo de Conocimiento e Investigación en Problemáticas Sociales.\nSon palabras gruesas, pero lo que hacen «es convertir nuestro tiempo libre en consumo». «Parece que si no lo cuentas, no lo has hecho», matiza Martínez, que también forma parte del grupo de investigación en Aprendizajes, Medios y Entretenimiento del centro catalán. «Tenemos la necesidad de proyectar y que todo el mundo vea lo geniales que somos y lo que hacemos a todos los niveles».\nAutocensura\nOtra cosa que sucede con este tipo de resúmenes y, en concreto, con el de Spotify, es que esa imagen que nos da no siempre es real. De hecho, deja mucho fuera... pero acabamos creyéndola. ¿Acaso es más melómana una persona que escucha música durante su trabajo que otra que todas las semanas va a conciertos? No, pero para Spotify lo segundo no existe. Y esto lleva implícito otro riesgo: «Que te obligues a escuchar determinados grupos solo para que aparezcan en el resumen o para que tu edad musical baje», coinciden ambos docentes. Te costará reconocerlo, pero todos lo hemos hecho alguna vez.\nTambién está la otra versión: que no compartas el 'Wrapped' porque te dé vergüenza que todo el mundo vea que a ti te gusta Rocío Jurado o que tu canción preferida es 'Ni más ni menos', de Los Chichos. Y ojo con otro fenómeno: que compartas cuenta con tus hijos y lo tengas 'secuestrado' por Taylor Swift o Cantajuego.\n«También conviene tener en cuenta que todo esto no deja de ser promoción que la propia plataforma hace de su material y, de alguna manera, te sientas obligado a escuchar aquello que más muestra», añade Martínez. Como, por ejemplo, Bad Bunny, el número uno del top de artistas de la app este año. Tanta casita... tanto casito.\nAtrapados en una burbuja de filtros\nEl profesor Jorge Ramiro Pérez añade otra variable por la que preocuparse. El 'Wrapped' se genera con todos los datos que la app recopila. Spotify sabe casi más de ti que tú mismo porque le has dado acceso al hacerte la cuenta. Y, más allá del problema de la privacidad, está lo que hace con esa información, que no necesariamente es fraudulento. Explica el docente que esos datos alimentan los algoritmos que luego nos muestran lo que vemos en internet.\nY no solo se refiere a los anuncios. «Construyen el marco en el que te mueves, pero lo hacen en función de lo que saben de ti y te mostrarán lo que consideren que te interesa», señala. Esto significa que esa ventana estará muy poco abierta, aunque tú creas que no: en vez de ver la mayor parte del horizonte, verás solo una pequeña parte. Dicho de otra manera, filtran tu visión del mundo y te meten en una burbuja, cuyo riesgo es la «pérdida del pensamiento crítico» y la polarización.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "David versus Goliat: así es la desigual confrontación militar entre EE UU y Cuba",
+   "enlace": "https://www.canarias7.es/internacional/america-latina/david-versus-goliat-desigual-confrontacion-militar-cuba-20261228001431-ntrc.html",
+   "publicada": "2026-12-28T22:18+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "El Pentágono ha desplegado en torno a la isla medios de combate modernos, sobre todo aéreos, a los que el régimen castrista solo puede oponer unos once aviones y un material obsoleto",
+   "texto": "David versus Goliat: así es la desigual confrontación militar entre EE UU y Cuba\nEl Pentágono ha desplegado en torno a la isla medios de combate modernos, sobre todo aéreos, a los que el régimen castrista solo puede oponer unos once aviones y un material obsoleto\nMiguel Pérez, Jon Garay, Josemi Benítez y Gonzalo de las Heras\nEstados Unidos ha empleado en la ofensiva contra Cuba una infraestructura militar muy inferior a la que utilizó durante meses en el cerco a Venezuela ... que concluyó con la captura de Nicolás Maduro el pasado 3 de enero de 2026. La abismal diferencia existente entre los dos ejércitos y la cercanía de la isla a EE UU son dos de las razones fundamentales que explican la diferencia logística. Las fuerzas armadas estadounidenses están a la cabeza de los ejércitos de todo el mundo. Las cubanas ocupan la novena posición en el ránking latinoamericano, solo por encima de Bolivia. La isla, por otra parte, se encuentra a solo 150 kilómetros en línea recta de la costa de Florida. Es decir, la Casa Blanca goza aquí de una flexibilidad logística en el envío de tropas, barcos o aviones de la que carece en Irán o que tampoco tuvo en Venezuela, donde desplegó una colosal fuerza aeronaval para soportar el cerco al chavismo.\nEn el operativo de este lunes contra las supuestas fábricas de drones cubanas ha participado directamente una treintena de cazas furtivos F-35 Lightning II de quinta generación. Este avión es una de las joyas de la corona de la Fuerza Aérea de Estados Unidos. El ejército lo utilizó también en el bombardeo a Teherán el 28 de febrero de 2026 y en sus incursiones contra el programa nuclear iraní. Su principales ventajas en estas misiones consisten en una alto nivel de fuego, el poder de procesar grandes cantidades de información en tiempo real y la capacidad de ser indetectables, ya que el diseño del aparato permite absorber o reflejar las señales de radar. Como ejemplo de la enorme distancia que separa el poder militar estadounidense del cubano, unos de estos aparatos cuesta unos 110 millones de dólares, lo que equivale al presupuesto militar anual del régimen castrista.\nCaza F-35\nESPECIFICACIONES TÉCNICAS\nPeso vacío: 13.300 kg\nPeso cargado: 22.470 kg\nRadio de acción: 1.090 km\ncon combustible interno\nVelocidad máx.: 1.900 km/h\nAlcance (combustible interno): 2.200 km\n10,7 metros\n15,7 metros\nPuede pasar completamente desapercibido por los radares.\nAtaques furtivos a superficie y en recolección de información.\nCaza F-35\nESPECIFICACIONES TÉCNICAS\nPeso vacío: 13.300 kg\nPeso cargado: 22.470 kg\nRadio de acción: 1.090 km\ncon combustible interno\nVelocidad máxima: 1.900 km/h\nAlcance (combust. interno): 2.200 km\n4,3 m\n10,7 metros\n15,7 metros\nPuede pasar completamente desapercibido por los radares.\nAtaques furtivos a superficie y en\nrecolección de información.\nCaza F-35\nESPECIFICACIONES TÉCNICAS\nPeso vacío: 13.300 kg\nPeso cargado: 22.470 kg\nRadio de acción: 1.090 km con combustible interno\nVelocidad máxima: 1.900 km/h\nAlcance (combustible interno): 2.200 km\n10,7 metros\n4,3 m\n15,7 metros\nPuede pasar completamente desapercibido por los radares.\nAtaques furtivos a superficie y en recolección de información.\nCaza F-35\nESPECIFICACIONES TÉCNICAS\nPeso vacío: 13.300 kg\nPeso cargado: 22.470 kg\nRadio de acción: 1.090 km con combustible interno\nVelocidad máxima: 1.900 km/h\nAlcance (combustible interno): 2.200 km\nAtaques furtivos a superficie y en recolección de información.\nPuede pasar completamente desapercibido por los radares.\n10,7 metros\n4,3 m\n15,7 metros\nLos aviones han arrojado 32 misiles guiados. El F-35 porta habitualmente misiles aire-tierra del tipo crucero (AGM-158 JASSM / JASSM-ER) y bombas planeadoras AGM-154 JSOW, aunque no se ha informado de la munición empleada en Cuba.\nLa isla caribeña está cerca de Florida, donde EE UU cuenta con un despliegue terrestre muy considerable, heredado en parte de la Guerra Fría: el cuartel general del Comando Sur de Estados Unidos, la base de la Reserva Aérea de Homestead y la Base de la Fuerza Aérea MacDill. La Estación Naval Roosevelt Roads se encuentra en Puerto Rico.\nBases de Estados Unidos alrededor de Cuba\nEn el extremo sureste de Cuba está la base militar estadounidense de Guantánamo, en la que hay unos 3.000 militares destacados de forma regular. Como comparación, la base de Ramstein, en Alemania, alberga a 9.000 soldados, aunque el contingente se eleva a 53.000 si se suman otras instalaciones estadounidenses en la región como cuarteles, arsenales y centros médicos.\nDías antes de la ofensiva, el Pentágono avisó que enviaría a Guantánamo nuevas tropas para realizar ejercicios tácticos de rutina, aunque los expertos en estrategia militar lo relacionaron rápidamente con una operación contra La Habana. El número de efectivos es secreto,aunque se ha divulgado que el traslado afecta a unos centenares de miembros de Infantería. Entre las unidades desplazadas figuran los Night Stalkers, o rondadores nocturnos, que se encargaron de detener a Nicolás Maduro en el palacio presidencial. En la base también operan fuerzas especiales que la Administración Trump ha dispuesto para luchar contra el narcotráfico en América Latina.\nUSS Hershel\n\"Woody\" Williams\nEs un buque de tipo Base Marítima Expedicionaria (Expeditionary Sea Base) de la clase Lewis B. Puller. No es un portaaviones convencional ni un buque de asalto anfibio, sino una plataforma flotante de apoyo logístico y operativo diseñada para sostener misiones lejos de bases en tierra.\nDesplazamiento\nEslora (longitud)\nManga (anchura)\nCalado\nVelocidad máxima\nAutonomía\nTripulación\n90.000 toneladas\n239,3 metros (785 pies)\n50 metros (164 pies)\n10,5 metros\n15 nudos\n9.500 millas náuticas\n44 marinos civiles\ny 101 militares\nLas fotos de los pasajeros del MS Volendam mostraron cuatro Black Hawks alineados en la proa junto a los UH-1Y Venoms del USMC\nZarpó de la Estación Naval Mayport ; el AIS registró que se dirigía hacia el este-sureste a 11,5 nudos frente a Cuba el 24 de diciembre junto con el buque de combate litoral USS Minneapolis-Saint Paul (LCS-21).\nUSS Minneapolis-Saint Paul (LCS-21).\nUSS Hershel\n\"Woody\" Williams (ESB-4)\nEs un buque de tipo Base Marítima Expedicionaria (Expeditionary Sea Base) de la clase Lewis B. Puller. No es un portaaviones convencional ni un buque de asalto anfibio, sino una plataforma flotante de apoyo logístico y operativo diseñada para sostener misiones lejos de bases en tierra.\nDesplazamiento\nEslora (longitud)\nManga (anchura)\nCalado\nVelocidad máxima\nAutonomía\nTripulación\n90.000 toneladas a plena carga\n239,3 metros (785 pies)\n50 metros (164 pies)\n10,5 metros a plena carga\n15 nudos\n9.500 millas náuticas\n44 marinos civiles y 101 militares\nLas fotos de los pasajeros del MS Volendam mostraron cuatro Black Hawks alineados en la proa junto a los UH-1Y Venoms del USMC\nZarpó de la Estación Naval Mayport ; el AIS registró que se dirigía hacia el este-sureste a 11,5 nudos frente a Cuba el 24 de diciembre junto con el buque de combate litoral USS Minneapolis-Saint Paul (LCS-21).\nUSS Minneapolis-Saint Paul (LCS-21).\nUSS Hershel \"Woody\" Williams (ESB-4)\nEs un buque de tipo Base Marítima Expedicionaria (Expeditionary Sea Base) de la clase Lewis B. Puller. No es un portaaviones convencional ni un buque de asalto anfibio, sino una plataforma flotante de apoyo logístico y operativo diseñada para sostener misiones lejos de bases en tierra.\nDesplazamiento\nEslora (longitud)\nManga (anchura)\nCalado\nVelocidad máxima\nAutonomía\nTripulación\n90.000 toneladas a plena carga\n239,3 metros (785 pies)\n50 metros (164 pies)\n10,5 metros a plena carga\n15 nudos\n9.500 millas náuticas\n44 marinos civiles (Military Sealift Command) y 101 militares (capacidad de alojamiento para 250–350 personas)\nLas fotos de los pasajeros del MS Volendam mostraron cuatro Black Hawks alineados en la proa junto a los UH-1Y Venoms del USMC\nZarpó de la Estación Naval Mayport ; el AIS registró que se dirigía hacia el este-sureste a 11,5 nudos frente a Cuba el 24 de diciembre junto con el buque de combate litoral USS Minneapolis-Saint Paul (LCS-21).\nUSS Minneapolis-Saint Paul (LCS-21).\nUSS Hershel \"Woody\" Williams (ESB-4)\nEs un buque de tipo Base Marítima Expedicionaria (Expeditionary Sea Base) de la clase Lewis B. Puller. No es un portaaviones convencional ni un buque de asalto anfibio, sino una plataforma flotante de apoyo logístico y operativo diseñada para sostener misiones lejos de bases en tierra.\nDesplazamiento\nEslora (longitud)\nManga (anchura)\nCalado\nVelocidad máxima\nAutonomía\nTripulación\n90.000 toneladas a plena carga\n239,3 metros (785 pies)\n50 metros (164 pies)\n10,5 metros a plena carga\n15 nudos\n9.500 millas náuticas\n44 marinos civiles (Military Sealift Command) y 101 militares (capacidad de alojamiento para 250–350 personas)\nLas fotos de los pasajeros del MS Volendam mostraron cuatro Black Hawks alineados en la proa junto a los UH-1Y Venoms del USMC\nZarpó de la Estación Naval Mayport ; el AIS registró que se dirigía hacia el este-sureste a 11,5 nudos frente a Cuba el 24 de diciembre junto con el buque de combate litoral USS Minneapolis-Saint Paul (LCS-21).\nUSS Minneapolis-Saint Paul (LCS-21).\nEE UU ha desplazado a las aguas próximas a la isla al navío 'USS Hershel 'Woody Williams', un barco expedicionario de última generación que funciona como base marítima para tropas y helicópteros.Tiene 239,3 metros de eslora, 50 metros de manga y un desplazamiento de 90.000 toneladas con su carga completa. Según algunos testimonios, en la cubierta transporta helicópteros BlackHawk y los utilizados por las fuerzas especiales Delta en incursiones como la de Venezuela o en la operación de rescate de un piloto derribado en las montañas de Irán. A la zona se ha destinado también el buque hospital 'USNS Comfort'\nAparte de los cazas F-35, el Pentágono ha desplazado entre 22 y 24 aviones-cisterna desde Washington a Tampa, en Florida. La mayoría de ellos pertenecen a los modelos KC-135 Stratotanker y KC-46A Pegasus, y han llamado la atención de los analistas militares por su número. A su juicio, una flota tan amplía podría mostrar la preferencia de la Casa Blanca por una operación aérea sostenida a gran escala en caso de que el conflicto aumente de grado, dadas las carencias del ejército cubano en materia de baterías antiaéreas y su presumible incapacidad para mantener durante muchos días un operativo coordinado entre las misiones de defensa y ataque. EE UU ha enviado además tres aeronaves HC-130J Combat King II. Estas últimas, destinadas a operaciones de búsqueda y rescate, se encuentran estacionadas en Cayo Hueso.\nEl ejército cubano\nMaterial soviético obsoleto, 11 aviones y 50.000 soldados en activo\nFrente al poderío militar norteamericano, el ejército cubano ha sufrido en las últimas décadas un acelerado declive por la falta de mantenimiento, la escasez de repuestos y la falta de combustible. Considerado durante la Guerra Fría como una de las fuerzas armadas más poderosas de Latinoamérica -llegó a desplegar miles de soldados en la guerra civil de Angola entre 1975 y 1991, y la guardia de corps de Maduro estaba formada por escoltas de la isla-, en la actualidad «son débiles, su equipo está lamentablemente obsoleto y sus capacidades de ataque de largo alcance son muy limitadas», según un informe publicado el pasado mes de junio por el Centro de Estudios Estratégicos e Internacionales (CSIS) de Estados Unidos. «Cuba prácticamente no tiene armada y sus pocos aliados -Rusia, Irán y China- no están en condiciones de intervenir», añadía el estudio.\nSe calcula que Cuba cuenta con unos 50.000 soldados en activo, a los que hay que añadir unos 39.000 reservistas y casi 90.000 paramilitares. Los analistas consideran que resultarían una amenaza en caso de combates en áreas urbanas o de una guerra de guerrillas en el ámbito rural. La invasión por parte de la primera potencia mundial requeriría, según el CSIS, de un despliegue de unos 100.000 soldados, una opción que no está sobre la mesa.\nComo armamento, el ejército de la isla dispone de un número de piezas de artillería considerable. Utiliza sistemas de diseño soviético, como los lanzacohetes múltiples BM-21 Grad, los obuses autopropulsados 2S1 Gvozdika y 2S3 Akatsiya, así como un amplio arsenal de artillería remolcada, como el cañón D-30 de 122 mm. Se estima que cuenta con aproximadamente 140 sistemas de artillería autopropulsada y cerca de 200 sistemas de lanzamiento múltiple de cohetes. También cuenta con entre 200 y 400 tanques, sobre todo modelos T-54, T-55 y T-62 soviéticos adquiridos durante la Guerra Fría. Además de anticuados, gran parte de ellos no están operativos o se han desmantelado para obtener piezas de repuesto. Junto a ellos, 1.200 vehículos blindados ligeros, muchos de ellos modificados -se les conoce por ello como 'vehículos Frankenstein-'.\nMig-21\nFabricado entre\n1959-1986\nInterceptor supersónico ligero, ágil, económico y producido en masa.\n7,15 m\n14,7 m\nAlcance\n1.210 km\nMig-23\nFabricado entre\n1967-1985\nCaza interceptor de geometría variable diseñado para velocidad y alcance.\n13,97 m\n16,7 m\nAlcance\n1.950km\nMig-29\nFabricado entre\n1981-2019\nCaza polivalente bimotor extremadamente maniobrable para lograr la superioridad aérea.\n11,4 m\n17,3 m\nAlcance\n1.430 km\nMig-21\nFabricado entre\n1959-1986\nInterceptor supersónico ligero, ágil, económico y producido en masa.\n7,15 m\n14,7 m\nAlcance\n1.210 km\nMig-23\nFabricado entre\n1967-1985\nCaza interceptor de geometría variable diseñado para velocidad y alcance.\n13,97 m\n16,7 m\nAlcance\n1.950km\nMig-29\nFabricado entre\n1981-2019\nCaza polivalente bimotor extremadamente maniobrable para lograr la superioridad aérea.\n11,4 m\n17,3 m\nAlcance\n1.430 km\nMig-21\nFabricado entre\n1959-1986\nInterceptor supersónico ligero, ágil, económico y producido en masa.\n7,15 m\n14,7 m\nAlcance\n1.210 km\nMig-23\nFabricado entre\n1967-1985\nCaza interceptor de geometría variable diseñado para velocidad y alcance.\n13,97 m\n16,7 m\nAlcance\n1.950km\nMig-29\nFabricado entre\n1981-2019\nCaza polivalente bimotor extremadamente maniobrable para lograr la superioridad aérea.\n11,4 m\n17,3 m\nAlcance\n1.430 km\nMig-21\nMig-23\nMig-29\nFabricado entre\nFabricado entre\nFabricado entre\n1959-1986\n1967-1985\n1981-2019\nInterceptor supersónico ligero, ágil, económico y producido en masa.\nCaza interceptor de geometría variable diseñado para velocidad y alcance.\nCaza polivalente bimotor extremadamente maniobrable para lograr la superioridad aérea.\n7,15 m\n13,97 m\n11,4 m\n14,7 m\n16,7 m\n17,3 m\nAlcance\nAlcance\nAlcance\n1.210 km\n1.950km\n1.430 km\nDejando a un lado una flota prácticamente inexistente, la rama aérea es seguramente la que más ha sufrido el declive militar del régimen de La Habana. Dispone de alrededor de 20 aviones, según 'The New York Times'. Son los vetustos MiG-21, MiG-23 y MiG-29, todos ellos de la era soviética. Se calcula que solo once estarían en servicio. Se completarían con 13 helicópteros, incluidas variantes Mi-8, Mi-17, Mi-14 y Mi-24. En octubre de 1962, las defensas aéreas de la isla fueron capaces de derribar un avión de vigilancia U-2 norteamericano. Tras años de abandono, estas mismas defensas «son muy débiles», lo que ha dejado a la isla expuesta a los ataques de los F-35.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "«El pueblo quiere cambios, pero no a costa de una guerra»",
+   "enlace": "https://www.canarias7.es/internacional/america-latina/pueblo-quiere-cambios-costa-guerra-20261229001417-ntrc.html",
+   "publicada": "2026-12-28T22:14+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "¿Patria o muerte? El ataque nocturno saca a la luz dos Cubas, la que repudia el castrismo y la que culpa al bloqueo de todos sus males",
+   "texto": "«El pueblo quiere cambios, pero no a costa de una guerra»\n¿Patria o muerte? El ataque nocturno saca a la luz dos Cubas, la que repudia el castrismo y la que culpa al bloqueo de todos sus males\n«Papi, te lo dije, son bombas, mira eso!». El vídeo se hacía viral en la mañana de este lunes –madrugada en La Habana–, captado ... desde una terraza del barrio antiguo de la capital, la zona más próxima a la bahía que alberga el puerto y el astillero bombardeados. «Una zona densamente poblada, con varios hospitales cerca de donde se produjo el ataque», ilustraba Alejandro Triana, investigador y director del Centro de Estudios de la Economía Cubana, que hablaba también de «mujeres saliendo a la calle con sus bebés en brazos, asustadas por las detonaciones». Una noche clara pese al cielo cubierto, de luna menguante pero aún grande, con las explosiones rompiendo esa suerte de modorra que empapa Cuba y a los cubanos. «La gente está a la expectativa, pero no hay pánico ni mucho menos».\nEl ataque sacudió a una población que llevaba días digiriendo las amenazas lanzadas desde Washington, pero que en un primer momento pensó que las detonaciones eran truenos. «Nos acostamos tarde viendo la televisión y de pronto sentimos unas explosiones lejos, como si estuviera temblando la tierra, un ruido extraño. La nieta se fue al balcón que tenemos cerrado porque hace un frío del carajo, y vio que las matas (los árboles) se movían. Entonces, un olor a trapo quemado y a pólvora. Todavía tengo los ojos ardiendo y la garganta reseca». Lo explica Wilfredo Ramírez, antaño jefe de sala en el Tropicana, bar-tender en Madrid, Barcelona y Canarias, y ahora taxista al volante de uno de esos almendrones que son parte del paisaje urbano de La Habana, remendados con piezas de mil cadáveres y que son en sí mismos una metáfora de esta ciudad reducida a escombros.\nWilfredo vive a 7 kilómetros de los astilleros de Regla, en la provincia de La Habana, donde fuentes oficiales refieren 32 bombas y un herido. «La CIA asegura que allí estaban construyendo drones y cohetes, y que el ataque lanzado es de 'precisión'». En esas primeras horas tampoco tenían forma de contrastarlo. «La televisión cubana no dice nada y lo que nos llega es a través de TeleSur y Rusia Today. Dicen que estemos pendientes de las sirenas, pero no ha sonado ninguna».\nNoticias relacionadas\nCadenas nacionales como Cubavisión y Tele Rebelde mantuvieron su parrilla ordinaria: una batería de películas, retransmisiones y cartas de ajuste. Finalmente se informó de lo ocurrido, pero con un retraso notable. Tras horas de silencio, los informativos terminaron confirmando el ataque aéreo de EE UU sobre La Habana y citando reacciones internacionales como la de Rusia. «El bombardeo no ha durado mucho tiempo, lo que sí hay es tremenda humareda. Aquí a todos nos ha pillado durmiendo; la calle está tranquila, sin carros a la vista ni nadie paseando. Todo el mundo está atrancado en su casa con este lío y la represión es tan grande que nadie se va a manifestar. Lo que hace falta es que Trump se acabe de decidir, no queremos seguir con esta mierda por más tiempo. A nadie le gusta que a su país le tiren bombas, pero por desgracia aquí no hay alternativa».\nEsa «mierda» es la crisis económica y energética que enfrenta el país desde hace décadas y que, lejos de mitigarse, va a más, por mucho que quienes visiten la isla –una suerte de propiedad condenada– crean haber asistido al capítulo final. La presión aumentó con la captura de Nicolás Maduro hace un año y el grifo de petróleo de Venezuela se cerró. El resultado son largos apagones, basura en las calles, colas de dos kilómetros para repostar… No es algo nuevo. El país lleva tanto tiempo anclado en la recesión, en permanente retroceso y sin ser capaz de garantizar a su población alimentos, medicinas o combustible, que el cubano ha pasado a convertirse en el paradigma de la resistencia.\n«Los gritos los dan los que residen en Miami, los que quedamos aquí, mejor estar tranquilitos»\nJanelys Gutiérrez\nVecina de La Habana\nEn la Cuba de hoy en día conviven dos perfiles de gente, quienes rechazan el Gobierno de Miguel Díaz-Canel y sus constantes justificaciones porque están cansados de pasar tantas necesidades; y de otro lado los que continúan fieles a los principios de la Revolución y culpan de lo ocurrido a las presiones de un Ejecutivo, el estadounidense, dispuesto a cualquier cosa con tal de forzar un cambio de régimen en la isla. El resultado es una sociedad fragmentada, bajo permanente sospecha, donde nadie se fía del vecino y menudean las conversaciones en voz baja para no ser denunciados. En lo que todos coinciden es en que lo vivido desde que Trump inauguró su segundo mandato supera incluso los obstáculos del llamado 'Periodo Especial', que asoló la isla en los años 90. «Entonces faltaba dinero, sí, pero tenías qué llevarte a la boca. Ahora ni eso –explica Breini Hernández en las redes sociales–. Todos los días lo mismo, la misma hambre, la misma miseria, el mismo churro», se desespera.\nEl embargo comercial y financiero que EE UU impone desde los años 60 y que ha endurecido la Administración Trump durante su último mandato (amenazando incluso con subidas arancelarias a los países que se salten sus normas) ha terminado de estrangular a la población. El peso cubano es un chiste y la asistencia de turistas está en mínimos. Así las cosas, la situación es dramática. Los expertos calculan que el país necesita unos 110.000 barriles de petróleo al día para poder funcionar, pero produce apenas 40.000, un tercio de lo que necesita, y aunque sobre el papel son muchos los países que respaldan a la isla –México, Rusia, China, Nicaragua o Brasil–, la realidad es que devora lo poco que llega en cuestión de días. El país se asoma a un abismo insondable.\n«Somos unos héroes»\n«¿Pero qué pinga fue eso, vos lo sentís? Sí, como si te echara hacia atrás. Eso no son truenos, son bombas», exclamaba una mujer, mientras empezaba a escucharse alboroto procedente de otros hogares. No todos estaban acostados cuando se produjo el ataque. Janelys Gutiérrez, una joven de la zona acomodada de Miramar –siempre según los estándares cubanos–, había estado «de marcha» hasta la medianoche en una discoteca de Playa y regresado a su casa poco antes de las tres de la madrugada, cuando tuvo lugar el bombardeo. Preguntada por la reacción de sus compatriotas, resumía: «Los gritos los dan los que están en Miami, aquí mejor estar tranquilitos», resumía prudente.\nMás cerca de la zona bombardeada se encontraba Celia Echevarría, vecina de Habana Vieja, 64 años y casada hace escasos cinco meses con un español, «a ver si así puedo salir de la isla». Celia vive cerca del puerto y el ataque le pilló en la cama, por eso suena entre angustiada y dormida. «Ha sido una noche terrible. Yo estaba en la cama cuando empezaron las detonaciones. Me levanté porque pensé que eran truenos, por si se apagaba el 'fridge' y se echaba a perder la comida que guardo. Pero no era una tormenta, estaban atacando con bombas. Salí al balcón de casa y como yo, había muchos vecinos asomados y preguntándose por lo que estaba pasando. Alguno ha dicho que estaban fabricando drones y que los estadounidenses no querían tener esa amenaza cerca».\nNoticia relacionada\nCelia habla del clima de preocupación, de la incertidumbre, porque aunque más del 80% de la población sólo ha conocido el bloqueo, son muy pocos los que han pasado por una guerra. «Le diré una cosa, el pueblo de Cuba está cansado de pasar hambre y quiere cambios, pero no a costa de guerras. La verdad es que somos unos héroes, llevamos aguantando muchos años. El pueblo debería tirarse a la calle, pero todos juntos, y hacer así frente al régimen».\nElla se define como de clase media, no porque tenga sus necesidades cubiertas –«Ya sabe, entre col y col, una lechuga»–, sino porque alquila habitaciones a extranjeros «con permiso del Gobierno» y eso le permite sacarse algunos dólares y salir adelante. «Ahora vienen pocos turistas, apenas algún conocido», aunque el anuncio de la UE de prohibir los vuelos a la isla hasta el 4 de enero amenaza con recortar más aún si cabe sus magros ingresos. «Tengo un hijo en Estados Unidos que me envía un dinerito. Lleva cinco años trabajando en Colorado Springs, me ha llamado en cuanto ha tenido noticia de lo ocurrido, estaba muy preocupado por mí. Es un buen hijo».",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Lidl, Iberdrola y su alianza con Bp desplegarán puntos de recarga eléctrica en las 40 tiendas de Canarias y ofrecerán ventajas en la factura de la luz",
+   "enlace": "https://www.laprovincia.es/canarias/2026/12/29/lidl-iberdrola-alianza-bp-desplegaran-137888721.html",
+   "publicada": "2026-12-28T23:59+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "Lidl desplegará puntos de recarga en sus 40 tiendas de Canarias en el marco del acuerdo estratégico nacional alcanzado con Iberdrola y la empresa conjunta Iberdrola | bp pulse. En total, la alianza prevé instalar más de 2.500 puntos de recarga para vehículos eléctricos en más de 600 supermercados de toda España.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Así puedes conocer cómo ha sido tu año según el consumo en tu casa: la tendencia «Wrapped» llega a la energía en Canarias",
+   "enlace": "https://www.laprovincia.es/canarias/2026/12/29/puedes-conocer-sido-ano-consumo-137888403.html",
+   "publicada": "2026-12-28T23:59+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "Cada mes de diciembre se repite el mismo ritual digital: miles de usuarios comparten en sus redes qué canciones han escuchado más, cuántos kilómetros han corrido o qué series han marcado sus últimos doce meses. Los resúmenes personalizados de final de año se han consolidado como una forma amena de mirar atrás y poner en perspectiva nuestras rutinas. Ahora, esa misma narrativa llega a un ámbito tan cotidiano como revelador: la energía que consumimos en casa.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Canarias apuesta por los jóvenes para mantener vivo el campo y garantizar el relevo generacional",
+   "enlace": "https://www.laprovincia.es/canarias/2026/12/29/canarias-apuesta-jovenes-mantener-vivo-137888173.html",
+   "publicada": "2026-12-28T23:59+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "Cada vez que un joven decide quedarse en el campo, Canarias gana futuro. Gana una finca que vuelve a dar fruto, un ganado que sigue teniendo quien lo cuide y un pueblo que conserva su pulso. Acompañar esa decisión es el propósito de las ayudas a la primera instalación del Plan Estratégico de la Política Agraria Común (PEPAC), que gestiona en las islas la Consejería de Agricultura del Gobierno de Canarias y que facilita la incorporación de jóvenes al sector y la creación de nuevas empresas agrarias.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El Papa tiene un perro en el Palacio Apostólico, un regalo de su viaje a Perú",
+   "enlace": "https://www.laprovincia.es/sociedad/2026/12/29/papa-perro-palacio-apostolico-regalo-137893257.html",
+   "publicada": "2026-12-28T23:50+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "El Papa tiene un perro en el Palacio Apostólico, un regalo de su viaje a Perú, llamado Max y de raza chow chow, según ha informado la televisión italiana.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Djokovic gana a Zverev y se cuela en la final del Six Kings Slam",
+   "enlace": "https://www.laprovincia.es/deportes/2026/12/29/djokovic-gana-zverev-cuela-final-137893224.html",
+   "publicada": "2026-12-28T23:46+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "El serbio Novak Djokovic se situó por primera vez en la final de la exhibición del Six Kings Slam, que disputará el miércoles contra el italiano Lorenzo Musetti, tras ganar al germano Alexander Zverev, número uno del mundo y que jugará la consolación contra el español Carlos Alcaraz.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Lidl, Iberdrola y su alianza con Bp desplegarán puntos de recarga eléctrica en las 40 tiendas de Canarias y ofrecerán ventajas en la factura de la luz",
+   "enlace": "https://www.eldia.es/canarias/2026/12/29/lidl-iberdrola-alianza-bp-desplegaran-137889161.html",
+   "publicada": "2026-12-28T23:59+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "Lidl desplegará puntos de recarga en sus 40 tiendas de Canarias en el marco del acuerdo estratégico nacional alcanzado con Iberdrola y la empresa conjunta Iberdrola | bp pulse. En total, la alianza prevé instalar más de 2.500 puntos de recarga para vehículos eléctricos en más de 600 supermercados de toda España.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Así puedes conocer cómo ha sido tu año según el consumo en tu casa: la tendencia «Wrapped» llega a la energía en Canarias",
+   "enlace": "https://www.eldia.es/canarias/2026/12/29/puedes-conocer-sido-ano-consumo-137890042.html",
+   "publicada": "2026-12-28T23:59+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "Cada mes de diciembre se repite el mismo ritual digital: miles de usuarios comparten en sus redes qué canciones han escuchado más, cuántos kilómetros han corrido o qué series han marcado sus últimos doce meses. Los resúmenes personalizados de final de año se han consolidado como una forma amena de mirar atrás y poner en perspectiva nuestras rutinas. Ahora, esa misma narrativa llega a un ámbito tan cotidiano como revelador: la energía que consumimos en casa.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Canarias apuesta por los jóvenes para mantener vivo el campo y garantizar el relevo generacional",
+   "enlace": "https://www.eldia.es/canarias/2026/12/29/canarias-apuesta-jovenes-mantener-vivo-137889248.html",
+   "publicada": "2026-12-28T23:59+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "Cada vez que un joven decide quedarse en el campo, Canarias gana futuro. Gana una finca que vuelve a dar fruto, un ganado que sigue teniendo quien lo cuide y un pueblo que conserva su pulso. Acompañar esa decisión es el propósito de las ayudas a la primera instalación del Plan Estratégico de la Política Agraria Común (PEPAC), que gestiona en las islas la Consejería de Agricultura del Gobierno de Canarias y que facilita la incorporación de jóvenes al sector y la creación de nuevas empresas agrarias.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El Hospital Quirónsalud Tenerife mantiene por séptimo año su posición como el hospital privado mejor valorado de Gran Canaria",
+   "enlace": "https://www.eldia.es/tenerife/2026/12/29/hospital-quironsalud-tenerife-mantiene-septimo-137890829.html",
+   "publicada": "2026-12-28T23:59+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "El Hospital Quirónsalud Tenerifevuelve a situarse, por séptimo año consecutivo, como el hospital privado mejor valorado de Canarias, según el Índice de Excelencia Hospitalaria (IEH) 2026, elaborado por el Instituto Coordenadas de Gobernanza y Economía Aplicada.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "TITSA roza los 92 millones de viajeros y transforma la movilidad de Tenerife",
+   "enlace": "https://www.eldia.es/tenerife/2026/12/29/titsa-roza-92-millones-viajeros-137889324.html",
+   "publicada": "2026-12-28T23:59+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "Chanel estudia en la universidad y compagina las clases con el trabajo. Felipe, jubilado, aprovecha su tiempo libre para recorrer los rincones de Tenerife. Dulce organiza excursiones con sus amigos para descubrir senderos y espacios naturales de la isla.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El Papa tiene un perro en el Palacio Apostólico, un regalo de su viaje a Perú",
+   "enlace": "https://www.eldia.es/sociedad/2026/12/29/papa-perro-palacio-apostolico-regalo-137893275.html",
+   "publicada": "2026-12-28T23:50+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "El Papa tiene un perro en el Palacio Apostólico, un regalo de su viaje a Perú, llamado Max y de raza chow chow, según ha informado la televisión italiana.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Djokovic gana a Zverev y se cuela en la final del Six Kings Slam",
+   "enlace": "https://www.eldia.es/deportes/2026/12/29/djokovic-gana-zverev-cuela-final-137893229.html",
+   "publicada": "2026-12-28T23:46+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "El serbio Novak Djokovic se situó por primera vez en la final de la exhibición del Six Kings Slam, que disputará el miércoles contra el italiano Lorenzo Musetti, tras ganar al germano Alexander Zverev, número uno del mundo y que jugará la consolación contra el español Carlos Alcaraz.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Lanzarote continúa en alerta tras fracasar el tercer intento de remolcar el barco encallado en Playa Honda",
+   "enlace": "https://www.eldia.es/canarias/2026/12/29/fracasa-tercer-intento-remolque-barco-playa-honda-137893190.html",
+   "publicada": "2026-12-28T23:41+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "Fracasa por tercer día consecutivo el operativo de emergencia desplegado para reflotar el barco encallado de Playa Honda, en el municipio lanzaroteño de San Bartolomé. La embarcación mantiene en alerta a las autoridades insulares debido a los 1.500 litros de combustible que alberga en su interior.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Berradia y Hand marcan el ritmo en El Médano",
+   "enlace": "https://www.eldia.es/deportes-canarias/2026/12/29/berradia-hand-marcan-ritmo-medano-137893149.html",
+   "publicada": "2026-12-28T23:37+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "El Médano despidió el último domingo del año con la celebración de la XIV San Silvestre Medanera, que volvió a congregar a corredores de todas las edades. En la categoría masculina de los 5 kilómetros, Marouane Berradia se alzó con la victoria, seguido de Jorge Santos y Jorge Navarro. En féminas, el triunfo fue para Chloe Hand, con Libertad Rivero en segunda posición y Emma Álvarez completando el podio.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Jesé, UD Las Palmas: \"No jugaría en el Tenerife ni por 30 millones\"",
+   "enlace": "https://www.eldia.es/deportes/cd-tenerife/2026/12/29/jese-ud-palmas-jugaria-tenerife-137893138.html",
+   "publicada": "2026-12-28T23:28+00:00",
+   "vista": "2026-12-29T00:18+00:00",
+   "resumen": "Jesé Rodríguez apunta al Teide. El delantero de la UD Las Palmas cuestionó el estilo de Álvaro Cervera, máximo responsable técnico del CD Tenerife, y no luciría la elástica chicharrera ni por 30 millones. \"Amarillo es mi color\". A la cuestión de si jugaría como el Tete hermético, pues \"no\" y sale en defensa de la figura del presidente Miguel Ángel Ramírez, señalado por los críticos por la política y gestión del club.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  }
+ ]
+}
