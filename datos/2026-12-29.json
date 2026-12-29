@@ -7265,6 +7265,317 @@
     }
    },
    "noticias_nuevas": 45
+  },
+  {
+   "hora": "2026-12-29T23:32+00:00",
+   "por_fuente": {
+    "RTP": 0,
+    "Diario de Avisos": 0,
+    "BBC": 0,
+    "Al Jazeera": 1,
+    "DW": 0,
+    "NPR": 0,
+    "Euronews": 0,
+    "France 24": 0,
+    "EUobserver": 0,
+    "RTVE": 0,
+    "elDiario.es": 0,
+    "20minutos": 0,
+    "El Confidencial": 0,
+    "The Objective": 2,
+    "SIC Notícias": 3,
+    "CNN Portugal": 5,
+    "Notícias ao Minuto": 14,
+    "Renascença": 5,
+    "Canarias Ahora": 0,
+    "RTVC": 0,
+    "Canarias7": 11,
+    "La Provincia": 4,
+    "El Día": 8,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "RTP",
+     "error": "ValueError: no se encontraron noticias en la portada"
+    },
+    {
+     "fuente": "Diario de Avisos",
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='diariodeavisos.elespanol.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='diariodeavisos.elespanol.com', port=443)"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "Politico Europe",
+     "url": "https://www.politico.eu/",
+     "motivo": "bloquea a GitHub (403) desde el 23-dic-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "Europa Press",
+     "url": "https://www.europapress.es/",
+     "motivo": "bloquea a GitHub (403) desde el 18-dic-2026"
+    },
+    {
+     "fuente": "Diário de Notícias",
+     "url": "https://www.dn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 28,
+     "repetidas": 28,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T22:06+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T23:12+00:00"
+    },
+    "DW": {
+     "leidas": 123,
+     "repetidas": 24,
+     "antiguas": 99,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T21:22+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T22:08+00:00"
+    },
+    "Euronews": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T21:25+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T21:44+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 2,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T19:01+00:00"
+    },
+    "RTVE": {
+     "leidas": 50,
+     "repetidas": 29,
+     "antiguas": 18,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 97,
+     "repetidas": 84,
+     "antiguas": 9,
+     "descartadas": 4,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T21:01+00:00"
+    },
+    "20minutos": {
+     "leidas": 196,
+     "repetidas": 174,
+     "antiguas": 19,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T21:53+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 15,
+     "repetidas": 10,
+     "antiguas": 5,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T14:59+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T22:51+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 7,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T23:20+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 45,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T23:14+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 686,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T23:26+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 83,
+     "repetidas": 49,
+     "antiguas": 34,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T22:00+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 40,
+     "antiguas": 10,
+     "descartadas": 0,
+     "no_noticias": 10,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 88,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T22:25+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 16,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T23:31+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 12,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T23:31+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 60,
+     "repetidas": 21,
+     "antiguas": 39,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 55,
+     "repetidas": 25,
+     "antiguas": 29,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 1,
+     "antiguas": 19,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T11:07+00:00"
+    }
+   },
+   "noticias_nuevas": 53
   }
  ],
  "noticias": [
@@ -32189,6 +32500,642 @@
    "publicada": "2026-12-29T22:01+00:00",
    "vista": "2026-12-29T22:29+00:00",
    "resumen": "La recaudación del Estado en Canarias rompe su techo una vez más. Y lo hace incluso antes de que termine el año. Entre enero y noviembre de 2026, la Agencia Estatal de Administración Tributaria (AEAT) ingresó en las Islas 5.026,6 millones de euros, un 11,9% más que en los mismos meses de 2025. De hecho se trata de una cuantía superior a la que obtuvo durante todo el ejercicio pasado. Entonces se alcanzaron los 4.782,6 millones, el máximo hasta ahora. Así que han bastado 11 meses de 2026 para superar la suma de los doce del año anterior y para rebasar por primera vez la barrera de los 5.000 mil",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Palestinian-American father held in Israel’s Ofer prison without charge",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/29/palestinian-american-father-held-in-israels-ofer-prison-without-charge?traffic_source=rss",
+   "publicada": "2026-12-29T23:12+00:00",
+   "vista": "2026-12-29T23:32+00:00",
+   "resumen": "Israeli forces arrested Palestinian-American Hatem Mohtaseb after he visited family in Jerusalem.",
+   "texto": "Palestinian-American father held in Israel’s Ofer prison without charge\nNewsFeed\nPalestinian-American father held in Israel’s Ofer prison without charge\nPalestinian-American Hatem Mohtaseb was on his way back to the US after visiting family in Jerusalem when he was detained by Israeli forces. He’s being held in Ofer prison, notorious for torture. His wife, Jenna Hassan, told Al Jazeera’s Hala Al Shami that nobody has been able to speak to him since his arrest.\nPublished On 29 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "The Objective",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Zelenski da por seguro un ataque masivo de Rusia antes del 1 de enero",
+   "enlace": "https://theobjective.com/internacional/2026-12-29/zelenski-seguro-ataque-masivo-rusia/",
+   "publicada": "2026-12-29T22:51+00:00",
+   "vista": "2026-12-29T23:32+00:00",
+   "resumen": "El presidente de Ucrania, Volodimir Zelenski, ha anunciado que la inteligencia del país da prácticamente por seguro un ataque masivo de Rusia contra su país antes […]",
+   "texto": "Zelenski da por seguro un ataque masivo de Rusia antes del 1 de enero\nEl presidente ucraniano reprocha que ahora defiendan a Cuba aquellos que guardaban silencio sobre su país\nEl presidente de Ucrania, Volodimir Zelenski, ha anunciado que la inteligencia del país da prácticamente por seguro un ataque masivo de Rusia contra su país antes de la segunda de las treguas navideñas, que comienza en Año Nuevo. «Esta noche y mañana, hasta el alto el fuego de año nuevo, pueden ser muy difíciles», ha avisado, según Europa Press.\nZelenski ha enviado un mensaje a la población tras dar por «confirmadas» las informaciones sobre «los preparativos de Rusia para lanzar otro ataque». Ha asegurado que el presidente de Rusia, Vladimir Putin, es un «enamorado de la destrucción» y pide a la comunidad internacional que no olvide esta descripción cuando comiencen los ataques.\nEl presidente ucraniano se lo ha recomendado «especialmente» a «quienes ahora se pronuncian activamente en defensa de Cuba, pero que durante años han sido mucho menos vocales en defensa de Ucrania», en una velada mención a países como Eslovaquia, el único de la Unión Europea que se negó a firmar la declaración a 26 de esta pasada noche desde Bruselas; un texto que llamaba a la contención militar en Cuba sin mencionar explícitamente el ataque de Estados Unidos de este lunes contra La Habana.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "The Objective",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Cuba celebra el «amplio repudio» en Consejo de Seguridad a ataque de EEUU contra La Habana",
+   "enlace": "https://theobjective.com/internacional/2026-12-29/cuba-celebra-amplio-repudio-eeuu/",
+   "publicada": "2026-12-29T22:40+00:00",
+   "vista": "2026-12-29T23:32+00:00",
+   "resumen": "El canciller cubano, Bruno Rodríguez, dijo que la reunión de emergencia de este martes del Consejo de Seguridad de la ONU demostró el «amplio repudio» al […]",
+   "texto": "El canciller cubano, Bruno Rodríguez , dijo que la reunión de emergencia de este martes del Consejo de Seguridad de la ONU demostró el «amplio repudio» al ataque aéreo realizado por Estados Unidos en la víspera contra una instalación militar en el puerto de La Habana . El jefe de la diplomacia cubana expresó -en la red social X- que la sesión del Consejo de Seguridad de la ONU «demostró el amplio repudio a la injustificada, ilegal y cobarde agresión militar de EEUU contra nuestro país, que pone en grave peligro la paz y la seguridad internacionales». «Se reiteró el rechazo al uso de la fuerza en violación flagrante del Derecho Internacional, la Carta de la ONU y la Proclama de América Latina y el Caribe como Zona de Paz; así como el llamado a poner fin a este tipo de acciones, en favor de la paz y el diálogo», señaló el canciller cubano. Londres da la espalda a Trump y niega que haya una «justificación» para atacar Cuba THE OBJECTIVE Rodríguez también remarcó que Cuba denunció «con firmeza» la agresión y rechazó «de forma enérgica las mentiras del representante de EEUU y sus lacayos». La acción militar estadounidense registrada en la madrugada del lunes se produjo tras rumores y filtraciones a la prensa que advertían sobre una inminente intervención contra la isla, en medio de la creciente escalada de tensiones entre La Habana y Washington. El gobierno de Cuba reaccionó calificando de «inaceptable contra la soberanía y la integridad territorial» la incursión aérea de precisión dirigida por el Comando Sur (SOUTHCOM) estadounidense con cazas furtivos F-35 que lanzaron 32 bombas guiadas desde fuera del espacio aéreo cubano hasta una empresa militar con sede en el municipio habanero de Regla.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "SIC Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Aos 11 anos torna-se principal líder budista da Mongólia e é motivo de crítica na China",
+   "enlace": "https://sicnoticias.pt/mundo/2026-12-29-aos-11-anos-torna-se-principal-lider-budista-da-mongolia-e-e-motivo-de-critica-na-china-0732c28e",
+   "publicada": "2026-12-29T23:20+00:00",
+   "vista": "2026-12-29T23:32+00:00",
+   "resumen": "A. Altannar nasceu em 2015 nos Estados Unidos, filho de uma família conhecida pelas suas ligações ao mundo académico e indústria da mineração. Com apenas 11 anos, assumiu o pesado título de 10.º Jebtsundamba Khutuktu , também conhecido como Bogd Gegeen, o principal líder espiritual do budismo na Mongólia.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: HTTP Forbidden for url: https://sicnoticias.pt/mundo/2026-12-29-aos-11-anos-torna-se-principal-lider-budista-da-mongolia-e-e-motivo-"
+  },
+  {
+   "fuente": "SIC Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Brasil aciona mecanismo interno e pede aplicação da Lei da Reciprocidade contra UE",
+   "enlace": "https://sicnoticias.pt/mundo/2026-12-29-brasil-aciona-mecanismo-interno-e-pede-aplicacao-da-lei-da-reciprocidade-contra-ue-ddd42748",
+   "publicada": "2026-12-29T23:18+00:00",
+   "vista": "2026-12-29T23:32+00:00",
+   "resumen": "A medida é uma resposta às restrições impostas pelo bloco europeu às exportações brasileiras de carne de aves e mel, embargadas desde setembro deste ano.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: HTTP Forbidden for url: https://sicnoticias.pt/mundo/2026-12-29-brasil-aciona-mecanismo-interno-e-pede-aplicacao-da-lei-da-reciproci"
+  },
+  {
+   "fuente": "SIC Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Benfica mantém jejum do Sporting na Luz e sai vitorioso no dérbi",
+   "enlace": "https://sicnoticias.pt/especiais/primeira-liga/2026-12-29-benfica-mantem-jejum-de-cinco-anos-do-sporting-na-luz-e-sai-vitorioso-no-derbi-024876e1",
+   "publicada": "2026-12-29T22:45+00:00",
+   "vista": "2026-12-29T23:32+00:00",
+   "resumen": "Zalazar adiantou o Sporting, mas Pavlidis e Prestianni deram a volta ao marcador e devolveram a alegria aos benfiquistas. Já à entrada dos 90 minutos, Dodi Lukebakio ampliou ainda mais a vantagem encarnada.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: HTTP Forbidden for url: https://sicnoticias.pt/especiais/primeira-liga/2026-12-29-benfica-mantem-jejum-de-cinco-anos-do-sporting-na-"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"As imagens de drones que Mike Waltz mostrou são, no mínimo, ridículas. Isto não passa de um insulto à nossa inteligência\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/as-imagens-de-drones-que-mike-waltz-mostrou-sao-no-minimo-ridiculas-isto-nao-passa-de-um-insulto-a-nossa-inteligencia/6b3439260cf26fcef58ba1a4",
+   "publicada": "2026-12-29T23:14+00:00",
+   "vista": "2026-12-29T23:32+00:00",
+   "resumen": "&lt;p&gt;O major-general Agostinho Costa, especialista em seguran&#xe7;a e defesa, diz que, &quot;se um pa&#xed;s do tamanho dos EUA, com 51 Estados, est&#xe1; preocupado com 300 drones e lan&#xe7;a um ataque preventivo, vemos o estado de paranoia em que cairiam se isto fosse a s&#xe9;rio&quot;. Numa an&#xe1;lise ao ataque norte-americano contra Cuba, o comentador da CNN Portugal sublinha que tudo &quot;n&#xe3;o passa de uma rid&#xed;cula encena&#xe7;&#xe3;o&quot;.&lt;/p&gt;",
+   "texto": "\"As imagens de drones que Mike Waltz mostrou são, no mínimo, ridículas. Isto não passa de um insulto à nossa inteligência\"\nAgostinho Costa é especialista em geopolítica, estratégia e relações internacionais. Mestre em Relações Internacionais, possui um percurso operacional marcado por missões na ex-Jugoslávia (ONU), Kosovo (NATO) e como Chefe do Estado-Maior da EUROFOR.\nEm Portugal, iniciou a carreira nas Tropas Paraquedistas e desempenhou funções de topo na GNR, onde foi 2.º Comandante-Geral. Membro do EuroDefense-Portugal e coautor de obras sobre Estratégia de Segurança Nacional, foca a sua análise na transição para uma ordem geopolítica multipolar.\n\t                Há 18 min\n\t            \nO major-general Agostinho Costa, especialista em segurança e defesa, diz que, \"se um país do tamanho dos EUA, com 51 Estados, está preocupado com 300 drones e lança um ataque preventivo, vemos o estado de paranoia em que cairiam se isto fosse a sério\". Numa análise ao ataque norte-americano contra Cuba, o comentador da CNN Portugal sublinha que tudo \"não passa de uma ridícula encenação\".",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"O equipamento de ataque de Cuba é bastante rudimentar\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/o-equipamento-de-ataque-de-cuba-e-bastante-rudimentar/6b3439100cf26fcef58ba1a3",
+   "publicada": "2026-12-29T23:04+00:00",
+   "vista": "2026-12-29T23:32+00:00",
+   "resumen": "&lt;p&gt;Alberto Cunha, comentador de Internacional da CNN Portugal, analisa a a&#xe7;&#xe3;o militar conduzida pelos EUA em Cuba e os argumentos apresentados pela administra&#xe7;&#xe3;o norte-americana.&lt;/p&gt;",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Ataque a Cuba foi uma \"arma de distração maciça\": \"Trump quis desviar atenções através de um alvo fácil\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/ataque-a-cuba-foi-uma-arma-de-distracao-macica-trump-quis-desviar-atencoes-atraves-de-um-alvo-facil/6b3433160cf26fcef58ba18e",
+   "publicada": "2026-12-29T22:57+00:00",
+   "vista": "2026-12-29T23:32+00:00",
+   "resumen": "&lt;p&gt;O embaixador Francisco Seixas da Costa diz que &quot;vale a pena parar para pensar no rid&#xed;culo que &#xe9; o argument&#xe1;rio dos EUA&quot; para justificar a a&#xe7;&#xe3;o militar em Cuba. &quot;&#xc9; evidente que Cuba n&#xe3;o tem a mais pequena possibilidade de afetar a seguran&#xe7;a americana&quot;, sublinha.&lt;/p&gt;",
+   "texto": "Ataque a Cuba foi uma \"arma de distração maciça\": \"Trump quis desviar atenções através de um alvo fácil\"\n\t                Há 34 min\n\t            \nO embaixador Francisco Seixas da Costa diz que \"vale a pena parar para pensar no ridículo que é o argumentário dos EUA\" para justificar a ação militar em Cuba. \"É evidente que Cuba não tem a mais pequena possibilidade de afetar a segurança americana\", sublinha.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Caso de Ilarina é de uma \"crueldade absoluta\": \"O mínimo que se pode fazer é emendar a lei para acabar com situações destas\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/caso-de-ilarina-e-de-uma-crueldade-absoluta-o-minimo-que-se-pode-fazer-e-emendar-a-lei-para-acabar-com-situacoes-destas/6b3432560cf2176bbb41311e",
+   "publicada": "2026-12-29T22:43+00:00",
+   "vista": "2026-12-29T23:32+00:00",
+   "resumen": "&lt;p&gt;Fabian Figueiredo, deputado do Bloco de Esquerda, sublinha que a legisla&#xe7;&#xe3;o do arrendamento deve ser alterada, numa an&#xe1;lise &#xe0; pol&#xe9;mica em torno de uma idosa de 90 anos que recebeu uma ordem de despejo da casa onde vive h&#xe1; mais de 60 anos.&lt;/p&gt;",
+   "texto": "Caso de Ilarina é de uma \"crueldade absoluta\": \"O mínimo que se pode fazer é emendar a lei para acabar com situações destas\"\n\t                Há 49 min\n\t            \nFabian Figueiredo, deputado do Bloco de Esquerda, sublinha que a legislação do arrendamento deve ser alterada, numa análise à polémica em torno de uma idosa de 90 anos que recebeu uma ordem de despejo da casa onde vive há mais de 60 anos.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"Deve ser o Estado a prestar apoio\" aos inquilinos vulneráveis",
+   "enlace": "https://cnnportugal.iol.pt/videos/deve-ser-o-estado-a-prestar-apoio-aos-inquilinos-vulneraveis/6b3431d50cf2bb75e800f040",
+   "publicada": "2026-12-29T22:32+00:00",
+   "vista": "2026-12-29T23:32+00:00",
+   "resumen": "&lt;p&gt;M&#xe1;rio Amorim Lopes, l&#xed;der parlamentar da Iniciativa Liberal, avalia a atua&#xe7;&#xe3;o da C&#xe2;mara Municipal de Lisboa &#xe0; luz do caso de Ilarina Querub, a idosa de 90 anos condenada a entregar a casa onde vive h&#xe1; mais de 60 anos. Ap&#xf3;s acordo com a autarquia, o despejo n&#xe3;o seguiu em frente.&lt;/p&gt;",
+   "texto": "\"Deve ser o Estado a prestar apoio\" aos inquilinos vulneráveis\n\t                Há 59 min\n\t            \nMário Amorim Lopes, líder parlamentar da Iniciativa Liberal, avalia a atuação da Câmara Municipal de Lisboa à luz do caso de Ilarina Querub, a idosa de 90 anos condenada a entregar a casa onde vive há mais de 60 anos. Após acordo com a autarquia, o despejo não seguiu em frente.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Manchester City empata com Everton e falha aproximação ao líder Arsenal",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3106520/manchester-city-empata-com-everton-e-falha-aproximacao-ao-lider-arsenal#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-29T23:26+00:00",
+   "vista": "2026-12-29T23:32+00:00",
+   "resumen": "",
+   "texto": "O Manchester City, com os portugueses Matheus Nunes e Rúben Dias no 'onze' inicial, empatou hoje 0-0 na visita ao Everton, desperdiçando a oportunidade de reduzir a desvantagem para o Arsenal, líder da Liga inglesa de futebol. O encontro da 18.ª jornada, marcado pela troca de guarda-redes nos 'citizens', com o argentino Gerónimo Rulli a assumir a titularidade após alguns erros do italiano Gianluigi Donnarumma, foi bastante disputado e com poucas ocasiões claras de golo. Assim, a formação orientada por Enzo Maresca somou um ponto em Liverpool e passou a contabilizar 35, mantendo-se no segundo lugar, a três do Arsenal, que lidera com 38 e se desloca na quarta-feira ao terreno do Fulham. Já o Everton, comandado pelo escocês David Moyes, que vinha de três derrotas consecutivas na Premier League, é 13.º, com 19. Nos restantes encontros de hoje em Inglaterra, o Leeds goleou em casa do Hull City por 5-0, enquanto o Tottenham empatou 1-1 na receção ao Brighton, terceiro classificado, com 34 pontos. O Leeds chegou aos 30 pontos e subiu ao quarto lugar, em igualdade pontual com o Liverpool, que tem menos um encontro disputado. Roberto Fernández volta a encher cofres ao Sp. Braga com saída à vista O ponta de lança Roberto Fernández viu o Espanyol voltar a entregar milhões de euros aos cofres do Sporting de Braga para conseguir a totalidade do seu passe, numa altura em que se prevê que o avançado espanhol seja transferido para a Premier League. Davide Rodrigues Araújo | 18:04 - 29/12/2026",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Estádio da Luz bate recorde de assistência no dérbi Benfica-Sporting",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3106519/i-liga-estadio-da-luz-bate-recorde-de-assistencia-no-derbi-benfica-sporting#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-29T23:25+00:00",
+   "vista": "2026-12-29T23:32+00:00",
+   "resumen": "",
+   "texto": "O Estádio da Luz recebeu hoje o maior número de espetadores de sempre, com 66.520 pessoas a assistir ao triunfo do Benfica na receção ao Sporting, por 3-1, da 16.ª jornada da I Liga de futebol. O anterior máximo pertencia à receção aos espanhóis do Real Madrid, em 17 de fevereiro deste ano, com 66.387 espetadores no jogo da primeira mão do play-off da fase a eliminar da Liga dos Campeões, que o conjunto visitante venceu por 1-0. Antes disso, a maior enchente do novo Estádio da Luz, inaugurado em 2003, tinha acontecido na época de 2009/10 (65.467 adeptos), quando, na última jornada do campeonato, o Benfica bateu o Rio Ave, por 2-1, e assegurou o título de campeão. Desde julho de 2025, com a concretização da primeira fase do aumento da lotação, o recinto 'encarnado' passou a contar com 68.100 lugares, tendo como objetivo final aproximar-se dos 70 mil. No encontro de hoje, o Sporting adiantou-se logo aos cinco minutos, por Rodrigo Zalazar, mas o Benfica virou ainda na primeira parte, com golos de Vangelis Pavlidis (25) e Gianluca Prestianni (34), tendo Dodi Lukebakio fechado a contagem, no primeiro minuto de descontos. Com este triunfo, o Benfica destacou-se ainda mais na segunda posição, com 43 pontos, a três do comandante FC Porto, enquanto o Sporting, terceiro classificado, ficou cada vez mais distante dos primeiros lugares, somando 33, a 10 das 'águias' e a 13 dos 'dragões'. Benfica sorri no dérbi eterno e deixa Sporting a 10 pontos de distância O Benfica recebeu o dérbi eterno frente ao Sporting no Estádio da Luz, num jogo a contar para a 16.ª jornada da I Liga, e as águias conseguiram vencer por 3-1, atirando os leões para mais longe na luta pelo título, ficando já a 10 do rival. Davide Rodrigues Araújo | 22:45 - 29/12/2026",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Penálti por marcar sobre Suárez? Falta sobre Palhinha? Os casos do dérbi",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3106502/penalti-por-marcar-sobre-suarez-falta-sobre-palhinha-os-casos-do-derbi#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-29T23:22+00:00",
+   "vista": "2026-12-29T23:32+00:00",
+   "resumen": "",
+   "texto": "O Benfica repôs as distâncias para o líder FC Porto, depois de ter vencido, na noite desta terça-feira, na receção ao eterno rival Sporting, por 3-1, em jogo da ronda 16 da I Liga. Os verde e brancos ainda se colocaram em vantagem graças a um golo de Rodrigo Zalazar, que parece ter um gosto especial em marcar ao Benfica, mas a turma da casa resgatou a remontada com golos do grego Pavlidis e do argentino Prestianni. Lukebakio fechou as contas no Estádio da Luz. Fábio Veríssimo, árbitro da Associação de Futebol de Leiria, contou com uma partida trabalhosa de se ajuizar, com lances duvidosos não só na área, mas também no setor intermediário. Fique com os casos mais polémicos da partida entre o Benfica e o Sporting: 12 minutos - Luis Suárez cai na área, após passe de Zalazar, em lance dividido com Lenglet, e fica a pedir grande penalidade, mas o árbitro manda seguir 27 minutos - Desentendimentos junto à bandeira de canto, perto do banco do Benfica. Gonçalo Inácio tenta agarrar a bola e é empurrado pelo suplente Barrenechea, originando alguma confusão 58 minutos - Lance dividido entre Palhinha e Fresneda, termina com um pisão do médio das águias ao jogador leonino, mas o árbitro acaba por assinalar falta a favorecer o Benfica 87 minutos - Palhinha cai na área em lance dividido com Fresneda e fica a pedir grande penalidade, mas o árbitro manda seguir 90+4 minutos - Nervos à flor da pele! Luis Suárez e Tomás Araújo desentendem-se, troca de encostos e empurrões, mas segue o jogo Benfica sorri no dérbi eterno e deixa Sporting a 10 pontos de distância O Benfica recebeu o dérbi eterno frente ao Sporting no Estádio da Luz, num jogo a contar para a 16.ª jornada da I Liga, e as águias conseguiram vencer por 3-1, atirando os leões para mais longe na luta pelo título, ficando já a 10 do rival. Davide Rodrigues Araújo | 22:45 - 29/12/2026",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Polícia ferido e 2 detidos na operação de segurança do Benfica-Sporting",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3106518/um-policia-ferido-e-dois-detidos-na-operacao-de-seguranca-do-benfica-sporting#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-29T23:18+00:00",
+   "vista": "2026-12-29T23:32+00:00",
+   "resumen": "",
+   "texto": "Um agente da PSP ficou hoje ferido no transporte de adeptos do Sporting para o Estádio da Luz, para o jogo com o Benfica, da 16.ª jornada da I Liga portuguesa de futebol, numa operação com dois detidos. A comissária do Comando Metropolitano de Lisboa da PSP, Inês Lemos, adiantou à Lusa que um polícia envolvido na operação de segurança do dérbi de Lisboa ficou ferido após o rebentamento de um petardo e teve de ser transportado para o Hospital de Santa Maria . A responsável da força de segurança confirmou ainda que houve duas detenções e dois cidadãos identificados no âmbito da operação, sem qualquer relação com esse incidente que feriu o polícia . A PSP deteve um adepto por resistência e coação e outro por injúrias, tendo ainda identificado uma pessoa por consumo de álcool e outra por \"comportamentos inadequados\" , confirmou. Questionada sobre um incidente entre a polícia e um grupo de adeptos 'casuals' associado ao Sporting, a comissária do Comando Metropolitano de Lisboa realçou que esse grupo seguia numa segunda caixa de segurança, relativamente à caixa de segurança que transportava a maioria dos adeptos 'leoninos', e que houve \"um pequeno foco de desordem dentro da caixa\", \"rapidamente controlável\", sem qualquer detenção. O jogo entre Benfica e Sporting terminou com vitória 'encarnada' por 3-1, o que permitiu à equipa treinada por Marco Silva consolidar o segundo lugar, com 43 pontos, e manter a distância de três para o líder, FC Porto, enquanto os 'leões' de Paulo Fonseca são terceiros, com 33. Leia Também: Benfica sorri no dérbi eterno e deixa Sporting a 10 pontos de distância",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "De pé direito e em estreia. Lukebakio fechou assim a vitória do Benfica",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3106506/de-pe-direito-e-em-estreia-lukebakio-fechou-assim-a-vitoria-do-benfica#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-29T23:13+00:00",
+   "vista": "2026-12-29T23:32+00:00",
+   "resumen": "",
+   "texto": "De pé direito e em estreia. Lukebakio fechou assim a vitória do Benfica\nFoi já em tempo de descontos que o Benfica consolidou a vantagem no dérbi desta terça-feira diante do Sporting. Gianluca Prestianni conduziu a jogada e o belga Lukebakio estreou-se a marcar na I Liga.\nDe pé direito e em estreia. Lukebakio fechou assim a vitória do Benfica\nFoi já em tempo de descontos que o Benfica consolidou a vantagem no dérbi desta terça-feira diante do Sporting. Gianluca Prestianni conduziu a jogada e o belga Lukebakio estreou-se a marcar na I Liga.\nFoi dos pés do belga Dodi Lukebakio que saiu, ao final da noite desta terça-feira, o golo que sentenciou o dérbi entre Benfica e Sporting, da 16.ª jornada da I Liga.\nJá no tempo de descontos da segunda parte, Gianluca Prestianni, ainda com alguma gasolina, saiu disparado no contra-ataque e serviu o extremo belga, que viu o seu remate ainda ser desviado por Gonçalo Inácio para bater Kaique Pereira. O remate até seguiu de pé direito, pouco habitual no jogador.\nDe resto, este foi não só o primeiro golo de Lukebakio na I Liga, como também no Estádio da Luz.\nO Benfica recebeu o dérbi eterno frente ao Sporting no Estádio da Luz, num jogo a contar para a 16.ª jornada da I Liga, e as águias conseguiram vencer por 3-1, atirando os leões para mais longe na luta pelo título, ficando já a 10 do rival.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "O falhanço inacreditável de Rafa no Benfica-Sporting que já corre mundo",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3106509/o-falhanco-inacreditavel-de-rafa-no-benfica-sporting-que-ja-corre-mundo#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-29T23:10+00:00",
+   "vista": "2026-12-29T23:32+00:00",
+   "resumen": "",
+   "texto": "O falhanço inacreditável de Rafa no Benfica-Sporting que já corre mundo\nDecorria o minuto 66 do dérbi desta terça-feira entre Benfica e Sporting, da 16.ª jornada da I Liga, quando Rafa Silva ficou isolado na cara de Kaique Pereira, mas falhou o alvo.\nO falhanço inacreditável de Rafa no Benfica-Sporting que já corre mundo\nDecorria o minuto 66 do dérbi desta terça-feira entre Benfica e Sporting, da 16.ª jornada da I Liga, quando Rafa Silva ficou isolado na cara de Kaique Pereira, mas falhou o alvo.\nO Benfica vencia por 2-1 no dérbi desta terça-feira contra o Sporting, da 16.ª jornada da I Liga, e Rafa Silva dispôs de uma grande oportunidade e que acabou por desperdiçar.\nApós uma combinação com Vangelis Pavlidis, Rafa Silva ficou isolado na cara de Kaique Pereira, mas falhou a baliza de forma incrível.\nDe resto, o antigo internacional por Portugal já tinha tido uma perdida semelhante no último jogo na Luz diante do Sporting de Braga.\nO Benfica recebeu o dérbi eterno frente ao Sporting no Estádio da Luz, num jogo a contar para a 16.ª jornada da I Liga, e as águias conseguiram vencer por 3-1, atirando os leões para mais longe na luta pelo título, ficando já a 10 do rival.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Palhinha elogia adeptos, mas não esquece Sporting: \"Foi um jogo especial\"",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3106516/palhinha-elogia-adeptos-mas-nao-esquece-sporting-foi-um-jogo-especial#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-29T23:07+00:00",
+   "vista": "2026-12-29T23:32+00:00",
+   "resumen": "",
+   "texto": "Rescaldo do encontro : \"Agradecer aos adeptos no estádio, puxaram por nós do início ao fim. É espetacular jogar neste ambiente e netas condições. Foi notório o desgaste de ambas as equipas. Não entrámos da melhor maneira, fomos atrás do resultado e tivemos mentalidade campeã. Estar a sofrer e fazer a reviravolta como fizemos é de louvar. Mostra o caráter da equipa. Estamos muito felizes.\" Apoio dos adeptos : \"Isto é gasolina para nós. O próprio ambiente de dérbi puxa a isso. Foi um jogo muito especial para mim. Apesar de estar deste lado, continuo a ter um grande carinho pelo Sporting. Isso deve-se às memórias que tenho lá, não me posso esquecer. Jogo num clube especial para mim e para a minha família e estou contente por desfrutar deste ambiente.\" Contas da I Liga : \"São apenas três pontos. Um impacto de um dérbi traz sempre mais confiança e motivação. A caminhada é muito longa. Acabámos a primeira volta dos jogos em casa e queremos que 2027 seja um ano de glória. Temos uma longa caminhada pela frente, há muito que o Benfica não é campeão e peço a todos para nos continuarem a apoiar.\" Leia Também: Pirotecnia e 'show de bola'. As imagens do dérbi entre Benfica e Sporting",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Altimira arrasador: \"Houve um penálti que não quiseram assinalar\"",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3106514/altimira-arrasador-houve-um-penalti-que-nao-quiseram-assinalar#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-29T23:05+00:00",
+   "vista": "2026-12-29T23:32+00:00",
+   "resumen": "",
+   "texto": "Análise : \"Penso que iniciámos bem o jogo, conseguimos adiantar no marcador, conseguimos criar mais ocasiões de golo, depois apareceu a jogada do penálti [num lance a envolver Suárez] que não quiseram assinalar. Seria o 2-0 e mudaria o jogo. O golo do Benfica surge numa bola parada, o segundo numa bola perdida nossa… são coisas que não podem acontecer. Fizemos as coisas muito bem, outras menos bem e por isso não ganhámos. Temos de nos agarrar às coisas boas e pegar nas menos boas para corrigir.\" Corrida pelo título : \"Perdemos muitos pontos no início da época, temos de continuar a trabalhar, treinar bem, temos ainda pouco tempo com este treinador, mas não podemos perder estes jogos contra adversários diretos. São já muitos pontos de desvantagem, mas vamos melhorar porque temos plantel para muito mais.\" Benfica sorri no dérbi eterno e deixa Sporting a 10 pontos de distância O Benfica recebeu o dérbi eterno frente ao Sporting no Estádio da Luz, num jogo a contar para a 16.ª jornada da I Liga, e as águias conseguiram vencer por 3-1, atirando os leões para mais longe na luta pelo título, ficando já a 10 do rival. Davide Rodrigues Araújo | 22:45 - 29/12/2026",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Cuba? Maioria dos norte-americanos é contra ataques ordenados por Trump",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3106511/cuba-maioria-dos-norte-americanos-e-contra-ataques-ordenados-por-trump-sondagem#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-29T22:58+00:00",
+   "vista": "2026-12-29T23:32+00:00",
+   "resumen": "",
+   "texto": "Quase seis em cada dez norte-americanos opõem-se aos ataques contra Cuba, uma taxa de rejeição superior à verificada inicialmente sobre a ofensiva aérea que deu início à guerra contra o Irão, de acordo com uma sondagem hoje divulgada. De acordo com o trabalho publicado pelo The Washington Post, 58% dos 1.019 adultos consultados declararam-se contra a ação militar desencadeada por ordem do Presidente Donald Trump contra um alegado programa de drones cubano que, segundo o governo norte-americano, representava uma ameaça à segurança dos Estados Unidos. Por outro lado, 27% manifestaram apoio, enquanto 15% se mostraram indecisos. Este nível de rejeição é superior aos 52% de oposição registados na altura dos ataques dos EUA e de Israel que desencadearam o conflito contra a República Islâmica, há mais de dez meses, como apontava uma sondagem semelhante, publicada na altura pelo mesmo jornal. O estudo revelou que muitos dos que rejeitaram os ataques a Cuba argumentaram que não havia uma ameaça credível por parte do país, que não era necessário envolver-se em mais uma guerra, ou que o presidente não apresentou uma justificação clara, detalhou o The Washington Post. Já aqueles que apoiaram o bombardeamento a instalações militares no porto de Havana, que resultou num ferido, segundo as autoridades cubanas, manifestaram preocupação com o que consideram ser uma ameaça por parte do governo comunista da ilha, que criticaram. As divergências entre as linhas partidárias foram evidentes e 86% dos democratas e 61% dos independentes posicionaram-se contra a operação, enquanto 60% dos republicanos declararam apoiar a decisão de Trump. Entre os republicanos alinhados com o movimento MAGA (\"Make America Great Again\" ou \"Engrandecer de Novo a América\"), grupo que inclui muitos membros da comunidade cubano-americana, a taxa de apoio chegou aos 70%. A sondagem do The Washington Post mostra ainda que a oposição aos ataques contra Cuba é maior entre os mais jovens e 65% dos inquiridos com idades entre os 18 e os 29 anos manifestaram rejeição, face a 57% entre os maiores de 65 anos. Apenas 11% acreditam que Cuba representa \"uma ameaça séria\" para os EUA. Já 40% acham que \"era uma ameaça, mas não séria\", e 49% consideram que a ilha não representa uma ameaça à segurança norte-americana. Além disso, 40% acredita que os ataques tornarão o país menos seguro, contra 22% que pensam o contrário. Sessenta por cento (60%) apoiam que o Congresso limite a capacidade do Presidente de lançar ataques no estrangeiro. Independentemente da opinião sobre as operações militares, 45% dos norte-americanos apoiam a pressão económica que a administração Trump exerce sobre Cuba para substituir o atual governo por outro alinhado com Washington, enquanto 26% discordam. A sondagem foi realizada na segunda-feira através de mensagem de texto e apresenta uma margem de erro de 3,3 pontos percentuais. Leia Também: Zelensky antecipa ataque massivo da Rússia antes da trégua de Ano Novo",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Pirotecnia e 'show de bola'. As imagens do dérbi entre Benfica e Sporting",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3106496/pirotecnia-e-show-de-bola-as-imagens-do-derbi-entre-benfica-e-sporting#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-29T22:57+00:00",
+   "vista": "2026-12-29T23:32+00:00",
+   "resumen": "",
+   "texto": "Benfica e Sporting protagonizaram um dérbi a contar para a 16.ª jornada da I Liga completamente alucinante nesta terça-feira, com a primeira parte a ditar o resultado final de 3-1, favorável às águias. Depois de os leões terem inaugurado o marcador por Rodrigo Zalazar aos cinco minutos, a verdade é que se seguiu uma remontada no Estádio da Luz com Vangelis Pavlidis e Gianluca Prestianni a colocarem os encarnados em vantagem, com golos aos 25 e aos 34 minutos, com Lukebakio a fechar as contas aos 90+2. Este resultado deixa o Benfica com os mesmos três pontos de distância para o líder FC Porto, sendo que o Sporting fica, assim, a 10 pontos do segundo lugar e a 13 da liderança. Percorra a galeria e veja as melhores imagens do dérbi eterno entre Benfica e Sporting. Benfica sorri no dérbi eterno e deixa Sporting a 10 pontos de distância O Benfica recebeu o dérbi eterno frente ao Sporting no Estádio da Luz, num jogo a contar para a 16.ª jornada da I Liga, e as águias conseguiram vencer por 3-1, atirando os leões para mais longe na luta pelo título, ficando já a 10 do rival. Davide Rodrigues Araújo | 22:45 - 29/12/2026",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Benfica sorri no dérbi eterno e deixa Sporting a 10 pontos de distância",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3106503/benfica-sorri-no-derbi-eterno-e-deixa-sporting-a-10-pontos-de-distancia#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-29T22:45+00:00",
+   "vista": "2026-12-29T23:32+00:00",
+   "resumen": "",
+   "texto": "Houve dérbi eterno esta terça-feira no Estádio da Luz, naquele que foi o jogo 'grande' da 16.ª jornada da I Liga, entre Benfica e Sporting, com o resultado final a ser de 3-1 a favor das águias. Marco Silva apresentou uma equipa inicial sem alterações face ao último encontro, naquele que começa a ser notoriamente as suas escolhas base para a máxima força. Já Paulo Fonseca acabou por surpreender ligeiramente, ao deixar Geny Catamo, que até costuma ser feliz diante do Benfica, no banco de suplentes. Antes de sequer se dar o apito inicial, o Estádio da Luz mostrou ao que vinha, com um espetáculo de pirotecnia nas bancadas a gerar um ambiente fervoroso para a entrada das equipas no relvado. Mas apesar da força dos adeptos encarnados, a verdade é que foi o Sporting a chegar primeiro ao golo frente ao rival lisboeta. Rodrigo Zalazar aproveitou uma abordagem insuficiente de Samuel Dahl para recolher a bola e disferir um remate potentíssimo para o fundo das redes defendidas por Anatoliy Trubin, que nada pôde fazer face à violência e velocidade do pontapé do uruguaio, logo aos cinco minutos. À lei da 'bomba'. O golo de Zalazar que abriu o ativo no Benfica-Sporting O Sporting chegou à vantagem no dérbi eterno frente ao Benfica depois de um golaço de Rodrigo Zalazar não ter dado hipóteses de defesa a Trubin, logo aos cinco minutos de jogo. Davide Rodrigues Araújo | 21:12 - 29/12/2026 No entanto, este foi o momento que fez com que o Benfica acordasse para a manobra ofensiva, articulando várias jogadas de perigo que iam sendo travadas pela defesa do Sporting e por Kaique Pereira. Mas ao minuto 25 essa resistência verde e branca foi quebrada, depois de um pontapé de canto que teve cinco oportunidades de golo, com a última a ser fatal, já que Pavlidis atirou a contar para o fundo das redes da baliza do brasileiro, empatando o jogo. Quem mais podia ser? Foi desta forma que Pavlidis fez 'explodir' a Luz Vangelis Pavlidis concluiu uma jogada de muita insistência do Benfica para empatar o encontro frente ao Sporting e fazer com que as bancadas do Estádio da Luz entrassem em 'ebulição'. Davide Rodrigues Araújo | 21:29 - 29/12/2026 Mas a reação não ficou por aqui, já que o Benfica voltou a fazer das suas passado nove minutos do primeiro momento de 'explosão' no Estádio da Luz, eis que Echeverri lançou Prestianni para voltar a dar alegrias aos adeptos encarnados, ao fazer o golo da remontada, festejando com os benfiquistas nas bancadas. Prestianni fez a remontada na Luz, mas é festejo que dá que falar Gianluca Prestianni combinou com Echeverri para colocar o Benfica em vantagem, depois de uma finalização bem conseguida, que ficou marcada pelo festejo no meio dos adeptos encarnados nas bancadas do Estádio da Luz. Davide Rodrigues Araújo | 21:40 - 29/12/2026 Até ao intervalo, o encontro não teve descanso no que toca a oportunidades, mas o resultado ficou mesmo assim na ida para os balneários. O marcador não se voltou a mexer até ao período de compensação, quando Lukebakio acabou por sentenciar a partida, aos 90+2 minutos, ainda que o golo tenha sido atribuído a Gonçalo Inácio, por desviar o remate do belga para o fundo das redes. Com este resultado, o Benfica mantém-se a três pontos do líder FC Porto, deixando o Sporting a 10 pontos do segundo lugar e ainda a 13 do topo da tabela da I Liga. [Notícia atualizada às 22h53] Benfica-Sporting: Dérbi de Lisboa encerra 2026 com FC Porto de cadeirão Dérbi entre Benfica e Sporting, o 330.º da história, ajuda a encerrar o ano civil de 2026 da melhor forma. Pontapé de saída agendado para as 20h45 desta terça-feira, com o FC Porto a assistir à distância e no sofá. Notícias ao Minuto | 06:08 - 29/12/2026",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Wall Street fecha em baixa arrastada por tecnológicas",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3106505/wall-street-fecha-em-baixa-arrastada-por-tecnologicas#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-29T22:45+00:00",
+   "vista": "2026-12-29T23:32+00:00",
+   "resumen": "",
+   "texto": "A bolsa de Nova Iorque fechou hoje 'no vermelho', no final de uma pouco movimentada sessão de final de ano, em que os títulos ligados à inteligência artificial (IA) voltaram a ceder. No fecho do mercado nova-iorquino, o Dow Jones situou-se nos 50.456 pontos, menos 0,05%; o índice S&P 500 recuou 0,34%, para 7.393 pontos; e o tecnológico Nasdaq caiu 0,62% para 24.936 pontos. A nova descida agrava as perdas do mercado numa semana encurtada por um feriado, nos últimos dias de negociação de 2026 em Wall Street. \"A sessão de hoje foi marcada por variações muito pequenas — o que não é surpresa — e esta tendência deverá manter-se nos próximos dois dias\", resumem os analistas da Briefing.com. O recuo das gigantes tecnológicas continua a \"pesar no mercado como um todo\", assim como o das ações do setor dos \"semicondutores\" — essenciais para o desenvolvimento da IA —, acrescentam os especialistas. Entre fabricantes de semicondutores e outras empresas ligadas ao desenvolvimento de IA, a Micron Technology caiu 4,5%, a Advanced Micro Devices recuou 1,5%, a Intel desceu 1,6% e a Astera Labs perdeu 5,3%. Por sua vez, a Nvidia caiu 1,2%. As suas ações acumulam uma desvalorização de cerca de 25% este ano, após terem atingido um máximo histórico em outubro — antes de rebentar o escândalo que envolve o CEO, Jensen Huang. As ações dos fabricantes de semicondutores têm perdido terreno recentemente, na antecipação da entrada em vigor, na sexta-feira, de uma lei norte-americana que restringe ainda mais o acesso da China a chips avançados e a equipamento de fabrico de semicondutores provenientes dos Estados Unidos. Para Jose Torres, analista da Interactive Brokers, a \"ligeira aversão ao risco\" demonstrada pelos investidores decorre também de um \"novo ciberataque, que desta vez teve como alvo a Google\". A empresa revelou, na terça-feira, que um hacker roubou cópias do código de dois dos seus modelos de IA — Gemini 4 Hydrogen e Gemini 4 Carbon — durante um ciberataque ocorrido na semana passada. Esta intrusão ocorre num contexto de aumento do número de ciberataques contra grandes empresas tecnológicas. Com avaliações muito elevadas, estas tecnológicas estiveram entre os principais fatores de pressão sobre o mercado: a Alphabet, empresa-mãe da Google, recuou 1,6%, e a Netflix caiu 2,4%. Ainda assim, uma recuperação registada no início deste mês nas ações ligadas à IA permitiu que o índice de referência S&P 500 se aproximasse, ficando a 5,5% do seu máximo histórico, alcançado em outubro. O índice acumula uma valorização de 8% em 2026. As ações do setor das viagens voltaram a pressionar o mercado, com as companhias aéreas, os operadores de cruzeiros e alguns portais de viagens sob pressão, um dia depois dos ataques norte-americanos a um estaleiro naval na capital de Cuba. A operação norte-americana visou um programa de mísseis e drones que o Presidente Donald Trump afirmou — sem apresentar provas — constituir uma \"ameaça direta\" ao território dos Estados Unidos. A Norwegian Cruise Line Holdings caiu 1,6% e a American Airlines recuou 0,7%. Segundo Jose Torres, \"o ataque aéreo realizado ontem (segunda-feira) por Washington contra Havana reacende as preocupações em relação ao défice\" dos Estados Unidos. \"De um modo mais geral, as crescentes tensões geopolíticas alimentam o receio de que o elevado nível de gastos militares norte-americanos persista durante anos, alargando ainda mais a diferença entre as receitas e as despesas do Tesouro\", acrescenta o analista. Entre os títulos que registaram ganhos, destacam-se a farmacêutica Moderna, que subiu 6,9% — a maior valorização entre as ações do S&P 500 — e a Okta, empresa de segurança de identidade digital, que avançou 5%. Leia Também: Wall Street recua com ataques dos EUA a Cuba e queda de tecnológicas",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Escolhemos as 25 séries a que deve estar atento em 2027",
+   "enlace": "https://www.noticiasaominuto.com/tech/3106337/escolhemos-as-25-series-a-que-deve-estar-atento-em-2027#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-29T22:30+00:00",
+   "vista": "2026-12-29T23:32+00:00",
+   "resumen": "",
+   "texto": "Os serviços de streaming já tornaram uma parte importante das nossas vidas no que diz respeito ao consumo de entretenimento, com as séries a marcarem verdadeiramente o ano para muitos aficionados por televisão. Independentemente do serviço de streaming que tenha subscrito, é provável que fique satisfeito com alguns dos lançamentos já confirmado para 2027 e, para lhe dar um vislumbre do que a Netflix, a HBO Max, a Disney+, a Prime Video e a Apple TV têm no horizonte, selecionámos as maiores estreias para o próximo ano. No caso da Netflix, é inegável que teremos um grande ano com os regressos de “O Problemas dos 3 Corpos” e de “Bridgerton” , sendo que o lançamento do remake de “One Piece” também está certamente entre as chegadas mais esperadas pelos fãs da animação japonesa. A HBO Max também deverá dar-lhe bons motivos para continuar atento, sobretudo com as chegadas de novas temporadas de “The Pitt” , “Rooster” , “The White Lotus” e também do muito falado “Heated Rivalry” . Sem dó ou cerimónia. As 7 séries canceladas neste final de 2026 A Netflix e a Disney+ terão decidido cancelar duas séries cada uma, com a Prime Video a ter cancelado uma e a Apple TV a ter decidido não dar continuidade a quatro das suas séries exclusivas. Miguel Patinha Dias | 22:30 - 28/12/2026 Em relação à Disney+, espere pela oportunidade de regressar ao universo de “Star Wars” com uma nova temporada de “Ahsoka” , a temporada final de “Paradise” , uma adaptação da franchise de videojogos “Far Cry” e também “The Spot” , uma nova minissérie protagonizada por Claire Danes e Ewan McGregor. Há também que falar da Prime Video, cujos grandes lançamentos já confirmados incluem novas temporadas de duas das suas séries mais populares: “Off Campus” e “Fallout” . Por fim, a Apple TV não deverá ficar nada atrás no que diz respeito a grandes lançamentos. Acontece que será em 2027 que poderemos ver a temporada final de “Silo” , o regresso da aclamada série de comédia “The Studio” de Seth Rogen, uma nova temporada de “Presumed Innocent” e ainda uma adaptação do clássico de ficção científica “Neuromancer” . Pode ficar a conhecer na galeria acima os principais lançamentos de séries televisivas em 2027. Leia Também: Os crimes mais mediáticos de Portugal chegaram à Netflix",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Zelensky antecipa ataque massivo da Rússia antes da trégua de Ano Novo",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3106501/ucrania-zelensky-antecipa-ataque-massivo-da-russia-antes-de-nova-tregua-de-ano-novo#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-29T22:29+00:00",
+   "vista": "2026-12-29T23:32+00:00",
+   "resumen": "",
+   "texto": "O Presidente da Ucrânia, Volodymyr Zelensky, revelou hoje que os seus serviços de informação consideram praticamente certo um ataque massivo da Rússia contra o território ucraniano antes da segunda trégua natalícia, que começa no Ano Novo. \"Esta noite e amanhã [quarta-feira], até ao cessar-fogo de Ano Novo, podem ser muito difíceis\", alertou Zelensky numa mensagem à população, depois de dar como confirmadas as informações sobre \"os preparativos da Rússia para lançar outro ataque\". Zelensky realçou que o Presidente da Rússia, Vladimir Putin, é um \"apaixonado pela destruição\" e pediu à comunidade internacional que não se esqueça desta descrição quando os ataques começarem. O Presidente ucraniano dirigiu este comentário em especial àqueles \"que agora se manifestam ativamente em defesa de Cuba, mas que, durante anos, foram muito menos vocais na defesa da Ucrânia\". A declaração faz uma referência velada a países como a Eslováquia, o único membro da União Europeia que recusou assinar, na segunda-feira à noite, uma declaração conjunta dos outros 26 países do bloco. O texto apelava à contenção militar em Cuba, sem mencionar explicitamente o ataque norte-americano ocorrido na segunda-feira contra Havana. \"É profundamente cínico e simplesmente estúpido que aqueles que, na Rússia, proclamam aos quatro ventos a sua solidariedade com o regime cubano estejam, ao mesmo tempo, a preparar outro ataque massivo contra a Ucrânia\", lamentou. \"O mundo precisa de menos dois pesos e duas medidas e menos cinismo. Menos bombas, mísseis e guerras. E mais diplomacia e justiça, a bem da paz. E se são contra a guerra, como a Ucrânia, que há cinco anos tenta travar a agressão russa, então sejam honestos, sejam coerentes e oponham-se à guerra em todo o lado. Não apenas quando vos for mais fácil\", concluiu o governante ucraniano. As hostilidades foram retomadas a 25 de dezembro à noite, após o termo do cessar-fogo para o Natal, com novos ataques de grande dimensão, nomeadamente contra a capital ucraniana, Kyiv. Estão previstas mais duas tréguas durante o período festivo, a primeira por ocasião do Ano Novo, entre 31 de dezembro e 01 de janeiro, e a segunda durante o Natal ortodoxo, nos dias 06 e 07 de janeiro. Leia Também: Sobe para 12 n.º de mortos em ataques russos em várias zonas da Ucrânia",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Benfica ganha com reviravolta e afasta Sporting do título",
+   "enlace": "https://rr.pt/bola-branca/noticia/benfica/2026/12/29/benfica-ganha-com-reviravolta-e-afasta-sporting-do-titulo/499297/?utm_medium=rss",
+   "publicada": "2026-12-29T23:06+00:00",
+   "vista": "2026-12-29T23:32+00:00",
+   "resumen": "Leões entraram melhor, mas os encarnados acabam por cima e têm agora 10 pontos de vantagem para o terceiro classificado.",
+   "texto": "I Liga\nBenfica ganha com reviravolta e afasta Sporting do título\n29 dez, 2026 - 23:06 • Carlos Calaveiras\nLeões entraram melhor, mas os encarnados acabam por cima e têm agora 10 pontos de vantagem para o terceiro classificado.\nO Benfica derrotou o Sporting, por 3-1, em partida da jornada 16 da I Liga. Os leões ficam a 13 pontos da frente.\nA equipa de Alvalade entrou melhor em casa do adversário, dominou os primeiros 20 minutos e marcou um golo por Zalazar no primeiro remate do encontro.\nAos poucos, as águias foram pegando no jogo e deram a volta ao marcador com tentos dos inevitáveis Pavlidis e Prestianni.\nAo intervalo, os encarnados já tinham mais remates e mais oportunidades e a vantagem era justa.\nNo segundo tempo, o Sporting foi atrás do prejuízo, teve mais bola, mas azar na finalização, com três remates nos ferros.\nAs substituições correram melhor ao Sporting num primeiro período, mas ao não conseguir marcar houve alguma quebra psicológica.\nA fechar a partida, em contra-ataque, Lukebakio acabou por selar os três pontos com o 3-1.\nAo todo foram 18-12 os remates, com vantagem para o Benfica.\nNota para dois lances, um em cada área, com o VAR Renascença a considerar que nenhum dos dois é falta.\nCom esta vitória, o Benfica mantém-se a três pontos do líder FC Porto. Já o Sporting está agora a 13 pontos dos dragões.\n- Bola Branca 18h14\n- 29 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Polícia ferido e duas detenções no Benfica-Sporting",
+   "enlace": "https://rr.pt/bola-branca/noticia/benfica/2026/12/29/policia-ferido-e-duas-detencoes-no-benfica-sporting/499293/?utm_medium=rss",
+   "publicada": "2026-12-29T22:38+00:00",
+   "vista": "2026-12-29T23:32+00:00",
+   "resumen": "\"Dérbi eterno\" entre águias e leões é considerado um jogo de \"risco elevado\" pelas forças de segurança.",
+   "texto": "Futebol\nPolícia ferido e duas detenções no Benfica-Sporting\n29 dez, 2026 - 22:38 • Alexandre Abrantes Neves , com redação\n\"Dérbi eterno\" entre águias e leões é considerado um jogo de \"risco elevado\" pelas forças de segurança.\nDois adeptos detidos e dois identificados é o balanço provisório da operação policial montada para o jogo de futebol entre Benfica e Sporting, desta terça-feira, no Estádio da Luz, a contar para a 16.ª jornada do campeonato.\nAlém das detenções, um agente da PSP sofreu ferimentos, indicou à Renascença fonte oficial da Polícia de Segurança Pública.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\nO dérbi eterno entre águias e leões é considerado um jogo de \"risco elevado\" pelas forças de segurança.\n\"O dérbi terá perto de 65 mil espetadores e trará alguns desafios acrescidos à segurança. O nosso compromisso é garantir que todos os intervenientes possam desfrutar do jogo de forma segura\", afirmou o comandante Carlos Cachudo, da PSP, na véspera do jogo.\n- Bola Branca 18h14\n- 29 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Ciberataque: Repsol confirma roubo de dados a clientes de eletricidade e gás",
+   "enlace": "https://rr.pt/noticia/pais/2026/12/29/ciberataque-repsol-confirma-roubo-de-dados-a-clientes-de-eletricidade-e-gas/499292/?utm_medium=rss",
+   "publicada": "2026-12-29T22:30+00:00",
+   "vista": "2026-12-29T23:32+00:00",
+   "resumen": "Ciberataque aconteceu no dia 7 de dezembro. Entre os dados roubados constam nomes, números de telefone, endereços de correio eletrónico e números de contribuinte, não tendo sido identificados dados bancários entre a informação afetada.",
+   "texto": "Ataque informático\nCiberataque: Repsol confirma roubo de dados a clientes de eletricidade e gás\n29 dez, 2026 - 22:30 • Lusa\nCiberataque aconteceu no dia 7 de dezembro. Entre os dados roubados constam nomes, números de telefone, endereços de correio eletrónico e números de contribuinte, não tendo sido identificados dados bancários entre a informação afetada.\nA Repsol confirmou que uma plataforma externa gerida por um prestador de serviços foi alvo de um acesso não autorizado que resultou na extração de dados pessoais de clientes e potenciais clientes de eletricidade e gás.\nFonte oficial da multinacional confirmou esta terça-feira à Lusa que o incidente ocorreu no dia 7 de dezembro, sendo que entre os dados extraídos, constam nomes, números de telefone, endereços de correio eletrónico e números de identificação fiscal (NIF), não tendo sido identificados dados bancários entre a informação afetada.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\nA empresa indicou que, assim que tomou conhecimento da ocorrência, adotou medidas de contenção e notificou a Comissão Nacional de Proteção de Dados (CNPD) e o Centro Nacional de Cibersegurança (CNCS).\nA Repsol referiu ainda que continua a acompanhar a evolução da situação, assegurando que a proteção dos dados pessoais dos clientes é a prioridade e que as pessoas afetadas já foram informadas.\nEste incidente informático junta-se a outros ocorridos nos últimos tempos, como o da Caixa Geral de Depósitos.\n- Noticiário das 20h\n- 29 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Casa Pia-Famalicão: empate arrancado nos descontos",
+   "enlace": "https://rr.pt/bola-branca/noticia/futebol-nacional/2026/12/29/casa-pia-famalicao-empate-arrancado-nos-descontos/499288/?utm_medium=rss",
+   "publicada": "2026-12-29T21:43+00:00",
+   "vista": "2026-12-29T23:32+00:00",
+   "resumen": "Pawels marcou aos 90+5. Veja o resumo da partida.",
+   "texto": "I Liga\nCasa Pia-Famalicão: empate arrancado nos descontos\n29 dez, 2026 - 21:43\nPawels marcou aos 90+5. Veja o resumo da partida.\nO Casa Pia empatou 2-2 diante do Famalicão em partida da jornada 16 da I Liga. O golo do empate surgiu apenas nos descontos.\nPela equipa minhota marcaram Aranda e Koutsias.\nJá pelos gansos marcaram Mo Salah e Pawels, este aos 90+5.\nCom este empate, o Famalicão chega aos 16 pontos e o Casa Pia sobe aos 12 pontos.\nVeja o resumo da partida:\n- Bola Branca 18h14\n- 29 dez, 2026\nComentários",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "🔴 Recorde melhores momentos do Benfica - Sporting",
+   "enlace": "https://rr.pt/bola-branca/especial/benfica/2026/12/29/recorde-melhores-momentos-do-benfica-sporting/499257/?utm_medium=rss",
+   "publicada": "2026-12-29T18:45+00:00",
+   "vista": "2026-12-29T23:32+00:00",
+   "resumen": "Acompanhe ao minuto o dérbi da 16ª jornada do campeonato.",
+   "texto": "Termos e Condições Todos os comentários são mediados, pelo que a sua publicação pode demorar algum tempo. Os comentários enviados devem cumprir os critérios de publicação estabelecidos pela direcção de Informação da Renascença: não violar os princípios fundamentais dos Direitos do Homem; não ofender o bom nome de terceiros; não conter acusações sobre a vida privada de terceiros; não conter linguagem imprópria. Os comentários que desrespeitarem estes pontos não serão publicados.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Si te has quedado sin voz estos días... no son las fiestas: «Es el nudo en la garganta»",
+   "enlace": "https://www.canarias7.es/vivir/habitos/quedado-voz-dias-fiestas-nudo-garganta-20261230002230-ntrc.html",
+   "publicada": "2026-12-29T22:23+00:00",
+   "vista": "2026-12-29T23:32+00:00",
+   "resumen": "Ausencias, recuerdos y presión emocional. Todo ello afecta a tu laringe más allá de un resfriado o una juerga",
+   "texto": "Si te has quedado sin voz estos días... no son las fiestas: «Es el nudo en la garganta»\nAusencias, recuerdos y presión emocional. Todo ello afecta a tu laringe más allá de un resfriado o una juerga\nSi estos días has notado que se te quiebra un poco la voz o tienes problemas para hablar con normalidad, no le eches la culpa – ... o no solo– a los gritos en la cena de empresa o a los villancicos de Nochebuena... La causa de esa afonía que te encoge literalmente la garganta puede tener un origen mucho más profundo.\nLas reuniones navideñas tienen un componente emocional que muchas veces repercute en la voz: los recuerdos de la infancia, la ausencia de seres queridos, familiares que están lejos, enfrentamientos... Y todo ese cúmulo de emociones no solo afecta a nuestro estado de ánimo, sino que también «puede incrementar la tensión de la musculatura de la laringe y alterar la vibración de las cuerdas vocales», explica la logopeda Itxaso Badell.\nEl famoso «nudo en la garganta» que sentimos en este tipo de situaciones es, precisamente, una de las manifestaciones físicas de esas emociones que nos invaden en estas fechas, pero no es la única. También podemos experimentar cambios en la voz, ronquera, dificultades para hablar o incluso quedarnos mudos temporalmente. ¿El motivo? «La primera función de la laringe es cerrar, proteger», detalla la especialista del Consejo General de Colegios de Logopedas (CGCL).\nTensión muscular\nEl nudo en la garganta, esa sensación de ahogo, de estar conteniendo una ola que se desborda y que no desaparece por más que traguemos saliva, tiene una base fisiológica. «Ante situaciones de mucha intensidad emocional, la activación del sistema nervioso autónomo puede incrementar la tensión de los músculos de la laringe y modificar la respiración. Esto interfiere en la vibración de las cuerdas vocales y, por tanto, en la producción de la voz.\nLa tensión muscular también puede contribuir a generar la sensación de tener algo en la garganta sin que exista ninguna obstrucción física», precisa Itxaso Badell. Y mucho cuidado también con lo que comemos. «Además del alcohol, muchísimos de los chocolates, salsas y fritos que consumimos estos días pueden favorecer la aparición del reflujo, un trastorno digestivo que hace que se nos resequen las cuerdas vocales y terminemos afónicos», añade.\nSillas vacías\nDesde un punto de vista estrictamente emocional, una de las causas que desencadena esa congoja navideña que se nos enquista en la garganta son las ausencias. Lidiar con las sillas vacías no es sencillo, sobre todo para las personas mayores.\n«Son más propensas a sufrir este vacío emocional debido a la acumulación de experiencias y pérdidas significativas. Y esta época, con especial énfasis en la familia y las tradiciones, actúa como un recordatorio que intensifica todavía más la sensación de pérdida», argumenta la psicóloga Miryam Piqueras, especialista de Sanitas.\nEl 'blues'\nLa Navidad es una época de grandes contrastes. Mientras unos disfrutan al máximo las reuniones familiares, las celebraciones con los amigos, las tardes de compras y todo lo que conlleva, otros las borrarían de un plumazo del calendario. De hecho, esta sensación de desazón que invade a una de cada diez personas en estas fechas se conoce como depresión blanca o 'blues' de Navidad, un estado de ánimo negativo que no puede llegar a calificarse de trastorno, pero que agobia mucho a quien lo padece.\nBase biológica\n«La primera función de nuestra laringe es cerrar, proteger»\nItxaso Badell\nLogopeda\n«Mucha gente no puede evitar sentirse triste durante la que se supone que es la época más feliz del año y eso le genera una presión añadida. Si a esto le sumamos el esfuerzo de tener que poner buena cara en las celebraciones familiares, no solo resulta agotador, sino que, además, no es nada fácil de llevar», coinciden los expertos.\nMás allá de las sillas vacías o el estrés que conllevan los preparativos, también existen otros factores que pueden causar esa sensación de apatía al finalizar el año. Y una de las más habituales son las malas experiencias del pasado. Antiguos conflictos producidos en las reuniones familiares, discusiones... Esto causa en los afectados una huella emocional negativa que hace que intenten evitar este tipo de situaciones e incluso que aparezca ansiedad anticipatoria a las comidas o cenas navideñas.\n¿En qué partes del cuerpo sentimos las emociones?\nNotar mariposas en el estómago, tener un nudo en la garganta o que algo nos siente como una patada en la boca del estómago no son solo frases hechas. Se trata de sensaciones reales que se desatan en diferentes partes de nuestro cuerpo cada vez que experimentamos una emoción. Y son tan reales como cualquier enfermedad. Un estudio realizado hace unos años por un grupo de investigadores finlandeses arrojó datos muy interesantes sobre la estrecha relación que mantiene nuestro cuerpo con el miedo, la tristeza, la envidia, la felicidad o la sorpresa.\nLa investigación constata que la mayoría de los sentimientos básicos (enfado, miedo, tristeza, sorpresa) se localizan en la cabeza y en la parte superior del cuerpo, mientras que la felicidad y el amor, por ejemplo, recorren todo el cuerpo. El desprecio, una emoción mucho más compleja, se nota sobre todo en la cabeza y en las manos y deja sin apenas energía la zona de la pelvis y las piernas.\nOpresión en el pecho\nAlgo parecido ocurre con la ansiedad, que se siente con muchísima intensidad en el tronco, mientras que brazos y piernas se desactivan, como si se quedasen sin fuerza. «Por eso es muy frecuente que durante un episodio de ansiedad, la persona que lo sufre tenga la sensación de presión en el pecho y al mismo tiempo sienta flojera en las extremidades», explica la doctora Rosa Molina, psiquiatra del Hospital Clínico San Carlos (Madrid). Y cuanto más fuerte es la sensación en el cuerpo, más fuerte es el sentimiento en la mente.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Las oficinas antifraude solo enviaron a la Fiscalía una de las 174 denuncias sobre contratos públicos que investigaron",
+   "enlace": "https://www.canarias7.es/nacional/politica/oficinas-antifraude-solo-enviaron-fiscalia-174-denuncias-20261229000209-ntrc.html",
+   "publicada": "2026-12-29T22:19+00:00",
+   "vista": "2026-12-29T23:32+00:00",
+   "resumen": "Hacienda revela que los casos bajo sospecha se dispararon un 68% en 2025 y lamenta que las alertas procedentes de propio sector público no llegaron al 5% del total",
+   "texto": "Las oficinas antifraude solo enviaron a la Fiscalía una de las 174 denuncias sobre contratos públicos que investigaron\nHacienda revela que los casos bajo sospecha se dispararon un 68% en 2025 y lamenta que las alertas procedentes de propio sector público no llegaron al 5% del total\nUna sola en todo un año. Los siete organismos antifraude que rindieron cuentas al supervisor de la contratación pública solo enviaron a la Fiscalía en ... 2025 una de las 174 denuncias sobre contratos públicos que empezaron a investigar ese año. Apenas el 0,57% de los expedientes iniciados durante el pasado acabó en una verdadera denuncia, según revela el balance sobre la lucha contra la corrupción del Informe Anual de Supervisión de la Contratación Pública de 2026, al que ha tenido acceso este periódico.\nEl estudio del Ministerio de Hacienda publicado en las últimas horas analiza el trabajo del Servicio Nacional de Coordinación Antifraude (dependiente de la propia Agencia Tributaria) además de la labor de las oficinas y agencias autonómicas de lucha contra la corrupción de Cataluña, Andalucía, la Comunidad Valenciana y Navarra y de los organismos municipales encargados de combatir el fraude en los ayuntamientos de Madrid y Barcelona.\nY Hacienda no oculta que el balance de estos organismo ha sido exiguo en resultados y eso que las denuncias se dispararon. Los siete organismos recibieron 522 avisos sobre posibles irregularidades en la contratación pública, frente a los 311 del ejercicio anterior. Un aumento del 67,85%. De cada tres alertas que les llegaron, una dio pie a abrir una investigación antes de que terminara el año. Pero la realidad es que ninguna fructificó en una denuncia ante los tribunales.\nNinguno de los siete organismos antifraude remitió una sola denuncia a los juzgados durante todo 2025\nLa conclusión principal de este vasto estudio que firma la Oficina Independiente de Regulación y Supervisión de la Contratación, adscrita a Hacienda, es que que ni uno solo de los expedientes analizados acabo ante un juez de la mano de estas oficinas. «No se remitió ninguna denuncia o comunicación a órganos judiciales en 2025», admite sin ambages el estudio, que como mayor mérito destaca que uno de los expedientes sí que llegó a elevarse a Fiscalía.\nPero hay otro dato que inquieta al propio supervisor. ¿Quién denuncia las irregularidades en los contratos públicos? Por primera vez, los responsables del estudio preguntaron a los siete organismos de dónde partieron las alertas. De las 522 comunicaciones, 499 procedían del ámbito privado. Solo 23, el 4,41%, tuvieron su origen en el sector público.\nNoticia relacionada\nParadójicamente, quienes menos denuncian son los que, en principio, más posibilidades tienen de conocer de primera mano los entresijos de una adjudicación. Quienes participan en la elaboración de los pliegos, examinan las ofertas, fiscalizan los gastos o comprueban que la empresa que se llevó el contrato cumple con lo prometido.\nSolo del ámbito privado\nEn cuatro de los siete organismos, ni siquiera una. Las 191 denuncias recibidas por la Oficina Antifraude de Cataluña, las 45 del servicio estatal y las 36 que sumaron los ayuntamientos de Madrid y Barcelona procedían, sin excepción, del ámbito privado.\nEl supervisor califica de «claramente residual» el peso de las alertas de origen público y aconseja «reforzar los mecanismos internos de comunicación y alerta» dentro de las propias administraciones.\nEl Servicio Nacional de Coordinación Antifraude fue el único de los siete que recurrió al Ministerio Público. Recibió 45 denuncias sobre contratos, abrió 28 investigaciones y dio traslado de una de ellas a la Fiscalía. Otra la puso en conocimiento de la Intervención General de la Junta de Castilla y León, pero no hizo ni amago de judicializar el asunto directamente.\nEl supervisor de la contratación pública reclama reforzar los mecanismos internos de alerta dentro de las propias administraciones\nAhí se pierde el rastro de la única denuncia que los responsables de combatir el fraude remitieron a los fiscales. Ni un dato más en el estudio. Hacienda en su informe ni siquiera precisa si la Fiscalía abrió diligencias o archivó el asunto.\nTampoco un solo dato que permita saber si esa denuncia figuraba entre las 102 que las propias oficinas clasificaron bajo el epígrafe de «prácticas corruptas», el motivo más frecuente de quienes acudieron a estos organismos en 2025.\nEn ese apartado tienen cabida desde el supuesto tráfico de influencias de los responsables de una adjudicación o de la empresa beneficiaria hasta el presunto trato de favor a determinados aspirantes. También los conflictos de intereses de funcionarios o cargos electos que intervienen en la selección del contratista.\nOtras 89 denuncias apuntaban a irregularidades en el proceso de adjudicación. Y prácticamente otras tantas, 88, alertaban de que la Administración había podido trocear en varios contratos un único encargo.\n¿Y qué fue de las otras 173 denuncias que los organismos antifraude empezaron a investigar el año pasado? El informe permite saber cuántas de las 522 comunicaciones recibidas acabaron en el archivo, pero no cuántas de esas 173 corrieron esa suerte.\nLa oficina de supervisión reúne en una misma casilla las denuncias que los organismos descartaron de entrada y aquellas que archivaron después de investigarlas. A 31 de diciembre de 2025 sumaban 234, el 44,83% del total. Otras 238, el 45,59%, seguían en trámite.\n«Inmensa mayoría»\nLas oficinas pudieron remitir después más casos a la Fiscalía. Entre los motivos para interrumpir una investigación figura el hecho de que los jueces, los fiscales o la Policía Judicial ya tengan o hayan tenido conocimiento de los hechos. Pero según fuentes de Anticorrupción en la «inmensa mayoría de los casos» el expediente se archiva sin que se haya judicializado por otra vía.\nDos oficinas concentraron el 92% del aumento de las denuncias. La andaluza pasó de 39 a 158. Más del cuádruple. La de Cataluña, de 116 a 191, su máximo desde 2022. Pero el parecido entre ambas acaba en el aluvión de avisos.\nLa oficina catalana abrió ocho investigaciones durante el año, el 4,19%. La andaluza abrió 84, el 53,16%. Cataluña había archivado 140 asuntos. Andalucía tenía todavía 122 en trámite.\nEn Barcelona, el servicio que gestiona el Buzón Ético y de Buen Gobierno del Ayuntamiento abrió una investigación por cada una de las 26 denuncias que recibió. Archivó 15.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "¿Eres 'team roscón' o 'team panettone'?",
+   "enlace": "https://www.canarias7.es/vivir/tendencias/team-roscon-team-panettone-20261230155835-ntrc.html",
+   "publicada": "2026-12-29T22:17+00:00",
+   "vista": "2026-12-29T23:32+00:00",
+   "resumen": "El bollo de Reyes es un clásico de las navidades, pero en los últimos años le está empezando a hacer sombra otro brioche que tiene sus propios secretos",
+   "texto": "¿Eres 'team roscón' o 'team panettone'?\nEl bollo de Reyes es un clásico de las navidades, pero en los últimos años le está empezando a hacer sombra otro brioche que tiene sus propios secretos\nJulio Arrieta\nLa base de todas las tradiciones, antiguas o recientes, es la repetición y las navidades son la mejor demostración de este principio. Todos los actos ... que componen el ciclo navideño, por repetidos, parecen establecidos e intocables. De toda la vida, como suele decirse. Desde el montaje del belén y la Lotería del día 22 a las cabalgatas, pasando por todas las cenas y encuentros familiares intermedios. El roscón de Reyes es uno de sus elementos más característicos, inseparable de la mañana mágica en la que se desembalan los regalos en el día que cierran estas fiestas. ¿En qué otro momento del año nos molestamos en reservar y pagar con días de antelación un dulce y hacemos cola para recogerlo en un obrador?\nPero de un tiempo a esta parte le ha salido un rival, italiano para más señas, el panettone o panetón, que parece ir ganando terreno con rapidez hasta convertirse en unos pocos años en una alternativa habitual y, para muchos, en un nuevo elemento fijo de las navidades. Tradicional. «Es un fenómeno que hemos podido ver quienes nos dedicamos a esto», confirma Txema Pascual, reputado maestro pastelero y panadero, al frente de Artepan, en Vitoria.\nRecuerda que cuando él era niño el roscón marcaba el pulso de la Navidad. ¿Y ahora? Sigue siendo un clásico imbatible: «El día de Reyes es en el que más gente come lo mismo de todo el año. En nuestro obrador, sigue triunfando el 5 o el 6», explica. «Pero el panettone está en auge clarísimo en los últimos años», añade.\nLos 'influencers'\nAunque este último dulce tiene su historia, su popularidad entre nosotros es relativamente reciente. «Yo lo conocí diría que hace unos 25 años», rememora Pascual. «¿Mi reacción? Fue decir 'hostia, ¿qué es esto?'», recuerda riendo. En España, «los primeros que empezaron a hacerlo fueron Paco Torreblanca y Oriol Balaguer», dos de los maestros pasteleros y chocolateros españoles más influyentes y premiados a nivel mundial. Y a partir de ellos, se extendió.\nAnimado por ese descubrimiento y con la ayuda de un amigo italiano que lo conocía bien, Pascual empezó a elaborarlo, lo que le ha permitido comprobar en primera línea su progresiva popularización. «Cuando empezamos a hacerlo, hace casi 20 años, vendíamos cuatro. Yo estaba convencido de que iba a funcionar bien, o sea, que iba a triunfar, pero nunca me hubiese imaginado que fuera para tanto. Cada año hacemos más. Probablemente, esta vez elaboraremos el mismo número de panettones que de roscos», añade. Señal de que el dulce italiano se ha ganado su espacio en nuestras tradiciones navideñas.\nPese a que lo conozcamos hace relativamente poco y a que no sea tan antiguo como el rosco, el panettone tiene toda una historia detrás, no es un 'invento' reciente. Según algunos historiadores italianos –muy dados a venirse arriba en cuestiones de cocina– podría remontarse nada menos que a las saturnales romanas, pero en realidad sus raíces son bajomedievales. Su origen se sitúa en Milán a finales del siglo XV y puede decirse que es semilegendario porque comparte la característica común de la historia de toda receta antigua que se precie: fue una solución de urgencia.\nEn este caso, el genio fue un pinche llamado Toni que, con lo que tenía a mano, se las apañó para improvisar un pan dulce con harina, mantequilla, huevos y pasas para salvar un banquete del duque Ludovico Sforza. Así nació el pan de Toni, el panettone. Con el tiempo, la fermentación larga con masa madre y los moldes altos dieron como resultado su forma característica.\nDos brioches... diferentes\nAunque ambos dulces son un brioche, «en realidad no tienen nada que ver», explica Pascual. El primero, el roscón, es más sencillo: «Cada uno tiene su receta que, además, cada cual hace a su manera. Aunque no deja de ser una masa fermentada con harina, con huevos, con lácteo, con levadura, al que luego se le da su toque de sabor con cítricos, con agua de azahar, con un poquito de ron, con la mantequilla, que es inconfundible en un buen ejemplar».\nPero «para hacer un buen panettone hace falta conocimiento porque lo tienes que fermentar solamente con su propia masa madre. Es decir, con la levadura natural que creamos los panaderos, con harina, y tiene un proceso muy largo. Son tres días de diferentes alimentaciones de la levadura, de tenerla en un PH y en una fuerza muy concretos, y es muy laborioso. Es muy técnico y, como profesional, yo diría que hacerlo es un auténtico reto», detalla.\nMás calorías a la dieta\n¿Cómo se explica la popularidad del bollo italiano? Porque no puede decirse que nadie ha hecho una campaña formal para promocionarlo. Simplemente, la gente lo ha ido probando, le ha gustado, se lo ha ofrecido a sus conocidos y así hasta llegar a todo el mundo. Un factor que juega a su favor, además de que aguanta fresco más días que el roscón, es que no está tan anclado a una fecha concreta como el roscón de Reyes. «El panettone lo empezamos a vender en octubre y terminaremos en febrero», detalla el panadero-pastelero. En cambio, el rosco «lo vendemos entre el 3 y el 6 de enero. Su venta se concentra muchísimo porque está muy pegado a la tradición».\nEn todo caso, no parece que el mundo navideño vaya a dividirse entre el 'team roscón' y el 'team panettone', enfrentados sin solución. No se excluyen «y la gente los come por igual cuando son de calidad. Yo creo que van a convivir», considera el maestro. Sí, más calorías a la dieta de estos días. «Pero así como todo el mundo conoce al primero, el panettone todavía tiene recorrido. Aún hay mucha gente que no ha comido uno artesano bueno. Al final, todo quedará en el gusto de cada uno».",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Guillermo Rodríguez Castro, 'El Cangrejo' que pudo evitar el ataque a Cuba",
+   "enlace": "https://www.canarias7.es/internacional/eeuu/guillermo-rodriguez-castro-cangrejo-pudo-evitar-ataque-20261229142107-ntrc.html",
+   "publicada": "2026-12-29T22:14+00:00",
+   "vista": "2026-12-29T23:32+00:00",
+   "resumen": "El nieto de Raúl Castro se convirtió en el interlocutor en el que Washington vio la posibilidad de lograr sus demandas sobre la isla hasta que la negociación se cortó en seco",
+   "texto": "Guillermo Rodríguez Castro, 'El Cangrejo' que pudo evitar el ataque a Cuba\nEl nieto de Raúl Castro se convirtió en el interlocutor en el que Washington vio la posibilidad de lograr sus demandas sobre la isla hasta que la negociación se cortó en seco\nEl bombardeo de Estados Unidos sobre el astillero y unas instalaciones militares en Casa Blanca, dentro del puerto de La Habana, representa un punto de ... inflexión en la tensa relación entre los EE UU y Cuba, pero también es el producto de la fallida negociación que Washington mantuvo durante meses con uno de los últimos miembros de la dinastía Castro: Raúl Guillermo Rodríguez Castro, alias 'El Cangrejo'. Pese a un apodo tan poco épico, el singular nieto de Raúl Castro fue visto hace meses por la Casa Blanca como el interlocutor válido para que Donald Trump consiguiera una victoria sobre la isla sin disparar un solo misil.\n¿Cómo Washington se dejó convencer? Probablemente por las relaciones y el ascendente de Guillermo. Hijo de Déborah Castro, la primogénita de Raúl y de Luis Alberto Rodríguez López-Calleja, jefe de GAESA, la gran empresa militar que controla los negocios del régimen y las fortunas de sus dirigentes, el joven presentaba todas las credenciales necesarias para los 'ojeadores' norteamericanos: muy bien situado en el aparato político, con contactos e influencia en el Estado y relacionado inmejorablemente con los militares, tanto por vía paterna como por su función de escolta de su abuelo, Raúl Castro.\nGuillermo y enviados estadounidenses como el secretario de Estado, Marco Rubio, se reunieron en varias ocasiones en busca de una salida a las sanciones y la crisis que devora la isla. Trump reclamaba el control de los puertos cubanos y de la petrolera estatal, además de un nuevo Gobierno, a cambio de levantar los castigos. Incluso se comenta que 'El Cangrejo' pudo recibir la ecomienda de aconsejar qué figuras políticas ascender al frente de un nuevo Ejecutivo, en una operación muy propia de lo que Trump hizo en Venezuela.\nUn canal seco\nSin embargo, algo se torció en el camino. El director de la CIA, John Ratcliffe, viajó en mayo a La Habana, donde se reunió con altos cargos del Gobierno. No se habían producido avances y Trump mostraba signos de impaciencia. Pocos días después, Estados Unidos impuso la línea dura. Imputó a Raúl Castro por el derribo en 1996, cuando era ministro de Defensa, de una avioneta de una ONG con cuatro personas a bordo que fallecieron. Este hecho precipitó el final de las conversaciones con el nieto del expresidente. Al parecer, el canal se secó por completo.\nTambién hay referencias a que a este final ayudaron complejas tramas internas dentro de la familia Castro. La única explicación de la Casa Blanca fue que se había dado cuenta de la escasa capacidad de 'El Cangrejo' para promover reformas, a pesar de su control e influencia en el círculo de poder íntimo de su abuelo.\nEn realidad, ni la muerte de Fidel en 2016 ni la retirada un par de años después de su hermano Raúl de la primera línea política lograron apartar del poder a los Castro. Tampoco la asfixia a la que Donald Trump somete a la isla, sin petróleo, con constantes apagones y una cesta de la compra impagable, lo ha conseguido.\nRaúl Guillermo Rodríguez Castro no es un desconocido en Cuba y tampoco para la CIA, que monitoriza la isla desde hace décadas. Este teniente coronel de 41 años, al que se le conoce como 'El Cangrejo' por la malformación que sufría en un dedo, encabezó la escolta de su abuelo mientras estuvo en el poder (2008-2018) -lo que le permitió viajar por medio mundo- y pasó a ejercer como su cuidador personal cuando abandonó el cargo. Dicen que, más que su nieto, es su nietísimo, el favorito de un nonagenario que durante su mandato logró reiniciar la relación entre Estados Unidos -con Barack Obama en la Casa Blanca- y el país caribeño.\nSu nombre, sin embargo, nunca había figurado en las quinielas sobre los Castro llamados a mantener el poder de su apellido en el país caribeño, ya fuera en la sombra o con un puesto visible en el régimen. Su tío Alejandro, al frente de la Inteligencia, ha aparecido siempre entre los mejor posicionados. Y Óscar Pérez-Oliva, sobrino nieto de Fidel y Raúl, ha protagonizado un fulgurante ascenso político en poco más de dos años hasta convertirse en viceprimer ministro. Pero la edad -61 uno y 54 el otro- ha jugado en contra de ambos para convencer a los más jóvenes de que en la isla hay más futuro que pasado.\nEl inesperado interlocutor de Washington en La Habana supuso un salto generacional. 'Raulito' se había movido desde crío en ese círculo del poder tan inaccesible para la mayoría de los cubanos. Una vida de lujos en un país donde sus compatriotas esperan semanas para conseguir unas gotas de gasolina.\nReservado y con un alto nivel de vida\nEl sobrino nieto de Fidel Castro ha tratado en cualquier caso de evitar su exposición pública y ni siquiera posee perfiles en redes sociales. Eso no impide que medios independientes, sobre todo de cubanos en el exterior, den detalles sobre su tren de vida, con fiestas en clubes nocturnos, paseos en yate y habituales viajes al extranjero a bordo de jets privados. Panamá, según estas informaciones, es uno de sus destinos preferidos ya que allí contaría con varios negocios. La hostelería destacaría como su principal dedicación, con restaurantes, bares y cafeterías entre sus propiedades.\nPese a su discreción, y a disfrutar como VIP en todo tipo de eventos gracias a sus buenas relaciones con la élite empresarial cubana y también venezolana, a Rodríguez Castro se le ha visto divertirse también al ritmo del reguetón en 'shows' de la banda Gente de zona, originaria de La Habana y con éxitos dentro y fuera del país caribeño. Un gesto que ha desatado todo tipo de críticas entre sus vecinos, cuyo incierto destino se mueve más de medio siglo después al son del castrismo.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Una ley se interpone en el plan de Trump para repetir en Cuba la operación de Venezuela",
+   "enlace": "https://www.canarias7.es/internacional/eeuu/ley-interpone-plan-trump-repetir-cuba-operacion-20261229001116-ntrc.html",
+   "publicada": "2026-12-29T22:11+00:00",
+   "vista": "2026-12-29T23:32+00:00",
+   "resumen": "Washington puede pactar con el nieto de Raúl Castro, pero para suspender el embargo la ley exige la disolución de la Seguridad del Estado y la libertad de todos los presos políticos",
+   "texto": "Una ley se interpone en el plan de Trump para repetir en Cuba la operación de Venezuela\nWashington puede pactar con el nieto de Raúl Castro, pero para suspender el embargo la ley exige la disolución de la Seguridad del Estado y la libertad de todos los presos políticos\nDavid Alandete\nCorresponsal. Washington\nDonald Trump puede negociar el futuro de Cuba con el nieto de Raúl Castro, como ha hecho ya su secretario de Estado, Marco Rubio. Pero ... aunque Miguel Díaz-Canel dejara mañana la presidencia, el líder estadounidense no podría suspender el embargo a la isla caribeña por la vía de reconocer un Gobierno de transición, si Castro se reservara cualquier puesto en él.\nEl Congreso de Estados Unidos se tomó la molestia de identificar con nombre y apellido a dos cubanos a los que excluye expresa y totalmente de ese gabinete. Uno, Fidel Castro, lleva ya diez años muerto. El otro es su hermano Raúl, que tiene 95 años. De los hijos y los nietos de ambos nada dice el artículo 205 de la legislación Helms-Burton, que firmó Bill Clinton el 12 de marzo de 1996. Es la llamada ley del embargo.\nHabían pasado entonces apenas 17 días desde que la aviación militar cubana derribara dos avionetas de Hermanos al Rescate y matara a sus cuatro ocupantes. Por aquellos hechos, el pasado 20 de mayo el Departamento de Justicia norteamericano hizo pública una acusación penal contra Raúl Castro.\nNoticias relacionadas\nSeis días antes, el director de la CIA, John Ratcliffe, se había entrevistado en La Habana con su nieto y antiguo guardaespaldas, Raúl Guillermo Rodríguez Castro, apodado 'el Cangrejo'. El mismo había viajado enviado por Trump el 15 de enero a Caracas a entrevistarse con Delcy Rodríguez, doce días después de la captura de Nicolás Maduro. A las dos semanas, el Tesoro norteamericano autorizaba ya a empresas de su país a comprar, transportar y refinar petróleo venezolano. Y cortaba el envío de crudo de ese país a La Habana.\nTambién en Cuba puede Trump conceder licencias para determinadas operaciones comerciales. Pero para suspender el embargo al amparo de la ley Helms-Burton, debe acreditar ante el Congreso que hay en la isla un Gobierno de transición y consultar a los legisladores.\nUna larga lista de condiciones\nPara entonces las condiciones son claras, más que en Venezuela: han de estar en libertad todos los presos políticos, legalizada toda actividad política y disuelto el aparato de seguridad del Estado, incluidos los Comités de Defensa de la Revolución y las Brigadas de Respuesta Rápida. El nuevo Ejecutivo debe comprometerse públicamente a celebrar elecciones libres en un máximo de 18 meses, con varios partidos independientes y bajo supervisión internacional. La ley exige incluso que esas formaciones dispongan del mismo tiempo en radio y televisión y en horarios equivalentes. En suma, el levantamiento definitivo del embargo requiere un Gobierno elegido democráticamente.\n¿Y si, como advirtió Trump el lunes, el bombardeo del puerto de La Habana es solo «la primera fase» de su intervención en Cuba? El presidente cuenta con un precedente de su primer mandato para atacar sin autorización del Congreso. En 2018, el Departamento de Justicia avaló la operación en Siria por entender que respondía al interés nacional y que, por su alcance y duración previsibles, no constituía una guerra, cuya declaración reserva la Constitución al Congreso.\nEn 2018, el Departamento de Justicia ya avaló la operación de EE UU en Siria por entender que respondía al interés nacional y que, por su alcance y duración previsibles, no constituía una guerra\nSi las hostilidades se prolongan, la ley de Poderes de Guerra de 1973 obliga al presidente, salvo excepciones, a ponerles fin en 60 días a falta de autorización parlamentaria. El propio texto de la norma en cuestión aclara que ese plazo no constituye una autorización para emplear la fuerza.\nEl 26 de marzo, los diputados demócratas Gregory Meeks y Pramila Jayapal presentaron una iniciativa para prohibir la financiación de un ataque a Cuba sin permiso del Congreso, salvo en determinados supuestos de legítima defensa. No pasó de las comisiones de Exteriores y de Fuerzas Armadas. Este domingo, 3 de enero, Meeks asume la presidencia de la primera.\nSi Trump llegara a un acuerdo con los cubanos y suspendiera el embargo, el artículo 204 de la Helms-Burton permitiría al Congreso revocar esa decisión mediante una resolución conjunta con fuerza de ley. La legislación precisa incluso a qué comisión de la Cámara debe remitirse esa resolución: es la que presidirá Meeks, crítico de las intervenciones en Venezuela y Cuba.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "«Muchas monjas viven en una prisión psíquica de sumisión y obediencia»",
+   "enlace": "https://www.canarias7.es/sociedad/monjas-viven-prision-psiquica-sumision-obediencia-20261218000802-ntrc.html",
+   "publicada": "2026-12-29T22:08+00:00",
+   "vista": "2026-12-29T23:32+00:00",
+   "resumen": "El profesor de Sociología Marco Marzano denuncia en un libro los abusos que sufren las religiosas",
+   "texto": "«Muchas monjas viven en una prisión psíquica de sumisión y obediencia»\nEl profesor de Sociología Marco Marzano denuncia en un libro los abusos que sufren las religiosas\nRoma\n«Los barrotes de la prisión son sobre todo mentales, el material con el que están construidos es el de una cultura antigua que exalta ... las virtudes de la sumisión, la obediencia y la jerarquía interna y entre géneros». Con estas palabras describe la «prisión psíquica» que, a su juicio, supone en muchos casos la vida religiosa femenina Marco Marzano, profesor de Sociología en la Universidad de Bérgamo y analista de la realidad eclesial, en su último libro, titulado 'Ancelle' (Siervas), recién publicado en Italia por la editorial Rubbettino. Partiendo de una cuarentena de entrevistas, el libro desvela el ambiente de opresión y abusos en que viven muchas monjas en Italia, donde la vida consagrada afronta una realidad extrapolable a otros muchos países, como España.\n– ¿Cómo llega a la conclusión de que muchas monjas acaban viviendo en una «prisión psíquica»?\n– Entiendo que es una imagen fuerte, pero es el resultado de los testimonios que he recogido investigando sobre la vida consagrada femenina. Es una prisión psíquica, aunque muchas monjas al principio no se percatan de ello. No está hecha de muros, sino de vínculos interiores y de impedimentos para salir, como se dan cuenta con el paso del tiempo. Las novicias eligen esa vida por la voluntad de hacer el bien y el impulso por consagrarse a Dios y a la Iglesia, pero luego se revelan los aspectos más odiosos y opresivos de la vida consagrada.\n– ¿No se trata solo de situaciones aisladas o de casos extremos?\n– No son solo extremos, pues los casos pueden verificarse en todas las instituciones. Algunas características propias de este mundo pueden transformar los institutos religiosos en auténticas prisiones. No es algo que suceda siempre, porque a veces las superioras son personas iluminadas y se dan situaciones felices. Pero las reglas que gobiernan ese mundo conducen hacia la prisión psíquica. Naturalmente hay que ser cautos cuando se generaliza, pero son tantas las historias recogidas en el libro y provenientes de congregaciones tan diversas que acaba emergiendo un cuadro general terrible. Es un mundo que no consigue cambiar y que parece condenado a producir regularmente abusos y violencia.\n– ¿Dónde está la raíz del problema, en el concepto que se tiene de la mujer?\n– En la Iglesia prevalece la idea de que la vocación de la mujer debe ser obedecer disciplinadamente a una autoridad que la pone en un papel marginal y de servicio. Las decisiones importantes le corresponde tomarlas a los hombres, mientras que las mujeres tienen un papel secundario. Si no se sale de esa idea de fondo, es imposible que pueda surgir una reforma. En el libro se cuentan muchos episodios de abusos de mujeres contra otras mujeres, también de tipo sexual, que resultan coherentes con el papel de las madres superioras severas propio del régimen patriarcal. El propio sistema no pone límites al poder y legitima la sumisión.\n– En el libro pone ejemplos de religiosas que piensan que por medio de la humillación pueden llegar al cielo…\n– Sí, se plantea como una vía para la salvación. Eso lleva incluso a algunas monjas a optar por rezar en lugar de acudir al médico cuando están enfermas. Hay también una lectura exasperada y enferma de la vocación a la pobreza como forma de renuncia. Con los sacerdotes o seminaristas no ocurre lo mismo.\n«Las solteronas» de Francisco\n– La cifra de monjas en todo el mundo ha caído más de un 20% en los últimos 20 años, al pasar de 760.000 a 589.000, según los datos del Anuario Estadístico de la Iglesia. ¿Qué lectura hace de ese retroceso?\n– En Occidente la caída es fisiológica e inevitable debido a que, durante el último medio siglo, la condición de las mujeres ha cambiado de manera profunda, mientras que la Iglesia ha permanecido inmóvil. La vida religiosa ya no se ve como una opción atractiva para muchas mujeres, por lo que las congregaciones tratan de resolver el problema con la inmigración, recurriendo a novicias que vienen sobre todo de África y Asia. Muchas de estas jóvenes acaban siendo utilizadas como mano de obra para asistir a las hermanas ancianas y se quejan de que tienen tanto trabajo que les queda poco tiempo para la oración y la vida espiritual.\n– ¿Ha mejorado algo la situación de las monjas con los últimos Papas?\n– Francisco fue un reformador fallido. Incluso calificó a las monjas de «solteronas» y les pidió que no chismorrearan. Organizó dos comisiones para estudiar el diaconado femenino, pero no produjeron nada. Con León XIV hasta ahora tampoco hemos visto acciones significativas. La vida consagrada femenina parece para muchos irreformable, porque parte de una concepción que deja muy poco espacio para la mujer dentro de la Iglesia, con una vocación hacia la sumisión y una forma de ejercer la autoridad sin apenas controles.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Jesús Vázquez, Sílvia Abril y Manu Carrasco: «Vamos a estar como tres niños pequeños dando saltos en el balcón»",
+   "enlace": "https://www.canarias7.es/revista-c7/tv/jesus-vazquez-silvia-abril-manu-carrasco-vamos-20261230000342-ntrc.html",
+   "publicada": "2026-12-29T22:05+00:00",
+   "vista": "2026-12-29T23:32+00:00",
+   "resumen": "El presentador, la actriz y el cantante despedirán 2026 desde TVE en el año del 70 aniversario de la cadena, una retransmisión que afrontan con ilusión y complicidad",
+   "texto": "Jesús Vázquez, Sílvia Abril y Manu Carrasco: «Vamos a estar como tres niños pequeños dando saltos en el balcón»\nEl presentador, la actriz y el cantante despedirán 2026 desde TVE en el año del 70 aniversario de la cadena, una retransmisión que afrontan con ilusión y complicidad\nLas uvas tienen una larga historia antes de convertirse en una de las citas más reconocibles de la televisión y RTVE lleva acompañando esa tradición ... desde hace décadas. TVE comenzó sus emisiones en 1956, aunque no retransmitió las doce campanadas hasta 1962: hasta entonces, el cambio de año se seguía por la radio. Anne Igartiburu, con 17 ediciones en La 1, y Ramón García, con 15 retransmisiones en TVE, figuran entre los rostros más identificados con la cita.\nEn la última Nochevieja, la que despidió 2025 y dio paso a 2026, Chenoa y Estopa consolidaron el regreso de la cadena pública al liderazgo de las uvas, con un 36,3% de cuota y 5,8 millones de espectadores, frente al 24,1% de Antena 3 con Cristina Pedroche, que había encadenado tres victorias consecutivas entre 2021 y 2023 junto a Alberto Chicote, antes de que Broncano y Lalachus devolvieran el liderazgo a TVE en 2024.\n«Estoy como un niño pequeño. Mucha gente, muchos compañeros, me preguntan: «¿Estás nervioso?» Pues te lo juro que lo estoy viviendo con tanta ilusión que no siento el peso abrumador de que va a haber millones de personas»\nJesús Vázquez\nAhora el testigo pasa a Jesús Vázquez, Sílvia Abril y Manu Carrasco. Los tres se encargarán de recibir el año 2027 en una noche que, además, coincide con el 70 aniversario de Televisión Española. La celebración se extenderá también a Canarias, donde Kira Miró y Toni Acosta presentarán las campanadas desde la plaza de Santa Ana de Las Palmas de Gran Canaria, frente al reloj de la catedral.\nPara Vázquez, la noticia todavía tiene algo de irreal. «Después de 61 años viendo religiosamente las Campanadas de Televisión Española, que son las que he visto desde niño pequeño, ahora estos días estaba en mi casa y he pensado: «¿Pero quién te iba a decir a ti?». Ni en mis sueños más locos pensé que yo iba a ser presentador de las Campanadas», reconoce.\nAbril comparte esa alegría por formar parte de una noche especial para la cadena después de que los problemas de salud de Andreu Buenafuente le impidieran estrenarse el pasado año. «Tengo una gran felicidad porque es el 70 aniversario de Televisión Española y tener la oportunidad de celebrar este aniversario con estas personas maravillosas», explica. Manu Carrasco también se muestra entusiasmado: «Estamos muy contentos, muy felices y además yo creo que lo vamos a disfrutar mucho». El cantante consultó en casa la decisión de presentar las Campanada. «Yo le pregunté a mi hija: «¿Qué te parece?». «Sí, sí, hazlo, papi, hazlo»», cuenta.\nLa complicidad entre los tres será uno de los ingredientes de la retransmisión. Vázquez ya ha encontrado una explicación para el buen ambiente que espera: «Los tres somos buenas personas. Y cuando se juntan buenas personas hay química buena». Abril completa la idea con una reflexión sobre el trabajo en equipo: «Y nada puede ir mal. Porque si algo falla, el otro está para apoyar».\n«Nada puede ir mal. Porque si algo falla, el otro está para apoyar»\nSílvia Abril\nEl presentador también destaca la experiencia de sus compañeros y descarta tener que ejercer de maestro de ceremonias en el sentido más estricto. «Ellos tienen mucha mili y los dos, cada uno en lo suyo, saben mucho. Además, saben mucho de tele los dos. O sea que no les tengo que dar ningún consejo». Carrasco, por su parte, bromea con la concentración de Vázquez: «Jesús ha dicho antes que él iba muy concentrado y ahí he respirado yo».\nEl reparto de papeles parece estar bastante claro. Vázquez asegura que él asumirá la parte más formal de la retransmisión. Abril se reserva, según adelanta el propio Jesús, el cometido de «gamberrear», mientras que Carrasco pondrá previsiblemente la nota musical. Jesús Vázquez augura una gran noche: «Vamos a estar como tres niños pequeños dando saltos en el balcón».\nVázquez no piensa dejarse condicionar por los rituales de Nochevieja. «No, no soy nada supersticioso. Tengo un dicho: para mí las supersticiones son como esposas que te atan a cosas absurdas». En el caso de Sílvia Abril, las tradiciones familiares tienen un componente propio. La actriz explica que en su casa mantienen algunas costumbres catalanas, entre ellas la del Tió de Nadal, un tronco al que los niños golpean para que, según la tradición, «cague regalos». También menciona el árbol de Navidad y la costumbre de comer mandarina.\nUn año de cambios para Jesús Vázquez\nLa cita llega en un momento especialmente positivo para Vázquez. El presentador hace un balance muy favorable de su primer año en Televisión Española, donde ha participado en proyectos como el Benidorm Fest, 'La casa de la música' y 'El túnel', además de otros eventos y galas. «En este año que llevo puedo hacer el primer balance y ha sido todo, la verdad, todo precioso», afirma.\nTambién ha experimentado un cambio importante en su vida personal. «Justo ahora mismo hace un año tomé la decisión de dejar de beber alcohol, que creo que ha sido la mejor decisión que he tomado en mi vida», cuenta. Asegura que desde entonces vive con más energía, hace más deporte y disfruta de su trabajo con mayor intensidad. «Me levanto con energía, con ganas, con alegría, sin resacas. Hago más deporte, disfruto más del trabajo porque estoy con los cinco sentidos en todo lo que hago».\nEl cambio de hábitos ha ido acompañado de una nueva etapa profesional. Vázquez reconoce que antes no se sentía cómodo ni bien tratado en su anterior destino televisivo, mientras que ahora considera que el cambio de cadena ha sido decisivo. «El cambio de cadena y el cambio de hábitos ha sido una fórmula perfecta», resume.\nAprovecha además para pedir que se respete a quienes deciden no beber. «Cuando alguien te diga «no bebo alcohol», no empieces a hacerle un análisis psicológico. ¿Y por qué no bebes? ¿Y desde cuándo? ¿Y a ti qué coño te importa? Déjame en paz», reclama. Su pareja, Roberto, también ha dejado de beber: «Hemos dejado de beber juntos». Para brindar en Nochevieja no necesita nada especial. «Brindaré con cualquier cosa, con agua mismo».\nUn deseo compartido: recuperar la convivencia\nMás allá de la celebración televisiva, Vázquez quiere que 2027 sea un año de mayor tranquilidad. «Recuperemos un poquito todos la calma, la paz, la cordura. Creo que hemos vivido una época un poco demasiado loca, que se ha ido todo un poco de madre. Por favor, recuperemos la convivencia. Hay muchas más cosas que nos unen que las que nos separan».\nTambién Abril mira al futuro de la televisión pública y formula un deseo sencillo: «Pido otro buen año para Televisión Española». Carrasco, por su parte, pide salud y en Nochevieja completará su doblete navideño tras protagonizar el especial musical 'Pueblo salvaje', que marcó un 9,2% de share en la noche del pasado sábado.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "El alegato de Danny Boyle contra la desinformación",
+   "enlace": "https://www.canarias7.es/pantallas/cine/alegato-danny-boyle-desinformacion-20261230000247-ntrc.html",
+   "publicada": "2026-12-29T22:04+00:00",
+   "vista": "2026-12-29T23:32+00:00",
+   "resumen": "Estrena 'Ink. El escándalo es noticia', un largometraje, ambientado a finales de los 60, que reconstruye con nervio la reformulación del 'The Sun' para convertirlo en un tabloide sensacionalista",
+   "texto": "El alegato de Danny Boyle contra la desinformación\nEstrena 'Ink. El escándalo es noticia', un largometraje, ambientado a finales de los 60, que reconstruye con nervio la reformulación del 'The Sun' para convertirlo en un tabloide sensacionalista\nMadrid\nA finales de los sesenta, el australiano Rupert Murdoch desembarcó en el mercado editorial de Reino Unido. Había comprado 'News of the World', un dominical ... especializado en crímenes, escándalos sexuales y sucesos morbosos, que acabaría siendo su puerta de entrada a Fleet Street, la céntrica calle londinense que durante siglos fue el corazón de la prensa británica. Pero Murdoch quería más, sobre todo porque que aquel periódico fuera semanal suponía tener la imprenta parada el resto de la semana.\nY se hizo con otra cabecera de poco fuste: 'The Sun'. Para dirigirla fichó a Larry Lamb, un periodista que en aquel momento era editor de la edición norte del 'Daily Mail', pero que había desarrollado buena parte de su carrera en el 'Daily Mirror', el periódico más leído del mundo y al que Murdoch quería vencer a toda costa. 'Ink. El escándalo es noticia', la nueva película de Danny Boyle, reconstruye con el nervio que caracteriza al director de 'Trainspotting' o '28 años después' la reformulación de 'The Sun' hasta convertirlo en el tabloide sensacionalista que cambió radicalmente el periodismo moderno. Bajo el lema de contar historias, en lugar de noticias, el diario priorizó el impacto emocional, el humor, el morbo y la controversia por encima del análisis reposado. Hasta tal punto que el periódico, que se suponía familiar, acabaría mostrando todos los días, en su página 3, a una joven en topless.\nBasada en la obra de teatro homónima, escrita por James Graham, responsable también del guion, la película arranca precisamente la noche en la que Murdoch (Guy Pierce) cita a Lamb (Jack O'Connell) en restaurante de Fleet Street y este aprovecha las 5 W del periodismo –¿Qué?, ¿quién?, ¿cuándo?, ¿dónde? y ¿por qué?– para descubrir las intenciones del magnate.\nEl idilio de Boyle con esta historia comenzó al ver la pieza original. «Es muy entretenida y estaba dominada por una interpretación monumental de Murdoch, presentado como una figura grandilocuente», explica Boyle desde un céntrico hotel de Madrid en el que hace unas semanas presentó este largometraje que llegará a las salas de cine con el cambio de año. Pero cuando Graham le envió el libreto se dio cuenta de algo que en realidad ya intuía. «Murdoch no es una figura tan importante en esta historia. Larry Lamb, el director del periódico, es la verdadera historia pues el periódico es su invención», apunta.\nCon un montaje trepidante y mucho ritmo, la película aborda cómo se fueron seleccionando los periodistas que finalmente pondrían en marcha la cabecera, el cambio a tabloide o la lluvia de ideas con la que se establecieron los temas y secciones del diario, mientras captura la fascinación por la imprenta. Inicialmente espoleado por su propio jefe, la ambición desmedida de Lamb acabaría haciéndole perder el norte para conseguir superar a la cabecera rival. Solo Joyce Davies, una de las plumillas que contrató, a la que da vida Claire Foy, sería capaz de ver la línea roja que jamás deberían haber cruzado.\n«Nos encontramos en un mundo en el que no sabemos en quién confiar, en el que ya no hay verdad, nadie se cree nada y todo son noticias falsas o desinformación»\nLa cinta también le ha permitido a Boyle indagar en la personalidad de Murdoch. «Siempre fue un empresario implacable –describe Boyle–, pero era un hombre más discreto que tenía ciertas reservas sobre lo que estaban publicando y sobre cómo estaba surgiendo ese nuevo lenguaje sensacionalista». Considera Boyle que como propietario, podía haber puesto fin al negocio, «pero no lo hizo porque las cifras de difusión eran tan extraordinarias que dejó de lado todas sus preocupaciones morales. Y eso te dice algo de sus orígenes que merece la pena contar», explica.\n'Clickbait' en 1969\nPero lo que más llamaba la atención al cineasta de esta historia es la forma en la que conversa con el presente. «La filosofía y el lenguaje que estaba creando el periódico es algo que acabaría dominando nuestras vidas de muchas más maneras que a través del diario», reflexiona. «Era una forma de abordar las noticias y la información basada en el 'clickbait', un término que no se acuñó hasta 2006, y que luego internet aceleró enormemente y puede que ahora se acelere todavía más con el crecimiento de la inteligencia artificial», añade. «Nos encontramos en un mundo en el que no sabemos en quién confiar, en el que ya no hay verdad, nadie se cree nada y todo son noticias falsas o desinformación. Así que me pareció que tenía algo urgente que decir sobre el momento en el que vivimos», razona.\nCabe preguntar a Boyle si cree que suprimir la sección de mundo o introducir el horóscopo, idiotizó de alguna manera a los lectores y hasta qué punto es nuestra responsabilidad. «¿Por qué la gente no debería tener horóscopos? ¿Eso la vuelve más tonta o simplemente le proporciona un momento de placer? En realidad, depende de la mezcla», responde el realizador. «Curiosamente, lo que hicieron fue conseguir que te concentraras en la sensación que producía una noticia. La leías y decías 'Ah, ¿sí?'. Esa es la reacción perfecta ante un tabloide. Pero lo que hacen es no prestar atención a la estructura de la noticia, al esqueleto o al andamiaje que la sostiene. Simplemente dicen: 'No, no te preocupes por eso, pasa a la siguiente sensación'. Porque, al final, como ocurrió con este periódico, empezaron a inventarse las cosas porque no necesitaban ese andamiaje. De hecho, la frase favorita del director que sustituyó a Lamb, Kelvin MacKenzie, era: 'Invéntatelo, y hazlo pronto'». A su juicio, el problema no es que los lectores no puedan disfrutar de estos placeres, sino que «si no hay nada más, dejas de tener puntos de referencia».",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Huevos a la cubana",
+   "enlace": "https://www.canarias7.es/opinion/rosa-palo-huevos-cubana-20261230000326-ntrc.html",
+   "publicada": "2026-12-29T22:03+00:00",
+   "vista": "2026-12-29T23:32+00:00",
+   "resumen": "Oigo nombrar a Cuba y me acuerdo de lo que siempre dice Bibiana Fernández: «Llevo más tiempo a régimen que los cubanos»",
+   "texto": "A la última\nHuevos a la cubana\nOigo nombrar a Cuba y me acuerdo de lo que siempre dice Bibiana Fernández: «Llevo más tiempo a régimen que los cubanos»\nTengo tal tendinitis en el codo que me cuesta horrores darle a la tecla. Es cosa de mi brazo derecho, que hace todo lo posible ... para impedir que escriba tonterías sobre Cuba y evitarme, así, el ridículo. También que me pueda lavar el pelo sin pegar un grito de dolor. Una cosa por otra. Lo cierto es que oigo nombrar al país y me acuerdo de lo que siempre dice Bibiana Fernández: «Llevo más tiempo a régimen que los cubanos». Por eso, celebra la Nochebuena con unos huevos fritos con patatas, porque no los pilla nunca. Tampoco los cubanos. La diferencia es que ellos pasan hambre involuntariamente.\nTambién sé que la revolución castrista culminó la Nochevieja de 1958. Por 'El Padrino II', claro. «Sé que fuiste tú, Fredo. Me destrozaste el corazón», le dice Michael al darle un beso, el de la muerte, a su hermano Fredo. Coppola narra en paralelo la caída del imperio de Batista y la ruptura de la familia Corleone. Dos fracturas al mismo tiempo, y a mí me interesa más la segunda. Qué le vamos a hacer, si mi relación es mucho más estrecha con la ficción que con la geopolítica. Así me va: Trump ataca Cuba y yo solo puedo escribir obviedades, como que EE UU se vuelve a creer con derecho a intervenir en un país soberano. Afortunadamente, doctores tiene la Iglesia y especialistas en internacional este periódico. La aportación la da el heredero, que se acuerda de su amigo Pablo. Sus abuelos y sus tíos siguen en la isla. De repente, la noticia tiene nombres y apellidos. «Estarán fatal», me dice. El brazo me duele igual, pero yo tengo ibuprofeno en el botiquín, huevos en la nevera y mi familia a mi lado. Otros, ninguna de las tres cosas. Solo hambre. Y, ahora, un futuro más incierto aún.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Libertad condicional",
+   "enlace": "https://www.canarias7.es/opinion/rosa-belmonte-libertad-condicional-20261230000305-ntrc.html",
+   "publicada": "2026-12-29T22:03+00:00",
+   "vista": "2026-12-29T23:32+00:00",
+   "resumen": "Ojalá cada uno pudiera decir lo que quiera. J. K. Rowling está en bocaza de todos por la serie de 'Harry Potter'",
+   "texto": "En diagonal\nLibertad condicional\nOjalá cada uno pudiera decir lo que quiera. J. K. Rowling está en bocaza de todos por la serie de 'Harry Potter'\nRosa Belmonte\nA los mindundis los cancelan. A los ricos, no. O les da igual. Ojalá cada uno pudiera decir lo que quiera. J. K. Rowling está ... en bocaza de todos por la serie de 'Harry Potter'. Tiene detractores convencidos de que no cree que los trans deban tener los mismos derechos. Su tuit fijado: «Si crees que la libertad de expresión es para ti, pero no para tus opositores políticos, eres iliberal. Si ninguna evidencia contraria podría cambiar tus creencias, eres un fundamentalista. Si crees que el Estado debería castigar a quienes tienen opiniones contrarias, eres un totalitario. Si crees que los opositores políticos deberían ser castigados con violencia o muerte, eres un terrorista». Obviedades. El odio a J.K. Rowling es bruto. Si quien la odiara fuera Putin, si fuera enemiga de Putin, hace tiempo que quizá estaría encarcelada y envenenada. Por suerte vivimos donde los trans tienen los mismos derechos que cualquiera. Vivimos en libertad condicional.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Contra votar contra",
+   "enlace": "https://www.canarias7.es/opinion/manuel-cruz-votar-20261230000227-ntrc.html",
+   "publicada": "2026-12-29T22:02+00:00",
+   "vista": "2026-12-29T23:32+00:00",
+   "resumen": "La abstención no es el único rostro de la desafección política de los ciudadanos",
+   "texto": "Contra votar contra\nLa abstención no es el único rostro de la desafección política de los ciudadanos\nTengo para mí que las fuerzas políticas de este país se equivocan de manera severa cuando interpretan que el indicador más claro e inequívoco de ... la desafección de los ciudadanos hacia la cosa pública viene representado por la abstención. La abstención constituye, sin duda, uno de los rostros de la desafección, el más destacado tal vez, pero en ningún caso el único. De esa equivocación en el análisis puede derivarse otra -nada menor, por cierto-, que sería la de interpretar la participación como -permítanme el palabro- reafección; esto es, como regreso a la confianza en sus representantes por parte de aquellos ciudadanos.\nEn realidad, la generalización del voto reactivo o de castigo es el más claro indicador de que el retorno a las urnas no tiene por qué equivaler a una restauración del vínculo de la representación política, tan dañado últimamente. Porque el ciudadano que vota así en modo alguno lo está haciendo porque se identifique con una opción concreta, sino tan solo con el objeto de debilitar o intentar derrotar aquella o aquellas otras que rechaza. El miedo o el odio, tan presentes en la pasada campaña electoral (por no decir en toda la legislatura), apenas informan, como mucho por defecto, de la posición política asumida por quienes toman su decisión utilizando tales sentimientos como criterio.\nObviamente, tan débil anclaje en una determinada propuesta política (la que más dañe a la que el votante aborrece) no viene exento de consecuencias. Una de ellas quizá sea la fragilidad de cualquier configuración política particular que pueda surgir de unas elecciones, habida cuenta de que una parte significativa de los votos obtenido por cualquier formación habrían sido, de acuerdo con lo dicho, votos únicamente funcionales (prestados, suele ser la expresión), que con facilidad podrían viajar en otra dirección si en el futuro el castigo cambiara de signo.\nPor supuesto que es del todo legítimo que los ciudadanos, ante esa trascendental rendición de cuentas a la que se someten los gobernantes en unas elecciones, respondan con un voto de castigo. Pero importa advertir que una respuesta de este tipo, si no quiere quedarse en un puro exabrupto o en una mera descarga emocional, precisa tener detrás alguna idea, por somera que sea, de lo que se desea para el futuro del conjunto de la sociedad, especificación imposible si no se dispone de un dibujo de aquello a lo que se aspira; es decir, si no queda claro desde qué lugar se castiga.\nNo basta con el miedo o el odio. En definitiva, eso que falta es precisamente lo que ahora más necesitamos, me atrevería a decir que con carácter de urgencia. Porque la extensión de la ignorancia respecto de a favor de qué se está (en sentido mínimamente fuerte) se encuentra, sin duda, en el origen de buena parte de nuestros males.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "La crecida de un río causa la caída de un puente en la Carretera Panamericana y deja incomunicado al norte de Perú",
+   "enlace": "https://www.laprovincia.es/mundo/2026/12/30/crecida-rio-causa-caida-puente-137923461.html",
+   "publicada": "2026-12-29T23:31+00:00",
+   "vista": "2026-12-29T23:32+00:00",
+   "resumen": "Uno de los principales puentes de la costa norte de Perú colapsó por un aluvión causado por las intensas lluvias que provoca el fenómeno climático de El Niño y dejó incomunicado parte del norte del país, con el tránsito tanto de personas como de mercancías interrumpido.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "España presenta formalmente su candidatura para albergar la Gigafactoría de IA",
+   "enlace": "https://www.laprovincia.es/economia/2026/12/30/espana-presenta-formalmente-candidatura-albergar-137923413.html",
+   "publicada": "2026-12-29T23:15+00:00",
+   "vista": "2026-12-29T23:32+00:00",
+   "resumen": "España ya ha presentado formalmente su candidatura para albergar la gigafactoría europea de inteligencia artificial, un día antes de que expirase el plazo para hacerlo, el 30 de diciembre, según han informado a EFE fuentes conocedoras del proceso.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Gas verde: la energía renovable que se puede almacenar cuando no hay sol ni viento",
+   "enlace": "https://www.laprovincia.es/ideas/PlanetaAGRO/gas-verde-almacenar-cuando-no-hay-sol-ni-viento.html",
+   "publicada": "2026-12-29T22:59+00:00",
+   "vista": "2026-12-29T23:32+00:00",
+   "resumen": "Uno de los grandes desafíos con el incremento de la contribución de las renovables intermitentes, como el sol y el viento, en el sistema eléctrico es la necesidad de mantener un equilibrio constante entre la energía que se genera y la que se consume. Aunque existen tecnologías que permiten almacenar electricidad, su capacidad sigue siendo limitada y costosa, lo que exige una gestión continua para garantizar la estabilidad del suministro. Frente a este reto, el gas verde, como el biometano, aporta flexibilidad al sistema energético.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Cae en Barcelona el supuesto autor del ciberataque contra la DGT",
+   "enlace": "https://www.laprovincia.es/sociedad/2026/12/29/cae-barcelona-supuesto-autor-ciberataque-dgt-137923064.html",
+   "publicada": "2026-12-29T22:30+00:00",
+   "vista": "2026-12-29T23:32+00:00",
+   "resumen": "Con información del Centro Criptológico Nacional (CCN, la división de ciberseguridad del Centro Nacional de Inteligencia), agentes de la Guardia Civil han detenido en la mañana de este martes en Barcelona a quien puede ser el autor de los ciberataques contra los servidores de la Dirección General de Tráfico (DGT) que esa entidad ha sufrido este mes de diciembre. Se trata de un hombre de nacionalidad china, que reside en la capital catalana.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "La crecida de un río causa la caída de un puente en la Carretera Panamericana y deja incomunicado al norte de Perú",
+   "enlace": "https://www.eldia.es/internacional/2026/12/30/crecida-rio-causa-caida-puente-137923462.html",
+   "publicada": "2026-12-29T23:31+00:00",
+   "vista": "2026-12-29T23:32+00:00",
+   "resumen": "Uno de los principales puentes de la costa norte de Perú colapsó por un aluvión causado por las intensas lluvias que provoca el fenómeno climático de El Niño y dejó incomunicado parte del norte del país, con el tránsito tanto de personas como de mercancías interrumpido.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "España presenta formalmente su candidatura para albergar la Gigafactoría de IA",
+   "enlace": "https://www.eldia.es/economia/2026/12/30/espana-presenta-formalmente-candidatura-albergar-137923384.html",
+   "publicada": "2026-12-29T23:15+00:00",
+   "vista": "2026-12-29T23:32+00:00",
+   "resumen": "España ya ha presentado formalmente su candidatura para albergar la gigafactoría europea de inteligencia artificial, un día antes de que expirase el plazo para hacerlo, el 30 de diciembre, según han informado a EFE fuentes conocedoras del proceso.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Sandro, jugador de la UD Las Palmas, sobre una posible invasión blanquiazul en el derbi: «Nos importa muy poco»",
+   "enlace": "https://www.eldia.es/deportes/cd-tenerife/2026/12/30/sandro-jugador-ud-palmas-posible-137923187.html",
+   "publicada": "2026-12-29T23:09+00:00",
+   "vista": "2026-12-29T23:32+00:00",
+   "resumen": "Paso a la sapiencia. Pese a no haber disputado todavía ningún derbi canario de forma oficial en su carrera, Sandro Ramírez es una de las voces de mayor sabiduría dentro del vestuario de una UD Las Palmas que recibe este domingo (17.30 horas, Televisión Canaria) al CD Tenerife en un nuevo capítulo de una rivalidad regional eterna. Y, aunque existe una fractura real de la grada con la entidad, el delantero aseguraba que la afición dejará de lado sus «diferencias» para arropar al equipo, añadiendo que a la plantilla amarilla le importa «muy poco» una posible invasión blanquiazul en Siete Palmas.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Jaka Lakovic tras la derrota de La Laguna Tenerife en Venecia: \"El factor determinante han sido nuestras 18 pérdidas\"",
+   "enlace": "https://www.eldia.es/deportes/cb-canarias/2026/12/30/jaka-lakovic-perdidas-137923107.html",
+   "publicada": "2026-12-29T23:05+00:00",
+   "vista": "2026-12-29T23:32+00:00",
+   "resumen": "Un lunar que vuelve a disgustar a Jaka Lakovic. En la victoria del domingo contra el Bilbao Basket el técnico de La Laguna Tenerife ya puso el acento en las 17 pérdidas sufridas por los suyos. Ayer, en Venecia, este agujero fue todavía más grande, con el añadido de que su rival pudo correr y hacer muchos puntos a la contra. Y ahí, según el técnico esloveno, ha estado la clave de que el cuadro canarista haya caído frente al Reyer (83-79).",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Un investigado en Tenerife se hacía pasar por militar para estafar a bancos",
+   "enlace": "https://www.eldia.es/sucesos/sucesos-en-canarias/2026/12/30/investigado-tenerife-pasar-militar-estafar-137923313.html",
+   "publicada": "2026-12-29T23:00+00:00",
+   "vista": "2026-12-29T23:32+00:00",
+   "resumen": "La Guardia Civil investiga a una persona en Santa Cruz de Tenerife por su posible vinculación con una trama que logró apoderarse de 66.549 euros mediante préstamos solicitados con nóminas y documentos oficiales falsificados. Las pesquisas contra una organización dedicada a cometer estafas bancarias mediante la suplantación de militares ha llevado a los agentes del instituto armado hasta la provincia tinerfeña donde se analiza la información incautada para relacionar al investigado con la actividad delictiva: el sospechoso habría conseguido engañar a una entidad financiera para obtener decenas ",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Gas verde: la energía renovable que se puede almacenar cuando no hay sol ni viento",
+   "enlace": "https://www.eldia.es/ideas/PlanetaAGRO/gas-verde-almacenar-cuando-no-hay-sol-ni-viento.html",
+   "publicada": "2026-12-29T22:59+00:00",
+   "vista": "2026-12-29T23:32+00:00",
+   "resumen": "Uno de los grandes desafíos con el incremento de la contribución de las renovables intermitentes, como el sol y el viento, en el sistema eléctrico es la necesidad de mantener un equilibrio constante entre la energía que se genera y la que se consume. Aunque existen tecnologías que permiten almacenar electricidad, su capacidad sigue siendo limitada y costosa, lo que exige una gestión continua para garantizar la estabilidad del suministro. Frente a este reto, el gas verde, como el biometano, aporta flexibilidad al sistema energético.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Cae en Barcelona el supuesto autor del ciberataque contra la DGT",
+   "enlace": "https://www.eldia.es/sociedad/2026/12/29/cae-barcelona-supuesto-autor-ciberataque-dgt-137923078.html",
+   "publicada": "2026-12-29T22:30+00:00",
+   "vista": "2026-12-29T23:32+00:00",
+   "resumen": "Con información del Centro Criptológico Nacional (CCN, la división de ciberseguridad del Centro Nacional de Inteligencia), agentes de la Guardia Civil han detenido en la mañana de este martes en Barcelona a quien puede ser el autor de los ciberataques contra los servidores de la Dirección General de Tráfico (DGT) que esa entidad ha sufrido este mes de diciembre. Se trata de un hombre de nacionalidad china, que reside en la capital catalana.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Shengelia y Xavi Pascual le dan un repaso al Real Madrid",
+   "enlace": "https://www.eldia.es/deportes/2026/12/29/shengelia-xavi-pascual-le-dan-137922907.html",
+   "publicada": "2026-12-29T22:11+00:00",
+   "vista": "2026-12-29T23:32+00:00",
+   "resumen": "Xavi Pascual volvió a ganarle la partida al Real Madrid. Y esta vez fue con un auténtico ejercicio de superioridad. El Dubái asaltó la pista de los blancos (88-102) con un estratosférico Toko Shengelia (19 puntos) y una exhibición colectiva que dejó sin respuesta a los de Pedro Martínez. Andrés Feliz (20 puntos) y Sergio Llull (18) fueron las únicas notas positivas de una noche para olvidar del conjunto madridista, en la que Walter Tavares se convirtió en el jugador extranjero con más partidos en la historia del club (711).",
    "texto": null,
    "texto_estado": "no_pedido (solo titulares)"
   }
