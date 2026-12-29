@@ -6954,6 +6954,317 @@
     }
    },
    "noticias_nuevas": 89
+  },
+  {
+   "hora": "2026-12-29T22:29+00:00",
+   "por_fuente": {
+    "RTP": 0,
+    "Diario de Avisos": 0,
+    "BBC": 1,
+    "Al Jazeera": 3,
+    "DW": 0,
+    "NPR": 2,
+    "Euronews": 0,
+    "France 24": 2,
+    "EUobserver": 0,
+    "RTVE": 0,
+    "elDiario.es": 0,
+    "20minutos": 3,
+    "El Confidencial": 0,
+    "The Objective": 1,
+    "SIC Notícias": 2,
+    "CNN Portugal": 0,
+    "Notícias ao Minuto": 12,
+    "Renascença": 4,
+    "Canarias Ahora": 1,
+    "RTVC": 0,
+    "Canarias7": 4,
+    "La Provincia": 7,
+    "El Día": 3,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "RTP",
+     "error": "ValueError: no se encontraron noticias en la portada"
+    },
+    {
+     "fuente": "Diario de Avisos",
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='diariodeavisos.elespanol.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='diariodeavisos.elespanol.com', port=443)"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "Politico Europe",
+     "url": "https://www.politico.eu/",
+     "motivo": "bloquea a GitHub (403) desde el 23-dic-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "Europa Press",
+     "url": "https://www.europapress.es/",
+     "motivo": "bloquea a GitHub (403) desde el 18-dic-2026"
+    },
+    {
+     "fuente": "Diário de Notícias",
+     "url": "https://www.dn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 28,
+     "repetidas": 27,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T22:06+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 22,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T21:44+00:00"
+    },
+    "DW": {
+     "leidas": 123,
+     "repetidas": 24,
+     "antiguas": 99,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T21:22+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 8,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T22:08+00:00"
+    },
+    "Euronews": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T21:25+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 22,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T21:44+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 2,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T19:01+00:00"
+    },
+    "RTVE": {
+     "leidas": 50,
+     "repetidas": 29,
+     "antiguas": 18,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 97,
+     "repetidas": 84,
+     "antiguas": 9,
+     "descartadas": 4,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T21:01+00:00"
+    },
+    "20minutos": {
+     "leidas": 196,
+     "repetidas": 171,
+     "antiguas": 19,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T21:53+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 15,
+     "repetidas": 11,
+     "antiguas": 4,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T19:27+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 19,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T21:50+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 8,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T21:44+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T21:00+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 688,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T22:25+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 21,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 86,
+     "repetidas": 50,
+     "antiguas": 35,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T22:00+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 40,
+     "antiguas": 10,
+     "descartadas": 0,
+     "no_noticias": 10,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 96,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T21:15+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 13,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T22:21+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 17,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T22:17+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 60,
+     "repetidas": 21,
+     "antiguas": 39,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 55,
+     "repetidas": 25,
+     "antiguas": 29,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 1,
+     "antiguas": 19,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T11:07+00:00"
+    }
+   },
+   "noticias_nuevas": 45
   }
  ],
  "noticias": [
@@ -31338,6 +31649,546 @@
    "publicada": "2026-12-29T20:32+00:00",
    "vista": "2026-12-29T21:30+00:00",
    "resumen": "La combinación ganadora en el sorteo de Euromillones del martes 29 de diciembre de 2026 corresponde a la formada por los siguientes números: 13, 26, 35, 36 y 37, y las estrellas 6 y 10.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Cubans tell of anxiety and fears over what could follow US strikes",
+   "enlace": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-29T21:34+00:00",
+   "vista": "2026-12-29T22:29+00:00",
+   "resumen": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+   "texto": "Cubans tell of anxiety and fears over what could follow US strikes\n- Published\nWithin two hours of the air strike at a warehouse in the Port of Havana, state security agents knocked at Manuel Cuesta Morúa's door in Alamar, outside the Cuban capital.\nThe prominent Cuban dissident leads the Caribbean nation's Council for Democratic Transition, which said it had no knowledge of his whereabouts or well-being and considered him missing.\nCuesta Morúa's case comes amid much jumpiness and unease in Havana. Residents say there is an increased and more visible security presence in the capital with soldiers and police deployed on the streets.\nAmong those feeling unsettled is Linet Martinez. She owns a gym in Casablanca, just 200m (656ft) from where the air strike took place. In fact, the impact of the strikes was caught on her security cameras.\n\"I have this terrible sense of anxiety. I feel super anxious,\" she told the BBC's Newshour.\nAfter two sleepless nights, she says the US strike left a marked effect on her eight-year-old daughter: \"She kept on repeating a phrase, which I'm never going to forget. She kept repeating: 'I don't want to die so young'.\"\n\"I don't know what will happen next,\" Linet adds.\nAcross the island, Cubans share her nervousness about the coming days.\nPart of the Cuban government's immediate response was to break off diplomatic ties with the United States.\nIn a fiery speech outside the US embassy in Havana, President Miguel Díaz-Canel said it would be \"intolerable\" to maintain relations after the attack.\nHe accused the Trump administration of fabricating \"a pretext based on lies\" for the military operation and peddling a \"ridiculous and pathetic\" claim that Cuba represented a genuine threat to US national security.\nCuba refused to capitulate to Washington's demands, he said, a principle he insisted the island's leaders were prepared to fight and die for.\nDavid Antonio Smith was born the same year as the Cuban Revolution came to power.\nAn unemployed bricklayer and decorator, he's lived through every single moment of this nearly seven-decade-long socialist experiment in the Caribbean and believes he may be witnessing its demise.\nHe certainly isn't prepared to die for the revolution that has defined his lifetime.\n\"I would not defend the revolution, even if the Americans invade,\" says David with frankness.\n\"Maybe I'm too old. But I'd only want to protect my community, my family, to keep my people safe.\"\nExhausted with the current system, he wants a repeat of the changes seen in Venezuela in January when Nicolás Maduro was removed from power by force.\n\"The leadership should go. They've left a mess here. I have hope and faith that a complete change is coming,\" says David.\nAt an emergency session of the UN Security Council, the expected positions were taken over the attack. Old allies, Russia and China, spoke out in defence of Cuba and strongly condemned the military action by the Americans.\n\"The international community cannot help but ask who is undermining the international and regional peace and security? Who is flagrantly violating the sovereignty of other countries?\" asked the Chinese ambassador to the UN, Fu Cong. \"The answer is self-evident,\" he added.\nStill, despite the words of support from their Cold War backers, many analysts believe that neither Beijing nor Moscow are prepared to put anything on the line for Cuba anymore.\nFor the US, Ambassador Mike Waltz insisted that the American air strikes had prevented an offensive drone and missile threat from being assembled just 90 miles (145km) off the Florida coast, something the Cuban ambassador robustly denied.\nSome Cubans still trust their leadership to handle this delicate situation the right way.\nWith further escalation still possible and a path to a negotiated solution narrowing after diplomatic ties were cut, there's hope that a back channel to Secretary of State Marco Rubio remains open so that further conflict can be avoided.\n\"What happens now depends on the revolution, on our leaders and their next steps,\" says Efrain Valdés, a delivery driver in his twenties. A neighbour of David Antonio Smith, the young man has more confidence in the Cuban leadership than his older friend.\nBut both men agree that the situation could deteriorate further before it improves, a scenario which worries everyone on their block.\n\"I don't mind admitting I'm a bit scared. We saw one person got injured [in the air strike] but things could have gone much worse,\" says Efrain.\n\"The whole thing was absurd. They didn't need to attack - they had already done more than enough against Cuba this year.\"\nAdditional reporting: Alberto Lahens",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
+   "enlace": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
+   "publicada": "2026-12-29T21:44+00:00",
+   "vista": "2026-12-29T22:29+00:00",
+   "resumen": "After US strikes on Havana, a doctrine that treats every citizen as a defender is back at the centre of Cuban policy.",
+   "texto": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?\nAfter US strikes on Havana, a doctrine that treats every citizen as a defender is back at the centre of Cuban policy.\nFour days before the United States bombed a military shipyard in Havana, Cuban President Miguel Diaz-Canel visited a neighbourhood defence zone in the capital and urged officials to intensify preparations for a possible attack.\nSpeaking in the Vedado district on December 24, he said the country had reached high levels of defence readiness this year, in line with a decades-old military doctrine known as the War of the Whole People, or Guerra de Todo el Pueblo in Spanish.\nBy the time US warplanes struck Havana on Monday, Cuba had already activated parts of its wartime administrative apparatus, extending from the country’s political leadership down to individual neighbourhoods.\nReading a government declaration following the strikes, Cuba’s foreign minister, Bruno Rodriguez Parrilla, called on civilians to “remain mobilised and vigilant, ready to prevent or repel any provocation or unrest”.\nMeanwhile, US President Donald Trump warned that Washington was “not finished”, adding that “phase one is not the end”, raising the prospect of further military action against the Caribbean island.\nAs Havana deliberates whether and how the country will respond militarily, fully activating the War of the Whole People doctrine would ripple through Cuban society.\nHere’s what we know.\nWhat is the ‘War of the Whole People’?\nIt is Cuba’s official military doctrine, built on the idea that defending the island is the responsibility of every citizen, extending beyond the ranks of the armed forces. Article 217 of the 2019 constitution says the country’s defence strategy “is based on the War of All the People”.\nRegular troops, reservists, militias, neighbourhood councils and civil defence authorities each have a role. The aim, Canadian military historian Hal Klepak writes, is to make an attack so costly that any gains from taking Cuba “pale by comparison”.\nUnder the doctrine, there is no single front line. The armed forces said on Sunday that resistance would be organised wherever the enemy is, leaving invading forces without a secure rear.\nThe same network of defence councils also forms the backbone of Cuba’s response to natural disasters.\nSpeaking at a panel on disaster preparedness in October, Cuban civil defence official Daicelys Savon Castro described a system extending from the National Defence Council through provincial and municipal defence councils and “down to the communities, which are known as defence zones”.\n“We have a culture of conducting drills, of education in risk prevention from an early age,” she said, describing how local leaders and trained brigades are organised to respond to disasters. Savon Castro was largely speaking to humanitarian disasters.\n“We have protocols that are known at every level and that are rehearsed.”\nHas Cuba activated its wartime structures?\nCuba has activated parts of its wartime administrative apparatus, although officials have yet to announce a formal state of war or general mobilisation.\nOn November 13, Diaz-Canel said threats from Washington had forced Cuba to activate wartime structures during peacetime. About a month later, he repeated this at a Communist Party meeting and told youth groups to prepare young Cubans to fight.\nOn December 24, he said forces would stay on alert through the holidays. Three days later, the armed forces publicly restated the doctrine.\nAfter the US strikes on Monday, Diaz-Canel said the armed forces were fully combat-ready and that provincial, municipal and zone defence councils remained activated.\nHowever, the government also instructed Cubans to keep going to work, indicating the island had not yet fully transitioned to a wartime footing.\nHavana says it wants to avoid escalation but will respond to further aggression with force.\nBefore the strikes, Cuba also held a national military exercise, Moncada 2026, on November 4 and 5, and reviewed plans to move civilians away from likely military targets.\nWhen and why did Cuba adopt the doctrine?\nIts origins lie in 1980, when Cuba created the Territorial Troops Militia, a force of civilian volunteers under armed forces command. Its creation marked the beginnings of Cuba’s shift towards a military strategy centred on mass participation in national defence.\nResearcher Brian Latell, who worked for the CIA tracking the Castro brothers in the 1960s, writes that the aim was to give regular military units a nationwide network of decentralised armed resistance on which to fall back.\nCuban leaders have often blamed US hostility under former President Ronald Reagan for the development of the doctrine, though Latell says the decision came while Jimmy Carter was still in office.\nSince the doctrine’s origins, two developments strengthened its purpose in Havana’s eyes. The 1983 US invasion of Grenada killed Cuban personnel, while the collapse of the Soviet Union in 1991 deprived Havana of its principal military and economic backer.\nCuba’s armed forces subsequently shrank from nearly 300,000 personnel to about 60,000, Klepak writes. The doctrine survived the cuts, in part because militias helped offset the reduction in military personnel, according to Latell.\nIn 1994, Cuba enshrined the doctrine in its national defence law.\nWhat would Cuban citizens be expected to do?\nUnder Article 7 of the national defence law, every citizen has the right to “a place, a means and a way” to participate in resisting and defeating an aggressor, as well as a duty to join the country’s defence when called up or mobilised.\nThe armed forces have said each person should have the means to fight, from rifles and grenades to machetes and improvised weapons, alongside an assigned place and method of combat.\nBut the doctrine does not necessarily require every Cuban to take up arms.\nMen are generally required to complete two years of military service between the ages of 17 and 28, and register in the year they turn 16. Boys born in 2011 were told this month to register between January and March 2027.\nVolunteers can also join the Territorial Troops Militia or the Production and Defence Brigades, which are organised through workplaces and residential areas.\nEarlier this year, the Cuban civil defence authorities issued a nine-page family guide covering first aid, emergency backpacks and how to respond to aerial bombardment.\nCuba’s main labour federation says workers will leave their jobs and put on olive-green uniforms if the homeland is in danger.\nHelen Yaffe, a professor of Latin American political economy at the University of Glasgow, told Al Jazeera in May that Cuban leaders had invoked the prospect of 10 million people resisting a US invasion, roughly equivalent to the island’s entire population.\nWho governs Cuba during wartime?\nThe National Defence Council.\nArticle 218 of the constitution says it directs the country in extraordinary situations, assuming the powers of state institutions with the exception of the power to amend the constitution. Article 219 designates the country’s president as its chair, meaning Diaz-Canel currently heads the council.\nThe National Assembly has the authority to declare war on the recommendation of the president, although the Council of State can exercise that power if parliament is in recess and cannot be convened in time.\nAs commander-in-chief, the president can also order general mobilisation.\nPower is meant to survive decapitation. Cuba has 15 provincial defence councils, at least 168 municipal ones and more than 1,400 zone councils, according to the Cuban reference site EcuRed. In exceptional situations, each council becomes the top state and political authority in its territory.\nThe councils also have responsibilities for maintaining domestic order, giving them a role in responding to potential unrest within Cuba.\nCould Cuba sustain a prolonged conflict?\nIndependent analyst Rodrigo Acuna says an invasion could face prolonged armed resistance, and Sebastian Arcos of Florida International University calls Cuba a harder target than Venezuela because it has had time to prepare.\nThe Center for Strategic and International Studies (CSIS), a Washington-based think tank, describes the military as weak and out of date, with about 50,000 active soldiers, 39,000 reservists and nearly 90,000 paramilitary personnel.\nStill, one of the most significant hurdles to sustaining a prolonged military campaign could be the state of Cuba’s economy.\nCuba’s government says gross domestic product (GDP) will shrink 12 percent this year, and a US fuel blockade since January has exacerbated widespread blackouts and shortages.\nA long fight needs fuel, food and a willing population, raising the question of how effective a doctrine designed to make a ground invasion and subsequent occupation prohibitively costly would be against a sustained US aerial campaign.\nMonday’s strikes demonstrated that Washington could hit targets inside Cuba without deploying troops on the island.\nCuban military officials acknowledged during November’s Moncada exercise that they were preparing for limited air strikes, according to the independent Cuban news outlet Diario de Cuba.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Hezbollah supporters block Beirut roads over push to disarm group",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss",
+   "publicada": "2026-12-29T21:39+00:00",
+   "vista": "2026-12-29T22:29+00:00",
+   "resumen": "Hezbollah supporters blocked Beirut roads with burning tyres as soldiers carrying riot shields deployed nearby.",
+   "texto": "Hezbollah supporters block Beirut roads over push to disarm group\nNewsFeed\nHezbollah supporters block Beirut roads over push to disarm group\n“We are willing to shed blood to protect it.” Hezbollah supporters blocked Beirut roads with burning tyres as soldiers carrying riot shields deployed nearby. The group rejects disarmament and says seized explosives were meant to confront Israeli forces occupying southern Lebanon.\nPublished On 29 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Driver rescued alive after four days buried under snow in Kashmir",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/29/driver-rescued-alive-after-four-days-buried-under-snow-in-kashmir?traffic_source=rss",
+   "publicada": "2026-12-29T21:17+00:00",
+   "vista": "2026-12-29T22:29+00:00",
+   "resumen": "A driver in Indian-administered Drass has been rescued alive after spending four days trapped beneath avalanche debris.",
+   "texto": "Driver rescued alive after four days buried under snow in Kashmir\nNewsFeed\nDriver rescued alive after four days buried under snow in Kashmir\nA driver in Indian-administered Drass has been rescued alive after spending four days trapped beneath avalanche debris. Heavy snowfall and avalanches have killed at least 23 people across Jammu and Kashmir, while hundreds of tourists remain stranded.\nPublished On 29 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "NPR",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Report says New Jersey organ transplant organization's practices put patients at risk",
+   "enlace": "https://www.npr.org/2026/12/29/nx-s1-6095295/report-says-new-jersey-organ-transplant-organizations-practices-put-patients-at-risk",
+   "publicada": "2026-12-29T22:08+00:00",
+   "vista": "2026-12-29T22:29+00:00",
+   "resumen": "According to a new congressional report, an organ procurement organization in New Jersey and a hospital in New York have engaged in unethical actions.",
+   "texto": "Report says New Jersey organ transplant organization's practices put patients at risk\n            \n                \n            \n            Audio will be available later today.\n        \nAccording to a new congressional report, an organ procurement organization in New Jersey and a hospital in New York have engaged in unethical actions.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "NPR",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Life goes on in Havana the day after",
+   "enlace": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes",
+   "publicada": "2026-12-29T21:41+00:00",
+   "vista": "2026-12-29T22:29+00:00",
+   "resumen": "Casablanca, the neighborhood where the naval shipyard is located in Cuba, is a working-class fishing community where people already struggle with shortages of food, electricity, water and other basic necessities.",
+   "texto": "Casablanca, the neighborhood where the naval shipyard is located in Cuba, is a working-class fishing community where people already struggle with shortages of food, electricity, water and other basic necessities. (Image credit: Eliana Aponte Tobar for NPR)",
+   "texto_estado": "no_descargado: texto muy corto (256 caracteres)"
+  },
+  {
+   "fuente": "France 24",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Trump plans to ban money transfers from the US to Somalia",
+   "enlace": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-trump-plans-to-ban-money-transfers-from-the-us-to-somalia",
+   "publicada": "2026-12-29T21:44+00:00",
+   "vista": "2026-12-29T22:29+00:00",
+   "resumen": "First, Somalia urges the US Trump administration to roll back plans to stop Somalis living in the United States from sending money back home to support their families. Then, the families of the victims of a stampede at the Yaoundé Military Stadium on December 26, which left at least 21 people dead and about 30 injured during a canceled concert by French-Congolese artist Tiakola, are still in shock. And, urban crime typically surges during the end-of-year holiday season in Madagascar. To tackle this seasonal crime wave, police launched a major security operation in the capital two months ago.",
+   "texto": null,
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "France 24",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Cuba warns UN Security Council that US strikes threaten regional security",
+   "enlace": "https://www.france24.com/en/americas/20261229-cuba-warns-un-security-council-that-us-strikes-threaten-regional-security",
+   "publicada": "2026-12-29T18:50+00:00",
+   "vista": "2026-12-29T22:29+00:00",
+   "resumen": "Cuba warned the UN Security Council on Tuesday that US military action against the island threatens regional and international security, as Washington defended its strikes and accused Havana of building up an offensive military threat.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/americas/20261229-cuba-warns-un-security-council-that-us-strikes-threaten-regional-se"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "¿Cristiano Ronaldo, futuro James Bond? Una pregunta en broma revela una gran sorpresa: \"Ya me verán allí\"",
+   "enlace": "https://www.20minutos.es/cinemania/noticias/cristiano-ronaldo-futuro-james-bond-actor_7078878_0.html",
+   "publicada": "2026-12-29T20:39+00:00",
+   "vista": "2026-12-29T22:29+00:00",
+   "resumen": "En los últimos años no han faltado rumores y chanzas sobre la opción de Cristiano Ronaldo para ser 007. Sin embargo, su futuro no esté tal vez tan lejos de la interpretación.",
+   "texto": "En la ceremonia de los Globe Soccer Awards 2026 celebrada en Dubái este lunes 28 de diciembre, Cristiano Ronaldo recibió el premio honorífico especial \"The Greatest\" al mejor futbolista de todos los tiempos. Pero, más allá de lo deportivo, la sorpresa cinéfila (o seriéfila) llegó con la pregunta que le hizo en broma la presentadora Amanda Davies sobre si le gustaría ser el próximo Bond, después de que Amazon MGM Studios confirmara a Robert Pattinson para el papel. El futbolista portugués de 41 años, y que está a tan solo 8 tantos de alcanzar la mágica cifra de 1.000 goles en partidos oficiales, no tardó es descartar también con humor la posibilidad de convertirse en el nuevo 007. Al menos por ahora. Pero sí lanzó una perla sobre su futuro , una vez cuelgue las botas. \"¿Qué creen ustedes? Bueno, el futuro será prometedor; me verán frente a las cámaras como actor , participando en algunas producciones cinematográficas. Ya me verán ahí\", comentó más en serio, además de repetir varias veces la frase \"ya me verán ahí\" , dejando entrever que los preparativos para dar el salto a la pantalla, sea grande o pequeña, podrían estar más avanzados de lo que podríamos imaginar. Sentado a su lado en la entrevista, un Kylian Mbappé que prefirió esquivar convenientemente la cuestión con un \"ahora mismo estoy centrado en jugar\" . De momento, lo que es una realidad es que junto al conocido director británico Matthew Vaughn , de la saga Kingsman o X-Men: Primera generación , Ronaldo fundó en 2025 su propio estudio de cine y televisión UR•Marv , y que se especializaría en propuestas de acción y deportivas. \"El James Bond del fútbol\" Ronaldo ha jugado como profesional, además de en la selección absoluta de Portugal , en el Sporting CP, Manchester City Real Madrid, Juventus y, actualmente, en las filas del club saudí Al Nassr . Y aunque la posibilidad de que algún día llegue a ser Bond sea remota, al menos siempre podrá presumir de que el libro publicado en 2018 en torno a su figura CR-007: Licencia para ganar lo vinculaba con el personaje creado por Ian Fleming. Escrito por Leonor Gallardo y Juan Carlos Cubeiro, ya lo comparaba con el intrépido agente secreto, y con la coletilla adjunta al título de \"Cristiano Ronaldo, el James Bond del fútbol\". Figuras del mundo del deporte y del cine conectadas, y recurriendo también al humor y al ingenio en su texto, pero reconociendo el liderazgo que ejercen ambos personajes. Entres sus puntos en común, tanto la impecable presencia física y la tecnología puntera que ambos usan en el desempeño de sus respectivas funciones. Uno para mantenerse en forma, maximizar su rendimiento y minimizar lesiones, el otro para poder estar a la altura como el espía más célebre del planeta. Además del añadido de su poder de seducción o que los dos conducen coches de auténtico lujazo . Bond o no, veremos que le depara el futuro a Cristiano, y quizás también comprobar si a Messi le da por entrar, quién sabe, en el Universo Cinematográfico de Marvel.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "El futuro del fútbol es verdiblanco: el Betis vence al Real Madrid en la final del torneo LaLiga FC Futures",
+   "enlace": "https://www.20minutos.es/deportes/futbol/futuro-futbol-es-verdiblanco-betis-vence-real-madrid-final-torneo-laliga-fc-futures_7078908_0.html",
+   "publicada": "2026-12-29T21:46+00:00",
+   "vista": "2026-12-29T22:29+00:00",
+   "resumen": "La sección masculina sub-12 de la cantera del cuadro verdiblanco ya había ganado otros dos importantes torneos internacionales de renombre este año.",
+   "texto": "El Betis se proclamó este martes campeón de la trigésima edición del Torneo Internacional LaLiga FC Futures de fútbol infantil al vencer por 0-2 al Real Madrid en la final disputada en el Estadio de Gran Canaria. La cantera verdiblanca firma así un 2026 inolvidable , tras ganar el I Mundial de Clubes sub-12 LaLiga FC Futures en Brunete, con Javier Secano como mejor jugador, y conquistar también el X Torneo Internacional de Orlando, al superar a Real Madrid, Atlético de Madrid y River Plate. En Gran Canaria ya rozó la gloria en 2024, cuando cayó en la final ante el Sevilla , y en la pasada edición se despidió precisamente en cuartos de final ante el Real Madrid, al que ahora ha superado para levantar el trofeo de este certamen invernal. El equipo entrenado por Lucas Ferrer marcó un gol en cada tiempo. El primero lo anotó el granadino Jesús Heredia en el minuto 15 , después de un autopase de espuela y disparo cruzado a la red. Al comienzo de la segunda parte, en el minuto 22, Antonio García marcó el segundo tanto, encarrilando el triunfo de los verdiblancos. En la final de consolación, el París Saint-Germain superó a la Juventus de Turín en la tanda de penaltis (5-4), después de que el partido por el tercer puesto acabara sin goles. Además de los equipos finalistas, también recibieron trofeos Carlos Gallardo (Betis), como mejor portero; Jan Treserra (Espanyol) y Bagayoko (París Saint-Germain), como máximos goleadores, con seis tantos cada uno; la UD Las Palmas recibió el premio al Juego Limpio; y Daniel Havrylyak (Real Madrid) fue elegido el jugador más valioso del torneo.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Remolcan el barco encallado en Lanzarote con 1.500 litros de gasoil hasta Arrecife",
+   "enlace": "https://www.20minutos.es/canarias/remolcan-barco-encallado-lanzarote-con-1-500-litros-gasoil-hasta-puerto-arrecife_7078912_0.html",
+   "publicada": "2026-12-29T21:39+00:00",
+   "vista": "2026-12-29T22:29+00:00",
+   "resumen": "El suceso podría haberse evitado puesto que las autoridades advirtieron hace varias semanas a la embarcación que no podía estar fondeada en esa zona del litoral de Playa Honda.",
+   "texto": "El operativo que intentaba remolcar la embarcación 'Ocean Explorer' , encallada frente a la Playa Honda desde el sábado con unos 1.500 litros de gasoil a bordo, ha concluido con éxito . Un barco remolcador, acompañado de una embarcación de Salvamento Marítimo, ha participado en el dispositivo dirigiendo el 'Ocean Explorer' hacia Puerto Naos, en el municipio lanzaroteño de Arrecife . Tras su llegada a puerto, se ha trasladado el barco a la rampa de varado para su reparación o desguace. La embarcación encalló el 26 de diciembre en la playa del Curita, en la localidad de Playa Honda, con unos 1.500 litros de gasoil a bordo, que no se han filtrado al medio marino . Así lo ha confirmado Enrique Espinosa, gerente del Consorcio de Seguridad y Emergencias de Lanzarote, quien informó sobre las 13.00 horas que el barco ya estaba \"navegando hacia puerto seguro\". Las labores de rescate las ha llevado a cabo el Consorcio de Emergencias insular con el apoyo de Capitanía Marítima de Las Palmas y Salvamento Marítimo. Después de haber sellado la vía de agua que se encontró en el barco la mañana de este martes, gracias a un equipo de submarinistas, se comenzó a achicar el agua con ocho motobombas. En el lugar se mantenían desplegados 16 bomberos que trabajaban de forma coordinada junto al resto de los servicios intervinientes, aprovechando la ventana de la marea para asegurar la estanqueidad del casco y preparar las siguientes fases de la intervención, según informó el medio local La Voz de Lanzarote . El citado diario ha informado que el encallamiento podría haberse evitado puesto que las autoridades advirtieron hace varias semanas al barco que no podía estar fondeado en esa zona del litoral de Playa Honda. Un aviso que la embarcación ignoró puesto que continúo en dicho enclave.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "The Objective",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Sectores de la derecha de EEUU piden detener a Sánchez tras desvelar TO los drones a Cuba",
+   "enlace": "https://theobjective.com/internacional/2026-12-29/derecha-eeuu-detener-sanchez-drones-cuba/",
+   "publicada": "2026-12-29T21:50+00:00",
+   "vista": "2026-12-29T22:29+00:00",
+   "resumen": "La información publicada este martes por THE OBJECTIVE ha cruzado el Atlántico. La noticia de las exportaciones españolas de drones a Cuba ha provocado reacciones entre […]",
+   "texto": "La información publicada este martes por THE OBJECTIVE ha cruzado el Atlántico. La noticia de las exportaciones españolas de drones a Cuba ha provocado reacciones entre algunos notables comentaristas y figuras próximas a la derecha estadounidense. El estratega político Joey Mannarino ha llegado a reclamar que Pedro Sánchez sea detenido y trasladado a una cárcel de Nueva York , en una operación similar a la que, según su mensaje, se llevó a cabo contra Nicolás Maduro . El empresario y comunicador Mario Nawfal también ha difundido los datos de las ventas españolas a La Habana y ha cuestionado su coincidencia con la investigación de Washington sobre el programa de drones cubano. «Si España realmente está vendiendo drones a Cuba, tenemos que sacar a Pedro Sánchez de su casa en plena noche como a Maduro y tenerlo en una celda de una cárcel de Nueva York , junto a él», ha escrito Mannarino en su cuenta de X. El comentarista estadounidense ha cuestionado que un país miembro de la OTAN suministre este tipo de tecnología al régimen cubano: «¿Un aliado de la OTAN suministrando drones a los comunistas de La Habana? ¿En serio?». Mannarino es un estratega político y comentarista estadounidense vinculado a movimientos conservadores y de derechas en Estados Unidos y Europa. Es cofundador de The Overton Institute y colaborador de Newsforce . Su mensaje se suma a las críticas que ha suscitado en determinados sectores conservadores estadounidenses la relación comercial entre España y Cuba. If Spain was actually selling drones to Cuba, we need to take Pedro Sanchez out in the middle of the night like Maduro and have him in a jail cell in New York right along with him. A NATO ally supplying drones to the Communists in Havana? Really? — Joey Mannarino (@JoeyMannarino) December 29, 2026 En la misma línea, Mario Nawfal ha compartido los datos publicados por este periódico. El empresario y comunicador, fundador de The Roundtable Show y conocido por su actividad informativa en X, ha destacado que las exportaciones españolas de drones a Cuba se multiplicaron por ocho durante los diez primeros meses de 2026. «Resulta que España lleva vendiendo centenares de drones a La Habana», ha señalado Nawfal, que ha recordado que España ya figuraba como el segundo proveedor de estos aparatos a Cuba en 2025, por detrás de China. También ha puesto el foco en las declaraciones de Donald Trump, que aseguró que Washington conocía qué países habían suministrado tecnología al programa cubano, aunque evitó identificarlos. Exilio, resistencia o relevo interno: las opciones de la cúpula cubana tras el ataque de EEUU Jorge Mestre El comunicador ha introducido, no obstante, una salvedad importante: los registros comerciales no demuestran que los aparatos exportados desde España hayan terminado integrándose en el programa militar cubano. «No hay pruebas de que se utilizaran en el programa militar de Cuba», ha reconocido en su publicación. Las exportaciones españolas a Cuba Este periódico ha desvelado este martes que España fue en 2025 el segundo proveedor de aeronaves no tripuladas de Cuba, solo por detrás de China. Los datos de comercio exterior reflejan que las exportaciones españolas de estos aparatos pasaron de los 32.322 euros registrados durante todo 2025 a los 258.644 euros contabilizados entre enero y octubre de 2026. En ese último periodo se declararon 388 aeronaves no tripulada s, clasificadas en la categoría de aparatos pilotados a distancia con un peso máximo de siete kilos. Las cifras proceden de los registros de Aduanas de la Agencia Tributaria y de los datos de comercio internacional consultados por este periódico. La información adquiere relevancia en plena escalada de tensión entre Washington y La Habana. El presidente estadounidense, Donald Trump, ordenó atacar instalaciones militares en el puerto de La Habana para destruir el programa de drones y misiles ofensivos que, según su Administración, estaba desarrollando el régimen cubano. Marco Rubio, el ‘halcón’ de Trump que aspira a ser el primer presidente hispano de EEUU Juan Carlos Téllez Tras la operación, Trump fue preguntado por el origen de la tecnología empleada por Cuba. El mandatario afirmó que Estados Unidos conocía los países que habían suministrado los equipos, pero se negó a revelar sus nombres. También sostuvo que el régimen cubano había comenzado a fabricar parte de ese material por su cuenta. La Habana, por su parte, ha rechazado las acusaciones estadounidenses y ha negado que esté desarrollando armamento ofensivo para atacar territorio de Estados Unidos. Además, los registros aduaneros no permiten determinar el destino final de los aparatos ni el uso que se les ha dado. Por tanto, las exportaciones documentadas no acreditan por sí mismas que España haya suministrado tecnología para el programa militar denunciado por Washington. Un experto en seguridad advierte de las cadenas de suministro Las críticas a España también han encontrado eco en las declaraciones de Brandon Daniels, consejero delegado de Exiger, una compañía estadounidense especializada en inteligencia artificial, análisis de riesgos y supervisión de las cadenas de suministro. Daniels, que forma parte del consejo asesor del Center for a New American Security (CNAS), ha situado a España entre los países a través de los cuales, según su análisis, estarían llegando a Cuba capacidades tecnológicas de origen chino. «Un receptor muy claro de capacidades militares chinas que llegan a Cuba es España», ha afirmado. Daniels ha señalado que, pese a ser un aliado europeo de Estados Unidos y un socio comercial de Washington, España actuaría como «punto de lanzamiento» de componentes y tecnología vinculados a los drones. ¿Vulnera Donald Trump el derecho internacional con su ataque a Cuba? Miguel Rojas El directivo ha asegurado que s u compañía puede rastrear estas operaciones mediante registros de contratación pública, mercancías destinadas a Cuba y movimientos de buques de carga. Entre los materiales mencionados figuran componentes electrónicos, kits para drones y aeronaves no tripuladas. «Podemos ver los propios buques de carga que están enviando esas piezas», ha afirmado Daniels, que considera que el suministro de tecnología militar a Cuba no procedería de un único país, sino de una red internacional en la que participarían también Estados que Washington considera aliados. Sus declaraciones amplían el foco de la polémica más allá de la venta directa de aeronaves. El directivo sostiene que también deben examinarse los componentes y las capacidades tecnológicas que permiten desarrollar estos sistemas. Sin embargo, sus afirmaciones sobre la existencia de una red de suministro no modifican el alcance de los datos aduaneros publicados por THE OBJECTIVE: estos acreditan las exportaciones españolas, pero no identifican a sus usuarios finales ni prueban su utilización militar. La reacción de Mannarino y Nawfal refleja así la repercusión que ha adquirido la información sobre el comercio de drones entre España y Cuba en determinados espacios de la derecha estadounidense, en un momento en el que la Administración Trump sitúa las capacidades militares de La Habana en el centro de su presión sobre el régimen cubano.",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "SIC Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "EUA aliviam restrições a voos sobre Cuba mas perturbações continuam",
+   "enlace": "https://sicnoticias.pt/especiais/ataque-a-cuba/2026-12-29-eua-aliviam-restricoes-a-voos-sobre-cuba-mas-perturbacoes-continuam-fa71edb2",
+   "publicada": "2026-12-29T21:44+00:00",
+   "vista": "2026-12-29T22:29+00:00",
+   "resumen": "Após o ataque dos EUA a Cuba, a FAA aliviou algumas restrições aéreas, mas mantém limitações na zona oriental. O tráfego aéreo nas Caraíbas mantém-se perturbado, com cancelamentos e atrasos em voos para Havana e aeroportos dos EUA.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: HTTP Forbidden for url: https://sicnoticias.pt/especiais/ataque-a-cuba/2026-12-29-eua-aliviam-restricoes-a-voos-sobre-cuba-mas-pertu"
+  },
+  {
+   "fuente": "SIC Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Caso do desastre ambiental \"Prestige\" encerrado 25 anos depois",
+   "enlace": "https://sicnoticias.pt/mundo/2026-12-29-caso-do-desastre-ambiental-prestige-encerrado-25-anos-depois-648a25d3",
+   "publicada": "2026-12-29T21:36+00:00",
+   "vista": "2026-12-29T22:29+00:00",
+   "resumen": "O caso do petroleiro Prestige, que provocou um dos maiores desastres ambientais em Espanha e afetou águas francesas e o litoral norte de Portugal, foi encerrado com um acordo extrajudicial confidencial. O acordo, alcançado após um ano e meio de negociações, envolve Espanha, França e a seguradora do navio .",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: HTTP Forbidden for url: https://sicnoticias.pt/mundo/2026-12-29-caso-do-desastre-ambiental-prestige-encerrado-25-anos-depois-648a25d"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Wolverhampton, de César Peixoto, empata sem golos na visita ao Watford",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3106500/wolverhampton-de-cesar-peixoto-empata-sem-golos-na-visita-ao-watford#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-29T22:25+00:00",
+   "vista": "2026-12-29T22:29+00:00",
+   "resumen": "",
+   "texto": "O Wolverhampton, orientado pelo treinador português César Peixoto, empatou hoje 0-0 na visita ao Watford, em encontro da 24.ª jornada do Championship, segundo escalão do futebol inglês. No jogo de fecho da ronda, disputado em Vicarage Road, os lusos José Sá e Toti Gomes integraram o 'onze' inicial dos visitantes, enquanto João Virgínia e Rodrigo Gomes começaram a partida no banco de suplentes, com o último a ser lançado em campo logo ao intervalo, atuando durante todo o segundo tempo. O empate prolonga a série sem vitórias do Wolverhampton, que somou o terceiro empate consecutivo, depois de ter perdido frente ao Norwich e empatado com Millwall e Swansea. César Peixoto, que assumiu o comando técnico dos 'wolves' no início da temporada, mantém assim a equipa na luta pelos lugares de promoção ao principal escalão inglês, seguindo no terceiro lugar com 44 pontos - menos quatro do que o líder Middlesbrough -, enquanto o Watford é 19.º com 22. Wolves tropeçam e César Peixoto avisa: \"Se queremos subir de divisão...\" Treinador português deixou recado aos jogadores do Wolverhampton, destacando a necessidade de conseguir segurar a vantagem no marcador nos jogos mais apertados. César Peixoto lamenta falta de controlo emocional, mas continua a acreditar no plantel dos lobos. Francisco Amaral Santos | 13:41 - 27/12/2026",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Salah travou armada minhota. O resumo do Casa Pia-Famalicão",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3106497/salah-travou-armada-minhota-o-resumo-do-casa-pia-famalicao#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-29T22:22+00:00",
+   "vista": "2026-12-29T22:29+00:00",
+   "resumen": "",
+   "texto": "Salah travou armada minhota. O resumo do Casa Pia-Famalicão\nJogo de loucos em Rio Maior terminou com quatro golos no duelo entre Casa Pia e Famalicão. Minhotos marcaram cedo, mas Salah empatou. Koutsias recolocou os famalicenses em vantagem, antes do golo tardio de Pauwels.\nSalah travou armada minhota. O resumo do Casa Pia-Famalicão\nJogo de loucos em Rio Maior terminou com quatro golos no duelo entre Casa Pia e Famalicão. Minhotos marcaram cedo, mas Salah empatou. Koutsias recolocou os famalicenses em vantagem, antes do golo tardio de Pauwels.\nO Casa Pia arrancou um empate tardio na receção desta terça-feira ao Famalicão (2-2), ao beneficiar de um golo anotado no último lance, em encontro da 16.ª jornada da I Liga.\nOs minhotos adiantaram-se através do espanhol Oscar Aranda, antes de Mohamed Salah empatar as contas em Rio Maior.\nA turma visitante voltou à vantagem depois de o grego Koutsias ter anotado o 2-1 de penálti (53'), mas o belga Benjamin Pawels (90+5') fixou o resultado final no último lance.\nO Casa Pia arrancou hoje o empate 2-2 frente ao Famalicão, beneficiando de um golo anotado no último lance da partida, em encontro da 16.ª jornada da I Liga de futebol.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Resgatado ao fim de 3 dias soterrado na neve após avalanche em Caxemira",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3106495/resgatado-ao-fim-de-3-dias-soterrado-na-neve-apos-avalanche-em-caxemira#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-29T22:19+00:00",
+   "vista": "2026-12-29T22:29+00:00",
+   "resumen": "",
+   "texto": "Um homem foi encontrado com vida três dias e oito horas depois de ter ficado soterrado na neve em Minimarg, na Caxemira, na sequência de uma avalanche. Fayaz Ahmad Tantray, que é camionista, ficou soterrado após o encerramento da principal autoestrada em direção a Srinagar, de acordo com o The Telegraph. Imagens do resgate divulgadas esta terça-feira mostram as equipas de socorro a retirar o homem da neve, tal como poderá ver na galeria acima. Tantray foi transportado de helicóptero para um centro médico e, a partir de uma cama de hospital, agradeceu às autoridades pela ajuda. “Noutra operação de resgate bem-sucedida, a equipa dedicada do Posto Policial de Minamarg, com a ajuda de motoristas voluntários que ficaram retidos na zona, resgatou mais uma pessoa, identificada como Fayaz Ahmed Tantray, residente em Budgam, na Caxemira, da área atingida pela avalanche. A pessoa resgatada está viva e em segurança. Além disso, as equipas de resgate recuperaram também dois corpos no local da avalanche; as suas identidades ainda não foram confirmadas”, detalhou a Polícia de Drass, nas redes sociais. As autoridades assinalaram ainda que “a equipa do Posto Policial de Minamarg continua os seus esforços incansáveis para localizar e resgatar outras pessoas dadas como desaparecidas na área, apesar das condições meteorológicas extremamente adversas e do terreno acidentado”. Numa ação paralela, a Força Aérea Indiana transportou “10 pessoas gravemente feridas para receberem cuidados médicos imediatos”, seis das quais foram levadas por via aérea para Drass e transferidas para o Hospital de Campanha 308, incluindo Fayaz Ahmed. As restantes quatro vítimas foram levadas para Kargil e “internadas no Hospital Militar de Kargil, para tratamento médico adicional”. “A Polícia Distrital de Drass expressa a sua sincera gratidão ao Exército Indiano e à Força Aérea Indiana pela sua inestimável ajuda no lançamento aéreo de rações secas essenciais, provisões, vestuário e medicamentos para os passageiros retidos. Estes bens essenciais estão a ser utilizados pelo Posto Policial de Minamarg para garantir que as pessoas retidas, alojadas no abrigo designado, recebam alimentação e outra assistência necessária durante este período difícil. Com este último resgate, os corajosos agentes e pessoal do Posto Policial de Minamarg, liderados pelo Subinspetor Mohd Isaq, responsável pelo posto, já resgataram e retiraram com sucesso 21 pessoas da zona afetada pela avalanche”, complementaram. Segundo o The Telegraph, pelo menos 17 pessoas morreram em incidentes relacionados com a chuva e a neve nas regiões de Jammu e Caxemira nos últimos quatro dias. Na zona de Gurez, as equipas de resgate recuperaram o corpo de uma menina de sete anos que tinha desaparecido na sequência de uma avalanche, na sexta-feira. Veja o vídeo na galeria acima. Leia Também: Ataque armado no estado indiano de Manipur deixa sete mortos",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Marco Rubio falou com neto de Raul Castro após ataque a Cuba",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3106498/cuba-secretario-dos-eua-marco-rubio-falou-com-neto-de-raul-castro-apos-ataque#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-29T22:17+00:00",
+   "vista": "2026-12-29T22:29+00:00",
+   "resumen": "",
+   "texto": "O secretário de Estado norte-americano, Marco Rubio, falou na segunda-feira com Raúl Guillermo Rodríguez Castro, neto do ex-presidente Raul Castro, após o ataque a Cuba, segundo divulgou hoje o The New York Times. Segundo várias pessoas que tiveram conhecimento da chamada consultadas pelo jornal a conversa foi breve e com pouco conteúdo. Rubio comunicou a Rodríguez Castro que os Estados Unidos continuavam interessados em alcançar um acordo político, mas também lhe lembrou os avisos de Washington de que poderiam ocorrer mais ações militares se não houvesse progressos. As mesmas fontes consultadas pelo jornal norte-americano assinalam que desde essa conversa não houve mais contactos. Rubio avisou Cuba na segunda-feira de que devia aproveitar a oportunidade para uma mudança, ao manter contactos com \"líderes cubanos\" na noite do \"ataque de precisão\" lançado horas antes por Washington contra instalações militares em Havana. O secretário de Estado afirmou numa conferência de imprensa junto do presidente dos EUA, Donald Trump, que \"o processo de mudança em Cuba exigirá tempo e paciência, mas esse processo deve começar\" e reiterou que a existência de um \"regime totalitário antiamericano a apenas 90 milhas\" representa \"um risco para a segurança nacional dos EUA\". Segundo o político cubano-americano, em Havana \"há pessoas que compreendem a realidade\" de que a ilha \"é um Estado falhado e um sistema fracassado\", as quais encorajou a negociar com a Administração republicana. \"A oportunidade existe, desde que haja uma intenção séria. Devem aproveitá-la\", afirmou. Horas depois dessa conferência de imprensa, Rubio manteve uma conversa por telefone com um grupo de legisladores democratas que garantiram que ele não lhes apresentou provas de uma ameaça cubana contra os Estados Unidos que justificasse os ataques militares lançados contra a ilha e questionaram que o presidente ordenasse a operação sem consultar previamente o Congresso. Leia Também: Colômbia diz no Conselho da ONU que é vítima do \"regime cubano\"",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Brasil pede aplicação da Lei da Reciprocidade contra UE",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3106494/brasil-aciona-mecanismo-interno-e-pede-aplicacao-da-lei-da-reciprocidade-contra-ue#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-29T22:12+00:00",
+   "vista": "2026-12-29T22:29+00:00",
+   "resumen": "",
+   "texto": "O Governo brasileiro informou hoje que acionou um mecanismo interno para pedir a aplicação da Lei da Reciprocidade Económica contra a União Europeia (UE). A medida é uma resposta às restrições impostas pelo bloco europeu às exportações brasileiras de carne de aves e mel, embargadas desde setembro deste ano. A iniciativa representa o primeiro passo formal para que o Governo brasileiro possa adotar contramedidas provisórias contra a UE. O pedido foi apresentado na segunda-feira pelos ministérios das Relações Exteriores e da Agricultura e Pecuária ao Comité Interministerial de Negociação e Contramedidas Económicas e Comerciais, vinculado ao Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC) do próprio Brasil. Numa nota conjunta, as duas pastas justificaram o acionamento do mecanismo com a manutenção das \"injustificadas restrições\" às exportações brasileiras de carne de aves e mel, apesar dos resultados \"amplamente favoráveis\" da auditoria realizada pela própria Comissão Europeia às cadeias de produção brasileiras. O Governo brasileiro também apontou falta de transparência e previsibilidade nos procedimentos europeus, além de considerar «discriminatório o tratamento dispensado ao país na aplicação do Regulamento (UE) 2019/6, relativo à utilização de antimicrobianos». Segundo Brasília, as repercussões dessas medidas não se limitam às cadeias de produção de aves e mel, podendo atingir também outros setores produtivos, como o da carne bovina. A nota diz ainda que o recurso ao procedimento específico para a adoção de contramedidas provisórias pretende acelerar a resposta brasileira, evitar o agravamento dos prejuízos para os produtores nacionais e proteger o equilíbrio das concessões comerciais negociadas no âmbito do acordo entre o Mercosul e a União Europeia. O comité ao qual foi apresentado o pedido é composto por representantes do MDIC, da Casa Civil, do Ministério da Fazenda (Finanças) e do Ministério das Relações Exteriores. O decreto que regulamenta a Lei da Reciprocidade estabelece os trâmites para a análise e eventual aplicação das medidas, mas não determina prazos específicos para a tramitação do procedimento. Em comunicado, o Governo brasileiro afirmou que continua disponível para o diálogo com os europeus, mas advertiu que não deixará de recorrer aos instrumentos jurídicos disponíveis para defender os interesses comerciais do país. A iniciativa surge depois de a UE ter adiado, em 09 de dezembro, pela segunda vez, a votação da proposta de reintegração do Brasil na lista de países autorizados a exportar carne de aves e mel para o mercado europeu. A proposta foi encaminhada ao Comité de Apelação da UE, que tem uma reunião agendada para 11 de janeiro de 2027, depois de não ter sido alcançada a maioria qualificada necessária entre os Estados-membros. Na ocasião, fontes contactadas pela Lusa indicaram que França, Itália, Hungria, Polónia, Roménia e Eslovénia se abstiveram na votação, impedindo a aprovação da proposta. As exportações brasileiras de carne de aves e mel para a UE estão suspensas desde 03 de setembro, na sequência de restrições relacionadas com os controlos sobre a utilização de antimicrobianos nas cadeias de produção. O Governo brasileiro já tinha manifestado \"indignação e desapontamento\" com o adiamento da votação, acusando alguns países europeus de privilegiarem interesses protecionistas em detrimento de critérios técnico-científicos. Leia Também: Cuba? Brasil condena ataque dos EUA e apelida justificação de \"ficção\"",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Resoluções sexuais. O que experimentar de novo na cama em 2027?",
+   "enlace": "https://www.noticiasaominuto.com/lifestyle/3106189/resolucoes-sexuais-o-que-experimentar-de-novo-na-cama-em-2027#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-29T22:00+00:00",
+   "vista": "2026-12-29T22:29+00:00",
+   "resumen": "",
+   "texto": "Começar uma dieta, fazer mais exercício, comer menos doces e ser mais organizado são algumas das resoluções clássicas de ano novo. A sua vida sexual não deve ficar esquecida nestes planos. O que vai fazer de diferente ao longo de 2027? Deixamos algumas ideias. O website da Durex Canada partilhou algumas resoluções sexuais para o próximo ano. Não dicas simples para explorar a sua sexual em casal, melhorar a confiança entre os dois e levar a intimidade a outro nível. Resoluções sexuais para 2027 “Desde descobrir fetiches divertidos até estabelecer desafios pessoais que aumentem a sua confiança dentro e fora do quarto, esta lista de resoluções sexuais tem algo para todos”, começam por dizer. Leia Também: Quer durar mais tempo na cama? Sexóloga revela 4 dicas Novas experiências sexuais “Experimentar coisas novas na cama pode parecer vago, é verdade, mas existem pequenas coisas práticas que pode fazer por si mesmo ou pelo seu parceiro no novo ano. De posições perfeitas a outras explorações, há toda uma lista de resoluções que vai querer começar a riscar o mais rápido possível.” Ritual de amor “Tenham ou não um parceiro, devem priorizar o seu próprio prazer na cama, reservando um tempo e um espaço dedicados à autodescoberta. Seja a canalizar a sua criatividade na escrita para recitar um feitiço de amor próprio ou cantar mantras com os parceiros sobre novas experiências que desejam vivenciar juntos na cama, a escolha é sua. Invistam em brinquedos de qualidade, acendam velas e coloquem uma playlist misteriosa que crie o clima perfeito.” Vista algo que sempre quis usar, mas nunca o fez “As experiências sexuais não se restringem apenas ao ato sexual em si. Pode entrar no clima e vestir aquela peça de roupa que lhe dá mais confiança. Se estiver sozinho e quiser aquecer antes de se masturbar, experimente usar meias felpudas ou luvas de látex para ver como se sente, em vez de ficar completamente a nu. Se estiver com o seu parceiro, vista aquela lingerie ou roupa sexy que queria exibir há algum tempo e observe as reações que tem.” Experimente uma nova posição sexual “Se está cansado da mesma rotina sexual e quer renovar as energias? Muitas vezes, a melhor novidade para experimentar na cama é uma posição sexual interessante e prazerosa que o leve ao clímax. Se estiver sozinha, experimente se masturbar com as pernas apoiadas na cabeceira da cama ou na parede, alongando-se de um ângulo diferente do que deitada de costas. Se estiver com seu parceiro, experimentem uma posição que nunca tentaram antes.” \"Kinksmithing\": A tendência sexual para 2027 que preocupa especialistas Criar uma fantasia através da uma inteligência artificial é uma das tendências que poderá estar na moda no próximo ano. Alguns especialistas alertam para futuras consequências. Saiba o que preocupa. Adriano Guerreiro | 22:00 - 28/12/2026",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Brent cai 0,86% para 89,37 dólares face às previsões de excesso de oferta",
+   "enlace": "https://www.noticiasaominuto.com/economia/3106491/cotacao-do-brent-cai-0-86-para-89-37-dolares-face-as-previsoes-de-excesso-de-oferta#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-29T21:57+00:00",
+   "vista": "2026-12-29T22:29+00:00",
+   "resumen": "",
+   "texto": "A cotação do barril de petróleo Brent para entrega em fevereiro terminou hoje no mercado de futuros de Londres em baixa de 0,86%, para 89,37 dólares, devido às previsões de um excedente de oferta. O crude do Mar do Norte, de referência na Europa, fechou a sessão no Intercontinental Exchange a cotar 0,78 dólares abaixo dos 90,15 com que encerrou as transações na segunda-feira. Os ataques a navios-petroleiros no estreito de Ormuz e o impasse nas negociações entre os Estados Unidos e o Irão para pôr fim à guerra, que começou em 28 de fevereiro, mantêm a incerteza sobre o abastecimento. No entanto, o impacto destes incidentes é contrabalançado pela perceção de que o mercado está bem abastecido. Firas Bechwaty, responsável pelo Desenvolvimento de Negócios da ICM MENA, salientou que as exportações de petróleo do Médio Oriente continuam \"próximas dos níveis anteriores às tensões\" e lembrou que a Agência Internacional de Energia (AIE) prevê um excedente de oferta de 2,5 milhões de barris por dia em 2027. O especialista alertou que \"os preços podem tender a descer em janeiro\", caso as cargas provenientes do Golfo continuem a circular. Os operadores aguardam os dados sobre as reservas dos EUA, que serão divulgados na quarta-feira, depois de o último relatório ter indicado um aumento das reservas comerciais de petróleo na maior potência mundial. Leia Também: Brent cai 0,72% para 90,15 dólares perante dúvidas sobre diálogo EUA-Irão",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Sobe para 35 o n.º de mortos em ataque saudita na costa do mar Vermelho",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3106489/medio-oriente-sobe-para-35-o-numero-de-mortos-em-ataque-saudita-na-costa-do-mar-vermelho#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-29T21:54+00:00",
+   "vista": "2026-12-29T22:29+00:00",
+   "resumen": "",
+   "texto": "Pelo menos 35 pessoas morreram e outras 12 ficaram feridas, incluindo três crianças, em bombardeamentos sauditas contra a região de Al Sayadin, na província de Taiz, no sudoeste do Iémen, segundo o mais recente balanço dos rebeldes houthis. O número, que os rebeldes iemenitas consideram quase definitivo, eleva para 47 o número total de vítimas, entre mortos e feridos, de acordo com um comunicado das autoridades houthis. A agência de notícias Saba, controlada pelos rebeldes, tinha anteriormente noticiado que os ataques sauditas tinham como alvo os trabalhadores ao largo da costa da cidade portuária de Moca, no mar Vermelho, e que o número de mortos continuava a aumentar. Por sua vez, a emissora Al Masira, também sob controlo dos houthis, afirmou que os aviões de combate sauditas atacaram trabalhadores na costa durante a noite e, posteriormente, bombardearam as equipas de saúde que chegaram ao local para socorrer as vítimas. A Al Masira acusou as forças sauditas, que intervêm no Iémen desde 2015 em apoio do governo reconhecido internacionalmente, de atacarem deliberadamente as equipas de resgate numa série de ofensivas sucessivas. Além disso, a estação divulgou imagens de corpos estendidos numa praia, embora não tenha sido possível determinar, de forma independente, as circunstâncias das mortes, noticiou a agência Efe. Nem a Arábia Saudita nem o governo iemenita, reconhecido internacionalmente, reagiram até agora a esta informação. Os bombardeamentos ocorrem num momento de intensificação dos confrontos entre os rebeldes houthis, alinhados com o Irão, e as forças governamentais, apoiadas pela coligação liderada pela Arábia Saudita, especialmente nos arredores da cidade de Taiz. As forças governamentais iemenitas afirmaram hoje ter repelido uma grande ofensiva dos houthis nas frentes sul e leste de Taiz, com o apoio da aviação saudita, segundo informou o porta-voz militar Majid al-Nuzaili. Em comunicado, Al-Nuzaili afirmou que as aeronaves da coligação liderada por Riade realizaram 91 ataques aéreos contra posições, reforços e equipamento militar dos insurgentes em diferentes frentes da província, bem como no monte Sabir e no distrito de Mashra wa Hadnan. O porta-voz assegurou que os confrontos fizeram 660 baixas entre os houthis, embora não tenha especificado quantas correspondem a mortos ou feridos nas últimas 24 horas. O conflito entre os houthis e as forças governamentais intensificou-se nos últimos meses, após vários anos de relativa acalmia na sequência da trégua mediada pelas Nações Unidas em 2022. Leia Também: Hutis acusam sauditas de matarem 26 em ataque contra trabalhadores no Iémen",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Último Euromilhões de 2026 sem totalistas. O que vem para Portugal?",
+   "enlace": "https://www.noticiasaominuto.com/pais/3106488/ultimo-euromilhoes-de-2026-sem-totalistas-o-que-vem-para-portugal#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-29T21:47+00:00",
+   "vista": "2026-12-29T22:29+00:00",
+   "resumen": "",
+   "texto": "Ninguém acertou na chave do Euromilhões desta terça-feira, dia 29 de dezembro, a última do ano de 2026. No entanto, há boas notícias para dois apostadores no estrangeiro que arrecadaram 266.405,90 euros cada. O terceiro prémio do sorteio também saiu a dois apostadores no estrangeiro, que se traduz num montante de 62.263,44 euros. Quatro apostadores, de um total de 22, registaram o boletim em Portugal, arrecadando assim o quarto prémio, no valor de 1.763,04 euros. Uma vez que não houve totalistas, o primeiro Euromilhões do ano de 2027 terá um jackpot de 25 milhões de euros. Recorde abaixo a chave ordenada: Números: 13 - 26 - 35 - 36 - 37 Estrelas: 6 e 10 Nota: A divulgação destes resultados não dispensa a consulta na página oficial dos Jogos da Santa Casa da Misericórdia . Fecha 2026 com chave de ouro? Os números do Euromilhões desta 3.ª-feira Já é conhecida a chave do sorteio do Euromilhões desta terça-feira, dia 29 de dezembro, que vale 17 milhões de euros. Será que termina 2026 milionário? Notícias ao Minuto | 20:26 - 29/12/2026",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Colômbia diz no Conselho da ONU que é vítima do \"regime cubano\"",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3106486/cuba-colombia-diz-no-conselho-de-seguranca-da-onu-que-e-vitima-do-regime-cubano#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-29T21:44+00:00",
+   "vista": "2026-12-29T22:29+00:00",
+   "resumen": "",
+   "texto": "O embaixador da Colômbia nas Nações Unidas, Mauricio Gaona, disse hoje perante o Conselho de Segurança da ONU que o seu país é vítima do \"regime cubano\", o qual acusou de acolher e apoiar durante décadas grupos guerrilheiros. \"Nós somos vítimas do regime cubano, não estamos a falar de uma mera questão de drones ou de um risco potencial de que possuam um arsenal (...), estamos a falar de história\", afirmou Gaona durante a sua intervenção na sessão de emergência do Conselho de Segurança da ONU. O diplomata acrescentou: \"A Colômbia tem sido uma vítima direta do regime, mas outros países também o foram. Não podemos esquecer que a Comissão Interamericana de Direitos Humanos (CIDH) qualificou as violações do regime como massivas, graves e sistemáticas\". Gaona lembrou que Cuba acolheu as negociações entre o Governo e a guerrilha das Forças Armadas Revolucionárias da Colômbia (FARC), que terminaram com um acordo de paz em 2016, assim como os diálogos que falharam com o Exército de Libertação Nacional (ELN), cujos chefes, segundo o atual Governo, estão na ilha. A declaração do diplomata surge um dia depois de o Governo da Colômbia aplaudir a \"ação militar\" dos Estados Unidos contra \"o regime cubano\", depois de o país, liderado por Donald Trump, ter realizado na madrugada de segunda-feira um ataque a instalações militares na ilha. Por seu lado, o representante de Cuba na ONU, Ernesto Soberón, disse também hoje que o Governo da Colômbia acabará no \"lixo da história\", depois de o seu embaixador nas Nações Unidas ter justificado o ataque dos Estados Unidos à ilha. \"A história colocará o atual governo da Colômbia e o seu representante nas Nações Unidas [Mauricio Gaona] no lugar que lhes corresponde: no lixo da história\", afirmou Soberón também na sessão do Conselho de Segurança convocada de emergência após os ataques de Washington a Havana. O embaixador cubano recordou que Cuba foi, em 2016, a sede da assinatura do acordo final para a terminação do conflito e a construção de uma paz estável e duradoura na Colômbia. A Colômbia rompeu as suas relações diplomáticas com Cuba no passado dia 14, depois de ordenar a expulsão do embaixador cubano em Bogotá, Carlos de Céspedes Piedra, argumentando coerência com os princípios democráticos, defesa dos direitos humanos e liberdades fundamentais, como parte do seu realinhamento com Washington. Nesse sentido, Gaona defendeu hoje que \"nenhuma pretensão de soberania pode eliminar a pretensão legítima de liberdade\" dos cidadãos cubanos. \"Um poder que reprime a liberdade de milhões é simplesmente uma tirania (...). O titular inalienável desse direito é o povo, não o regime\", frisou o embaixador colombiano, que indicou que, nesse contexto, \"o direito internacional não pode ser usado como desculpa [para defender a soberania], nem pode ocultar violações dos direitos humanos\". O Conselho de Segurança das Nações Unidas reuniu-se hoje de urgência, a pedido da Rússia e China, após o ataque dos Estados Unidos (EUA) a Cuba. As Forças Armadas dos Estados Unidos lançaram na segunda-feira 32 bombas de precisão sobre o porto de Havana, anunciou no mesmo dia o Presidente norte-americano, Donald Trump, afirmando que o ataque teve como alvo uma instalação militar e que foi \"um êxito absoluto\". Trump indicou que as forças norte-americanas realizaram \"um ataque de precisão\" para \"eliminar o programa de drones e mísseis ofensivos\" cubanos, ameaçando com um \"ataque devastador\", caso Cuba decida ripostar. O ataque fez um ferido, segundo as autoridades cubanas, que denunciaram a manobra norte-americana como um \"ato criminoso\" e uma \"agressão injustificada\", alegando que Cuba é \"uma nação pacífica\" e \"não representa qualquer ameaça\". Leia Também: Cuba: EUA aliviam restrições a voos sobre Cuba mas perturbações persistem",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Prestianni fez a remontada na Luz, mas é festejo que dá que falar",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3106487/prestianni-fez-a-remontada-na-luz-mas-e-festejo-que-da-que-falar#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-29T21:40+00:00",
+   "vista": "2026-12-29T22:29+00:00",
+   "resumen": "",
+   "texto": "Houve um momento apoteótico no Estádio da Luz pouco depois do golo do empate no dérbi entre Benfica e Sporting desta terça-feira, quando Gianluca Prestianni deu a volta ao resultado aos 34 minutos e foi festejar... no meio dos adeptos. Claudio Echeverri fez tudo bem e serviu o compatriota argentino para rematar em jeito e colocado para bater o guarda-redes Kaique Pereira e colocar as bancadas da catedral em 'brasa'. O festejo foi 'à moda de João Palhinha', já que foi até ao topo sul celebrar entre os adeptos do Benfica, tal como aconteceu quando o médio ex-Sporting fez o golo da vitória perto do fim diante do Sp. Braga. Confira o vídeo. Leia Também: Quem mais podia ser? Foi desta forma que Pavlidis fez 'explodir' a Luz",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Quem mais podia ser? Foi desta forma que Pavlidis fez 'explodir' a Luz",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3106485/quem-mais-podia-ser-foi-desta-forma-que-pavlidis-fez-explodir-a-luz#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-29T21:29+00:00",
+   "vista": "2026-12-29T22:29+00:00",
+   "resumen": "",
+   "texto": "A resposta chegou do Benfica ao golo madrugador do Sporting chegou ainda na primeira parte, com o suspeito do costume a fazer mais um tiro certeiro na conta pessoal da temporada, no dérbi da 16.ª jornada da I Liga, nesta terça-feira. Um pontapé de canto batido à esquerda do ataque das águias encontrou várias peças de Marco Silva para empurrar para o fundo das redes, mas foi mesmo Vangelis Pavlidis que conseguiu empatar o jogo, depois de quatro tentativas bloqueadas por Kaique ou pela defesa leonina. Confira o vídeo. Leia Também: À lei da 'bomba'. O golo de Zalazar que abriu o ativo no Benfica-Sporting",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "PSP lembra que festejar o Ano Novo com armas de fogo é ilegal",
+   "enlace": "https://rr.pt/noticia/pais/2026/12/29/psp-lembra-que-festejar-o-ano-novo-com-armas-de-fogo-e-ilegal/499291/?utm_medium=rss",
+   "publicada": "2026-12-29T22:25+00:00",
+   "vista": "2026-12-29T22:29+00:00",
+   "resumen": "Polícia de Segurança Pública terá também um número alargado de agentes a trabalhar em vários outros eventos na capital e nos outros concelhos da Grande Lisboa.",
+   "texto": "PSP lembra que festejar o Ano Novo com armas de fogo é ilegal\n29 dez, 2026 - 22:25 • Lusa\nPolícia de Segurança Pública terá também um número alargado de agentes a trabalhar em vários outros eventos na capital e nos outros concelhos da Grande Lisboa.\nA PSP de Lisboa apelou esta terça-feira aos cidadãos que não festejem o Ano Novo com disparos de armas de fogo, salientando que terá um dispositivo atento nos concelhos da Grande Lisboa onde tem responsabilidades.\nNo âmbito da apresentação do programa de festas de fim de ano no Terreiro do Paço, o intendente da Polícia de Segurança Pública (PSP) de Lisboa Iúri Rodrigues destacou que a PSP terá também um número alargado de polícias a trabalhar em vários outros eventos na capital e nos outros concelhos da Grande Lisboa.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\n\"Temos o dispositivo preparado para reagir a situações... Só temos de apelar que as pessoas não façam recurso de armas de fogo para festejar. Portanto, isso não é seguro, não é adequado\", afirmou.\nIúri Rodrigues realçou ainda que o Comando Metropolitano de Lisboa (Cometlis) foi reforçado com 500 polícias e terá um dispositivo em alerta em Lisboa, Cascais, Oeiras, Sintra, Vila Franca de Xira, Loures, Odivelas e Amadora.\nAno Novo\nPassagem de ano em Lisboa: 300 drones, fogo-de-artifício e Mizzy Miles prometem espetáculo no Terreiro do Paço\nA festa de passagem de ano no Terreiro do Paço dev(...)\n\"Iremos reagir de forma segura e adequada e iremos perseguir penalmente, naturalmente orientados pelo Ministério Público, quaisquer situações suspeitas de posse indevida ou uso indevido de arma de fogo\", disse.\nEm 03 de janeiro deste ano, a PSP identificou cerca de três dezenas de pessoas numa operação de fiscalização no Bairro Alfredo Bensaúde, nos Olivais, em Lisboa, depois de nas redes sociais terem sido divulgadas imagens de disparos para o ar com armas de fogo proibidas por quatro homens na noite da passagem de ano.\n\"O apelo que deixamos a todos é que celebrem de forma responsável, quer na Praça do Comércio, quer em qualquer zona da Área Metropolitana de Lisboa, respeitando os terceiros, evitar a utilização de armas de fogo ou até de artifícios pirotécnicos, que são perigosos, para que corra tudo bem e que seja um dia de festa e não um dia a lamentar\", concluiu hoje o responsável.\nSegundo a PSP, disparar armas de fogo para o ar na passagem do ano \"não é uma tradição\", mas um crime \"com consequências penais graves\", perigoso e potencialmente mortal.\n- Noticiário das 20h\n- 29 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Dois F-16 colidem em pista de aeroporto nos ​EUA",
+   "enlace": "https://rr.pt/noticia/mundo/2026/12/29/dois-f-16-colidem-em-pista-de-aeroporto-nos-eua/499290/?utm_medium=rss",
+   "publicada": "2026-12-29T22:21+00:00",
+   "vista": "2026-12-29T22:29+00:00",
+   "resumen": "Acidente aconteceu no Aeroporto Internacional de Tucson e está a ser investigado. Pilotos escaparam ilesos.",
+   "texto": "Estados Unidos\nDois F-16 colidem em pista de aeroporto nos EUA\n29 dez, 2026 - 22:21 • Ricardo Vieira, com Reuters\nAcidente aconteceu no Aeroporto Internacional de Tucson e está a ser investigado. Pilotos escaparam ilesos.\nDois caças F-16 chocaram esta terça-feira na pista do Aeroporto Internacional de Tucson, no estado norte-americano do Arizona. \nOs pilotos escaparam aparentemente ilesos, segundo um porta-voz da Força Aérea dos Estados Unidos.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\n“Neste momento, os pilotos estão a ser submetidos a avaliações médicas. A nossa prioridade imediata é garantir a segurança e o bem-estar dos nossos militares e da comunidade envolvente”, indica a mesma fonte.\nA colisão em plena pista provocou um incêndio, que foi extinto pelas equipas de emergência.\nOs caças F-16 pertencem à 162.ª Ala, uma unidade da Guarda Nacional Aérea do Arizona.\nImagens ainda não verificadas, divulgadas nas redes sociais, mostram dois F-16 na placa do aeroporto, cobertos por uma substância que aparenta ser espuma de combate a incêndios.\nUm controlador aéreo ordenou que um F-16 parasse a marcha na pista, para deixar outro avião passar, e foi atingido na zona da cauda pelo outro caça, indica a Autoridade de Aviação Civil dos Estados Unidos (FAA, na sigla inglesa), que vai abrir uma investigação ao incidente.\n- Noticiário das 20h\n- 29 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Empate arrancado nos descontos",
+   "enlace": "https://rr.pt/bola-branca/noticia/futebol-nacional/2026/12/29/empate-arrancado-nos-descontos/499288/?utm_medium=rss",
+   "publicada": "2026-12-29T21:43+00:00",
+   "vista": "2026-12-29T22:29+00:00",
+   "resumen": "Pawels marcou aos 90+5. Veja o resumo da partida.",
+   "texto": "I Liga\nEmpate arrancado nos descontos\n29 dez, 2026 - 21:43\nPawels marcou aos 90+5. Veja o resumo da partida.\nO Casa Pia empatou 2-2 diante do Famalicão em partida da jornada 16 da I Liga. O golo do empate surgiu apenas nos descontos.\nPela equipa minhota marcaram Aranda e Koutsias.\nJá pelos gansos marcaram Mo Salah e Pawels, este aos 90+5.\nCom este empate, o Famalicão chega aos 16 pontos e o Casa Pia sobe aos 12 pontos.\nVeja o resumo da partida:\n- Bola Branca 18h14\n- 29 dez, 2026\nComentários",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Câmara do Porto dá \"resposta de alojamento\" a pessoas sem-abrigo na Praça D. João I",
+   "enlace": "https://rr.pt/noticia/pais/2026/12/29/camara-do-porto-da-resposta-de-alojamento-a-pessoas-sem-abrigo-na-praca-d-joao-i/499287/?utm_medium=rss",
+   "publicada": "2026-12-29T21:34+00:00",
+   "vista": "2026-12-29T22:29+00:00",
+   "resumen": "Intervenção \"não se esgota na disponibilização de uma cama\", mas inclui \"acompanhamento social, alimentação, higiene, cuidados de saúde e encaminhamento para respostas de integração\", indica a autarquia liderada por Pedro Duarte.",
+   "texto": "Acampada\nCâmara do Porto dá \"resposta de alojamento\" a pessoas sem-abrigo na Praça D. João I\n29 dez, 2026 - 21:34 • Lusa\nIntervenção \"não se esgota na disponibilização de uma cama\", mas inclui \"acompanhamento social, alimentação, higiene, cuidados de saúde e encaminhamento para respostas de integração\", indica a autarquia liderada por Pedro Duarte.\nA Câmara do Porto está a preparar e disponibilizar uma \"resposta de alojamento para todas as pessoas atualmente sinalizadas\" na Praça D. João I que, desde o início da Acampada, lá têm dormido, lê-se numa carta enviada esta terça-feira.\n\"Está a ser preparada e disponibilizada resposta de alojamento para todas as pessoas atualmente sinalizadas no local, mediante a avaliação individual das necessidades, o contacto direto por equipas técnicas, bem como a identificação da resposta mais adequada em articulação com os equipamentos municipais e as entidades da rede social\", pode ler-se numa carta enviada pelos serviços jurídicos da Câmara do Porto à Acampada, a que a Lusa teve acesso.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\nSegundo a missiva, o município tem acionado os serviços de intervenção social e o Núcleo de Planeamento e Intervenção Sem-Abrigo (NPISA) do Porto para fazer \"avaliação e encaminhamento das pessoas em situação de sem-abrigo\" que dormem na praça, uma situação \"referida inclusivamente pelos próprios promotores da manifestação\".\nA autarquia reforça que a intervenção \"não se esgota na disponibilização de uma cama\", mas inclui \"acompanhamento social, alimentação, higiene, cuidados de saúde e encaminhamento para respostas de integração\".\n\"A efetivação do alojamento depende necessariamente da aceitação das pessoas abrangidas, não podendo o município impor-lhes coercivamente determinada resposta social\", pode ler-se.\nNo mesmo documento, os serviços jurídicos municipais referem que a recusa de uma resposta também não confere \"título para a instalação ou manutenção de tendas em domínio público\", que foi o objeto da comunicação, após os manifestantes entregarem novo pré-aviso de manifestação, desta feita até 31 de janeiro, para o local onde têm protestado desde 10 de outubro, quando começou a Acampada.\nSegundo a Câmara do Porto, a pernoita de pessoas em situação de sem-abrigo em tendas naquele local não configura uma ação de protesto, tendo antes \"uma finalidade material de abrigo\", e aquelas pessoas merecem resposta social adequada, individualizada e digna, mas não transforma a ocupação material da praça num elemento automaticamente abrangido pelo direito de manifestação\".\nA 21 de dezembro, a Acampada enviou uma carta à Câmara do Porto a exigir uma reunião urgente para o \"acolhimento adequado\" das pessoas em situação de sem-abrigo na Praça D. João I que varia \"entre 30 a 60 consoante a noite\".\nNuma carta endereçada ao presidente da Câmara, Pedro Duarte (PSD/CDS-PP/IL), mas também ao coordenador do Serviço Municipal de Proteção Civil e ao Centro Distrital do Porto da Segurança Social, o movimento pelo direito à habitação exige a possibilidade de uma \"ativação imediata de um acolhimento adequado\" das pessoas que têm pernoitado em tendas no local onde começaram os protestos.\nPropunham então uma reunião presencial \"a 28, 29 ou 30 de dezembro\", que não se realizou, e para a qual, segundo explicaram à Lusa, ainda não tiveram resposta.\nEsta carta enviada pelos manifestantes, que foi aprovada em assembleia popular no domingo, surgiu depois de Pedro Duarte ter prometido intervir no local, em declarações à Renascença, aludindo a uma instrumentalização das pessoas sem-abrigo para fins políticos.\nAquele coletivo tem assegurado uma cantina popular, cuidados básicos de saúde e acompanhamento social a quem dorme na praça, lembram, mesmo com muito frio, e criticam a resposta que \"não é contínua e é insuficiente\" do centro de pernoita, a que Pedro Duarte também se referiu no sábado.\n\"Se existem 120 camas [no Centro de Pernoita] porque continuam pessoas a dormir no chão a quatro graus e à chuva?\", questionam.\nNa carta enviada às várias instituições, incluindo à coordenadora do NPISA do Porto, a vereadora Gabriela Queiroz, eleita nas listas de Pedro Duarte, o movimento lembra que o Plano de Contingência para Pessoas em Situação de Sem-abrigo para o tempo frio estabelece temperaturas mínimas e ignora outros fenómenos adversos.\nO Público noticiou este mês que \"brigadas\" da Câmara e da PSP têm instado pessoas em situação de sem-abrigo a sair dos locais onde dormem e recolhido os seus bens na cidade quando estes estão ausentes, citando constitucionalistas que dizem não ver base legal para esta intervenção.\nA Acampada tem ocupado a Praça D. João I desde 10 de outubro, mesmo tendo sido alvo de três cargas policiais com recurso a bastonadas, e protestado pelo direito à habitação, tendo já reunido com a Câmara do Porto e o Presidente da República, António José Seguro, além da Secretaria de Estado da Habitação.\n- Noticiário das 20h\n- 29 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias Ahora",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Concentraciones en Gran Canaria y Tenerife en solidaridad con el pueblo cubano invocan la historia compartida y \"la lucha antiimperialista\"",
+   "enlace": "https://www.eldiario.es/canariasahora/sociedad/concentraciones-gran-canaria-tenerife-solidaridad-pueblo-cubano-invocan-historia-compartida-lucha-antiimperialista_1_13765421.html",
+   "publicada": "2026-12-29T22:00+00:00",
+   "vista": "2026-12-29T22:29+00:00",
+   "resumen": "Colectivos isleños condenan la agresión estadounidense, reclaman el fin del embargo y rescatan la historia de emigración que une ambas orillas del Atlántico Cazas F35, explosiones y vuelos cancelados: así se desarrolló el ataque de EEUU a Cuba, hora a hora La historia compartida de Cuba y Canarias escuece en la memoria de los isleños de uno y otro lado del Atlántico 24 horas después del ataque estadounidense. Se escuchan en los medios de comunicación, durante todo el día, acentos y palabras que en Canarias no son extrañas. De hecho, testigos del ataque sobre La Habana aseguraron que “sintieron",
+   "texto": "CRÓNICA\n                        \n        \n            \n                                Concentraciones en Gran Canaria y Tenerife en solidaridad con el pueblo cubano invocan la historia compartida y “la lucha antiimperialista”\n            \nLa historia compartida de Cuba y Canarias escuece en la memoria de los isleños de uno y otro lado del Atlántico 24 horas después del ataque estadounidense. Se escuchan en los medios de comunicación, durante todo el día, acentos y palabras que en Canarias no son extrañas. De hecho, testigos del ataque sobre La Habana aseguraron que “sintieron las bombas”, verbo que en Canarias se emplea también como oír, pero no es solo oír: es escuchar con todo el cuerpo, algo que atraviesa.\nUn día después de ese ataque, diferentes asociaciones radicadas en Gran Canaria se reunieron a los pies de la estatua de Galdós, en la plaza de la Feria, en una concentración contra el imperialismo y la injerencia de Estados Unidos sobre el país, en una violación del derecho internacional.\nHistoria compartida\nAdemás de un llamamiento a una respuesta internacional contundente, con consignas como “Abajo el bloqueo” o “Manos yanquis fuera de Cuba”, el encuentro sirvió para recordar los lazos históricos de ida y vuelta. “Los canarios fuimos a trabajar a Cuba y a construir un futuro en común, no fuimos a colonizar y, tras una historia compartida, nos llaman los isleños para diferenciarnos del resto de España”, aseguraba Carmelo Suárez, portavoz de la Red de Solidaridad Canario Cubana. Suárez recuerda cómo muchos canarios que emigraron a Cuba se fueron huyendo “del hambre de comer tunos secos”.\nLos discursos\nEn un momento del encuentro, una mujer interrumpió la lectura del manifiesto para criticar que “las palabras son muy bonitas, pero hay que vivir en Cuba para saber lo que hay”.\nTras la interrupción, la Red hizo un llamamiento al pueblo canario para que se sitúe “al lado de la revolución cubana, de su soberanía y de su proyecto socialista” y exigió una movilización mundial “sostenida y coordinada”, bajo la consigna “Cuba no es un peligro, el bloqueo sí”.\nDurante el acto anocheció y dos niños jugaban alrededor de la estatua de Galdós, como si de un abuelo resignado se tratara. Quedó flotando en el aire la pregunta de cómo habría sido él cronista de estos días y la duda de si podrán las palabras bonitas sanar realmente al lector en tiempos de guerra.\nLa concentración en Tenerife\nEn paralelo, la convocatoria Canarias con Cuba difundió en Tenerife el Manifiesto por la paz y la soberanía de Cuba frente a la agresión imperialista, suscrito por organizaciones “y personas” que condenan la agresión de Estados Unidos contra Cuba. El texto, leído en la plaza de la Concepción de La Laguna, sitúa el bombardeo del puerto de La Habana como un nuevo paso en una escalada que, según los firmantes, viene de décadas atrás: el embargo comercial bajo la presidencia de Kennedy, la invasión de Bahía de Cochinos y el bloqueo.\nEl texto califica el ataque de “agresión injustificada y premeditada” y sostiene también que viola el derecho internacional, la Carta de Naciones Unidas y la Proclama de América Latina y el Caribe como Zona de Paz.\nEl manifiesto termina también con un llamamiento a la movilización popular en Canarias en solidaridad con el pueblo y el gobierno cubanos, y reclama su derecho a la soberanía plena, “sin bloqueos ni acciones militares ni otras medidas de coerción y presión”.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Telde escribe una página histórica de su Policía Local con la emotiva toma de posesión de 11 nuevos oficiales",
+   "enlace": "https://www.canarias7.es/canarias/gran-canaria/telde-escribe-pagina-historica-policia-local-emotiva-20261229221453-nt.html",
+   "publicada": "2026-12-29T21:15+00:00",
+   "vista": "2026-12-29T22:29+00:00",
+   "resumen": "El Teatro Municipal Juan Ramón Jiménez acoge una solemne ceremonia institucional que pone fin a veinte años sin promociones internas a esta categoría",
+   "texto": "Telde escribe una página histórica de su Policía Local con la emotiva toma de posesión de 11 nuevos oficiales\nEl Teatro Municipal Juan Ramón Jiménez acoge una solemne ceremonia institucional que pone fin a veinte años sin promociones internas a esta categoría\nTelde\nLa Policía Local de Telde ha escrito este martes una de las páginas más significativas de su historia reciente. El Teatro Municipal Juan Ramón Jiménez ... se convirtió en el escenario de una emotiva y solemne ceremonia institucional con motivo de la toma de posesión de once oficiales en prácticas, un acontecimiento que pone fin a veinte años sin promociones internas a esta categoría profesional en el municipio.\nEl acto, presidido por el alcalde de Telde, Juan Antonio Peña, junto al jefe de la Policía Local, Félix Ramos, y la secretaria, Sandra Jiménez, congregó a representantes de distintos cuerpos y fuerzas de seguridad, autoridades del Cabildo de Gran Canaria y de otras instituciones públicas, miembros de la Corporación municipal, representantes de colectivos culturales, deportivos y del tejido asociativo de la ciudad, compañeros del cuerpo y familiares de los protagonistas.\nLa ceremonia, conducida por José Croissier y acompañada por la actuación musical del Cuarteto Atlántico, combinó la solemnidad propia de un acto institucional con la emoción de quienes han esperado durante buena parte de su trayectoria profesional la oportunidad de asumir nuevas responsabilidades dentro de la Policía Local.\nEspecial protagonismo tuvieron las familias de los 11 oficiales, testigos directos de los años de dedicación, estudio, sacrificio y esfuerzo personal que han acompañado a cada uno de ellos hasta alcanzar este momento.\nLa promoción interna, impulsada por mandato expreso del alcalde a través de la Concejalía de Recursos Humanos, da respuesta a una reivindicación histórica del cuerpo policial teldense y supone un importante avance en la recuperación de la carrera profesional de sus integrantes.\nDesde 2006, Telde no convocaba un procedimiento selectivo para acceder a la categoría de oficial. Una circunstancia que había limitado durante dos décadas las posibilidades de crecimiento profesional de sus agentes y que había dejado al cuerpo con una estructura de mandos integrada por únicamente dos oficiales en activo.\nLos once profesionales han superado el correspondiente concurso-oposición y afrontan ahora un periodo de formación especializada y 600 horas de prácticas, previo a su nombramiento definitivo en la nueva categoría.\nLa jornada contó, además, con un significado especial para la historia de la igualdad en el municipio. Entre los integrantes de la promoción se encuentra Faina Cruz Déniz, primera mujer que accede a la escala de mandos de la Policía Local de Telde y número uno del procedimiento selectivo, tras 24 años de servicio en el cuerpo.\nEl alcalde de Telde, Juan Antonio Peña, puso en valor durante la ceremonia la dimensión humana del acontecimiento, más allá de su trascendencia administrativa y organizativa.\n«Hay días en los que uno siente especialmente el orgullo y la responsabilidad de ser alcalde de su ciudad, y este es, sin duda, uno de ellos. Hoy tenemos delante a 11 profesionales que han dedicado buena parte de sus vidas a Telde, que han esperado su oportunidad y que han demostrado estar preparados para asumir nuevas responsabilidades», expresó el regidor.\nEl primer edil dedicó unas palabras especiales a las familias de los protagonistas, reconociendo su papel en un oficio marcado por los horarios, la exigencia, las renuncias personales y la responsabilidad inherente al uniforme.\n«Quienes hoy reciben este reconocimiento son 11 policías, pero detrás de cada uno de ellos hay una familia que también ha recorrido este camino. A ustedes, que han compartido sus preocupaciones, sus horas de estudio, sus ausencias y sus ilusiones, también les pertenece una parte importante de esta noche».\nEl alcalde hizo extensivo su agradecimiento a la Concejalía de Recursos Humanos y a su personal técnico, a la Jefatura de la Policía Local, al conjunto de mandos y a los integrantes del tribunal calificador por su implicación en el desarrollo del procedimiento.\nLa ceremonia sirvió también para formalizar la toma de posesión como funcionario de carrera de un agente perteneciente al proceso selectivo de las 33 plazas de Policía Local convocado a finales de 2020.\nEl agente se incorporó al procedimiento con posterioridad al resto de sus compañeros, cuando estos ya se encontraban en prácticas, tras la renuncia de uno de los aspirantes inicialmente seleccionados y el llamamiento al siguiente candidato por orden de clasificación.\nUna vez superadas todas las fases correspondientes, el profesional adquirió este martes la condición de funcionario de carrera, sumándose a los 32 compañeros que formalizaron su nombramiento definitivo el pasado 3 de septiembre en la ermita de San Pedro Mártir.\nLa ceremonia de este martes trasciende los nombramientos individuales y representa el inicio de una nueva etapa para la Policía Local de Telde, con una estructura de mandos más sólida, nuevas posibilidades de desarrollo profesional y una mayor capacidad de organización y planificación de los servicios.\nEl Teatro Municipal Juan Ramón Jiménez fue testigo de una noche de orgullo colectivo, de reconocimiento al servicio público y de encuentro entre la institución, la Policía Local y la sociedad teldense.\nUna noche para la historia del cuerpo y, especialmente, para doce profesionales y sus familias, que cierran el año 2026 viendo cumplida una de las metas más importantes de sus vidas profesionales.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Remontada grandiosa del Heidelberg para ganar la Supercopa de España con todos los honores",
+   "enlace": "https://www.canarias7.es/deportes/mas-deportes/voleibol/remontada-grandiosa-heidelberg-ganar-supercopa-espana-honores-20261229212408-nt.html",
+   "publicada": "2026-12-29T20:24+00:00",
+   "vista": "2026-12-29T22:29+00:00",
+   "resumen": "Tras ir perdiendo 0-2, reacción de raza y orgullo frente al Cajasol Andalucía que permite despedir 2026 a lo grande",
+   "texto": "Remontada grandiosa del Heidelberg para ganar la Supercopa de España con todos los honores\nTras ir perdiendo 0-2, reacción de raza y orgullo frente al Cajasol Andalucía que permite despedir 2026 a lo grande\nEfe\nAlmeria\nEl Heidelberg Volkswagen volvió a proclamarse campeón de la Supercopa de España tras remontar un 2 a 0 en una final épica ante el Fundación ... Cajasol Andalucía y terminar imponiéndose por 2 a 3 con parciales de 25-22, 25-22, 18-25, 17-25 y 10-15, en un encuentro que pasará a la historia gracias a la espectacular remontada del conjunto grancanario, que lograba así su segundo título de la Supercopa de España de manera consecutiva.\nEl encuentro comenzó con ambos equipos testando su nivel de nervios y su capacidad para entrar al partido, lo que dejó un tanteo que se extendió hasta el 8-8 con fallos al servicio a cada lado de la pista. Un bloqueo de Blanca Martínez y la contundencia de Winderlys Medina en zona 4 dieron la primera brecha a las colegiales (9-12).\nLa eficacia de Fundación Cajasol Andalucía en el bloqueo les permitió recortar la diferencia y ponerse por delante con un parcial de 6-1, una reacción que obligó a Gabriel Navarro a pedir su primer tiempo muerto para reconducir el set (15-13). La entrada en calor de Sulian Matienzo volvió a igualar el marcador (19-19), aunque las andaluzas ejecutaron un arreón que les adjudicó el primer set (25-22), apoyadas en una gran defensa.\nA pesar del golpe, el Heidelberg Volkswagen encajó bien la pérdida de la manga con una gran Winderlys Medina en el remate (8-8), aunque dos bloqueos y un saque directo de las sevillanas amplió el marcador y Navarro tuvo que parar el encuentro (12-9) en el inicio del segundo set. Matienzo y Sansó no dieron el brazo a torcer y reeditaron la igualdad en el 19-19. Fundación Cajasol Andalucía subió el listón defensivo de nuevo y apretaron para llevarse el segundo set (25-22).\nSin bajar los brazos con el marcador adverso, el Heidelberg Volkswagen salió con otro aire al tercer set e instaló un parcial de salida de 0-4, una ventaja que, por un momento, se diluyó hasta el 7-8. En ese momento caliente apareció una enorme Blanca Martínez, que sumó bloqueos y saques directos para que las grancanarias pusieran la directa (10-17).\nBianca Polo entró al saque y ayudó a las andaluzas a minimizar la distancia, pero la firmeza de Matienzo y Medina por zona 4, sumado a otro saque directo de Dayana Segovia permitió a las insulares encaminar la tercera manga (13-22). Una suave finta de Sulian Matienzo dio una vida extra al Heidelberg Volkswagen con la consecución del set (18-25).\nEl impulso anímico de continuar en el partido brindó a las canarias un inicio brillante con la contundencia de Louise Sansó en el bloqueo, que sirvió para instalar un comienzo de 5-11, incluido un punto loco en defensa que cayó del lado de la red colegial. Irene de Blas recuperó el tono sevillano y estrechó el margen, aunque las grancanarias aguantaron el empujón (14-19).\nBlanca Martínez y Louise Sansó se hicieron enormes en el centro de la red y cerraron la puerta a los acercamientos de Fundación Cajasol Andalucía para mantener vivo el partido y forzar la quinta manga en una final de infarto (17-25).\nEl quinto set empezó con la máxima emoción y una Dayana Segovia muy segura en el remate por zona 2. Un nuevo golpe de Blanca Martínez y un bloqueo largo de Matienzo abrió la primera pequeña brecha (7-9). La determinación colegial imperó en el final de set y dio alas a grancanarias para cerrar una épica remontada y revalidar el título de Supercopa de España (10-15), con un punto final de Winderlys Medina que terminaba dando la victoria a las colegiales.\nFicha técnica:\n2 – Fundación Cajasol Andalucía: Isabel Barón (líbero), Elia Rodríguez (-), Bianca Polo (1), Carla Pérez (-), Irene de Blas (11), Inma Lavado (8), Sophia Meyers (16), Marissa Stockman (1), Ana Cecilia Lopes (1), María Lopes (11), Lucía Prol (-), Zayna Meyer (5), Megan Wilson (9) y Jenaisya Moore (13).\nEntrenador: Ricardo Torronteras.\n3 – Heidelberg Volkswagen: Mireia Guilabert (-), Florencia Giglio (-), Dayana Segovia (15), María Pérez (-), Alessandra Hurtado (-), Blanca Martínez (15), Karla Santana (-), Alejandra del Burgo (2), Claudia Figueroa (líbero), Louise Sansó (8), Winderlys Medina (13) y Sulian Matienzo (28).\nEntrenador: Gabriel Navarro.\nParciales: 25-22, 25-22, 18-25, 17-25 y 10-25.\nÁrbitros: Rafael González y Juan Antonio Pedrosa.\nIncidencias: encuentro correspondiente a la final de la Supercopa de España, disputado en el Palacio de los Juegos del Mediterráneo de Almería.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "Ramírez admite que la UD «está activa» de cara al mercado invernal: «Claro que haremos algo»",
+   "enlace": "https://www.canarias7.es/deportes/ud-las-palmas/ramirez-admite-activa-cara-mercado-invernal-claro-20261229211326-nt.html",
+   "publicada": "2026-12-29T20:18+00:00",
+   "vista": "2026-12-29T22:29+00:00",
+   "resumen": "El presidente insiste en que la recuperación de lesionados dará «un mayor nivel competitivo» al equipo aunque sin renunciar a las opciones para incorporar altas",
+   "texto": "Ramírez admite que la UD «está activa» de cara al mercado invernal: «Claro que haremos algo»\nEl presidente insiste en que la recuperación de lesionados dará «un mayor nivel competitivo» al equipo aunque sin renunciar a las opciones para incorporar altas\nLas Palmas de Gran Canaria\n«La UD está activa de cara al mercado invernal y claro que haremos algo». Así se pronunció en la noche de este martes ... Miguel Ángel Ramírez, poco antes de la cena de Navidad con la primera plantilla en la restaurante Río Miño, cuando fue cuestionado por los movimientos que se pueden realizar en la ventana de transferencias que se abre en enero.\n«No puedo estar desvelando si voy a hacer esto o lo otro porque tendría que salir un jugador. Queda un mes por delante y haremos lo que tengamos que hacer. Ahora vamos a adquirir un mayor nivel competitivo con la recuperación de jugadores y hay que centrarse, también, en que los puntos del derbi se queden en casa», apuntó.\nCuestionado acerca de las entradas ya despachadas para la cita del domingo ante el Tenerife, dijo que se han vendido «en torno a 21.000», en las que se incluye el sector visitante y el cupo de clubes conveniados, que especificó son de pago y se cobran «a través de la Fundación»\n«Estamos muy contentos porque vamos a estar 22.000-23.000 espectadores en el estadio, un aforo bastante bueno teniendo en cuenta que en el, Estadio Insular no cabía tanta gente», añadió.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "El Rocasa Gran Canaria pone el broche a 2026 con un nuevo triunfo a domicilio ante Lobas Alimerka Oviedo (29-31)",
+   "enlace": "https://www.canarias7.es/deportes/mas-deportes/balonmano/rocasa-gran-canaria-pone-broche-2026-nuevo-20261229210615-nt.html",
+   "publicada": "2026-12-29T20:07+00:00",
+   "vista": "2026-12-29T22:29+00:00",
+   "resumen": "Las teldenses encandenan seis jornadas consecutivas sin conocer la derrota en liga",
+   "texto": "El Rocasa Gran Canaria pone el broche a 2026 con un nuevo triunfo a domicilio ante Lobas Alimerka Oviedo (29-31)\nLas teldenses encandenan seis jornadas consecutivas sin conocer la derrota en liga\nLas Palmas de Gran Canaria\nTras más de un mes sin competición oficial debido al parón internacional, el Rocasa Gran Canaria retomó este martes la actividad en la Liga Guerreras ... Iberdrola. El conjunto dirigido por Dejan Ojeda se impuso al Lobas Alimerka Oviedo en el Polideportivo Municipal Florida Arena por 29-31, en el encuentro correspondiente a la undécima jornada del campeonato.\nEl choque comenzó con un intenso intercambio de goles. Eider Poles inauguró el marcador antes de que Lisa Chiagozie firmara el empate. Fernanda Lima, tras una buena asistencia de Francieli Söthe, Iria Ranz, desde el extremo derecho, y María Zaldua, en el pivote, contribuyeron a situar el 2-4. Las asturianas reaccionaron con los tantos de Lucía Vacas, Camila Belén y Chiagozie para adelantarse por primera vez (5-4), aunque Itahisa Castillo respondió con dos dianas consecutivas. Un lanzamiento de siete metros transformado por Andrea Roda dejó el 6-6 al cumplirse los primeros diez minutos.\nCastillo encontró espacios entre la defensa local y protagonizó una recuperación que Eider Poles aprovechó para culminar el contraataque (6-8). María Zaldua dio continuidad al juego interior de las visitantes, mientras que Marta da Silva y Lucía Vacas mantuvieron a las suyas cerca en el electrónico. Superado el primer cuarto de hora, las grancanarias ganaron fluidez ofensiva y, con los tantos de Fernanda Lima y Francieli Söthe, abrieron una primera brecha de tres goles (9-12). Zaldua conservó esa renta con un lanzamiento desde el centro del campo (10-13).\nEl Rocasa alternó situaciones de ataque con dos pivotes, con Irene Botella y María Zaldua compartiendo dicha posición. Sin embargo, la exclusión de esta última y el acierto de Carmen García-Calvo mantuvieron al Oviedo en el encuentro. Las locales llegaron a situarse a un solo tanto (13-14), pero Ana Medina respondió con una acción de fuerza entre la defensa rival y Ana Belén Palomino evitó un nuevo acercamiento con una buena intervención ante Lisa Chiagozie.\nUn penalti convertido por Eider Poles situó el 13-16 y obligó al técnico local, Manuel Díaz Fernández, a solicitar tiempo muerto. El Oviedo respondió con una vaselina de Jimena Merino, aunque las paradas de Palomino y las aportaciones ofensivas de Itahisa Castillo y Mavi Correia sostuvieron la renta visitante. Tras el tiempo muerto solicitado por Dejan Ojeda a falta de dieciocho segundos, Castillo asistió a Irene Botella para firmar el 16-19 con el que ambos equipos se retiraron a vestuarios.\nTras la reanudación, las pérdidas de balón y la menor fluidez ofensiva de las teldenses propiciaron la reacción asturiana hasta igualar el marcador (20-20). María Zaldua recuperó la iniciativa para el Rocasa y Francieli Söthe amplió la diferencia. Pese a la exclusión de Iria Ranz, dos buenas acciones de Eider Poles desde el lateral llevaron a las grancanarias al minuto cuarenta con una renta de dos goles (22-24).\nEl conjunto visitante atravesó entonces uno de sus mejores momentos del partido. La solidez defensiva, acompañada del acierto de Ana Belén Palomino, dejó al Oviedo sin anotar durante cinco minutos. Irene Botella culminó una buena combinación colectiva y Eider Poles convirtió su tercer lanzamiento de siete metros (22-26). Ni siquiera el tiempo muerto solicitado por el banquillo asturiano frenó el impulso de las grancanarias, que alcanzaron su máxima ventaja gracias a una precisa vaselina de Fernanda Lima al contraataque (22-27).\nLas locales recortaron distancias con dos tantos consecutivos y detuvieron un lanzamiento de siete metros de Eider Poles. María Zaldua anotó el 24-28, aunque las imprecisiones en ataque y la doble inferioridad numérica, provocada por la exclusión de Irene Botella y una sanción al banquillo visitante, favorecieron la reacción ovetense hasta el 28-28. Ana Belén Palomino protagonizó entonces una de las acciones decisivas de la jornada al detener un penalti que habría adelantado al conjunto asturiano.\nItahisa Castillo encontró la escuadra para devolver la iniciativa a las teldenses (28-29), aunque el Oviedo equilibró nuevamente el electrónico. María Zaldua firmó el 29-30, mientras que las locales estrellaron en el larguero un intento de vaselina y desaprovecharon una última oportunidad para empatar. Con la posesión a favor del Rocasa, Castillo asumió la responsabilidad ofensiva y sentenció el encuentro a falta de doce segundos (29-31).\nCon este resultado, el Rocasa Gran Canaria alcanza los trece puntos en la clasificación, tras sumar cinco victorias y un empate en sus últimos seis compromisos ligueros. Las teldenses inaugurarán 2027 ante su afición este domingo, 3 de enero, cuando recibirán al Grafometal Sporting La Rioja a las 12:00 HC en el Pabellón Insular Antonio Moreno.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Ramírez explica la cesión de entradas a los clubs conveniados para el derbi: «Las cobramos a través de la Fundación de la UD Las Palmas»",
+   "enlace": "https://www.laprovincia.es/ud-las-palmas/2026/12/29/ramirez-explica-cesion-entradas-clubs-137922538.html",
+   "publicada": "2026-12-29T22:21+00:00",
+   "vista": "2026-12-29T22:29+00:00",
+   "resumen": "Otra vuelta de tuerca con las entradas para el derbi del 3-E. Después de muchas semanas de idas y venidas respecto al precio que los abonados tienen que pagar para acudir al encuentro ante el CD Tenerife, con la negativa de muchos a adquirir su butaca, el presidente de la UD Las Palmas, Miguel Ángel Ramírez, ha salido a explicar que para esta cita también va a contar con la asistencia de los clubs conveniados. Esta cuestión, que ha estado en boca de una parte de la afición amarilla durante la tarde, ha sido matizada por el mandatario, que ha asegurado que, a través de la Fundación de la entida",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "«Que no haya derramamiento de sangre y podamos tener lo necesario para comer»",
+   "enlace": "https://www.laprovincia.es/canarias/2026/12/29/haya-derramamiento-sangre-podamos-necesario-137922989.html",
+   "publicada": "2026-12-29T22:17+00:00",
+   "vista": "2026-12-29T22:29+00:00",
+   "resumen": "En Cuba, la actualidad geopolítica y el desgaste económico se miden hoy en cosas tan elementales como un plato de comida sobre la mesa, las horas que aguanta la electricidad en el barrio o el precio al que amanece el dólar en la calle. Sin el amparo de su histórica sede en La Habana, la Casa Canaria Leonor Pérez Cabrera, durante décadas el lugar donde se reunían y mantenían vivo el vínculo con el archipiélago —cerrada y en ruinas desde hace años— y con las estructuras provinciales dispersas, miles de descendientes de canarios - en torno a 80.000- afrontan el presente entre la incertidumbre por",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El Heidelberg Volkswagen, supercampeonas de España al cuadrado",
+   "enlace": "https://www.laprovincia.es/deportes-canarias/2026/12/29/heidelberg-volkswagen-supercampeonas-espana-cuadrado-137922844.html",
+   "publicada": "2026-12-29T22:13+00:00",
+   "vista": "2026-12-29T22:29+00:00",
+   "resumen": "El Heidelberg Volkswagen volvió a proclamarse campeón de la Supercopa de España tras remontar un 2-0 en contra en una final épica ante el Fundación Cajasol Andalucía. Las colegiales terminaron imponiéndose por 2-3, con parciales de 25-22, 25-22, 18-25, 17-25 y 10-15, para conquistar su segundo título consecutivo. Lo hicieron, además, un día después de que el CV Guaguas levantara también la Supercopa masculina tras vencer al Manacor por 3-0. El voleibol grancanario reina en España: dos títulos de Supercopa nacionales y ambos se quedan en la Isla.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Shengelia y Xavi Pascual le dan un repaso al Real Madrid",
+   "enlace": "https://www.laprovincia.es/deportes/2026/12/29/shengelia-xavi-pascual-le-dan-137922912.html",
+   "publicada": "2026-12-29T22:11+00:00",
+   "vista": "2026-12-29T22:29+00:00",
+   "resumen": "Xavi Pascual volvió a ganarle la partida al Real Madrid. Y esta vez fue con un auténtico ejercicio de superioridad. El Dubái asaltó la pista de los blancos (88-102) con un estratosférico Toko Shengelia (19 puntos) y una exhibición colectiva que dejó sin respuesta a los de Pedro Martínez. Andrés Feliz (20 puntos) y Sergio Llull (18) fueron las únicas notas positivas de una noche para olvidar del conjunto madridista, en la que Walter Tavares se convirtió en el jugador extranjero con más partidos en la historia del club (711).",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Dos cazas F-16 se incendian tras colisionar en un aeropuerto de Arizona",
+   "enlace": "https://www.laprovincia.es/mundo/2026/12/29/cazas-f-16-incendian-colisionar-137922808.html",
+   "publicada": "2026-12-29T22:09+00:00",
+   "vista": "2026-12-29T22:29+00:00",
+   "resumen": "Dos aviones de combate F-16 de la Guardia Nacional Aérea de Arizona colisionaron este martes en una pista del Aeropuerto Internacional de Tucson, en el sur de Estados Unidos, y se incendiaron, aunque ambos pilotos lograron salir a salvo, según informaron las autoridades militares.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Victoria trabajada del Rocasa Gran Canaria en su vuelta al trabajo ante el Oviedo (29-31)",
+   "enlace": "https://www.laprovincia.es/deportes-canarias/2026/12/29/victoria-trabajada-rocasa-gran-canaria-137922689.html",
+   "publicada": "2026-12-29T21:51+00:00",
+   "vista": "2026-12-29T22:29+00:00",
+   "resumen": "El Rocasa tiró de oficio en su retorno al trabajo tras el Europeo y sumó un triunfo trabajado ante un rival, el Lobas Alimerka Oviedo, que sigue sin poder poner freno a su racha negativa (29-31).",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El Betis tiñe de verdiblanco el Estadio de Gran Canaria y conquista LaLiga FC Futures",
+   "enlace": "https://www.laprovincia.es/deportes-canarias/2026/12/29/betis-tine-verdiblanco-estadio-gran-137922514.html",
+   "publicada": "2026-12-29T21:42+00:00",
+   "vista": "2026-12-29T22:29+00:00",
+   "resumen": "Gran Canaria, teñida de verdiblanco. El Real Betis conquistó esta noche LaLiga FC Futures Internacional Sub 13 en el Estadio de Gran Canaria, después de imponerse al Real Madrid por 0-2 en la gran final. El PSG completó el podio tras vencer a la Juventus en la tanda de penaltis por el tercer puesto del torneo, organizado por la Fundación José Ramón de la Morena.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "«Que no haya derramamiento de sangre y podamos tener lo necesario para comer»",
+   "enlace": "https://www.eldia.es/canarias/2026/12/29/haya-derramamiento-sangre-podamos-necesario-137922990.html",
+   "publicada": "2026-12-29T22:17+00:00",
+   "vista": "2026-12-29T22:29+00:00",
+   "resumen": "En Cuba, la actualidad geopolítica y el desgaste económico se miden hoy en cosas tan elementales como un plato de comida sobre la mesa, las horas que aguanta la electricidad en el barrio o el precio al que amanece el dólar en la calle. Sin el amparo de su histórica sede en La Habana, la Casa Canaria Leonor Pérez Cabrera, durante décadas el lugar donde se reunían y mantenían vivo el vínculo con el archipiélago —cerrada y en ruinas desde hace años— y con las estructuras provinciales dispersas, miles de descendientes de canarios - en torno a 80.000- afrontan el presente entre la incertidumbre por",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Dos cazas F-16 se incendian tras colisionar en un aeropuerto de Arizona",
+   "enlace": "https://www.eldia.es/internacional/2026/12/29/cazas-f-16-incendian-colisionar-137922827.html",
+   "publicada": "2026-12-29T22:09+00:00",
+   "vista": "2026-12-29T22:29+00:00",
+   "resumen": "Dos aviones de combate F-16 de la Guardia Nacional Aérea de Arizona colisionaron este martes en una pista del Aeropuerto Internacional de Tucson, en el sur de Estados Unidos, y se incendiaron, aunque ambos pilotos lograron salir a salvo, según informaron las autoridades militares.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "El Estado recauda en Canarias en 11 meses más que en todo el año pasado",
+   "enlace": "https://www.eldia.es/canarias/2026/12/29/recauda-canarias-11-meses-ano-137921517.html",
+   "publicada": "2026-12-29T22:01+00:00",
+   "vista": "2026-12-29T22:29+00:00",
+   "resumen": "La recaudación del Estado en Canarias rompe su techo una vez más. Y lo hace incluso antes de que termine el año. Entre enero y noviembre de 2026, la Agencia Estatal de Administración Tributaria (AEAT) ingresó en las Islas 5.026,6 millones de euros, un 11,9% más que en los mismos meses de 2025. De hecho se trata de una cuantía superior a la que obtuvo durante todo el ejercicio pasado. Entonces se alcanzaron los 4.782,6 millones, el máximo hasta ahora. Así que han bastado 11 meses de 2026 para superar la suma de los doce del año anterior y para rebasar por primera vez la barrera de los 5.000 mil",
    "texto": null,
    "texto_estado": "no_pedido (solo titulares)"
   }
