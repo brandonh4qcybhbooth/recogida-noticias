@@ -1,0 +1,907 @@
+{
+ "fecha": "2026-12-30",
+ "zona_horaria": "Atlantic/Canary",
+ "recogidas": [
+  {
+   "hora": "2026-12-30T00:35+00:00",
+   "por_fuente": {
+    "RTP": 0,
+    "Diario de Avisos": 0,
+    "BBC": 1,
+    "Al Jazeera": 7,
+    "DW": 0,
+    "NPR": 3,
+    "Euronews": 0,
+    "France 24": 0,
+    "EUobserver": 0,
+    "RTVE": 0,
+    "elDiario.es": 0,
+    "20minutos": 0,
+    "El Confidencial": 0,
+    "The Objective": 0,
+    "SIC Notícias": 3,
+    "CNN Portugal": 5,
+    "Notícias ao Minuto": 9,
+    "Renascença": 6,
+    "Canarias Ahora": 0,
+    "RTVC": 0,
+    "Canarias7": 1,
+    "La Provincia": 5,
+    "El Día": 9,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "RTP",
+     "error": "ValueError: no se encontraron noticias en la portada"
+    },
+    {
+     "fuente": "Diario de Avisos",
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='diariodeavisos.elespanol.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='diariodeavisos.elespanol.com', port=443)"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "Politico Europe",
+     "url": "https://www.politico.eu/",
+     "motivo": "bloquea a GitHub (403) desde el 23-dic-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "Europa Press",
+     "url": "https://www.europapress.es/",
+     "motivo": "bloquea a GitHub (403) desde el 18-dic-2026"
+    },
+    {
+     "fuente": "Diário de Notícias",
+     "url": "https://www.dn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 28,
+     "repetidas": 22,
+     "antiguas": 5,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T23:46+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-30T00:01+00:00"
+    },
+    "DW": {
+     "leidas": 118,
+     "repetidas": 23,
+     "antiguas": 95,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T21:22+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 7,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T22:11+00:00"
+    },
+    "Euronews": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T21:25+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T21:44+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 15,
+     "antiguas": 5,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T19:01+00:00"
+    },
+    "RTVE": {
+     "leidas": 50,
+     "repetidas": 28,
+     "antiguas": 19,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 97,
+     "repetidas": 81,
+     "antiguas": 12,
+     "descartadas": 4,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T21:01+00:00"
+    },
+    "20minutos": {
+     "leidas": 196,
+     "repetidas": 170,
+     "antiguas": 23,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T21:53+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 15,
+     "repetidas": 10,
+     "antiguas": 5,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T14:59+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T22:51+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 7,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T23:41+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 45,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T23:41+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 665,
+     "antiguas": 26,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-30T00:00+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 19,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 83,
+     "repetidas": 39,
+     "antiguas": 44,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T22:00+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 39,
+     "antiguas": 11,
+     "descartadas": 0,
+     "no_noticias": 10,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 96,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T23:08+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 13,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2026-12-30T00:00+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 9,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2026-12-30T00:00+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 60,
+     "repetidas": 20,
+     "antiguas": 40,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 55,
+     "repetidas": 25,
+     "antiguas": 29,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 1,
+     "antiguas": 19,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T11:07+00:00"
+    }
+   },
+   "noticias_nuevas": 49
+  }
+ ],
+ "noticias": [
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Serbia's student-led movement declares victory in presidential election",
+   "enlace": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-28T03:10+00:00",
+   "vista": "2026-12-30T00:35+00:00",
+   "resumen": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+   "texto": "Serbia's student-led movement declares victory in presidential election\n- Published\nSerbia's student led-movement declared victory in the country's presidential election on Sunday evening, with preliminary results showing their candidate, Radomir Saičić, winning more than 80% of the vote.\nThe Student List said their data showed Saičić won 86.6% of the vote, while pollster CRTA said his share was 83.7%.\nSunday's vote was held to decide who would replace long-time nationalist leader Aleksandar Vučić, who quit the post to stand in October's parliamentary vote in which he was ousted by Student List.\nTurnout in the election was 33.2%, according to CRTA - considerably lower than in October's parliamentary elections.\n\"I sincerely believe that everyone who voted today, whether for me or another candidate, wanted a better and more beautiful Serbia,\" Saičić said after the announcement.\nCampaigning had been overshadowed by the devastating blast earlier this month at Serbia's Prva Iskra explosives factory at Barič in which 20 people were killed and 1,800 were injured.\nEuropean Union president Ursula von der Leyen congratulated Saičić on the victory, writing on X: \"The Serbian people have confirmed the Student List's strong mandate. For strong democratic institutions, free media, the fight against corruption and the rule of law.\"\nOutgoing interior minister Ivica Dačić, who has played a high-profile role in the caretaker government's response to the blast, was among those vying with Saičić for the role.\nDačić, the Socialist Party leader and a long-time coalition partner of Vučić, stood without his backing and won 9.2% of the vote, according to CRTA.\nVučić's SNS did not field a candidate in protest against what he complained was the political persecution the party has faced since losing power.\nBoguljub Karić, a wealthy businessman and former telecoms chief, also stood in the presidential election, winning 4.1%.\nSerbia's president serves a five-year term in a largely ceremonial role but nominates prime ministers and commands the armed forces.\nThe munitions factory at the centre of the 12 December explosion was one of the few in Europe that still produces TNT and Serbian officials have not ruled out sabotage.\nRussia has categorically denied involvement, contradicting a US media report that suggested US intelligence believed Russia's GRU military intelligence was behind it.\nEnsuring a full and transparent investigation into the Barič blast will be one of the next government's biggest challenges.\nSaičić, who wants to speed up Serbia's accession towards the EU, said on Friday it was wrong to speculate too soon about who may be to blame for the blast, and that he wanted to wait for the preliminary results of an investigation.\nIf the tragedy is confirmed as anything more than a terrible accident, Serbia's new leaders will be plunged straight into a period of geopolitical uncertainty.\nThe student movement that toppled Vučić and his party's 14 years of political dominance began as a wave of protests demanding accountability for another disaster, the Novi Sad railway station canopy collapse in November 2024 that claimed 16 lives.\nAfter two years of investigations, 13 people have been accused of criminal responsibility, but no trial date has yet been set.\nDejan Šoškić, whom Student List members voted to become their prime minister-elect earlier this week following their victory in the recent parliamentary elections, was among those casting his vote on Sunday.\n\"I am glad to see that democracy is returning to our country,\" Šoškić told reporters afterwards.\n\"Today, Serbia is confirming its democratic path. We have a chance to organise our country as it deserves.\"\nŠoškić still needs parliamentary approval in order to take office.\n  - Published21 December",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
+   "enlace": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss",
+   "publicada": "2026-12-30T00:01+00:00",
+   "vista": "2026-12-30T00:35+00:00",
+   "resumen": "Border residents weigh security concerns against family ties and livelihoods.",
+   "texto": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border\nBorder residents weigh security concerns against family ties and livelihoods.\nGeidam, Nigeria – The arrival of Mahamid Arab families from Niger has divided residents of communities along northeastern Nigeria’s border. Some are calling for tighter security, and others are warning that restrictions on cross-border movement threaten trade, family relationships and livelihoods.\nNigeria’s government announced on Monday that selected crossings with Niger would be closed after security briefings over the arrival of the Mahamid Arabs. The government said the measure did not amount to a blanket closure of the border.\nThe arrivals followed an order by Nigerien authorities for members of the Mahamid Arab community in the Diffa region to leave by the end of December. Niger has accused members of the community of links to armed groups operating in the Lake Chad region, allegations they have denied. The Mahamid Arab community also lives in Zinder in the area historically known as Damagaram and is not confined to the Diffa region.\nFor residents of Geidam, Yusufari, Kanamma and Machina in Nigeria’s Yobe State, the decision has raised concerns about relationships with neighbouring communities in Niger, where families and businesses have been connected across the frontier for generations.\nAlhaji Umar Bulama, 74, a resident of Geidam, said members of the Mahamid Arab community have had longstanding ties with local residents, predating the latest allegations.\n“Before the Nigerien authorities made these accusations, members of the Mahamid Arab community already had relatives here in Geidam. We have lived together for many years, both here and in other parts of Yobe State,” Bulama said.\nGeidam has longstanding connections with communities in Niger’s Diffa region, including Maine-Soroa, which Bulama estimated is about 35km to 42km (22 to 26 miles) away.\nHe said the government should take these relationships into account while addressing security concerns along the frontier.\n‘Border closure is not the solution’\nYa Mali Mommodu-Ajiya, 52, another Geidam resident, questioned whether closing the border crossings would resolve the violence affecting the region.\n“Border closure is not the solution,” Mommodu-Ajiya said. “If they want peace to return to the Niger republic, the governments around the Lake Chad region should come together and discuss the issue.”\nHe argued that the problems affecting communities around Lake Chad could not be resolved through restrictions at individual border crossings.\n‘Our borders are porous’\nAlhaji Kyari Babakaka, 45, from Yusufari took a different view, arguing that Nigeria needed to strengthen its security presence along the frontier.\n“Our borders have been porous for years,” Babakaka said. “If the government wants to control them effectively, it must deploy more security personnel and strengthen security along the border.”\nHe said monitoring the long frontier was difficult and more personnel were needed to control cross-border movement.\nHis position reflects concerns in communities that have lived with a lack of security in northeastern Nigeria, where armed groups have operated around the Lake Chad region for years.\nFamilies and businesses at risk\nIdris Yahaya, a resident of Kanamma, said restrictions would affect people with family and commercial connections in Niger.\nHe recalled that a border crossing in the area was closed for an entire day the previous Tuesday, disrupting business for food vendors and restaurant owners.\n“Most of our food vendors and restaurant owners could not sell their food that day. We felt bad, but later in the day, the security personnel working at the border reopened it,” he said.\nThe reported closures illustrate how even temporary restrictions can affect small businesses that depend on customers crossing from neighbouring communities.\nIbrahim Chiroma, speaking about Machina, also warned that restrictions could disrupt relationships between Nigerian communities and their neighbours in Niger.\n“If this border is closed, there is no doubt that we will face a big challenge between the people of Machina and our neighbours in Dumjuya, Banari and Wasiri in the Damagaram region of the Niger republic,” Chiroma said.\nSecurity concerns remain\nNot all residents oppose tighter restrictions.\nMohammed Magaji argued that the Nigerian government should have introduced border restrictions before the families arrived from Niger.\n“The decision to close the border is a late one by the Nigerian government. It should have announced the decision before the refugees entered the country,” Magaji said.\nHe said he supports security measures, arguing that peace and stability are essential for any society.\nFor residents of Kanamma, however, the restrictions are not simply a matter of security policy. They affect relationships that extend across the border and the businesses that depend on them.\n“The border closure, as directed by the Nigerian government, will definitely affect us and our relatives on the Nigerien side,” Yahaya said.\n“We have cordial relationships through marriage, business and other daily activities. Because of that, we do not welcome this decision.”",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
+   "enlace": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
+   "publicada": "2026-12-30T00:00+00:00",
+   "vista": "2026-12-30T00:35+00:00",
+   "resumen": "US president says Iran 'holding out' over Democratic 'retribution' threats once the party takes Congress on January 3.",
+   "texto": "Live updatesLive updates, \nIran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages\nUS president says Iran ‘holding out’ over Democratic ‘retribution’ threats once the party takes Congress on January 3.\nPublished On 30 Dec 2026\n- US President Donald Trump says “Iran is desperate to make a Deal” but is “holding out” because of Democratic threats of “retribution” once the party takes control of Congress on January 3.\n- Iran’s top security official Mohsen Rezaei says US air strikes in Cuba show Washington’s “desperation to extricate itself from the quagmire of war on Iran”.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Astronauts complete spacewalk to repair ISS cooling system",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss",
+   "publicada": "2026-12-29T23:58+00:00",
+   "vista": "2026-12-30T00:35+00:00",
+   "resumen": "NASA and CSA astronauts Anil Menon and Joshua Kutryk completed a six-hour spacewalk to repair a faulty cooling pump.",
+   "texto": "Astronauts complete spacewalk to repair ISS cooling system\nNewsFeed\nAstronauts complete spacewalk to repair ISS cooling system\nNASA and CSA astronauts Anil Menon and Joshua Kutryk completed a six-hour spacewalk to finish replacing a faulty cooling pump on the outside of the International Space Station. NASA says the pump is now working normally.\nPublished On 29 Dec 2026",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Manchester City draw at Everton to stumble in Premier League title race",
+   "enlace": "https://www.aljazeera.com/sports/2026/12/29/man-city-stumble-in-everton-stalemate-brighton-held-by-spurs?traffic_source=rss",
+   "publicada": "2026-12-29T23:52+00:00",
+   "vista": "2026-12-30T00:35+00:00",
+   "resumen": "Gianluigi Donnarumma benched, but City fail to find a way past struggling Everton; Arsenal have chance to go six clear.",
+   "texto": "Manchester City draw at Everton to stumble in Premier League title race\nGianluigi Donnarumma benched, but City fail to find a way past struggling Everton; Arsenal have chance to go six clear.\nManchester City blew the chance to pressure Arsenal in the Premier League title race after a 0-0 draw at struggling Everton, while third-placed Brighton were also held 1-1 by Tottenham.\nLeeds were the big winners on Tuesday as a 5-0 thrashing of Hull sent them into the top four.\nEverton are now winless in eight league games – a run that has plunged the Toffees towards the relegation battle.\nBut David Moyes got the reaction he craved from his players after a dispiriting 2-0 home defeat to struggling Sunderland on Saturday.\nCity boss Enzo Maresca finally dropped Gianluigi Donnarumma after a series of errors from the Italian international goalkeeper.\nGeronimo Rulli marked his Premier League debut with a clean sheet after making fine saves to deny Charly Alcaraz and Kiernan Dewsbury-Hall.\nDewsbury-Hall also saw a cross come back off the crossbar as Everton’s effort went without the reward of a much-needed win.\nDespite sitting second, City have won just three of their last 11 league games.\nThe form of Maresca’s team has suffered since a guilty verdict against the club on widespread breaches of financial rules, which could lead to a severe points penalty unless overturned on appeal.\nArsenal’s lead at the top of the table was only reduced to three points, and they can extend that advantage away at Fulham on Wednesday.\n“We see how difficult the Premier League is, every game is complicated,” said Maresca. “We’ll see where we are in a few months and then we can set up a target.”\nMarmoush strikes back as Tottenham dent Brighton’s title hopes\nBrighton also missed the opportunity to close in on the Gunners after Omar Marmoush responded to Tottenham boss Roberto De Zerbi’s criticism.\nDe Zerbi said after Saturday’s victory over Bournemouth that Marmoush’s contribution since joining on loan from Manchester City “is not enough for the level of Tottenham”.\nRestored to the starting line-up, it took the Egyptian just four minutes to respond to his manager’s rebuke.\nMathys Tel flicked on Antonin Kinsky’s long ball down the middle, and Marmoush fired in just his second goal for Tottenham.\n“I am very happy for him,” said De Zerbi. “I am working for Tottenham, not for myself or something different for the club and when I have to be stronger I have to go in my way. But he played a very good game today.”\nBrighton’s dreams of challenging Arsenal for the title may prove fanciful, but they again impressed, stretching an unbeaten run in all competitions to eight games.\nCharalampos Kostoulas brilliantly flicked in Pascal Gross’s free-kick to level before half-time.\nMarmoush blotted his copybook early in the second period when he blasted off the bar with the goal gaping from Pedro Porro’s cross.\nPorro also hit the post when clean through and Dominic Solanke was denied by Bart Verbruggen, as not for the first time this season, Spurs’ poor finishing cost them a victory their performance merited.\nLeeds climbed into the Champions League places after ending Hull’s unbeaten home record in style.\nDominic Calvert-Lewin smashed home his 11th Premier League goal of the season from the penalty spot just five minutes in to set the tone.\nJames Justin doubled the visitors’ advantage on his second attempt after his first effort was blocked.\nNico Elvedi then powered home Sean Longstaff’s corner before half-time.\nHull had been unbeaten in their first nine home games back in the top flight, but were dealt a reality check by their Yorkshire rivals.\nSubstitute Anton Stach struck twice in the final 10 minutes to round off the rout for Daniel Farke’s men.\n“To come away with such a scoreline is amazing during a busy festive period with many matches,” said Farke. “All around a top game for everyone connected to Leeds United.”",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?",
+   "enlace": "https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba?traffic_source=rss",
+   "publicada": "2026-12-29T23:44+00:00",
+   "vista": "2026-12-30T00:35+00:00",
+   "resumen": "Both officials play distinct but significant roles in shaping the strategy, diplomacy and consequences of an attack.",
+   "texto": "What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?\nBoth officials play distinct but significant roles in shaping the strategy, diplomacy and consequences of an attack.\nShortly after the United States launched strikes on Cuba, Secretary of State Marco Rubio and Secretary of Defense Pete Hegseth stood on either side of President Donald Trump as he presented his rationale for the attack on live television.\nBut there have been growing questions over what roles the two advisers played in Trump’s decision.\nRubio and Hegseth have both been key to shaping the administration’s foreign policy moves, from launching the ongoing war on Iran to abducting Venezuelan President Nicolas Maduro in a January attack.\nThey also joined Trump in defending Monday’s air strikes, which targeted warehouses in the port of Havana.\n“The president doesn’t just have the power; he has the obligation to protect this country from any threats that it faces against its national interest or its national security,” Rubio said on air during Monday’s address.\nWhat each man knew about the planning of the Cuba attack, as well as how much influence they had over Trump’s decision, has not been fully disclosed.\nHowever, experts say it is likely both Rubio and Hegseth played significant roles in the operation, which critics have decried as an illegal use of force.\nWhat was Marco Rubio’s role?\nAs secretary of state, Rubio is Trump’s top foreign policy adviser and is responsible for carrying out the administration’s goals through the US State Department.\nHis responsibilities in a military operation would primarily centre on diplomacy, international relations and the broader consequences of using force against a foreign country.\nIn his role as top diplomat, Rubio would ordinarily advise the president on relations with the targeted country, how international allies (and adversaries) might respond, and the diplomatic repercussions of launching an attack.\nHis position does not, however, give him power to order military strikes or direct combat operations.\nBut Rubio does double duty in the Trump administration, also serving as Trump’s national security adviser.\nHis identity as a Cuban American has also raised his profile during Monday’s attacks. Rubio has long voiced antipathy towards the Cuban government, which he has denounced as a “totalitarian regime”.\nUnder Rubio’s leadership, the State Department issued a scathing report about Cuba in July, accusing the country of waging “a revolution against Western civilization”. It also alleged that Cuba sought to foment unrest in the US itself.\n“Today [Cuba] serves as the connective tissue of a broader anti-American coalition, a staging ground where the ambitions of Moscow, Beijing, and Tehran converge with the radical movements operating inside our own borders,” the State Department’s report read.\nIn the days leading up to the Havana strikes, Rubio was among a small group of senior advisers with Trump at his Mar-a-Lago resort.\nBut after Monday’s attack, The Wall Street Journal reported that Rubio had cautioned against a major military intervention in Cuba, warning it could draw the US into a prolonged conflict and leave Washington responsible for any resulting economic or humanitarian issues.\nExperts say Rubio’s role as both national security adviser and secretary of state could lead him to pursue slightly divergent goals.\nNed Price, a former State Department spokesperson during President Joe Biden’s administration, told Al Jazeera that it remains unclear whether the Trump administration plans to pursue further action against Cuba after Monday’s attack.\n“What I don’t know is whether that is a totality of what they have in store or if that is just the opening salvo in an attempt to soften the regime and bring them to heel for something that is tantamount to regime change, if not regime change itself,” Price said.\nAs a former senior adviser to Rubio’s predecessor, Secretary of State Antony Blinken, Price also explained that the top diplomat’s role in any military action is twofold.\nOn one hand, the secretary of state should travel around the world and meet with US partners, Price explained. On the other, the secretary is a standing member of the president’s National Security Council where “decisions of war and peace are most often – or at least should be – decided”.\nIn addition, Rubio, as national security adviser, would chair any National Security Council meeting.\nPrice added that Rubio’s multiple roles in the administration suggest he may have helped architect the strikes in Cuba.\nIn response to the US strikes, Cuba terminated its diplomatic relationship with the US.\nPrice argued there was reason to believe the Cubans may have been open to a diplomatic solution, but not the “diplomacy by diktat” he said was employed by Rubio and Trump.\nThe administration’s use of force, he said, “is certainly something that will have an enduring legacy for however long this regime stays in power”.\nWhat was Pete Hegseth’s role?\nHegseth’s responsibilities are more directly connected to the strikes.\nAs the head of the Pentagon, he is the president’s top adviser on matters related to the US military.\nUnder US law, the defence secretary’s responsibilities during – and after – an attack include advising and presenting military options, reviewing and approving plans, and allocating troops and resources.\nFederal law also stipulates that the US president hands down an attack order to the defence secretary, who then assigns it to the four-star combatant commander overseeing the mission, unless otherwise directed.\nIn the case of Cuba, that would mean officials at US Southern Command (SOUTHCOM), which directs American military operations across Central and South America and the Caribbean.\nIn the Cuba operation, Hegseth said SOUTHCOM led the strikes. He also publicly defended the action on Monday, saying the US would not tolerate Cuban weapons that could threaten its territory.\n“Why would Cuba build one-way attack drones: sub-sea, surface or air? For what purpose other than to contest American sovereign soil or the Florida Straits and these waterways?” Hegseth asked in the televised address. “In this instance, it was American interests threatened.”\nBut the defence secretary’s role goes beyond executing military manoeuvres. His job also involves planning across government agencies.\nDuring and after an attack, the defence secretary typically coordinates with the president’s National Security Council, intelligence agencies and the State Department to manage any fallout.\nFormer Secretary of Defense James Mattis, who served in Trump’s first term, told students at Johns Hopkins University in January 2018 that coordinating with the US State Department is one of the Pentagon’s top responsibilities.\n“The most important thing is to ensure that in everything we say and in everything we do, we are reinforcing our diplomats,” he said. “That’s what you do in foreign policy. And we are an instrument of foreign policy.”\nWho actually makes the decision to strike?\nUltimately, the final decision rests with the president, who is commander-in-chief of the US military under the country’s Constitution.\nThe US Congress, meanwhile, has the constitutional power to declare war and authorise military spending.\nSome legal experts, however, have argued that a president’s ability to single-handedly initiate an attack should be limited to emergencies, including acts of self-defence.\nThe War Powers Resolution of 1973 also requires the president to consult Congress before waging war. It generally requires notification within 48 hours and provides a 60-day period for military action before forces must be withdrawn, subject to certain exceptions and congressional authorisation.\nIn the Cuba operation, the chairman of the Joint Chiefs of Staff said Trump directed SOUTHCOM commander General Francis Donovan to execute the strikes.\nRubio and Hegseth’s roles, however, illustrate how a military operation typically involves both diplomatic and military considerations, even when the final decision rests with the president.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
+   "enlace": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
+   "publicada": "2026-12-29T23:42+00:00",
+   "vista": "2026-12-30T00:35+00:00",
+   "resumen": "South Korea's parliament voted to extend its naval unit's mandate to waters south of Oman to aid ship transits.",
+   "texto": "Iran warns Seoul over expanding naval operations near Strait of Hormuz\nSouth Korea’s parliament voted to extend its naval unit’s mandate to waters south of Oman to aid ship transits.\nIran has warned South Korea that it will be held responsible for the consequences of expanding its naval operations closer to the Strait of Hormuz, after Seoul’s parliament approved the move following months of United States pressure.\nForeign Ministry spokesperson Esmaeil Baghaei said on X on Tuesday that South Korea’s decision violates international law and contributes to US belligerency.\n“Participation in a crisis caused by the US’s unlawful ‘war of choice’ cannot be disguised as ‘neutral’ under the banner of ‘maritime security’,” Baghaei wrote.\n“The South Korean government will be held responsible for the consequences of this shortsighted decision,” he added.\nEarlier in the day, South Korea’s parliament voted 215 to 14, with five abstentions, to extend the deployment of the Cheonghae naval unit until December 31, 2027, and widen its operational area to waters south of Oman.\nThe unit, based in the Gulf of Aden since 2009, will add a maritime patrol aircraft and unmanned mine-countermeasure equipment to its destroyer and helicopter, with personnel capped at 395 and a 2027 budget of about 40.5 billion won ($30.25m).\nRuling Democratic Party lawmaker Kim Byung-joo dismissed fears that the expansion could draw Seoul into the US-Israel war on Iran, saying it was “absolutely not a back-door troop deployment, much less a deployment to the Strait of Hormuz”.\nThe government said in its motion that Iran’s blockade of the strait had diverted coalition forces from anti-piracy operations off Somalia, contributing to a surge in piracy. It said mine-clearing would take place only when conditions permitted, such as after hostilities ended.\nSmaller left-leaning opposition parties criticised the move. Progressive Party lawmaker Yoon Jong-o called it a disguised military deployment that risked pulling South Korea into the conflict.\nThe vote followed months of pressure from US President Donald Trump, who criticised Seoul’s earlier refusal to join the war on Iran. In August, Washington scaled back the annual Ulchi Freedom Shield military drills from 11 days to five and cancelled a separate joint amphibious exercise, citing force constraints.\nSouth Korea has a major economic stake in the waterway, relying on Gulf supplies shipped through the Strait of Hormuz for 60 to 70 percent of its crude oil imports. The war has driven soaring inflation and pushed the won to a 17-year low.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
+   "enlace": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
+   "publicada": "2026-12-29T23:24+00:00",
+   "vista": "2026-12-30T00:35+00:00",
+   "resumen": "Ukraine says Moscow has about 70 missiles ready before a New Year truce as Kyiv urges residents to stock up on water.",
+   "texto": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack\nUkraine says Moscow has about 70 missiles ready before a New Year truce as Kyiv urges residents to stock up on water.\nUkrainian President Volodymyr Zelenskyy has warned that Russia is preparing a massive missile attack on Ukrainian cities within 24 hours, just before a United States-brokered New Year truce.\nZelenskyy said on Tuesday that Moscow had about 70 missiles ready to launch, citing Ukrainian intelligence without elaborating, before the 48-hour ceasefire was due to start at 21:01 GMT on Wednesday.\n“Russia is preparing another massive strike against our cities and communities, just ahead of the New Year and the second phase of the ceasefire,” Zelenskyy said on social media.\nIn an evening video address, he urged Ukrainians to “stay safe, heed missile alerts, and be sure to help those around you”. He accused Russian President Vladimir Putin of revelling in violence, saying he “gets a kick out of destruction” and “personally enjoys seeing people suffer”.\nThe warning followed Russian attacks across Ukraine, including on Kyiv, that killed at least 20 people hours before a Christmas truce took effect.\nTensions mount before holidays\nThe US brokered three 48-hour ceasefires, covering Christmas, New Year and Orthodox Christmas in early January. Both sides confirmed a 700-for-700 prisoner exchange would run from Wednesday to Thursday under agreements reached in Abu Dhabi.\n“Another 700 heroes will be able to celebrate the New Year at home,” Ukrainian negotiator David Arakhamia wrote on Telegram. Kremlin aide Vladimir Medinsky confirmed the swap, according to Russia’s Interfax news agency.\nHowever, Russian Foreign Minister Sergey Lavrov accused Zelenskyy of trying to widen the conflict and “draw new participants into it”, telling Interfax that Moscow still insisted on its 2021 demands that NATO halt expansion.\nMeanwhile, Kyiv’s water operator, Kyivvodokanal, repeated advice on Tuesday for residents to store at least three days of water per person in case of “prolonged water outages”, according to the AFP news agency. Rolling blackouts left many Kyiv residents without power for up to 21 hours a day.\nIn Zaporizhzhia, about 30km (20 miles) from the front line, Russian attacks on Tuesday killed at least three people and wounded eight, Ukrainian police said. Separately, Russia launched 169 drones overnight, and Ukraine’s air force said it shot down or suppressed 130 of them.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "NPR",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "UN Condemns U.S. Strikes while Miami cheers",
+   "enlace": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
+   "publicada": "2026-12-29T22:11+00:00",
+   "vista": "2026-12-30T00:35+00:00",
+   "resumen": "International criticism of the U.S. strikes on Cuba is growing, while reactions from Havana and Miami reflect sharply differing views of Washington's actions.",
+   "texto": "UN Condemns U.S. Strikes while Miami cheers International criticism of the U.S. strikes on Cuba is growing, while reactions from Havana and Miami reflect sharply differing views of Washington's actions.\n- <iframe src=\"https://www.npr.org/player/embed/nx-s1-6094504/nx-s1-10062404\" width=\"100%\" height=\"290\" frameborder=\"0\" scrolling=\"no\" title=\"NPR embedded audio player\">\nInternational criticism of the U.S. strikes on Cuba is growing, while reactions from Havana and Miami reflect sharply differing views of Washington's actions.\nNPR does not offer or accept money for coverage or interviews.\nAnyone who makes such an offer or request is not an NPR employee and does not represent NPR.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "NPR",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Texas Landowners push back against the Trump administration's border wall plans",
+   "enlace": "https://www.npr.org/2026/12/29/nx-s1-6073039/border-wall-rio-grande-texas-trump",
+   "publicada": "2026-12-29T21:46+00:00",
+   "vista": "2026-12-30T00:35+00:00",
+   "resumen": "The Trump administration wants to build border wall through these landowners' property in south Texas.",
+   "texto": "Texas Landowners push back against the Trump administration's border wall plans\nTexas Landowners push back against the Trump administration’s border wall plans\nLandowners in south Texas' Rio Grande Valley are protesting the possibility of border wall construction tearing through their properties, again. Billions of dollars were allocated to border wall construction via Trump's so-called Big Beautiful Bill, and now large sums of monies are also being considered through DHS' Appropriations Bill for the next fiscal year. In this story we speak with landowners who are once again raising the alarm, and pushing back, against Trump's border wall",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "NPR",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "The last working day for Link, the hospital dog",
+   "enlace": "https://www.npr.org/2026/12/29/nx-s1-6069964/the-last-working-day-for-link-the-hospital-dog",
+   "publicada": "2026-12-29T21:46+00:00",
+   "vista": "2026-12-30T00:35+00:00",
+   "resumen": "It can be difficult to leave a job, and a retirement can have a huge impact on a working environment. That was especially true for one worker at a children's hospital in Missouri",
+   "texto": "The last working day for Link, the hospital dog It can be difficult to leave a job, and a retirement can have a huge impact on a working environment. That was especially true for one worker at a children's hospital in Missouri\n- <iframe src=\"https://www.npr.org/player/embed/nx-s1-6069964/nx-s1-10062408\" width=\"100%\" height=\"290\" frameborder=\"0\" scrolling=\"no\" title=\"NPR embedded audio player\">\nIt can be difficult to leave a job, and a retirement can have a huge impact on a working environment. That was especially true for one worker at a children's hospital in Missouri\nNPR does not offer or accept money for coverage or interviews.\nAnyone who makes such an offer or request is not an NPR employee and does not represent NPR.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "SIC Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Estádio da Luz com o maior número de espectadores de sempre no dérbi",
+   "enlace": "https://sicnoticias.pt/especiais/primeira-liga/2026-12-29-estadio-da-luz-com-o-maior-numero-de-espectadores-de-sempre-no-derbi-3997be16",
+   "publicada": "2026-12-29T23:41+00:00",
+   "vista": "2026-12-30T00:35+00:00",
+   "resumen": "Recorde de assistência foi de 66.520 pessoas. Desde julho de 2025, com a concretização da primeira fase do aumento da lotação, o recinto encarnado passou a contar com 68.100 lugares.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: HTTP Forbidden for url: https://sicnoticias.pt/especiais/primeira-liga/2026-12-29-estadio-da-luz-com-o-maior-numero-de-espectadores-"
+  },
+  {
+   "fuente": "SIC Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Um polícia ferido e dois detidos na operação de segurança do Benfica-Sporting",
+   "enlace": "https://sicnoticias.pt/pais/2026-12-29-um-policia-ferido-e-dois-detidos-na-operacao-de-seguranca-do-benfica-sporting-6bc2b060",
+   "publicada": "2026-12-29T23:38+00:00",
+   "vista": "2026-12-30T00:35+00:00",
+   "resumen": "Agente foi atingido por um petardo e teve de ser transportado para o Hospital de Santa Maria. Detenções não estão relacionados com o ferimento do polícia.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: HTTP Forbidden for url: https://sicnoticias.pt/pais/2026-12-29-um-policia-ferido-e-dois-detidos-na-operacao-de-seguranca-do-benfica-"
+  },
+  {
+   "fuente": "SIC Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Dois caças F-16 colidem em aeroporto nos Estados Unidos",
+   "enlace": "https://sicnoticias.pt/mundo/eua/2026-12-29-dois-cacas-f-16-colidem-em-aeroporto-nos-estados-unidos-d281e2ef",
+   "publicada": "2026-12-29T23:35+00:00",
+   "vista": "2026-12-30T00:35+00:00",
+   "resumen": "O acidente ocorreu perto da base da Guarda Nacional Aérea de Tucson, que partilha instalações com o aeroporto. Ambos os pilotos conseguiram, no entanto, sair em segurança.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: HTTP Forbidden for url: https://sicnoticias.pt/mundo/eua/2026-12-29-dois-cacas-f-16-colidem-em-aeroporto-nos-estados-unidos-d281e2ef"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Sporting começou \"excecional\" mas ao longo do jogo \"percebeu-se que o pé do clube era pequeno para o sapato que queria calçar\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/sporting-comecou-excecional-mas-ao-longo-do-jogo-percebeu-se-que-o-pe-do-clube-era-pequeno-para-o-sapato-que-queria-calcar/6b34436a0cf26fcef58ba1b0",
+   "publicada": "2026-12-29T23:41+00:00",
+   "vista": "2026-12-30T00:35+00:00",
+   "resumen": "&lt;p&gt;O Benfica deu a volta ao marcador e acabou a vencer o Sporting por 3-1, na Luz. O comentador Rui Santos faz o balan&#xe7;o de um d&#xe9;rbi &quot;bom, do ponto de vista da intensidade&quot;.&lt;/p&gt;",
+   "texto": "Sporting começou \"excecional\" mas ao longo do jogo \"percebeu-se que o pé do clube era pequeno para o sapato que queria calçar\"\n\t                Há 52 min\n\t            \nO Benfica deu a volta ao marcador e acabou a vencer o Sporting por 3-1, na Luz. O comentador Rui Santos faz o balanço de um dérbi \"bom, do ponto de vista da intensidade\".",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"Sinto-me pressionado todos os dias\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/sinto-me-pressionado-todos-os-dias/6b3445120cf2c49bb0c8f73e",
+   "publicada": "2026-12-29T23:40+00:00",
+   "vista": "2026-12-30T00:35+00:00",
+   "resumen": "&lt;p&gt;Paulo Fonseca, treinador do Sporting, foi questionado sobre a press&#xe3;o que sente no clube ap&#xf3;s a derrota com o Benfica (3-1). O t&#xe9;cnico leonino garantiu sente press&#xe3;o todos os dias.&amp;#xa0;&lt;/p&gt;",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"Penálti? Após ver o lance aceito a decisão...\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/penalti-apos-ver-o-lance-aceito-a-decisao/6b34433e0cf2bb75e800f05f",
+   "publicada": "2026-12-29T23:33+00:00",
+   "vista": "2026-12-30T00:35+00:00",
+   "resumen": "&lt;p&gt;Paulo Fonseca, treinador do Sporting, analisou o alegado pen&#xe1;lti sobre Luis Su&#xe1;rez aos 12 minutos de jogo, no d&#xe9;rbi com o Benfica. O t&#xe9;cnico leonino acredita que o &#xe1;rbitro tomou a decis&#xe3;o correta.&amp;#xa0;&lt;/p&gt;",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Benfica vence dérbi com Sporting e mantém-se a três pontos do FC Porto",
+   "enlace": "https://cnnportugal.iol.pt/benfica/sporting/benfica-vence-derbi-com-sporting-e-mantem-se-a-tres-pontos-do-fc-porto/20261229/6b3442d20cf26fcef58ba1af",
+   "publicada": "2026-12-29T23:31+00:00",
+   "vista": "2026-12-30T00:35+00:00",
+   "resumen": "O Benfica venceu o Sporting por 3-1 na 16.&#xaa; jornada da I Liga e mant&#xe9;m-se a tr&#xea;s pontos do FC Porto. Pavlidis e Prestianni marcaram na reviravolta encarnada",
+   "texto": "O Benfica venceu o Sporting por 3-1 na 16.ª jornada da I Liga e mantém-se a três pontos do FC Porto. Pavlidis e Prestianni marcaram na reviravolta encarnada\nO Benfica venceu hoje o dérbi lisboeta frente ao Sporting por 3-1, em jogo da 16.ª jornada da I Liga de futebol, resultado que permite às 'águias' manter-se a três pontos do comandante FC Porto.\nOs 'leões', que vinham de três triunfos consecutivos para a Liga, adiantaram-se logo aos cinco minutos, por Zalazar, mas os 'encarnados', que somaramm a nona vitória seguida, viraram ainda na primeira parte, com golos de Pavlidis (25), cada vez mais isolado na liderança dos melhores marcadores, com 19 tentos, e de Prestianni (34). Lukebakio, no primeiro minuto de descontos, fechou a contagem.\nCom este triunfo, o Benfica destacou-se ainda mais na segunda posição, com 43 pontos, a três do comandante FC Porto, enquanto o Sporting, terceiro classificado, ficou cada vez mais distante dos primeiros lugares, somando 33 pontos, a 10 do Benfica e 13 do FC Porto.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"Vi uma equipa a lutar até ao último minuto, merecíamos mais\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/vi-uma-equipa-a-lutar-ate-ao-ultimo-minuto-mereciamos-mais/6b34429d0cf26fcef58ba1ae",
+   "publicada": "2026-12-29T23:30+00:00",
+   "vista": "2026-12-30T00:35+00:00",
+   "resumen": "&lt;p&gt;Paulo Fonseca, treinador do Sporting, analisou a derrota frente ao Benfica (3-1) para a Liga. Al&#xe9;m a apontar a falta de &quot;maturidade&quot;, o t&#xe9;cnico leonino defendeu que a equipa merecia mais.&amp;#xa0;&lt;/p&gt;",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Espanha apresentou formalmente candidatura para acolher gigafábrica de IA",
+   "enlace": "https://www.noticiasaominuto.com/tech/3106531/espanha-ja-apresentou-formalmente-candidatura-para-acolher-gigafabrica-de-ia#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-30T00:00+00:00",
+   "vista": "2026-12-30T00:35+00:00",
+   "resumen": "",
+   "texto": "Espanha já apresentou formalmente a sua candidatura para acolher a gigafábrica europeia de inteligência artificial (IA), um dia antes do fim do prazo, adiantaram à agência Efe fontes ligadas ao processo. O consórcio, no qual participam a Sociedade Espanhola para a Transformação Tecnológica (SETT), juntamente com a Telefónica, a ACS, o Banco Santander, a Multiverse Computing e a Generalitat da Catalunha, registou hoje a documentação em Bruxelas. O procedimento exigiu a inclusão, no sistema eletrónico, da documentação técnica e financeira, bem como dos acordos celebrados entre os parceiros. A abertura das propostas está prevista para 07 de janeiro, enquanto o prazo para solicitar esclarecimentos terminou em 09 de dezembro. Espanha concorre no chamado \"lote 2\", reservado às infraestruturas de grande escala. O prazo para a apresentação, inicialmente fixado para 12 de novembro, foi posteriormente prorrogado para 03 de dezembro e, finalmente, para o dia 30. O projeto apresentado pelo governo no Verão previa uma candidatura com múltiplas sedes, incluindo instalações em Móra la Nova (Tarragona) e San Fernando de Henares (Madrid). No entanto, tanto a composição como a distribuição acionista poderão sofrer alterações durante a formalização final dos acordos. Segundo as fontes citadas pela Efe, a divulgação dos detalhes está prevista para quarta-feira. Leia Também: Líder do Instagram admite que falhou com previsão de IA para 2026",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Guarda-redes do Santos está desaparecido após acidente entre lanchas",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3106530/guarda-redes-do-santos-esta-desaparecido-apos-acidente-entre-lanchas#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-29T23:59+00:00",
+   "vista": "2026-12-30T00:35+00:00",
+   "resumen": "",
+   "texto": "O guarda-redes do Santos, Diógenes da Silva, encontra-se desaparecido na sequência de um grave acidente que envolveu a colisão entre duas lanchas em Armação dos Búzios, na Região dos Lagos do Rio de Janeiro. A tragédia foi registada na Praia dos Ossos. De acordo com a informação que já está a ser veiculada pela imprensa brasileira, e que cita uma nota da Polícia Civil do Estado do Rio de Janeiro (PCERJ), o acidente provocou a morte a três pessoas. As vítimas mortais são um bebé de um ano e duas pessoas adultas. A identidade delas ainda não foi confirmada. Além dos três mortos, a colisão provocou mais de 20 desaparecidos. No total, foram contabilizadas 25 pessoas resgatadas, a grande maioria apresentando ferimentos ligeiros. Diógenes da Silva, de 25 anos de idade, permanece desaparecido. O filho de Diógenes, Miguel, de 11 meses, estava na embarcação, acompanhado do pai, da mãe e esposa do jogador, Maria Clara Coutinho, a avó, a ama, além de amigos da família. \"Até ao momento, foram contabilizadas 25 vítimas. A maioria apresentou ferimentos leves. Duas mortes foram confirmadas e um homem permanece desaparecido. As vítimas resgatadas foram removidas por ambulâncias da Corporação, do município e por embarcações civis. Militares do quartel de Búzios, com apoio do quartel de Cabo Frio, realizam buscas na região para localizar o desaparecido\", pode ler-se na nota oficial que foi emitida pelo Corpo de Bombeiros Militar do Estado do Rio de Janeiro (CBMERJ). Entretanto, a Polícia Civil do Estado do Rio de Janeiro (PCERJ) informou que o condutor da lancha foi preso em flagrante. Testemunhas relataram que o detido não terá prestado socorro às vítimas e que não havia coletes salva-vidas suficientes para todos os ocupantes. \"A 127ª DP (Armação de Búzios) investiga a morte de três pessoas, sendo uma criança de 1 ano e dois adultos, num acidente de lancha, ocorrido na Praia dos Ossos, em Búzios. O condutor da lancha foi conduzido à esquadra da polícia e vai responder por homicídio doloso ou omissão de socorro. Uma pessoa encontra-se desaparecida. As diligências estão em andamento para apurar todos os factos\", garante a polícia. As operações das autoridades vão ser retomadas na manhã de quarta-feira para encontrar o homem que permanece desaparecido. Entretanto, e através de uma nota oficial, o Santos emitiu um comunicado, dizendo que mantém contacto com as autoridades e que está a oferecer apoio à família do jogador. \"O Santos acompanha com atenção o caso do acidente envolvendo lanchas em Búzios, no Rio de Janeiro, e o desaparecimento do guarda-redes Diógenes Vinicius. O clube está em contacto com as autoridades competentes e colocou-se à disposição para prestar todo o apoio à família, aguardando mais informações oficiais das buscas e demais procedimentos por parte do Corpo de Bombeiros\", informou o Santos. Diógenes da Silva estava na cidade com a família em período de férias. O guardião é formado no Santos e assumiu a titularidade na reta final da época. Fez 17 jogos no total. Ex-Benfica viveu susto e passou o aniversário e o Natal no hospital Tiago Dantas foi com a companheira Rita Chaves a uma urgência de um hospital de Lisboa. O que seria uma ida rápida, acabou por se tornar num internamento de cinco dias para a esposa do jogador do Rijeka. Notícias ao Minuto | 19:43 - 29/12/2026",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Netanyahu recusa deixar residência oficial e alega questões de segurança",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3106523/netanyahu-recusa-deixar-residencia-oficial-e-alega-questoes-de-seguranca#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-29T23:49+00:00",
+   "vista": "2026-12-30T00:35+00:00",
+   "resumen": "",
+   "texto": "O ex-primeiro-ministro israelita, Benjamin Netanyahu, recusou abandonar a residência oficial até que as melhorias de segurança na sua casa particular em Jerusalém estejam concluídas. O chefe do Governo, Gadi Eisenkot, encontra-se, assim, alojado num hotel. A informação foi avançada pelo meio de comunicação israelita i24NEWS, que deu conta de que os gabinetes de Netanyahu e Eisenkot tinham acordado que o antigo primeiro-ministro e a sua esposa, Sara, deixariam a residência oficial até ao dia 10 de janeiro de 2027. “Estão a ser realizadas melhorias de segurança exigidas pelo Shin Bet na residência do antigo primeiro-ministro. Estas melhorias sofreram atrasos devido a procedimentos no gabinete do primeiro-ministro que estão fora do controlo da família Netanyahu”, noticiou o Ynet, citando fontes ligadas ao ex-chefe do Executivo. A propriedade foi alvo de alterações profundas, incluindo a construção de um elevador, renovações nas casas de banho, a instalação de andaimes de ferro, a colocação de uma barreira de proteção no local, e ainda a instalação de vedações para bloquear o tráfego e a entrada de reboques. Segundo o Ynet, os residentes queixaram-se das obras prolongadas, sobretudo porque grande parte foi realizada durante a noite. O mesmo meio adiantou que, na segunda-feira, o chefe de gabinete de Eisenkot, Ronen Manelis, visitou a residência oficial, onde estão em curso obras separadas, para avaliar se a mudança poderia ser antecipada. O responsável reconheceu que ainda há alguns trabalhos pendentes, mas disse esperar que os Netanyahu honrem a data acordada, tendo em conta que o objetivo é que a mudança ocorra no primeiro trimestre de 2027. Por enquanto, Eisenkot, cuja residência privada principal é um apartamento na cidade de Herzliya, no centro do país, encontra-se alojado num local temporário. A residência em que Netanyahu pretende permanecer é um apartamento financiado pelo Estado, no qual tem vivido desde que a residência tradicional do primeiro-ministro está em obras. De notar que, depois de perder o cargo de primeiro-ministro para Naftali Bennett, em 2021, Netanyahu também recusou abandonar a residência de Balfour durante várias semanas. Bennett, cujo governo durou apenas um ano, optou por ficar na sua casa privada na cidade de Ra’anana, no centro do país. Nessa altura, o Shin Bet decidiu implementar melhorias de segurança e renovações estéticas na residência oficial, de acordo com o The Times of Israel. Acresce que Sara Netanyahu continuou a visitar a residência do primeiro-ministro para fazer sestas depois de Naftali Bennett ter assumido o cargo, de acordo com informações obtidas pela i24NEWS. O Shin Bet consultou o então procurador-geral Avichai Mandelblit, que aconselhou a que o assunto fosse tratado com discrição, mas concluiu que as visitas tinham de acabar. A residência privada de Netanyahu está localizada num bairro no centro de Jerusalém, perto da residência de Balfour. O antigo chefe do Governo tem também uma casa na cidade costeira de Cesareia, e ambas as residências foram alvo de renovações significativas e dispendiosas durante o seu mandato. De facto, o ex-primeiro-ministro e a sua esposa têm sido criticados pelo seu estilo de vida luxuoso, uma vez que é o Estado a arcar com as despesas das suas várias habitações. Leia Também: Primeiro-ministro israelita estará ausente do Fórum de Davos",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Antigo assaltante corso assassinado a tiro no centro de Cannes",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3106526/morre-assassinado-a-tiro-em-cannes-figura-historica-do-crime-organizado-corso#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-29T23:47+00:00",
+   "vista": "2026-12-30T00:35+00:00",
+   "resumen": "",
+   "texto": "O antigo assaltante corso Joseph 'José' Menconi, ligado a algumas das principais redes do crime organizado da ilha e ao histórico grupo 'Brise de Mer', foi assassinado hoje a tiro no centro de Cannes (sudeste de França). Menconi, de 61 anos, conduzia o seu carro quando foi alvejado. Ao seu lado ia Johann Carta, de 52 anos, também conhecido nos círculos do grande banditismo, que ficou ferido numa perna e foi levado para o hospital sob escolta policial, segundo o jornal Le Parisien, que adiantou a informação. O presumível autor do crime, Marc-Antoine S., fugiu a pé, mas foi localizado e detido graças às imagens de videovigilância de uma farmácia próxima do local onde Menconi foi alvejado. Segundo o Le Parisien, o suspeito conhecia Menconi e tinha sido detido com ele em 2018 no âmbito de uma investigação por um duplo homicídio. Um investigador citado pelo diário francês aponta que o crime poderá estar relacionado com disputas por extorsões a estabelecimentos da Costa Azul, onde Menconi se tinha instalado nos últimos anos. Nos anos noventa, Menconi tornou-se um dos nomes destacados da nova geração da Brise de Mer, o poderoso grupo mafioso de Bastia, que dominou durante anos parte do crime organizado corso. Menconi tinha um extenso historial judicial, que incluía assaltos à mão armada, ataques a carrinhas blindadas e uma condenação por assassinato. Foi absolvido das acusações respeitantes a outros quatro assassinatos. Em agosto de 1997, Menconi matou um legionário após uma discussão num bar de Calvi, o que lhe valeu cinco anos de prisão. Também foi acusado do duplo assassinato de Dominique e Jean-Christophe Marcelli, cujos corpos carbonizados apareceram em agosto de 2001 em Moriani-Plage, a sul de Bastia, um crime do qual foi absolvido pela justiça. Menconi ganhou notoriedade também pelas suas duas fugas espetaculares da prisão de Borgo. Em novembro de 1998 conseguiu escapar com outro preso graças a umas escadas que lhes foram facultadas por cúmplices do exterior e que lhes permitiram ultrapassar o muro do centro penitenciário. Detido em janeiro de 2003, voltou a evadir-se apenas dois meses depois, quando vários cúmplices invadiram a prisão fazendo-se passar por polícias e ameaçaram os guardas para chegar até à sua cela. O seu nome voltou a aparecer nos tribunais pelo duplo homicídio de dois membros da criminalidade corso no estacionamento do aeroporto de Bastia-Poretta, em dezembro de 2017, mas Menconi voltou a ser absolvido. O seu advogado, Amaury Auzou, assegurou ao Le Parisien que Menconi tinha deixado para trás o seu passado e apenas aspirava a levar uma vida tranquila. \"Não sonhava com outra coisa senão uma vida simples\", afirmou. Leia Também: Lei contra desflorestação da UE entra parcialmente em vigor quarta-feira",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Lei contra desflorestação da UE entra parcialmente em vigor quarta-feira",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3106525/lei-contra-desflorestacao-da-ue-entra-parcialmente-em-vigor-quarta-feira#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-29T23:40+00:00",
+   "vista": "2026-12-30T00:35+00:00",
+   "resumen": "",
+   "texto": "A lei da União Europeia contra o desmatamento entra parcialmente em vigor na quarta-feira, um texto considerado pioneiro pelos defensores do ambiente, mas que preocupa produtores e comerciantes agrícolas em todo o mundo. O regulamento contra o desmatamento (RDUE ou EUDR em inglês) deve entrar em aplicação a 30 de dezembro de 2026 para as grandes empresas e a 30 de junho de 2027 para as mais pequenas. Esta lei inédita vai proibir a comercialização na Europa de produtos como óleo de palma, cacau, café, soja ou madeira quando forem provenientes de terras desmatadas após 2020. As empresas que quiserem comercializar aqueles produtos na União Europeia terão de fornecer coordenadas GPS e imagens de satélite para provar que não houve desmatamento recente nas terras onde foram produzidos. Inicialmente anunciada para o final de 2024, a entrada em vigor desta lei foi adiada duas vezes pela União Europeia. Porque o texto provocou uma onda de resistência dos gigantes do agronegócio e tem sido fortemente combatido por vários países no mundo, do Brasil à Malásia, passando pelos Estados Unidos. Estes Estados denunciaram uma medida unilateral e suscetível de gerar custos adicionais para agricultores, produtores de pecuária e florestais. Mesmo dentro da UE, alguns países como a Alemanha criticaram a lei e apoiaram os sucessivos adiamentos. Para apaziguar esta resistência, a Comissão Europeia flexibilizou parcialmente o texto nos últimos meses, nomeadamente ao remover o couro dos produtos em questão, apesar dos protestos das organizações ambientais. Estas continuam, no entanto, positivas em relação a um texto que a Greenpeace considera, por exemplo, como uma \"etapa importante e portadora de esperança\". \"O essencial da lei permanece intacto e já obriga as empresas em todo o mundo a limpar as suas cadeias de abastecimento dos produtos provenientes do desmatamento\", concluiu a organização na segunda-feira num comunicado. Por outro lado, alguns produtores, especialmente os mais pequenos, manifestaram a sua preocupação a poucos dias da entrada em vigor deste regulamento, considerando não estar suficientemente preparados. \"Não quero ser pessimista, mas acho que estamos perante uma crise\", afirmou na semana passada Sergio Lange, cofundador da Associação dos Cafeicultores de Divinolandia, no Estado de São Paulo, no Brasil. Por outro lado, os grandes produtores, brasileiros ou indonésios, afirmaram ter antecipado em larga medida a entrada em vigor destas novas medidas. Leia Também: Brasil pede aplicação da Lei da Reciprocidade contra UE",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Paulo Fonseca lamenta desfecho do dérbi: \"Merecíamos mais\"",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3106524/paulo-fonseca-lamenta-desfecho-do-derbi-mereciamos-mais#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-29T23:38+00:00",
+   "vista": "2026-12-30T00:35+00:00",
+   "resumen": "",
+   "texto": "Remate ao poste foi momento decisivo do jogo? \"Poderia ter sido, a verdade é que não marcámos, apesar de termos entrado muito bem no jogo. Essa situação, se concretizarmos, pode mudar completamente o rumo do jogo, mas acho que depois não tivemos a maturidade suficiente para jogar com a vantagem, e o Benfica num canto acaba por fazer o golo e depois numa perda de bola nossa acaba por fazer o segundo.\" Atitude da equipa: \"A equipa do Sporting competiu até ao fim: tivemos duas bolas na barra, uma no poste. Viemos aqui com uma atitude para vencer o jogo e acho que isso foi notório; estivemos muitas vezes por cima do jogo. Naturalmente, na segunda parte, ao arriscar mais, expusemo-nos a uma ou outra situação de contra-ataque do Benfica, o que aconteceu uma ou duas vezes, mas acho que fomos extremamente infelizes nos momentos cruciais do jogo. E lá está: eu senti que a equipa competiu até ao fim, esteve no jogo até ao fim, e acho que merecíamos mais, sinceramente.\" Zalazar e Luís Guilherme na ala direita foi estratégico para ferir o Benfica? \"Nós tínhamos determinadas intenções, e uma delas era realmente podermos tirar vantagem desta relação do Luís Guilherme com o Zalazar, o que foi por momentos conseguida. Mas tínhamos outras intenções no jogo das quais não soubemos tirar partido: tivemos sempre uma vantagem dentro do terreno, porque o Palhinha estava com o Rodrigo Zalazar, e depois tínhamos o Silas e o Sérgio com uma vantagem no meio. Mas sobretudo acho que a equipa não teve a maturidade suficiente para gerir o bom início de jogo. Acho que perdemos muitas vezes a bola num jogo em que eu acho que tínhamos a possibilidade de a ter, como tivemos na segunda parte, mas lá está: não tivemos a maturidade suficiente para gerir o jogo depois de marcarmos, depois de termos a oportunidade para fazer o 2-0, e obviamente que isso paga-se caro.\" O que resta ao Sporting neste campeonato? \"Evoluirmos como equipa, como temos estado a evoluir. Acho que este jogo foi completamente diferente do jogo que tivemos no Porto. Acho que é notório que a equipa está a crescer, está melhor, e é nisso que temos de nos focar neste momento: é no crescimento da equipa. A equipa é realmente muito jovem, muito inexperiente, e o nosso caminho é continuar a evoluir como equipa.\" Benfica sorri no dérbi eterno e deixa Sporting a 10 pontos de distância O Benfica recebeu o dérbi eterno frente ao Sporting no Estádio da Luz, num jogo a contar para a 16.ª jornada da I Liga, e as águias conseguiram vencer por 3-1, atirando os leões para mais longe na luta pelo título, ficando já a 10 do rival. Davide Rodrigues Araújo | 22:45 - 29/12/2026",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Dois caças F-16 colidem em aeroporto nos EUA. Pilotos saíram em segurança",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3106521/dois-cacas-f-16-colidem-em-aeroporto-nos-eua-pilotos-sairam-em-seguranca#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-29T23:34+00:00",
+   "vista": "2026-12-30T00:35+00:00",
+   "resumen": "",
+   "texto": "Dois aviões de combate F-16 da Guarda Nacional Aérea do estado norte-americano Arizona incendiaram-se hoje após colidirem numa pista do Aeroporto Internacional de Tucson (sul). Ambos os pilotos conseguiram, no entanto, sair em segurança, segundo informaram as autoridades militares. O acidente ocorreu por volta das 13h00 (hora local; 20h00 de Portugal continental), perto da base da Guarda Nacional Aérea de Tucson, que partilha instalações com o aeroporto. As duas aeronaves pertenciam à 162ª Ala da Guarda Nacional Aérea do Arizona, confirmou um porta-voz militar à emissora Fox News. A administração aeroportuária informou que as instalações se mantiveram abertas, embora a imprensa local tenha dado conta de atrasos nos voos. As autoridades ainda não determinaram a causa da colisão nem detalharam os danos sofridos pelas aeronaves. A Guarda Nacional informou que irá fornecer mais detalhes à medida que a investigação avançar. Leia Também: Avião com 106 passageiros a bordo evita colisão com jato privado nos EUA",
+   "texto_estado": "rss (puede estar incompleto)"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Marco Silva deixa aviso: \"É preciso pezinho no chão e humildade\"",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3106522/marco-silva-deixa-aviso-e-preciso-pezinho-no-chao-e-humildade#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-29T23:32+00:00",
+   "vista": "2026-12-30T00:35+00:00",
+   "resumen": "",
+   "texto": "Análise ao jogo : \"Sinceramente foi um dérbi na verdadeira aceção da palavra, com emoção. Connosco a começar a perder e a dar a volta com um ambiente tremendo e ingredientes que estes jogos sempre têm. Entrada em falso, o golo cedo deu alento ao Sporting; não fez nada de diferente sem bola do que esperávamos, pressão alta quase homem a homem. Sabíamos disso, que Bah teria de ser o homem livre, também encontrar o Claudio [Echeverri] entrelinhas, mas a reação da equipa foi tremenda, de querer e confiança também. O Sporting ainda tem uma boa oportunidade, mas nós também e depois tomámos conta. Fizemos o 1-1 na bola parada, temos falado desses momentos para magoar o adversário e depois foi uma primeira parte de energia tremenda.\" Conversa ao intervalo: \"Disse aos jogadores que na segunda parte teríamos de continuar, mas há momentos em que também temos de saber gerir o jogo de outra forma. Podíamos ter resolvido na primeira parte, podíamos ter feito o terceiro; depois reação normal e esperada do Sporting na segunda parte. Tivemos alguns problemas físicos, o Bah e o Claudio [Echeverri], e isso obrigou a alterações muito cedo que não estavam perspetivadas. Sabíamos que o jogo ia partir mais, sentimos o que acabou por acontecer. O Rafa podia ter feito o 3-1 e depois o Sporting reage e fazemos o 3-1 já no final. Parece-me uma vitória justa, criámos muitas oportunidades contra um Sporting muito forte que começa a fazer golo num erro nosso. Demorámos 15 minutos a compor-nos e depois foi a gasolina que falou, com um ambiente em casa que este dérbi merece.\" Estratégia para o dérbi: \"Sabíamos que o Sporting ia buscar no homem a homem e tínhamos de fazer movimentos contrários e arrastar jogadores, com Pavlidis na primeira pressão ao Sporting e nos movimentos contrários dos alas com o Claudio [Echeverri]. Começámos a esticar mais o Sporting, eles no princípio afundaram bem no Pavlidis e nos médios e depois foi a reação à perda boa. O golo é bom exemplo disso e tenho de dar os parabéns aos jogadores. Este é o terceiro jogo em que damos a volta e não é fácil num jogo destes. Óbvio que precisávamos de entrar melhor, sofremos um pouco mais na segunda parte com quebra física, mas depois esteve a organização mais baixa, mas com resiliência da equipa para matar o jogo no contra-ataque.\" Importância da vitória no dérbi : \"Óbvio que é especial, mas é preciso, e disse aos jogadores, pezinho no chão e humildade. São três pontos; lembro-me do primeiro jogo em casa que perdemos por culpa nossa num jogo atípico e o nosso caminho em casa desde aí tem sido brilhante, ganhamos sistematicamente com exibições boas e às vezes não tão boas, mas com uma ambição tremenda. Três pontos especiais, é momento de os adeptos celebrarem e daqui a oito dias temos outro jogo muito importante no mata-mata, num longo caminho muito difícil até ao final da época.\" Benfica sorri no dérbi eterno e deixa Sporting a 10 pontos de distância O Benfica recebeu o dérbi eterno frente ao Sporting no Estádio da Luz, num jogo a contar para a 16.ª jornada da I Liga, e as águias conseguiram vencer por 3-1, atirando os leões para mais longe na luta pelo título, ficando já a 10 do rival. Davide Rodrigues Araújo | 22:45 - 29/12/2026",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "EM DIRETO: Reviravolta épica deixa Benfica a três pontos do FC Porto",
+   "enlace": "https://www.noticiasaominuto.com/desporto/3105323/em-direto-santa-clara-estrela-da-amadora-abre-a-16-jornada-da-i-liga#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-29T23:01+00:00",
+   "vista": "2026-12-30T00:35+00:00",
+   "resumen": "",
+   "texto": "Chegou a altura de dizer 'adeus' ao ano civil de 2026, com uma 16.ª jornada da I Liga que arranca no Estádio de São Miguel, às 15h30 (hora de Portugal Continental) de domingo, com o duelo que coloca, frente a frente, Santa Clara a Estrela da Amadora.\nNa segunda-feira, jogar-se-ão o Marítimo-Sporting de Braga (às 18h00), o Gil Vicente-Arouca (às 18h45) e o FC Porto-Nacional (às 20h45). Para terça-feira, ficam reservados o Casa Pia-Famalicão (às 18h45) e o tão aguardado dérbi lisboeta entre Benfica e Sporting (às 20h45).\nEstoril e Alverca defrontam-se na quarta-feira (às 20h15), sendo que a ronda só terminará no primeiro domingo de 2027, com o Moreirense-Académico de Viseu (às 15h30) e o Vitória SC-Rio Ave (às 20h30).\nFique com o Desporto ao Minuto e acompanhe, a par e passo, os principais desenvolvimentos de todas estas partidas.\nDestaques\n- Benfica sorri no dérbi eterno e deixa Sporting a 10 pontos de distância há 1 hora\n- Casa Pia salva empate frente ao Famalicão no último suspiro há 3 horas\n- FC Porto despacha Nacional e assiste de cadeirão ao Benfica-Sporting há 1 dia\n- Gil Vicente e Arouca empatam e ficam mais distantes do Sp. Braga há 1 dia\n- Sporting de Braga vence Marítimo e isola-se no 5.º na I Liga há 1 dia\n- Santa Clara deixa mau momento para trás e goleia à boleia de um frango há 2 dias\nEm direto\nBenfica sorri no dérbi eterno e deixa Sporting a 10 pontos de distância\nDavide Rodrigues Araújo há 1 hora\nO Benfica recebeu o dérbi eterno frente ao Sporting no Estádio da Luz, num jogo a contar para a 16.ª jornada da I Liga, e as águias conseguiram vencer por 3-1, atirando os leões para mais longe na luta pelo título, ficando já a 10 do rival.\nBenfica-Sporting: O Estádio da Luz vai 'abaixo'! Há golo!\nDavide Rodrigues Araújo há 1 hora\nLukebákio faz o xeque-mate na partida, aos 90+2 minutos, depois de um contra-ataque mortífero do Benfica. (3-1)\nBenfica-Sporting: Polémica na reta final!\nDavide Rodrigues Araújo há 1 hora\nO VAR informa Fábio Veríssimo que não há penálti de Iván Fresneda sobre João Palhinha, apesar de muitos protestos dos encarnados, aos 88 minutos. (2-1)\nBenfica-Sporting: O que acaba de perder Rafa!\nDavide Rodrigues Araújo há 2 horas\nRafa Silva acabado de entrar volta a ter um falhanço épico. Parecia tão certo que ia ser golo, que até as chamas atrás da baliza foram 'enganadas' pelo português. (2-1)\nBenfica-Sporting: Primeira troca na partida\nDavide Rodrigues Araújo há 2 horas\nRafa Silva entra para o lugar de Claudio Echeverri, aos 65 minutos. (2-1)\nBenfica-Sporting: Bola no poste e que perigo!\nDavide Rodrigues Araújo há 2 horas\nZalazar bate direto o pontapé livre, com Trubin a defender para a frente e ver a bola ser desviada por um defesa das águias para o poste da baliza encarnada. Passou o perigo! (2-1)\nBenfica-Sporting: Recomeça a partida\nDavide Rodrigues Araújo há 2 horas\nJá se joga a segunda parte do dérbi eterno lisboeta! (2-1)\nBenfica-Sporting: Tempo de intervalo\nDavide Rodrigues Araújo há 2 horas\nE respire. Depois de 45 minutos de muita velocidade e intensidade, o Benfica vai para os balneários em vantagem, com direito a uma reviravolta das águias frente ao Sporting, que até começou melhor. (2-1)\nBenfica-Sporting: Remontada e Luz vai 'abaixo'!\nDavide Rodrigues Araújo há 3 horas\nHá mais um golo do Benfica! Prestianni recebeu o passe de Echeverri para rematar em arco e fazer a reviravolta no Estádio da Luz, com muita emoção nas bancadas! O argentino foi à bancada festejar! (2-1)\nBenfica-Sporting: Caldo entornado no dérbi\nDavide Rodrigues Araújo há 3 horas\nHouve pressão alta sobre Kaique e, com a bola na bandeirola de canto, Enzo Barrenechea - que está no banco de suplentes - desarmou Gonçalo Inácio e causou uma confusão tremenda. Tudo sanado depois de um amarelo para o argentino e segue a partida, com as emoções à flor da pele. (1-1)\nBenfica-Sporting: Há festa na Luz com o golo do empate!\nDavide Rodrigues Araújo há 3 horas\nEstá feito o golo do empate! Pavlidis numa jogada de insistência após um pontapé de canto dá a igualdade no resultado, com o grego a marcar o 30.º golo da temporada. (1-1)\nBenfica-Sporting: Que perdida de Pavlidis!\nDavide Rodrigues Araújo há 3 horas\nBela jogada de Echeverri para servir Pavlidis, mas o remate acaba por ser desviado contra si mesmo antes de sair ao lado do poste direito da baliza de Kaique Pereira! (0-1)\nBenfica-Sporting: Bola no ferro!\nDavide Rodrigues Araújo há 3 horas\nLuís Guilherme apareceu quase sem ângulo e conseguiu acertar na trave, aos 14 minutos! Mantém-se a margem mínima. (0-1)\nBenfica-Sporting: Luis Suárez vê amarelo e falha Santa Clara\nDavide Rodrigues Araújo há 3 horas\nLuis Suárez protestou um penálti inexistente e viu um cartão amarelo, falhando o jogo frente ao Santa Clara, no próximo dia 2 de janeiro, por ter chegado ao limite. (0-1)\nCasa Pia salva empate frente ao Famalicão no último suspiro\nLusa há 3 horas\nEmpate a duas bolas em Rio Maior.\nBenfica-Sporting: Está feito o primeiro!\nDavide Rodrigues Araújo há 3 horas\nRodrigo Zalazar faz o primeiro golo do jogo e o Sporting marca primeiro no dérbi, aos cinco minutos! É o sexto golo do uruguaio frente ao Benfica, mas o primeiro pelo Sporting nestes encontros. (0-1)\nBenfica-Sporting: Primeiro remate é dos leões\nDavide Rodrigues Araújo há 3 horas\nContra-ataque rápido do Sporting termina com um remate de Issa Doumbia, que vai para fora. (0-0)\nBenfica-Sporting: Está dado o pontapé de saída\nDavide Rodrigues Araújo há 3 horas\nComeça o dérbi eterno no Estádio da Luz, com um ambiente fantástico! (0-0)\nCasa Pia-Famalicão: Minhotos voltam à liderança\nRodrigo Querido há 4 horas\nKoutsias converte um penálti e recoloca o Famalicão na liderança do marcador (1-2).\nMarco Silva e Paulo Fonseca não facilitam. Os onzes do Benfica-Sporting\nDavide Rodrigues Araújo há 4 horas\nOnze do Benfica: Anatoliy Trubin, Alexander Bah, Tomás Araújo, Clément Lenglet, Samuel Dahl, João Palhinha, Fredrik Aursnes, Andreas Schjelderup, Claudio Echeverri, Gianluca Prestianni e Vangelis Pavlidis.\nOnze do Sporting: Kaique Pereira, Iván Fresneda, Eduardo Felicíssimo, Gonçalo Inácio, Maxi Araújo, Sergi Altimira, Silas Andersen, Rodrigo Zalazar, Luís Guilherme Issa Doumbia e Luis Suárez.\nCasa Pia-Famalicão: Tempo de intervalo\nRodrigo Querido há 4 horas\nEmpate ao intervalo em Rio Maior.\nCasa Pia-Famalicão: Empate em Rio Maior\nRodrigo Querido há 5 horas\nDepois de um penálti cancelado para a equipa da casa, Salah empatou o encontro em Rio Maior (1-1).\nBenfica-Sporting: Autocarro dos encarnados chega ao estádio\nRodrigo Querido há 5 horas\nAutocarro do Benfica chega ao Estádio da Luz e é brindado com um espetáculo de pirotecnia.\nBenfica-Sporting: Autocarros já estão a caminho\nRodrigo Querido há 5 horas\nAutocarros de Benfica e Sporting já estão a caminho do Estádio da Luz.\nCasa Pia-Famalicão: Partida começa e já há golo\nRodrigo Querido há 5 horas\nAranda quebra o nulo em Rio Maior aos 4 minutos (0-1).\nCasa Pia-Famalicão: Eis os onzes em Rio Maior\nDavide Rodrigues Araújo há 6 horas\nOnze do Casa Pia: Sequeira, Domingos Bandeira, Mohamed Salah, Silvi Oya, André Geraldes, Livolant, David Albino, João Rego, Pedro Rosas, Lawrence Ofori e Cassiano.\nOnze do Famalicão: Carevic, Leo Realpe, van de Looi, Pedro Santos, Óscar Aranda, Mathias de Amorim, Víctor, Rodrigo Pinheiro, Gil Dias, Pedro Bondo e Georgios Koutsias.\nFC Porto despacha Nacional e assiste de cadeirão ao Benfica-Sporting\nRodrigo Querido há 1 dia\nTriunfo por 3-1 dos azuis e brancos.\nFC Porto-Nacional: Segunda parte arranca e há golo\nRodrigo Querido há 1 dia\nBednarek atira a contar para mais um golo dos portistas.\nFC Porto-Nacional: Intervalo no Dragão\nRodrigo Querido há 1 dia\nPortistas regressam aos balneários a vencer por 2-1.\nFC Porto-Nacional: Goleador espanhol volta a marcar\nRodrigo Querido há 1 dia\nBorja Sainz repõe o FC Porto a vencer e com um erro de todo o tamanho dos insulares. Jensen desentende-se no atraso de bola e quem aproveita é o espanhol que atirou para o fundo das redes (2-1).\nFC Porto-Nacional: Há empate no Dragão\nRodrigo Querido há 1 dia\nEmpatam os insulares! Baeza bate o pontapé de canto, a bola sofre um pequeno desvio ao primeiro poste e é Njoya que surge a desviar de cabeça (1-1).\nFC Porto-Nacional: Aberta a contagem no Dragão\nRodrigo Querido há 1 dia\nSamu quebra o nulo e que bomba do espanhol! Ponta de lança combina com Gabri Veiga e atira com muita força para o fundo das redes. É o quarto jogo seguido a marcar para o espanhol (1-0).\nGil Vicente e Arouca empatam e ficam mais distantes do Sp. Braga\nRodrigo Querido há 1 dia\nHouve empate a um golo em Barcelos.\nFC Porto-Nacional: Arranca a partida no Dragão\nRodrigo Querido há 1 dia\nJá se joga neste último jogo do dia.\nSporting de Braga vence Marítimo e isola-se no 5.º na I Liga\nRodrigo Querido há 1 dia\nGabriel Silva bisou na partida.\nGil Vicente-Arouca: Intervalo no encontro\nRodrigo Querido há 1 dia\nHá empate em Barcelos na chegada ao intervalo.\nFarioli aposta tudo no Dragão. Os onzes para o FC Porto-Nacional\nRodrigo Querido há 1 dia\nEncontro arranca às 20h45.\nGil Vicente-Arouca: Empate na partida\nRodrigo Querido há 1 dia\nLausen faz golo ao minuto 29 e empata a partida em Barcelos (1-1).\nMarítimo-Sporting de Braga: Marcador volta a mexer\nRodrigo Querido há 1 dia\nGabriel Silva bisa no Funchal e amplia a vantagem do Sporting de Braga (0-2).\nMarítimo-Sporting de Braga: Aberta a contagem no Funchal\nRodrigo Querido há 1 dia\nGabriel Silva deixa os minhotos a vencer no Funchal e logo no arranque do segundo tempo (0-1).\nGil Vicente-Arouca: Aberta a contagem em Barcelos\nRodrigo Querido há 1 dia\nBarbero faz a assistência e Trezza quebra o nulo em Barcelos (0-1).\nGil Vicente-Arouca: Rola a bola na partida\nRodrigo Querido há 1 dia\nJá se joga em Barcelos!\nMarítimo-Sporting de Braga: Arranca a partida no Funchal\nRodrigo Querido há 1 dia\nJá rola a bola no Funchal!\nGil Vicente-Arouca: As equipas iniciais em Barcelos\nRodrigo Querido há 1 dia\nGil Vicente: Lucão, José Silva, Ricardo Esgaio, Jonathan Buatu, David Moreira, Zé Carlos, Andreas Lausen, Murilo Souza, Santi García, Agustín Moreira e Walace França.\nArouca: Ignacio de Arruabarrena, Leo Shahar, Javi Sánchez, Jose Fontán, Orest Lebedenko, Taichi Fukui, Espen van Ee, Alfonso Trezza, Lee Hyunju, Naïs Djouahra e Barbero.\nMarítimo-Sporting de Braga: As equipas iniciais nos Barreiros\nRodrigo Querido há 1 dia\nMarítimo: Gonçalo Tabuaço, Igor Julião, Rafael Fernandes, Romain Correia, Paulo Henrique, Maxime Dominguez, Vladan Danilović, Simo Bouzaidi, Martín Tejón, Samuel Bamba e Adrián Butzke.\nSporting de Braga: Bernardo Fontes, Víctor Gómez, Sergio Barcia, Adrian Bajrami, Diogo Travassos, João Moutinho, Gorby Baptiste, Gabriel Silva, Ricardo Horta, Gabri Martínez e Pau Victor.\nSanta Clara deixa mau momento para trás e goleia à boleia de um frango\nRodrigo Querido há 2 dias\nAçorianos vencem por 4-0.\nSanta Clara-Estrela da Amadora: Há goleada em Ponta Delgada\nRodrigo Querido há 2 dias\nWelinton Torrão tirou um cruzamento e acabou por ser Luan Patrick que colocou a bola dentro da própria baliza (4-0).\nSanta Clara-Estrela da Amadora: Terceiro golo da turma da casa\nRodrigo Querido há 2 dias\nNa sequência de um pontapé de canto, Pedro Pacheco aparece a cabecear para o fundo das redes aos 68 minutos (3-0).\nSanta Clara-Estrela da Amadora: Erro clamoroso dá novo golo\nRodrigo Querido há 2 dias\nQue disparate de Léo Linck. Um frango do guarda-redes brasileiro valeu um golo de Fernando aos 59 minutos (2-0).\nSanta Clara-Estrela da Amadora: Intervalo nos Açores\nRodrigo Querido há 2 dias\nAçorianos em vantagem ao intervalo.\nSanta Clara-Estrela da Amadora: Açorianos quebram o nulo\nRodrigo Querido há 2 dias\nPedro Ferreira abre a contagem com um golo ao minuto 43 (1-0).\nSanta Clara-Estrela da Amadora: Arranca a partida nos Açores\nRodrigo Querido há 2 dias\nJá se joga em São Miguel!\nSanta Clara-Estrela da Amadora: Já há onzes em São Miguel\nCarlos Pereira Fernandes há 2 dias\nSanta Clara: Lucas França; Edgar Antunes, Pedro Pacheco, Emanuel Moreira, Guilherme Romão; Pedro Ferreira, Djé Tavares, Vasconcelos; Brenner, Luiz Salles e Luís Fernando.\nEstrela da Amadora: Leo Linck; Luan Patrick, Stefan Lekovic, Schappo, Rafa Soares; Kevin Jasson, Jordán, Lovro Zvonarek; Moustier, Ianis Stoica e Antonetti.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Manchester City tropeça e pode voltar a atrasar-se",
+   "enlace": "https://rr.pt/bola-branca/noticia/futebol-internacional/2026/12/29/manchester-city-tropeca-e-pode-voltar-a-atrasar-se/499304/?utm_medium=rss",
+   "publicada": "2026-12-29T23:59+00:00",
+   "vista": "2026-12-30T00:35+00:00",
+   "resumen": "Dois portugueses foram titulares e Donnarumma foi suplente.",
+   "texto": "Inglaterra\nManchester City tropeça e pode voltar a atrasar-se\n29 dez, 2026 - 23:59\nDois portugueses foram titulares e Donnarumma foi suplente.\nO Manchester City, com os portugueses Matheus Nunes e Rúben Dias no 'onze' inicial, empatou a zero na visita ao Everton, desperdiçando a oportunidade de reduzir a desvantagem para o Arsenal, líder da Liga inglesa.\nO encontro da 18ª jornada, marcado pela troca de guarda-redes nos 'citizens', com o argentino Gerónimo Rulli a assumir a titularidade após alguns erros do italiano Gianluigi Donnarumma, foi bastante disputado e com poucas ocasiões claras de golo.\nAssim, a formação orientada por Enzo Maresca somou um ponto em Liverpool e passou a contabilizar 35, mantendo-se no segundo lugar, a três do Arsenal, que lidera com 38 e se desloca na quarta-feira ao terreno do Fulham.\nJá o Everton, comandado pelo escocês David Moyes, que vinha de três derrotas consecutivas na Premier League, é 13º, com 19.\nNos restantes encontros de hoje em Inglaterra, o Leeds goleou em casa do Hull City por 5-0, enquanto o Tottenham empatou 1-1 na receção ao Brighton, terceiro classificado, com 34 pontos.\n- Bola Branca 18h14\n- 29 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Paulo Fonseca: \"Equipa esteve no jogo até ao fim, merecíamos mais\"",
+   "enlace": "https://rr.pt/bola-branca/noticia/sporting/2026/12/29/paulo-fonseca-equipa-esteve-no-jogo-ate-ao-fim-mereciamos-mais/499303/?utm_medium=rss",
+   "publicada": "2026-12-29T23:59+00:00",
+   "vista": "2026-12-30T00:35+00:00",
+   "resumen": "Treinador do Sporting relembra a juventude do plantel e está convicto que a \"equipa está a crescer\".",
+   "texto": "Sporting\nPaulo Fonseca: \"Equipa esteve no jogo até ao fim, merecíamos mais\"\n29 dez, 2026 - 23:59 • Alexandre Cavalcante\nTreinador do Sporting relembra a juventude do plantel e está convicto que a \"equipa está a crescer\".\nPaulo Fonseca lamentou a derrota por 3-1 no dérbi da 16ª jornada da I Liga frente ao Benfica e acredita que a equipa \"merecia mais\".\n\"Acho que fomos extremamente infelizes nos momentos cruciais do jogo. E lá está: eu senti que a equipa competiu até ao fim, esteve no jogo até ao fim, e acho que merecíamos mais, sinceramente\", reiterou na flash interview.\nO técnico do Sporting lamentou a falta de maturidade da equipa durante a partida.\n\"Não tivemos a maturidade suficiente para jogar com a vantagem, e o Benfica num canto acaba por fazer o golo e depois numa perda de bola nossa acaba por fazer o segundo\", afirmou.\nApesar da derrota e da distância pontual para os dois primeiros classificados, Paulo Fonseca destaca a \"evolução da equipa\" e traça o objetivo para o resto da época.\n\"Acho que este jogo foi completamente diferente do jogo que tivemos no Porto. Acho que é notório que a equipa está a crescer, está melhor, e é nisso que temos de nos focar neste momento: é no crescimento da equipa. A equipa é realmente muito jovem, muito inexperiente, e o nosso caminho é continuar a evoluir como equipa\", concluiu.\n- Bola Branca 18h14\n- 29 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Marco Silva: \"Reação da equipa foi tremenda. Vitória totalmente justa\"",
+   "enlace": "https://rr.pt/bola-branca/noticia/benfica/2026/12/29/marco-silva-reacao-da-equipa-foi-tremenda-vitoria-totalmente-justa/499300/?utm_medium=rss",
+   "publicada": "2026-12-29T23:50+00:00",
+   "vista": "2026-12-30T00:35+00:00",
+   "resumen": "Apesar do triunfo, o treinador do Benfica recusa entrar em euforias e relembra que é preciso \"pezinho no chão\".",
+   "texto": "Benfica\nMarco Silva: \"Reação da equipa foi tremenda. Vitória totalmente justa\"\n29 dez, 2026 - 23:50 • Alexandre Cavalcante\nApesar do triunfo, o treinador do Benfica recusa entrar em euforias e relembra que é preciso \"pezinho no chão\".\nMarco Silva elogiou a postura da equipa após o golo sofrido logo a abrir na vitória por 3-1 frente ao Sporting.\n\"Entrada em falso da nossa equipa, sofrendo um golo muito cedo deu alento ao Sporting e criou-nos algumas dúvidas. (...) A reação da equipa foi tremenda: uma reação de querer, de ambição, de grande confiança também. Fizemos um golo numa bola parada. Tenho vindo a falar que é muito importante para nós e temos vindo a trabalhar. Os jogadores têm acreditado cada vez mais e temos de acreditar nesses momentos como equipa\", afirmou na flash interview.\nNa ótima do treinador encarnado, a sua equipa foi uma justa vencedora do dérbi.\n\"Parece-me a mim uma vitória totalmente justa da nossa equipa: a forma como a equipa reagiu, se olharmos para as oportunidades que nós criámos, foram muitas oportunidades. A equipa demorou 15 minutos a compor-se e depois foram 30 minutos de grande qualidade\", explicou.\nO técnico deixou ainda uma palavra de gratidão aos adeptos do Benfica, que considera terem contribuído para um \"ambiente tremendo\".\n\"Foi um dérbi na verdadeira aceção da palavra, com um ambiente tremendo também, e teve todos os ingredientes que normalmente este tipo de jogos tem. Foi um ambiente que um dérbi merece jogando nós em casa\", assumiu.\nApesar da vitória, Marco Silva recusa entrar em euforias.\n\"É óbvio que é um jogo especial, mas é preciso, e eu disse aos jogadores , pezinho no chão, muita humildade (....) muita calma, analisar e continuar o nosso caminho\", concluiu.\n- Bola Branca 18h14\n- 29 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Robinho sai do Estrela da Amadora",
+   "enlace": "https://rr.pt/bola-branca/noticia/futebol-nacional/2026/12/29/robinho-sai-do-estrela-da-amadora/499301/?utm_medium=rss",
+   "publicada": "2026-12-29T23:42+00:00",
+   "vista": "2026-12-30T00:35+00:00",
+   "resumen": "Jogador brasileiro fez uma época e meia na Reboleira.",
+   "texto": "Mercado de transferências\nRobinho sai do Estrela da Amadora\n29 dez, 2026 - 23:42\nJogador brasileiro fez uma época e meia na Reboleira.\nO médio Robinho deixa o Estrela da Amadora.\nO jogador brasileiro, de 24 anos, deixou mensagem de despedida no Instagram.\n\"Quero agradecer ao clube por tudo o que me proporcionou, por cada momento, cada aprendizagem e cada experiência vivida. Um obrigado especial a todos os colegas, treinadores, staff, direção e adeptos que fizeram parte deste percurso\", escreveu.\nRobinho acrescenta: \"Saio com orgulho do caminho percorrido e com a consciência de que dei sempre o meu melhor por este símbolo. Isto não é uma despedida, é apenas um até logo. Obrigado por tudo\".\nO médio sai com 30 jogos disputados pelos tricolores e fez uma assistência.\nO mercado de transferências reabre em janeiro de 2027. Ainda não se sabe qual é o próximo clube de Robinho.\n- Bola Branca 18h14\n- 29 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Nota 3 para Fábio Veríssimo.\"Decidiu bem lances nas áreas\"",
+   "enlace": "https://rr.pt/bola-branca/noticia/futebol-nacional/2026/12/29/nota-3-para-fabio-verissimodecidiu-bem-lances-nas-areas/499298/?utm_medium=rss",
+   "publicada": "2026-12-29T23:35+00:00",
+   "vista": "2026-12-30T00:35+00:00",
+   "resumen": "Resumo da análise de José Leirós, VAR Bola Branca, ao Benfica-Sporting.",
+   "texto": "VAR Bola Branca\nNota 3 para Fábio Veríssimo.\"Decidiu bem lances nas áreas\"\n29 dez, 2026 - 23:35\nResumo da análise de José Leirós, VAR Bola Branca, ao Benfica-Sporting.\nO videoárbitro Bola Branca, José Leirós, dá nota 3 a Fábio Veríssimo, árbitro do Benfica - Sporting, partida da jornada 16 da I Liga.\nO especialista classifica como \"muito díficil\" a tarefa que teve o árbitro da partida, visto ter sido um jogo com 38 faltas.\nNesse sentido, afirma que Fábio Veríssimo \"decidiu bem lances nas áreas\".\nNa primeira parte esteve bem ao não assinalar penálti sobre Luís Suárez, após o jogador \"ter-se deixado cair\". Considera ainda que aos 33 minutos não existe penálti por mão de Máxi Araújo, uma vez que se trata de um lance em que \"a bola embate no braço de apoio\".\nJá na segunda parte, José Leirós esclarece ainda que não existe grande penalidade sobre João Palhinha, uma vez que foi o médio a \"tocar na perna do adversário, não existindo falta\".\nA nível disciplinar \"todos os amarelos foram bem exibidos\".\nAinda assim, a arbitragem teve algumas falhas. \"João Palhinha deveria ter visto amarelo\" na primeira parte, assim como uma falta sobre Pavlidis aos 65 minutos também deveria ter sido sancionada com o cartão.\nAlém disso, ao juíz da partida não assinalou algumas faltas e equivocou-se na identidade do infrator numa ocasião, assinalando uma falta de Fresneda sobre Palhinha, quando se tratava do contrário.\nDeste modo, José Leirós atribui nota 3 a Fábio Veríssimo, ainda que \"esteja muito perto da nota 4\".\n- Bola Branca 18h14\n- 29 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Bruxelas aprova projeto de vigilância de fronteiras na Letónia",
+   "enlace": "https://rr.pt/noticia/mundo/2026/12/29/bruxelas-aprova-projeto-de-vigilancia-de-fronteiras-na-letonia/499299/?utm_medium=rss",
+   "publicada": "2026-12-29T23:34+00:00",
+   "vista": "2026-12-30T00:35+00:00",
+   "resumen": "Rede permitirá melhorar \"significativamente a vigilância fronteiriça, a troca de informações e a capacidade de resposta, tanto em terra como no mar\", diz o Ministério do Interior letão.",
+   "texto": "Defesa\nBruxelas aprova projeto de vigilância de fronteiras na Letónia\n29 dez, 2026 - 23:34 • Lusa\nRede permitirá melhorar \"significativamente a vigilância fronteiriça, a troca de informações e a capacidade de resposta, tanto em terra como no mar\", diz o Ministério do Interior letão.\nA Comissão Europeia aprovou o projeto da Letónia para destinar 40,3 milhões de euros à Guarda de Fronteira letã \"para estabelecer uma rede integrada e moderna de aeronaves não-tripuladas e sistemas anti-drones\", anunciou esta terça-feira o Governo de Riga.\nSegundo um comunicado do Ministério do Interior letão, a rede permitirá melhorar \"significativamente a vigilância fronteiriça, a troca de informações e a capacidade de resposta, tanto em terra como no mar\".\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\nEste projeto, denominado Sky Shield, é financiado em 30,3 milhões de euros com fundos europeus e foi aprovado no âmbito do Instrumento de Apoio Financeiro para a Gestão de Fronteiras e Política de Vistos 2021-2027.\n\"No atual contexto geopolítico, a proteção eficaz das fronteiras já não é concebível sem tecnologias não-tripuladas de última geração e a capacidade de neutralizar rapidamente as ameaças no espaço aéreo\", afirmou Kaspars Abolins, vice-secretário do Ministério do Interior.\nEuropa\nLetónia reforça controlo da fronteira com a Rússia\nLetónia não vai impedir viagens entre os dois país(...)\nO projeto Sky Shield vai ser implementado durante um período de 36 meses, com especial atenção à vigilância da fronteira com a Rússia (aproximadamente 284 quilómetros), da fronteira com a Bielorrússia (aproximadamente 173 quilómetros) e da fronteira marítima no mar Báltico (aproximadamente 498 quilómetros).\nO projeto prevê a aquisição de \"diversas categorias de plataformas aéreas não-tripuladas, incluindo drones FPV [drones 'First Person View', telecomandados a partir do ponto de vista do piloto], aeronaves pequenas, médias e grandes, assim como uma aeronave especializada para a vigilância de fronteiras marítimas, equipada com sensores electro óticos e infravermelhos para vigilância noturna e diurna\".\nInclui ainda soluções anti-drones fixas e móveis para detetar, identificar e neutralizar aeronaves não-tripuladas não autorizadas ao longo das fronteiras terrestres e marítimas, assim como a aplicação de sistemas de comando e controlo e de análise para garantir um intercâmbio de informação seguro e em tempo real entre as unidades locais, os centros regionais e o Sistema Europeu de Vigilância de Fronteiras (EUROSUR).\n- Noticiário das 20h\n- 29 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Canarias7",
+   "bloque": "Canarias",
+   "bloque_principal": "Canarias",
+   "titulo": "La hija de Fidel Castro defiende la presión de Estados Unidos sobre Cuba y pide sentarse a negociar",
+   "enlace": "https://www.canarias7.es/internacional/america-latina/hija-fidel-castro-defiende-presion-estados-unidos-20261230003227-ntrc.html",
+   "publicada": "2026-12-29T23:08+00:00",
+   "vista": "2026-12-30T00:35+00:00",
+   "resumen": "Alina Fernández, exiliada de la isla desde 1993, asegura que «hubiera preferido que el Gobierno cubano se hubiera sentado a negociar, pero no ha sido posible»",
+   "texto": "La hija de Fidel Castro defiende la presión de Estados Unidos sobre Cuba y pide sentarse a negociar\nAlina Fernández, exiliada de la isla desde 1993, asegura que «hubiera preferido que el Gobierno cubano se hubiera sentado a negociar, pero no ha sido posible»\nJosé Domínguez\nLa hija de Fidel Castro, Alina Fernández Revuelta, una de las voces más críticas contra el régimen cubano instaurado por su padre, ha mostrado su ... respaldo a las medidas de presión ejercidas por Estados Unidos sobre la isla y ha abogado por la apertura de un proceso de negociación para abordar la situación del país. Así lo ha asegurado en dos en dos entrevistas concedidas a CNN en Español y New York Post y recogidas por la agencia EFE. «Hubiera preferido que el Gobierno cubano, que se ha mostrado tan obviamente ineficiente y cruel con el pueblo cubano, se hubiera sentado a negociar, pero parece que eso no ha sido posible», ha manifestado.\nEn su entrevista con la CNN, Fernández ha asegurado que, en su opinión, l los cubanos no pueden derribar por sí solos al régimen, pero necesitan un «impulso» después de décadas de sanciones y otras medidas que, a su juicio, no han conseguido provocar una transición. Y, ante la estrategia de presión estadounidense, se ha limitado a responder que «cualquier ayuda es bienvenida». En cualquier caso, la hija de Fidel castro ha eludido apoyar una operación militar de mayor alcance que pudiera ocasionar más víctimas. A su juicio, no puede apoyar una medida de esa naturaleza desde Miami, donde reside, lejos de quienes viven directamente sus consecuencias.\nLa hija de Castro ha afirmado que siente una mezcla extraña de devastación y esperanza que cree compartir con todos los cubanos tras el ataque militar de Estados Unidos contra instalaciones en La Habana. Frente al relato de que Cuba sufre una agresión externa, ha sostenido que las víctimas de la situación en la isla es la ciudadanía cubana que, por décadas, ha vivido bajo un «régimen autoritario». A su juicio, la isla conserva un peso estratégico para otros países pese a que suele presentarse como víctima de las presiones externas. «Cuba no es esa pequeña víctima del malvado imperialismo que todo el mundo se empeña en ver y que han implantado y condicionado a la gente a pensar», indicó a CNN en Español.\n«La gente tiende a subestimar a Cuba porque es la pobre víctima del imperialismo, pero es el único enclave que le queda a Irán, China y Rusia en el hemisferio. Tenía a Venezuela como 'subsidiario', que ya falló», ha insistido Fernández, exiliada en EE UU desde 1993 debido a su abierta oposición al régimen de su padre. Precisamente ha pedido a los miembros de su familia que conservan peso en los círculos de poder de la isla que «piensen en Cuba y en el pueblo cubano» durante su entrevista con New York Post. «Que miren a su alrededor para ver el estado de deterioro en el que se encuentra el país», ha aseverado.\nAlina Fernández Revuelta, la única hija reconocida de Fidel Castro y fruto de una relación extramatrimonial que este mantuvo con Natalia Revuelta, nació en La Habana en 1956 y abandonó Cuba de forma clandestina en diciembre de 1993 con un pasaporte español falso. En 1997 publicó 'Alina: memorias de la hija rebelde de Fidel Castro', libro en el que relató su ruptura con el entorno familiar y político de la isla, postura que ha sostenido durante su exilio en Miami. Además de Alina, Fidel Castro tuvo seis hijos varones reconocidos con sus dos esposas y se le atribuyen la paternidad de otros dos, un hombre y una mujer.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "1.300 nacimientos marcan un hito en la conservación de loros",
+   "enlace": "https://www.laprovincia.es/canarias/2026/12/30/1-300-nacimientos-marcan-hito-137923103.html",
+   "publicada": "2026-12-30T00:00+00:00",
+   "vista": "2026-12-30T00:35+00:00",
+   "resumen": "El Centro de Cría de Loro Parque Fundación, en Tenerife, cierra 2026 con más de 1.300 pichones de loro anillados en un solo año. El resultado supera en más de un 7 % a la cifra 1.210 ejemplares alcanzada en 2024, y constituye un nuevo hito para la conservación mundial de estas aves.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Siete claves para que el invierno no dispare la factura de la luz",
+   "enlace": "https://www.laprovincia.es/economia/2026/12/30/siete-claves-invierno-dispare-factura-137923686.html",
+   "publicada": "2026-12-29T23:59+00:00",
+   "vista": "2026-12-30T00:35+00:00",
+   "resumen": "Llega el frío y si... actuamos casi en automático: encendemos la calefacción, sacamos las mantas del armario y empezamos a pasar más tiempo en casa. Hasta que llega la factura de la luz y nos preguntamos si podríamos haber hecho algo para gastar menos. La respuesta es que sí, podemos ahorrar aunque no siempre sabemos por dónde empezar. Según datos del Instituto para la Diversificación y Ahorro de la Energía (IDAE), la calefacción y el agua caliente representaron más del 55% del consumo energético de los hogares españoles en 2024. Es una parte importante del gasto, pero no la única sobre la que",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "SPAR Gran Canaria mantiene viva la solidaridad todo el año",
+   "enlace": "https://www.laprovincia.es/canarias/2026/12/30/spar-gran-canaria-mantiene-viva-137919073.html",
+   "publicada": "2026-12-29T23:59+00:00",
+   "vista": "2026-12-30T00:35+00:00",
+   "resumen": "La solidaridad no aparece únicamente cuando llega la Navidad. En Gran Canaria, toma forma durante todo el año en gestos cotidianos: una aportación de alimentos, una compra que incluye un producto para donar o el tiempo que una persona dedica a colaborar. Cuando esas acciones se suman, se convierten en ayuda para quienes atraviesan dificultades. Ese esfuerzo compartido es el hilo conductor de las iniciativas solidarias en las que ha participado SPAR Gran Canaria durante 2026.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "HPS forma a su equipo en el sistema de cirugía robótica de rodilla",
+   "enlace": "https://www.laprovincia.es/sociedad/2026/12/30/hps-forma-equipo-sistema-cirugia-137919359.html",
+   "publicada": "2026-12-29T23:59+00:00",
+   "vista": "2026-12-30T00:35+00:00",
+   "resumen": "Hospital Perpetuo Socorro (HPS) celebró la semana pasada una jornada de formación en cirugía robótica de rodilla dirigida a los profesionales de su equipo quirúrgico, en el marco de la reciente adquisición del sistema VELYS, desarrollado por Johnson & Johnson MedTech, que convierte al centro hospitalario en el primero de Gran Canaria en disponer de esta tecnología.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "La Provincia",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Trump reúne en Mar-a-Lago a seis presidentes latinoamericanos con Cuba en el foco",
+   "enlace": "https://www.laprovincia.es/mundo/2026/12/30/trump-reune-mar-lago-seis-137923606.html",
+   "publicada": "2026-12-29T23:56+00:00",
+   "vista": "2026-12-30T00:35+00:00",
+   "resumen": "Los presidentes de Argentina, Javier Milei; Bolivia, Rodrigo Paz; República Dominicana, Luis Abinader; El Salvador, Nayib Bukele; Guyana, Mohamed Irfaan Ali, y Panamá, José Raúl Mulino, asisten este martes a una cena convocada por el mandatario estadounidense, Donald Trump, en su residencia de Mar-a-Lago, en Florida, en un encuentro del Escudo de las Américas marcado por la situación de Cuba tras el ataque estadounidense contra la isla.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Grupo Fedola apadrina 30 cartas de Reyes en una campaña solidaria",
+   "enlace": "https://www.eldia.es/tenerife/2026/12/30/grupo-fedola-apadrina-30-cartas-137922039.html",
+   "publicada": "2026-12-30T00:00+00:00",
+   "vista": "2026-12-30T00:35+00:00",
+   "resumen": "Grupo Fedola ha reforzado su compromiso con la sostenibilidad social durante este mes de diciembre con dos iniciativas solidarias centradas en los niños y niñas de Tenerife. Por un lado, la corporación ha inaugurado una colaboración con la asociación Copile mediante una campaña interna en la que grupos de empleados y empleadas han apadrinado 30 cartas para que ningún menor pierda la ilusión de los Reyes Magos. Por otro, el grupo ha vuelto a visitar la planta de Pediatría del Hospital Universitario Nuestra Señora de Candelaria, donde la mascota Gofi (GF Hoteles) y la Asociación Española Contra ",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "1.300 nacimientos marcan un hito en la conservación de loros",
+   "enlace": "https://www.eldia.es/canarias/2026/12/30/1-300-nacimientos-marcan-hito-137923750.html",
+   "publicada": "2026-12-30T00:00+00:00",
+   "vista": "2026-12-30T00:35+00:00",
+   "resumen": "El Centro de Cría de Loro Parque Fundación, en Tenerife, cierra 2026 con más de 1.300 pichones de loro anillados en un solo año. El resultado supera en más de un 7 % a la cifra 1.210 ejemplares alcanzada en 2024, y constituye un nuevo hito para la conservación mundial de estas aves.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Siete claves para que el invierno no dispare la factura de la luz",
+   "enlace": "https://www.eldia.es/economia/2026/12/30/siete-claves-invierno-dispare-factura-137923672.html",
+   "publicada": "2026-12-29T23:59+00:00",
+   "vista": "2026-12-30T00:35+00:00",
+   "resumen": "Llega el frío y si... actuamos casi en automático: encendemos la calefacción, sacamos las mantas del armario y empezamos a pasar más tiempo en casa. Hasta que llega la factura de la luz y nos preguntamos si podríamos haber hecho algo para gastar menos. La respuesta es que sí, podemos ahorrar aunque no siempre sabemos por dónde empezar. Según datos del Instituto para la Diversificación y Ahorro de la Energía (IDAE), la calefacción y el agua caliente representaron más del 55% del consumo energético de los hogares españoles en 2024. Es una parte importante del gasto, pero no la única sobre la que",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Detrás de cada gran evento hay mucho más de lo que se ve",
+   "enlace": "https://www.eldia.es/tenerife/2026/12/30/detras-gran-evento-hay-ve-137920830.html",
+   "publicada": "2026-12-29T23:59+00:00",
+   "vista": "2026-12-30T00:35+00:00",
+   "resumen": "Cuando asistimos a un congreso, una presentación empresarial, un concierto o un encuentro institucional, solemos recordar los momentos más destacados: una intervención inspiradora, una actuación emocionante o una conversación que abre nuevas oportunidades. Sin embargo, para que todo suceda según lo previsto, es necesario un trabajo previo que muchas veces pasa desapercibido.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Cómo financiar un negocio en Tenerife: del plan de viabilidad a la Cuota Cero y los microcréditos para emprender",
+   "enlace": "https://www.eldia.es/economia/2026/12/30/financiar-negocio-tenerife-plan-viabilidad-137920707.html",
+   "publicada": "2026-12-29T23:59+00:00",
+   "vista": "2026-12-30T00:35+00:00",
+   "resumen": "Uno de los mayores retos para quienes deciden emprender un proyecto empresarial es saber cómo financiarlo y contar con recursos económicos suficientes durante la fase de lanzamiento.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "La responsabilidad de tener una mascota",
+   "enlace": "https://www.eldia.es/sociedad/2026/12/30/responsabilidad-mascota-137921023.html",
+   "publicada": "2026-12-29T23:59+00:00",
+   "vista": "2026-12-30T00:35+00:00",
+   "resumen": "Tener un animal de compañía es una experiencia que aporta muchas alegrías. Los perros forman parte de la vida cotidiana de numerosas familias, mientras que los caballos también ocupan un lugar especial en la vida de quienes disfrutan de su compañía y cuidado.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Emprender en Canarias en 2027: cómo aprovechar la exención del IGIC hasta 50.000 € y evitar errores fiscales",
+   "enlace": "https://www.eldia.es/economia/2026/12/30/emprender-canarias-2027-aprovechar-exencion-137920482.html",
+   "publicada": "2026-12-29T23:59+00:00",
+   "vista": "2026-12-30T00:35+00:00",
+   "resumen": "Poner en marcha una empresa con garantías exige algo más que una buena idea: requiere comprobar su viabilidad económica y conocer al detalle las reglas legales y tributarias que marcarán sus primeros años de actividad.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Qué combustibles 100 % renovables pueden utilizar los coches actuales",
+   "enlace": "https://www.eldia.es/canarias/2026/12/30/combustibles-100-renovables-utilizar-coches-137920001.html",
+   "publicada": "2026-12-29T23:59+00:00",
+   "vista": "2026-12-30T00:35+00:00",
+   "resumen": "Los combustibles de origen 100 % renovable ya pueden utilizarse en coches diésel y gasolina que actualmente circulan por nuestras carreteras, así como híbridos. Permiten mantener el vehículo y la forma habitual de repostar, aprovechando además las infraestructuras existentes de almacenamiento, distribución y suministro.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "El Día",
+   "bloque": "Canarias (solo portada)",
+   "bloque_principal": "Canarias",
+   "titulo": "Trump reúne en Mar-a-Lago a seis presidentes latinoamericanos con Cuba en el foco",
+   "enlace": "https://www.eldia.es/internacional/2026/12/30/trump-reune-mar-lago-seis-137923610.html",
+   "publicada": "2026-12-29T23:56+00:00",
+   "vista": "2026-12-30T00:35+00:00",
+   "resumen": "Los presidentes de Argentina, Javier Milei; Bolivia, Rodrigo Paz; República Dominicana, Luis Abinader; El Salvador, Nayib Bukele; Guyana, Mohamed Irfaan Ali, y Panamá, José Raúl Mulino, asisten este martes a una cena convocada por el mandatario estadounidense, Donald Trump, en su residencia de Mar-a-Lago, en Florida, en un encuentro del Escudo de las Américas marcado por la situación de Cuba tras el ataque estadounidense contra la isla.",
+   "texto": null,
+   "texto_estado": "no_pedido (solo titulares)"
+  }
+ ]
+}
