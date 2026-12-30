@@ -623,6 +623,317 @@
     }
    },
    "noticias_nuevas": 20
+  },
+  {
+   "hora": "2026-12-30T02:39+00:00",
+   "por_fuente": {
+    "RTP": 0,
+    "Diario de Avisos": 0,
+    "BBC": 1,
+    "Al Jazeera": 1,
+    "DW": 0,
+    "NPR": 0,
+    "Euronews": 0,
+    "France 24": 1,
+    "EUobserver": 0,
+    "RTVE": 2,
+    "elDiario.es": 0,
+    "20minutos": 0,
+    "El Confidencial": 0,
+    "The Objective": 0,
+    "SIC Notícias": 0,
+    "CNN Portugal": 0,
+    "Notícias ao Minuto": 1,
+    "Renascença": 1,
+    "Canarias Ahora": 0,
+    "RTVC": 0,
+    "Canarias7": 0,
+    "La Provincia": 0,
+    "El Día": 0,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "RTP",
+     "error": "ValueError: no se encontraron noticias en la portada"
+    },
+    {
+     "fuente": "Diario de Avisos",
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='diariodeavisos.elespanol.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='diariodeavisos.elespanol.com', port=443)"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "Politico Europe",
+     "url": "https://www.politico.eu/",
+     "motivo": "bloquea a GitHub (403) desde el 23-dic-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "Europa Press",
+     "url": "https://www.europapress.es/",
+     "motivo": "bloquea a GitHub (403) desde el 18-dic-2026"
+    },
+    {
+     "fuente": "Diário de Notícias",
+     "url": "https://www.dn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 28,
+     "repetidas": 25,
+     "antiguas": 2,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-30T02:28+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-30T02:19+00:00"
+    },
+    "DW": {
+     "leidas": 119,
+     "repetidas": 24,
+     "antiguas": 95,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-30T01:00+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T22:11+00:00"
+    },
+    "Euronews": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T21:25+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 23,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-30T02:12+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 15,
+     "antiguas": 5,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T19:01+00:00"
+    },
+    "RTVE": {
+     "leidas": 51,
+     "repetidas": 27,
+     "antiguas": 19,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 97,
+     "repetidas": 81,
+     "antiguas": 12,
+     "descartadas": 4,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T21:01+00:00"
+    },
+    "20minutos": {
+     "leidas": 196,
+     "repetidas": 170,
+     "antiguas": 23,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T21:53+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 15,
+     "repetidas": 10,
+     "antiguas": 5,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T14:59+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T22:51+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T23:41+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-30T00:49+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 674,
+     "antiguas": 25,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-30T02:28+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 83,
+     "repetidas": 39,
+     "antiguas": 44,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T22:00+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 39,
+     "antiguas": 11,
+     "descartadas": 0,
+     "no_noticias": 10,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 97,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T23:46+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2026-12-30T00:00+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2026-12-30T00:00+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 60,
+     "repetidas": 20,
+     "antiguas": 40,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 55,
+     "repetidas": 25,
+     "antiguas": 29,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 1,
+     "antiguas": 19,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T11:07+00:00"
+    }
+   },
+   "noticias_nuevas": 7
   }
  ],
  "noticias": [
@@ -1452,6 +1763,90 @@
    "vista": "2026-12-30T01:37+00:00",
    "resumen": "\"Dérbi eterno\" entre águias e leões é considerado um jogo de \"risco elevado\" pelas forças de segurança.",
    "texto": "Futebol\nPolícia ferido e quatro detenções no Benfica-Sporting\n29 dez, 2026 - 22:38 • Alexandre Abrantes Neves , com redação\n\"Dérbi eterno\" entre águias e leões é considerado um jogo de \"risco elevado\" pelas forças de segurança.\nQuatro adeptos detidos e dois identificados é o balanço provisório da operação policial montada para o jogo de futebol entre Benfica e Sporting, desta terça-feira, no Estádio da Luz, a contar para a 16.ª jornada do campeonato.\nAlém das detenções, um agente da PSP sofreu ferimentos, indicou à Renascença fonte oficial da Polícia de Segurança Pública.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\nO dérbi eterno entre águias e leões é considerado um jogo de \"risco elevado\" pelas forças de segurança.\n\"O dérbi terá perto de 65 mil espetadores e trará alguns desafios acrescidos à segurança. O nosso compromisso é garantir que todos os intervenientes possam desfrutar do jogo de forma segura\", afirmou o comandante Carlos Cachudo, da PSP, na véspera do jogo.\n[Notícia atualizada às 1h10 de 30.12.2026]\n- Bola Branca 18h14\n- 29 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Cuba backlash puts distance between US and European allies",
+   "enlace": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-30T01:33+00:00",
+   "vista": "2026-12-30T02:39+00:00",
+   "resumen": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
+   "texto": "Cuba backlash at UN meeting puts distance between US and European allies\nAt an emergency meeting at the United Nations Security Council, Donald Trump faced backlash by its allies and others, over US strikes on Cuba.\nRussia and China, who called the meeting, both condemned the attack, saying the US had violated international law, and the strikes were a flagrant violation.\nRepresentatives from the UK and France were also critical, echoing Andy Burnham and Emmanuel Macron's position on the strikes.\nUS envoy Mike Waltz said the strikes were necessary and intended to protect US territory and international shipping lanes.\nThe BBC's Tom Bateman explains why the backlash on display at the UN meeting is putting distance between US and its European allies.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Nigerian presidential candidate pledges to restore fuel subsidies",
+   "enlace": "https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss",
+   "publicada": "2026-12-30T02:19+00:00",
+   "vista": "2026-12-30T02:39+00:00",
+   "resumen": "Atiku Abubakar, 80, backs simpler taxes, state police and tougher security ahead of Nigeria's election.",
+   "texto": "Nigerian presidential candidate pledges to restore fuel subsidies\nAtiku Abubakar, 80, backs simpler taxes, state police and tougher security ahead of Nigeria’s election.\nAtiku Abubakar, Nigeria’s main opposition presidential candidate, has pledged to restore fuel subsidies if elected in January.\nThe African Democratic Congress (ADC) candidate first made the promise on December 8 at the launch of his manifesto and repeated it on Tuesday while campaigning in Kano, a northern city and key opposition stronghold.\n“I will bring back subsidy,” Abubakar said at the manifesto launch, according to the Reuters news agency. “Nigerians cannot afford to live without subsidy.”\nThe January 16 election is set to be a tight three-way contest between Abubakar, President Bola Tinubu and Peter Obi of the Nigeria Democratic Congress.\nSpeaking in Kano, Abubakar also promised to restore electricity subsidies in a country plagued by blackouts.\nWith 6.5 million registered voters, Kano State has the second-largest electorate after Tinubu’s home state of Lagos, according to the AFP news agency. Abubakar, a northern Muslim, is the only major challenger from northern Nigeria.\nThe soaring cost of living\nAbubakar said petrol prices of about 1,500 naira ($1.11) a litre were unaffordable for many Nigerians and promised to make life “affordable again”, Reuters reported. He argued that Tinubu’s economic reforms had boosted government revenue at the expense of ordinary people.\nTinubu removed fuel subsidies and floated the naira, sending prices soaring and the currency plunging. Although inflation eased to 14 percent in November, ordinary Nigerians remain under pressure, with Abubakar’s supporters saying the reforms triggered the worst cost-of-living crisis in a generation.\nThe ADC manifesto also promises to simplify taxes, reduce inflation and cut wasteful government spending. In Kano, Abubakar added he would repeal a new tax regime that took effect at the start of 2026.\nSecurity plans\nSecurity remains another major campaign issue, with violence by armed groups persisting, particularly in the north. Abubakar, who recently survived an assassination attempt ahead of the vote, plans to decentralise policing by giving states greater control over operations and to classify banditry and kidnapping as “terrorism” offences, according to Reuters.\nOn Sunday, gunmen killed at least 21 people in northwestern Zamfara State, underscoring the scale of the challenge.\nAbubakar, who served as vice president from 1999 to 2007 and finished runner-up in 2023, is making his seventh presidential bid. He told supporters in April that January’s election would be his last, AFP reported.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "France 24",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Opponents of Congo President released from 20 year prison sentence",
+   "enlace": "https://www.france24.com/en/africa/20261230-opponents-of-congo-president-released-from-20-year-prison-sentence",
+   "publicada": "2026-12-30T02:12+00:00",
+   "vista": "2026-12-30T02:39+00:00",
+   "resumen": "Two leading opponents of Republic of Congo President Denis Sassou Nguesso were released from prison on Tuesday after serving years behind bars, their lawyer said. Former general Jean-Marie Michel Mokoko and opposition figure André Okombi Salissa were each sentenced to 20 years in prison.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/africa/20261230-opponents-of-congo-president-released-from-20-year-prison-sentence"
+  },
+  {
+   "fuente": "RTVE",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Trump defiende el ataque a Cuba ante sus aliados del Escudo de las Américas y recibe el respaldo de Milei y Bukele",
+   "enlace": "https://www.rtve.es/noticias/20261230/trump-defiende-ataque-cuba-aliados-escudo-americas/17378316.shtml",
+   "publicada": "2026-12-30T01:52+00:00",
+   "vista": "2026-12-30T02:39+00:00",
+   "resumen": "",
+   "texto": "Trump defiende el ataque a Cuba ante sus aliados del Escudo de las Américas y recibe el respaldo de Milei y Bukele\n- El presidente estadounidense ha advertido de que la paciencia de Washington con La Habana no es ilimitada\n- Marcos Rubio ha reclamado que los cubanos puedan elegir a sus gobernantes\nEl presidente de Estados Unidos, Donald Trump, ha defendido el ataque militar estadounidense contra Cuba durante la reunión del Escudo de las Américas celebrada en su residencia de Mar-a-Lago, en Florida, ante varios mandatarios latinoamericanos y representantes de países aliados. El encuentro ha estado marcado por la crisis con La Habana y el respaldo de algunos de los asistentes a la política de presión de Washington contra el Gobierno cubano.\nTrump ha asegurado que Estados Unidos \"nunca pedirá permiso para defenderse\" ni se disculpará por recurrir a la fuerza para proteger a sus ciudadanos. El mandatario ha calificado Cuba como una \"gran amenaza\" para los países del hemisferio y ha defendido el empleo de \"todos los medios necesarios\" para proteger los intereses estadounidenses y reforzar su influencia en la región.\nAl comienzo de la reunión, el presidente ha afirmado que el Ejército estadounidense había llevado a cabo ataques contra arsenales de armas cubanos en La Habana. Según ha sostenido, el Gobierno de la isla estaba desarrollando armamento que podía terminar en manos de los carteles del narcotráfico. Trump también ha advertido de que la paciencia de Washington con la \"dictadura\" cubana no es ilimitada y ha asegurado que su Administración hará \"lo que sea necesario\" respecto a la isla.\nMilei y Bukele respaldan las acciones de Trump contra Cuba\nUno de los respaldos más explícitos a la posición estadounidense ha llegado de los presidentes de Argentina, Javier Milei, y El Salvador, Nayib Bukele, que han defendido las actuaciones de Trump en Cuba y su política de seguridad en el continente. Milei ha manifestado su \"firme respaldo\" a las acciones emprendidas por el mandatario estadounidense y ha calificado a Cuba de \"factor desestabilizador\" y \"factor de terror\" en la región. El presidente argentino ha afirmado además que su país sufrió las actividades de la isla durante los años setenta, cuando, según ha dicho, se financiaron y entrenaron grupos que intentaron imponer un liderazgo comunista en Argentina. \"Aún en el siglo XXI continúa una dictadura sangrienta y asesina como la dictadura cubana\", ha afirmado Milei, que también ha expresado su apoyo a \"todas las acciones\" que lleve adelante Trump.\nBukele, por su parte, ha respaldado \"todos los esfuerzos\" para promover la democracia y la libertad en el hemisferio, \"incluido lo ocurrido en Cuba y Venezuela\". El presidente salvadoreño ha defendido el uso del poder militar como instrumento para garantizar la seguridad y ha elogiado la voluntad de Trump para actuar. \"El poder para hacer algo y resolver todos los problemas siempre ha estado ahí, pero nadie había tenido la voluntad de hacerlo, y usted sí ha tenido esa voluntad\", ha afirmado dirigiéndose al presidente estadounidense. Bukele ha añadido que quienes cuentan con las armas más poderosas deben intervenir para proteger a la población.\nEl presidente panameño, José Raúl Mulino, también ha expresado su respaldo a los esfuerzos de Washington, aunque ha ofrecido el territorio de su país para albergar eventuales negociaciones con La Habana. \"Queremos ver una Cuba libre, una Cuba democrática\", ha afirmado, al defender un diálogo en condiciones equilibradas. Mulino ha recordado además la experiencia de Panamá con la dictadura y la invasión estadounidense de 1989.\nOtros mandatarios asistentes también han respaldado la presión de Washington sobre Cuba. El presidente dominicano, Luis Abinader, ha afirmado que \"el pueblo de Cuba necesita ser libre\", mientras que el boliviano, Rodrigo Paz, ha apoyado cualquier avance hacia la libertad, la paz y la democracia en la isla y ha defendido un modelo económico basado en la libertad y el capitalismo. La primera ministra de Trinidad y Tobago, Kamla Persad-Bissessar, ha expresado su confianza en que en enero del próximo año se \"saque\" a más dictadores, además del cubano, y ha atribuido a Trump y a su equipo la salida del poder de Nicolás Maduro. El vicepresidente colombiano, José Manuel Restrepo, también ha expresado su apoyo a las acciones estadounidenses.\nRubio cuestiona que los cubanos no puedan elegir a sus gobernantes\nEl secretario de Estado estadounidense, Marco Rubio, ha cuestionado que Cuba sea la excepción en un continente donde, según ha señalado, los ciudadanos pueden elegir a sus gobernantes. Durante la reunión del Escudo de las Américas, el jefe de la diplomacia estadounidense ha defendido que los habitantes de la isla deben tener los mismos derechos políticos que el resto de la región.\n\"¿Por qué en prácticamente todos los países de este hemisferio la gente puede elegir a sus líderes, excepto en un lugar?\", ha preguntado Rubio, de ascendencia cubana. El secretario de Estado ha asegurado que Washington aceptaría incluso que los cubanos eligieran a dirigentes con los que Estados Unidos no estuviera de acuerdo. \"Pero al menos la gente tendrá voz, y durante 68 años no la ha tenido\", ha añadido.\nLas declaraciones se han producido después de que Trump asegurara que Rubio ha transmitido las condiciones de Washington a La Habana y que mantiene conversaciones con representantes cubanos \"a diario, cada hora\". El presidente estadounidense ha advertido de que la paciencia de su Gobierno \"no es ilimitada\" y ha reiterado que Estados Unidos se reserva \"todas las opciones\" frente a la isla. Trump ha enmarcado su postura en una nueva interpretación de la Doctrina Monroe, con la que ha reivindicado el papel de Estados Unidos en el hemisferio occidental y la necesidad de impedir la presencia de potencias adversarias en el continente americano.\nRubio también ha evitado revelar las condiciones que Washington ha planteado al Gobierno cubano y la identidad de sus interlocutores en la isla. Durante una rueda de prensa en Mar-a-Lago, el secretario de Estado ha rechazado dar detalles sobre los contactos: \"No voy a discutir ante la prensa con quién estamos hablando, de qué estamos hablando, cómo estamos hablando, ni qué estamos proponiendo\". El jefe de la diplomacia estadounidense ha definido estos contactos como \"una importante iniciativa diplomática\" y ha asegurado que \"las conversaciones han tenido un impacto considerable\", aunque ha defendido que mantener la discreción es necesario para no comprometer su resultado.\nColombia pide actuar contra los dirigentes del ELN que permanecen en Cuba\nLa crisis cubana también ha tenido repercusiones en la agenda colombiana. El presidente de Colombia, Abelardo de la Espriella, ha mantenido una conversación telefónica con Marco Rubio para trasladarle su respaldo al ataque estadounidense contra instalaciones estratégicas de Cuba. De la Espriella ha sostenido que la operación no iba dirigida contra el pueblo cubano, sino contra el Gobierno de la isla, al que ha acusado de mantener vínculos y ofrecer protección a organizaciones armadas que han actuado contra Colombia.\nAdemás, el mandatario ha pedido al secretario de Estado estadounidense que ambos países colaboren para conseguir la entrega a las autoridades colombianas de varios dirigentes del Ejército de Liberación Nacional (ELN) que, según ha afirmado, permanecen en territorio cubano. Como alternativa, ha planteado su extradición a Estados Unidos en aquellos casos en los que tengan causas judiciales pendientes en ese país.\nLa petición se enmarca en la cooperación que Colombia pretende impulsar con Estados Unidos a través del Escudo de las Américas, una iniciativa que busca reforzar la coordinación regional frente al narcotráfico y las organizaciones criminales.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "RTVE",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Kim Jong-un condena el ataque de EE.UU. a Cuba y destaca su excelente relación con Trump",
+   "enlace": "https://www.rtve.es/noticias/20261230/kim-jong-condena-ataque-cuba-destaca-relacion-trump/17378335.shtml",
+   "publicada": "2026-12-30T02:22+00:00",
+   "vista": "2026-12-30T02:39+00:00",
+   "resumen": "",
+   "texto": "Kim Jong-un condena el ataque de EE.UU. a Cuba y destaca su excelente relación con Trump\n- El líder norcoreano acusa a Washington de cruzar una \"línea roja\" y vulnerar la soberanía cubana\n- China y Rusia condenan el ataque de EE.UU. a Cuba y la Unión Europea pide \"máxima contención\"\nEl líder de Corea del Norte, Kim Jong-un, ha condenado el ataque militar de Estados Unidos contra Cuba, al que ha calificado de \"bárbaro\" y de violación de la soberanía de un Estado independiente. Al mismo tiempo, el mandatario norcoreano ha asegurado que mantiene una relación \"excelente\" con el presidente estadounidense, Donald Trump, con quien no descarta retomar el diálogo.\nAsí lo ha expresado el mandatario el martes durante un discurso ante la Asamblea Popular Suprema, el Parlamento norcoreano. En su intervención, ha acusado a Washington de cruzar nuevamente \"una línea roja\" en las relaciones internacionales y de recurrir al uso de la fuerza contra Estados soberanos. \"Estados Unidos ha violado flagrantemente el derecho internacional, ha vulnerado los propósitos y principios fundamentales de la Carta de las Naciones Unidas y ha amenazado gravemente la paz y la estabilidad en América Latina\", ha afirmado.\nKim Jong-un exige el fin de las sanciones contra Cuba\nEl mandatario norcoreano ha reclamado el cese de las acciones militares estadounidenses contra La Habana y ha pedido poner fin a todas las medidas coercitivas unilaterales, incluidas las sanciones económicas y el bloqueo. Asimismo, ha reafirmado el compromiso de Pionyang con sus relaciones tradicionales de cooperación con Cuba, Vietnam y Laos, países con los que comparte vínculos políticos e ideológicos basados en el socialismo.\nLas declaraciones se producen en un contexto de históricos lazos entre Corea del Norte y Cuba, establecidos en 1960. Estos vínculos se mantienen pese al establecimiento de relaciones diplomáticas entre La Habana y Seúl en febrero de 2024, un movimiento que supuso un revés para la diplomacia norcoreana.\nEl líder norcoreano mantiene abierta la puerta al diálogo con Trump\nPese a sus duras críticas a la política exterior estadounidense, Kim Jong-un ha querido destacar la dimensión personal de su relación con Donald Trump. \"Sigo teniendo buenos sentimientos hacia Trump y, por tanto, puedo decir que personalmente mantengo una excelente relación con él\", ha afirmado. El dirigente norcoreano también ha señalado que no existe ninguna razón para que ambos países no puedan mantener buenas relaciones si Washington respeta el estatus de Corea del Norte y abandona su política hostil hacia Pionyang.\nTrump ha manifestado en distintas ocasiones su interés en reunirse con el líder norcoreano y, a principios de diciembre, apuntó a la posibilidad de organizar un encuentro durante el próximo año. Sin embargo, los intentos de reactivar el contacto bilateral no se han traducido hasta ahora en una nueva reunión entre ambos mandatarios.\nCorea del Sur, principal amenaza para Pionyang\nEn su discurso, Kim también ha endurecido su posición hacia Corea del Sur, a la que ha identificado como el principal país frente al que Corea del Norte debe mantener la vigilancia. El dirigente ha defendido una política de rechazo hacia Seúl y ha reclamado una respuesta contundente ante cualquier actuación que considere hostil.\nAdemás, ha calificado a Corea del Sur de \"Estado enemigo\" y ha asegurado que los esfuerzos para reforzar la frontera buscan eliminar cualquier posibilidad de confrontación militar. El lider norcoreano ha vuelto a defender el arsenal nuclear norcoreano como un elemento fundamental de la seguridad nacional y ha rechazado cualquier exigencia de desnuclearización.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Conselho de Segurança da ONU não aprova resolução sobre ataque a Cuba",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3106551/conselho-de-seguranca-da-onu-nao-aprova-resolucao-sobre-ataque-a-cuba#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2026-12-30T02:28+00:00",
+   "vista": "2026-12-30T02:39+00:00",
+   "resumen": "",
+   "texto": "O Conselho de Segurança da ONU terminou na terça-feira uma reunião de emergência sobre o ataque norte-americano a Cuba sem adotar medidas, apesar das condenações de vários países por violação do direito internacional. Vários membros do Conselho condenaram os bombardeamentos realizados na segunda-feira contra um estaleiro naval em Havana, mas a adoção de uma resolução era considerada improvável, uma vez que os Estados Unidos são um dos cinco membros permanentes com direito de veto. O secretário-geral da ONU, António Guterres, apelou à máxima contenção e reiterou que os ataques violam o direito internacional. O Presidente norte-americano, Donald Trump, voltou a defender a operação militar, alegando, sem apresentar provas, que Cuba estava a desenvolver um programa de drones e mísseis que representava uma \"ameaça direta\" aos Estados Unidos. O ataque provocou um ferido e destruiu as instalações, segundo as informações disponíveis. Trump não excluiu novos ataques caso Havana não satisfaça as exigências de Washington. O embaixador norte-americano junto da ONU, Mike Waltz, afirmou que Cuba estava a acumular tecnologia de drones com capacidade para atingir território dos Estados Unidos, alegadamente com apoio iraniano. \"O regime cubano estava a armazenar essa mesma tecnologia, a apenas 145 quilómetros da costa da Florida, com a ajuda do mesmo regime iraniano que armou os houthis\", declarou. Questionado pela CNN sobre a ausência de provas de uma ameaça iminente, Waltz afirmou que Trump não iria esperar que ocorresse um ataque. \"Os serviços de informações nem sempre são perfeitos e ele não vai esperar até termos um drone a voar contra um navio ou uma central nuclear no sul da Florida\", declarou. O representante permanente de Cuba junto da ONU, Ernesto Soberón Guzmán, rejeitou as acusações norte-americanas. \"Cuba não adquiriu nem desenvolveu armas ofensivas para atacar o território dos Estados Unidos\", afirmou, acrescentando que o país também não o fará no futuro. O diplomata sublinhou, contudo, que Havana não abdica do \"direito soberano de se defender\" e de adotar todas as medidas legítimas necessárias. Numa entrevista à agência Associated Press (AP), Soberón Guzmán acusou Washington de apresentar informações falsas para justificar a intervenção militar. \"Não é a primeira vez que os Estados Unidos apresentam fotografias, mostram vídeos ou fazem afirmações falsas perante o Conselho de Segurança para justificar um ato de agressão\", afirmou. A Rússia, tradicional aliada de Havana, condenou a operação, considerando-a injustificada. O Presidente russo, Vladimir Putin, telefonou ao homólogo cubano, Miguel Díaz-Canel, para manifestar a sua \"firme solidariedade\", segundo o Kremlin. A China, entretanto, rejeitou as acusações norte-americanas de que Pequim utiliza Cuba para realizar atividades de espionagem, classificando-as como \"totalmente desprovidas de fundamento\". Também o Presidente francês, Emmanuel Macron, apelou ao fim das operações militares, considerando que uma intervenção externa não pode produzir a mudança que cabe aos próprios povos realizar. O alto-comissário da ONU para os Direitos Humanos, Volker Türk, condenou igualmente os ataques e alertou para o agravamento da situação humanitária na ilha. \"Os direitos humanos não devem ser utilizados como pretexto para justificar o uso ilegal da força\", afirmou. Entretanto, Trump declarou que o secretário de Estado norte-americano, Marco Rubio, mantém contactos regulares com responsáveis cubanos para apresentar as condições exigidas por Washington. Segundo o Presidente, Rubio está a falar com representantes de Havana \"diariamente e de hora a hora\". O secretário de Estado confirmou a existência de uma iniciativa diplomática, mas recusou identificar os interlocutores cubanos. \"Não queremos domínio, não queremos dominação\", afirmou Rubio, defendendo que os Estados Unidos pretendem que os cubanos possam escolher livremente os seus dirigentes. Contudo, o embaixador cubano junto da ONU negou que tenham ocorrido conversações entre os dois governos antes ou depois dos bombardeamentos. Cuba anunciou entretanto o corte das relações diplomáticas com Washington, embora os funcionários das embaixadas dos dois países continuem nos respetivos postos. Nos Estados Unidos, os democratas preparam uma iniciativa legislativa destinada a limitar os poderes de Trump para conduzir operações militares contra Cuba. O líder democrata na Câmara dos Representantes, Hakeem Jeffries, informou os congressistas de que a proposta será apresentada através de um procedimento que permite a aprovação no Senado por maioria simples. Os democratas deverão assumir o controlo das duas câmaras do Congresso em 03 de janeiro, quando começa a nova legislatura. Leia Também: Havana acusa EUA de colocar em causa segurança regional e internacional",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Netanyahu recusa-se a deixar residência oficial, Eisenkot está num hotel",
+   "enlace": "https://rr.pt/noticia/mundo/2026/12/30/netanyahu-recusa-se-a-deixar-residencia-oficial-eisenkot-esta-num-hotel/499307/?utm_medium=rss",
+   "publicada": "2026-12-30T01:33+00:00",
+   "vista": "2026-12-30T02:39+00:00",
+   "resumen": "Gabinete do antigo primeiro-ministro israelita diz que se deve manter no local até ter reforçado a segurança privada na casa pessoal.",
+   "texto": "Israel\nNetanyahu recusa-se a deixar residência oficial, Eisenkot está num hotel\n30 dez, 2026 - 01:33 • Catarina Magalhães\nGabinete do antigo primeiro-ministro israelita diz que se deve manter no local até ter reforçado a segurança privada na casa pessoal.\nBenjamin Netanyahu recusa-se a deixar a residência oficial do atual primeiro-ministro de Israel, Gadi Eisenkot, avançou na terça-feira a estação televisiva norte-americana \"CBS News\".\nSegundo o gabinete do antigo chefe de Governo israelita, deve manter-se no local até serem reforçadas as condições de segurança privada na sua casa pessoal, alegando problemas de vigilância.\nPara Netanyahu, deveria ter autorização para não desocupar até as obras de reforço de segurança estarem concluídas, ou seja, a 10 de janeiro de 2027. Fontes ligadas ao gabinete de Eisenkot dizem estar à espera que o antigo primeiro-ministro cumpra o prazo.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\nEsta situação leva a que o primeiro-ministro eleito se mantenha num hotel em Jerusalém.\nO Waldorf Astoria Jerusalem é um hotel de luxo de cinco estrelas, que pertence ao grupo Hilton.\nIsrael\nPelo menos 100 manifestantes detidos em protestos violentos em Telavive\nImagens divulgadas pelas autoridades israelitas mo(...)\n\"Esta fortificação está a ser atrasada devido a processos internos do gabinete do primeiro-ministro que não dependem da família Netanyahu\", disse o gabinete.\nA propriedade está a ser alvo de alterações profundas, incluindo a construção de um elevador, renovações nas casas de banho, a instalação de andaimes de ferro, a colocação de uma barreira de proteção no local, e ainda a instalação de vedações para bloquear o tráfego e a entrada de reboques.\nA residência oficial onde está Netanyahu é, neste momento, um apartamento financiado pelo Estado, que \"tem vindo a utilizar enquanto a residência tradicional dos primeiros-ministros israelitas está a ser renovada desde 2021\", lê-se na mesma notícia – que se encontra no outro lado da rua da casa construída nos anos 1930.\nA notícia do pedido de Netanyahu foi inicialmente noticiada pelo órgão de comunicação social I24 News. No entanto, esta não é a primeira vez que se recusa a abandonar a residência: em 2021, depois de perder contra Naftali Bennett, permaneceu durante várias semanas.\nBennett, cujo governo durou apenas um ano, optou por ficar na sua casa privada na cidade de Ra’anana, no centro do país.\nDesde esta última vez que perdeu nas legislativas, o antigo primeiro-ministro israelita tem encorajado manifestações ao fim de semana \"até que caia o Governo do engano e do desastre\".\nNetanyahu tem contestado a legitimidade do seu sucessor com o argumento de que este se apoiou no apoio da minoria árabe de Israel para a sua tomada de posse.\n- Noticiário das 2h\n- 30 dez, 2026",
    "texto_estado": "descargado"
   }
  ]
