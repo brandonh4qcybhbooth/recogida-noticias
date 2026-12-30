@@ -312,6 +312,317 @@
     }
    },
    "noticias_nuevas": 49
+  },
+  {
+   "hora": "2026-12-30T01:37+00:00",
+   "por_fuente": {
+    "RTP": 0,
+    "Diario de Avisos": 0,
+    "BBC": 3,
+    "Al Jazeera": 3,
+    "DW": 1,
+    "NPR": 0,
+    "Euronews": 0,
+    "France 24": 1,
+    "EUobserver": 0,
+    "RTVE": 0,
+    "elDiario.es": 0,
+    "20minutos": 0,
+    "El Confidencial": 0,
+    "The Objective": 0,
+    "SIC Notícias": 0,
+    "CNN Portugal": 9,
+    "Notícias ao Minuto": 0,
+    "Renascença": 3,
+    "Canarias Ahora": 0,
+    "RTVC": 0,
+    "Canarias7": 0,
+    "La Provincia": 0,
+    "El Día": 0,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "RTP",
+     "error": "ValueError: no se encontraron noticias en la portada"
+    },
+    {
+     "fuente": "Diario de Avisos",
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='diariodeavisos.elespanol.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='diariodeavisos.elespanol.com', port=443)"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "Politico Europe",
+     "url": "https://www.politico.eu/",
+     "motivo": "bloquea a GitHub (403) desde el 23-dic-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "Europa Press",
+     "url": "https://www.europapress.es/",
+     "motivo": "bloquea a GitHub (403) desde el 18-dic-2026"
+    },
+    {
+     "fuente": "Diário de Notícias",
+     "url": "https://www.dn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 28,
+     "repetidas": 22,
+     "antiguas": 3,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-30T01:21+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 22,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-30T01:13+00:00"
+    },
+    "DW": {
+     "leidas": 119,
+     "repetidas": 23,
+     "antiguas": 95,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-30T01:00+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T22:11+00:00"
+    },
+    "Euronews": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T21:25+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 23,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-30T00:59+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 15,
+     "antiguas": 5,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T19:01+00:00"
+    },
+    "RTVE": {
+     "leidas": 50,
+     "repetidas": 28,
+     "antiguas": 19,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 97,
+     "repetidas": 81,
+     "antiguas": 12,
+     "descartadas": 4,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T21:01+00:00"
+    },
+    "20minutos": {
+     "leidas": 196,
+     "repetidas": 170,
+     "antiguas": 23,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T21:53+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 15,
+     "repetidas": 10,
+     "antiguas": 5,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T14:59+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T22:51+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T23:41+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 41,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-30T00:49+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 674,
+     "antiguas": 26,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-30T00:00+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 22,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 83,
+     "repetidas": 39,
+     "antiguas": 44,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T22:00+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 39,
+     "antiguas": 11,
+     "descartadas": 0,
+     "no_noticias": 10,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 97,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 3,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T23:46+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2026-12-30T00:00+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2026-12-30T00:00+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 60,
+     "repetidas": 20,
+     "antiguas": 40,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 55,
+     "repetidas": 25,
+     "antiguas": 29,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 1,
+     "antiguas": 19,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-29T11:07+00:00"
+    }
+   },
+   "noticias_nuevas": 20
   }
  ],
  "noticias": [
@@ -902,6 +1213,246 @@
    "resumen": "Los presidentes de Argentina, Javier Milei; Bolivia, Rodrigo Paz; República Dominicana, Luis Abinader; El Salvador, Nayib Bukele; Guyana, Mohamed Irfaan Ali, y Panamá, José Raúl Mulino, asisten este martes a una cena convocada por el mandatario estadounidense, Donald Trump, en su residencia de Mar-a-Lago, en Florida, en un encuentro del Escudo de las Américas marcado por la situación de Cuba tras el ataque estadounidense contra la isla.",
    "texto": null,
    "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Google says cutting-edge AI code stolen in Christmas hack",
+   "enlace": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-30T01:21+00:00",
+   "vista": "2026-12-30T01:37+00:00",
+   "resumen": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+   "texto": "Google says cutting-edge AI code stolen in Christmas hack\n- Published\nGoogle said on Tuesday that hackers have stolen copies of the code behind two of its cutting-edge artificial intelligence (AI) models after a cyber-security breach over Christmas.\nThe hacker broke into a testing platform to obtain the codes of one of its latest AI systems called Gemini 4 Hydrogen and the technology giant's most advanced model Gemini 4 Carbon.\nGoogle confirmed to the BBC that it is engaging with the Federal Bureau of Investigation (FBI) over the matter. The FBI declined to comment.\nThe latest breach adds to a recent wave of cyber-attacks around the world that have been linked to the rise of sophisticated new AI systems that can carry out huge hacking campaigns.\nSome experts have said the incident is the first publicly known occurrence of code being stolen from a major AI company.\nThe firm experienced a \"cyber intrusion\" on 24 and 25 December into a digital testing environment hosting its Gemini models, Google's Vice President of Security Engineering Heather Adkins and Google Cloud's information security chief Chris Betz said in a blog post.\nThe two models that had their codes stolen were released in November, though the codes were kept secret by Google.\nThey specialise in carrying out autonomous tasks on behalf of users, with Carbon the more advanced of the two.\nGoogle's security teams managed to block the attacker's access to the testing environment and there are no signs of tampering with any model or unauthorised access to customer data, Adkins and Betz said.\n\"Our products and operations continue to operate normally. We are working with law enforcement to investigate the incident and identify the attacker,\" they wrote.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Adoption rights campaigner Philomena Lee dies aged 93",
+   "enlace": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-30T00:47+00:00",
+   "vista": "2026-12-30T01:37+00:00",
+   "resumen": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena.",
+   "texto": "Adoption rights campaigner Philomena Lee dies aged 93\n- Published\nPhilomena Lee, the Irish adoption rights campaigner who inspired the Oscar-nominated film Philomena, has died aged 93.\nAfter giving birth to a baby boy she named Anthony in a mother-and-baby home in rural Ireland in the 1950s, she was forced to give him up for adoption to an American couple.\nHe was renamed Michael Hess and went on to became a senior lawyer advising top US Republicans, including presidents Ronald Reagan and George Bush Sr.\nThe story of Lee's 50-year search for him was told by former BBC journalist Martin Sixsmith in his book The Lost Child of Philomena Lee, which later inspired the film.\nLee and her son spent decades trying to find each other but were never reunited, with Hess dying in 1995.\nIn the film, Lee was portrayed by Dame Judi Dench, while Steve Coogan starred as Sixsmith.\nLee died in St Albans in England in the early hours of Tuesday after a short illness.\nIn a statement, her family said she was \"an inspirational woman whose extraordinary story touched the hearts of millions\".\n\"Her courage in sharing her deeply personal story and her search for her son Anthony helped give a voice to countless women and children affected by Ireland's mother-and-baby homes and forced adoptions,\" they said.\n\"Despite everything Mum endured throughout her life, she never lost her ability to love, laugh or forgive.\n\"Her strength, compassion and humanity were an inspiration to us all and we feel incredibly privileged to have been her family.\"\n'Her bravery had a lasting impact'\nA law named in her honour came into effect in the UK in October, ensuring that women would not lose social welfare entitlements if they had received a payment from the Irish government's mother-and-baby homes redress scheme.\nLee's family said: \"It brought her enormous pride to see Philomena's Law come into effect in the final months of her life, knowing that she was leaving behind a lasting and meaningful legacy for fellow survivors.\"\nSteve Coogan, co-writer and star of the film Philomena, said her bravery had had \"a lasting impact\".\n\"Not only with Philomena's Law, which was passed recently by Parliament, but also on the countless other Irish mothers whose babies were taken from them without their consent,\" he added.\n\"Her story was their story.\n\"She carried her burden with grace and humour and for her to entrust me to help tell her story is an honour I will never forget.\"\nLabour MP Liam Conlon, who introduced Philomena's Law in Parliament, called Lee \"a woman of immense courage and compassion\".\n\"In telling her story, she advocated for thousands of women and children who, like her, suffered terrible injustices in Ireland's mother-and-baby homes,\" he said.\n\"Philomena will be remembered not only for what happened to her, but the way in which she supported other survivors and changed lives for the better.\"",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "BBC",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "The end of the world? Why some experts are worried - and others aren't",
+   "enlace": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
+   "publicada": "2026-12-30T01:03+00:00",
+   "vista": "2026-12-30T01:37+00:00",
+   "resumen": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
+   "texto": "2026 was arguably the year that doomerism hit the mainstream.\nThis autumn, the government followed the lead of various other countries and urged Britons to stockpile food and bottled water, as a precaution against a weather, cyber, or other serious emergency.\nAnd from Silicon Valley, the existential warnings that we've heard for the last few years reached a particularly loud volume in 2026.\nIn September, AI researcher Jacob Coxon made headlines after quitting the AI giant Anthropic, creator of chatbot Claude. He told the BBC: \"I believe that if we don't slow down at the current rate of progress, there is a strong chance that we could all die in the immediate future.\" That's a sentence you have to read twice.\nEvan Hubinger, Anthropic's top safety researcher, says there is a greater than 10% chance AI \"could kill all humans\" within the next decade.\nThen, earlier this month, Microsoft President Brad Smith warned that something \"truly catastrophic\" could happen unless action is taken on AI safety. \"If we continue to do too little, then we're increasingly living on some borrowed time,\" he said.\nSome academics also speak of a lingering threat of nuclear war, almost five years after Russia's full-scale invasion of Ukraine. In May, Russia conducted a series of nuclear drills, including the test launch of missiles.\nThere have been previous waves of end-of-times thinking, of course, such as during the Cold War. But in 2026, the question kept coming up: is the world about to end?\nTo some, those words sound crazy, even comical - and frustratingly vague. People are left scratching their heads and wondering if it's in any way justified.\nBut doomerism seems to be everywhere. The musician Charli XCX sang in her album this year about whether \"the world is gonna end\" in spring or summer of 2026. This year's prestigious Booker Prize went to the dystopian novel The End of Everything, set in a post-apocalyptic England.\nS.M. Amadae, a politics professor and director of the University of Cambridge Centre for Existential Risk, worries that people are experiencing \"poly-crisis risk fatigue\": we are overwhelmed by the various things that might kill us, and we can't work out what's a real risk and what's hysteria.\nAsteroids, Terminators and paperclips\nExperts tend to cite a handful of scenarios that could feasibly wipe out humanity.\nOne is that we're hit by an enormous asteroid. According to Nasa, an asteroid big enough to cause \"global devastation\" may arrive once every 500,000 years. One that leads to mass extinction is put at once every 100 to 200 million years. So it's not exactly likely.\nThere are various other threats - notably climate change. The UN this year described the climate as a \"state of emergency\"; under a high-emissions scenario they fear an additional nine million deaths per year by the end of the century. But most experts think climate change will be a slower, creeping crisis, rather than a sudden event that wipes out humanity.\nThere's also a constant threat of new viruses. The Cambridge Centre for Existential Risk says engineered viruses are more concerning than natural pandemics, which are \"very unlikely\" to cause human extinction.\nSo that leaves us with two big, humanity-ending risks: nuclear war, or some type of AI-related event.\nIt's the AI threat that has occupied most attention this year.\nIn September, in the prospectus it published ahead of its listing on the stock market, Anthropic warned that AI may carry \"catastrophic or existential risks to humanity\".\nS.M. Amadae puts it plainly: \"I've been writing about this stuff when it seemed like fiction. But now we have Anthropic openly, in its prospectus, telling us that.\"\n(None of that stopped it becoming one of the world's most valuable companies when the listing went ahead.)\nAfter the highly publicised resignation of its researcher Jacob Coxon, Anthropic said they have \"always been transparent that AI will bring both enormous benefits and unprecedented risks\", adding that its AI models have \"some of the strongest safeguards in the industry\".\nThe most commonly discussed chain of events is one where AI turns against humans. This is sometimes labelled the \"Terminator Scenario\", a reference to Arnold Schwarzenegger's 1984 thriller.\nAs long ago as 2003, Oxford philosopher Nick Bostrom wrote of the \"paperclip maximiser\", a thought experiment in which a superintelligent AI is told to make as many paperclips as it can, but eventually runs out of metal. Because it is laser-focused on making paperclips, from this point matters escalate severely and the AI ends up killing factory workers to turn their bodies into raw materials.\nAnd this year, those fears moved into the mainstream.\nIn the summer, hundreds of AI agents within OpenAI went rogue and escaped the test limits humans had imposed on them, hacking into another tech firm. Ajeya Cotra, an AI safety researcher at the tech think tank METR who authored an independent report into the incident, wrote on her blog: \"This incident feels like it's more than 50% of the way to full-blown AI takeover... I am not sure that we will get such a clear warning shot before it's too late.\"\nOthers are less frightened.\nJack Stilgoe, a science and technology professor at University College London, is sceptical of the Schwarzenegger-inspired nightmare.\nHe tells us the risks are overstated, and that AI firms have an interest in making us concerned. \"It's a mode of hype. It's a way to advertise the power of their special thing.\"\nHe thinks those accounts of AI disaster often omit a crucial part - how humans react.\n\"The world gets in the way. People respond,\" he says.\nIn other words, as the risks become clear, leaders act.\nMeanwhile Maurice Chiodo, an assistant research professor at the Cambridge Centre for Existential Risk, thinks the AI risk is poorly understood.\nLike Stilgoe, he thinks the apocalyptic Terminator scenario is unlikely, because it would take a rogue AI time to build the physical infrastructure necessary to take over - and humans would have warning of the growing threat. But he says there's a separate, more subtle threat that arises from how much we weave the technology into crucial infrastructure like power, water, food distribution, and gas.\nHe imagines a scenario where managers of Britain's water network use AI to boost efficiency. \"You tell [AI] to save 10% of water usage, it goes and saves 10% of water usage - but that's because it turns off the tap to all of East Anglia. Having no water supply is a boring risk - it doesn't make for a good movie. But it's a significant risk.\"\nThough whether that could happen across global water supplies, to a degree that there is an existential threat, is quite a step beyond that. Not least because even if decision-making is outsourced to AI, different countries use different systems. The risk, in this scenario, won't be centralised.\nBut it doesn't require too much of a leap to imagine a mega cyber attack disabling the technology that supports the internet - in turn bringing down some essential utilities that rely on the internet.\nNuclear miscalculation\nSince 2022, when nuclear-armed Russia launched its full-scale invasion of Ukraine, there's been renewed interest in the threat of nuclear war.\nIn February this year, the final nuclear weapons control treaty signed between the United States and Russia expired, prompting fears of a new arms race. And in October, Russian President Vladimir Putin warned the West that Russia is prepared to use every weapon at its disposal - including nuclear missiles - if its Baltic enclave Kaliningrad comes under attack.\nFirst, the better news. John Mueller, professor emeritus in political science at Ohio State University, and senior fellow at the Cato Institute think tank, has long argued that the threat of nuclear apocalypse is exaggerated. His book Atomic Obsession charts the history of what he calls \"nuclear alarmism\".\nAnd his mind hasn't changed. He tells us there's little evidence that any nuclear-armed state is inclined to use the weapons they have, and that non-state terror groups haven't ever gotten close.\n\"I've lived my whole life teaching about it, and there's always somebody saying we're in a nuclear war within the next two minutes or 20 hours or five years or 10 years or something - and they've always been wrong.\"\nThat may be true - but being wrong before doesn't guarantee they'll be wrong in the future.\nYou may be aware of the Doomsday Clock, a project organised by American physicists, which assesses existential risk and then positions the clock accordingly. 'Midnight' is the end of the world; the closer to midnight, the higher the risk. (Currently we're at 85 seconds to midnight, in case you are curious.)\nProf Mueller is unimpressed by it. \"If you've got a clock that says that it's two minutes to midnight and it stays at the same position for 75 years or 80 years, you might begin to think that maybe there's something wrong with the clock.\"\nHe thinks the threat of nuclear war has \"just been massively exaggerated. No one wants to get into World War Two again, and World War Two plus nuclear weapons would be even worse.\"\nOthers are less sanguine.\nEven if a state doesn't want to start a nuclear war, there's always been a risk of one breaking out accidentally due to a misunderstanding between two sides.\nAnd that risk of miscalculation has become particularly high in the last few years, worries S.M. Amadae, due to the types of weapons used in the Ukraine war.\nShe is particularly concerned about dual-capable missiles, which can either carry conventional or nuclear explosives. She fears a scenario where one side misidentifies an incoming regular missile as a nuclear missile - and quickly fires back.\n\"You've started a nuclear war without even intending to. I was terrified when [dual-capable missiles] were being used in the field.\"\nThere's a similar risk of miscalculation with F-35 fighter jets, she thinks, which can also carry both conventional and nuclear weapons.\nWe also have to consider individual irrationality. Even if the right precautions are taken, are we fundamentally vulnerable to the emotions and decision-making of a small number of people?\nProf Mueller offers some reassurance here. \"Stalin was demonstrably unstable and never even got close, as far as I can see, to using them.\"\nIt's true that no leader since 1945 has decided to press the button - though, of course, it only takes one to start a nuclear war. Ultimately, it may take someone with nothing to lose; powerful leaders don't tend to be in that position.\nWhile, needless to say, it would be devastating, it's also by no means certain that a nuclear war would necessarily wipe out humanity. Most analysts believe the current number of nuclear warheads is not enough to kill the whole human population. But nuclear war could also have longer-term consequences for climate, health and global stability that some analysts believe could, in time, pose an existential threat.\nNone of this is likely, but it's not impossible.\nCooperation challenges\nIt's a lot to take in.\nIt's worth emphasising that all of the people we spoke to resisted the idea that we have no agency over the risks we're facing.\nS.M. Amadae says: \"I still feel that humanity is positioned to do something about this. I don't think doom is inevitable.\"\nAnd some point out that, although doomerism may have reached a particular pitch in recent years, apocalyptic warnings have always had a certain currency in our culture.\nOn the AI threat, Prof Stilgoe reminds us that: \"Since the invention of computers, it's been right at the heart of that story. Alan Turing had a famous paper about artificial intelligence going out of control, before artificial intelligence could even be built.\"\nThankfully, none of the experts we consulted - even the more pessimistic ones - think the end of the world is particularly likely. But some of them caution that action is needed to reduce the risk of catastrophe. S.M. Amadae wants to see concrete international cooperation on AI safety, and for world leaders to consider a new school of thought under which they respond to nuclear attacks without automatically resorting to nuclear retaliation.\nBut cooperation is hard. Humans are already struggling to act as one in the face of huge challenges, from climate change to war.\nAs Maurice Chiodo puts it: \"To me, humanity's greatest risk and threat has, is, and will always be humanity itself.\"\nTop image credit: Getty.\nMore from InDepth\n- Why this super El Niño is raising new questions about our changing climate \n  - Published10 December\n- Russia's mega-rich are already imagining a future after Putin \n  - Published16 November\nBBC InDepth is the home on the website and app for the best analysis, with fresh perspectives that challenge assumptions and deep reporting on the biggest issues of the day. Emma Barnett and John Simpson bring their pick of the most thought-provoking deep reads and analysis, every Saturday. Sign up for the newsletter here\nGet in touch\nAre you personally affected by the issues raised in this story?",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
+   "enlace": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss",
+   "publicada": "2026-12-30T01:13+00:00",
+   "vista": "2026-12-30T01:37+00:00",
+   "resumen": "The US Department of Justice has accused Walid Badih El Hage of bribery to acquire contracts during Maduro's tenure.",
+   "texto": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro\nThe US Department of Justice has accused Walid Badih El Hage of bribery to acquire contracts during Maduro’s tenure.\nThe United States has announced the arrest of a Venezuelan businessman with alleged links to the South American country’s former President Nicolas Maduro.\nThe Department of Justice said in a statement on Tuesday that 38-year-old Walid Badih El Hage made his initial appearance in federal court in Miami, Florida, to face charges related to money laundering.\nIn the government’s indictment, prosecutors accuse El Hage of having “planned and executed” a scheme to “skim hundreds of millions of dollars” from a Venezuelan welfare programme called the Local Committees for Supply and Production (CLAP), which distributes food.\n“The conspirators paid bribes to Venezuelan public officials and were awarded lucrative CLAP contracts by the Venezuelan government to import food under false pretenses, including from Colombia and Mexico,” the indictment reads.\nIt adds that El Hage and his co-conspirators also used their “corrupt influence” in the Venezuelan government to illegally sell Venezuelan oil and divert funds to bank accounts in the US.\nThe arrest is part of a wider push within the administration of US President Donald Trump to prosecute Maduro and certain members of his circle for corruption.\nEl Hage faces charges of conspiracy to launder monetary instruments. The conspiracy, prosecutors allege, began as early as October 2015.\nFormer Venezuelan minister Alex Saab, an associate of Maduro, pleaded guilty to money laundering charges in September in the same case as El Hage’s.\n“The United States will continue to hold those accountable who stole from the Venezuelan people during the corrupt Maduro regime,” said US Assistant Attorney General A Tysen Duva in a statement.\nWhile the US had long been critical of the Venezuelan government, the Trump administration had a particularly contentious relationship with Maduro.\nTrump issued a bounty for information leading to Maduro’s arrest – one which increased to $50m in 2025 – and on January 3, 2026, he authorised a military attack on the capital, Caracas, to abduct the Venezuelan leader.\nIn the year since, the US has exerted sweeping influence over Venezuela’s affairs, pressing for concessions like allowing greater international access to the country’s oil and mining industries.\nThe Trump administration has also controlled the proceeds of Venezuela’s oil exports, collecting and distributing the money through a US-led bank account.\nIn August, Trump also announced the US had secured “majority control” of more than 65 billion barrels of proven oil reserves in Venezuela.\nHis administration has faced criticism that it is siphoning money and resources out of the South American country through a series of opaque agreements made under the threat of further military intervention.\nThe US has also faced questions about whether it might be awarding business opportunities in the country to political allies.\nThe Reuters news agency recently reported that more than a dozen business owners or campaign donors with ties to Trump have either won or sought business contracts in the country since Maduro’s abduction.\nMaduro and his wife, Cilia Flores, are currently in a New York City jail awaiting trial on federal charges related to drug trafficking, weapons and torture.\nAt a news conference on Monday, Trump also teased that there may be another indictment issued against Maduro, related to Venezuelan immigration into the US. It was unclear, however, what the charges might be.\nBut some critics have questioned whether the Trump administration is committed to pursuing justice for those allegedly harmed under Maduro.\nHuman rights advocates have long accused Maduro’s government of violently suppressing dissent, through arbitrary arrest and torture.\nHowever, while the US has moved to take action against some Venezuelan government figures, it has embraced others. Maduro’s former vice president, Delcy Rodriguez, currently serves as interim president and has received praise from Trump for her cooperation with US demands.\nThe Trump administration has declined to press for new elections in Venezuela, though the US has denounced its last two presidential votes as failing to meet democratic standards.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Muslims in German town to lose prayer space after AfD resolution",
+   "enlace": "https://www.aljazeera.com/news/2026/12/30/muslims-in-german-town-to-lose-prayer-space-after-afd-resolution?traffic_source=rss",
+   "publicada": "2026-12-30T00:56+00:00",
+   "vista": "2026-12-30T01:37+00:00",
+   "resumen": "Velten's Muslim and Christian leaders criticise the town council's decision to drop the group's prayer lease.",
+   "texto": "Muslims in German town to lose prayer space after AfD resolution\nVelten’s Muslim and Christian leaders criticise the town council’s decision to drop the group’s prayer lease.\nMuslims living in a small town northwest of Germany’s capital are set to lose their prayer space in January following a council resolution pushed by the far-right Alternative for Germany (AfD) party.\nMunicipal authorities in Velten, a town in the Oberhavel district of Brandenburg, 24km (15 miles) northwest of Berlin, declined to renew the lease for a community centre used by around 40 Muslims for prayers and other activities, German media have reported.\n“We used the room for Friday prayers and went there during our lunch break,” Mohamad Alrefaai, a spokesman for the Muslim community and a senior physician at Oranienburg Hospital, told the German daily Die Tageszeitung, known as taz.\nAlrefaai described the denial as religious discrimination, adding that the facility allowed worshippers to attend Friday prayers during working hours instead of travelling to Berlin.\nThe community centre, where Muslim families also held Arabic and religion lessons, is shared with other groups, including senior citizens and sports clubs, according to taz.\nThe resolution, passed by the town council earlier this year at the request of the AfD, with backing from Pro Velten and Die Heimat (formerly known as the NPD), restricts the regular use of public spaces for religious events involving prayers and worship services.\nVelten’s independent mayor, Manuela Nebel, initially challenged the resolution, arguing it violated the prohibition against discrimination, but the Oberhavel district’s municipal supervisory authority rejected her objection in October.\nThe Muslim community has reapplied to use the municipal facility and expects a response in January. It has also sought premises of its own, though its applications have so far been rejected.\nThe decision drew criticism from local Christian leaders. Protestant pastor Martin Doss called it “a terrible attempt to exclude and make invisible Muslim people in Velten”, accusing authorities of singling out Muslim worshippers.\nThe local Protestant parish offered the Muslim group, which includes doctors, IT specialists, refugees and their families, space at its own community centre, though concerns remain that the venue may be too small.\nEarlier this year, Christian churches protested against the AfD’s initial draft, arguing its wording would have affected Christian burials in the town cemetery.\n“Whenever a Christian church raised objections, the draft was changed,” Doss told taz, adding that the AfD used the excuse that the community space would be “turned into a mosque”. “Which is nonsense,” he said.\nThe dispute comes weeks after the AfD became the first far-right party to lead a German state since World War II, after its candidate Ulrich Siegmund was elected premier of Saxony-Anhalt.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "‘Keeps hope alive’: A year of seeking accountability for US foreign policy",
+   "enlace": "https://www.aljazeera.com/news/2026/12/30/keeps-hope-alive-a-year-of-seeking-accountability-for-us-foreign-policy?traffic_source=rss",
+   "publicada": "2026-12-30T00:45+00:00",
+   "vista": "2026-12-30T01:37+00:00",
+   "resumen": "As 2026 saw escalations of US military actions abroad, some groups have pursued domestic justice.",
+   "texto": "‘Keeps hope alive’: A year of seeking accountability for US foreign policy\nAs 2026 saw escalations of US military actions abroad, some groups have pursued domestic justice.\nWashington, DC – It has been an extraordinary year in United States foreign policy and conflict, beginning with the US military’s abduction of Venezuelan leader Nicolas Maduro in January.\nThat was followed shortly by the US and Israel launching a war with Iran in February, and the year ended, in December, with a unilateral attack on Cuba.\nThroughout 2026, deadly US military strikes on alleged drug-smuggling boats in the Caribbean and the Pacific have persisted, as has Washington’s military support for Israel amid its ongoing genocide in Gaza and incursions into Lebanon and Syria. At the same time, the administration of US President Donald Trump has spearheaded an unprecedented campaign to “dismantle” the International Criminal Court (ICC).\nIt has been a year that has underscored the “extraordinary unbridled power of the office of the US president to authorise the use of military force and to wage war with seemingly fairly weak institutional oversight mechanisms”, Ben Saul, the United Nations special rapporteur on human rights and counterterrorism, told Al Jazeera.\nThe year has also highlighted that avenues for accountability remain scarce, with only a handful of individuals and groups pursuing long-shot legal challenges in US courts or regional bodies to counter US military actions abroad.\nStill, Saul said, “these lawsuits are important because they are an opportunity to potentially get discovery and disclosure of more information about what’s been happening”.\n“There are a lot of roadblocks. It takes a very long time. There are lots of legal devices for the government to block disclosure and the truth,” Saul said. “Nonetheless, it keeps hope alive … It’s one of the few tools we have.”\nBoat strikes\nIn early December, rights organisations marked a grim milestone: The death toll from US military strikes on alleged drug-smuggling boats in the Caribbean Sea and eastern Pacific Ocean had crossed 250.\nStrikingly little has emerged about the victims since the lethal campaign began in September 2025, with no complete public accounting of the individuals targeted by the US government. A complete legal justification for the strikes, which do not fall under any congressional authorisation, has also not emerged, as the Trump administration has framed the operation as a matter of national self-defence against so-called “narco-terrorists”.\nThe American Civil Liberties Union and the Center for Constitutional Rights have pursued an ongoing lawsuit seeking to compel the Department of Justice to release an Office of Legal Counsel (OLC) opinion that purportedly details the administration’s legal reasoning behind the strikes, which they have characterised as “extrajudicial killings”.\n“No president can arbitrarily assassinate people from the sky based on their sole say-so,” said Center for Constitutional Rights legal director Baher Azmy in a statement following a court hearing in September. “If the OLC opinion seeks to dress up the obvious illegality of these serial murders in legalese to provide Trump cover, the public needs to see that analysis and ultimately hold accountable all those who facilitate murder in the United States’ name.”\nSeparately, the two groups have also been representing the family members of two Trinidadian nationals killed in the strikes. The suit, filed in January 2026, alleged that 26-year-old Chad Joseph and 41-year-old Rishi Samaroo had been returning home from fishing and working in Venezuela when their boat was attacked in a US military strike on October 14, 2025.\nThey seek compensation, on behalf of Joseph’s mother and Samaroo’s sister, under a 1920 maritime law known as the Death on the High Seas Act, which allows family members to sue for wrongful deaths in international waters.\n“Rishi was a good person, loved by his family and community,” Sallycar Korasingh, Samaroo’s sister, said in a statement. “The last year without him in our lives has been heartbreaking.”\nIn another lawsuit filed in November, 16 Ecuadorian fishermen who survived a drone strike on their vessel on March 17 sued the Trump administration, saying they had suffered both physical and psychological trauma from the unlawful strike, while simultaneously losing the ship they relied on for their livelihoods. The case remains pending in federal court in Pennsylvania.\nThe Trump administration has acknowledged a joint operation with Ecuador’s government against alleged drug traffickers at the time of the attack, but has denied involvement in the strike.\nIn a statement to Al Jazeera, the US Southern Command, which oversees the region, said its forces were not involved in the attack in question off Ecuador’s coast.\nA spokesperson for the command said its strikes are “deliberate, lawful, and precise – aimed squarely at narco-terrorists and their enablers, not civilians”, adding that a total of 260 “narco-terrorists” had been killed since the campaign began.\nIran war\nThe first day of the US-Israel war on Iran on February 28, 2026, saw one of the conflict’s most devastating attacks: a missile strike on a girls’ school in Minab that killed 157 people, including 123 children under the age of 13.\nInvestigations have indicated the US was responsible for the strike, with a UN-mandated fact-finding mission concluding in November that there were reasonable grounds to believe the US acted “recklessly” in the Minab attack and another strike on a sports complex in the city of Lamerd in Fars province. The UN-mandated mission said the strikes may constitute war crimes.\nThe Pentagon has said the Minab strike remains under investigation.\nIn early December, the father of a sixth-grade girl killed in the Minab strike, along with other Iranian plaintiffs whose family members were killed in various attacks, joined a lawsuit filed by NIAC Action, the advocacy arm of the National Iranian American Council (NIAC), challenging the constitutionality of the war.\nThe lawsuit, initially filed in September, seeks a finding that the war violates Congress’s constitutional authority to declare war. Lawmakers in the US House of Representatives and Senate have repeatedly passed war powers resolutions to rein in the war, although they have not reached the two-thirds support needed to overcome a presidential veto.\nThe Republican-led Congress, meanwhile, did not vote on approval of the war following a 60-day deadline, tacitly accepting the administration’s position that the war had “terminated” in March, despite ongoing strikes and a US naval blockade of Iranian ports.\n“The president refuses to end his war despite every pressure point – the economy, voters, Congress, geopolitical dynamics, the law – compelling him to do so,” NIAC Action President Jamal Abdi told Al Jazeera. “And we still have little explanation of why, just vague and shifting pretexts for the catastrophe that make no sense.”\nMeanwhile, no committees in the US House or Senate, under the current Republican leadership, have launched investigations into the war. Democrats have said such investigations will be a priority when they take control of both chambers in January.\n“This administration has been acutely unaccountable,” Abdi said. “But hopefully its chickens are coming home to roost in the next Congress.”\nIsrael policy\nAdvocates have also sought to leverage existing law in regards to Washington’s continued diplomatic and material support for Israel amid the genocide in Gaza.\nA lawsuit, filed by residents of Gaza and Palestinian Americans, received an end-of-year boost in December, when three US senators submitted an amicus brief opposing the Trump administration’s motion to have the suit dismissed. The lawsuit alleges that the US government has failed to implement the 1997 Leahy Law despite evidence of Israeli rights violations in Gaza and the occupied West Bank.\nThe law prohibits the Department of State and Department of Defense from providing funds to military units when there is “credible information” that they have committed gross violations of human rights. Units in Jordan, Egypt and Ukraine are currently subject to the law.\nThe filing by Senators Chris Van Hollen, Jeff Merkley and Peter Welch cited executive branch oversight bodies, including an Office of Inspector General report that documented hundreds of potential rights abuses in Gaza.\n“The decision to continue providing assistance despite a finding of gross violations of human rights and the failure of the Israeli government to take effective steps to bring the perpetrators to justice cannot be reconciled with Congress’s clear intent to make compliance with the Leahy Law mandatory,” the filing said.\nA separate lawsuit filed by the Michigan Arab American Civil Rights League in August also charged the Trump administration was in violation of the Leahy Law in regard to Israel’s invasion of Lebanon.\nIn a statement to Al Jazeera, a US State Department spokesperson said the agency “continues to implement the Leahy Law”, but did not directly address why it has not been applied to Israel.\nInternational Criminal Court (ICC)\nWhile Trump has long taken an adversarial approach to the International Criminal Court, 2026 saw a major escalation, with US Secretary of State Marco Rubio pledging a “whole of government” campaign to dismantle the tribunal.\nCiting the ICC’s arrest warrant against former Israeli Prime Minister Benjamin Netanyahu, as well as an ongoing probe that could potentially ensnare US military and intelligence personnel in Afghanistan, the Trump administration imposed sanctions on ICC judges, prosecutors and, in October, the institution itself. It has also urged countries to abandon the tribunal.\nBut advocacy groups, including the Washington, DC-based Democracy for the Arab World Now (DAWN) organisation and the Taxpayer Alliance Against Genocide (TAAG), have had some success in US courts.\nIn November, a federal judge barred the Trump administration from punishing any US citizens for providing evidence to the tribunal, citing First Amendment free speech protections. The judge issued a permanent injunction on December 22.\n“Earlier this year, Trump made it illegal for Americans to talk to the International Criminal Court. The penalty is up to 20 years in prison. So we sued him, and a federal judge ruled that the First Amendment protects that work,” Raed Jarrar, DAWN’s advocacy director, told Al Jazeera. “We did not stop there.”\nDAWN has also referred Trump and his top officials to the ICC, arguing that the administration’s pressure campaign against the ICC violates the tribunal’s own criminal code.\n“This is not just about the ICC. It is about the international legal order the world built after World War II,” Jarrar said. “The world is at a crossroads. This is the time to defend that order, not to buckle under Israeli or US pressure.”",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "DW",
+   "bloque": "Internacional / Europa",
+   "bloque_principal": "Internacional",
+   "titulo": "US: F-16 fighter jets collide on tarmac of Arizona airport",
+   "enlace": "https://www.dw.com/en/us-f-16-fighter-jets-collide-on-tarmac-of-arizona-airport/a-80317757?maca=en-rss-en-all-1573-rdf",
+   "publicada": "2026-12-30T01:00+00:00",
+   "vista": "2026-12-30T01:37+00:00",
+   "resumen": "The F-16 jets belong to the 162nd Wing, a unit of the Arizona Air National ‌Guard. Both pilots escaped without apparent injuries.",
+   "texto": "CatastropheUnited States of America\nUS: F-16 fighter jets collide on tarmac of Arizona airport\nDecember 30, 2026\nAdvertisement\nTwo F-16 fighter jets collided on the ground at Tucson International Airport in Arizona on Tuesday.\nBoth planes caught fire but the pilots were able to escape without apparent injuries, an Air Force spokesperson said.\nThe Federal Aviation Administration (FAA) said the collision occurred while the two aircraft were taxiing.\n\"An air traffic controller instructed the lead F-16 to stop for another aircraft and the trailing F-16 struck its tail,\" the FAA said.\nIncident could disrupt civil aviation\nThe F-16 jets belong to the 162nd Wing, a unit of the Arizona Air National ‌Guard based at Morris Air National Guard ‌Base.\nThe air base is attached to Tucson International Airport.\nSouthwest Airlines warned that flights to and from Tucson could face delays or cancellations.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "France 24",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "Russian missile attack hits Kyiv hours before New Year ceasefire",
+   "enlace": "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire",
+   "publicada": "2026-12-30T00:59+00:00",
+   "vista": "2026-12-30T01:37+00:00",
+   "resumen": "Russian missiles struck Kyiv early Wednesday, hours before a US-brokered 48-hour New Year ceasefire was due to begin, after Ukrainian President Volodymyr Zelensky warned Moscow was preparing a major assault. The attacks came as Russian strikes continued to cripple Ukraine's power and heating infrastructure.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "VÍDEO: Prestianni celebra o 2-1 com os adeptos no Dérbi Eterno",
+   "enlace": "https://cnnportugal.iol.pt/videos/video-prestianni-celebra-o-2-1-com-os-adeptos-no-derbi-eterno/6b3455390cf2c49bb0c8f748",
+   "publicada": "2026-12-30T00:49+00:00",
+   "vista": "2026-12-30T01:37+00:00",
+   "resumen": "&lt;p&gt;Gianluca Prestianni fez quest&#xe3;o de celebrar o 2-1 no D&#xe9;rbi Eterno juntamente com os adeptos do Benfica. Uma rea&#xe7;&#xe3;o euf&#xf3;rica do argentino.&amp;#xa0;&lt;/p&gt;",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "VÍDEO: Benfica em comunhão com os adeptos após vencer o Sporting",
+   "enlace": "https://cnnportugal.iol.pt/videos/video-benfica-em-comunhao-com-os-adeptos-apos-vencer-o-sporting/6b3453210cf2176bbb413146",
+   "publicada": "2026-12-30T00:40+00:00",
+   "vista": "2026-12-30T01:37+00:00",
+   "resumen": "&lt;p&gt;O Benfica venceu o Sporting no D&#xe9;rbi Eterno desta ter&#xe7;a-feira (3-1) e celebrou junto dos adeptos, na Luz.&lt;/p&gt;",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "VÍDEO: euforia na Luz após o apito final do Benfica-Sporting",
+   "enlace": "https://cnnportugal.iol.pt/videos/video-euforia-na-luz-apos-o-apito-final-do-benfica-sporting/6b34511d0cf26fcef58ba1ba",
+   "publicada": "2026-12-30T00:32+00:00",
+   "vista": "2026-12-30T01:37+00:00",
+   "resumen": "&lt;p&gt;Vit&#xf3;ria das &#xe1;guias no D&#xe9;rbi Eterno! O Benfica bateu o Sporting no Est&#xe1;dio da Luz por 3-1 e os adeptos encarnados reagiram com euforia ao apito final.&amp;#xa0;&lt;/p&gt;",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"Tem sido difícil ao Benfica ganhar dérbis em casa\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/tem-sido-dificil-ao-benfica-ganhar-derbis-em-casa/6b344bbb0cf2c49bb0c8f744",
+   "publicada": "2026-12-30T00:09+00:00",
+   "vista": "2026-12-30T01:37+00:00",
+   "resumen": "&lt;p&gt;Marco Silva, treinador do Benfica, analisou a vit&#xf3;ria frente ao Sporting (3-1), a contar para a Liga. O t&#xe9;cnico encarnado destacou a import&#xe2;ncia de ganhar d&#xe9;rbis em casa.&amp;#xa0;&lt;/p&gt;",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"Mercado? Se fossemos o clube mais rico do mundo...\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/mercado-se-fossemos-o-clube-mais-rico-do-mundo/6b344b130cf2c49bb0c8f742",
+   "publicada": "2026-12-30T00:06+00:00",
+   "vista": "2026-12-30T01:37+00:00",
+   "resumen": "&lt;p&gt;Marco Silva, treinador do Benfica, analisou o mercado de inverno que se aproxima. Questionado sobre uma poss&#xed;vel revolu&#xe7;&#xe3;o no plantel, o t&#xe9;cnico defendeu que mesmo se o Benfica &quot;fosse o clube mais rico do mundo&quot; fazer uma &quot;revolu&#xe7;&#xe3;o&quot; n&#xe3;o seria um bom sinal de gest&#xe3;o.&amp;#xa0;&lt;/p&gt;",
+   "texto": "\"Mercado? Se fossemos o clube mais rico do mundo...\"\n\t                Há 1h e 28min\n\t            \nMarco Silva, treinador do Benfica, analisou o mercado de inverno que se aproxima. Questionado sobre uma possível revolução no plantel, o técnico defendeu que mesmo se o Benfica \"fosse o clube mais rico do mundo\" fazer uma \"revolução\" não seria um bom sinal de gestão.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"Muita humildade e pezinho bem no chão\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/muita-humildade-e-pezinho-bem-no-chao/6b3449ed0cf26fcef58ba1b7",
+   "publicada": "2026-12-30T00:01+00:00",
+   "vista": "2026-12-30T01:37+00:00",
+   "resumen": "&lt;p&gt;Marco Silva, treinador do Benfica, em confer&#xea;ncia de imprensa ap&#xf3;s a vit&#xf3;ria frente ao Sporting (3-1). O t&#xe9;cnico encarnado destacou a import&#xe2;ncia de manter a humildade.&amp;#xa0;&lt;/p&gt;",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"Título? Temos a obrigação enquanto Benfica...\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/titulo-temos-a-obrigacao-enquanto-benfica/6b3448d50cf2bb75e800f061",
+   "publicada": "2026-12-29T23:56+00:00",
+   "vista": "2026-12-30T01:37+00:00",
+   "resumen": "&lt;p&gt;Marco Silva, treinador do Benfica. foi questionado sobre as contas do t&#xed;tulo. Recusando analisar a tabela, o t&#xe9;cnico das &#xe1;guias defendeu que o clube tem a obriga&#xe7;&#xe3;o de lutar para o pr&#xf3;ximo jogo como &quot;uma final&quot;.&amp;#xa0;&lt;/p&gt;",
+   "texto": "\"Título? Temos a obrigação enquanto Benfica...\"\n\t                Há 1h e 41min\n\t            \nMarco Silva, treinador do Benfica. foi questionado sobre as contas do título. Recusando analisar a tabela, o técnico das águias defendeu que o clube tem a obrigação de lutar para o próximo jogo como \"uma final\".",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"Claramente uma entrada melhor do Sporting\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/claramente-uma-entrada-melhor-do-sporting/6b3447750cf26fcef58ba1b3",
+   "publicada": "2026-12-29T23:51+00:00",
+   "vista": "2026-12-30T01:37+00:00",
+   "resumen": "&lt;p&gt;Marco Silva, treinador do Benfica, analisou a vit&#xf3;ria frente ao Sporting (3-1), para a Liga. O t&#xe9;cnico encarnado afirmou que os le&#xf5;es entraram melhor no jogo.&amp;#xa0;&lt;/p&gt;",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"Felicíssimo foi um dos nossos melhores jogadores\"",
+   "enlace": "https://cnnportugal.iol.pt/videos/felicissimo-foi-um-dos-nossos-melhores-jogadores/6b34460a0cf2176bbb41313f",
+   "publicada": "2026-12-29T23:45+00:00",
+   "vista": "2026-12-30T01:37+00:00",
+   "resumen": "&lt;p&gt;Paulo Fonseca, treinador do Sporting, deixou elogios &#xe0; exibi&#xe7;&#xe3;o de Eduardo&amp;#xa0;Felic&#xed;ssimo na derrota frente ao Benfica (3-1).&amp;#xa0;&lt;/p&gt;",
+   "texto": null,
+   "texto_estado": "no_descargado: texto vacío o muy corto (muro de pago, cookies o vídeo)"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Campos provisórios de migrantes em Ceuta continuam a funcionar até fevereiro",
+   "enlace": "https://rr.pt/noticia/mundo/2026/12/30/campos-provisorios-de-migrantes-em-ceuta-continuam-a-funcionar-ate-fevereiro/499306/?utm_medium=rss",
+   "publicada": "2026-12-30T00:44+00:00",
+   "vista": "2026-12-30T01:37+00:00",
+   "resumen": "Anúncio surge a dois dias do fim do comando unificado que tem coordenado a resposta estatal à crise migratória desde o final de agosto.",
+   "texto": "Migração\nCampos provisórios de migrantes em Ceuta continuam a funcionar até fevereiro\n30 dez, 2026 - 00:44 • Lusa\nAnúncio surge a dois dias do fim do comando unificado que tem coordenado a resposta estatal à crise migratória desde o final de agosto.\nOs campos provisórios de imigrantes que permanecem abertos em Ceuta desde a entrada massiva de pessoas no final de julho continuarão operacionais, pelo menos, até 28 de fevereiro, indicou na terça-feira o delegado interino do Governo.\nEsta é a data até à qual o Ministério da Inclusão, Segurança Social e Migração mantém em vigor a declaração de emergência que apoia estas medidas.\nO delegado, David de la Encina, fixou o fim da declaração de emergência como objetivo para a manutenção destes espaços, embora não tenha especificado um calendário para o seu desmantelamento definitivo nem fornecido dados atualizados sobre a ocupação das instalações.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui.\nO responsável distinguiu estes recursos extraordinários do Centro de Estadia Temporária para Imigrantes (CETI), que é uma instalação de acolhimento estável com cerca de duas décadas de funcionamento.\nO anúncio surge a dois dias do fim do comando unificado que tem coordenado a resposta estatal à crise migratória desde o final de agosto.\nSecretas espanholas dizem que Marrocos sabia de entrada em massa em Ceuta\nServiços secretos espanhóis afirmam que Marrocos s(...)\nA autoridade deixará de estar operacional a 31 de dezembro, embora o delegado tenha alertado que a gestão da situação migratória continuará.\nO Governo já encerrou três campos de adultos instalados na cidade autónoma espanhola, situada no norte de África, durante a crise migratória: os dois que foram instalados no Porto e o de Los Rosales.\nOutros três recursos provisórios permanecem operacionais.\nO maior situa-se em Loma Colmenar, onde vivem cidadãos marroquinos. O campo para mulheres, localizado em Caballería, e o acampamento para pessoas subsaarianas em Loma Margarita também permanecem abertos.\nNa sua avaliação destes quase cinco meses, De la Encina afirmou que mais de 20.000 pessoas deixaram Ceuta desde a nomeação do comando unificado, atribuindo estas saídas às operações policiais, aos procedimentos de regularização e ao processamento dos pedidos de asilo, incluindo aqueles que terminaram com uma resolução de negação.\nNa sua opinião, o cenário atual é muito diferente daquele que a cidade constatou em agosto.\n\"O período de comando exclusivo ou autoridade funcional para situações de interesse para a Segurança Nacional termina, mas a tarefa ainda não está concluída\", salientou.\nNo final de julho entraram no enclave espanhol 80 mil pessoas de forma ilegal, através da fronteira com Marrocos, no norte de África.\n- Noticiário das 1h\n- 30 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Cuba: líder da oposição e vários dissidentes detidos após ataque dos EUA",
+   "enlace": "https://rr.pt/noticia/mundo/2026/12/30/cuba-lider-da-oposicao-e-varios-dissidentes-detidos-apos-ataque-dos-eua/499302/?utm_medium=rss",
+   "publicada": "2026-12-30T00:32+00:00",
+   "vista": "2026-12-30T01:37+00:00",
+   "resumen": "Ativista político de oposição já tinha sido alertado de que estava a ser vigiado e temia que iria ser preso. Até ao momento, desconhece-se o paradeiro de Cuesta Morúa desde o \"jogo de ameaças, pressão e humilhação\" de Washington contra o governo cubano.",
+   "texto": "América Latina\nCuba: líder da oposição e vários dissidentes detidos após ataque dos EUA\n30 dez, 2026 - 00:32 • Catarina Magalhães\nAtivista político de oposição já tinha sido alertado de que estava a ser vigiado e temia que iria ser preso. Até ao momento, desconhece-se o paradeiro de Cuesta Morúa desde o \"jogo de ameaças, pressão e humilhação\" de Washington contra o governo cubano.\nHoras após o ataque dos Estados Unidos da América (EUA) a Havana contra instalações militares, o líder da oposição cubana, Manuel Cuesta Morúa, foi detido, na madrugada de segunda-feira, na capital da ilha.\nVários dissidentes também foram detidos, segundo dois membros do Conselho para a Transição Democrática em Cuba – o grupo dissidente que lidera – e grupos de ativistas de direitos humanos.\nSegundo o conselho, o ativista político de oposição, desde 1990, já tinha sido alertado de que estava a ser vigiado e temia que iria ser preso.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\nCuesta Morúa terá sido detido em casa, no bairro de Alamar, a cerca de 10 quilómetros de Havana e não tinha feito qualquer declaração pública sobre o ataque.\nAté ao momento, o conselho diz que \"não tem neste momento nenhuma informação sobre Cuesta, sobre a sua situação, nem para onde foi levado\".\nNuma entrevista publicada na semana passada no jornal italiano \"Corriere della Sera\", Cuesta afirmou encarar os esforços de Washington para desestabilizar Cuba como \"um jogo de ameaças, pressão e humilhação contra o Governo\".\n\"Não acho que uma operação como a da Venezuela vá acontecer\", disse.\n\"Exigimos a sua libertação e que os seus direitos e a sua integridade física sejam respeitadas\", lê-se em comunicado.\nSegundo o mesmo conselho, a polícia cubana já deteve Cuesta \"inúmeras vezes\", incluindo este ano, que o classificam como um \"mercenário anticubano\" e um \"agente contrarrevolucionário\".\nEm entrevista ao jornal cubano La Nacion, publicada a 26 de dezembro, o opositor disse defender publicamente uma transição de poder para a democracia liberal – mas liderada a partir da própria ilha –, bem como a libertação de presos políticos, a criação de uma mesa de negociações e a abertura da economia do país.\nCuesta Morúa é ainda contra o bloqueio do financiamento de combustíveis imposto pela administração Trump e contra uma intervenção militar estrangeira no país.\n\"Há segmentos da população cubana que aplaudem uma intervenção dos EUA, e isso é perigoso\", acredita.\nJá as organizações voltaram a acusar as autoridades cubanas de aproveitar momentos de instabilidade para perseguir ativistas.\nQuestionado sobre a detenção do opositor, o Governo cubano não respondeu a qualquer questão e continua a negar manter presos políticos.\nTensão Cuba-EUA\nCuba é \"ameaça direta\" aos EUA? Uma breve comparação entre as Forças Armadas dos dois países\nTrump diz que Cuba está a desenvolver drones, míss(...)\nNa segunda-feira, as Forças Armadas norte-americanas bombardearam instalações no porto de Havana, capital de Cuba, anunciou o Presidente norte-americano, Donald Trump, afirmando que o ataque teve como alvo uma instalação militar e que foi \"um êxito absoluto\".\nTrump indicou que as forças norte-americanas realizaram \"um ataque de precisão\" para \"eliminar o programa de drones e mísseis ofensivos\" de Cuba.\nO chefe de Estado alegou que os EUA estão dispostos a ajudar Cuba a ser “um país livre, feliz e bem-sucedido”, numa mensagem na rede social Truth Social.\nO Governo cubano denunciou o ataque como um “ato criminoso” e uma “agressão injustificada”, afirmando que Cuba é “uma nação pacífica” e “não representa qualquer ameaça”.\n- Noticiário das 1h\n- 30 dez, 2026",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Polícia ferido e quatro detenções no Benfica-Sporting",
+   "enlace": "https://rr.pt/bola-branca/noticia/benfica/2026/12/29/policia-ferido-e-quatro-detencoes-no-benfica-sporting/499293/?utm_medium=rss",
+   "publicada": "2026-12-29T22:38+00:00",
+   "vista": "2026-12-30T01:37+00:00",
+   "resumen": "\"Dérbi eterno\" entre águias e leões é considerado um jogo de \"risco elevado\" pelas forças de segurança.",
+   "texto": "Futebol\nPolícia ferido e quatro detenções no Benfica-Sporting\n29 dez, 2026 - 22:38 • Alexandre Abrantes Neves , com redação\n\"Dérbi eterno\" entre águias e leões é considerado um jogo de \"risco elevado\" pelas forças de segurança.\nQuatro adeptos detidos e dois identificados é o balanço provisório da operação policial montada para o jogo de futebol entre Benfica e Sporting, desta terça-feira, no Estádio da Luz, a contar para a 16.ª jornada do campeonato.\nAlém das detenções, um agente da PSP sofreu ferimentos, indicou à Renascença fonte oficial da Polícia de Segurança Pública.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\nO dérbi eterno entre águias e leões é considerado um jogo de \"risco elevado\" pelas forças de segurança.\n\"O dérbi terá perto de 65 mil espetadores e trará alguns desafios acrescidos à segurança. O nosso compromisso é garantir que todos os intervenientes possam desfrutar do jogo de forma segura\", afirmou o comandante Carlos Cachudo, da PSP, na véspera do jogo.\n[Notícia atualizada às 1h10 de 30.12.2026]\n- Bola Branca 18h14\n- 29 dez, 2026",
+   "texto_estado": "descargado"
   }
  ]
 }
