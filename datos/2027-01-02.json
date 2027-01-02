@@ -943,6 +943,317 @@
     }
    },
    "noticias_nuevas": 12
+  },
+  {
+   "hora": "2027-01-02T03:58+00:00",
+   "por_fuente": {
+    "RTP": 0,
+    "Diario de Avisos": 0,
+    "BBC": 0,
+    "Al Jazeera": 2,
+    "DW": 0,
+    "NPR": 1,
+    "Euronews": 0,
+    "France 24": 0,
+    "EUobserver": 0,
+    "RTVE": 0,
+    "elDiario.es": 0,
+    "20minutos": 0,
+    "El Confidencial": 0,
+    "The Objective": 0,
+    "SIC Notícias": 0,
+    "CNN Portugal": 2,
+    "Notícias ao Minuto": 2,
+    "Renascença": 0,
+    "Canarias Ahora": 0,
+    "RTVC": 0,
+    "Canarias7": 0,
+    "La Provincia": 0,
+    "El Día": 0,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "RTP",
+     "error": "ValueError: no se encontraron noticias en la portada"
+    },
+    {
+     "fuente": "Diario de Avisos",
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='diariodeavisos.elespanol.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='diariodeavisos.elespanol.com', port=443)"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "Politico Europe",
+     "url": "https://www.politico.eu/",
+     "motivo": "bloquea a GitHub (403) desde el 23-dic-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "Europa Press",
+     "url": "https://www.europapress.es/",
+     "motivo": "bloquea a GitHub (403) desde el 18-dic-2026"
+    },
+    {
+     "fuente": "Diário de Notícias",
+     "url": "https://www.dn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 41,
+     "repetidas": 32,
+     "antiguas": 9,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2027-01-01T23:42+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 23,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2027-01-02T02:47+00:00"
+    },
+    "DW": {
+     "leidas": 108,
+     "repetidas": 26,
+     "antiguas": 82,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2027-01-01T23:52+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 9,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2027-01-02T03:38+00:00"
+    },
+    "Euronews": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2027-01-01T23:43+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2027-01-02T02:29+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 3,
+     "antiguas": 17,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2027-01-01T10:53+00:00"
+    },
+    "RTVE": {
+     "leidas": 60,
+     "repetidas": 36,
+     "antiguas": 22,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2027-01-01T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 99,
+     "repetidas": 82,
+     "antiguas": 14,
+     "descartadas": 3,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2027-01-01T23:27+00:00"
+    },
+    "20minutos": {
+     "leidas": 178,
+     "repetidas": 145,
+     "antiguas": 32,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2027-01-02T01:24+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 6,
+     "repetidas": 0,
+     "antiguas": 6,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2026-12-11T04:00+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2027-01-02T00:08+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2027-01-02T01:12+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 48,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2027-01-02T03:05+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 476,
+     "antiguas": 222,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2027-01-02T03:49+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 25,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 86,
+     "repetidas": 32,
+     "antiguas": 54,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2027-01-01T20:10+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 27,
+     "antiguas": 22,
+     "descartadas": 0,
+     "no_noticias": 11,
+     "sobran": 0,
+     "mas_reciente": "2027-01-01T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 96,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 4,
+     "sobran": 0,
+     "mas_reciente": "2027-01-02T01:44+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2027-01-02T00:04+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2027-01-02T00:22+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 60,
+     "repetidas": 6,
+     "antiguas": 54,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 52,
+     "repetidas": 16,
+     "antiguas": 35,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 1,
+     "antiguas": 19,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2027-01-01T19:39+00:00"
+    }
+   },
+   "noticias_nuevas": 7
   }
  ],
  "noticias": [
@@ -1905,6 +2216,90 @@
    "resumen": "Catarina Martins recordou o aumento de impostos no último dia do ano para \"atropelar\" uma decisão da Assembleia da República, e lembrou que o executivo disse que não cumpriria uma decisão do Orçamento do Estado aprovada no parlamento \"sobre decisões que têm a ver com baixar o custo de vida\".",
    "texto": "BE lamenta silêncio de Seguro sobre Governo que \"tira o tapete\" aos portugueses\n02 jan, 2027 - 02:01 • Lusa\nCatarina Martins recordou o aumento de impostos no último dia do ano para \"atropelar\" uma decisão da Assembleia da República, e lembrou que o executivo disse que não cumpriria uma decisão do Orçamento do Estado aprovada no parlamento \"sobre decisões que têm a ver com baixar o custo de vida\".\nO BE lamentou esta sexta-feira o silêncio do Presidente da República sobre o papel do Governo no aumento do custo de vida, considerando que essa foi a lacuna mais grave do discurso de António José Seguro.\nNuma reação ao primeiro discurso de Ano Novo do Presidente da República, a eurodeputada Catarina Martins apontou as referências aos problemas dos portugueses feitas no discurso, mas criticou que António José Seguro se tenha esquecido \"do Governo, que lhes tira o tapete\".\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\nCatarina Martins recordou o aumento de impostos no último dia do ano para \"atropelar\" uma decisão da Assembleia da República, e lembrou que o executivo disse que não cumpriria uma decisão do Orçamento do Estado aprovada no parlamento \"sobre decisões que têm a ver com baixar o custo de vida\".\n\"O Presidente da República reconhece que o custo de vida é um dos maiores problemas do país, [mas] não diz nada sobre um Governo que atropela o parlamento para não cumprir normas que podiam ajudar a controlar o custo de vida\", disse a responsável.\nCatarina Martins apontou ainda que o normal funcionamento das instituições é uma responsabilidade do Presidente, que não governa, nem legisla, mas tem de garantir que o poder executivo respeita o poder legislativo, considerando um \"erro grave\" o chefe de Estado não falar do tema.\nNo discurso de Ano Novo, o Presidente da República disse que num ano difícil, com tempestades que mataram e destruíram, \"a pobreza permaneceu como uma chaga social\".\nPara Seguro, é inaceitável \"trabalhar, receber um salário e ser pobre\".\n\"O custo de vida aumentou e pesa demasiado no orçamento de muitas famílias. A resolução de alguns destes problemas ultrapassa a nossa capacidade de decisão. Outras estão inteiramente nas nossas mãos\", considerou.\nAinda sobre o discurso de António José Seguro a eurodeputada lamentou também que não houvesse uma referência à presidência portuguesa, este mês, do Conselho de Segurança da ONU, nem às negociações para o Orçamento plurianual da União Europeia, com a proposta atual a representar um \"corte significativo\" de fundos fundamentais para Portugal.\nE deixou um desejo para 2027: que como em 2026 foi possível derrotar as alterações laborais, este ano seja possível derrotar a lei \"dos despejos sem regra\" e \"que se possa combater a crise da habitação e garantir esse direito fundamental de uma habitação que se possa pagar em Portugal\".\nEm declarações à RTP Notícias, a porta-voz do PAN, Inês de Sousa-Real, sublinhou as referências relativas ao \"flagelo da violência doméstica\" de António José Seguro, mas lamentou que tenham ficado alguns temas de fora desta primeira mensagem de Ano Novo de Seguro como Presidente da República, como o caso da proteção animal.\n\"Os compromissos e união não podem ser a qualquer custo\", avisou, referindo-se ao \"risco de uma revisão constitucional pela mão do Chega\" e à necessidade do Presidente da República ser o \"garante que a Constituição não sofre retrocessos\".\nTambém em declarações à RTP, o deputado único do Juntos pelo Povo (JPP), Filipe Sousa, elogiou o discurso de Seguro e, em reação ao pedido de entendimentos, mostrou-se disponível para \"compromissos duradouros nacionais na área da saúde, na habitação, nos salários, nas pensões\".\nEmbora reconhecendo que no parlamento é \"uma voz muito pequena, com uma representação única\", disse que dará o seu contributo para que os compromisso entrem \"na agenda política dos principais partidos\".\nO deputado saudou a mensagem de Ano Novo do Presidente da República, particularmente pela sua preocupação com as dificuldades que afetam diariamente as famílias portuguesas\", dizendo que António José Seguro \"colocou bem o dedo na ferida ao afirmar que não aceitável que muitos portugueses trabalham, recebem o salário e continuam a serem pobres\".\n- Noticiário das 2h\n- 02 jan, 2027",
    "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
+   "publicada": "2027-01-02T02:47+00:00",
+   "vista": "2027-01-02T03:58+00:00",
+   "resumen": "Footage shows smoke rising over Baghdad as explosions and sirens are heard in the Iraqi capital’s Green Zone",
+   "texto": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters\nNewsFeed\nExplosions rock Baghdad’s Green Zone after strikes on PMF headquarters\nFootage shows smoke rising over Baghdad as explosions and sirens are heard in the Iraqi capital’s Green Zone following strikes on the headquarters of the Popular Mobilisation Forces, a coalition of mainly Shia armed groups.\nPublished On 2 Jan 2027",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Brighton vs Manchester United: Premier League – teams, prediction, lineups",
+   "enlace": "https://www.aljazeera.com/sports/2027/1/2/brighton-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
+   "publicada": "2027-01-02T02:43+00:00",
+   "vista": "2027-01-02T03:58+00:00",
+   "resumen": "Man United seek to build on consecutive EPL wins when they travel to Brighton, who are eyeing a surprise title bid.",
+   "texto": "Brighton vs Manchester United: Premier League – teams, prediction, lineups\nMan United seek to build on consecutive EPL wins when they travel to Brighton, who are eyeing a surprise title bid.\nWho: Brighton vs Manchester United\nWhat: English Premier League\nWhere: Amex Stadium in Brighton, United Kingdom\nWhen: Saturday, January 2, at 12:30pm local time (12:30 GMT)\nHow to follow: Al Jazeera Sport’s coverage will begin with live build-up from 9:30 GMT ahead of our full text commentary stream\nManchester United can breathe a little easier after back-to-back wins lifted them out of the Premier League relegation zone, but a trip to Brighton is unlikely to be an easy endeavour for the Red Devils.\nInspired by a rejuvenated Marcus Rashford, United have beaten Nottingham Forest and Sunderland over the festive period.\nThe Seagulls, however, will climb to second if they avoid defeat in Saturday’s encounter.\nAl Jazeera Sport takes a closer look at the match.\nMarcus Rashford leads Manchester United’s revival\nMarcus Rashford has been front and centre in Manchester United’s mini-revival, but his future remains unclear as the January transfer window opens.\nThe England winger, whose season has been badly disrupted by a hip injury, did not register his first assist until mid-December, but he has now scored twice and provided three assists in four appearances.\nUnited manager Mauricio Pochettino is eyeing reinforcements over the coming weeks, but he has stressed that he wants to keep Rashford despite reported interest from Bayern Munich.\nUnited’s trip to Brighton starts a tricky run that also includes matches against Newcastle, Aston Villa and Liverpool.\nBrighton not fooled by Manchester United’s woes\nBrighton boss Fabian Hurzeler believes the visitors, now 15th in the table, are in a false position.\n“They definitely should be in a better position in the table because of how they play, their quality and the stats,” he said.\n“You need a little luck at the right moment in the Premier League and they haven’t had that.”\nBrighton have won 10 and lost four of their 18 Premier League games this season, netting 37 goals and conceding only 12.\nPochettino targets long-term signings at struggling Manchester United\nPochettino says any signings in the transfer window must have a significant future at United as he fights to keep the club in the Premier League.\nThe 20-time English champions were bottom of the table at Christmas but are now four points above the relegation zone.\nPochettino, who took over from Michael Carrick in November, has the opportunity to reshape the squad in the coming weeks.\n“What this club deserves is that in every single signing, if we sign some players, it’s about today, about medium and long term,” the Argentine said.\n“I think that is the objective, in case [we] bring players, it’s not only for a short period.\n“It’s, of course, a player that can perform and help the team now but also [in] the plan to be an important player for the medium and long term.”\nManchester United stalwart defenders also praised for upturn in form\nThe United boss praised veteran defenders Harry Maguire and Luke Shaw but said it was not the time to talk about new contracts for the pair, whose deals expire at the end of the season.\nPochettino previously worked with Shaw when he was manager of Southampton.\n“I’m so happy with Luke and Harry; you can see in the way they perform and the way they put the interest of the club in front of their own interest,” said the former Tottenham and Chelsea boss.\n“I think [I’m] so happy, so far, and for sure we will have time to talk about that in the future.”\nWhat happened the last time Brighton faced Manchester United?\nBrighton were 3-2 winners in September’s League Cup meeting between the sides at Old Trafford.\nUnited scored two in two minutes to lead in the ninth minute through Sean Lacey and Mason Mount, only for the Seagulls to produce a remarkable turnaround.\nWhat happened in the corresponding fixture last season?\nUnited won 3-0 at Brighton in the Premier League last season with Patrick Dorgu, Bryan Mbeumo and Bruno Fernandes all finding the net.\nPrediction\nBrighton have been given a 52.8 percent chance of victory by the supercomputer of sports data company Opta, while United have only been offered a 24.9 percent chance of claiming the spoils.\nHead-to-head\nThis will be the 40th meeting between the sides with United winning on 22 occasions and Brighton emerging victorious from 11 of the encounters.\nBrighton team news\nLewis Dunk, Zadok Yohanna, Evan Ferguson, Malick Yalcouye and Kaoru Mitoma are all confirmed absentees with Stefanos Tzimas marked down as a doubt.\nPredicted Brighton starting lineup\nVerbruggen; Kadioglu, Vuskovic, Struijk, Boscagli; Gross, Chema Andres; Gomez, Hinshelwood, De Cuyper; Kostoulas\nManchester United team news\nBenjamin Sesko, Manuel Ugarte, Leny Yoro, Carlos Baleba and Mason Mount are all injured, while Andrey Santos is serving a suspension.\nMatheus Cunha remains a doubt, as do Lisandro Martinez and Matthijs de Ligt.\nPredicted Manchester United starting lineup\nLammens; Mazraoui, Maguire, Shaw, Dorgu; Mainoo, Tielemans; Mbeumo, Fernandes, Amad; Rashford",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "NPR",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+   "enlace": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana",
+   "publicada": "2027-01-02T03:38+00:00",
+   "vista": "2027-01-02T03:58+00:00",
+   "resumen": "As Havana shows journalists damage from U.S. strikes, U.S. intelligence says Cuba could rapidly expand its drone capabilities if threatened, while acknowledging limited insight into the program.",
+   "texto": "As Havana shows journalists damage from U.S. strikes, U.S. intelligence says Cuba could rapidly expand its drone capabilities if threatened, while acknowledging limited insight into the program. (Image credit: Eliana Aponte Tobar for NPR)",
+   "texto_estado": "no_descargado: texto muy corto (238 caracteres)"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"Recebemos uma notificação no telefone seguido de uma sirene\": português a viver em Telavive descreve ataques iranianos",
+   "enlace": "https://cnnportugal.iol.pt/videos/recebemos-uma-notificacao-no-telefone-seguido-de-uma-sirene-portugues-a-viver-em-telavive-descreve-ataques-iranianos/6b385e4b0cf2176bbb4136c6",
+   "publicada": "2027-01-02T03:05+00:00",
+   "vista": "2027-01-02T03:58+00:00",
+   "resumen": "&lt;p&gt;Os moradores de Telavive receberam alertas nos telem&#xf3;veis e ouviram sirenes, seguindo para abrigos subterr&#xe2;neos instalados em edif&#xed;cios residenciais. Apesar da tens&#xe3;o, a popula&#xe7;&#xe3;o manteve a calma, habituada a situa&#xe7;&#xf5;es de emerg&#xea;ncia, como conta David Rosh Pina, portugu&#xea;s a residir em Israel.&lt;/p&gt;",
+   "texto": "\"Recebemos uma notificação no telefone seguido de uma sirene\": português a viver em Telavive descreve ataques iranianos\n\t                Há 50 min\n\t            \nOs moradores de Telavive receberam alertas nos telemóveis e ouviram sirenes, seguindo para abrigos subterrâneos instalados em edifícios residenciais. Apesar da tensão, a população manteve a calma, habituada a situações de emergência, como conta David Rosh Pina, português a residir em Israel.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Porta-aviões, caças e bombardeiros: os meios militares dos EUA no Médio Oriente",
+   "enlace": "https://cnnportugal.iol.pt/meios-militares-dos-eua/estados-unidos/porta-avioes-cacas-e-bombardeiros-os-meios-militares-dos-eua-no-medio-oriente/20270102/6b3868d40cf2c49bb0c8fca9",
+   "publicada": "2027-01-02T03:02+00:00",
+   "vista": "2027-01-02T03:58+00:00",
+   "resumen": "Os ataques dos Estados Unidos contra o Ir&#xe3;o continuam. Entre os meios militares destacados no M&#xe9;dio Oriente est&#xe3;o porta-avi&#xf5;es, ca&#xe7;as F/A-18 e F-35, bombardeiros B-1 e m&#xed;sseis Tomahawk",
+   "texto": "Os ataques dos Estados Unidos contra o Irão continuam. Entre os meios militares destacados no Médio Oriente estão porta-aviões, caças F/A-18 e F-35, bombardeiros B-1 e mísseis Tomahawk\nO Comando Central dos Estados Unidos (CENTCOM) anunciou que os ataques contra o Irão continuam na madrugada deste sábado no Médio Oriente. Numa publicação nas redes sociais, mostrou caças F/A-18 a descolar de um porta-aviões, bem como caças F-16 a levantar voo de uma pista cuja localização não foi divulgada.\nEmbora o porta-aviões não tenha sido identificado, os F/A-18 ostentavam a insígnia dos Black Knights, o Esquadrão de Caças de Ataque 154, destacado no porta-aviões USS Theodore Roosevelt.\nO Roosevelt é o navio-almirante do Grupo de Ataque de Porta-Aviões 9 (CSG-9), que, segundo o acompanhamento da frota do Instituto Naval dos Estados Unidos, está destacado no mar Arábico. Além dos F/A-18, o Roosevelt transporta caças F-35C, bem como aviões de guerra eletrónica de apoio, aeronaves de alerta aéreo antecipado e controlo e helicópteros.\nTambém no mar Arábico está o Grupo de Ataque de Porta-Aviões 10, liderado pelo USS George H.W. Bush, segundo o Instituto Naval dos Estados Unidos. O Bush transporta uma combinação semelhante de aeronaves, mas sem os F-35.\nAmbos os grupos de ataque de porta-aviões são acompanhados por contratorpedeiros equipados com mísseis guiados. No caso do CSG-9, o grupo inclui também um cruzador equipado com mísseis guiados. Estes navios de guerra transportam mísseis de cruzeiro Tomahawk, embora não se saiba se foram utilizados nesta mais recente vaga de ataques.\nEntre os meios navais adicionais destacados na região está o navio de assalto anfíbio USS Makin Island, que transporta caças F-35B e cerca de 2.000 fuzileiros navais norte-americanos, integrados no seu grupo de prontidão anfíbia.\nFontes oficiais norte-americanas disseram à CNN que bombardeiros B-1 também participaram nos ataques mais recentes, sem revelarem de onde descolaram, limitando-se a indicar que partiram de bases norte-americanas. Em fases anteriores da guerra, os B-1 operaram a partir de bases no Reino Unido.\nAs mesmas fontes oficiais afirmaram ainda que foi utilizada a chamada \"Mãe de Todas as Bombas\", ou MOAB, sigla de Massive Ordnance Air Blast, a maior bomba convencional do arsenal dos Estados Unidos. Esta arma é lançada a partir de uma aeronave MC-130, uma versão do avião de transporte C-130 Hercules.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Irão ameaça EUA e Israel com \"guerra transfronteiriça\" após ataques",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3107634/irao-ameaca-eua-e-israel-com-guerra-transfronteirica-apos-ataques#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2027-01-02T03:49+00:00",
+   "vista": "2027-01-02T03:58+00:00",
+   "resumen": "",
+   "texto": "O Irão apelou hoje aos países da região para que \"se abstenham\" de apoiar Washington e Telavive nas operações militares e ameaçou Estados Unidos e Israel com uma \"guerra transfronteiriça\", após os ataques lançados contra o seu território. O Conselho Supremo de Segurança Nacional do Irão advertiu que irá impor aos Estados Unidos e a Israel uma \"guerra transfronteiriça\" com a ajuda dos seus aliados regionais e apelou à população para que saísse às ruas, na sequência do reinício dos bombardeamentos contra o país. \"Com a ajuda das forças da resistência e dos defensores da liberdade em todo o mundo, impusemos e continuaremos a impor aos inimigos do nosso querido Irão uma guerra transfronteiriça\", afirmou o secretariado do órgão máximo de segurança iraniano num comunicado. Por \"forças da resistência\", Teerão refere-se aos seus aliados no Médio Oriente, entre os quais figuram o movimento xiita libanês Hezbollah, os rebeldes Huthis do Iémen e várias milícias iraquianas pró-Irão. O Conselho Supremo de Segurança Nacional iraniano prometeu ainda dar \"uma lição histórica e inesquecível\" aos Estados Unidos, a Israel e aos seus aliados. O Conselho apelou ainda aos iranianos para que se mobilizassem nas ruas para frustrar os planos dos seus inimigos. \"A vossa presença maciça nas praças, ruas e vias públicas neutralizará os planos previamente traçados pelo inimigo e espera-nos uma grande vitória\", afirmou o órgão na nota informativa. Já o Ministério dos Negócios Estrangeiros iraniano apelou num comunicado \"a todos os países da região e aos Estados vizinhos (...) para que se abstenham de prestar qualquer tipo de assistência aos agressores norte-americanos e israelitas e para que impeçam estes últimos de utilizar o seu território e as suas instalações para levar a cabo atos de agressão contra o Irão\". Israel, por seu lado, alertou para o risco acrescido de ataques do Irão contra israelitas e comunidades judaicas no estrangeiro. \"A probabilidade de o regime iraniano intensificar os seus esforços para levar a cabo ataques contra alvos israelitas e judeus em todo o mundo aumentou, e isso já a partir de agora\", declarou o Conselho de Segurança Nacional israelita num comunicado, apelando, nomeadamente, à máxima vigilância nos países vizinhos do Irão. O comunicado surge depois de os Estados Unidos e Israel terem retomado, na noite de sexta-feira e na madrugada de sábado, os bombardeamentos contra o Irão, onde se registaram fortes explosões em Teerão e noutra dezena de cidades. As Forças Armadas iranianas anunciaram que iniciaram uma resposta \"contundente e decisiva\" aos ataques, enquanto o Exército israelita informou do lançamento de mísseis a partir do Irão contra o seu território. Outros países do Médio Oriente como Kuwait, Arábia Saudita, Emirados Árabes Unidos e Iraque, também registaram ataques. O Presidente norte-americano, Donald Trump, confirmou na sexta-feira à noite que os Estados Unidos e Israel lançaram um novo ataque contra o Irão, com mísseis e drones, e advertiu Teerão para não atacar instalações energéticas no Médio Oriente. O Comando Central dos Estados Unidos (Centcom) confirmou hoje que estão em curso \"operações de combate em grande escala\" contra a Guarda Revolucionária Iraniana, num momento em que a República Islâmica, em retaliação, lançou uma onda de ataques com mísseis balísticos contra \"alvos do inimigo americano-israelita\". O primeiro-ministro de Israel, Gadi Eisenkot, disse hoje que o ataque conjunto com os Estados Unidos contra o Irão visou as capacidades nucleares e militares de Teerão, com o objetivo de obter ganhos estratégicos \"a longo prazo\". Leia Também: Irão ameaça paralisar produção regional de petróleo e gás se for atacado",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Trump diz que ofensiva contra o Irão \"vai durar muito tempo\"",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3107632/trump-diz-que-ofensiva-contra-o-irao-vai-durar-muito-tempo#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2027-01-02T03:37+00:00",
+   "vista": "2027-01-02T03:58+00:00",
+   "resumen": "",
+   "texto": "O Presidente norte-americano, Donald Trump, admitiu hoje que a nova ofensiva conjunta dos Estados Unidos e de Israel contra o Irão será prolongada, enquanto os democratas prometeram apresentar legislação para pôr fim ao conflito. \"Isto está longe de terminar\" e \"vai durar muito tempo\", declarou Trump à emissora Fox News, acrescentando que os ataques foram \"duas vezes mais poderosos\" do que os da operação \"Fúria Épica\", iniciada em 28 de fevereiro de 2026. \"É mais fácil derrotá-los do que chegar a um acordo com eles\", afirmou o Presidente, numa entrevista telefónica ao jornalista Trey Yingst. Fontes norte-americanas não identificadas disseram à Fox News que a ofensiva deverá durar \"dias, não horas\", representando, na prática, o reinício da guerra em grande escala que se prolongou até ao início de maio. Mais de 200 aviões norte-americanos e israelitas participaram na primeira vaga de ataques, incluindo caças F-35 e aeronaves de guerra eletrónica utilizadas para neutralizar as defesas iranianas. Os Estados Unidos mobilizaram também bombardeiros estratégicos B-1, equipados com armamento de grande potência, numa operação que poderá ter visado instalações militares subterrâneas. Os bombardeamentos atingiram centros de comando e radares, bem como a cidade de Mashhad, onde um dos principais alvos terá sido o líder supremo iraniano, Mojtaba Khamenei. Trump confirmou ao jornal The New York Times que as forças norte-americanas atacaram um local onde estaria prevista uma reunião entre Khamenei e o comandante dos Guardas da Revolução. O Presidente afirmou desconhecer se os dois dirigentes morreram, estimando entre 50% e 70% a possibilidade de terem sido mortos. A instalação nuclear de Fordo, no centro do Irão, também foi atingida, segundo a televisão estatal iraniana, mas a Organização Iraniana de Energia Atómica garantiu não existir risco de contaminação radioativa para as populações próximas. Numa mensagem na rede social Truth Social, Trump anunciou uma ofensiva com mísseis, aviões e drones de dimensão \"raramente vista na era militar moderna\". O chefe de Estado justificou a operação com o comportamento alegadamente cada vez mais agressivo de Teerão, acusando as autoridades iranianas de prepararem assassínios de responsáveis norte-americanos, incluindo o próprio Presidente. Trump acusou ainda o Irão de desenvolver um programa de armas químicas que incluiria planos para dispersar fentanilo, uma droga sintética potente, em zonas habitadas. Não apresentou provas verificáveis. A ofensiva foi acompanhada por Trump a partir da residência de Mar-a-Lago, na Florida, e a Casa Branca informou os principais dirigentes do Congresso sobre o início das operações. A decisão provocou uma reação imediata dos democratas, que assumem no domingo o controlo das duas câmaras do Congresso, após a vitória nas eleições intercalares de novembro. O líder democrata na Câmara dos Representantes, Hakeem Jeffries, anunciou que o partido apresentará no início da próxima semana um projeto de lei vinculativo para terminar a guerra. \"Utilizaremos todos os meios à nossa disposição para pôr fim a esta guerra interminável, que fez disparar o custo de vida dos norte-americanos comuns\", escreveu na rede social X. O líder democrata no Senado, Chuck Schumer, acusou Trump de ter arrastado os Estados Unidos para o conflito \"por arrogância, sem estratégia e sem objetivo\". Entretanto, o novo chefe de gabinete da Casa Branca, Stephen Miller, respondeu às críticas, afirmando que os ataques ocorreram depois de Teerão ter desenvolvido esforços para assassinar responsáveis norte-americanos. Acusou ainda os democratas de defenderem uma \"capitulação perante os islamistas\". O conflito iniciado em fevereiro de 2026 provocou uma subida dos preços da energia e dos combustíveis, abalou a economia mundial e agravou a instabilidade no Médio Oriente. A oposição à guerra contribuiu para a vitória dos democratas nas eleições intercalares, deixando Trump sem maioria parlamentar nos últimos dois anos do mandato. Leia Também: Trump diz que Irão está desesperado por acordo para acabar guerra",
+   "texto_estado": "rss"
   }
  ]
 }
