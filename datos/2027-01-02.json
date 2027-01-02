@@ -321,6 +321,317 @@
     }
    },
    "noticias_nuevas": 51
+  },
+  {
+   "hora": "2027-01-02T01:54+00:00",
+   "por_fuente": {
+    "RTP": 0,
+    "Diario de Avisos": 0,
+    "BBC": 0,
+    "Al Jazeera": 2,
+    "DW": 0,
+    "NPR": 1,
+    "Euronews": 0,
+    "France 24": 0,
+    "EUobserver": 0,
+    "RTVE": 1,
+    "elDiario.es": 0,
+    "20minutos": 1,
+    "El Confidencial": 0,
+    "The Objective": 0,
+    "SIC Notícias": 1,
+    "CNN Portugal": 3,
+    "Notícias ao Minuto": 3,
+    "Renascença": 5,
+    "Canarias Ahora": 0,
+    "RTVC": 0,
+    "Canarias7": 0,
+    "La Provincia": 0,
+    "El Día": 0,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "RTP",
+     "error": "ValueError: no se encontraron noticias en la portada"
+    },
+    {
+     "fuente": "Diario de Avisos",
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='diariodeavisos.elespanol.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='diariodeavisos.elespanol.com', port=443)"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "Politico Europe",
+     "url": "https://www.politico.eu/",
+     "motivo": "bloquea a GitHub (403) desde el 23-dic-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "Europa Press",
+     "url": "https://www.europapress.es/",
+     "motivo": "bloquea a GitHub (403) desde el 18-dic-2026"
+    },
+    {
+     "fuente": "Diário de Notícias",
+     "url": "https://www.dn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 41,
+     "repetidas": 32,
+     "antiguas": 9,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2027-01-01T23:42+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 23,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2027-01-02T01:07+00:00"
+    },
+    "DW": {
+     "leidas": 108,
+     "repetidas": 26,
+     "antiguas": 82,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2027-01-01T23:52+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 9,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2027-01-02T01:13+00:00"
+    },
+    "Euronews": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2027-01-01T23:43+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 24,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2027-01-01T21:59+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 3,
+     "antiguas": 17,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2027-01-01T10:53+00:00"
+    },
+    "RTVE": {
+     "leidas": 60,
+     "repetidas": 35,
+     "antiguas": 22,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2027-01-01T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 99,
+     "repetidas": 82,
+     "antiguas": 14,
+     "descartadas": 3,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2027-01-01T23:27+00:00"
+    },
+    "20minutos": {
+     "leidas": 178,
+     "repetidas": 144,
+     "antiguas": 32,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2027-01-02T01:24+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 15,
+     "repetidas": 12,
+     "antiguas": 3,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2027-01-01T23:00+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2027-01-02T00:08+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 9,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2027-01-02T01:12+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 47,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2027-01-02T01:43+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 473,
+     "antiguas": 224,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2027-01-02T01:47+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 86,
+     "repetidas": 32,
+     "antiguas": 54,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2027-01-01T20:10+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 27,
+     "antiguas": 22,
+     "descartadas": 0,
+     "no_noticias": 11,
+     "sobran": 0,
+     "mas_reciente": "2027-01-01T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 96,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 4,
+     "sobran": 0,
+     "mas_reciente": "2027-01-02T00:10+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2027-01-02T00:04+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2027-01-02T00:22+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 60,
+     "repetidas": 6,
+     "antiguas": 54,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 52,
+     "repetidas": 16,
+     "antiguas": 35,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 1,
+     "antiguas": 19,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2027-01-01T19:39+00:00"
+    }
+   },
+   "noticias_nuevas": 17
   }
  ],
  "noticias": [
@@ -935,6 +1246,210 @@
    "resumen": "Si el desarrollo del derbi de este domingo dependiera únicamente de los relieves de las bases de datos, de la punta del iceberg de los números de cada equipo, se vería un partido con una Unión Deportiva mandando en la posesión del balón, con pocos remates a puerta, con más pérdidas y menos faltas por parte de los locales, con una mayor intensidad en la recuperación de los visitantes... Pero lo interesante de este juego es que no siempre pasa lo que pronostican las estadísticas. Cualquier giro inesperado lo puede alterar todo, un gol tempranero, una expulsión, una lesión... Esos detalles que co",
    "texto": null,
    "texto_estado": "no_pedido (solo titulares)"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "California hit by flash floods on New Year’s Day",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
+   "publicada": "2027-01-02T01:07+00:00",
+   "vista": "2027-01-02T01:54+00:00",
+   "resumen": "A powerful winter storm is wreaking havoc across California, flooding streets in Los Angeles and triggering mudslides.",
+   "texto": "California hit by flash floods on New Year’s Da\nNewsFeed\nCalifornia hit by flash floods on New Year’s Day\nA powerful winter storm is wreaking havoc across California, flooding streets in Los Angeles, triggering mudslides across southern California and dumping heavy snow on the Sierra Nevada mountains.\nPublished On 2 Jan 2027",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Uganda’s Mount Elgon families fight to keep their land",
+   "enlace": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss",
+   "publicada": "2027-01-02T00:55+00:00",
+   "vista": "2027-01-02T01:54+00:00",
+   "resumen": "Residents facing eviction over landslide risks say government payouts are too little to start anew.",
+   "texto": "Uganda’s Mount Elgon families fight to keep their land\nResidents facing eviction over landslide risks say government payouts are too little to start anew.\nNamisindwa, Uganda – Local leaders have warned Metrine Mukite against sitting beneath a large rock in her compound, fearing it could be dislodged in a landslide. But the 72-year-old has another worry: Losing the home she has known since she married at the age of 14.\nStanding outside her wooden house in Bukibumbi parish on the slopes of Mount Elgon in eastern Uganda, Mukite wonders who will help her find land, negotiate a price and build a home in an unfamiliar place.\nAfter nearly six decades of tending her coffee and banana gardens, she is among thousands of residents the government wants to move to safer areas.\n“I started getting worried from the day the government announced that we should leave our homes for new places we don’t know,” she tells Al Jazeera.\nMount Elgon, an extinct volcano straddling the border between Uganda and Kenya, is home to farming communities that depend on its fertile soils. But heavy rains have repeatedly triggered deadly landslides, destroying homes and displacing entire villages.\nIn October, Uganda’s cabinet approved a 62-billion-Ugandan-shilling ($16.9m) resettlement programme for communities living in landslide-prone areas of Mount Elgon.\nUnder the scheme, each household is offered 18 million shillings ($4,900): Eight million shillings ($2,180) to buy land in safer areas and 10 million shillings ($2,720) to build a home.\nAccording to cabinet resolutions reported by Uganda’s Daily Monitor newspaper on October 6, the first phase targets 1,423 households considered most at risk. The cabinet also approved supplementary funding of about 190 billion shillings ($51.7m) to resettle another 10,558 households.\nResidents have been given until December 31 to harvest their crops and vacate the affected land, according to a parliamentary committee report presented on November 19.\nBut across Bududa, Namisindwa and neighbouring districts, residents say the payments are insufficient and oppose government proposals to hand vacated farmland over to the Uganda Wildlife Authority (UWA).\nFor families whose income depends on coffee and banana plantations, leaving their homes is one thing. Giving up their farmland is another.\n‘Let our land remain in our hands’\nIn Shihulu village in Bududa district, Grace Nandutu grows coffee and bananas on 1.2 hectares (three acres) of land, which she says help her support more than 20 children.\n“I’m ready to leave this place and build in a safe place, but I want my land to remain in my hands for agriculture,” she says.\nFred Nambale, a resident of Bukibimbi village in neighbouring Namisindwa district, shares her concerns. He wants residents to retain ownership of their farmland rather than surrender it to the wildlife authority.\nIn Natshe village in Bukibuma parish, Richard Mugwere relies on one hectare (2.5 acres) of coffee and banana plantations to pay for the education of his six children.\nHe says his land has never suffered a landslide and that he has filed a formal complaint against the relocation.\n“If the government wants me to move, they must give me at least 50 million shillings ($13,600) just for relocation, while my land rights remain in my hands,” Mugwere says.\nSam Charles Kutozi, a former local council chairman of Mabono subcounty in Bududa district, says families fear exchanging fertile mountain farms for drier land in the lowlands.\n“The people in our area are used to the simple life here; they eat everything they want, and there is plenty of food here compared to other places where the government wants people to relocate,” Kutozi says.\nHe wants the government to increase the relocation allowance so residents can find safer places to live nearby while retaining their farmland.\nThe dispute has reached Uganda’s Parliament.\nDuring a parliamentary sitting on November 3, Gerald Nangoli, a member of Parliament representing Elgon North, said officials from the Office of the Prime Minister were telling residents that signing consent forms for the resettlement package would mean relinquishing ownership of their land.\nDeputy Attorney General Jackson Kafuuzi requested time to examine the concerns and establish whether the land had been legally allocated to the wildlife authority, according to Parliament’s official account of the proceedings.\nThe cost of starting again\nFor families willing to move, finding affordable farmland and building a new home presents another problem.\nToby Mutambu, a registered surveyor in the Bugisu region, which includes communities on Mount Elgon’s Ugandan slopes, told Al Jazeera that accessible farmland in Mbale and Sironko districts costs between eight million and 15 million shillings ($2,180 and $4,080) per acre.\nAt those prices, buying two acres alone could consume most of the government payout or exceed it altogether.\n“Acquiring two acres of accessible, flood-free agricultural land alongside constructing a basic permanent dwelling typically exceeds 18 million shillings, before accounting for the loss of established perennial cash crops like Arabica coffee or transaction and titling costs,” Mutambu told Al Jazeera by email.\nThere are also questions over whether the government can require residents to surrender their land without compensating them for the property they leave behind.\nArticle 26 of Uganda’s Constitution requires fair and adequate compensation before the compulsory acquisition of private property.\nJudith Nansubuga of Greenwatch, an environmental rights organisation, says constitutional protections also extend to land held under customary ownership, a system in which land rights are recognised through traditional community practices rather than necessarily through formal titles.\nShe argues that describing the payments as humanitarian assistance does not remove the government’s obligations if residents are required to surrender their property.\n“Where land is surrendered, homes are demolished and ownership passes to the state, the community has lost property. Article 26 applies to that loss regardless of what the payment is called,” Nansubuga told Al Jazeera.\n“Consent must be free and informed, and it cannot be free when refusal carries the threat of forced eviction.”\nShe says authorities could prohibit people from living in landslide-prone areas without taking away their agricultural land rights, adding that affected residents could challenge the measures in the High Court.\n‘Saving lives’\nPrime Minister Robinah Nabbanja defended the relocation scheme in November, saying the government’s priority was to save lives rather than buy residents’ land or compensate them for their property.\nShe said direct cash payments were introduced after years of delays in acquiring land for resettlement.\nTourism Minister Tom Butime has supported incorporating land vacated by residents into the Mount Elgon National Park conservation area.\nHowever, the UWA says the relocation does not automatically mean the park’s boundaries will be extended.\n“The relocation of households from landslide-prone areas does not automatically translate into the extension of Mount Elgon National Park boundaries,” Bashir Hangi, assistant commissioner for communications at the UWA, told Al Jazeera in a written statement.\n“UWA is not responsible for the relocation of households, the demolition of structures on community land or the enforcement of the December 31, 2026 relocation deadline.”\nHangi said any extension of the park would require formal approval by the minister responsible for wildlife, adding that the authority’s role would focus on restoring the environment.\nIn its November report, Parliament’s Committee on Presidential Affairs found that the affected land was privately or customarily owned and lay outside the national park’s existing boundaries.\nThe committee also questioned whether sufficient consultation had taken place before the proposed transfer of land to the wildlife authority.\nWhy families fear leaving\nFor many residents, the government’s latest promises bring back memories of earlier resettlement programmes that left displaced families struggling to rebuild their lives.\nAfter a devastating landslide struck Nametsi in Bududa district in 2010, killing hundreds of people, the government relocated families to Kiryandongo, hundreds of kilometres away.\nSome struggled to adjust to the hotter climate and life away from their ancestral communities and eventually returned to Mount Elgon.\nSubsequent resettlement programmes at Bunambutye in Bulambuli district and Girik in Kween district have also faced difficulties.\nThe November parliamentary report found that families had been moved to temporary settlements before land, money and basic services were available.\nAt Girik, hundreds of households were still waiting for housing plots or construction grants, with a number of families living in communal tents.\nThe committee also found that the government had previously spent about 37 million shillings ($10,070) to build a house for a displaced family. Under the current programme, residents are expected to build their own homes with 10 million shillings ($2,720).\nWhile supporting the relocation of families from dangerous areas, the committee urged the government to take into account the value of crops and other property residents would be leaving behind.\nBack in Namisindwa, with less than two weeks until the relocation deadline, Mukite is unsure where she will live when the new year arrives.\nAfter nearly six decades on Mount Elgon, she fears losing the home and farmland she has depended on for most of her life.\n“I fear the money they promised will never reach us,” she says. “They just want to take my land.”",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "NPR",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Rose Bowl Game postponed as severe weather pummels Southern California",
+   "enlace": "https://www.npr.org/2027/01/01/nx-s1-6099053/rose-bowl-postponed-storm-california",
+   "publicada": "2027-01-02T01:13+00:00",
+   "vista": "2027-01-02T01:54+00:00",
+   "resumen": "With more storms headed to the area, organizers decided to push the game to Saturday just hours before it was scheduled to kick off.",
+   "texto": "Rose Bowl Game postponed as severe weather pummels Southern California\nFor the first time in its history, the Rose Bowl has been postponed due to safety concerns from the severe weather in Southern California.\nThe College Football Playoff game between Wake Forest and Texas will now kick off at 1 p.m. PT on Saturday in Pasadena.\nGame organizers said the postponement was necessary as a storm was expected to move through the area just a few hours before the game was scheduled to start. They said there was a responsibility to prioritize the safety and well-being of the teams but also the fans, first responders and broader Pasadena and Los Angeles communities.\n\"The storm's impact extends well beyond the stadium, affecting travel and access, stadium operations and demands on local public safety resources,\" organizers said in a statement.\nThe National Weather Service (NWS) said the atmospheric river — a narrow band of water vapor pushed by wind that can dump rain or snow — hitting Southern California reached peak intensity on Friday. There's a high concern about flooding elsewhere in Los Angeles County and Ventura County, too, particularly through 6 p.m. PT Friday, according to the NWS. Up to eight inches of rain in metro areas and 12 inches in valleys is possible through Friday.\nEvacuation orders were issued for about 200 homes in areas recently burned in wildfires, which are particularly vulnerable to mudslides, and are in effect until Saturday morning.\nDuring a Friday briefing, Los Angeles Mayor Nithya Raman urged residents to stay off the roads.\n\"What makes this storm particularly dangerous is that we are expecting rainfall rates of 1 to 2 inches per hour on ground that is already saturated,\" Raman said. \"These conditions can trigger dangerous mud and debris flow in hillside areas, particularly in areas which have seen recent wildfire burn.\"\nThe annual Rose Parade was also postponed by weather for the first time in its history — now taking place at 8 a.m. PT on Saturday.\nPasadena's Tournament of Roses CEO David Eads told NPR's Morning Edition that all of the marching bands that traveled to participate in the parade were able to stay an extra day.\n\"We were very excited to announce every single unit in the parade, all floats, all marching bands, all equestrian units are all confirmed to march in the parade on January 2nd,\" Eads said.\nMeanwhile, in Northern California, a winter storm warning is in effect for the Sierra Nevada region until 4 a.m. PT Saturday. An atmospheric river is forecast to drench the region early next week.\nIn San Francisco, up to eight inches of rain is expected between Tuesday and Thursday, while up to 10 inches is possible in higher terrain.\nScientists say this Super El Niño is one of the most powerful in history. The weather phenomenon occurs when water in the eastern Pacific Ocean warms up around the equator. It has resulted in changing weather patterns in past months, as the northern United States and Canada are dryer and warmer than usual, and the southeastern U.S. and Gulf Coast are wetter..\nEl Niño-driven storms have battered California's coast since September along with Thanksgiving and Christmas king tides — one to two feet higher than normal high tides.\nClimate change has made El Niño more severe, scientists say. A warmer atmosphere can hold more water vapor, leading to heavier downpours, flooding and severe drought.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "RTVE",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "Irán responde a los ataques con lanzamientos de misiles a Israel",
+   "enlace": "https://www.rtve.es/noticias/20270102/iran-responde-ataques-lanzamientos-misiles-israel/17381327.shtml",
+   "publicada": "2027-01-02T01:12+00:00",
+   "vista": "2027-01-02T01:54+00:00",
+   "resumen": "",
+   "texto": "Irán responde a los ataques con lanzamientos de misiles a Israel\n- \"Vosotros habéis encendido este fuego\", ha apuntado Azizi en un mensaje en redes\n- El ataque, según algunos medios estadounidenses, tendría entre sus objetivos al nuevo líder supremo de Irán\n- Estados Unidos e Israel lanzan una nueva oleada de ataques contra Irán\nLa Guardia Revolucionaria de Irán ha confirmado este sábado que ha iniciado ataques contra objetivos de Estados Unidos e Israel, en represalia por la nueva oleada de ataques a gran escala contra varios puntos del país, en una campaña bautizada como 'Verdadera Alianza' que supone retomar el conflicto del pasado febrero.\n\"El enemigo estadounidense-sionista, repitiendo su gran error y su cálculo estratégico equivocado, lanzó una vez más una agresión militar contra la República Islámica de Irán y, en el marco de una amplia operación, atacó distintas zonas de nuestra querida patria\", ha señalado la entidad militar iraní en un mensaje recogido por la cadena estatal IRIB.\nSegún la Guardia Revolucionaria, la ofensiva de Estados Unidos e Israel \"no consiguió alcanzar sus siniestros objetivos\", sin embargo ha incidido en que Teherán ya está respondiendo a los bombardeos.\n\"En estos momentos los comandantes y las filas de la Guardia Revolucionaria Islámica, bajo la dirección de sus unidades de combate, están llevando a cabo intensos y devastadores ataques con misiles y drones contra objetivos del enemigo estadounidense-sionista\", ha incidido.\n\"No permitiremos que el enemigo agresor escape de la catástrofe que él mismo ha provocado\", ha alertado sobre la nueva fase de la guerra en el Golfo iniciada este sábado con la nueva oleada de bombardeos contra objetivos \"terroristas\" en Irán por parte de Washington y Tel Aviv, reanudando así los ataques iniciados el 28 de febrero para derrocar a la República Islámica.\nJameneí, posible objetivo del ataque\nTrump ha descrito la campaña como una operación combinada con drones, aviones de combate y misiles, algo \"rara vez visto en la era militar moderna\", que supone retomar la ofensiva militar que inició el pasado febrero contra la República Islámica.\nEl Ejército israelí, por su parte, ha asegurado que está preparado para una \"operación prolongada\" contra Irán centrada en su programa nuclear y ante el descubrimiento de que la república islámica estaba desarrollando armas químicas para usar contra la población israelí. Preguntado sobre las informaciones de que uno de sus ataques de este sábado en Irán tenía como objetivo matar al líder supremo, el ayatolá Mojtaba Jameneí, el oficial no lo confirmó \"en estos momentos\".\n\"Para nosotros, esto no constituye un objetivo militar; no hemos recibido la orden de cambiar el régimen. Lo que sí nos hemos propuesto como meta en esta campaña es debilitar las capacidades militares de la Guardia Revolucionaria, principalmente sus armas de destrucción masiva\", añadió.\nClases suspendidas y varios heridos\nLos ataques llevados a cabo por EE.UU. e Irán habrían causado la muerte de un menor y varios heridos, según ha señalado la cadena estatal iraní IRIB.\nEl ministerio de Educación de Irán ha anunciado, además, la suspensión de las clases presenciales en todos los colegios del país y la cancelación de los exámenes previstos para esta jornada tras el inicio de nuevos ataques de Estados Unidos e Israel contra el país persa.\n\"Este sábado, las actividades educativas de todos los centros escolares del país, en todos los niveles educativos y en los turnos de mañana y tarde, se realizarán a distancia y se cancelarán todos los exámenes previstos para este día”, indicó el ministerio en un comunicado difundido por la agencia IRNA.\nLa Fiscalía General de Irán advirtió este sábado que, tras los nuevos ataques de Estados Unidos e Israel, está prohibido grabar los lugares bombardeados y los puntos de lanzamiento de misiles iraníes, enviar material a medios considerados “hostiles” y utilizar el servicio de internet satelital de Starlink.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "20minutos",
+   "bloque": "España",
+   "bloque_principal": "España",
+   "titulo": "La operación 'Verdadera Alianza' habría alcanzado varios puntos clave en Irak",
+   "enlace": "https://www.20minutos.es/internacional/operacion-verdadera-alianza-habria-alcanzado-varios-puntos-clave-irak_7079714_0.html",
+   "publicada": "2027-01-02T01:24+00:00",
+   "vista": "2027-01-02T01:54+00:00",
+   "resumen": "La sede atacada en la capital iraquí se encuentra próxima al hospital Ibn Sina, dentro de la fuertemente fortificada Zona Verde, que alberga edificios gubernamentales y embajadas extranjeras.",
+   "texto": "La operación 'Verdadera Alianza' habría alcanzado varios puntos clave en Irak\nBasado en hechos observados y verificados directamente por nuestros periodistas o por fuentes informadas.\nElígenos como tu fuente preferida en Google.\nLa sede atacada en la capital iraquí se encuentra próxima al hospital Ibn Sina, dentro de la fuertemente fortificada Zona Verde, que alberga edificios gubernamentales y embajadas extranjeras.\nVarios ataques aéreos de la operación 'Verdadera Alianza' lanzada por Estados Unidos e Israel contra Irán habrían alcanzado este sábado el cuartel general del Estado Mayor de las Fuerzas de Movilización Popular (FMP) en la Zona Verde de Bagdad y una base de esta coalición de milicias en Kerbala, según han informado fuentes de seguridad a la agencia iraquí Shafaq.\nUna de las fuentes ha precisado que la sede atacada en la capital iraquí se encuentra próxima al hospital Ibn Sina, dentro de la fuertemente fortificada Zona Verde, que alberga edificios gubernamentales y embajadas extranjeras.\nEn Kerbala, el bombardeo ha tenido como objetivo una base de las FMP situada en las inmediaciones de un importante santuario, según otra fuente de seguridad. La explosión se ha escuchado en los barrios de Al Abás, Al Bubiyat y Al Rawdatain.\nPor el momento, no se ha informado de posibles víctimas en ninguno de los dos lugares ni se ha confirmado la autoría de los ataques.\nLos bombardeos se han producido horas después de que Estados Unidos e Israel lanzaran ataques a gran escala contra Irán, que ha respondido con misiles contra la capital hebrea y otros puntos del territorio israelí.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "SIC Notícias",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Ministério dos Negócios Estrangeiros em contacto com embaixadas para \"acompanhar cidadãos portugueses\"",
+   "enlace": "https://sicnoticias.pt/mundo/2027-01-02-ministerio-dos-negocios-estrangeiros-em-contacto-com-embaixadas-para-acompanhar-cidadaos-portugueses-87919f27",
+   "publicada": "2027-01-02T01:12+00:00",
+   "vista": "2027-01-02T01:54+00:00",
+   "resumen": "Em comunicado publicado no X (antigo Twitter), o ministério tutelado por Paulo Rangel destaca “os recentíssimos e graves desenvolvimentos da crise no Médio Oriente” e apela “à cessação de hostilidades e à restrição de todas as reações”.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: HTTP Forbidden for url: https://sicnoticias.pt/mundo/2027-01-02-ministerio-dos-negocios-estrangeiros-em-contacto-com-embaixadas-para"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Ataques dos EUA e de Israel contra o Irão devem prolongar-se por vários dias. Eis o que se sabe",
+   "enlace": "https://cnnportugal.iol.pt/ataques-ao-irao/eua-e-israel/ataques-dos-eua-e-de-israel-contra-o-irao-devem-prolongar-se-por-varios-dias-eis-o-que-se-sabe/20270102/6b38565e0cf2176bbb4136c2",
+   "publicada": "2027-01-02T01:43+00:00",
+   "vista": "2027-01-02T01:54+00:00",
+   "resumen": "Uma das fontes ouvidas pela CNN descreveu a opera&#xe7;&#xe3;o como uma retoma, em larga escala, das opera&#xe7;&#xf5;es de combate",
+   "texto": "Uma das fontes ouvidas pela CNN descreveu a operação como uma retoma, em larga escala, das operações de combate\nOs ataques militares conjuntos dos EUA e de Israel contra o Irão devem constituir uma operação prolongada, com uma duração de vários dias, revelaram à CNN cinco fontes familiarizadas com o assunto.\nUma das fontes descreveu a operação como uma retoma, em larga escala, das operações de combate.\nEis as últimas informações:\n- O espaço aéreo iraniano foi encerrado e os hospitais e centros médicos em todo o país foram colocados em estado de alerta máximo, segundo informações da Agência de Notícias dos Estudantes Iranianos (ISNA).\n- O Irão está a enfrentar um apagão quase total da Internet, de acordo com a organização de monitorização da rede NetBlocks.\n- Estão a soar sirenes de alerta aéreo em Telavive, Israel, e foram avistados objetos que parecem ser intercetores a atravessar o céu da cidade.\n- Os hospitais israelitas começaram a transferir funcionários, equipamento e doentes para espaços protegidos.\n- O Departamento de Estado norte-americano está agora a desaconselhar as viagens de cidadãos dos EUA para a Arábia Saudita, o Catar e os Emirados Árabes Unidos.\n- Os líderes democratas norte-americanos, incluindo o futuro presidente da Câmara dos Representantes, Hakeem Jeffries, e o futuro líder da maioria no Senado, Chuck Schumer, prometem limitar os poderes do presidente dos EUA, Donald Trump, quando o partido assumir o controlo das duas câmaras do Congresso, no domingo.\nO que se sabe sobre a cronologia da decisão dos EUA:\n- Trump reuniu-se com altos responsáveis da área da segurança nacional na quarta-feira à noite, na Florida.\n- Quando se dirigia para a festa de passagem de ano na sua residência de Mar-a-Lago, na quinta-feira, Trump afirmou aos jornalistas que não tinha planos \"iminentes\" para lançar uma nova operação militar contra o Irão.\n- Três fontes familiarizadas com o assunto afirmam que Trump tinha decidido, na quinta-feira à noite, retomar os ataques de grande escala contra o Irão, antes de dar autorização final às Forças Armadas na sexta-feira.\n- Trump reuniu-se na sexta-feira à noite, em Mar-a-Lago, com altos responsáveis do seu governo para discutir a retoma da guerra contra o Irão. Houve divergências entre os participantes quanto à melhor estratégia a seguir.\n- Trump falou também separadamente com o príncipe herdeiro saudita, Mohammed bin Salman, e com o primeiro-ministro britânico, Andy Burnham. Ambos apelaram à contenção perante a possibilidade de novos ataques, segundo o gabinete do primeiro-ministro britânico e uma fonte familiarizada com o assunto.\n*Zachary Cohen, Nechirvan Mando, Michael Rios, Kevin Liptak, Alayna Treene, Tal Shalev, Natasha Bertrand, Lauren Izso, Aida Karimi e Hira Humayun contribuíram para este artigo",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Irão estará a desenvolver armas químicas para atacar alvos nos EUA, em Israel e na Europa",
+   "enlace": "https://cnnportugal.iol.pt/irao/armas-quimicas/irao-estara-a-desenvolver-armas-quimicas-para-atacar-alvos-nos-eua-em-israel-e-na-europa/20270102/6b3851aa0cf2c49bb0c8fca1",
+   "publicada": "2027-01-02T01:23+00:00",
+   "vista": "2027-01-02T01:54+00:00",
+   "resumen": "Servi&#xe7;os secretos norte-americanos lan&#xe7;aram alertam para planos do Ir&#xe3;o para usar armas qu&#xed;micas, que poderiam ser dispersadas atrav&#xe9;s de drones comerciais",
+   "texto": "Serviços secretos norte-americanos lançaram alertam para planos do Irão para usar armas químicas, que poderiam ser dispersadas através de drones comerciais\nAs informações recolhidas pelos serviços secretos norte-americanos nos últimos meses sobre o desenvolvimento do programa de armas químicas do Irão apontam para a intenção de Teerão de utilizar agentes químicos contra alvos norte-americanos e israelitas no Médio Oriente, na Europa e nos próprios Estados Unidos, segundo duas fontes familiarizadas com os relatórios.\nA CNN noticiou em novembro que novas informações dos serviços secretos dos EUA indicavam que o Irão estava a desenvolver planos para atacar altos responsáveis da administração Trump através da detonação de uma chamada bomba suja ou de uma arma química em Washington, D.C.\nNo entanto, os serviços secretos norte-americanos não identificaram qualquer ameaça iminente relacionada com estas armas, acrescentaram as fontes. Os iranianos ainda não conseguiram determinar, do ponto de vista logístico, qual seria a melhor forma de utilizar as quantidades limitadas destes agentes contra os alvos que pretendem atingir, afirmou uma das fontes.\nAs informações mostram que os iranianos manifestaram interesse em desenvolver um análogo do fentanil chamado carfentanil, que, segundo os Centros de Controlo e Prevenção de Doenças dos EUA (CDC), pode ser até 100 vezes mais potente do que o fentanil. As fontes referem ainda que as autoridades iranianas têm discutido formas de utilizar estas armas.\nUm dos métodos debatidos por responsáveis iranianos consiste na utilização de drones comerciais na Europa ou nos Estados Unidos para transportar e dispersar os agentes químicos, segundo as fontes.\nA administração norte-americana está a utilizar estas informações como parte da justificação para retomar ataques militares de grande escala no Irão. Entre os alvos estão instalações onde estes agentes químicos estão a ser desenvolvidos, afirmaram as fontes.\nO próprio Trump afirmou na sexta-feira que os iranianos estavam a conspirar para utilizar fentanil em aerossol contra grandes centros populacionais.\nO programa iraniano de armas químicas é anterior à guerra com os Estados Unidos, mas os iranianos começaram a acelerar o desenvolvimento destas armas depois de os EUA terem iniciado a guerra contra o país, no ano passado, afirmou a fonte familiarizada com as informações dos serviços secretos.\nNos últimos meses, informações dos serviços secretos que sugeriam que o Irão estava a ponderar tentar utilizar estes agentes químicos em território norte-americano geraram um debate significativo no seio da comunidade de informações sobre a probabilidade de Teerão dar esse passo.\nAs duas fontes que falaram com a CNN sobre as informações mais recentes afirmam que estas apontam de forma mais clara para a intenção do Irão de recorrer a uma arma deste tipo.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "EUA lançam pela primeira vez no Irão a \"Mãe de Todas as Bombas\"",
+   "enlace": "https://cnnportugal.iol.pt/mae-de-todas-as-bombas/eua/eua-lancam-pela-primeira-vez-no-irao-a-mae-de-todas-as-bombas/20270102/6b384fb70cf2bb75e800f5d0",
+   "publicada": "2027-01-02T01:15+00:00",
+   "vista": "2027-01-02T01:54+00:00",
+   "resumen": "A utiliza&#xe7;&#xe3;o da GBU-43/B Massive Ordnance Air Blast Bomb, ou MOAB, a maior bomba n&#xe3;o nuclear do arsenal norte-americano, pela primeira vez no conflito com o Ir&#xe3;o, representa uma escalada significativa, apesar das d&#xfa;vidas quanto &#xe0; sua efic&#xe1;cia para concretizar os objetivos estrat&#xe9;gicos declarados por Trump ou alterar o equil&#xed;brio da guerra",
+   "texto": "A utilização da GBU-43/B Massive Ordnance Air Blast Bomb, ou MOAB, a maior bomba não nuclear do arsenal norte-americano, pela primeira vez no conflito com o Irão, representa uma escalada significativa, apesar das dúvidas quanto à sua eficácia para concretizar os objetivos estratégicos declarados por Trump ou alterar o equilíbrio da guerra\nBombardeiros B-1 dos EUA e outras aeronaves que transportavam cargas de grande dimensão, incluindo a chamada \"Mãe de Todas as Bombas\", ou MOAB (em inglês), atacaram alvos iranianos na noite de sexta-feira, no âmbito das operações conjuntas em curso com Israel, segundo uma fonte oficial norte-americana.\nOs bombardeiros partiram de bases militares dos Estados Unidos e lançaram \"bombas de grande dimensão, incluindo uma MOAB\", revelou a fonte à CNN.\nNão é imediatamente claro quais eram os alvos dos bombardeiros B-1.\nA CNN noticiou pela primeira vez, em outubro, que as Forças Armadas norte-americanas tinham desenvolvido novos planos de ataque que incluíam a possibilidade de utilizar a chamada \"Mãe de Todas as Bombas\" contra infraestruturas iranianas e instalações nucleares, caso o presidente Donald Trump desse ordem para retomar as operações de combate.\nA utilização da GBU-43/B Massive Ordnance Air Blast Bomb, ou MOAB, a maior bomba não nuclear do arsenal norte-americano, pela primeira vez no conflito com o Irão, representa uma escalada significativa, apesar das dúvidas quanto à sua eficácia para concretizar os objetivos estratégicos declarados por Trump ou alterar o equilíbrio da guerra.\nTrump foi o primeiro presidente dos EUA a utilizar a MOAB. Durante o seu primeiro mandato, em 2017, autorizou as Forças Armadas a recorrer à sua bomba não nuclear mais potente contra posições do grupo terrorista Estado Islâmico (ISIS), no Afeganistão.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Portugal pede fim das hostilidades no Médio Oriente",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3107619/portugal-pede-fim-das-hostilidades-no-medio-oriente#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2027-01-02T01:47+00:00",
+   "vista": "2027-01-02T01:54+00:00",
+   "resumen": "",
+   "texto": "Portugal apelou hoje ao fim das hostilidades e restrição das reações no Médio Oriente, estando o ministro dos Negócios Estrangeiros a acompanhar os cidadãos portugueses nos países afetados através do contacto com as embaixadas, cujos funcionários se encontram bem. \"Portugal, que inicia agora o seu mandato no Conselho de Segurança, apela à cessação de hostilidades e à restrição de todas as reações, de modo a evitar uma perigosa escalada na região\", pode ler-se nas redes sociais do Ministério dos Negócios Estrangeiros (MNE). Segundo a publicação, o ministro Paulo Rangel, na sequência dos \"recentíssimos e graves desenvolvimentos da crise no Médio Oriente\", está em contacto com os embaixadores de Portugal em Teerão e em Telavive para \"acompanhar os cidadãos portugueses nesses países\". \"As embaixadas estão a disponibilizar os números de emergência e o respetivo pessoal encontra-se bem\", indica o MNE. O ministro dos Negócios Estrangeiros \"acompanha também a situação dos cidadãos nacionais nos restantes países do Golfo e da região\", acrescenta ainda. O Presidente norte-americano confirmou na sexta-feira à noite que os Estados Unidos e Israel lançaram um novo ataque contra o Irão, com mísseis e drones, e advertiu Teerão para não atacar instalações energéticas no Médio Oriente. Entretanto, o Irão também já ameaçou os Estados Unidos e Israel com \"severas consequências\", após o retomar dos ataques conjuntos contra a República Islâmica, na sequência de 10 meses de conflito no Médio Oriente. Leia Também: Portugal vai procurar tréguas marítimas no Conselho de Segurança da ONU",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "EUA prometem \"força esmagadora\" a qualquer ameaça iraniana",
+   "enlace": "https://www.noticiasaominuto.com/mundo/3107618/eua-prometem-forca-esmagadora-a-qualquer-ameaca-iraniana#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2027-01-02T01:44+00:00",
+   "vista": "2027-01-02T01:54+00:00",
+   "resumen": "",
+   "texto": "O secretário da Guerra dos Estados Unidos prometeu hoje responder com \"força esmagadora\" a qualquer ameaça iraniana, depois de uma nova vaga de bombardeamentos contra o Irão ter desencadeado ataques de retaliação e explosões noutros países do Médio Oriente. Numa mensagem publicada na rede social X, Pete Hegseth afirmou que Washington não ficará \"de braços cruzados\" perante ameaças à população norte-americana, justificando os ataques com informações dos serviços secretos sobre alegados planos de assassínio, desenvolvimento de armas químicas e atividades nucleares iranianas. O responsável confirmou que as forças norte-americanas realizaram ataques de precisão com mísseis, aviões e drones contra a Guarda Revolucionária iraniana, por ordem do Presidente Donald Trump. O Comando Central dos Estados Unidos (Centcom) anunciou que as operações militares continuam e apelou à população civil para permanecer em casa. Os bombardeamentos provocaram explosões em várias regiões do Irão, incluindo a capital, Teerão, segundo os meios de comunicação estatais iranianos. A Guarda Revolucionária iraniana anunciou ataques de retaliação com mísseis e drones contra alvos norte-americanos e israelitas, garantindo que será Teerão a determinar o fim do conflito. \"O inimigo escolheu começar esta guerra, mas, pela graça de Deus, o momento e a forma do seu fim estarão nas nossas mãos\", declarou a organização, citada pela televisão estatal. As autoridades israelitas confirmaram o lançamento de mísseis iranianos contra Israel, onde soaram sirenes de alerta e a população de várias regiões recebeu instruções para procurar abrigo. A escalada militar estendeu-se a outros países do Médio Oriente, com explosões registadas no Iraque e nos Emirados Árabes Unidos. No Dubai, várias explosões foram ouvidas no sábado, segundo testemunhas citadas pela agência France-Presse (AFP). Na capital iraquiana, Bagdade, três explosões foram ouvidas na chamada Zona Verde, o setor de alta segurança onde se encontra, entre outras instalações diplomáticas, a embaixada norte-americana, constatou um jornalista da AFP. A Zona Verde foi repetidamente alvo de ataques atribuídos a grupos iraquianos pró-iranianos durante os últimos dez meses de conflito no Médio Oriente. As forças armadas iraquianas denunciaram ainda ataques contra quatro locais, incluindo instalações das Forças de Mobilização Popular, uma coligação de grupos armados maioritariamente xiitas que integra organizações apoiadas pelo Irão. A Jordânia anunciou igualmente que estava a responder à entrada de mísseis no seu espaço aéreo. Entretanto, a organização NetBlocks, que monitoriza o acesso à Internet, indicou que a conectividade no Irão caiu para cerca de 8%, deixando o país praticamente sem acesso à rede. Donald Trump justificou a nova ofensiva com o que classificou como um comportamento cada vez mais agressivo de Teerão, acusando o regime iraniano, sem apresentar provas, de preparar atentados contra dirigentes norte-americanos e de desenvolver armas químicas. O Irão tem negado possuir armas químicas, afirmando que as suas instalações estão sujeitas à fiscalização da Organização para a Proibição de Armas Químicas. O recém-eleito primeiro-ministro israelita, Gadi Eisenkot, declarou que Washington e Telavive consideraram esgotada a via diplomática e acusou Teerão de acelerar os programas nuclear e de armas de destruição maciça, também sem apresentar provas. A nova ofensiva surge após meses de relativa acalmia numa guerra iniciada há cerca de dez meses, que tem provocado perturbações nos mercados energéticos internacionais e ameaçado a segurança da navegação no estreito de Ormuz, por onde passava cerca de um quinto do petróleo e gás comercializados mundialmente. A escalada militar suscitou apelos à contenção por parte da Arábia Saudita e do Reino Unido, que defenderam o regresso às negociações diplomáticas. Os ataques ocorreram também a dois dias da tomada de posse de um Congresso norte-americano de maioria democrata, cujos dirigentes prometem reforçar a fiscalização da administração Trump e limitar os poderes presidenciais na condução da guerra. O senador democrata Chuck Schumer afirmou que a nova maioria utilizará \"todos os instrumentos constitucionais à nossa disposição\" para travar a política militar de Trump, defendendo o fim imediato do conflito. Leia Também: Teerão diz ter mais capacidade nuclear que antes de EUA e Israel atacarem",
+   "texto_estado": "rss"
+  },
+  {
+   "fuente": "Notícias ao Minuto",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Ryanair revela 180 novas rotas para 2027. Há 11 a partir de Portugal",
+   "enlace": "https://www.noticiasaominuto.com/economia/3106641/ryanair-revela-180-novas-rotas-para-2027-ha-11-a-partir-de-portugal#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+   "publicada": "2027-01-02T01:00+00:00",
+   "vista": "2027-01-02T01:54+00:00",
+   "resumen": "",
+   "texto": "A Ryanair revelou este sábado 180 novas rotas para 2027, incluindo onze a partir de três aeroportos portugueses. A companhia aérea anunciou também que irá realizar uma Mega Promoção, com mais de 20 milhões de lugares disponíveis a partir de 39,99 euros até segunda-feira, dia 4 de janeiro.\n\"A Ryanair vai operar uma programação recorde em 2027, com mais de 2500 rotas na maior rede da Europa, com mais de 235 destinos, oferecendo uma escolha e uma relação qualidade-preço imbatíveis aos seus mais de 214 milhões de clientes\", anunciou a empresa num comunicado enviado às redações.\nDo total de 180 novas rotas, onze partem dos aeroportos de Faro, Funchal e Porto. São elas:\n- Faro - Poznan (Polónia)\n- Faro - Breslávia (Polónia)\n- Funchal - Düsseldorf (Alemanha)\n- Funchal - Valência (Espanha)\n- Funchal - Veneza (Itália)\n- Porto - Bournemouth (Inglaterra)\n- Porto - Exeter (Inglaterra)\n- Porto - Friedrichshafen (Alemanha)\n- Porto - Klagenfurt (Áustria)\n- Porto - Trieste (Itália)\n- Porto - Saragoça (Espanha)\nA maior parte da programação da Ryanair para 2027 já está disponível para reserva e a companhia aérea lançou a \"Mega Promoção de Lugares 2027 da Ryanair\", com mais de 20 milhões de lugares disponíveis a partir de apenas 39,99 euros até segunda-feira, 4 de janeiro.\nLeia Também: Covid-19: Tribunal da UE rejeita recurso da Ryanair e mantém ajuda à TAP",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "EUA usam a \"Mãe de todas as bombas\" contra o Irão",
+   "enlace": "https://rr.pt/noticia/mundo/2027/01/02/eua-usam-a-mae-de-todas-as-bombas-contra-o-irao/499621/?utm_medium=rss",
+   "publicada": "2027-01-02T01:44+00:00",
+   "vista": "2027-01-02T01:54+00:00",
+   "resumen": "É a primeira vez que os EUA utilizam esta bomba de 9,8 toneladas no conflito com o Irão. O alvo ainda é desconhecido.",
+   "texto": "Médio Oriente\nEUA usam a \"Mãe de todas as bombas\" contra o Irão\n02 jan, 2027 - 01:44 • Ricardo Vieira\nÉ a primeira vez que os EUA utilizam esta bomba de 9,8 toneladas no conflito com o Irão. O alvo ainda é desconhecido.\nAs forças armadas dos Estados Unidos lançaram a chamada \"Mãe de todas as bombas\" (MOAB, na sigla inglesa) contra o Irão.\nA informação foi avançada por fontes norte-americanas à CNN e à Sky News.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\nO alvo da GBU-43/B MOAB (Massive Ordnance Air Blast) não é conhecido.\nÉ a primeira vez que os EUA utilizam esta bomba de 9,8 toneladas no conflito com o Irão.\nMédio Oriente\nTrump confirma ataques ao Irão e ameaça destruir infraestruturas energéticas iranianas\nO Presidente dos Estados Unidos, Donald Trump, con(...)\nA \"Mãe de todas as bombas\" foi lançada pela primeira vez numa operação no Afeganistão, em 2017.\nA MOAB é uma \"arma de elevado poder explosivo, de grandes dimensões e com elevada precisão de lançamento\", indica o Museu de Armamento da Força Aérea dos Estados Unidos.\nÉ também considerada \"a maior arma de lançamento aéreo guiada por satélite alguma vez desenvolvida\".\nTransporte cerca de 8,5 toneladas de explosivo H6 e foi concebida para ser lançada a partir de um avião de carga C-130, \"sendo transportada numa plataforma especialmente desenvolvida para o efeito\".\nAiatolá terá sido um dos alvos da operação \"Aliança Verdadeira\"\nOs Estados Unidos e Israel lançaram esta sexta-feira, 1 de janeiro, a operação \"Aliança Verdadeira\", contra vários alvos no Irão.\nNuma longa declaração na rede social Truth Social, o Presidente norte-americano, Donald Trump, afirmou que se tratou de um ataque de dimensão \"raramente vista na era militar moderna\".\n\"Esta noite, os Estados Unidos atacaram a República Islâmica do Irão num ataque com mísseis, meios aéreos e drones, de uma dimensão raramente vista na era militar moderna\", escreveu o líder norte-americano.\nDonald Trump denunciou um alegado plano do Irão para o tentar assassinar e atacar grandes centros urbanos com armas químicas.\n\"A conduta cada vez mais audaciosa do Irão nos últimos meses inclui uma vasta campanha de conspiração para assassinar o Presidente, membros do seu Governo, congressistas norte-americanos, respetivas famílias e militares dos Estados Unidos; o rápido desenvolvimento de armas químicas, incluindo planos para dispersar fentanil em aerossol sobre grandes centros populacionais\", declarou o líder dos EUA.\nA nova vaga de ataques contra o Irão poderá ser um \"esforço prolongado\" no tempo, avisou o novo primeiro-ministro de Israel, Gadi Eisenkot.\nO líder supremo do Irão, o aiatolá Mojtaba Khamenei, terá sido um dos alvos dos ataques desta sexta-feira. A informação foi confirmada por várias fontes citadas pela agência Reuters.\nA notícia tinha sido avançada por um repórter do site Axios, segundo o qual Israel tinha tentado assassinar Mojtaba Khamenei, na cidade de Mashhad, na parte oriental do Irão.\nNeste momento, não há informações sobre o que terá acontecido ao aiatolá e líder religioso dos muçulmanos xiitas, que não aparece em público há dez meses.\n- Noticiário das 1h\n- 02 jan, 2027",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "MNE acompanha situação dos portugueses no Irão e em Israel",
+   "enlace": "https://rr.pt/noticia/mundo/2027/01/02/mne-acompanha-situacao-dos-portugueses-no-irao-e-em-israel/499620/?utm_medium=rss",
+   "publicada": "2027-01-02T01:24+00:00",
+   "vista": "2027-01-02T01:54+00:00",
+   "resumen": "Paulo Rangel está em contacto com os embaixadores de Portugal em Teerão e Telavive, na sequência da escalada militar no Médio Oriente. Portugal apela ao fim das hostilidades e pede contenção para evitar um agravamento do conflito.",
+   "texto": "Médio Oriente\nMNE acompanha situação dos portugueses no Irão e em Israel\n02 jan, 2027 - 01:24 • Olímpia Mairos\nPaulo Rangel está em contacto com os embaixadores de Portugal em Teerão e Telavive, na sequência da escalada militar no Médio Oriente. Portugal apela ao fim das hostilidades e pede contenção para evitar um agravamento do conflito.\nO Ministério dos Negócios Estrangeiros (MNE) está a acompanhar a situação dos cidadãos portugueses no Irão, em Israel e nos restantes países do Golfo e da região, na sequência dos mais recentes desenvolvimentos da crise no Médio Oriente.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\nNuma publicação na rede social X, o Ministério informa que o ministro dos Negócios Estrangeiros, Paulo Rangel, está em contacto com os embaixadores portugueses em Teerão e Telavive, com o objetivo de acompanhar a situação dos cidadãos nacionais que se encontram nesses países.\n\"As Embaixadas estão a disponibilizar os números de emergência e o respetivo pessoal encontra-se bem\", refere a publicação.\nEm face dos recentíssimos e graves desenvolvimentos da crise no Médio Oriente, o MNE @PauloRangel_pt está em contacto com os Embaixadores de Portugal em Teerão e em Telavive, de modo a acompanhar os cidadãos portugueses nesses países. As Embaixadas estão a disponibilizar os números de emergência e o respetivo pessoal encontra-se bem. O Ministério dos Negócios Estrangeiros acompanha também a situação dos cidadãos nacionais nos restantes países do Golfo e da região. Portugal, que inicia agora o seu mandato no Conselho de Segurança, apela à cessação de hostilidades e à restrição de todas as reações, de modo a evitar uma perigosa escalada na região.\n— MNE Portugal (@mne_pt) January 2, 2027\nO MNE acrescenta que está também a acompanhar a situação dos portugueses nos restantes países do Golfo e da região.\nNa mesma publicação, Portugal, que inicia agora o mandato no Conselho de Segurança das Nações Unidas, apela à cessação das hostilidades e à contenção de todas as reações, de forma a evitar uma escalada do conflito.\n\"Portugal (...) apela à cessação de hostilidades e à restrição de todas as reações, de modo a evitar uma perigosa escalada na região\", lê-se.\nMédio Oriente\nTrump confirma ataques ao Irão e ameaça destruir infraestruturas energéticas iranianas\nO Presidente dos Estados Unidos, Donald Trump, con(...)\n- Noticiário das 1h\n- 02 jan, 2027",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "​Aiatolá Mojtaba Khamenei terá sido alvo de ataque dos EUA e de Israel",
+   "enlace": "https://rr.pt/noticia/mundo/2027/01/02/aiatola-mojtaba-khamenei-tera-sido-alvo-de-ataque-dos-eua-e-de-israel/499619/?utm_medium=rss",
+   "publicada": "2027-01-02T01:04+00:00",
+   "vista": "2027-01-02T01:54+00:00",
+   "resumen": "Neste momento, não há informações sobre o que terá acontecido ao líder supremo do Irão.",
+   "texto": "Irão\nAiatolá Mojtaba Khamenei terá sido alvo de ataque dos EUA e de Israel\n02 jan, 2027 - 01:04 • Ricardo Vieira, com Reuters\nNeste momento, não há informações sobre o que terá acontecido ao líder supremo do Irão.\nO líder supremo do Irão, o aiatolá Mojtaba Khamenei, terá sido um dos alvos dos ataques desta sexta-feira levados a cabo pelos Estados Unidos e por Israel. A informação foi confirmada por várias fontes citadas pela agência Reuters.\nOutras altas figuras da liderança do regime de Teerão também estiveram na mira da operação \"Aliança Verdadeira\".\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\nA notícia tinha sido avançada por um repórter do site Axios, segundo o qual Israel tinha tentado assassinar Mojtaba Khamenei, na cidade de Mashhad, na parte oriental do Irão.\nNeste momento, não há informações sobre o que terá acontecido ao aiatolá e líder religioso dos muçulmanos xiitas, que não aparece em público há dez meses, nem em fotografias ou mensagens áudio.\nO aiatolá Mojtaba Khamenei sucedeu ao pai, Ali Khamenei, que morreu num bombardeamento dos Estados Unidos e de Israel, no dia 28 de fevereiro do ano passado.\nMédio Oriente\nTrump confirma ataques ao Irão e ameaça destruir infraestruturas energéticas iranianas\nO Presidente dos Estados Unidos, Donald Trump, con(...)\nO aiatolá, de 86 anos, estava no seu escritório, em Teerão. \"Ali Khamenei, um dos homens mais malignos da História, está morto\", declarou na altura o Presidente norte-americano, Donald Trump.\nO filho, Mojtaba Khamenei, terá ficado gravemente ferido e desfigurado, mas foi nomeado aiatolá.\nQuem é Mojtaba Khamenei?\nMojtaba Hosseini Khamenei nasceu a 8 de setembro de 1969 e é o segundo filho de Ali Khamenei.\nClérigo e político, é há vários anos considerado uma das figuras mais influentes do sistema político iraniano, apesar de nunca ter ocupado cargos públicos nem ter sido eleito em qualquer votação popular.\nAos 56 anos, passa agora a ocupar a posição mais poderosa da República Islâmica, com a palavra final sobre as principais decisões políticas, militares e estratégicas do país.\nTrump acusa Irão de planear ataques contra cidades ocidentais\nOs Estados Unidos e Israel lançaram esta sexta-feira, 1 de janeiro, a operação \"Aliança Verdadeira\", contra vários alvos no Irão.\nNuma longa declaração na rede social Truth Social, o Presidente norte-americano, Donald Trump, afirmou que se tratou de um ataque de dimensão \"raramente vista na era militar moderna\".\n\"Esta noite, os Estados Unidos atacaram a República Islâmica do Irão num ataque com mísseis, meios aéreos e drones, de uma dimensão raramente vista na era militar moderna\", escreveu o líder norte-americano.\nDonald Trump denunciou um alegado plano do Irão para o tentar assassinar e atacar grandes centros urbanos com armas químicas.\n\"A conduta cada vez mais audaciosa do Irão nos últimos meses inclui uma vasta campanha de conspiração para assassinar o Presidente, membros do seu Governo, congressistas norte-americanos, respetivas famílias e militares dos Estados Unidos; o rápido desenvolvimento de armas químicas, incluindo planos para dispersar fentanil em aerossol sobre grandes centros populacionais\", declarou o líder dos EUA.\nA nova vaga de ataques contra o Irão poderá ser um \"esforço prolongado\" no tempo, avisou o novo primeiro-ministro de Israel, Gadi Eisenkot.\nOs próximos dias serão desafiantes, alertou Gadi Eisenkot, numa declaração ao país transmitida pela televisão.\nO chefe do Governo de Israel justificou o ataque com informações de que o Irão está a armar-se com \"capacidades nuclear e de armas de destruição maciça\".\nOs ataques contra o Irão vão ser \"intensos e focados em danificar danos significativos na capacidade nuclear e militar regime iraniano\", salientou.\nEUA lançam \"Mãe de todas as bombas\"\nAs forças armadas dos Estados Unidos lançaram a chamada \"Mãe de todas as bombas\" (MOAB, na sigla inglesa) contra o Irão.\nA informação foi avançada por fontes norte-americanas à CNN e à Sky News.\nO alvo da GBU-43/B MOAB (Massive Ordnance Air Blast) não é conhecido.\nÉ a primeira vez que os EUA utilizam esta bomba de 9,8 toneladas no conflito com o Irão.\n[notícia atualizada às 01h52, de 02/01/2027]\n- Noticiário das 1h\n- 02 jan, 2027",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Democratas prometem travar guerra de Trump contra o Irão",
+   "enlace": "https://rr.pt/noticia/mundo/2027/01/02/democratas-prometem-travar-guerra-de-trump-contra-o-irao/499618/?utm_medium=rss",
+   "publicada": "2027-01-02T00:57+00:00",
+   "vista": "2027-01-02T01:54+00:00",
+   "resumen": "Democratas anunciam legislação para travar a ofensiva contra o Irão e prometem usar todos os instrumentos constitucionais para limitar as decisões militares de Donald Trump.",
+   "texto": "Médio Oriente\nDemocratas prometem travar guerra de Trump contra o Irão\n02 jan, 2027 - 00:57 • Olímpia Mairos\nDemocratas anunciam legislação para travar a ofensiva contra o Irão e prometem usar todos os instrumentos constitucionais para limitar as decisões militares de Donald Trump.\nOs democratas norte-americanos prometem avançar com medidas para pôr fim à guerra contra o Irão, numa altura em que estão prestes a assumir o controlo do Congresso dos Estados Unidos.\nSegundo a Sky News, a nova maioria democrata quer reforçar a fiscalização sobre as decisões de Donald Trump e limitar os poderes do Presidente para envolver o país em conflitos militares no estrangeiro, sem autorização do Congresso.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\nA reação dos responsáveis democratas aos mais recentes ataques ao Irão foi rápida. Vários dirigentes recorreram às redes sociais para anunciar que vão usar os instrumentos legislativos e constitucionais ao seu alcance para tentar travar a ofensiva.\nO futuro presidente da Câmara dos Representantes, Hakeem Jeffries, anunciou que os democratas vão apresentar, já na próxima semana, legislação vinculativa para pôr fim ao conflito.\n\"Os democratas da Câmara vão avançar com legislação vinculativa para acabar com esta guerra imprudente e dispendiosa contra o Irão. Já na próxima semana. Vamos utilizar todos os instrumentos disponíveis para travar esta guerra sem fim, que fez aumentar os custos para os cidadãos comuns\", afirmou.\nTambém o líder democrata no Senado, Chuck Schumer, criticou a atuação do Presidente norte-americano e defendeu o fim imediato das operações militares.\n\"Trump passou dez meses a arrastar os Estados Unidos cada vez mais para esta guerra desastrosa. A nova maioria democrata no Senado vai recorrer a todos os instrumentos constitucionais ao nosso dispor para o travar. Esta guerra é desastrosa e tem de acabar imediatamente\", declarou.\nMédio Oriente\nTrump confirma ataques ao Irão e ameaça destruir infraestruturas energéticas iranianas\nO Presidente dos Estados Unidos, Donald Trump, con(...)\nPor sua vez, o senador Abdul El-Sayed acusou a Administração Trump de ter retomado uma guerra \"ilegal e imoral\", contrariando, na sua perspetiva, a vontade dos eleitores norte-americanos.\nO senador defendeu que o Governo deve concentrar-se em questões como o custo dos combustíveis, dos bens alimentares e o acesso aos cuidados de saúde. \"A guerra tem de acabar. Se a Administração Trump não o fizer, nós faremos isso por eles\", afirmou.\nJá Chris Murphy, também senador democrata, considerou que a retoma dos combates entre os Estados Unidos e o Irão serve apenas para desviar as atenções do início dos trabalhos do novo Congresso.\n\"É um exercício patético de distração política\", afirmou.\nAs declarações, citadas pela Sky News, surgem numa altura em que os democratas se preparam para assumir o controlo das duas câmaras do Congresso, a partir de domingo, e prometem usar essa maioria para contestar a estratégia militar de Donald Trump.\n- Noticiário das 1h\n- 02 jan, 2027",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Trump confirma ataques ao Irão e ameaça destruir infraestruturas energéticas iranianas",
+   "enlace": "https://rr.pt/especial/mundo/2027/01/01/trump-confirma-ataques-ao-irao-e-ameaca-destruir-infraestruturas-energeticas-iranianas/499611/?utm_medium=rss",
+   "publicada": "2027-01-01T23:02+00:00",
+   "vista": "2027-01-02T01:54+00:00",
+   "resumen": "O Presidente dos Estados Unidos, Donald Trump, confirmou os ataques militares contra o Irão e justificou a operação com a alegada ameaça nuclear iraniana e décadas de ataques contra interesses norte-americanos. Numa declaração publicada na sua rede social, Truth Social, deixou um aviso direto a Teerão: se atacar infraestruturas energéticas na região, as infraestruturas e a economia iranianas serão \"simultaneamente obliteradas\".",
+   "texto": "Médio Oriente\nTrump confirma ataques ao Irão e ameaça destruir infraestruturas energéticas iranianas\n01 jan, 2027 - 23:02 • Olímpia Mairos\nO Presidente dos Estados Unidos, Donald Trump, confirmou os ataques militares contra o Irão e justificou a operação com a alegada ameaça nuclear iraniana e décadas de ataques contra interesses norte-americanos. Numa declaração publicada na sua rede social, Truth Social, deixou um aviso direto a Teerão: se atacar infraestruturas energéticas na região, as infraestruturas e a economia iranianas serão \"simultaneamente obliteradas\".\nDonald Trump anunciou que os Estados Unidos lançaram esta sexta-feira uma operação militar contra a República Islâmica do Irão, envolvendo mísseis, meios aéreos e drones. Numa longa declaração publicada na rede social Truth Social, o Presidente norte-americano afirmou que se tratou de um ataque de dimensão \"raramente vista na era militar moderna\".\n\"Esta noite, os Estados Unidos atacaram a República Islâmica do Irão num ataque com mísseis, meios aéreos e drones, de uma dimensão raramente vista na era militar moderna\", escreveu Trump.\nO chefe de Estado justificou a decisão com os ataques que atribui ao Irão contra os Estados Unidos e outros países ao longo dos últimos 47 anos, afirmando que milhares de militares norte-americanos morreram durante esse período.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\nTrump recordou também a operação militar norte-americana contra instalações nucleares iranianas, em junho de 2025, conhecida como \"Operation Midnight Hammer\", e acusou Teerão de ter retomado os esforços para desenvolver uma arma nuclear.\n\"O Irão nunca terá uma arma nuclear\", escreveu o Presidente norte-americano, insistindo que a diplomacia teve várias oportunidades para alcançar um acordo, mas que as autoridades iranianas desperdiçaram essas possibilidades.\nTrump acusa Irão de ameaças contra os EUA e outros países\nNa mesma publicação, Trump apresentou uma série de acusações contra o regime iraniano, incluindo alegados planos de assassinato contra o Presidente norte-americano, membros da sua Administração, congressistas e militares dos Estados Unidos.\nO Presidente acusou ainda Teerão de desenvolver armas químicas, preparar ataques terroristas em países ocidentais e procurar obter mísseis de maior alcance, capazes de atingir capitais ocidentais.\nTrump apontou também a atuação iraniana no transporte marítimo internacional e no comércio mundial, acusando o país de procurar provocar uma crise energética através de ataques a navios e do encerramento do Estreito de Ormuz.\nNa declaração, o Presidente norte-americano acusou ainda as autoridades iranianas de repressão violenta dos protestos no país e de manterem manifestantes presos injustamente.\nTrump apelou ao Congresso e à comunidade internacional para que analisem informações dos serviços de inteligência norte-americanos que, segundo afirmou, foram recentemente desclassificadas. Considera que esses elementos demonstram que tinha \"o dever absoluto de agir\".\nAmeaça direta a Teerão\nA parte mais contundente da declaração surge no aviso dirigido às autoridades iranianas sobre eventuais ataques contra infraestruturas energéticas.\n\"Se o Irão atacar, de alguma forma, as infraestruturas energéticas da região, as suas próprias infraestruturas energéticas e outros elementos das infraestruturas e da economia iranianas serão simultaneamente destruídos\", ameaçou.\nTrump acusou ainda a Guarda Revolucionária Islâmica iraniana (IRGC) de estar na origem de atividades terroristas a nível internacional e recordou vários episódios históricos de confrontação entre os dois países, incluindo a crise dos reféns na embaixada norte-americana em Teerão, em 1979.\nO Presidente norte-americano afirmou que foram dadas várias oportunidades à diplomacia para alcançar um acordo com o Irão, mas acusou o líder supremo e a Guarda Revolucionária de desperdiçarem as tentativas de negociação.\n\"Depois de décadas de assassínios, terrorismo e extorsão por parte do Irão, a longa espera chegou ao fim\", escreveu Trump, reiterando que não permitirá que o país consiga desenvolver armas nucleares.\nA declaração termina com a assinatura do Presidente dos Estados Unidos: Donald J. Trump.\nHegseth reitera argumentos de Trump para justificar ataques ao Irão\nO secretário da Defesa dos Estados Unidos, Pete Hegseth, afirmou que os ataques desta noite contra o Irão envolveram mísseis de precisão, drones e meios aéreos.\nO responsável reforçou os argumentos apresentados por Donald Trump para justificar a ofensiva, apontando para informações recentes que, segundo afirmou, revelam \"planos para assassinatos, armas químicas em cidades norte-americanas, ataques ao Estreito de Ormuz, um novo avanço nuclear e ataques terroristas coordenados para matar americanos\".\nThis evening, on the President’s orders, U.S. military forces executed precision missile, aerial, and drone strikes against Iran’s Islamic Revolutionary Guard Corps (IRGC). For 47 years, Iran has killed and maimed Americans. Under the leadership President Trump—who had the courage to act—Iran is finding out what happens when you kill our people and threaten our Homeland. As the President said, recent intelligence shows Iran’s insatiable appetite for terror—plots for assassination, chemical weapons in American cities, attacks on the Strait of Hormuz, a renewed nuclear push, and coordinated terrorist attacks to kill Americans. The United States will not stand idly by while our people are threatened. Any threats to Americans will be met with overwhelming force that only our warriors, the best in the world, can forge. May God protect them as they protect us.\n— Secretary of War Pete Hegseth (@SecWar) January 2, 2027\nIsrael ataca a cúpula da liderança iraniana\nO Exército israelita anunciou que iniciou uma operação militar conjunta com os Estados Unidos contra o Irão, denominada \"True Alliance\", em português \"Aliança Verdadeira\", com o objetivo de enfraquecer o programa nuclear iraniano e impedir os esforços de Teerão para o reconstruir.\nSegundo a agência Reuters, as forças israelitas indicaram que os ataques iniciais tiveram como alvos comandantes militares iranianos, instalações de lançamento de mísseis e sistemas de defesa aérea, sobretudo nas regiões central e ocidental do país.\nIsrael está também a atingir elementos da liderança iraniana de alto nível no âmbito desta operação conjunta, revelou à Reuters uma fonte familiarizada com os planos militares.\nDe acordo com o jornal norte-americano Axios, Israel tentou assassinar o líder supremo do Irão, Mojtaba Khamenei, na cidade de Mashhad, no nordeste do país. A informação é avançada com base em três fontes conhecedoras da operação.\nDe acordo com a mesma publicação, a ofensiva israelita terá tido como um dos objetivos eliminar o novo líder iraniano.\nAté ao momento, Teerão não reagiu oficialmente a estas informações nem divulgou o paradeiro de Mojtaba Khamenei.\nTeerão tinha prometido responder com firmeza a qualquer retoma dos ataques por parte dos Estados Unidos ou de Israel, aumentando os receios de uma escalada militar na região.\n🇮🇱✈️🇺🇸 OPERATION TRUE ALLIANCE: JOINT ISRAELI AND U.S. MILITARY OPERATION AGAINST THE IRANIAN TERROR REGIME. The opening strikes targeted military assets across Iran, including military commanders, missile launch sites & aerial defense systems in central and western Iran. The operation aims to degrade Iran’s nuclear program, disrupt efforts to rebuild it and further weaken the Iranian terror regime, as it continues to pursue its goal of destroying Israel.\n— Israel Defense Forces (@IDF) January 1, 2027\nEisenkot avisa que os próximos dias serão difíceis\nO primeiro-ministro israelita, Eisenkot, afirmou que os ataques contra o Irão serão \"intensos\" e terão como objetivo danificar significativamente as capacidades nucleares e militares do regime iraniano ao longo do tempo.\nO governante acusou ainda Teerão de estar a desenvolver \"capacidades nucleares e armas de destruição em massa\".\nSegundo a agência Reuters, Israel já ativou os sistemas de defesa aérea, numa altura em que mísseis estão a sobrevoar o território israelita, na sequência da escalada militar com o Irão.\nPor todo o Médio Oriente, os espaços aéreos estão a ser sucessivamente encerrados, numa tentativa de garantir a segurança da aviação civil. Israel e Irão estão entre os países que já tomaram essa medida. Nas últimas horas, também a Síria anunciou o encerramento do seu espaço aéreo.\nIrão coloca hospitais em alerta máximo e anuncia resposta militar aos ataques\nEm Teerão, o Ministério da Saúde anunciou que os hospitais foram colocados em \"alerta máximo\", perante a escalada da ofensiva militar lançada pelos Estados Unidos e por Israel.\nEntretanto, a televisão estatal iraniana avançou que as Forças Armadas do país já iniciaram uma resposta militar. \"As forças armadas do nosso país começaram a disparar contra alvos\", noticiou a emissora IRIB, na sequência dos relatos de explosões em várias cidades iranianas.\nO Irão anunciou também uma \"resposta esmagadora e decisiva\" aos ataques, ameaçando fazer recair sobre os responsáveis as consequências da ofensiva.\nA agravar a situação, o país está a registar um apagão quase total no acesso à internet, segundo o grupo internacional de monitorização da rede NetBlocks, que acompanha as interrupções de conectividade em todo o mundo.\nIraque denuncia ataques contra quatro locais, incluindo quartel-general das PMF\nAs autoridades iraquianas informaram este sábado que quatro locais foram atingidos por ataques, incluindo o quartel-general do Chefe do Estado-Maior das Forças de Mobilização Popular (PMF), situado na Zona Verde de Bagdade.\nNum comunicado citado pela Reuters, a Célula de Comunicação de Segurança do Iraque confirmou que quatro instalações das PMF foram atingidas. Esta organização reúne várias fações armadas e integra o aparelho de segurança do Estado iraquiano.\nAs próprias Forças de Mobilização Popular adiantaram que os ataques provocaram vários mortos e feridos, além de danos materiais cuja extensão ainda não foi possível avaliar, devido às condições de segurança no terreno.\nAs autoridades iraquianas não identificaram os responsáveis pelos ataques e prometeram divulgar mais informações assim que estiverem disponíveis.\nReino Unido retira funcionários da embaixada\nEntretanto, o Reino Unido anunciou a retirada temporária dos funcionários da sua embaixada no Irão, justificando a decisão com a deterioração da situação de segurança no país. A representação diplomática continuará a funcionar remotamente, segundo o Ministério dos Negócios Estrangeiros britânico, citado pela Sky News.\nPor sua vez, as embaixadas dos Estados Unidos no Bahrein, em Amã na Jordânia, e nos Emirados Árabes Unidos desaconselharam as viagens de cidadãos norte-americanos para estes países, alertando para os riscos associados ao terrorismo e ao conflito armado.\nPríncipe herdeiro saudita tentou convencer Trump a privilegiar a diplomacia antes dos ataques\nO príncipe herdeiro da Arábia Saudita, Mohammed bin Salman, pediu a Donald Trump que mantivesse as negociações com o Irão e evitasse uma nova escalada militar, mas não conseguiu demover o Presidente norte-americano dos ataques, segundo uma fonte próxima do assunto, citada pela agência Associated Press.\nDe acordo com a Reuters, os dois responsáveis falaram ao telefone esta sexta-feira, antes do início da operação militar conjunta dos Estados Unidos e de Israel contra o Irão.\nA Arábia Saudita e outros países do Golfo tinham vindo a apelar à contenção por parte de Washington, receando que uma nova ofensiva contra Teerão desencadeasse represálias iranianas contra países vizinhos, como já aconteceu no passado.\nEntretanto, Riade manifestou \"graves preocupações\" com a escalada da tensão entre os Estados Unidos e o Irão.\nNum comunicado, o Ministério dos Negócios Estrangeiros saudita apelou ao fim da escalada militar e ao regresso à via diplomática, defendendo também a retoma dos esforços de mediação conduzidos pelo Qatar e pelo Paquistão.\n(em atualização)",
+   "texto_estado": "puede estar incompleto: texto provisional"
   }
  ]
 }
