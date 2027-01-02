@@ -632,6 +632,317 @@
     }
    },
    "noticias_nuevas": 17
+  },
+  {
+   "hora": "2027-01-02T02:56+00:00",
+   "por_fuente": {
+    "RTP": 0,
+    "Diario de Avisos": 0,
+    "BBC": 0,
+    "Al Jazeera": 3,
+    "DW": 0,
+    "NPR": 0,
+    "Euronews": 0,
+    "France 24": 2,
+    "EUobserver": 0,
+    "RTVE": 0,
+    "elDiario.es": 0,
+    "20minutos": 0,
+    "El Confidencial": 0,
+    "The Objective": 0,
+    "SIC Notícias": 0,
+    "CNN Portugal": 4,
+    "Notícias ao Minuto": 0,
+    "Renascença": 3,
+    "Canarias Ahora": 0,
+    "RTVC": 0,
+    "Canarias7": 0,
+    "La Provincia": 0,
+    "El Día": 0,
+    "Diario de Fuerteventura": 0,
+    "Noticias Fuerteventura": 0,
+    "Fuerteventura Ahora": 0
+   },
+   "fallos": [
+    {
+     "fuente": "RTP",
+     "error": "ValueError: no se encontraron noticias en la portada"
+    },
+    {
+     "fuente": "Diario de Avisos",
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='diariodeavisos.elespanol.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='diariodeavisos.elespanol.com', port=443)"
+    }
+   ],
+   "leer_con_chrome": [
+    {
+     "fuente": "AP",
+     "url": "https://apnews.com/world-news",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "The Guardian",
+     "url": "https://www.theguardian.com/world",
+     "motivo": "bloquea a GitHub (403) desde el 24-nov-2026"
+    },
+    {
+     "fuente": "Politico Europe",
+     "url": "https://www.politico.eu/",
+     "motivo": "bloquea a GitHub (403) desde el 23-dic-2026"
+    },
+    {
+     "fuente": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/",
+     "motivo": "la portada no deja ver las noticias sin navegador"
+    },
+    {
+     "fuente": "EUalive",
+     "url": "https://eualive.net/",
+     "motivo": "corta la conexión a GitHub desde el 23-nov-2026"
+    },
+    {
+     "fuente": "Europa Press",
+     "url": "https://www.europapress.es/",
+     "motivo": "bloquea a GitHub (403) desde el 18-dic-2026"
+    },
+    {
+     "fuente": "Diário de Notícias",
+     "url": "https://www.dn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "TSF",
+     "url": "https://www.tsf.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    },
+    {
+     "fuente": "Jornal de Notícias",
+     "url": "https://www.jn.pt/",
+     "motivo": "bloquea a GitHub (403)"
+    }
+   ],
+   "detalle": {
+    "BBC": {
+     "leidas": 41,
+     "repetidas": 32,
+     "antiguas": 9,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2027-01-01T23:42+00:00"
+    },
+    "Al Jazeera": {
+     "leidas": 25,
+     "repetidas": 22,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2027-01-02T02:06+00:00"
+    },
+    "DW": {
+     "leidas": 108,
+     "repetidas": 26,
+     "antiguas": 82,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2027-01-01T23:52+00:00"
+    },
+    "NPR": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2027-01-02T01:13+00:00"
+    },
+    "Euronews": {
+     "leidas": 50,
+     "repetidas": 50,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2027-01-01T23:43+00:00"
+    },
+    "France 24": {
+     "leidas": 24,
+     "repetidas": 22,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2027-01-02T02:29+00:00"
+    },
+    "EUobserver": {
+     "leidas": 20,
+     "repetidas": 3,
+     "antiguas": 17,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2027-01-01T10:53+00:00"
+    },
+    "RTVE": {
+     "leidas": 60,
+     "repetidas": 36,
+     "antiguas": 22,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2027-01-01T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "elDiario.es": {
+     "leidas": 99,
+     "repetidas": 82,
+     "antiguas": 14,
+     "descartadas": 3,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2027-01-01T23:27+00:00"
+    },
+    "20minutos": {
+     "leidas": 178,
+     "repetidas": 145,
+     "antiguas": 32,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": "2027-01-02T01:24+00:00"
+    },
+    "El Confidencial": {
+     "leidas": 15,
+     "repetidas": 12,
+     "antiguas": 3,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2027-01-01T23:00+00:00"
+    },
+    "The Objective": {
+     "leidas": 20,
+     "repetidas": 20,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2027-01-02T00:08+00:00"
+    },
+    "SIC Notícias": {
+     "leidas": 10,
+     "repetidas": 10,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2027-01-02T01:12+00:00"
+    },
+    "CNN Portugal": {
+     "leidas": 50,
+     "repetidas": 46,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2027-01-02T02:51+00:00"
+    },
+    "Notícias ao Minuto": {
+     "leidas": 700,
+     "repetidas": 476,
+     "antiguas": 224,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2027-01-02T01:47+00:00"
+    },
+    "Renascença": {
+     "leidas": 25,
+     "repetidas": 22,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null
+    },
+    "Canarias Ahora": {
+     "leidas": 86,
+     "repetidas": 32,
+     "antiguas": 54,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2027-01-01T20:10+00:00"
+    },
+    "RTVC": {
+     "leidas": 60,
+     "repetidas": 27,
+     "antiguas": 22,
+     "descartadas": 0,
+     "no_noticias": 11,
+     "sobran": 0,
+     "mas_reciente": "2027-01-01T12:00+00:00",
+     "leido_de": "portada"
+    },
+    "Canarias7": {
+     "leidas": 100,
+     "repetidas": 96,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 4,
+     "sobran": 0,
+     "mas_reciente": "2027-01-02T01:44+00:00"
+    },
+    "La Provincia": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2027-01-02T00:04+00:00"
+    },
+    "El Día": {
+     "leidas": 20,
+     "repetidas": 18,
+     "antiguas": 0,
+     "descartadas": 0,
+     "no_noticias": 2,
+     "sobran": 0,
+     "mas_reciente": "2027-01-02T00:22+00:00"
+    },
+    "Diario de Fuerteventura": {
+     "leidas": 60,
+     "repetidas": 6,
+     "antiguas": 54,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Noticias Fuerteventura": {
+     "leidas": 52,
+     "repetidas": 16,
+     "antiguas": 35,
+     "descartadas": 0,
+     "no_noticias": 1,
+     "sobran": 0,
+     "mas_reciente": null,
+     "leido_de": "portada"
+    },
+    "Fuerteventura Ahora": {
+     "leidas": 20,
+     "repetidas": 1,
+     "antiguas": 19,
+     "descartadas": 0,
+     "no_noticias": 0,
+     "sobran": 0,
+     "mas_reciente": "2027-01-01T19:39+00:00"
+    }
+   },
+   "noticias_nuevas": 12
   }
  ],
  "noticias": [
@@ -1450,6 +1761,150 @@
    "resumen": "O Presidente dos Estados Unidos, Donald Trump, confirmou os ataques militares contra o Irão e justificou a operação com a alegada ameaça nuclear iraniana e décadas de ataques contra interesses norte-americanos. Numa declaração publicada na sua rede social, Truth Social, deixou um aviso direto a Teerão: se atacar infraestruturas energéticas na região, as infraestruturas e a economia iranianas serão \"simultaneamente obliteradas\".",
    "texto": "Médio Oriente\nTrump confirma ataques ao Irão e ameaça destruir infraestruturas energéticas iranianas\n01 jan, 2027 - 23:02 • Olímpia Mairos\nO Presidente dos Estados Unidos, Donald Trump, confirmou os ataques militares contra o Irão e justificou a operação com a alegada ameaça nuclear iraniana e décadas de ataques contra interesses norte-americanos. Numa declaração publicada na sua rede social, Truth Social, deixou um aviso direto a Teerão: se atacar infraestruturas energéticas na região, as infraestruturas e a economia iranianas serão \"simultaneamente obliteradas\".\nDonald Trump anunciou que os Estados Unidos lançaram esta sexta-feira uma operação militar contra a República Islâmica do Irão, envolvendo mísseis, meios aéreos e drones. Numa longa declaração publicada na rede social Truth Social, o Presidente norte-americano afirmou que se tratou de um ataque de dimensão \"raramente vista na era militar moderna\".\n\"Esta noite, os Estados Unidos atacaram a República Islâmica do Irão num ataque com mísseis, meios aéreos e drones, de uma dimensão raramente vista na era militar moderna\", escreveu Trump.\nO chefe de Estado justificou a decisão com os ataques que atribui ao Irão contra os Estados Unidos e outros países ao longo dos últimos 47 anos, afirmando que milhares de militares norte-americanos morreram durante esse período.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\nTrump recordou também a operação militar norte-americana contra instalações nucleares iranianas, em junho de 2025, conhecida como \"Operation Midnight Hammer\", e acusou Teerão de ter retomado os esforços para desenvolver uma arma nuclear.\n\"O Irão nunca terá uma arma nuclear\", escreveu o Presidente norte-americano, insistindo que a diplomacia teve várias oportunidades para alcançar um acordo, mas que as autoridades iranianas desperdiçaram essas possibilidades.\nTrump acusa Irão de ameaças contra os EUA e outros países\nNa mesma publicação, Trump apresentou uma série de acusações contra o regime iraniano, incluindo alegados planos de assassinato contra o Presidente norte-americano, membros da sua Administração, congressistas e militares dos Estados Unidos.\nO Presidente acusou ainda Teerão de desenvolver armas químicas, preparar ataques terroristas em países ocidentais e procurar obter mísseis de maior alcance, capazes de atingir capitais ocidentais.\nTrump apontou também a atuação iraniana no transporte marítimo internacional e no comércio mundial, acusando o país de procurar provocar uma crise energética através de ataques a navios e do encerramento do Estreito de Ormuz.\nNa declaração, o Presidente norte-americano acusou ainda as autoridades iranianas de repressão violenta dos protestos no país e de manterem manifestantes presos injustamente.\nTrump apelou ao Congresso e à comunidade internacional para que analisem informações dos serviços de inteligência norte-americanos que, segundo afirmou, foram recentemente desclassificadas. Considera que esses elementos demonstram que tinha \"o dever absoluto de agir\".\nAmeaça direta a Teerão\nA parte mais contundente da declaração surge no aviso dirigido às autoridades iranianas sobre eventuais ataques contra infraestruturas energéticas.\n\"Se o Irão atacar, de alguma forma, as infraestruturas energéticas da região, as suas próprias infraestruturas energéticas e outros elementos das infraestruturas e da economia iranianas serão simultaneamente destruídos\", ameaçou.\nTrump acusou ainda a Guarda Revolucionária Islâmica iraniana (IRGC) de estar na origem de atividades terroristas a nível internacional e recordou vários episódios históricos de confrontação entre os dois países, incluindo a crise dos reféns na embaixada norte-americana em Teerão, em 1979.\nO Presidente norte-americano afirmou que foram dadas várias oportunidades à diplomacia para alcançar um acordo com o Irão, mas acusou o líder supremo e a Guarda Revolucionária de desperdiçarem as tentativas de negociação.\n\"Depois de décadas de assassínios, terrorismo e extorsão por parte do Irão, a longa espera chegou ao fim\", escreveu Trump, reiterando que não permitirá que o país consiga desenvolver armas nucleares.\nA declaração termina com a assinatura do Presidente dos Estados Unidos: Donald J. Trump.\nHegseth reitera argumentos de Trump para justificar ataques ao Irão\nO secretário da Defesa dos Estados Unidos, Pete Hegseth, afirmou que os ataques desta noite contra o Irão envolveram mísseis de precisão, drones e meios aéreos.\nO responsável reforçou os argumentos apresentados por Donald Trump para justificar a ofensiva, apontando para informações recentes que, segundo afirmou, revelam \"planos para assassinatos, armas químicas em cidades norte-americanas, ataques ao Estreito de Ormuz, um novo avanço nuclear e ataques terroristas coordenados para matar americanos\".\nThis evening, on the President’s orders, U.S. military forces executed precision missile, aerial, and drone strikes against Iran’s Islamic Revolutionary Guard Corps (IRGC). For 47 years, Iran has killed and maimed Americans. Under the leadership President Trump—who had the courage to act—Iran is finding out what happens when you kill our people and threaten our Homeland. As the President said, recent intelligence shows Iran’s insatiable appetite for terror—plots for assassination, chemical weapons in American cities, attacks on the Strait of Hormuz, a renewed nuclear push, and coordinated terrorist attacks to kill Americans. The United States will not stand idly by while our people are threatened. Any threats to Americans will be met with overwhelming force that only our warriors, the best in the world, can forge. May God protect them as they protect us.\n— Secretary of War Pete Hegseth (@SecWar) January 2, 2027\nIsrael ataca a cúpula da liderança iraniana\nO Exército israelita anunciou que iniciou uma operação militar conjunta com os Estados Unidos contra o Irão, denominada \"True Alliance\", em português \"Aliança Verdadeira\", com o objetivo de enfraquecer o programa nuclear iraniano e impedir os esforços de Teerão para o reconstruir.\nSegundo a agência Reuters, as forças israelitas indicaram que os ataques iniciais tiveram como alvos comandantes militares iranianos, instalações de lançamento de mísseis e sistemas de defesa aérea, sobretudo nas regiões central e ocidental do país.\nIsrael está também a atingir elementos da liderança iraniana de alto nível no âmbito desta operação conjunta, revelou à Reuters uma fonte familiarizada com os planos militares.\nDe acordo com o jornal norte-americano Axios, Israel tentou assassinar o líder supremo do Irão, Mojtaba Khamenei, na cidade de Mashhad, no nordeste do país. A informação é avançada com base em três fontes conhecedoras da operação.\nDe acordo com a mesma publicação, a ofensiva israelita terá tido como um dos objetivos eliminar o novo líder iraniano.\nAté ao momento, Teerão não reagiu oficialmente a estas informações nem divulgou o paradeiro de Mojtaba Khamenei.\nTeerão tinha prometido responder com firmeza a qualquer retoma dos ataques por parte dos Estados Unidos ou de Israel, aumentando os receios de uma escalada militar na região.\n🇮🇱✈️🇺🇸 OPERATION TRUE ALLIANCE: JOINT ISRAELI AND U.S. MILITARY OPERATION AGAINST THE IRANIAN TERROR REGIME. The opening strikes targeted military assets across Iran, including military commanders, missile launch sites & aerial defense systems in central and western Iran. The operation aims to degrade Iran’s nuclear program, disrupt efforts to rebuild it and further weaken the Iranian terror regime, as it continues to pursue its goal of destroying Israel.\n— Israel Defense Forces (@IDF) January 1, 2027\nEisenkot avisa que os próximos dias serão difíceis\nO primeiro-ministro israelita, Eisenkot, afirmou que os ataques contra o Irão serão \"intensos\" e terão como objetivo danificar significativamente as capacidades nucleares e militares do regime iraniano ao longo do tempo.\nO governante acusou ainda Teerão de estar a desenvolver \"capacidades nucleares e armas de destruição em massa\".\nSegundo a agência Reuters, Israel já ativou os sistemas de defesa aérea, numa altura em que mísseis estão a sobrevoar o território israelita, na sequência da escalada militar com o Irão.\nPor todo o Médio Oriente, os espaços aéreos estão a ser sucessivamente encerrados, numa tentativa de garantir a segurança da aviação civil. Israel e Irão estão entre os países que já tomaram essa medida. Nas últimas horas, também a Síria anunciou o encerramento do seu espaço aéreo.\nIrão coloca hospitais em alerta máximo e anuncia resposta militar aos ataques\nEm Teerão, o Ministério da Saúde anunciou que os hospitais foram colocados em \"alerta máximo\", perante a escalada da ofensiva militar lançada pelos Estados Unidos e por Israel.\nEntretanto, a televisão estatal iraniana avançou que as Forças Armadas do país já iniciaram uma resposta militar. \"As forças armadas do nosso país começaram a disparar contra alvos\", noticiou a emissora IRIB, na sequência dos relatos de explosões em várias cidades iranianas.\nO Irão anunciou também uma \"resposta esmagadora e decisiva\" aos ataques, ameaçando fazer recair sobre os responsáveis as consequências da ofensiva.\nA agravar a situação, o país está a registar um apagão quase total no acesso à internet, segundo o grupo internacional de monitorização da rede NetBlocks, que acompanha as interrupções de conectividade em todo o mundo.\nIraque denuncia ataques contra quatro locais, incluindo quartel-general das PMF\nAs autoridades iraquianas informaram este sábado que quatro locais foram atingidos por ataques, incluindo o quartel-general do Chefe do Estado-Maior das Forças de Mobilização Popular (PMF), situado na Zona Verde de Bagdade.\nNum comunicado citado pela Reuters, a Célula de Comunicação de Segurança do Iraque confirmou que quatro instalações das PMF foram atingidas. Esta organização reúne várias fações armadas e integra o aparelho de segurança do Estado iraquiano.\nAs próprias Forças de Mobilização Popular adiantaram que os ataques provocaram vários mortos e feridos, além de danos materiais cuja extensão ainda não foi possível avaliar, devido às condições de segurança no terreno.\nAs autoridades iraquianas não identificaram os responsáveis pelos ataques e prometeram divulgar mais informações assim que estiverem disponíveis.\nReino Unido retira funcionários da embaixada\nEntretanto, o Reino Unido anunciou a retirada temporária dos funcionários da sua embaixada no Irão, justificando a decisão com a deterioração da situação de segurança no país. A representação diplomática continuará a funcionar remotamente, segundo o Ministério dos Negócios Estrangeiros britânico, citado pela Sky News.\nPor sua vez, as embaixadas dos Estados Unidos no Bahrein, em Amã na Jordânia, e nos Emirados Árabes Unidos desaconselharam as viagens de cidadãos norte-americanos para estes países, alertando para os riscos associados ao terrorismo e ao conflito armado.\nPríncipe herdeiro saudita tentou convencer Trump a privilegiar a diplomacia antes dos ataques\nO príncipe herdeiro da Arábia Saudita, Mohammed bin Salman, pediu a Donald Trump que mantivesse as negociações com o Irão e evitasse uma nova escalada militar, mas não conseguiu demover o Presidente norte-americano dos ataques, segundo uma fonte próxima do assunto, citada pela agência Associated Press.\nDe acordo com a Reuters, os dois responsáveis falaram ao telefone esta sexta-feira, antes do início da operação militar conjunta dos Estados Unidos e de Israel contra o Irão.\nA Arábia Saudita e outros países do Golfo tinham vindo a apelar à contenção por parte de Washington, receando que uma nova ofensiva contra Teerão desencadeasse represálias iranianas contra países vizinhos, como já aconteceu no passado.\nEntretanto, Riade manifestou \"graves preocupações\" com a escalada da tensão entre os Estados Unidos e o Irão.\nNum comunicado, o Ministério dos Negócios Estrangeiros saudita apelou ao fim da escalada militar e ao regresso à via diplomática, defendendo também a retoma dos esforços de mediação conduzidos pelo Qatar e pelo Paquistão.\n(em atualização)",
    "texto_estado": "puede estar incompleto: texto provisional"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
+   "enlace": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
+   "publicada": "2027-01-02T02:06+00:00",
+   "vista": "2027-01-02T02:56+00:00",
+   "resumen": "Three people injured, two of them seriously, as strong winds, heavy rain and snow lash the country.",
+   "texto": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power\nThree people injured, two of them seriously, as strong winds, heavy rain and snow lash the country.\nStorm Eric has swept into France, leaving at least three people injured and more than 550,000 households without electricity, according to authorities.\nStrong winds, heavy rain and snow lashed the country on Friday, with two of the injured in serious condition. The worst-affected homes were in eastern, northern and northwestern France, according to French grid operator Enedis.\nA 55-year-old man fell from a roof in the Manche region in northern France while a tree fell on a caravan in the Gironde administrative county, local authorities said.\nIn a post on X on Friday evening, French Prime Minister Sebastien Lecornu said that “550,000 households are currently without electricity” and called for “the utmost caution” in areas affected by the storm.\nAccording to the Manche authorities, fire and rescue services responded to 282 callouts, including 132 recorded incidents related to “damage to roofs, downed power lines or objects fallen onto public roads” as of 7pm local time (18:00 GMT).\nThe Landes and Gironde regions in the southwest were placed under red weather warnings, the highest level, for rain and flooding until Saturday morning.\nFrance’s national meteorological agency said Storm Eric was moving east and placed 25 other areas under orange alerts due to wind gusts expected to exceed 100 kilometres per hour. Motorists were advised to avoid driving until Sunday.\nLocal authorities in the Gironde described the high level of rainfall, wind and coastal flooding as “unprecedented”. About 40 roads were flooded, closed or subject to traffic restrictions after rivers burst their banks or trees, poles and cables were downed by intense weather.\nIn the southwestern city of Bordeaux, the authorities opened an emergency centre to provide shelter for residents and vulnerable people.\nRail services were severely disrupted, with speed restrictions and cancellations across the country, according to Transport Minister Philippe Tabarot and national railway operator SNCF.\nOisans, a mountainous eastern region in the French Alps, is bracing for 50 to 60cm of snow, which is expected by Saturday evening.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
+   "publicada": "2027-01-02T01:30+00:00",
+   "vista": "2027-01-02T02:56+00:00",
+   "resumen": "Fox News and Axios are reporting the latest attacks by Israel on Iran attempted to assassinate Iran’s Supreme Leader.",
+   "texto": "US Media reports Israel’s attacks on Iran tried to assassinate Iran’s supreme leader\nNewsFeed\nUS Media reports Israel tried to assassinate Iran’s Supreme Leader\nFox News and Axios are reporting that the latest attacks by Israel on Iran attempted to assassinate Iran’s Supreme Leader Mojtaba Khamenei in Mashhad as US President Donald Trump confirmed a new wave of strikes on Iran.\nPublished On 2 Jan 2027",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "Al Jazeera",
+   "bloque": "Internacional",
+   "bloque_principal": "Internacional",
+   "titulo": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
+   "enlace": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
+   "publicada": "2027-01-02T01:29+00:00",
+   "vista": "2027-01-02T02:56+00:00",
+   "resumen": "Iran has fired missiles towards Israel as US-Israeli strikes resume on Iran.",
+   "texto": "Iran fires missiles at Israel in retaliation to US-Israeli strikes\nNewsFeed\nIran fires missiles at Israel in retaliation to US-Israeli strikes\nIran has fired missiles towards Israel as US-Israeli strikes resume on Iran. Footage shows the missiles being intercepted above Tel Aviv.\nPublished On 2 Jan 2027",
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "France 24",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "US and Israel launch strikes on Iran",
+   "enlace": "https://www.france24.com/en/video/20270102-us-and-israel-launch-strikes-on-iran",
+   "publicada": "2027-01-02T02:29+00:00",
+   "vista": "2027-01-02T02:56+00:00",
+   "resumen": "The United States and Israel have launched major new strikes against Iran, and Tehran says it has responded.",
+   "texto": null,
+   "texto_estado": "solo_video"
+  },
+  {
+   "fuente": "France 24",
+   "bloque": "Europa",
+   "bloque_principal": "Europa",
+   "titulo": "US and Israel launch strikes on Iran, Tehran responds with missiles",
+   "enlace": "https://www.france24.com/en/middle-east/20270102-us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles",
+   "publicada": "2027-01-02T02:04+00:00",
+   "vista": "2027-01-02T02:56+00:00",
+   "resumen": "The US and Israel launched a major new wave of joint strikes on Iran on Friday, reigniting a conflict that threatens to spiral across the Middle East. Tehran has vowed to retaliate, as explosions are reported across the region and fears mount of a wider escalation.",
+   "texto": null,
+   "texto_estado": "no_descargado: HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/en/middle-east/20270102-us-and-israel-launch-strikes-on-iran-tehran-responds-with-missil"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Ataques ao Irão podem fazer disparar os preços do petróleo e dos combustíveis, alertam analistas",
+   "enlace": "https://cnnportugal.iol.pt/ataques-ao-irao/preco-do-petroleo/ataques-ao-irao-podem-fazer-disparar-os-precos-do-petroleo-e-dos-combustiveis-alertam-analistas/20270102/6b3866440cf26fcef58ba70e",
+   "publicada": "2027-01-02T02:51+00:00",
+   "vista": "2027-01-02T02:56+00:00",
+   "resumen": "Petr&#xf3;leo pode chegar novamente aos 100 d&#xf3;lares por barril na sequ&#xea;ncia dos ataques",
+   "texto": "Petróleo pode chegar novamente aos 100 dólares por barril na sequência dos ataques\nOs ataques de grande dimensão lançados pelas forças norte-americanas e israelitas contra o Irão ameaçam desencadear uma nova subida acentuada dos preços do petróleo e da gasolina, alertam analistas do setor energético à CNN.\nA negociação de contratos de futuros de petróleo está suspensa devido ao feriado, mas os investigadores suspeitam que os preços poderão subir significativamente quando as transações forem retomadas.\n\"De um modo geral, isto é obviamente muito favorável à subida dos preços do petróleo. Espero uma subida bastante acentuada\", afirma Rory Johnston, investigador do mercado petrolífero e fundador da Commodity Context, acrescentando que muito dependerá da evolução da situação nas próximas 48 horas.\nOs contratos de petróleo negociados em plataformas descentralizadas offshore registaram uma forte subida na sexta-feira ao final do dia, dando uma indicação de como os mercados energéticos poderão reagir quando a negociação for retomada na noite de domingo.\nOs contratos de futuros do petróleo Brent subiram 7%, para 90,33 dólares por barril (cerca de 77 euros), na quinta-feira, um movimento que Johnston atribuiu aos \"rumores cada vez mais intensos\" sobre ataques norte-americanos ao Irão.\nEntre as principais questões para o mercado petrolífero estão a duração das novas hostilidades e a possibilidade de o Irão retaliar, atacando oleodutos, refinarias e outras infraestruturas energéticas essenciais no Médio Oriente, ou de conseguir voltar a paralisar o Estreito de Ormuz.\nO presidente Donald Trump, numa publicação na rede social Truth Social, advertiu Teerão de que as suas instalações energéticas serão \"completamente destruídas\" se o Irão atacar infraestruturas energéticas na região.\nAndy Lipow, presidente da Lipow Oil Associates, considera que os ataques iranianos contra infraestruturas energéticas poderão desencadear um \"ciclo de intensificação das hostilidades em toda a região\".\n\"Espero que, na sequência desta notícia, o petróleo bruto seja negociado a mais cinco dólares por barril. E, se as infraestruturas energéticas forem danificadas, o petróleo Brent chegará muito rapidamente aos 100 dólares por barril\", antecipa Lipow.\nOs preços da gasolina caíram acentuadamente desde os máximos acima dos 4,50 dólares por galão (cerca de 3,85 euros por 3,8 litros) registados na primavera passada, mas continuam elevados.\nNa verdade, segundo uma análise da CNN aos dados da AAA (American Automobile Association), a média nacional de sexta-feira, de 3,33 dólares por galão (cerca de 2,85 euros por 3,8 litros), é o preço mais elevado de sempre para o início de um ano.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "\"Necessidades operacionais em evolução\". EUA adiam chegada de navio-hospital ao Panamá após subida de tensão com Cuba",
+   "enlace": "https://cnnportugal.iol.pt/estados-unidos/panama/agencia-efe-necessidades-operacionais-em-evolucao-eua-adiam-chegada-de-navio-hospital-ao-panama-apos-possiveis-novos-ataques-contra-cuba/20270102/6b38627e0cf26fcef58ba70b",
+   "publicada": "2027-01-02T02:35+00:00",
+   "vista": "2027-01-02T02:56+00:00",
+   "resumen": "Os Estados Unidos estar&#xe3;o a preparar uma poss&#xed;vel segunda vaga de ataques contra Cuba e renovaram um vasto conjunto de exig&#xea;ncias aos dirigentes da ilha, segundo avan&#xe7;ou esta sexta-feira o jornal norte-americano The Wall Street Journal, citando respons&#xe1;veis dos EUA",
+   "texto": "Os Estados Unidos estarão a preparar uma possível segunda vaga de ataques contra Cuba e renovaram um vasto conjunto de exigências aos dirigentes da ilha, segundo avançou esta sexta-feira o jornal norte-americano The Wall Street Journal, citando responsáveis dos EUA\nA Marinha dos Estados Unidos adiou a visita ao Panamá de um navio-hospital, prevista para decorrer entre 2 e 8 de janeiro, \"devido a necessidades operacionais em evolução\", numa altura de tensão na sequência do ataque dos EUA a instalações militares em Cuba, a 28 de dezembro.\nA Embaixada dos Estados Unidos no Panamá informou esta sexta-feira que está a trabalhar \"para identificar outra data possível\" para a chegada ao país do navio-hospital USNS Comfort, da classe Mercy, no âmbito da iniciativa Promessa Contínua 2027, do Comando Sul dos Estados Unidos.\nO Panamá seria o primeiro dos cinco países a receber a visita do navio-hospital. Estava previsto que a embarcação chegasse a 31 de dezembro e iniciasse a prestação de cuidados médicos a 4 de janeiro.\n\"Continuamos empenhados na nossa cooperação com o povo panamiano e lamentamos o stress e os incómodos que esta alteração de calendário causa a quem tinha previsto receber tratamento médico ou planeava solicitar assistência durante a visita no âmbito da Promessa Contínua 2027\", declarou a Embaixada dos Estados Unidos num comunicado de imprensa.\nOs Estados Unidos bombardearam na passada segunda-feira um estaleiro naval em Havana que, segundo o governo liderado por Donald Trump, armazenava mísseis e drones que ameaçavam o território norte-americano.\nWashington pressiona o governo comunista cubano desde o ano passado para que introduza profundas mudanças políticas e económicas. Para esse efeito, impôs um bloqueio ao petróleo a partir de janeiro de 2026 e sanções secundárias.\nO governo de Cuba cortou imediatamente relações diplomáticas com os Estados Unidos após o ataque e negou possuir armas destinadas a atacar aquele país, mas garantiu estar em \"plena disposição combativa\" para assegurar a sua \"autodefesa territorial\".\nOs Estados Unidos estarão a preparar uma possível segunda vaga de ataques contra Cuba e renovaram um vasto conjunto de exigências aos dirigentes da ilha, segundo avançou esta sexta-feira o jornal norte-americano The Wall Street Journal, citando responsáveis dos EUA.\nSegundo a publicação, citada pela Reuters, o Pentágono está a posicionar equipamento militar ofensivo para eventuais ataques contra Cuba, caso o presidente norte-americano, Donald Trump, dê ordem para avançar com a operação.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "Ativista atira tinta sobre quadro de Van Gogh em protesto contra apoio dos EUA a Israel",
+   "enlace": "https://cnnportugal.iol.pt/van-gogh/a-noite-estrelada/ativista-atira-tinta-sobre-quadro-de-van-gogh-em-protesto-contra-apoio-dos-eua-a-israel/20270102/6b385e5e0cf26fcef58ba709",
+   "publicada": "2027-01-02T02:18+00:00",
+   "vista": "2027-01-02T02:56+00:00",
+   "resumen": "&quot;A noite estrelada&quot; &#xe9; uma das obras mais visitadas do MoMA, em Nova Iorque, que recebe cerca de tr&#xea;s milh&#xf5;es de pessoas por ano e disp&#xf5;e de seguran&#xe7;a adicional naquela sala",
+   "texto": "\"A noite estrelada\" é uma das obras mais visitadas do MoMA, em Nova Iorque, que recebe cerca de três milhões de pessoas por ano e dispõe de segurança adicional naquela sala\nUm jovem ativista atirou tinta vermelha contra a moldura e o vidro de proteção do célebre quadro \"A noite estrelada\", de Vincent van Gogh, esta sexta-feira, no Museu de Arte Moderna (MoMA), em Nova Iorque, em protesto contra o apoio militar dos Estados Unidos a Israel.\nO incidente ocorreu por volta das 15:30 (hora local), quando o indivíduo ultrapassou a barreira de corda que delimita a área em torno da obra e lançou tinta de uma garrafa sobre o vidro de proteção e a moldura, segundo imagens divulgadas na Internet.\nDe seguida, dirigiu-se ao público para denunciar a recente iniciativa da Administração do presidente norte-americano, Donald Trump, de promover a venda de quase 7 mil milhões de dólares (cerca de 5,9 mil milhões de euros) em armamento ofensivo a Israel.\n\"Enquanto celebramos o Ano Novo, temos fogo de artifício\", afirmou, acrescentando que o \"fogo de artifício\" que as crianças vivem em Gaza são \"bombas\".\nEnquanto discursava, vários visitantes gritaram-lhe para sair da galeria.\nO MoMA informou o The New York Times de que o autor do protesto está sob custódia policial e de que a tinta atingiu a moldura e o vidro de proteção. Uma primeira avaliação não detetou alterações no estado da tela, que foi retirada temporariamente da exposição.\n\"A noite estrelada\" é uma das obras mais visitadas do MoMA, que recebe cerca de três milhões de pessoas por ano e dispõe de segurança adicional naquela sala.\nA ação faz lembrar protestos anteriores em museus, como o lançamento de sopa de tomate por ativistas climáticos do grupo Just Stop Oil contra \"Os girassóis\", de Van Gogh, na National Gallery, em Londres, em 2022, ou o ataque com sopa contra \"Mona Lisa\", de Leonardo da Vinci, no Museu do Louvre, em Paris, em 2024.\nEsta sexta-feira, Trump confirmou que o seu país lançou uma ofensiva \"aérea, com mísseis e com drones\" contra o Irão e avisou Teerão de que, caso ataque instalações energéticas na região, as suas próprias infraestruturas e economia serão \"aniquiladas\".",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "CNN Portugal",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "O que se sabe sobre Mojtaba Khamenei, o líder do Irão que terá sido alvo dos ataques",
+   "enlace": "https://cnnportugal.iol.pt/mojtaba-khamenei/lider-supremo-do-irao/o-que-se-sabe-sobre-mojtaba-khamenei-o-lider-do-irao-que-tera-sido-alvo-dos-ataques/20270102/6b3859460cf26fcef58ba706",
+   "publicada": "2027-01-02T01:56+00:00",
+   "vista": "2027-01-02T02:56+00:00",
+   "resumen": "O enigm&#xe1;tico l&#xed;der supremo n&#xe3;o &#xe9; visto em p&#xfa;blico desde que sofreu ferimentos graves num ataque que matou o pai, Ali Khamenei, e v&#xe1;rios altos respons&#xe1;veis militares, no in&#xed;cio da guerra, em fevereiro de 2026",
+   "texto": "O enigmático líder supremo não é visto em público desde que sofreu ferimentos graves num ataque que matou o pai, Ali Khamenei, e vários altos responsáveis militares, no início da guerra, em fevereiro de 2026\nAs forças israelitas tiveram como alvo o líder supremo iraniano, Mojtaba Khamenei, nos ataques conjuntos dos Estados Unidos e de Israel, revelou à CNN uma fonte familiarizada com a operação.\nNão houve qualquer atualização sobre o estado de saúde de Khamenei desde que os Estados Unidos e Israel lançaram novos ataques na noite de sexta-feira.\nO enigmático líder supremo não é visto em público desde que sofreu ferimentos graves num ataque que matou o pai, Ali Khamenei, e vários altos responsáveis militares, no início da guerra, em fevereiro de 2026. A sua ausência tem alimentado especulações sobre o seu estado de saúde e o seu papel na estrutura de liderança do Irão.\nKhamenei sofreu queimaduras e ferimentos provocados por estilhaços nesse ataque, embora o Irão tenha insistido que se encontra de boa saúde.\nO Irão confirmou a morte de Ali Khamenei a 1 de março, um dia depois de este ter sido morto, a 28 de fevereiro.\nAs poucas informações conhecidas sobre Khamenei têm sido transmitidas através de intermediários, em vez de recorrer a dispositivos eletrónicos. Tem comunicado esporadicamente com a população através de mensagens escritas, lidas pelos meios de comunicação social estatais.\nApesar do isolamento, Khamenei continuou a desempenhar um papel fundamental na definição da estratégia de guerra, em conjunto com outros altos responsáveis, segundo informações dos serviços de informações norte-americanos.",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "IL acusa Seguro de falar dos problemas do país, mas sem apresentar soluções",
+   "enlace": "https://rr.pt/noticia/politica/2027/01/02/il-acusa-seguro-de-falar-dos-problemas-do-pais-mas-sem-apresentar-solucoes/499624/?utm_medium=rss",
+   "publicada": "2027-01-02T02:10+00:00",
+   "vista": "2027-01-02T02:56+00:00",
+   "resumen": "\"Senhor Presidente, se quer ser exigente, exija. Diga que reformas o país precisa e diga quem as está a travar\", desafia Mariana Leitão.",
+   "texto": "Mensagem de Ano Novo\nIL acusa Seguro de falar dos problemas do país, mas sem apresentar soluções\n02 jan, 2027 - 02:10\n\"Senhor Presidente, se quer ser exigente, exija. Diga que reformas o país precisa e diga quem as está a travar\", desafia Mariana Leitão.\nA líder da Iniciativa Liberal (IL) acusa o Presidente da República de ter falado dos problemas, mas não das soluções, considerando que se Seguro quer ser exigente tem que dizer quais as reformas necessárias \"e quem as está a travar\".\n\"O Presidente da República falou hoje ao país, falou de salários, de produtividade, de habitação e de saúde. Falou dos problemas do país, mas não das soluções\", criticou esta sexta-feira Mariana Leitão, num vídeo distribuído pela IL, em reação à mensagem de Ano Novo de António José Seguro.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\nPara a presidente da IL ficou a faltar \"falar das urgentes reformas que permitem resolver os problemas e desbloquear o país\".\n\"Senhor Presidente, se quer ser exigente, exija. Diga que reformas o país precisa e diga quem as está a travar\", desafiou.\nMariana Leitão referiu que Seguro abordou a questão de salários e \"nem uma palavra sobre a brutal carga fiscal sobre o trabalho\".\n\"Falou de produtividade e nem uma palavra sobre a reforma laboral, quando o próprio avisou que a vetava se não houvesse acordo na concertação social, antes ainda de PS e Chega a chumbarem no Parlamento\", criticou.\nSobre a referência à habitação feita pelo chefe de Estado, a líder liberal condenou que não tenha deixado \"uma palavra sobre o aumento de imposto nas rendas que PS e Chega vergonhosamente aprovaram juntos no parlamento\".\n\"Em 2027, a Iniciativa Liberal continuará a trabalhar por um Portugal melhor. Vamos apresentar uma reforma fiscal que deixe o dinheiro no bolso de quem o ganhou. Libertar a construção, para haver casas que se possam pagar. Dar a cada pessoa a liberdade de escolher o seu médico e o seu hospital\", elencou.\nO Presidente da República defendeu hoje \"entendimentos exigentes com objetivos concretos\" perante a incerteza, mas sem ser \"a qualquer preço\", e avisou que, apesar de não governar nem legislar, vai exigir e \"não deixar esquecer\".\nNa sua primeira mensagem de Ano Novo enquanto chefe de Estado, Seguro insistiu na ideia de entendimentos, admitindo que o atual contexto, nacional, europeu e especialmente o internacional, traz \"mais perguntas do que certezas\".\n\"Há quem diga que este contexto de incerteza não é adequado para grandes compromissos. Eu penso exatamente o contrário. É na incerteza que mais importa estarmos unidos e saber para onde vamos\", defendeu.\n- Noticiário das 2h\n- 02 jan, 2027",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "CDS salienta referência de Seguro à estabilidade e critica PS e Chega por \"coligação negativa\"",
+   "enlace": "https://rr.pt/noticia/politica/2027/01/02/cds-salienta-referencia-de-seguro-a-estabilidade-e-critica-ps-e-chega-por-coligacao-negativa/499622/?utm_medium=rss",
+   "publicada": "2027-01-02T02:06+00:00",
+   "vista": "2027-01-02T02:56+00:00",
+   "resumen": "\"A estabilidade política é o veículo chave para que Portugal possa ser um país de prosperidade\", defende Vasco Becker-Weinberg.",
+   "texto": "CDS salienta referência de Seguro à estabilidade e critica PS e Chega por \"coligação negativa\"\n02 jan, 2027 - 02:06 • Lusa\n\"A estabilidade política é o veículo chave para que Portugal possa ser um país de prosperidade\", defende Vasco Becker-Weinberg.\nO CDS-PP considerou positiva a referência do Presidente da República à estabilidade na mensagem de Ano Novo e criticou o PS e o Chega pelo comportamento durante a discussão do Orçamento para 2027, acusando-os de uma \"coligação negativa\".\nUma ideia que o Presidente da República salientou \"no seu discurso, à qual o CDS se associa, é a da estabilidade política e da necessidade de todos os atores políticos contribuírem para a existência dessa estabilidade\", afirmou esta sexta-feira o porta-voz, Vasco Becker-Weinberg, na sede nacional do CDS-PP, em Lisboa, em reação à primeira mensagem de Ano Novo do chefe de Estado.\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\n\"Associada a esta ideia de estabilidade está uma outra que o senhor Presidente da República referiu e que nos parece muitíssimo apropriada, conectar a ideia de estabilidade política com a ideia da prosperidade\", vincou.\nPara o CDS-PP, que integra o Governo de Luís Montenegro em coligação com o PSD, \"a estabilidade política é o veículo chave para que Portugal possa ser um país de prosperidade, onde as pessoas possam criar, construir, investir e viver\", acrescentou.\nNo discurso de Ano Novo, António José Seguro disse que os cidadãos podem esperar de si enquanto chefe de Estado \"firmeza na defesa dos valores democráticos, equilíbrio e um compromisso com a estabilidade\".\nO porta-voz centrista salientou que \"o Governo tem feito um esforço incansável também no que diz respeito ao controlo da dívida\" para \"aproveitar a onda de crescimento económico e, sobretudo, conseguir fazer passar um Orçamento do Estado\" para 2027.\nEmbora de difícil negociação, disse, o executivo ultrapassou o \"obstáculo\" que entende ter sido colocado pelo PS e pelo Chega durante a votação na especialidade, conseguindo que os portugueses tenham um orçamento e possam continuar \"nessa onda do crescimento económico\".\nO porta-voz referiu-se a uma \"excessiva dramatização e uma coligação negativa que aliou os dois principais partidos da oposição\" durante a discussão do orçamento.\nUma outra ideia fundamental que o CDS-PP considerou existir no discurso de Seguro foi \"o reconhecimento do trabalho incansável\" das forças de segurança e das Forças Armadas, e uma terceira a ideia de \"responsabilidade dos atores políticos\".\n- Noticiário das 2h\n- 02 jan, 2027",
+   "texto_estado": "descargado"
+  },
+  {
+   "fuente": "Renascença",
+   "bloque": "Portugal",
+   "bloque_principal": "Portugal",
+   "titulo": "BE lamenta silêncio de Seguro sobre Governo que \"tira o tapete\" aos portugueses",
+   "enlace": "https://rr.pt/noticia/politica/2027/01/02/be-lamenta-silencio-de-seguro-sobre-governo-que-tira-o-tapete-aos-portugueses/499623/?utm_medium=rss",
+   "publicada": "2027-01-02T02:01+00:00",
+   "vista": "2027-01-02T02:56+00:00",
+   "resumen": "Catarina Martins recordou o aumento de impostos no último dia do ano para \"atropelar\" uma decisão da Assembleia da República, e lembrou que o executivo disse que não cumpriria uma decisão do Orçamento do Estado aprovada no parlamento \"sobre decisões que têm a ver com baixar o custo de vida\".",
+   "texto": "BE lamenta silêncio de Seguro sobre Governo que \"tira o tapete\" aos portugueses\n02 jan, 2027 - 02:01 • Lusa\nCatarina Martins recordou o aumento de impostos no último dia do ano para \"atropelar\" uma decisão da Assembleia da República, e lembrou que o executivo disse que não cumpriria uma decisão do Orçamento do Estado aprovada no parlamento \"sobre decisões que têm a ver com baixar o custo de vida\".\nO BE lamentou esta sexta-feira o silêncio do Presidente da República sobre o papel do Governo no aumento do custo de vida, considerando que essa foi a lacuna mais grave do discurso de António José Seguro.\nNuma reação ao primeiro discurso de Ano Novo do Presidente da República, a eurodeputada Catarina Martins apontou as referências aos problemas dos portugueses feitas no discurso, mas criticou que António José Seguro se tenha esquecido \"do Governo, que lhes tira o tapete\".\nJá segue a Informação da Renascença no WhatsApp? É só clicar aqui\nCatarina Martins recordou o aumento de impostos no último dia do ano para \"atropelar\" uma decisão da Assembleia da República, e lembrou que o executivo disse que não cumpriria uma decisão do Orçamento do Estado aprovada no parlamento \"sobre decisões que têm a ver com baixar o custo de vida\".\n\"O Presidente da República reconhece que o custo de vida é um dos maiores problemas do país, [mas] não diz nada sobre um Governo que atropela o parlamento para não cumprir normas que podiam ajudar a controlar o custo de vida\", disse a responsável.\nCatarina Martins apontou ainda que o normal funcionamento das instituições é uma responsabilidade do Presidente, que não governa, nem legisla, mas tem de garantir que o poder executivo respeita o poder legislativo, considerando um \"erro grave\" o chefe de Estado não falar do tema.\nNo discurso de Ano Novo, o Presidente da República disse que num ano difícil, com tempestades que mataram e destruíram, \"a pobreza permaneceu como uma chaga social\".\nPara Seguro, é inaceitável \"trabalhar, receber um salário e ser pobre\".\n\"O custo de vida aumentou e pesa demasiado no orçamento de muitas famílias. A resolução de alguns destes problemas ultrapassa a nossa capacidade de decisão. Outras estão inteiramente nas nossas mãos\", considerou.\nAinda sobre o discurso de António José Seguro a eurodeputada lamentou também que não houvesse uma referência à presidência portuguesa, este mês, do Conselho de Segurança da ONU, nem às negociações para o Orçamento plurianual da União Europeia, com a proposta atual a representar um \"corte significativo\" de fundos fundamentais para Portugal.\nE deixou um desejo para 2027: que como em 2026 foi possível derrotar as alterações laborais, este ano seja possível derrotar a lei \"dos despejos sem regra\" e \"que se possa combater a crise da habitação e garantir esse direito fundamental de uma habitação que se possa pagar em Portugal\".\nEm declarações à RTP Notícias, a porta-voz do PAN, Inês de Sousa-Real, sublinhou as referências relativas ao \"flagelo da violência doméstica\" de António José Seguro, mas lamentou que tenham ficado alguns temas de fora desta primeira mensagem de Ano Novo de Seguro como Presidente da República, como o caso da proteção animal.\n\"Os compromissos e união não podem ser a qualquer custo\", avisou, referindo-se ao \"risco de uma revisão constitucional pela mão do Chega\" e à necessidade do Presidente da República ser o \"garante que a Constituição não sofre retrocessos\".\nTambém em declarações à RTP, o deputado único do Juntos pelo Povo (JPP), Filipe Sousa, elogiou o discurso de Seguro e, em reação ao pedido de entendimentos, mostrou-se disponível para \"compromissos duradouros nacionais na área da saúde, na habitação, nos salários, nas pensões\".\nEmbora reconhecendo que no parlamento é \"uma voz muito pequena, com uma representação única\", disse que dará o seu contributo para que os compromisso entrem \"na agenda política dos principais partidos\".\nO deputado saudou a mensagem de Ano Novo do Presidente da República, particularmente pela sua preocupação com as dificuldades que afetam diariamente as famílias portuguesas\", dizendo que António José Seguro \"colocou bem o dedo na ferida ao afirmar que não aceitável que muitos portugueses trabalham, recebem o salário e continuam a serem pobres\".\n- Noticiário das 2h\n- 02 jan, 2027",
+   "texto_estado": "descargado"
   }
  ]
 }
